@@ -46,6 +46,21 @@ def test_valid_book_exposes_display_text() -> None:
     assert book.scenes[0].continuity.character_details == ()
 
 
+def test_scene_continuity_accepts_canonical_character_location_and_time_ids() -> None:
+    value = deepcopy(VALID_BOOK)
+    value["scenes"][0]["continuity"] = {
+        "characters": ["mina"],
+        "location": "mina_apartment_bedroom",
+        "time": "early_morning",
+    }
+
+    book = BookSpec.model_validate(value)
+
+    assert book.scenes[0].continuity.characters == ("mina",)
+    assert book.scenes[0].continuity.location == "mina_apartment_bedroom"
+    assert book.scenes[0].continuity.time == "early_morning"
+
+
 @pytest.mark.parametrize(
     ("mutator", "message"),
     [

@@ -57,6 +57,9 @@ class LineSpec(FrozenModel):
 
 
 class SceneContinuity(FrozenModel):
+    characters: tuple[str, ...] = ()
+    location: str = ""
+    time: str = ""
     character_details: tuple[str, ...] = ()
     location_details: tuple[str, ...] = ()
     carry_over: tuple[str, ...] = ()
