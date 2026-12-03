@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 from copy import deepcopy
 from pathlib import Path
@@ -10,7 +11,7 @@ import yaml
 from pydantic import ValidationError
 
 from jgr.io import check_schemas, dump_stable_json, export_schemas, load_book, write_stable_json
-from jgr.models import BookSpec, BuildManifest, BuildState, Catalog
+from jgr.models import BookSpec, BuildManifest, BuildState, Catalog, CatalogEntry
 
 VALID_BOOK: dict[str, Any] = {
     "schema_version": 1,
@@ -174,10 +175,44 @@ def test_build_manifest_uses_shared_build_state() -> None:
     assert manifest.state is BuildState.DRAFT
 
 
-def test_committed_catalog_starts_empty_for_batch_0001() -> None:
-    path = Path(__file__).resolve().parents[1] / "catalog" / "books.yaml"
+def test_assets_ready_catalog_entry_requires_complete_tracking_fields() -> None:
+    value = {
+        "id": "0001",
+        "batch": "batch-0001",
+        "level": "0A",
+        "slug": "asa-desu",
+        "title": "あさです",
+        "state": "assets_ready",
+    }
+
+    with pytest.raises(ValidationError, match="complete artifact tracking"):
+        CatalogEntry.model_validate(value)
+
+    value.update(
+        book_dir="books/level-0a/batch-0001/0001-asa-desu",
+        manifest="books/level-0a/batch-0001/0001-asa-desu/manifest.json",
+        manifest_sha256="a" * 64,
+    )
+
+    entry = CatalogEntry.model_validate(value)
+    assert entry.book_dir == "books/level-0a/batch-0001/0001-asa-desu"
+    assert entry.manifest_sha256 == "a" * 64
+
+
+def test_committed_catalog_tracks_batch_0001_manifests() -> None:
+    project_root = Path(__file__).resolve().parents[1]
+    path = project_root / "catalog" / "books.yaml"
     data = yaml.safe_load(path.read_text(encoding="utf-8"))
 
     catalog = Catalog.model_validate(data)
     assert catalog.batch == "batch-0001"
-    assert catalog.books == ()
+    assert [entry.id for entry in catalog.books] == [f"{index:04}" for index in range(1, 11)]
+    for entry in catalog.books:
+        assert entry.state is BuildState.ASSETS_READY
+        assert entry.book_dir is not None
+        assert entry.manifest is not None
+        assert entry.manifest_sha256 is not None
+        assert (project_root / entry.book_dir).is_dir()
+        manifest_path = project_root / entry.manifest
+        assert manifest_path.is_file()
+        assert hashlib.sha256(manifest_path.read_bytes()).hexdigest() == entry.manifest_sha256

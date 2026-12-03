@@ -159,7 +159,26 @@ class CatalogEntry(FrozenModel):
     slug: str
     title: str
     state: BuildState = BuildState.DRAFT
+    book_dir: str | None = None
     manifest: str | None = None
+    manifest_sha256: str | None = Field(default=None, pattern=r"^[0-9a-f]{64}$")
+
+    @model_validator(mode="after")
+    def artifact_tracking_must_be_complete(self) -> Self:
+        tracking = (self.book_dir, self.manifest, self.manifest_sha256)
+        tracked_states = {
+            BuildState.ASSETS_READY,
+            BuildState.AUDIO_QC_PASSED,
+            BuildState.PREVIEW_RENDERED,
+            BuildState.FINAL_QC_PASSED,
+            BuildState.GITHUB_RECORDED,
+            BuildState.YOUTUBE_UNLISTED,
+        }
+        if any(tracking) and not all(tracking):
+            raise ValueError("complete artifact tracking requires book_dir, manifest, and manifest_sha256")
+        if self.state in tracked_states and not all(tracking):
+            raise ValueError("complete artifact tracking is required at assets_ready and later")
+        return self
 
 
 class Catalog(FrozenModel):
