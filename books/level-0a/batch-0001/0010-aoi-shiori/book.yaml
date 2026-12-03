@@ -1,0 +1,210 @@
+schema_version: 1
+id: "0010"
+batch: batch-0001
+level: 0A
+slug: aoi-shiori
+title: あおい しおり
+summary_zh_tw: 漫長一天結束後，米娜在家門前發現優希送來的小盒子，裡面有藍色書籤和道謝小卡；她把書籤放進書裡、閱讀並打電話致謝，隔天帶一朵小花送給優希。
+speakers: [narrator, mina, yuki]
+lexical_exceptions:
+  - {lemma: 疲れる, reason: 漫長一天後的成人日常感受並由返家姿態與後續安靜閱讀支援, supporting_scene_ids: [s01]}
+  - {lemma: 箱, reason: 裝著書籤與小卡的核心物件且從門前、開啟到內容物保持連續, supporting_scene_ids: [s02, s03]}
+  - {lemma: しおり, reason: 全書核心學習物件且固定以藍色花朵書籤反覆呈現, supporting_scene_ids: [s03, s04, s05, s06, s08]}
+  - {lemma: どうぞ, reason: 米娜把唯一一朵小花送給優希時所需的自然簡短表達, supporting_scene_ids: [s08]}
+  - {lemma: ソファ, reason: 晚間安靜閱讀的固定成人居家場景且由沙發與坐姿清楚支援, supporting_scene_ids: [s06]}
+  - {lemma: つ, reason: 結尾唯一一朵小紅花的數量由畫面嚴格限制並反覆確認, supporting_scene_ids: [s08]}
+  - {lemma: 開く, reason: 自然表達打開書本的核心動作且由翻開的藍皮書清楚支援, supporting_scene_ids: [s05]}
+scenes:
+  - id: s01
+    image: images/0010/s01.webp
+    visual_zh_tw: 傍晚，米娜穿芥末黃開襟衫、背棕色肩背包走回公寓門前，神情略顯疲憊，暖色夕陽表示漫長一天結束。
+    image_prompt_en: >-
+      Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+      mature simplified adult proportions, 16:9. Match approved Mina exactly: adult Japanese woman with
+      shoulder-length dark-brown hair, mustard cardigan, ivory top, navy trousers and brown shoulder bag.
+      Early evening in the quiet interior corridor outside her apartment. Mina has just returned after a
+      long day, shoulders slightly lowered but calm, one hand near the bag strap, warm sunset light through
+      a corridor window. Her closed apartment door is ahead. No package visible yet, no Yuki, cat, book,
+      readable signs, logo or watermark; keep face and upper body above lower subtitle-safe area.
+    continuity: {characters: [mina], location: mina_apartment_corridor, time: early_evening}
+    lines:
+      - id: s01-l01
+        speaker: narrator
+        spans: [{text: 長, reading: なが}, {text: い}, {text: 一日, reading: いちにち}, {text: が}, {text: 終, reading: お}, {text: わりました。ミナは}, {text: 家, reading: いえ}, {text: に}, {text: 帰, reading: かえ}, {text: ります。}]
+        spoken: ながいいちにちがおわりました。ミナはいえにかえります。
+        translation_zh_tw: 漫長的一天結束了。米娜回到家。
+      - id: s01-l02
+        speaker: narrator
+        spans: [{text: ミナは}, {text: 少, reading: すこ}, {text: し}, {text: 疲, reading: つか}, {text: れています。}]
+        spoken: ミナはすこしつかれています。
+        translation_zh_tw: 米娜有一點累。
+  - id: s02
+    image: images/0010/s02.webp
+    visual_zh_tw: 公寓門前地墊中央放著恰好一個無地址文字的小牛皮紙盒，盒面只有藍色花朵圖案；米娜蹲下注意到它。
+    image_prompt_en: >-
+      Same approved Mina, clothing, bag, apartment corridor and early-evening light. Directly centered on
+      the doormat before her closed door sits exactly ONE small plain kraft-paper gift box. It has no address,
+      shipping label or words; the lid bears only one simple blue flower icon. Mina crouches beside it and
+      notices the box with quiet curiosity, without opening it yet. Make the box and icon clearly visible.
+      No other parcel, book, bookmark, note, Yuki, cat, logo or watermark; natural hands, adult scale, face
+      and box above lower 20% subtitle-safe area.
+    continuity: {characters: [mina], location: mina_apartment_door, time: early_evening}
+    lines:
+      - id: s02-l01
+        speaker: narrator
+        spans: [{text: 玄関, reading: げんかん}, {text: の}, {text: 前, reading: まえ}, {text: に}, {text: 小, reading: ちい}, {text: さい}, {text: 箱, reading: はこ}, {text: があります。}]
+        spoken: げんかんのまえにちいさいはこがあります。
+        translation_zh_tw: 玄關門前有一個小盒子。
+      - id: s02-l02
+        speaker: narrator
+        spans: [{text: 箱, reading: はこ}, {text: には}, {text: 青, reading: あお}, {text: い}, {text: 花, reading: はな}, {text: の}, {text: 絵, reading: え}, {text: があります。ミナは}, {text: 箱, reading: はこ}, {text: を}, {text: 見, reading: み}, {text: ます。}]
+        spoken: はこにはあおいはなのえがあります。ミナははこをみます。
+        translation_zh_tw: 盒子上有藍色花朵圖案。米娜看著盒子。
+  - id: s03
+    image: images/0010/s03.webp
+    visual_zh_tw: 公寓矮桌上，米娜打開同一小盒，裡面只有一枚藍色布書籤和一張小白卡；書籤頂端是同樣藍花圖案。
+    image_prompt_en: >-
+      Same Mina now inside the approved apartment living room at early evening. Her brown bag rests by the
+      sofa. On the low wooden table she opens the exact same small kraft box with blue flower icon. Inside
+      are exactly TWO contents only: one long muted-blue cloth bookmark with the same simple blue flower
+      motif at its top, and one small white card face down or blank from this angle. Mina looks closely and
+      gently lifts the bookmark. No second bookmark, extra gift, book yet, Yuki, cat, readable text, logo or
+      watermark; natural hands, box and both contents above lower subtitle-safe area.
+    continuity: {characters: [mina], location: mina_apartment_living_room, time: early_evening}
+    lines:
+      - id: s03-l01
+        speaker: narrator
+        spans: [{text: ミナは}, {text: 箱, reading: はこ}, {text: を}, {text: 持, reading: も}, {text: って、}, {text: 家, reading: いえ}, {text: に}, {text: 入, reading: はい}, {text: ります。}, {text: 箱, reading: はこ}, {text: を}, {text: 開, reading: あ}, {text: けます。}]
+        spoken: ミナははこをもって、いえにはいります。はこをあけます。
+        translation_zh_tw: 米娜拿著盒子進屋，然後把盒子打開。
+      - id: s03-l02
+        speaker: narrator
+        spans: [{text: 中, reading: なか}, {text: に}, {text: 青, reading: あお}, {text: いしおりと}, {text: 小, reading: ちい}, {text: さい}, {text: 紙, reading: かみ}, {text: があります。}]
+        spoken: なかにあおいしおりとちいさいかみがあります。
+        translation_zh_tw: 裡面有一枚藍色書籤和一張小紙卡。
+      - id: s03-l03
+        speaker: narrator
+        spans: [{text: しおりにも}, {text: 青, reading: あお}, {text: い}, {text: 花, reading: はな}, {text: の}, {text: 絵, reading: え}, {text: があります。}]
+        spoken: しおりにもあおいはなのえがあります。
+        translation_zh_tw: 書籤上也有藍色花朵圖案。
+  - id: s04
+    image: images/0010/s04.webp
+    visual_zh_tw: 公寓客廳的矮桌前，米娜用雙手翻開小白卡，卡片正面只以清楚平假名寫著三行「ミナさんへ／きのうは ありがとう／ユキ」，她露出微笑。
+    image_prompt_en: >-
+      Same Mina, apartment table, open kraft box and blue bookmark continuity. Create a close but natural
+      view as Mina turns over the one small white card and smiles. The card must show only these three exact,
+      clean handwritten Japanese hiragana/katakana lines, large and legible: first line "ミナさんへ",
+      second line "きのうは ありがとう", third line "ユキ". No other marks or pseudo-text. The muted-blue
+      flower bookmark lies beside the open box. No book yet, Yuki, cat, logo or watermark; natural fingers,
+      card, bookmark and face above lower 20%.
+    continuity: {characters: [mina], location: mina_apartment_living_room, time: early_evening}
+    lines:
+      - id: s04-l01
+        speaker: narrator
+        spans: [{text: 紙, reading: かみ}, {text: には「}, {text: 昨日, reading: きのう}, {text: はありがとう。ユキ」とあります。}]
+        spoken: かみには「きのうはありがとう。ユキ」とあります。
+        translation_zh_tw: 紙卡上寫著：「昨天謝謝你。優希。」
+      - id: s04-l02
+        speaker: narrator
+        spans: [{text: ミナは}, {text: 紙, reading: かみ}, {text: を}, {text: 読, reading: よ}, {text: んで、}, {text: 笑, reading: わら}, {text: います。}]
+        spoken: ミナはかみをよんで、わらいます。
+        translation_zh_tw: 米娜讀完小卡，笑了起來。
+  - id: s05
+    image: images/0010/s05.webp
+    visual_zh_tw: 夜晚客廳裡，米娜把藍色花朵書籤放在一本打開的素面藍皮書中央，盒子與小卡留在桌面一側。
+    image_prompt_en: >-
+      Same adult Mina and apartment, now warm evening lamp light. On the low table lies one open plain
+      blue-covered book with no title. Mina gently places the exact muted-blue cloth bookmark with blue
+      flower motif between its center pages, leaving the flower top visible. The open kraft box and small
+      white thank-you card rest together at one side, not covering the book. Preserve bag by sofa. No extra
+      bookmark or book, Yuki, cat, readable book text, logo or watermark; natural hands, book, bookmark and
+      face above lower subtitle-safe area.
+    continuity: {characters: [mina], location: mina_apartment_living_room, time: evening}
+    lines:
+      - id: s05-l01
+        speaker: narrator
+        spans: [{text: 夜, reading: よる}, {text: 、ミナは}, {text: 青, reading: あお}, {text: い}, {text: 本, reading: ほん}, {text: を}, {text: 開, reading: ひら}, {text: きます。}]
+        spoken: よる、ミナはあおいほんをひらきます。
+        translation_zh_tw: 晚上，米娜打開一本藍色的書。
+      - id: s05-l02
+        speaker: narrator
+        spans: [{text: 青, reading: あお}, {text: いしおりを}, {text: 本, reading: ほん}, {text: の}, {text: 中, reading: なか}, {text: に}, {text: 置, reading: お}, {text: きます。}]
+        spoken: あおいしおりをほんのなかにおきます。
+        translation_zh_tw: 她把藍色書籤放進書裡。
+  - id: s06
+    image: images/0010/s06.webp
+    visual_zh_tw: 暖燈下，米娜坐在沙發閱讀同一本藍皮書，藍花書籤從書頂露出；桌上可見手機，她準備聯絡優希。
+    image_prompt_en: >-
+      Same apartment at evening under one warm lamp. Mina sits comfortably on the sofa reading the same
+      open plain blue-covered book. The exact muted-blue bookmark is inserted properly and its blue flower
+      top projects clearly from the top edge. On the low table nearby rests one plain smartphone with a
+      blank dark screen, beside the open box and thank-you card. Mina now looks rested. No second book,
+      bookmark, readable page text, Yuki, cat, logo or watermark. Mature quiet composition with face, book,
+      bookmark and phone above lower 20% subtitle-safe area.
+    continuity: {characters: [mina], location: mina_apartment_living_room, time: evening_reading}
+    lines:
+      - id: s06-l01
+        speaker: narrator
+        spans: [{text: ミナはソファに}, {text: 座, reading: すわ}, {text: って、}, {text: 本, reading: ほん}, {text: を}, {text: 読, reading: よ}, {text: みます。}]
+        spoken: ミナはソファにすわって、ほんをよみます。
+        translation_zh_tw: 米娜坐在沙發上看書。
+      - id: s06-l02
+        speaker: narrator
+        spans: [{text: 青, reading: あお}, {text: いしおりも}, {text: 本, reading: ほん}, {text: と}, {text: 一緒, reading: いっしょ}, {text: です。}]
+        spoken: あおいしおりもほんといっしょです。
+        translation_zh_tw: 藍色書籤也和書在一起。
+  - id: s07
+    image: images/0010/s07.webp
+    visual_zh_tw: 米娜把藍皮書放在腿上，藍花書籤仍露出，一手拿手機與優希通話並微笑道謝；畫面可見優希的簡單來電頭像而無文字。
+    image_prompt_en: >-
+      Same evening apartment and sofa. Mina holds one plain smartphone to her ear and speaks warmly with
+      Yuki. The same blue-covered book rests on her lap, with the exact muted-blue flower bookmark still
+      visibly inserted. Show only a tiny generic circular portrait of approved Yuki on the phone screen,
+      with no words, numbers, icons or interface text. The open gift box and card remain on the low table.
+      No physical Yuki in room, cat, extra phone, book or bookmark, logo or watermark; natural hand, mature
+      proportions, Mina's face, phone and bookmark above lower subtitle-safe area.
+    continuity: {characters: [mina, yuki], location: mina_apartment_living_room, time: evening_phone_call}
+    lines:
+      - id: s07-l01
+        speaker: narrator
+        spans: [{text: ミナは}, {text: 電話, reading: でんわ}, {text: でユキと}, {text: 話, reading: はな}, {text: します。}]
+        spoken: ミナはでんわでユキとはなします。
+        translation_zh_tw: 米娜用電話和優希說話。
+      - id: s07-l02
+        speaker: mina
+        spans: [{text: ユキさん、ありがとう。}, {text: 本, reading: ほん}, {text: と}, {text: 一緒, reading: いっしょ}, {text: に}, {text: 使, reading: つか}, {text: います。}]
+        spoken: ユキさん、ありがとう。ほんといっしょにつかいます。
+        translation_zh_tw: 優希，謝謝你的藍色書籤。我會和書一起使用它。
+      - id: s07-l03
+        speaker: yuki
+        spans: [{text: はい。たくさん}, {text: 読, reading: よ}, {text: んでください。}]
+        spoken: はい。たくさんよんでください。
+        translation_zh_tw: 好呀，請多多閱讀。
+  - id: s08
+    image: images/0010/s08.webp
+    visual_zh_tw: 隔天白天的安靜咖啡店，米娜把恰好一朵小紅花遞給優希；桌上放著同一本藍皮書，藍花書籤清楚露出，兩人相視微笑。
+    image_prompt_en: >-
+      Closing single 16:9 scene in the approved quiet cafe, daytime on the next day, same warm editorial
+      style. Match adult Mina and Yuki exactly. Mina in mustard cardigan offers exactly ONE small red flower
+      with a short green stem to Yuki across a simple table; Yuki in blue-gray coat and pale-blue blouse
+      receives it with both hands and smiles. On the table rests the same closed plain blue book, with the
+      exact muted-blue flower bookmark projecting clearly from its top edge. Exactly two plain water glasses
+      may appear, but no food or coffee is needed. No bouquet, second flower, readable text, cat, logo,
+      crowd or watermark; faces, flower, book and bookmark above lower 20%.
+    continuity: {characters: [mina, yuki], location: quiet_cafe, time: next_day_daytime}
+    lines:
+      - id: s08-l01
+        speaker: narrator
+        spans: [{text: 今日, reading: きょう}, {text: 、ミナはユキに}, {text: 会, reading: あ}, {text: います。}, {text: 小, reading: ちい}, {text: さい}, {text: 赤, reading: あか}, {text: い}, {text: 花, reading: はな}, {text: を}, {text: 一, reading: ひと}, {text: つ}, {text: 持, reading: も}, {text: っています。}]
+        spoken: きょう、ミナはユキにあいます。ちいさいあかいはなをひとつもっています。
+        translation_zh_tw: 今天，米娜和優希見面。她手上拿著一朵小紅花。
+      - id: s08-l02
+        speaker: mina
+        spans: [{text: ユキさん、この}, {text: 花, reading: はな}, {text: をどうぞ。}]
+        spoken: ユキさん、このはなをどうぞ。
+        translation_zh_tw: 優希，這朵花送你。
+      - id: s08-l03
+        speaker: yuki
+        spans: [{text: ありがとう、ミナさん。}]
+        spoken: ありがとう、ミナさん。
+        translation_zh_tw: 謝謝你，米娜。
