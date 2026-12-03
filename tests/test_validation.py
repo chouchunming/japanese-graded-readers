@@ -138,6 +138,26 @@ def test_declared_lexical_exception_allows_content_word() -> None:
     assert "out_of_lexicon" not in {issue.code for issue in report.errors}
 
 
+def test_function_words_names_orthographic_variants_and_inflected_exceptions_are_allowed() -> None:
+    raw = make_book().model_dump(mode="json")
+    raw["scenes"][0]["lines"][0]["spans"] = [
+        {"text": "ミナは白い靴を履きます。青い空を見て、おいしいパンを食べます。"}
+    ]
+    raw["scenes"][0]["lines"][0]["spoken"] = (
+        "ミナはしろいくつをはきます。あおいそらをみて、おいしいパンをたべます。"
+    )
+    raw["lexical_exceptions"] = [
+        {"lemma": "靴", "reason": "visible clothing", "supporting_scene_ids": ["s01"]},
+        {"lemma": "履く", "reason": "visible action", "supporting_scene_ids": ["s01"]},
+    ]
+
+    report = validate_book(BookSpec.model_validate(raw), load_level_profile("0A"))
+
+    assert "out_of_lexicon" not in {
+        issue.code for issue in report.errors if issue.path == "scenes[0].lines[0]"
+    }
+
+
 def test_human_review_warnings_and_notes_are_explicit() -> None:
     book = make_book()
     raw = deepcopy(book.model_dump(mode="json"))

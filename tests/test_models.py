@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 from copy import deepcopy
 from pathlib import Path
+from typing import Any
 
 import pytest
 import yaml
@@ -11,7 +12,7 @@ from pydantic import ValidationError
 from jgr.io import check_schemas, dump_stable_json, export_schemas, load_book, write_stable_json
 from jgr.models import BookSpec, BuildManifest, BuildState, Catalog
 
-VALID_BOOK = {
+VALID_BOOK: dict[str, Any] = {
     "schema_version": 1,
     "id": "0001",
     "batch": "batch-0001",

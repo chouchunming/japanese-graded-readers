@@ -13,6 +13,12 @@ from jgr.models import BookSpec, LineSpec
 
 IssueSeverity = Literal["error", "warning"]
 TokenCategory = Literal["core", "functional_exempt", "proper_name", "onomatopoeia", "exception"]
+KNOWN_CHARACTER_NAMES = {"ミナ", "ケン", "ユキ", "ムギ"}
+LEMMA_ALIASES = {
+    "いい": "良い",
+    "あたたかい": "暖かい",
+    "おいしい": "美味しい",
+}
 
 
 class ValidationIssue(BaseModel):
@@ -81,6 +87,13 @@ def _first_sentence(line: LineSpec) -> str:
     return re.split(r"[。！？!?]", line.display_text, maxsplit=1)[0].strip()
 
 
+def _katakana_to_hiragana(value: str) -> str:
+    return "".join(
+        chr(ord(character) - 0x60) if "ァ" <= character <= "ヶ" else character
+        for character in value
+    )
+
+
 def _classify_line(
     *,
     line: LineSpec,
@@ -90,10 +103,16 @@ def _classify_line(
     profile: LevelProfile,
 ) -> tuple[list[TokenClassification], list[ValidationIssue]]:
     lexicon = {entry.lemma: entry for entry in profile.lexicon}
-    exception_phrases = {
+    lexicon_by_reading = {
+        entry.reading: entry for entry in profile.lexicon if entry.reading not in {"きる"}
+    }
+    exception_lemmas = {
         exception.lemma
         for exception in book.lexical_exceptions
-        if scene_id in exception.supporting_scene_ids and exception.lemma in line.display_text
+        if scene_id in exception.supporting_scene_ids
+    }
+    exception_phrases = {
+        lemma for lemma in exception_lemmas if len(lemma) > 1 and lemma in line.display_text
     }
     text = line.display_text
     classifications = [
@@ -114,9 +133,23 @@ def _classify_line(
         if not any(_is_japanese_character(character) for character in surface):
             continue
         lemma = token_value.dictionary_form()
-        entry = lexicon.get(lemma) or lexicon.get(surface)
+        normalized_lemma = LEMMA_ALIASES.get(lemma, lemma)
+        reading = _katakana_to_hiragana(token_value.reading_form())
+        entry = (
+            lexicon.get(normalized_lemma)
+            or lexicon.get(surface)
+            or lexicon_by_reading.get(reading)
+        )
         if entry is not None:
             category: TokenCategory = entry.category
+        elif lemma in exception_lemmas or surface in exception_lemmas:
+            category = "exception"
+        elif surface in KNOWN_CHARACTER_NAMES:
+            category = "proper_name"
+        elif any(part in {"助詞", "助動詞", "接続詞"} for part in token_value.part_of_speech()):
+            category = "functional_exempt"
+        elif lemma.endswith("い") and lemma[:-1] in lexicon:
+            category = "core"
         elif "固有名詞" in token_value.part_of_speech():
             category = "proper_name"
         else:
