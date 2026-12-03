@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from datetime import datetime
 from enum import StrEnum
 from typing import Any, Self
 
@@ -172,6 +173,20 @@ class AssetRef(FrozenModel):
     media_type: str | None = None
 
 
+class TransitionEvidence(FrozenModel):
+    tool_version: str
+    input_sha256: dict[str, str]
+    outputs: tuple[AssetRef, ...]
+    qa_report: str
+
+
+class StateTransition(FrozenModel):
+    from_state: BuildState
+    to_state: BuildState
+    timestamp_utc: datetime
+    evidence: TransitionEvidence
+
+
 class BuildManifest(FrozenModel):
     schema_version: int = Field(default=1, ge=1)
     book_id: str
@@ -180,3 +195,4 @@ class BuildManifest(FrozenModel):
     outputs: tuple[AssetRef, ...] = ()
     qa_report: str | None = None
     metadata: dict[str, Any] = Field(default_factory=dict)
+    history: tuple[StateTransition, ...] = ()

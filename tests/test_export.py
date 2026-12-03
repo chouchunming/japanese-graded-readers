@@ -1,0 +1,103 @@
+from __future__ import annotations
+
+import os
+from pathlib import Path
+
+import yaml
+
+from jgr.export import export_book
+from jgr.models import BookSpec
+
+
+def two_scene_book() -> BookSpec:
+    return BookSpec.model_validate(
+        {
+            "schema_version": 1,
+            "id": "0001",
+            "batch": "batch-0001",
+            "level": "0A",
+            "slug": "asa-desu",
+            "title": "あさです",
+            "summary_zh_tw": "米娜起床後看見一隻貓。",
+            "speakers": ["narrator", "mina"],
+            "scenes": [
+                {
+                    "id": "s01",
+                    "image": "assets/scenes/s01.webp",
+                    "visual_zh_tw": "清晨房間裡的鬧鐘。",
+                    "image_prompt_en": "A clock in a warm room at dawn.",
+                    "lines": [
+                        {
+                            "id": "s01-l01",
+                            "speaker": "narrator",
+                            "spans": [{"text": "朝", "reading": "あさ"}, {"text": "です。"}],
+                            "spoken": "あさです。",
+                            "translation_zh_tw": "早上了。",
+                        }
+                    ],
+                },
+                {
+                    "id": "s02",
+                    "image": "assets/scenes/s02.webp",
+                    "visual_zh_tw": "米娜在窗邊看著貓。",
+                    "image_prompt_en": "Mina looks at a cat by the window.",
+                    "lines": [
+                        {
+                            "id": "s02-l01",
+                            "speaker": "mina",
+                            "spans": [{"text": "猫", "reading": "ねこ"}, {"text": "です。"}],
+                            "spoken": "ねこです。",
+                            "translation_zh_tw": "是貓。",
+                        }
+                    ],
+                },
+            ],
+        }
+    )
+
+
+def test_export_book_writes_exact_stable_text(tmp_path: Path) -> None:
+    written = export_book(two_scene_book(), tmp_path)
+
+    assert [path.name for path in written] == [
+        "narration.ja.txt",
+        "script.ja.md",
+        "storyboard.yaml",
+        "translation.zh-TW.md",
+    ]
+    assert (tmp_path / "script.ja.md").read_text(encoding="utf-8") == (
+        "# あさです\n\n"
+        "## s01\n\n朝（あさ）です。\n\n"
+        "## s02\n\n猫（ねこ）です。\n"
+    )
+    assert (tmp_path / "narration.ja.txt").read_text(encoding="utf-8") == (
+        "s01-l01\tnarrator\tあさです。\n"
+        "s02-l01\tmina\tねこです。\n"
+    )
+    assert (tmp_path / "translation.zh-TW.md").read_text(encoding="utf-8") == (
+        "# あさです — 繁體中文\n\n"
+        "## s01\n\n- s01-l01: 早上了。\n\n"
+        "## s02\n\n- s02-l01: 是貓。\n"
+    )
+    assert "早上了" not in (tmp_path / "script.ja.md").read_text(encoding="utf-8")
+    assert all(text.endswith("\n") for text in (path.read_text(encoding="utf-8") for path in written))
+
+    storyboard = yaml.safe_load((tmp_path / "storyboard.yaml").read_text(encoding="utf-8"))
+    assert storyboard[0] == {
+        "scene_id": "s01",
+        "image": "assets/scenes/s01.webp",
+        "visual_zh_tw": "清晨房間裡的鬧鐘。",
+        "image_prompt_en": "A clock in a warm room at dawn.",
+        "speaker_line_ids": [{"speaker": "narrator", "line_id": "s01-l01"}],
+    }
+
+
+def test_export_does_not_replace_unchanged_files(tmp_path: Path) -> None:
+    paths = export_book(two_scene_book(), tmp_path)
+    fixed_timestamp = 1_700_000_000_000_000_000
+    for path in paths:
+        os.utime(path, ns=(fixed_timestamp, fixed_timestamp))
+
+    export_book(two_scene_book(), tmp_path)
+
+    assert {path.stat().st_mtime_ns for path in paths} == {fixed_timestamp}

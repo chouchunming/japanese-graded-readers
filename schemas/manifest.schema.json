@@ -56,6 +56,68 @@
       ],
       "title": "BuildState",
       "type": "string"
+    },
+    "StateTransition": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence": {
+          "$ref": "#/$defs/TransitionEvidence"
+        },
+        "from_state": {
+          "$ref": "#/$defs/BuildState"
+        },
+        "timestamp_utc": {
+          "format": "date-time",
+          "title": "Timestamp Utc",
+          "type": "string"
+        },
+        "to_state": {
+          "$ref": "#/$defs/BuildState"
+        }
+      },
+      "required": [
+        "from_state",
+        "to_state",
+        "timestamp_utc",
+        "evidence"
+      ],
+      "title": "StateTransition",
+      "type": "object"
+    },
+    "TransitionEvidence": {
+      "additionalProperties": false,
+      "properties": {
+        "input_sha256": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Input Sha256",
+          "type": "object"
+        },
+        "outputs": {
+          "items": {
+            "$ref": "#/$defs/AssetRef"
+          },
+          "title": "Outputs",
+          "type": "array"
+        },
+        "qa_report": {
+          "title": "Qa Report",
+          "type": "string"
+        },
+        "tool_version": {
+          "title": "Tool Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "tool_version",
+        "input_sha256",
+        "outputs",
+        "qa_report"
+      ],
+      "title": "TransitionEvidence",
+      "type": "object"
     }
   },
   "additionalProperties": false,
@@ -63,6 +125,14 @@
     "book_id": {
       "title": "Book Id",
       "type": "string"
+    },
+    "history": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/StateTransition"
+      },
+      "title": "History",
+      "type": "array"
     },
     "input_sha256": {
       "additionalProperties": {
