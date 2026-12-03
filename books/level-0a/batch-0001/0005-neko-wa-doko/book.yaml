@@ -1,0 +1,194 @@
+schema_version: 1
+id: "0005"
+batch: batch-0001
+level: 0A
+slug: neko-wa-doko
+title: ねこは どこ？
+summary_zh_tw: 米娜回家後找不到橘白貓小麥。她逐一查看椅子下、床上、箱子裡與窗簾後，最後發現小麥蜷在自己的肩背包裡。
+speakers: [narrator, mina, mugi]
+lexical_exceptions:
+  - {lemma: 箱, reason: 練習「中にいます」所需的核心可視容器, supporting_scene_ids: [s04]}
+  - {lemma: カーテン, reason: 練習「前／後ろ」並引導尋找線索的固定家中物件, supporting_scene_ids: [s01, s05, s06]}
+  - {lemma: 音, reason: 從窗簾附近傳出的非視覺尋找線索, supporting_scene_ids: [s05]}
+  - {lemma: 動く, reason: 肩背包藏有小麥的關鍵可視動作, supporting_scene_ids: [s06]}
+  - {lemma: 丸い, reason: 描寫貓安全蜷在寬大肩背包內的姿勢, supporting_scene_ids: [s07]}
+  - {lemma: 出す, reason: 結尾把貓從肩背包輕輕抱出的必要動作, supporting_scene_ids: [s08]}
+  - {lemma: 抱く, reason: 表現米娜溫柔確認小麥平安的結尾動作, supporting_scene_ids: [s08]}
+  - {lemma: にゃあ, reason: 小麥回應米娜的短促自然叫聲, supporting_scene_ids: [s08]}
+scenes:
+  - id: s01
+    image: images/0005/s01.webp
+    visual_zh_tw: 傍晚，米娜回到公寓，把寬大的棕色肩背包放在窗簾前，再呼喚小麥。
+    image_prompt_en: >-
+      Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+      grain, mature simplified adult proportions, clear readable action, 16:9. Use approved Mina and
+      apartment references. Early evening: Mina has just returned home in mustard cardigan, ivory top
+      and navy trousers. She places her large soft brown shoulder bag upright on the floor directly in
+      front of the cream curtain, then looks around and calls for her cat. Show chair, bed, open floor
+      and a large empty cardboard box as stable landmarks. Mugi must not be visible. No written text,
+      logos, brands, watermark or childlike proportions; keep face and bag above the lower subtitle-safe area.
+    continuity: {characters: [mina], location: mina_apartment_main_room, time: early_evening}
+    lines:
+      - id: s01-l01
+        speaker: narrator
+        spans: [{text: ミナは}, {text: 家, reading: いえ}, {text: に}, {text: 帰, reading: かえ}, {text: ります。}, {text: 鞄, reading: かばん}, {text: をカーテンの}, {text: 前, reading: まえ}, {text: に}, {text: 置, reading: お}, {text: きます。}]
+        spoken: ミナはいえにかえります。かばんをカーテンのまえにおきます。
+        translation_zh_tw: 米娜回到家，把肩背包放在窗簾前。
+      - id: s01-l02
+        speaker: mina
+        spans: [{text: ムギ、どこにいますか。}]
+        spoken: ムギ、どこにいますか。
+        translation_zh_tw: 小麥，你在哪裡？
+  - id: s02
+    image: images/0005/s02.webp
+    visual_zh_tw: 米娜彎腰查看木椅下方，椅子下清楚可見是空的。
+    image_prompt_en: >-
+      Same approved Mina and apartment, same early-evening light and clothing. Mina bends beside the
+      same simple wooden chair and clearly looks underneath it. Show the entire empty space under the
+      chair, unobstructed and large enough to read instantly. The brown shoulder bag remains upright
+      by the distant curtain. Mugi must not appear anywhere, including shadows or background. Medium-wide
+      view, natural hands, no text, logos, brands or watermark; keep the empty chair space above lower 20%.
+    continuity: {characters: [mina], location: mina_apartment_main_room, time: early_evening}
+    lines:
+      - id: s02-l01
+        speaker: narrator
+        spans: [{text: ミナは}, {text: 椅子, reading: いす}, {text: の}, {text: 下, reading: した}, {text: を}, {text: 見, reading: み}, {text: ます。ねこはいません。}]
+        spoken: ミナはいすのしたをみます。ねこはいません。
+        translation_zh_tw: 米娜查看椅子下面，沒有貓。
+      - id: s02-l02
+        speaker: mina
+        spans: [{text: 椅子, reading: いす}, {text: の}, {text: 下, reading: した}, {text: にはいません。}]
+        spoken: いすのしたにはいません。
+        translation_zh_tw: 椅子下面沒有。
+  - id: s03
+    image: images/0005/s03.webp
+    visual_zh_tw: 米娜站在床邊查看整齊的床面，床上沒有小麥。
+    image_prompt_en: >-
+      Same approved Mina and apartment geography. Mina stands beside the low neatly made bed and checks
+      its full top surface with a searching expression. The bed is clearly empty. Preserve the chair,
+      curtain and large brown shoulder bag positions in the background. Mugi must not be visible on,
+      under or behind the bed. Medium-wide eye-level view, calm adult proportions, no text, logos, brands
+      or watermark; keep the empty bed surface and Mina's face out of the lower subtitle-safe area.
+    continuity: {characters: [mina], location: mina_apartment_bedroom, time: early_evening}
+    lines:
+      - id: s03-l01
+        speaker: narrator
+        spans: [{text: ベッドの}, {text: 上, reading: うえ}, {text: も}, {text: 見, reading: み}, {text: ます。ここにもねこはいません。}]
+        spoken: ベッドのうえもみます。ここにもねこはいません。
+        translation_zh_tw: 她也查看床上，這裡也沒有貓。
+      - id: s03-l02
+        speaker: mina
+        spans: [{text: ムギ、どこですか。}]
+        spoken: ムギ、どこですか。
+        translation_zh_tw: 小麥，你在哪裡？
+  - id: s04
+    image: images/0005/s04.webp
+    visual_zh_tw: 米娜打開地板上的大紙箱，俯身查看清楚可見的空箱內部。
+    image_prompt_en: >-
+      Same Mina, clothing, apartment and early-evening light. On the open floor Mina opens the flaps of
+      one large plain cardboard box and looks directly inside. Camera angle shows the box interior is
+      completely empty. The box is large but separate from the brown shoulder bag near the curtain.
+      Mugi must not appear in or behind the box. Medium view with natural hands and open box interior
+      above the lower 20%; no labels, printed text, logos, brands or watermark.
+    continuity: {characters: [mina], location: mina_apartment_main_room, time: early_evening}
+    lines:
+      - id: s04-l01
+        speaker: narrator
+        spans: [{text: 部屋, reading: へや}, {text: に}, {text: 大, reading: おお}, {text: きい}, {text: 箱, reading: はこ}, {text: があります。ミナは}, {text: 箱, reading: はこ}, {text: を}, {text: 開, reading: あ}, {text: けます。}]
+        spoken: へやにおおきいはこがあります。ミナははこをあけます。
+        translation_zh_tw: 房間裡有一個大箱子。米娜把箱子打開。
+      - id: s04-l02
+        speaker: mina
+        spans: [{text: 箱, reading: はこ}, {text: の}, {text: 中, reading: なか}, {text: にもいません。}]
+        spoken: はこのなかにもいません。
+        translation_zh_tw: 箱子裡也沒有。
+  - id: s05
+    image: images/0005/s05.webp
+    visual_zh_tw: 米娜聽見窗簾後方附近有細小聲音，拉開一角查看；窗簾後沒看到貓，肩背包仍在前方。
+    image_prompt_en: >-
+      Same apartment and approved Mina. Mina turns toward a tiny sound near the cream curtain and gently
+      pulls one curtain edge aside to inspect the fully visible empty space behind it. The large soft
+      brown shoulder bag remains closed and upright directly in front of the curtain. Mugi must not be
+      visible; nothing cat-shaped in curtain folds or shadows. Medium-wide view clearly separating empty
+      behind-curtain space from the closed bag. No sound-effect text, logos, brands or watermark; keep
+      clue, hand and face above the lower subtitle-safe area.
+    continuity: {characters: [mina], location: mina_apartment_window, time: early_evening}
+    lines:
+      - id: s05-l01
+        speaker: narrator
+        spans: [{text: カーテンの}, {text: 後, reading: うし}, {text: ろから、}, {text: 小, reading: ちい}, {text: さい}, {text: 音, reading: おと}, {text: がします。}]
+        spoken: カーテンのうしろから、ちいさいおとがします。
+        translation_zh_tw: 窗簾後方傳來一個小小的聲音。
+      - id: s05-l02
+        speaker: narrator
+        spans: [{text: ミナは}, {text: 後, reading: うし}, {text: ろを}, {text: 見, reading: み}, {text: ます。でも、ムギはいません。}]
+        spoken: ミナはうしろをみます。でも、ムギはいません。
+        translation_zh_tw: 米娜查看後方，可是小麥不在那裡。
+  - id: s06
+    image: images/0005/s06.webp
+    visual_zh_tw: 窗簾前那個寬大的棕色肩背包輕輕鼓動，米娜驚訝地看向它。
+    image_prompt_en: >-
+      Same Mina and apartment, immediately after checking the curtain. The closed large soft brown
+      shoulder bag in front of the curtain visibly bulges and shifts a little while Mina looks down in
+      mild surprise. Convey motion only through the bag's changed soft shape and Mina's gaze, without
+      showing any cat body, tail, ear or paw. Preserve bed, chair, open empty box and evening light.
+      Medium view, bag and face above lower 20%; no motion words, text, logos, brands or watermark.
+    continuity: {characters: [mina], location: mina_apartment_window, time: early_evening}
+    lines:
+      - id: s06-l01
+        speaker: narrator
+        spans: [{text: すると、カーテンの}, {text: 前, reading: まえ}, {text: の}, {text: 鞄, reading: かばん}, {text: が}, {text: 少, reading: すこ}, {text: し}, {text: 動, reading: うご}, {text: きます。}]
+        spoken: すると、カーテンのまえのかばんがすこしうごきます。
+        translation_zh_tw: 這時，窗簾前的肩背包輕輕動了一下。
+      - id: s06-l02
+        speaker: mina
+        spans: [{text: この}, {text: 中, reading: なか}, {text: ですか。}]
+        spoken: このなかですか。
+        translation_zh_tw: 是在這裡面嗎？
+  - id: s07
+    image: images/0005/s07.webp
+    visual_zh_tw: 米娜打開寬大肩背包，看見橘白貓小麥戴著綠色項圈，安全地蜷在包裡睡覺。
+    image_prompt_en: >-
+      Same approved Mina, apartment and bag. Mina kneels and opens the wide brown shoulder bag. Inside,
+      reveal approved adult Mugi curled safely asleep: orange-and-white coat, orange patch over the left
+      ear, white front paws, green collar with round brass tag. The bag is visibly roomy, open and not
+      compressed around the cat. Mina smiles with relief. Medium close view showing bag interior, collar
+      and Mina's face above lower subtitle-safe area. No extra cat, text, logos, brands or watermark.
+    continuity: {characters: [mina, mugi], location: mina_apartment_window, time: early_evening}
+    lines:
+      - id: s07-l01
+        speaker: narrator
+        spans: [{text: ミナは}, {text: 鞄, reading: かばん}, {text: を}, {text: 開, reading: あ}, {text: けます。ムギが}, {text: 中, reading: なか}, {text: にいます。}]
+        spoken: ミナはかばんをあけます。ムギがなかにいます。
+        translation_zh_tw: 米娜打開肩背包。小麥就在裡面。
+      - id: s07-l02
+        speaker: narrator
+        spans: [{text: 丸, reading: まる}, {text: くなって、}, {text: 寝, reading: ね}, {text: ています。}]
+        spoken: まるくなって、ねています。
+        translation_zh_tw: 牠蜷成一團睡著了。
+  - id: s08
+    image: images/0005/s08.webp
+    visual_zh_tw: 米娜笑著把小麥從肩背包輕輕抱出；小麥的左耳橘斑、白前腳與綠項圈清楚一致。
+    image_prompt_en: >-
+      Same approved Mina and Mugi, immediately after the reveal. Mina laughs softly and gently lifts
+      adult Mugi out of the wide open shoulder bag, supporting the cat's chest and hindquarters. Preserve
+      Mugi's orange patch over the left ear, white front paws, green collar and brass tag; relaxed body,
+      correct feline anatomy and safe human hands. The chair, bed, open empty box and curtain stay in
+      place. Warm early-evening medium shot, faces and hands above lower 20%; no text, logos or watermark.
+    continuity: {characters: [mina, mugi], location: mina_apartment_window, time: early_evening}
+    lines:
+      - id: s08-l01
+        speaker: narrator
+        spans: [{text: ミナは}, {text: 笑, reading: わら}, {text: います。ムギを}, {text: 鞄, reading: かばん}, {text: からゆっくり}, {text: 出, reading: だ}, {text: して、}, {text: 抱, reading: だ}, {text: きます。}]
+        spoken: ミナはわらいます。ムギをかばんからゆっくりだして、だきます。
+        translation_zh_tw: 米娜笑了，慢慢把小麥從包裡抱出來。
+      - id: s08-l02
+        speaker: mina
+        spans: [{text: ムギ、ここにいたんですね。}]
+        spoken: ムギ、ここにいたんですね。
+        translation_zh_tw: 小麥，原來你在這裡啊。
+      - id: s08-l03
+        speaker: mugi
+        spans: [{text: にゃあ。}]
+        spoken: にゃあ。
+        translation_zh_tw: 喵。
