@@ -119,10 +119,13 @@ Run:
 ```bash
 caffeinate -i -m docker pull voicevox/voicevox_nemo_engine:cpu-ubuntu24.04-0.26.0
 docker image inspect voicevox/voicevox_nemo_engine:cpu-ubuntu24.04-0.26.0 --format '{{json .RepoDigests}}'
-caffeinate -i -m docker run --rm --name jgr-nemo-0-26-0 -p 127.0.0.1:50121:50021 voicevox/voicevox_nemo_engine:cpu-ubuntu24.04-0.26.0
+caffeinate -i -m docker run --rm --name jgr-nemo-0-26-0 -p 127.0.0.1:50121:50121 voicevox/voicevox_nemo_engine:cpu-ubuntu24.04-0.26.0
 ```
 
-The container runs in a tracked terminal/session and is stopped on task completion or interruption. In another protected command call `jgr nemo inspect --json`; expected: engine `0.26.0` and nine Nemo voice entries. Record the full digest and returned IDs without changing them.
+The container runs in a tracked terminal/session and is stopped on task completion or interruption. The
+pinned 0.26.0 image was live-verified to listen on container port `50121`, even though older Docker
+examples use `50021`. In another protected command call `jgr nemo inspect --json`; expected: engine
+`0.26.0` and nine Nemo voice entries. Record the full digest and returned IDs without changing them.
 
 - [ ] **Step 4: Add official source and terms records**
 

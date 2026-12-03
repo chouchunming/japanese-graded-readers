@@ -7,8 +7,24 @@ under their own terms.
   reference only; no stories, illustrations, or distinctive layouts are copied.
 - [Tadoku levels](https://tadoku.org/japanese/en/what-is-tadoku-en/) — broad extensive-reading
   guidance used as one input to the project's independently defined levels.
-- [VOICEVOX Nemo terms](https://voicevox.hiroshiba.jp/nemo/term/) — governs synthesized voices and
-  required attribution for later audio production.
+
+## VOICEVOX Nemo
+
+- Official product: <https://voicevox.hiroshiba.jp/nemo/>
+- Voice-library terms: <https://voicevox.hiroshiba.jp/nemo/term/>
+- Engine source and API overview: <https://github.com/VOICEVOX/voicevox_nemo_engine>
+- Engine release: <https://github.com/VOICEVOX/voicevox_nemo_engine/releases/tag/0.26.0>
+- Engine terms source:
+  <https://github.com/VOICEVOX/voicevox_resource/blob/main/voicevox_nemo/engine/engine_manifest_assets/terms_of_service.md>
+- Terms checked: 2026-12-04 (Asia/Taipei)
+- Required audio credit: `VOICEVOX Nemo`
+- Pinned container: `voicevox/voicevox_nemo_engine:cpu-ubuntu24.04-0.26.0`
+- Pulled Linux arm64 digest:
+  `voicevox/voicevox_nemo_engine@sha256:1d84571a9d2e13c7f9281ae12e0f40f88546a1d9ced8465c8e0ba512bf88e262`
+- Live engine version: `0.26.0`; the checked image listens on container port `50121`.
+
+The engine is a build tool and is not copied into this repository. Generated audio remains subject to
+the current Nemo voice-library terms, including the credit requirement and prohibited uses.
 
 ## Bundled font
 

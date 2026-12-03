@@ -3,11 +3,15 @@ from __future__ import annotations
 import json
 import shutil
 from pathlib import Path
+from types import TracebackType
+from typing import Self
 
+import pytest
 import yaml
 from typer.testing import CliRunner
 
 from jgr.cli import app
+from jgr.nemo import NemoSpeaker
 
 runner = CliRunner()
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -107,4 +111,53 @@ def test_batch_export_check_detects_derived_file_drift(tmp_path: Path) -> None:
     assert json.loads(checked.stdout) == {
         "current": False,
         "drifted_books": ["0001-good"],
+    }
+
+
+def test_nemo_inspect_emits_immutable_speaker_ids(monkeypatch: pytest.MonkeyPatch) -> None:
+    class FakeNemoClient:
+        def __enter__(self) -> Self:
+            return self
+
+        def __exit__(
+            self,
+            exc_type: type[BaseException] | None,
+            exc_value: BaseException | None,
+            traceback: TracebackType | None,
+        ) -> None:
+            _ = (exc_type, exc_value, traceback)
+
+        def engine_version(self) -> str:
+            return "0.26.0"
+
+        def speakers(self) -> tuple[NemoSpeaker, ...]:
+            return (
+                NemoSpeaker.model_validate(
+                    {
+                        "name": "女性1",
+                        "speaker_uuid": "speaker-uuid-1",
+                        "styles": [{"name": "ノーマル", "id": 101}],
+                    }
+                ),
+            )
+
+    def fake_create(base_url: str) -> FakeNemoClient:
+        assert base_url == "http://127.0.0.1:50121"
+        return FakeNemoClient()
+
+    monkeypatch.setattr("jgr.cli.NemoClient.create", staticmethod(fake_create))
+
+    result = runner.invoke(app, ["nemo", "inspect", "--json"])
+
+    assert result.exit_code == 0, result.output
+    assert json.loads(result.stdout) == {
+        "base_url": "http://127.0.0.1:50121",
+        "engine_version": "0.26.0",
+        "speakers": [
+            {
+                "name": "女性1",
+                "speaker_uuid": "speaker-uuid-1",
+                "styles": [{"id": 101, "name": "ノーマル", "type": None}],
+            }
+        ],
     }

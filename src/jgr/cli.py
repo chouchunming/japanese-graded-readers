@@ -11,6 +11,7 @@ from jgr.export import export_book
 from jgr.io import check_schemas, dump_stable_json, load_book
 from jgr.levels import load_level_profile
 from jgr.models import BuildManifest
+from jgr.nemo import DEFAULT_NEMO_BASE_URL, NemoClient, NemoError
 from jgr.validation import ValidationReport, validate_book
 
 DEFAULT_PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -19,9 +20,11 @@ app = typer.Typer(help="Build and validate original Japanese graded readers.")
 schema_app = typer.Typer(help="Manage generated JSON schemas.")
 manifest_app = typer.Typer(help="Inspect build manifests.")
 batch_app = typer.Typer(help="Validate or export a batch of books.")
+nemo_app = typer.Typer(help="Inspect or use the pinned VOICEVOX Nemo engine.")
 app.add_typer(schema_app, name="schema")
 app.add_typer(manifest_app, name="manifest")
 app.add_typer(batch_app, name="batch")
+app.add_typer(nemo_app, name="nemo")
 
 
 ProjectRootOption = Annotated[
@@ -33,6 +36,10 @@ ArtifactRootOption = Annotated[
     typer.Option("--artifact-root", help="External durable artifact root."),
 ]
 JsonOption = Annotated[bool, typer.Option("--json", help="Emit stable machine-readable JSON.")]
+NemoBaseUrlOption = Annotated[
+    str,
+    typer.Option("--base-url", help="VOICEVOX Nemo engine base URL."),
+]
 
 
 def _emit(payload: Any, *, json_output: bool, human: str) -> None:
@@ -217,6 +224,35 @@ def batch_export_command(
         {"generated": generated},
         json_output=json_output,
         human=f"Exported {len(generated)} books",
+    )
+
+
+@nemo_app.command("inspect")
+def nemo_inspect_command(
+    base_url: NemoBaseUrlOption = DEFAULT_NEMO_BASE_URL,
+    json_output: JsonOption = False,
+) -> None:
+    try:
+        with NemoClient.create(base_url) as client:
+            engine_version = client.engine_version()
+            speakers = client.speakers()
+    except NemoError as error:
+        _emit(
+            {"base_url": base_url, "error": str(error), "healthy": False},
+            json_output=json_output,
+            human=f"VOICEVOX Nemo unavailable: {error}",
+        )
+        raise typer.Exit(code=1) from None
+
+    payload = {
+        "base_url": base_url,
+        "engine_version": engine_version,
+        "speakers": [speaker.model_dump(mode="json") for speaker in speakers],
+    }
+    _emit(
+        payload,
+        json_output=json_output,
+        human=f"VOICEVOX Nemo {engine_version}: {len(speakers)} speakers",
     )
 
 
