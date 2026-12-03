@@ -1,0 +1,110 @@
+from __future__ import annotations
+
+import json
+import shutil
+from pathlib import Path
+
+import yaml
+from typer.testing import CliRunner
+
+from jgr.cli import app
+
+runner = CliRunner()
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+FIXTURE = Path(__file__).parent / "fixtures" / "minimal-book"
+
+
+def copy_fixture(destination: Path) -> Path:
+    shutil.copytree(FIXTURE, destination)
+    return destination
+
+
+def make_semantically_invalid(book_dir: Path) -> None:
+    path = book_dir / "book.yaml"
+    data = yaml.safe_load(path.read_text(encoding="utf-8"))
+    data["scenes"] = data["scenes"][:7]
+    path.write_text(yaml.safe_dump(data, allow_unicode=True, sort_keys=False), encoding="utf-8")
+
+
+def test_validate_emits_machine_readable_success(tmp_path: Path) -> None:
+    book_dir = copy_fixture(tmp_path / "good")
+
+    result = runner.invoke(app, ["validate", str(book_dir), "--json"])
+
+    assert result.exit_code == 0, result.output
+    payload = json.loads(result.stdout)
+    assert payload["valid"] is True
+    assert payload["errors"] == []
+
+
+def test_validate_returns_one_for_invalid_book(tmp_path: Path) -> None:
+    book_dir = copy_fixture(tmp_path / "bad")
+    make_semantically_invalid(book_dir)
+
+    result = runner.invoke(app, ["validate", str(book_dir), "--json"])
+
+    assert result.exit_code == 1
+    payload = json.loads(result.stdout)
+    assert payload["valid"] is False
+    assert {issue["code"] for issue in payload["errors"]} == {
+        "character_count_below_minimum",
+        "scene_count_below_minimum",
+    }
+
+
+def test_export_lists_generated_relative_paths(tmp_path: Path) -> None:
+    book_dir = copy_fixture(tmp_path / "book")
+
+    result = runner.invoke(app, ["export", str(book_dir), "--json"])
+
+    assert result.exit_code == 0, result.output
+    assert json.loads(result.stdout) == {
+        "book_id": "0001",
+        "generated": [
+            "narration.ja.txt",
+            "script.ja.md",
+            "storyboard.yaml",
+            "translation.zh-TW.md",
+        ],
+    }
+    assert (book_dir / "script.ja.md").is_file()
+
+
+def test_schema_check_uses_explicit_project_root() -> None:
+    result = runner.invoke(
+        app,
+        ["schema", "check", "--project-root", str(PROJECT_ROOT), "--json"],
+    )
+
+    assert result.exit_code == 0, result.output
+    assert json.loads(result.stdout) == {"schemas_current": True}
+
+
+def test_batch_validate_fails_if_any_discovered_book_is_invalid(tmp_path: Path) -> None:
+    batch_dir = tmp_path / "batch"
+    copy_fixture(batch_dir / "0001-good")
+    bad_dir = copy_fixture(batch_dir / "0002-bad")
+    make_semantically_invalid(bad_dir)
+
+    result = runner.invoke(app, ["batch", "validate", str(batch_dir), "--json"])
+
+    assert result.exit_code == 1
+    payload = json.loads(result.stdout)
+    assert payload["valid"] is False
+    assert [book["book_dir"] for book in payload["books"]] == ["0001-good", "0002-bad"]
+
+
+def test_batch_export_check_detects_derived_file_drift(tmp_path: Path) -> None:
+    batch_dir = tmp_path / "batch"
+    book_dir = copy_fixture(batch_dir / "0001-good")
+    first = runner.invoke(app, ["batch", "export", str(batch_dir), "--json"])
+    assert first.exit_code == 0, first.output
+    (book_dir / "script.ja.md").write_text("drift\n", encoding="utf-8")
+
+    checked = runner.invoke(app, ["batch", "export", str(batch_dir), "--check", "--json"])
+
+    assert checked.exit_code == 1
+    assert json.loads(checked.stdout) == {
+        "current": False,
+        "drifted_books": ["0001-good"],
+    }

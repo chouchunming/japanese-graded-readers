@@ -5,10 +5,11 @@ from copy import deepcopy
 from pathlib import Path
 
 import pytest
+import yaml
 from pydantic import ValidationError
 
 from jgr.io import check_schemas, dump_stable_json, export_schemas, load_book, write_stable_json
-from jgr.models import BookSpec, BuildManifest, BuildState
+from jgr.models import BookSpec, BuildManifest, BuildState, Catalog
 
 VALID_BOOK = {
     "schema_version": 1,
@@ -155,3 +156,12 @@ def test_build_manifest_uses_shared_build_state() -> None:
     manifest = BuildManifest(book_id="0001")
 
     assert manifest.state is BuildState.DRAFT
+
+
+def test_committed_catalog_starts_empty_for_batch_0001() -> None:
+    path = Path(__file__).resolve().parents[1] / "catalog" / "books.yaml"
+    data = yaml.safe_load(path.read_text(encoding="utf-8"))
+
+    catalog = Catalog.model_validate(data)
+    assert catalog.batch == "batch-0001"
+    assert catalog.books == ()

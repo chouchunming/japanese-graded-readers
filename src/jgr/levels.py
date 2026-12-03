@@ -59,8 +59,9 @@ def _load_mapping(path: Path) -> dict[str, object]:
     return value
 
 
-def load_level_profile(level: str) -> LevelProfile:
-    project_root = Path(__file__).resolve().parents[2]
+def load_level_profile(level: str, project_root: Path | None = None) -> LevelProfile:
+    if project_root is None:
+        project_root = Path(__file__).resolve().parents[2]
     filename = level.lower()
     level_data = _load_mapping(project_root / "config" / "levels" / f"{filename}.yaml")
     lexicon_data = _load_mapping(project_root / "config" / "lexicon" / f"{filename}.yaml")
