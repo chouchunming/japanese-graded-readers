@@ -7,6 +7,8 @@ from pydantic import BaseModel, ConfigDict
 
 DEFAULT_NEMO_BASE_URL = "http://127.0.0.1:50121"
 DEFAULT_MAX_ATTEMPTS = 3
+PINNED_NEMO_IMAGE = "voicevox/voicevox_nemo_engine:cpu-ubuntu24.04-0.26.0"
+PINNED_NEMO_IMAGE_DIGEST = "sha256:1d84571a9d2e13c7f9281ae12e0f40f88546a1d9ced8465c8e0ba512bf88e262"
 
 
 class NemoError(RuntimeError):

@@ -7,11 +7,28 @@ from typing import Annotated, Any
 import typer
 from pydantic import ValidationError
 
+from jgr.audition import (
+    AUDITION_SPEEDS,
+    AUDITION_TEXT,
+    combine_audition_wavs,
+    generate_audition_audio,
+    render_audition_card,
+    render_audition_video,
+    write_card_sequence,
+)
 from jgr.export import export_book
-from jgr.io import check_schemas, dump_stable_json, load_book
+from jgr.io import check_schemas, dump_stable_json, load_book, write_stable_json
 from jgr.levels import load_level_profile
+from jgr.manifest import sha256_file
+from jgr.media_config import FontBundle
 from jgr.models import BuildManifest
-from jgr.nemo import DEFAULT_NEMO_BASE_URL, NemoClient, NemoError
+from jgr.nemo import (
+    DEFAULT_NEMO_BASE_URL,
+    PINNED_NEMO_IMAGE,
+    PINNED_NEMO_IMAGE_DIGEST,
+    NemoClient,
+    NemoError,
+)
 from jgr.validation import ValidationReport, validate_book
 
 DEFAULT_PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -39,6 +56,10 @@ JsonOption = Annotated[bool, typer.Option("--json", help="Emit stable machine-re
 NemoBaseUrlOption = Annotated[
     str,
     typer.Option("--base-url", help="VOICEVOX Nemo engine base URL."),
+]
+AuditionArtifactRootOption = Annotated[
+    Path,
+    typer.Option("--artifact-root", help="External durable root for generated audition media."),
 ]
 
 
@@ -253,6 +274,94 @@ def nemo_inspect_command(
         payload,
         json_output=json_output,
         human=f"VOICEVOX Nemo {engine_version}: {len(speakers)} speakers",
+    )
+
+
+@nemo_app.command("audition")
+def nemo_audition_command(
+    artifact_root: AuditionArtifactRootOption,
+    base_url: NemoBaseUrlOption = DEFAULT_NEMO_BASE_URL,
+    project_root: ProjectRootOption = DEFAULT_PROJECT_ROOT,
+    json_output: JsonOption = False,
+) -> None:
+    audio_dir = artifact_root / "audio" / "audition"
+    cards_dir = audio_dir / "cards"
+    combined_wav = audio_dir / "audition-combined.wav"
+    card_sequence = audio_dir / "cards.ffconcat"
+    video_path = artifact_root / "video" / "audition-nemo-cast.mp4"
+    metadata_path = audio_dir / "audition-metadata.json"
+
+    try:
+        font_bundle = FontBundle.from_project_root(project_root)
+        with NemoClient.create(base_url) as client:
+            engine_version = client.engine_version()
+            if engine_version != "0.26.0":
+                raise ValueError(f"Expected VOICEVOX Nemo 0.26.0, received {engine_version}")
+            speakers = client.speakers()
+            artifacts = generate_audition_audio(client, speakers, audio_dir)
+
+        cards = tuple(
+            render_audition_card(
+                artifact.variant,
+                cards_dir / f"{artifact.variant.sequence:02}.png",
+                font_bundle,
+                total_variants=len(artifacts),
+            )
+            for artifact in artifacts
+        )
+        durations = combine_audition_wavs(artifacts, audio_dir, combined_wav)
+        write_card_sequence(cards, durations, card_sequence)
+        render_audition_video(
+            card_sequence,
+            combined_wav,
+            video_path,
+            duration_seconds=sum(durations),
+        )
+    except (NemoError, OSError, ValueError, RuntimeError) as error:
+        _emit(
+            {"base_url": base_url, "error": str(error), "generated": False},
+            json_output=json_output,
+            human=f"Audition generation failed: {error}",
+        )
+        raise typer.Exit(code=1) from None
+
+    combined_wav_sha256 = sha256_file(combined_wav)
+    video_sha256 = sha256_file(video_path)
+    metadata = {
+        "schema_version": 1,
+        "engine_version": engine_version,
+        "image": PINNED_NEMO_IMAGE,
+        "image_digest": PINNED_NEMO_IMAGE_DIGEST,
+        "credit": "VOICEVOX Nemo",
+        "audition_text": AUDITION_TEXT,
+        "speed_variants": [
+            {"name": name, "speed_scale": speed_scale} for name, speed_scale in AUDITION_SPEEDS
+        ],
+        "speakers": [speaker.model_dump(mode="json") for speaker in speakers],
+        "artifacts": [artifact.model_dump(mode="json") for artifact in artifacts],
+        "combined_wav": {
+            "path": "audio/audition/audition-combined.wav",
+            "sha256": combined_wav_sha256,
+            "duration_seconds": sum(durations),
+        },
+        "video": {
+            "path": "video/audition-nemo-cast.mp4",
+            "sha256": video_sha256,
+        },
+    }
+    write_stable_json(metadata_path, metadata)
+    payload = {
+        "engine_version": engine_version,
+        "speaker_count": len(speakers),
+        "wav_count": len(artifacts),
+        "metadata": metadata_path.relative_to(artifact_root).as_posix(),
+        "video": video_path.relative_to(artifact_root).as_posix(),
+        "video_sha256": video_sha256,
+    }
+    _emit(
+        payload,
+        json_output=json_output,
+        human=f"Generated {len(artifacts)} audition WAVs and {video_path}",
     )
 
 
