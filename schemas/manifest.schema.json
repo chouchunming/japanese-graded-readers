@@ -1,0 +1,115 @@
+{
+  "$defs": {
+    "AssetRef": {
+      "additionalProperties": false,
+      "properties": {
+        "logical_name": {
+          "title": "Logical Name",
+          "type": "string"
+        },
+        "media_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Media Type"
+        },
+        "sha256": {
+          "title": "Sha256",
+          "type": "string"
+        },
+        "size_bytes": {
+          "minimum": 0,
+          "title": "Size Bytes",
+          "type": "integer"
+        },
+        "uri": {
+          "title": "Uri",
+          "type": "string"
+        }
+      },
+      "required": [
+        "logical_name",
+        "uri",
+        "sha256",
+        "size_bytes"
+      ],
+      "title": "AssetRef",
+      "type": "object"
+    },
+    "BuildState": {
+      "enum": [
+        "draft",
+        "content_validated",
+        "storyboard_ready",
+        "assets_ready",
+        "audio_qc_passed",
+        "preview_rendered",
+        "final_qc_passed",
+        "github_recorded",
+        "youtube_unlisted"
+      ],
+      "title": "BuildState",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "book_id": {
+      "title": "Book Id",
+      "type": "string"
+    },
+    "input_sha256": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Input Sha256",
+      "type": "object"
+    },
+    "metadata": {
+      "additionalProperties": true,
+      "title": "Metadata",
+      "type": "object"
+    },
+    "outputs": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/AssetRef"
+      },
+      "title": "Outputs",
+      "type": "array"
+    },
+    "qa_report": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Qa Report"
+    },
+    "schema_version": {
+      "default": 1,
+      "minimum": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "state": {
+      "$ref": "#/$defs/BuildState",
+      "default": "draft"
+    }
+  },
+  "required": [
+    "book_id"
+  ],
+  "title": "BuildManifest",
+  "type": "object"
+}

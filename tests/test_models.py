@@ -1,0 +1,157 @@
+from __future__ import annotations
+
+import json
+from copy import deepcopy
+from pathlib import Path
+
+import pytest
+from pydantic import ValidationError
+
+from jgr.io import check_schemas, dump_stable_json, export_schemas, load_book, write_stable_json
+from jgr.models import BookSpec, BuildManifest, BuildState
+
+VALID_BOOK = {
+    "schema_version": 1,
+    "id": "0001",
+    "batch": "batch-0001",
+    "level": "0A",
+    "slug": "asa-desu",
+    "title": "あさです",
+    "summary_zh_tw": "早晨的日常。",
+    "speakers": ["narrator", "mina"],
+    "scenes": [
+        {
+            "id": "s01",
+            "image": "assets/scenes/s01.webp",
+            "visual_zh_tw": "清晨房間裡的鬧鐘。",
+            "lines": [
+                {
+                    "id": "s01-l01",
+                    "speaker": "narrator",
+                    "spans": [{"text": "朝", "reading": "あさ"}, {"text": "です"}],
+                    "spoken": "あさです。",
+                    "translation_zh_tw": "早上了。",
+                }
+            ],
+        }
+    ],
+}
+
+
+def test_valid_book_exposes_display_text() -> None:
+    book = BookSpec.model_validate(VALID_BOOK)
+
+    assert book.scenes[0].lines[0].display_text == "朝です"
+    assert book.scenes[0].continuity.character_details == ()
+
+
+@pytest.mark.parametrize(
+    ("mutator", "message"),
+    [
+        (
+            lambda value: value["scenes"].append(deepcopy(value["scenes"][0])),
+            "duplicate scene id",
+        ),
+        (
+            lambda value: value["scenes"][0]["lines"].append(
+                deepcopy(value["scenes"][0]["lines"][0])
+            ),
+            "duplicate line id",
+        ),
+        (
+            lambda value: value["scenes"][0]["lines"][0].update(speaker="ghost"),
+            "undeclared speaker",
+        ),
+        (
+            lambda value: value["scenes"][0]["lines"][0].update(translation_zh_tw=" "),
+            "blank translation",
+        ),
+        (
+            lambda value: value["scenes"][0]["lines"][0]["spans"][0].update(reading=""),
+            "blank ruby reading",
+        ),
+    ],
+)
+def test_invalid_book_structure_is_rejected(mutator: object, message: str) -> None:
+    value = deepcopy(VALID_BOOK)
+    mutator(value)  # type: ignore[operator]
+
+    with pytest.raises(ValidationError, match=message):
+        BookSpec.model_validate(value)
+
+
+def test_lexical_exception_must_reference_an_existing_scene() -> None:
+    value = deepcopy(VALID_BOOK)
+    value["lexical_exceptions"] = [
+        {"lemma": "珈琲", "reason": "story prop", "supporting_scene_ids": ["s99"]}
+    ]
+
+    with pytest.raises(ValidationError, match="unknown supporting scene"):
+        BookSpec.model_validate(value)
+
+
+def test_load_book_rejects_non_mapping_yaml(tmp_path: Path) -> None:
+    path = tmp_path / "book.yaml"
+    path.write_text("- not\n- a\n- mapping\n", encoding="utf-8")
+
+    with pytest.raises(ValueError, match="YAML mapping"):
+        load_book(path)
+
+
+def test_load_book_and_stable_json(tmp_path: Path) -> None:
+    path = tmp_path / "book.yaml"
+    path.write_text(
+        "schema_version: 1\n"
+        "id: '0001'\n"
+        "batch: batch-0001\n"
+        "level: 0A\n"
+        "slug: asa-desu\n"
+        "title: あさです\n"
+        "summary_zh_tw: 早晨的日常。\n"
+        "speakers: [narrator, mina]\n"
+        "scenes:\n"
+        "  - id: s01\n"
+        "    image: assets/scenes/s01.webp\n"
+        "    visual_zh_tw: 清晨房間裡的鬧鐘。\n"
+        "    lines:\n"
+        "      - id: s01-l01\n"
+        "        speaker: narrator\n"
+        "        spans:\n"
+        "          - {text: 朝, reading: あさ}\n"
+        "          - {text: です}\n"
+        "        spoken: あさです。\n"
+        "        translation_zh_tw: 早上了。\n",
+        encoding="utf-8",
+    )
+
+    assert load_book(path).id == "0001"
+    assert dump_stable_json({"b": "朝", "a": 1}) == '{\n  "a": 1,\n  "b": "朝"\n}\n'
+
+
+def test_atomic_json_write_replaces_complete_document(tmp_path: Path) -> None:
+    path = tmp_path / "manifest.json"
+    path.write_text('{"old": true}\n', encoding="utf-8")
+
+    write_stable_json(path, {"new": True})
+
+    assert json.loads(path.read_text(encoding="utf-8")) == {"new": True}
+    assert list(tmp_path.iterdir()) == [path]
+
+
+def test_schema_export_is_stable_and_detects_drift(tmp_path: Path) -> None:
+    written = export_schemas(tmp_path)
+
+    assert [path.name for path in written] == [
+        "book.schema.json",
+        "catalog.schema.json",
+        "manifest.schema.json",
+    ]
+    assert check_schemas(tmp_path) is True
+    written[0].write_text("{}\n", encoding="utf-8")
+    assert check_schemas(tmp_path) is False
+
+
+def test_build_manifest_uses_shared_build_state() -> None:
+    manifest = BuildManifest(book_id="0001")
+
+    assert manifest.state is BuildState.DRAFT
