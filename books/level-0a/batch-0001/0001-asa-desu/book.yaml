@@ -1,4 +1,4 @@
-schema_version: 1
+schema_version: 2
 id: "0001"
 batch: batch-0001
 level: 0A
@@ -6,6 +6,12 @@ slug: asa-desu
 title: あさです
 summary_zh_tw: 米娜從早上七點起床、準備早餐與隨身物品，精神飽滿地出門上班。
 speakers: [narrator, mina]
+vocabulary:
+  - {surface: 時計, reading: とけい, romaji: tokei, lemma: 時計, translation_zh_tw: 時鐘, scene_id: s01}
+  - {surface: 起きます, reading: おきます, romaji: okimasu, lemma: 起きる, translation_zh_tw: 起床, scene_id: s02}
+  - {surface: 空, reading: そら, romaji: sora, lemma: 空, translation_zh_tw: 天空, scene_id: s03}
+  - {surface: 飲みます, reading: のみます, romaji: nomimasu, lemma: 飲む, translation_zh_tw: 喝, scene_id: s05}
+  - {surface: 鍵, reading: かぎ, romaji: kagi, lemma: 鍵, translation_zh_tw: 鑰匙, scene_id: s06}
 lexical_exceptions:
   - {lemma: 七時, reason: 七時是本篇的核心時間提示, supporting_scene_ids: [s01]}
   - {lemma: 仕事, reason: 成人早晨生活的核心情境, supporting_scene_ids: [s02]}
@@ -32,11 +38,13 @@ scenes:
         speaker: narrator
         spans: [{text: 朝, reading: あさ}, {text: です。}, {text: 今, reading: いま}, {text: は}, {text: 七時, reading: しちじ}, {text: です。}, {text: 時計, reading: とけい}, {text: を}, {text: 見, reading: み}, {text: て、ミナは}, {text: 目, reading: め}, {text: を}, {text: 開, reading: あ}, {text: けます。}]
         spoken: あさです。いまはしちじです。とけいをみて、ミナはめをあけます。
+        romaji: asa desu. ima wa shichiji desu. tokei o mite, Mina wa me o akemasu.
         translation_zh_tw: 早上了。現在是七點。米娜看了時鐘，睜開眼睛。
       - id: s01-l02
         speaker: mina
         spans: [{text: おはよう。}, {text: 今日, reading: きょう}, {text: もいい}, {text: 朝, reading: あさ}, {text: です。}]
         spoken: おはよう。きょうもいいあさです。
+        romaji: ohayō. kyō mo ii asa desu.
         translation_zh_tw: 早安。今天也是美好的早晨。
   - id: s02
     image: images/0001/s02.webp
@@ -52,11 +60,13 @@ scenes:
         speaker: narrator
         spans: [{text: ミナはベッドから}, {text: 起, reading: お}, {text: きます。}, {text: 今日, reading: きょう}, {text: も}, {text: 仕事, reading: しごと}, {text: があります。}]
         spoken: ミナはベッドからおきます。きょうもしごとがあります。
+        romaji: Mina wa beddo kara okimasu. kyō mo shigoto ga arimasu.
         translation_zh_tw: 米娜從床上起來。今天也要上班。
       - id: s02-l02
         speaker: mina
         spans: [{text: 水, reading: みず}, {text: も}, {text: 飲, reading: の}, {text: みます。}, {text: 今日, reading: きょう}, {text: も}, {text: 早, reading: はや}, {text: く}, {text: 起, reading: お}, {text: きました。}]
         spoken: みずものみます。きょうもはやくおきました。
+        romaji: mizu mo nomimasu. kyō mo hayaku okimashita.
         translation_zh_tw: 我也喝水。今天也很早起床。
   - id: s03
     image: images/0001/s03.webp
@@ -72,11 +82,13 @@ scenes:
         speaker: narrator
         spans: [{text: カーテンと}, {text: 窓, reading: まど}, {text: を}, {text: 開, reading: あ}, {text: けます。}, {text: 空, reading: そら}, {text: は}, {text: 青, reading: あお}, {text: いです。いい}, {text: 天気, reading: てんき}, {text: です。}]
         spoken: カーテンとまどをあけます。そらはあおいです。いいてんきです。
+        romaji: kāten to mado o akemasu. sora wa aoi desu. ii tenki desu.
         translation_zh_tw: 她拉開窗簾、打開窗戶。天空很藍，天氣很好。
       - id: s03-l02
         speaker: mina
         spans: [{text: 青, reading: あお}, {text: い}, {text: 空, reading: そら}, {text: が}, {text: 好, reading: す}, {text: きです。}]
         spoken: あおいそらがすきです。
+        romaji: aoi sora ga suki desu.
         translation_zh_tw: 我喜歡藍色的天空。
   - id: s04
     image: images/0001/s04.webp
@@ -92,11 +104,13 @@ scenes:
         speaker: narrator
         spans: [{text: 顔, reading: かお}, {text: を}, {text: 洗, reading: あら}, {text: います。}, {text: 白, reading: しろ}, {text: いシャツを}, {text: 着, reading: き}, {text: ます。}]
         spoken: かおをあらいます。しろいシャツをきます。
+        romaji: kao o araimasu. shiroi shatsu o kimasu.
         translation_zh_tw: 她洗臉，穿上白色上衣。
       - id: s04-l02
         speaker: mina
         spans: [{text: ミナは}, {text: 元気, reading: げんき}, {text: です。}]
         spoken: ミナはげんきです。
+        romaji: Mina wa genki desu.
         translation_zh_tw: 米娜有精神了。
   - id: s05
     image: images/0001/s05.webp
@@ -112,11 +126,13 @@ scenes:
         speaker: narrator
         spans: [{text: 台所, reading: だいどころ}, {text: でパンを}, {text: 食, reading: た}, {text: べます。あたたかいコーヒーも}, {text: 飲, reading: の}, {text: みます。}]
         spoken: だいどころでパンをたべます。あたたかいコーヒーものみます。
+        romaji: daidokoro de pan o tabemasu. atatakai kōhī mo nomimasu.
         translation_zh_tw: 她在廚房吃麵包，也喝熱咖啡。
       - id: s05-l02
         speaker: mina
         spans: [{text: おいしいです。}]
         spoken: おいしいです。
+        romaji: oishii desu.
         translation_zh_tw: 真好吃。
   - id: s06
     image: images/0001/s06.webp
@@ -132,11 +148,13 @@ scenes:
         speaker: narrator
         spans: [{text: お}, {text: 金, reading: かね}, {text: と}, {text: 電話, reading: でんわ}, {text: と}, {text: 鍵, reading: かぎ}, {text: を}, {text: 持, reading: も}, {text: ちます。}]
         spoken: おかねとでんわとかぎをもちます。
+        romaji: okane to denwa to kagi o mochimasu.
         translation_zh_tw: 她帶上錢、手機和鑰匙。
       - id: s06-l02
         speaker: mina
         spans: [{text: あります。}, {text: 大丈夫, reading: だいじょうぶ}, {text: です。}, {text: 鞄, reading: かばん}, {text: を}, {text: 持, reading: も}, {text: ちます。}]
         spoken: あります。だいじょうぶです。かばんをもちます。
+        romaji: arimasu. daijōbu desu. kaban o mochimasu.
         translation_zh_tw: 都有了，沒問題。我拿起包包。
   - id: s07
     image: images/0001/s07.webp
@@ -152,11 +170,13 @@ scenes:
         speaker: narrator
         spans: [{text: ミナは}, {text: 玄関, reading: げんかん}, {text: で}, {text: 靴, reading: くつ}, {text: を}, {text: 履, reading: は}, {text: きます。ドアを}, {text: 閉, reading: し}, {text: めます。}]
         spoken: ミナはげんかんでくつをはきます。ドアをしめます。
+        romaji: Mina wa genkan de kutsu o hakimasu. doa o shimemasu.
         translation_zh_tw: 米娜在玄關穿上鞋，關上門。
       - id: s07-l02
         speaker: mina
         spans: [{text: いってきます。}, {text: 今日, reading: きょう}, {text: も}, {text: 行, reading: い}, {text: きます。}]
         spoken: いってきます。きょうもいきます。
+        romaji: ittekimasu. kyō mo ikimasu.
         translation_zh_tw: 我出門了。今天也出發吧。
   - id: s08
     image: images/0001/s08.webp
@@ -172,9 +192,11 @@ scenes:
         speaker: narrator
         spans: [{text: 明, reading: あか}, {text: るい}, {text: 道, reading: みち}, {text: をゆっくり}, {text: 歩, reading: ある}, {text: きます。}, {text: 新, reading: あたら}, {text: しい}, {text: 日, reading: ひ}, {text: が}, {text: 始, reading: はじ}, {text: まります。}]
         spoken: あかるいみちをゆっくりあるきます。あたらしいひがはじまります。
+        romaji: akarui michi o yukkuri arukimasu. atarashii hi ga hajimarimasu.
         translation_zh_tw: 她慢慢走在明亮的街道上。新的一天開始了。
       - id: s08-l02
         speaker: mina
         spans: [{text: 今日, reading: きょう}, {text: も}, {text: 元気, reading: げんき}, {text: に}, {text: 行, reading: い}, {text: きます。}]
         spoken: きょうもげんきにいきます。
+        romaji: kyō mo genki ni ikimasu.
         translation_zh_tw: 今天也精神飽滿地出發。

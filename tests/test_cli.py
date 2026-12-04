@@ -72,9 +72,11 @@ def test_export_lists_generated_relative_paths(tmp_path: Path) -> None:
             "script.ja.md",
             "storyboard.yaml",
             "translation.zh-TW.md",
+            "vocabulary.md",
         ],
     }
     assert (book_dir / "script.ja.md").is_file()
+    assert (book_dir / "vocabulary.md").is_file()
 
 
 def test_schema_check_uses_explicit_project_root() -> None:

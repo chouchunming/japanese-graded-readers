@@ -19,7 +19,14 @@ def _display_with_ruby(line: LineSpec) -> str:
 def _render_script(book: BookSpec) -> str:
     sections = [f"# {book.title}"]
     for scene in book.scenes:
-        text = "\n".join(_display_with_ruby(line) for line in scene.lines)
+        text = "\n\n".join(
+            (
+                f"{_display_with_ruby(line)}\n\n*{line.romaji}*"
+                if line.romaji is not None
+                else _display_with_ruby(line)
+            )
+            for line in scene.lines
+        )
         sections.append(f"## {scene.id}\n\n{text}")
     return "\n\n".join(sections) + "\n"
 
@@ -56,6 +63,16 @@ def _render_storyboard(book: BookSpec) -> str:
     return yaml.safe_dump(value, allow_unicode=True, sort_keys=False, width=100)
 
 
+def _render_vocabulary(book: BookSpec) -> str:
+    lines = [f"# {book.title} — ことば"]
+    lines.extend(
+        f"{index}. {item.surface}（{item.reading}） — *{item.romaji}* — "
+        f"{item.translation_zh_tw} — `{item.scene_id}`"
+        for index, item in enumerate(book.vocabulary, start=1)
+    )
+    return "\n\n".join(lines) + "\n"
+
+
 def _write_fsynced(path: Path, content: str) -> None:
     with path.open("w", encoding="utf-8", newline="\n") as handle:
         handle.write(content)
@@ -69,6 +86,7 @@ def export_book(book: BookSpec, output_dir: Path) -> list[Path]:
         "narration.ja.txt": _render_narration(book),
         "translation.zh-TW.md": _render_translation(book),
         "storyboard.yaml": _render_storyboard(book),
+        "vocabulary.md": _render_vocabulary(book),
     }
     output_dir.parent.mkdir(parents=True, exist_ok=True)
     output_dir.mkdir(parents=True, exist_ok=True)

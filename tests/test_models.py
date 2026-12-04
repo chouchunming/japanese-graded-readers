@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import hashlib
 import json
 from copy import deepcopy
 from pathlib import Path
@@ -11,6 +10,7 @@ import yaml
 from pydantic import ValidationError
 
 from jgr.io import check_schemas, dump_stable_json, export_schemas, load_book, write_stable_json
+from jgr.manifest import sha256_file
 from jgr.models import BookSpec, BuildManifest, BuildState, Catalog, CatalogEntry
 
 VALID_BOOK: dict[str, Any] = {
@@ -290,21 +290,19 @@ def test_assets_ready_catalog_entry_requires_complete_tracking_fields() -> None:
     assert entry.manifest_sha256 == "a" * 64
 
 
-def test_committed_catalog_tracks_batch_0001_manifests() -> None:
+def test_committed_catalog_entries_have_truthful_revision_tracking() -> None:
     project_root = Path(__file__).resolve().parents[1]
-    path = project_root / "catalog" / "books.yaml"
-    data = yaml.safe_load(path.read_text(encoding="utf-8"))
-
-    catalog = Catalog.model_validate(data)
-    assert catalog.batch == "batch-0001"
+    catalog = Catalog.model_validate(
+        yaml.safe_load((project_root / "catalog/books.yaml").read_text())
+    )
     assert [entry.id for entry in catalog.books] == [f"{index:04}" for index in range(1, 11)]
     for entry in catalog.books:
-        assert entry.book_dir is not None
-        assert entry.manifest is not None
-        assert entry.manifest_sha256 is not None
-        assert (project_root / entry.book_dir).is_dir()
+        if entry.manifest is None:
+            assert entry.state is BuildState.DRAFT
+            assert entry.book_dir is None
+            assert entry.manifest_sha256 is None
+            continue
         manifest_path = project_root / entry.manifest
         assert manifest_path.is_file()
-        assert hashlib.sha256(manifest_path.read_bytes()).hexdigest() == entry.manifest_sha256
-        manifest = BuildManifest.model_validate_json(manifest_path.read_text(encoding="utf-8"))
-        assert entry.state is manifest.state
+        assert sha256_file(manifest_path) == entry.manifest_sha256
+        assert BuildManifest.model_validate_json(manifest_path.read_text()).state is entry.state

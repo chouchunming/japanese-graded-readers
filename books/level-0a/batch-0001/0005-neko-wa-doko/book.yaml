@@ -1,4 +1,4 @@
-schema_version: 1
+schema_version: 2
 id: "0005"
 batch: batch-0001
 level: 0A
@@ -6,6 +6,12 @@ slug: neko-wa-doko
 title: ねこは どこ？
 summary_zh_tw: 米娜回家後找不到橘白貓小麥。她逐一查看椅子下、床上、箱子裡與窗簾後，最後發現小麥蜷在自己的肩背包裡。
 speakers: [narrator, mina, mugi]
+vocabulary:
+  - {surface: 椅子, reading: いす, romaji: isu, lemma: 椅子, translation_zh_tw: 椅子, scene_id: s02}
+  - {surface: ベッド, reading: べっど, romaji: beddo, lemma: ベッド, translation_zh_tw: 床, scene_id: s03}
+  - {surface: 箱, reading: はこ, romaji: hako, lemma: 箱, translation_zh_tw: 箱子, scene_id: s04}
+  - {surface: 後ろ, reading: うしろ, romaji: ushiro, lemma: 後ろ, translation_zh_tw: 後面, scene_id: s05}
+  - {surface: 抱きます, reading: だきます, romaji: dakimasu, lemma: 抱く, translation_zh_tw: 抱, scene_id: s08}
 lexical_exceptions:
   - {lemma: 箱, reason: 練習「中にいます」所需的核心可視容器, supporting_scene_ids: [s04]}
   - {lemma: カーテン, reason: 練習「前／後ろ」並引導尋找線索的固定家中物件, supporting_scene_ids: [s01, s05, s06]}
@@ -33,11 +39,13 @@ scenes:
         speaker: narrator
         spans: [{text: ミナは}, {text: 家, reading: いえ}, {text: に}, {text: 帰, reading: かえ}, {text: ります。}, {text: 鞄, reading: かばん}, {text: をカーテンの}, {text: 前, reading: まえ}, {text: に}, {text: 置, reading: お}, {text: きます。}]
         spoken: ミナはいえにかえります。かばんをカーテンのまえにおきます。
+        romaji: Mina wa ie ni kaerimasu. kaban o kāten no mae ni okimasu.
         translation_zh_tw: 米娜回到家，把肩背包放在窗簾前。
       - id: s01-l02
         speaker: mina
         spans: [{text: ムギ、どこにいますか。}]
         spoken: ムギ、どこにいますか。
+        romaji: Mugi, doko ni imasu ka.
         translation_zh_tw: 小麥，你在哪裡？
   - id: s02
     image: images/0005/s02.webp
@@ -54,11 +62,13 @@ scenes:
         speaker: narrator
         spans: [{text: ミナは}, {text: 椅子, reading: いす}, {text: の}, {text: 下, reading: した}, {text: を}, {text: 見, reading: み}, {text: ます。ねこはいません。}]
         spoken: ミナはいすのしたをみます。ねこはいません。
+        romaji: Mina wa isu no shita o mimasu. neko wa imasen.
         translation_zh_tw: 米娜查看椅子下面，沒有貓。
       - id: s02-l02
         speaker: mina
         spans: [{text: 椅子, reading: いす}, {text: の}, {text: 下, reading: した}, {text: にはいません。}]
         spoken: いすのしたにはいません。
+        romaji: isu no shita ni wa imasen.
         translation_zh_tw: 椅子下面沒有。
   - id: s03
     image: images/0005/s03.webp
@@ -75,11 +85,13 @@ scenes:
         speaker: narrator
         spans: [{text: ベッドの}, {text: 上, reading: うえ}, {text: も}, {text: 見, reading: み}, {text: ます。ここにもねこはいません。}]
         spoken: ベッドのうえもみます。ここにもねこはいません。
+        romaji: beddo no ue mo mimasu. koko ni mo neko wa imasen.
         translation_zh_tw: 她也查看床上，這裡也沒有貓。
       - id: s03-l02
         speaker: mina
         spans: [{text: ムギ、どこですか。}]
         spoken: ムギ、どこですか。
+        romaji: Mugi, doko desu ka.
         translation_zh_tw: 小麥，你在哪裡？
   - id: s04
     image: images/0005/s04.webp
@@ -96,11 +108,13 @@ scenes:
         speaker: narrator
         spans: [{text: 部屋, reading: へや}, {text: に}, {text: 大, reading: おお}, {text: きい}, {text: 箱, reading: はこ}, {text: があります。ミナは}, {text: 箱, reading: はこ}, {text: を}, {text: 開, reading: あ}, {text: けます。}]
         spoken: へやにおおきいはこがあります。ミナははこをあけます。
+        romaji: heya ni ōkii hako ga arimasu. Mina wa hako o akemasu.
         translation_zh_tw: 房間裡有一個大箱子。米娜把箱子打開。
       - id: s04-l02
         speaker: mina
         spans: [{text: 箱, reading: はこ}, {text: の}, {text: 中, reading: なか}, {text: にもいません。}]
         spoken: はこのなかにもいません。
+        romaji: hako no naka ni mo imasen.
         translation_zh_tw: 箱子裡也沒有。
   - id: s05
     image: images/0005/s05.webp
@@ -118,11 +132,13 @@ scenes:
         speaker: narrator
         spans: [{text: カーテンの}, {text: 後, reading: うし}, {text: ろから、}, {text: 小, reading: ちい}, {text: さい}, {text: 音, reading: おと}, {text: がします。}]
         spoken: カーテンのうしろから、ちいさいおとがします。
+        romaji: kāten no ushiro kara, chiisai oto ga shimasu.
         translation_zh_tw: 窗簾後方傳來一個小小的聲音。
       - id: s05-l02
         speaker: narrator
         spans: [{text: ミナは}, {text: 後, reading: うし}, {text: ろを}, {text: 見, reading: み}, {text: ます。でも、ムギはいません。}]
         spoken: ミナはうしろをみます。でも、ムギはいません。
+        romaji: Mina wa ushiro o mimasu. demo, Mugi wa imasen.
         translation_zh_tw: 米娜查看後方，可是小麥不在那裡。
   - id: s06
     image: images/0005/s06.webp
@@ -139,11 +155,13 @@ scenes:
         speaker: narrator
         spans: [{text: すると、カーテンの}, {text: 前, reading: まえ}, {text: の}, {text: 鞄, reading: かばん}, {text: が}, {text: 少, reading: すこ}, {text: し}, {text: 動, reading: うご}, {text: きます。}]
         spoken: すると、カーテンのまえのかばんがすこしうごきます。
+        romaji: suru to, kāten no mae no kaban ga sukoshi ugokimasu.
         translation_zh_tw: 這時，窗簾前的肩背包輕輕動了一下。
       - id: s06-l02
         speaker: mina
         spans: [{text: この}, {text: 中, reading: なか}, {text: ですか。}]
         spoken: このなかですか。
+        romaji: kono naka desu ka.
         translation_zh_tw: 是在這裡面嗎？
   - id: s07
     image: images/0005/s07.webp
@@ -160,11 +178,13 @@ scenes:
         speaker: narrator
         spans: [{text: ミナは}, {text: 鞄, reading: かばん}, {text: を}, {text: 開, reading: あ}, {text: けます。ムギが}, {text: 中, reading: なか}, {text: にいます。}]
         spoken: ミナはかばんをあけます。ムギがなかにいます。
+        romaji: Mina wa kaban o akemasu. Mugi ga naka ni imasu.
         translation_zh_tw: 米娜打開肩背包。小麥就在裡面。
       - id: s07-l02
         speaker: narrator
         spans: [{text: 丸, reading: まる}, {text: くなって、}, {text: 寝, reading: ね}, {text: ています。}]
         spoken: まるくなって、ねています。
+        romaji: maruku natte, nete imasu.
         translation_zh_tw: 牠蜷成一團睡著了。
   - id: s08
     image: images/0005/s08.webp
@@ -181,14 +201,17 @@ scenes:
         speaker: narrator
         spans: [{text: ミナは}, {text: 笑, reading: わら}, {text: います。ムギを}, {text: 鞄, reading: かばん}, {text: からゆっくり}, {text: 出, reading: だ}, {text: して、}, {text: 抱, reading: だ}, {text: きます。}]
         spoken: ミナはわらいます。ムギをかばんからゆっくりだして、だきます。
+        romaji: Mina wa waraimasu. Mugi o kaban kara yukkuri dashite, dakimasu.
         translation_zh_tw: 米娜笑了，慢慢把小麥從包裡抱出來。
       - id: s08-l02
         speaker: mina
         spans: [{text: ムギ、ここにいたんですね。}]
         spoken: ムギ、ここにいたんですね。
+        romaji: Mugi, koko ni itan desu ne.
         translation_zh_tw: 小麥，原來你在這裡啊。
       - id: s08-l03
         speaker: mugi
         spans: [{text: にゃあ。}]
         spoken: にゃあ。
+        romaji: nyā.
         translation_zh_tw: 喵。

@@ -1,4 +1,4 @@
-schema_version: 1
+schema_version: 2
 id: "0003"
 batch: batch-0001
 level: 0A
@@ -6,6 +6,12 @@ slug: eki-de
 title: えきで
 summary_zh_tw: 健在小車站先走到二號月台，發現方向不對後詢問站務員，改到一號月台與米娜會合。
 speakers: [narrator, ken, yuki, mina]
+vocabulary:
+  - {surface: 駅, reading: えき, romaji: eki, lemma: 駅, translation_zh_tw: 車站, scene_id: s01}
+  - {surface: 切符, reading: きっぷ, romaji: kippu, lemma: 切符, translation_zh_tw: 車票, scene_id: s02}
+  - {surface: 電車, reading: でんしゃ, romaji: densha, lemma: 電車, translation_zh_tw: 電車, scene_id: s04}
+  - {surface: ホーム, reading: ほーむ, romaji: hōmu, lemma: ホーム, translation_zh_tw: 月台, scene_id: s03}
+  - {surface: 階段, reading: かいだん, romaji: kaidan, lemma: 階段, translation_zh_tw: 樓梯, scene_id: s06}
 lexical_exceptions:
   - {lemma: 切符, reason: 搭車情境中的核心可視物件, supporting_scene_ids: [s02]}
   - {lemma: 一枚, reason: 購買一張車票的必要量詞, supporting_scene_ids: [s02]}
@@ -32,11 +38,13 @@ scenes:
         speaker: narrator
         spans: [{text: ケンは}, {text: 小, reading: ちい}, {text: さい}, {text: 駅, reading: えき}, {text: へ}, {text: 来, reading: き}, {text: ました。}, {text: 今日, reading: きょう}, {text: はミナと}, {text: 町, reading: まち}, {text: へ}, {text: 行, reading: い}, {text: きます。}]
         spoken: ケンはちいさいえきへきました。きょうはミナとまちへいきます。
+        romaji: Ken wa chiisai eki e kimashita. kyō wa Mina to machi e ikimasu.
         translation_zh_tw: 下午，健來到一座小車站。今天要和米娜一起去城裡。
       - id: s01-l02
         speaker: ken
         spans: [{text: 電車, reading: でんしゃ}, {text: に}, {text: 乗, reading: の}, {text: ります。}]
         spoken: でんしゃにのります。
+        romaji: densha ni norimasu.
         translation_zh_tw: 我要搭電車。
   - id: s02
     image: images/0003/s02.webp
@@ -53,11 +61,13 @@ scenes:
         speaker: narrator
         spans: [{text: ケンは}, {text: 切符, reading: きっぷ}, {text: を}, {text: 一枚, reading: いちまい}, {text: 買, reading: か}, {text: います。}, {text: 小, reading: ちい}, {text: さい}, {text: 切符, reading: きっぷ}, {text: を}, {text: 手, reading: て}, {text: に}, {text: 持, reading: も}, {text: ちます。}]
         spoken: ケンはきっぷをいちまいかいます。ちいさいきっぷをてにもちます。
+        romaji: Ken wa kippu o ichimai kaimasu. chiisai kippu o te ni mochimasu.
         translation_zh_tw: 健買了一張車票，把小車票拿在手上。
       - id: s02-l02
         speaker: ken
         spans: [{text: 切符, reading: きっぷ}, {text: があります。}, {text: 大丈夫, reading: だいじょうぶ}, {text: です。}]
         spoken: きっぷがあります。だいじょうぶです。
+        romaji: kippu ga arimasu. daijōbu desu.
         translation_zh_tw: 車票有了，沒問題。
   - id: s03
     image: images/0003/s03.webp
@@ -75,11 +85,13 @@ scenes:
         speaker: narrator
         spans: [{text: ケンは}, {text: 二番, reading: にばん}, {text: ホームへ}, {text: 行, reading: い}, {text: きます。そこで}, {text: 電車, reading: でんしゃ}, {text: を}, {text: 待, reading: ま}, {text: ちます。}]
         spoken: ケンはにばんホームへいきます。そこででんしゃをまちます。
+        romaji: Ken wa niban hōmu e ikimasu. soko de densha o machimasu.
         translation_zh_tw: 健走到二號月台，在那裡等電車。
       - id: s03-l02
         speaker: ken
         spans: [{text: 二番, reading: にばん}, {text: ホームはここですね。}]
         spoken: にばんホームはここですね。
+        romaji: niban hōmu wa koko desu ne.
         translation_zh_tw: 二號月台就是這裡吧。
   - id: s04
     image: images/0003/s04.webp
@@ -97,11 +109,13 @@ scenes:
         speaker: narrator
         spans: [{text: 電車, reading: でんしゃ}, {text: が}, {text: 来, reading: き}, {text: ます。でも、}, {text: 矢印, reading: やじるし}, {text: は}, {text: 町, reading: まち}, {text: と}, {text: 反対, reading: はんたい}, {text: です。}]
         spoken: でんしゃがきます。でも、やじるしはまちとはんたいです。
+        romaji: densha ga kimasu. demo, yajirushi wa machi to hantai desu.
         translation_zh_tw: 電車來了。但是箭頭指向與城裡相反的方向。
       - id: s04-l02
         speaker: ken
         spans: [{text: この}, {text: 電車, reading: でんしゃ}, {text: は}, {text: 町, reading: まち}, {text: へ}, {text: 行, reading: い}, {text: きますか。}]
         spoken: このでんしゃはまちへいきますか。
+        romaji: kono densha wa machi e ikimasu ka.
         translation_zh_tw: 這班電車會去城裡嗎？
   - id: s05
     image: images/0003/s05.webp
@@ -119,11 +133,13 @@ scenes:
         speaker: ken
         spans: [{text: ユキさん、}, {text: 町, reading: まち}, {text: へ}, {text: 行, reading: い}, {text: く}, {text: 電車, reading: でんしゃ}, {text: はどこですか。}]
         spoken: ユキさん、まちへいくでんしゃはどこですか。
+        romaji: Yuki-san, machi e iku densha wa doko desu ka.
         translation_zh_tw: 由紀，去城裡的電車在哪裡？
       - id: s05-l02
         speaker: yuki
         spans: [{text: 一番, reading: いちばん}, {text: ホームです。あそこです。}]
         spoken: いちばんホームです。あそこです。
+        romaji: ichiban hōmu desu. asoko desu.
         translation_zh_tw: 在一號月台，就在那邊。
   - id: s06
     image: images/0003/s06.webp
@@ -141,11 +157,13 @@ scenes:
         speaker: narrator
         spans: [{text: ケンは}, {text: 階段, reading: かいだん}, {text: を}, {text: 使, reading: つか}, {text: います。}, {text: 一番, reading: いちばん}, {text: ホームへ}, {text: 行, reading: い}, {text: きます。}]
         spoken: ケンはかいだんをつかいます。いちばんホームへいきます。
+        romaji: Ken wa kaidan o tsukaimasu. ichiban hōmu e ikimasu.
         translation_zh_tw: 健走樓梯，前往一號月台。
       - id: s06-l02
         speaker: ken
         spans: [{text: あそこへ}, {text: 行, reading: い}, {text: きます。}]
         spoken: あそこへいきます。
+        romaji: asoko e ikimasu.
         translation_zh_tw: 我到那邊去。
   - id: s07
     image: images/0003/s07.webp
@@ -163,11 +181,13 @@ scenes:
         speaker: narrator
         spans: [{text: 一番, reading: いちばん}, {text: ホームでミナが}, {text: 待, reading: ま}, {text: っています。ケンを}, {text: 見, reading: み}, {text: て、}, {text: 笑, reading: わら}, {text: います。}]
         spoken: いちばんホームでミナがまっています。ケンをみて、わらいます。
+        romaji: ichiban hōmu de Mina ga matte imasu. Ken o mite, waraimasu.
         translation_zh_tw: 米娜在一號月台等著。她看見健，笑了起來。
       - id: s07-l02
         speaker: mina
         spans: [{text: ケンさん、ここです。ここですよ。}]
         spoken: ケンさん、ここです。ここですよ。
+        romaji: Ken-san, koko desu. koko desu yo.
         translation_zh_tw: 健，在這裡。就是這裡喔。
   - id: s08
     image: images/0003/s08.webp
@@ -185,9 +205,11 @@ scenes:
         speaker: narrator
         spans: [{text: ミナとケンは}, {text: 一番, reading: いちばん}, {text: ホームから}, {text: 電車, reading: でんしゃ}, {text: に}, {text: 乗, reading: の}, {text: ります。}, {text: 電車, reading: でんしゃ}, {text: は}, {text: 町, reading: まち}, {text: へ}, {text: 行, reading: い}, {text: きます。}]
         spoken: ミナとケンはいちばんホームからでんしゃにのります。でんしゃはまちへいきます。
+        romaji: Mina to Ken wa ichiban hōmu kara densha ni norimasu. densha wa machi e ikimasu.
         translation_zh_tw: 米娜和健從一號月台上車。電車開往城裡。
       - id: s08-l02
         speaker: ken
         spans: [{text: よかったです。いっしょに}, {text: 行, reading: い}, {text: きましょう。}]
         spoken: よかったです。いっしょにいきましょう。
+        romaji: yokatta desu. issho ni ikimashō.
         translation_zh_tw: 太好了。我們一起走吧。

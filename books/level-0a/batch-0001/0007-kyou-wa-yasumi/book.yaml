@@ -1,4 +1,4 @@
-schema_version: 1
+schema_version: 2
 id: "0007"
 batch: batch-0001
 level: 0A
@@ -6,6 +6,12 @@ slug: kyou-wa-yasumi
 title: きょうは やすみ
 summary_zh_tw: 休假日的米娜原本想去公園散步讀書，卻遇上下雨。她決定撐傘到咖啡店讀書，雨停後再走進明亮的公園。
 speakers: [narrator, mina]
+vocabulary:
+  - {surface: 休み, reading: やすみ, romaji: yasumi, lemma: 休み, translation_zh_tw: 假日, scene_id: s01}
+  - {surface: 公園, reading: こうえん, romaji: kōen, lemma: 公園, translation_zh_tw: 公園, scene_id: s01}
+  - {surface: 本, reading: ほん, romaji: hon, lemma: 本, translation_zh_tw: 書, scene_id: s02}
+  - {surface: 雨, reading: あめ, romaji: ame, lemma: 雨, translation_zh_tw: 雨, scene_id: s03}
+  - {surface: お茶, reading: おちゃ, romaji: ocha, lemma: お茶, translation_zh_tw: 茶, scene_id: s06}
 lexical_exceptions:
   - {lemma: 休み, reason: 休假日故事與成人生活情境的核心詞, supporting_scene_ids: [s01]}
   - {lemma: 降る, reason: 天氣改變並觸發行程選擇的核心動作, supporting_scene_ids: [s03]}
@@ -33,11 +39,13 @@ scenes:
         speaker: narrator
         spans: [{text: 今日, reading: きょう}, {text: は}, {text: 休, reading: やす}, {text: みです。}, {text: 朝, reading: あさ}, {text: 、ミナは}, {text: 窓, reading: まど}, {text: を}, {text: 開, reading: あ}, {text: けます。}, {text: 空, reading: そら}, {text: は}, {text: 明, reading: あか}, {text: るいです。}]
         spoken: きょうはやすみです。あさ、ミナはまどをあけます。そらはあかるいです。
+        romaji: kyō wa yasumi desu. asa, Mina wa mado o akemasu. sora wa akarui desu.
         translation_zh_tw: 今天放假。早上，米娜打開窗戶，天空很明亮。
       - id: s01-l02
         speaker: mina
         spans: [{text: 公園, reading: こうえん}, {text: を}, {text: 歩, reading: ある}, {text: きたいです。}]
         spoken: こうえんをあるきたいです。
+        romaji: kōen o arukitai desu.
         translation_zh_tw: 我想去公園走走。
   - id: s02
     image: images/0007/s02.webp
@@ -54,11 +62,13 @@ scenes:
         speaker: narrator
         spans: [{text: ミナは}, {text: 青, reading: あお}, {text: い}, {text: 本, reading: ほん}, {text: を}, {text: 鞄, reading: かばん}, {text: に}, {text: 置, reading: お}, {text: きます。}, {text: 青, reading: あお}, {text: い}, {text: 傘, reading: かさ}, {text: も}, {text: 持, reading: も}, {text: ちます。}]
         spoken: ミナはあおいほんをかばんにおきます。あおいかさももちます。
+        romaji: Mina wa aoi hon o kaban ni okimasu. aoi kasa mo mochimasu.
         translation_zh_tw: 米娜把藍色的書放進包裡，也拿了藍傘。
       - id: s02-l02
         speaker: mina
         spans: [{text: 公園, reading: こうえん}, {text: で}, {text: 本, reading: ほん}, {text: も}, {text: 読, reading: よ}, {text: みたいです。}]
         spoken: こうえんでほんもよみたいです。
+        romaji: kōen de hon mo yomitai desu.
         translation_zh_tw: 我也想在公園看書。
   - id: s03
     image: images/0007/s03.webp
@@ -75,11 +85,13 @@ scenes:
         speaker: narrator
         spans: [{text: 外, reading: そと}, {text: に}, {text: 出, reading: で}, {text: ると、}, {text: 雨, reading: あめ}, {text: が}, {text: 降, reading: ふ}, {text: ります。}, {text: 空, reading: そら}, {text: は}, {text: 暗, reading: くら}, {text: くなりました。}]
         spoken: そとにでると、あめがふります。そらはくらくなりました。
+        romaji: soto ni deru to, ame ga furimasu. sora wa kuraku narimashita.
         translation_zh_tw: 一走到外面就下起雨來，天空變暗了。
       - id: s03-l02
         speaker: mina
         spans: [{text: 雨, reading: あめ}, {text: ですね。}]
         spoken: あめですね。
+        romaji: ame desu ne.
         translation_zh_tw: 下雨了呢。
   - id: s04
     image: images/0007/s04.webp
@@ -96,16 +108,19 @@ scenes:
         speaker: narrator
         spans: [{text: ミナは}, {text: 部屋, reading: へや}, {text: に}, {text: 入, reading: はい}, {text: り、}, {text: 本, reading: ほん}, {text: を}, {text: 開, reading: ひら}, {text: きます。}, {text: 家, reading: いえ}, {text: で}, {text: 読, reading: よ}, {text: みますか。}]
         spoken: ミナはへやにはいり、ほんをひらきます。いえでよみますか。
+        romaji: Mina wa heya ni hairi, hon o hirakimasu. ie de yomimasu ka.
         translation_zh_tw: 米娜回到房間打開書。要留在家裡看嗎？
       - id: s04-l02
         speaker: narrator
         spans: [{text: ミナは}, {text: 少, reading: すこ}, {text: し}, {text: 考, reading: かんが}, {text: えます。}]
         spoken: ミナはすこしかんがえます。
+        romaji: Mina wa sukoshi kangaemasu.
         translation_zh_tw: 米娜想了一下。
       - id: s04-l03
         speaker: mina
         spans: [{text: でも、}, {text: 外, reading: そと}, {text: に}, {text: 行, reading: い}, {text: きたいです。}]
         spoken: でも、そとにいきたいです。
+        romaji: demo, soto ni ikitai desu.
         translation_zh_tw: 不過，我還是想出去。
   - id: s05
     image: images/0007/s05.webp
@@ -122,11 +137,13 @@ scenes:
         speaker: narrator
         spans: [{text: ミナは}, {text: 青, reading: あお}, {text: い}, {text: 傘, reading: かさ}, {text: を}, {text: 持, reading: も}, {text: って、}, {text: 近, reading: ちか}, {text: い}, {text: 店, reading: みせ}, {text: に}, {text: 行, reading: い}, {text: きます。}]
         spoken: ミナはあおいかさをもって、ちかいみせにいきます。
+        romaji: Mina wa aoi kasa o motte, chikai mise ni ikimasu.
         translation_zh_tw: 米娜帶著藍傘，前往附近的咖啡店。
       - id: s05-l02
         speaker: narrator
         spans: [{text: 窓, reading: まど}, {text: の}, {text: 前, reading: まえ}, {text: に}, {text: 座, reading: すわ}, {text: ります。}]
         spoken: まどのまえにすわります。
+        romaji: mado no mae ni suwarimasu.
         translation_zh_tw: 她坐到窗邊。
   - id: s06
     image: images/0007/s06.webp
@@ -144,11 +161,13 @@ scenes:
         speaker: narrator
         spans: [{text: あたたかいお}, {text: 茶, reading: ちゃ}, {text: を}, {text: 飲, reading: の}, {text: みます。}, {text: 青, reading: あお}, {text: い}, {text: 本, reading: ほん}, {text: をゆっくり}, {text: 読, reading: よ}, {text: みます。}]
         spoken: あたたかいおちゃをのみます。あおいほんをゆっくりよみます。
+        romaji: atatakai ocha o nomimasu. aoi hon o yukkuri yomimasu.
         translation_zh_tw: 她喝著熱茶，慢慢讀那本藍色的書。
       - id: s06-l02
         speaker: mina
         spans: [{text: 雨, reading: あめ}, {text: の}, {text: 日, reading: ひ}, {text: の}, {text: 店, reading: みせ}, {text: も}, {text: 静, reading: しず}, {text: かでいいです。}]
         spoken: あめのひのみせもしずかでいいです。
+        romaji: ame no hi no mise mo shizuka de ii desu.
         translation_zh_tw: 下雨天的咖啡店也很安靜，很不錯。
   - id: s07
     image: images/0007/s07.webp
@@ -165,11 +184,13 @@ scenes:
         speaker: narrator
         spans: [{text: 本, reading: ほん}, {text: を}, {text: 読, reading: よ}, {text: み}, {text: 終, reading: お}, {text: わると、}, {text: 雨, reading: あめ}, {text: が}, {text: 止, reading: や}, {text: みました。}]
         spoken: ほんをよみおわると、あめがやみました。
+        romaji: hon o yomiowaru to, ame ga yamimashita.
         translation_zh_tw: 書讀完時，雨也停了。
       - id: s07-l02
         speaker: narrator
         spans: [{text: 窓, reading: まど}, {text: の}, {text: 外, reading: そと}, {text: が}, {text: 明, reading: あか}, {text: るくなります。}]
         spoken: まどのそとがあかるくなります。
+        romaji: mado no soto ga akaruku narimasu.
         translation_zh_tw: 窗外漸漸亮了起來。
   - id: s08
     image: images/0007/s08.webp
@@ -187,9 +208,11 @@ scenes:
         speaker: narrator
         spans: [{text: ミナは}, {text: 公園, reading: こうえん}, {text: をゆっくり}, {text: 歩, reading: ある}, {text: きます。}, {text: 濡, reading: ぬ}, {text: れた}, {text: 木, reading: き}, {text: はきれいです。}]
         spoken: ミナはこうえんをゆっくりあるきます。ぬれたきはきれいです。
+        romaji: Mina wa kōen o yukkuri arukimasu. nureta ki wa kirei desu.
         translation_zh_tw: 米娜慢慢走在公園裡，淋過雨的樹很漂亮。
       - id: s08-l02
         speaker: mina
         spans: [{text: 公園, reading: こうえん}, {text: に}, {text: 来, reading: き}, {text: てよかったです。}]
         spoken: こうえんにきてよかったです。
+        romaji: kōen ni kite yokatta desu.
         translation_zh_tw: 有來公園真是太好了。

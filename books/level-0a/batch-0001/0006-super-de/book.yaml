@@ -1,4 +1,4 @@
-schema_version: 1
+schema_version: 2
 id: "0006"
 batch: batch-0001
 level: 0A
@@ -6,6 +6,12 @@ slug: super-de
 title: スーパーで
 summary_zh_tw: 健拿著四樣物品的圖像清單到超市購物，依序把紅蘿蔔、蛋、米放進購物籃，詢問咖哩的位置後集齊物品並裝進環保袋回家。
 speakers: [narrator, ken]
+vocabulary:
+  - {surface: 店, reading: みせ, romaji: mise, lemma: 店, translation_zh_tw: 商店, scene_id: s01}
+  - {surface: かご, reading: かご, romaji: kago, lemma: かご, translation_zh_tw: 購物籃, scene_id: s02}
+  - {surface: 人参, reading: にんじん, romaji: ninjin, lemma: 人参, translation_zh_tw: 胡蘿蔔, scene_id: s03}
+  - {surface: 卵, reading: たまご, romaji: tamago, lemma: 卵, translation_zh_tw: 雞蛋, scene_id: s04}
+  - {surface: 袋, reading: ふくろ, romaji: fukuro, lemma: 袋, translation_zh_tw: 袋子, scene_id: s08}
 lexical_exceptions:
   - {lemma: リスト, reason: 四樣採買順序與最後核對所需的核心圖像清單, supporting_scene_ids: [s01, s07]}
   - {lemma: かご, reason: 逐幕累加並呈現採買內容的核心可視容器, supporting_scene_ids: [s02, s03, s04, s05, s06, s07]}
@@ -33,11 +39,13 @@ scenes:
         speaker: narrator
         spans: [{text: ケンは}, {text: 大, reading: おお}, {text: きい}, {text: 店, reading: みせ}, {text: に}, {text: 来, reading: き}, {text: ます。}, {text: 紙, reading: かみ}, {text: のリストを}, {text: 見, reading: み}, {text: ます。}]
         spoken: ケンはおおきいみせにきます。かみのリストをみます。
+        romaji: Ken wa ōkii mise ni kimasu. kami no risuto o mimasu.
         translation_zh_tw: 健來到一間大商店，查看紙上的清單。
       - id: s01-l02
         speaker: ken
         spans: [{text: 人参, reading: にんじん}, {text: 、}, {text: 卵, reading: たまご}, {text: 、}, {text: 米, reading: こめ}, {text: 、カレー。}, {text: 四, reading: よっ}, {text: つです。}]
         spoken: にんじん、たまご、こめ、カレー。よっつです。
+        romaji: ninjin, tamago, kome, karē. yottsu desu.
         translation_zh_tw: 紅蘿蔔、蛋、米、咖哩，一共四樣。
   - id: s02
     image: images/0006/s02.webp
@@ -54,11 +62,13 @@ scenes:
         speaker: narrator
         spans: [{text: ケンは}, {text: 店, reading: みせ}, {text: の}, {text: 前, reading: まえ}, {text: で、}, {text: 緑, reading: みどり}, {text: のかごを}, {text: 取, reading: と}, {text: ります。}]
         spoken: ケンはみせのまえで、みどりのかごをとります。
+        romaji: Ken wa mise no mae de, midori no kago o torimasu.
         translation_zh_tw: 健在商店入口前拿了一個綠色購物籃。
       - id: s02-l02
         speaker: ken
         spans: [{text: 今, reading: いま}, {text: から}, {text: 四, reading: よっ}, {text: つ}, {text: 買, reading: か}, {text: います。}]
         spoken: いまからよっつかいます。
+        romaji: ima kara yottsu kaimasu.
         translation_zh_tw: 接下來要買四樣東西。
   - id: s03
     image: images/0006/s03.webp
@@ -76,11 +86,13 @@ scenes:
         speaker: narrator
         spans: [{text: 野菜, reading: やさい}, {text: の}, {text: 前, reading: まえ}, {text: に、}, {text: 赤, reading: あか}, {text: い}, {text: 人参, reading: にんじん}, {text: があります。}]
         spoken: やさいのまえに、あかいにんじんがあります。
+        romaji: yasai no mae ni, akai ninjin ga arimasu.
         translation_zh_tw: 蔬菜區前有紅蘿蔔。
       - id: s03-l02
         speaker: narrator
         spans: [{text: ケンは}, {text: 人参, reading: にんじん}, {text: を}, {text: 二本, reading: にほん}, {text: 、かごに}, {text: 入, reading: い}, {text: れます。}]
         spoken: ケンはにんじんをにほん、かごにいれます。
+        romaji: Ken wa ninjin o nihon, kago ni iremasu.
         translation_zh_tw: 健把兩根紅蘿蔔放進購物籃。
   - id: s04
     image: images/0006/s04.webp
@@ -97,11 +109,13 @@ scenes:
         speaker: narrator
         spans: [{text: 白, reading: しろ}, {text: い}, {text: 卵, reading: たまご}, {text: もあります。ケンは}, {text: 卵, reading: たまご}, {text: をかごに}, {text: 入, reading: い}, {text: れます。}]
         spoken: しろいたまごもあります。ケンはたまごをかごにいれます。
+        romaji: shiroi tamago mo arimasu. Ken wa tamago o kago ni iremasu.
         translation_zh_tw: 這裡也有白色的蛋。健把蛋放進購物籃。
       - id: s04-l02
         speaker: ken
         spans: [{text: 人参, reading: にんじん}, {text: と}, {text: 卵, reading: たまご}, {text: があります。}]
         spoken: にんじんとたまごがあります。
+        romaji: ninjin to tamago ga arimasu.
         translation_zh_tw: 現在有紅蘿蔔和蛋了。
   - id: s05
     image: images/0006/s05.webp
@@ -118,11 +132,13 @@ scenes:
         speaker: narrator
         spans: [{text: ケンは}, {text: 米, reading: こめ}, {text: を}, {text: 見, reading: み}, {text: つけます。}, {text: 小, reading: ちい}, {text: さい}, {text: 米, reading: こめ}, {text: をかごに}, {text: 入, reading: い}, {text: れます。}]
         spoken: ケンはこめをみつけます。ちいさいこめをかごにいれます。
+        romaji: Ken wa kome o mitsukemasu. chiisai kome o kago ni iremasu.
         translation_zh_tw: 健找到米，把一小袋米放進購物籃。
       - id: s05-l02
         speaker: ken
         spans: [{text: 米, reading: こめ}, {text: もありました。}]
         spoken: こめもありました。
+        romaji: kome mo arimashita.
         translation_zh_tw: 米也找到了。
   - id: s06
     image: images/0006/s06.webp
@@ -140,16 +156,19 @@ scenes:
         speaker: narrator
         spans: [{text: ケンはカレーを}, {text: 探, reading: さが}, {text: します。}, {text: 店員, reading: てんいん}, {text: に}, {text: 聞, reading: き}, {text: きます。}]
         spoken: ケンはカレーをさがします。てんいんにききます。
+        romaji: Ken wa karē o sagashimasu. ten'in ni kikimasu.
         translation_zh_tw: 健尋找咖哩，向店員詢問。
       - id: s06-l02
         speaker: ken
         spans: [{text: カレーはどこですか。}]
         spoken: カレーはどこですか。
+        romaji: karē wa doko desu ka.
         translation_zh_tw: 請問咖哩在哪裡？
       - id: s06-l03
         speaker: narrator
         spans: [{text: カレーは}, {text: 右, reading: みぎ}, {text: にあります。ケンはかごに}, {text: 入, reading: い}, {text: れます。}]
         spoken: カレーはみぎにあります。ケンはかごにいれます。
+        romaji: karē wa migi ni arimasu. Ken wa kago ni iremasu.
         translation_zh_tw: 咖哩在右邊。健把它放進購物籃。
   - id: s07
     image: images/0006/s07.webp
@@ -167,11 +186,13 @@ scenes:
         speaker: narrator
         spans: [{text: ケンはリストを}, {text: 見, reading: み}, {text: ます。かごの}, {text: 中, reading: なか}, {text: も}, {text: 見, reading: み}, {text: ます。}]
         spoken: ケンはリストをみます。かごのなかもみます。
+        romaji: Ken wa risuto o mimasu. kago no naka mo mimasu.
         translation_zh_tw: 在結帳櫃檯前，健再次查看清單。
       - id: s07-l02
         speaker: ken
         spans: [{text: 人参, reading: にんじん}, {text: 、}, {text: 卵, reading: たまご}, {text: 、}, {text: 米, reading: こめ}, {text: 、カレー。}, {text: 四, reading: よっ}, {text: つあります。}]
         spoken: にんじん、たまご、こめ、カレー。よっつあります。
+        romaji: ninjin, tamago, kome, karē. yottsu arimasu.
         translation_zh_tw: 紅蘿蔔、蛋、米、咖哩，四樣都在。
   - id: s08
     image: images/0006/s08.webp
@@ -189,9 +210,11 @@ scenes:
         speaker: narrator
         spans: [{text: ケンは}, {text: 四, reading: よっ}, {text: つを}, {text: 緑, reading: みどり}, {text: の}, {text: 袋, reading: ふくろ}, {text: に}, {text: 入, reading: い}, {text: れます。}, {text: 袋, reading: ふくろ}, {text: を}, {text: 持, reading: も}, {text: って、}, {text: 家, reading: いえ}, {text: に}, {text: 帰, reading: かえ}, {text: ります。}]
         spoken: ケンはよっつをみどりのふくろにいれます。ふくろをもって、いえにかえります。
+        romaji: Ken wa yottsu o midori no fukuro ni iremasu. fukuro o motte, ie ni kaerimasu.
         translation_zh_tw: 健把四樣東西裝進綠色環保袋，提著袋子回家。
       - id: s08-l02
         speaker: ken
         spans: [{text: 今日, reading: きょう}, {text: はカレーを}, {text: 作, reading: つく}, {text: ります。}]
         spoken: きょうはカレーをつくります。
+        romaji: kyō wa karē o tsukurimasu.
         translation_zh_tw: 今天要煮咖哩。

@@ -56,6 +56,49 @@ def two_scene_book() -> BookSpec:
     )
 
 
+def reviewable_book() -> BookSpec:
+    value = two_scene_book().model_dump(mode="json")
+    value["schema_version"] = 2
+    value["scenes"][0]["lines"][0]["spans"][-1]["text"] = "です"
+    value["scenes"][0]["lines"][0]["romaji"] = "asa desu."
+    value["scenes"][1]["lines"][0]["romaji"] = "neko desu."
+    value["vocabulary"] = [
+        {
+            "surface": "時計",
+            "reading": "とけい",
+            "romaji": "tokei",
+            "lemma": "時計",
+            "translation_zh_tw": "時鐘",
+            "scene_id": "s01",
+        },
+        {
+            "surface": "朝",
+            "reading": "あさ",
+            "romaji": "asa",
+            "lemma": "朝",
+            "translation_zh_tw": "早晨",
+            "scene_id": "s01",
+        },
+        {
+            "surface": "猫",
+            "reading": "ねこ",
+            "romaji": "neko",
+            "lemma": "猫",
+            "translation_zh_tw": "貓",
+            "scene_id": "s02",
+        },
+        {
+            "surface": "見ます",
+            "reading": "みます",
+            "romaji": "mimasu",
+            "lemma": "見る",
+            "translation_zh_tw": "看",
+            "scene_id": "s02",
+        },
+    ]
+    return BookSpec.model_validate(value)
+
+
 def test_export_book_writes_exact_stable_text(tmp_path: Path) -> None:
     written = export_book(two_scene_book(), tmp_path)
 
@@ -64,6 +107,7 @@ def test_export_book_writes_exact_stable_text(tmp_path: Path) -> None:
         "script.ja.md",
         "storyboard.yaml",
         "translation.zh-TW.md",
+        "vocabulary.md",
     ]
     assert (tmp_path / "script.ja.md").read_text(encoding="utf-8") == (
         "# あさです\n\n"
@@ -80,6 +124,9 @@ def test_export_book_writes_exact_stable_text(tmp_path: Path) -> None:
         "## s02\n\n- s02-l01: 是貓。\n"
     )
     assert "早上了" not in (tmp_path / "script.ja.md").read_text(encoding="utf-8")
+    assert (tmp_path / "vocabulary.md").read_text(encoding="utf-8") == (
+        "# あさです — ことば\n"
+    )
     assert all(text.endswith("\n") for text in (path.read_text(encoding="utf-8") for path in written))
 
     storyboard = yaml.safe_load((tmp_path / "storyboard.yaml").read_text(encoding="utf-8"))
@@ -90,6 +137,24 @@ def test_export_book_writes_exact_stable_text(tmp_path: Path) -> None:
         "image_prompt_en": "A clock in a warm room at dawn.",
         "speaker_line_ids": [{"speaker": "narrator", "line_id": "s01-l01"}],
     }
+
+
+def test_export_includes_reviewable_romaji_and_vocabulary(tmp_path: Path) -> None:
+    book = reviewable_book()
+    generated = export_book(book, tmp_path)
+    assert [path.name for path in generated] == [
+        "narration.ja.txt",
+        "script.ja.md",
+        "storyboard.yaml",
+        "translation.zh-TW.md",
+        "vocabulary.md",
+    ]
+    assert "朝（あさ）です\n\n*asa desu.*" in (
+        tmp_path / "script.ja.md"
+    ).read_text(encoding="utf-8")
+    assert "1. 時計（とけい） — *tokei* — 時鐘 — `s01`" in (
+        tmp_path / "vocabulary.md"
+    ).read_text(encoding="utf-8")
 
 
 def test_export_does_not_replace_unchanged_files(tmp_path: Path) -> None:

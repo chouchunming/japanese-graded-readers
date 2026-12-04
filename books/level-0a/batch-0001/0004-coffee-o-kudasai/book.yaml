@@ -1,4 +1,4 @@
-schema_version: 1
+schema_version: 2
 id: "0004"
 batch: batch-0001
 level: 0A
@@ -6,6 +6,12 @@ slug: coffee-o-kudasai
 title: コーヒーを ください
 summary_zh_tw: 米娜走進咖啡店，向在吧台服務的健點一杯熱咖啡與起司蛋糕，最後坐在窗邊享用。
 speakers: [narrator, mina, ken]
+vocabulary:
+  - {surface: カフェ, reading: かふぇ, romaji: kafe, lemma: カフェ, translation_zh_tw: 咖啡店, scene_id: s01}
+  - {surface: メニュー, reading: めにゅー, romaji: menyū, lemma: メニュー, translation_zh_tw: 菜單, scene_id: s02}
+  - {surface: コーヒー, reading: こーひー, romaji: kōhī, lemma: コーヒー, translation_zh_tw: 咖啡, scene_id: s03}
+  - {surface: ケーキ, reading: けーき, romaji: kēki, lemma: ケーキ, translation_zh_tw: 蛋糕, scene_id: s04}
+  - {surface: 座ります, reading: すわります, romaji: suwarimasu, lemma: 座る, translation_zh_tw: 坐下, scene_id: s08}
 lexical_exceptions:
   - {lemma: カフェ, reason: 成人點餐情境的核心地點, supporting_scene_ids: [s01, s08]}
   - {lemma: メニュー, reason: 點餐選擇的必要可視物件, supporting_scene_ids: [s02]}
@@ -33,11 +39,13 @@ scenes:
         speaker: narrator
         spans: [{text: ミナはカフェに}, {text: 入, reading: はい}, {text: ります。ケンは}, {text: 店, reading: みせ}, {text: の}, {text: 中, reading: なか}, {text: にいます。}]
         spoken: ミナはカフェにはいります。ケンはみせのなかにいます。
+        romaji: Mina wa kafe ni hairimasu. Ken wa mise no naka ni imasu.
         translation_zh_tw: 米娜走進咖啡店。健在店裡。
       - id: s01-l02
         speaker: ken
         spans: [{text: こんにちは。どうぞ。}]
         spoken: こんにちは。どうぞ。
+        romaji: konnichiwa. dōzo.
         translation_zh_tw: 你好，歡迎光臨。
   - id: s02
     image: images/0004/s02.webp
@@ -54,11 +62,13 @@ scenes:
         speaker: narrator
         spans: [{text: ミナは}, {text: 写真, reading: しゃしん}, {text: のメニューを}, {text: 見, reading: み}, {text: ます。コーヒーと}, {text: 白, reading: しろ}, {text: いケーキと}, {text: 黒, reading: くろ}, {text: いケーキがあります。}]
         spoken: ミナはしゃしんのメニューをみます。コーヒーとしろいケーキとくろいケーキがあります。
+        romaji: Mina wa shashin no menyū o mimasu. kōhī to shiroi kēki to kuroi kēki ga arimasu.
         translation_zh_tw: 米娜看著圖片菜單。上面有咖啡、白色蛋糕和黑色蛋糕。
       - id: s02-l02
         speaker: mina
         spans: [{text: どのケーキがいいですか。}]
         spoken: どのケーキがいいですか。
+        romaji: dono kēki ga ii desu ka.
         translation_zh_tw: 哪一種蛋糕好呢？
   - id: s03
     image: images/0004/s03.webp
@@ -75,11 +85,13 @@ scenes:
         speaker: mina
         spans: [{text: あたたかいコーヒーを}, {text: 一杯, reading: いっぱい}, {text: ください。}]
         spoken: あたたかいコーヒーをいっぱいください。
+        romaji: atatakai kōhī o ippai kudasai.
         translation_zh_tw: 請給我一杯熱咖啡。
       - id: s03-l02
         speaker: ken
         spans: [{text: はい。あたたかいコーヒーですね。}]
         spoken: はい。あたたかいコーヒーですね。
+        romaji: hai. atatakai kōhī desu ne.
         translation_zh_tw: 好的，一杯熱咖啡。
   - id: s04
     image: images/0004/s04.webp
@@ -96,11 +108,13 @@ scenes:
         speaker: ken
         spans: [{text: チーズケーキとチョコレートケーキがあります。どのケーキがいいですか。}]
         spoken: チーズケーキとチョコレートケーキがあります。どのケーキがいいですか。
+        romaji: chīzukēki to chokorētokēki ga arimasu. dono kēki ga ii desu ka.
         translation_zh_tw: 有起司蛋糕和巧克力蛋糕。你想要哪一種？
       - id: s04-l02
         speaker: narrator
         spans: [{text: ミナは}, {text: 白, reading: しろ}, {text: いケーキと}, {text: 黒, reading: くろ}, {text: いケーキを}, {text: 見, reading: み}, {text: ます。}]
         spoken: ミナはしろいケーキとくろいケーキをみます。
+        romaji: Mina wa shiroi kēki to kuroi kēki o mimasu.
         translation_zh_tw: 米娜看著白色蛋糕和黑色蛋糕。
   - id: s05
     image: images/0004/s05.webp
@@ -117,11 +131,13 @@ scenes:
         speaker: mina
         spans: [{text: このチーズケーキをください。}]
         spoken: このチーズケーキをください。
+        romaji: kono chīzukēki o kudasai.
         translation_zh_tw: 請給我這個起司蛋糕。
       - id: s05-l02
         speaker: ken
         spans: [{text: はい。チーズケーキですね。}]
         spoken: はい。チーズケーキですね。
+        romaji: hai. chīzukēki desu ne.
         translation_zh_tw: 好的，是起司蛋糕。
   - id: s06
     image: images/0004/s06.webp
@@ -138,11 +154,13 @@ scenes:
         speaker: narrator
         spans: [{text: ケンはコーヒーとチーズケーキをトレーに}, {text: 置, reading: お}, {text: きます。}]
         spoken: ケンはコーヒーとチーズケーキをトレーにおきます。
+        romaji: Ken wa kōhī to chīzukēki o torē ni okimasu.
         translation_zh_tw: 健把咖啡和起司蛋糕放到托盤上。
       - id: s06-l02
         speaker: ken
         spans: [{text: コーヒーとケーキです。どうぞ。}]
         spoken: コーヒーとケーキです。どうぞ。
+        romaji: kōhī to kēki desu. dōzo.
         translation_zh_tw: 這是你的咖啡和蛋糕，請用。
   - id: s07
     image: images/0004/s07.webp
@@ -159,11 +177,13 @@ scenes:
         speaker: mina
         spans: [{text: ありがとう。}]
         spoken: ありがとう。
+        romaji: arigatō.
         translation_zh_tw: 謝謝。
       - id: s07-l02
         speaker: narrator
         spans: [{text: ミナはトレーを}, {text: 持, reading: も}, {text: ちます。}]
         spoken: ミナはトレーをもちます。
+        romaji: Mina wa torē o mochimasu.
         translation_zh_tw: 米娜拿著托盤。
   - id: s08
     image: images/0004/s08.webp
@@ -180,9 +200,11 @@ scenes:
         speaker: narrator
         spans: [{text: ミナは}, {text: 窓, reading: まど}, {text: の}, {text: 前, reading: まえ}, {text: に}, {text: 座, reading: すわ}, {text: ります。コーヒーを}, {text: 飲, reading: の}, {text: み、ケーキを}, {text: 食, reading: た}, {text: べます。}]
         spoken: ミナはまどのまえにすわります。コーヒーをのみ、ケーキをたべます。
+        romaji: Mina wa mado no mae ni suwarimasu. kōhī o nomi, kēki o tabemasu.
         translation_zh_tw: 米娜坐在窗邊，喝咖啡、吃蛋糕。
       - id: s08-l02
         speaker: mina
         spans: [{text: あたたかくて、おいしいです。}]
         spoken: あたたかくて、おいしいです。
+        romaji: atatakakute, oishii desu.
         translation_zh_tw: 暖暖的，很好吃。

@@ -1,4 +1,4 @@
-schema_version: 1
+schema_version: 2
 id: "0009"
 batch: batch-0001
 level: 0A
@@ -6,6 +6,12 @@ slug: sanji-ni-kimasu
 title: さんじに きます
 summary_zh_tw: 米娜整理桌面，準備兩個杯子和一個小蛋糕，三點門鈴響起，優希帶著花來訪，兩人一起喝咖啡、聊天並分享蛋糕。
 speakers: [narrator, mina, yuki]
+vocabulary:
+  - {surface: 時計, reading: とけい, romaji: tokei, lemma: 時計, translation_zh_tw: 時鐘, scene_id: s01}
+  - {surface: 机, reading: つくえ, romaji: tsukue, lemma: 机, translation_zh_tw: 桌子, scene_id: s01}
+  - {surface: 片付けます, reading: かたづけます, romaji: katazukemasu, lemma: 片付ける, translation_zh_tw: 整理, scene_id: s01}
+  - {surface: カップ, reading: かっぷ, romaji: kappu, lemma: カップ, translation_zh_tw: 杯子, scene_id: s03}
+  - {surface: 花, reading: はな, romaji: hana, lemma: 花, translation_zh_tw: 花, scene_id: s06}
 lexical_exceptions:
   - {lemma: 片付ける, reason: 來客前整理桌面的核心成人日常動作且由物品移動前後清楚呈現, supporting_scene_ids: [s01, s02]}
   - {lemma: カップ, reason: 兩人喝熱咖啡所需且全書以白色與藍色兩只固定杯子反覆呈現, supporting_scene_ids: [s03, s04, s07, s08]}
@@ -33,16 +39,19 @@ scenes:
         speaker: narrator
         spans: [{text: 今日, reading: きょう}, {text: はユキがミナの}, {text: 家, reading: いえ}, {text: に}, {text: 来, reading: き}, {text: ます。}, {text: 三時, reading: さんじ}, {text: に}, {text: 来, reading: き}, {text: ます。}]
         spoken: きょうはユキがミナのいえにきます。さんじにきます。
+        romaji: kyō wa Yuki ga Mina no ie ni kimasu. sanji ni kimasu.
         translation_zh_tw: 今天優希要來米娜家。她三點會到。
       - id: s01-l02
         speaker: narrator
         spans: [{text: ミナは}, {text: 時計, reading: とけい}, {text: を}, {text: 見, reading: み}, {text: ます。}, {text: 今, reading: いま}, {text: は}, {text: 二時, reading: にじ}, {text: です。}]
         spoken: ミナはとけいをみます。いまはにじです。
+        romaji: Mina wa tokei o mimasu. ima wa niji desu.
         translation_zh_tw: 米娜看了時鐘。現在是兩點。
       - id: s01-l03
         speaker: mina
         spans: [{text: 今, reading: いま}, {text: 、}, {text: 机, reading: つくえ}, {text: を}, {text: 片付, reading: かたづ}, {text: けます。}]
         spoken: いま、つくえをかたづけます。
+        romaji: ima, tsukue o katazukemasu.
         translation_zh_tw: 現在來整理桌子。
   - id: s02
     image: images/0009/s02.webp
@@ -60,6 +69,7 @@ scenes:
         speaker: narrator
         spans: [{text: ミナは}, {text: 本, reading: ほん}, {text: と}, {text: 紙, reading: かみ}, {text: を}, {text: 片付, reading: かたづ}, {text: けます。}, {text: 本, reading: ほん}, {text: は}, {text: 窓, reading: まど}, {text: の}, {text: 下, reading: した}, {text: に}, {text: 置, reading: お}, {text: きます。}]
         spoken: ミナはほんとかみをかたづけます。ほんはまどのしたにおきます。
+        romaji: Mina wa hon to kami o katazukemasu. hon wa mado no shita ni okimasu.
         translation_zh_tw: 米娜把書和紙收好。她把書放在窗戶下方。
   - id: s03
     image: images/0009/s03.webp
@@ -77,16 +87,19 @@ scenes:
         speaker: narrator
         spans: [{text: ミナは}, {text: 台所, reading: だいどころ}, {text: からカップを}, {text: 二, reading: ふた}, {text: つ}, {text: 持, reading: も}, {text: って}, {text: 来, reading: き}, {text: ます。}]
         spoken: ミナはだいどころからカップをふたつもってきます。
+        romaji: Mina wa daidokoro kara kappu o futatsu motte kimasu.
         translation_zh_tw: 米娜從廚房拿來兩個杯子。
       - id: s03-l02
         speaker: narrator
         spans: [{text: 白, reading: しろ}, {text: いカップと}, {text: 青, reading: あお}, {text: いカップです。}]
         spoken: しろいカップとあおいカップです。
+        romaji: shiroi kappu to aoi kappu desu.
         translation_zh_tw: 一個是白色杯子，一個是藍色杯子。
       - id: s03-l03
         speaker: narrator
         spans: [{text: 二, reading: ふた}, {text: つのカップを}, {text: 机, reading: つくえ}, {text: の}, {text: 上, reading: うえ}, {text: に}, {text: 置, reading: お}, {text: きます。}]
         spoken: ふたつのカップをつくえのうえにおきます。
+        romaji: futatsu no kappu o tsukue no ue ni okimasu.
         translation_zh_tw: 她把兩個杯子放在桌上。
   - id: s04
     image: images/0009/s04.webp
@@ -104,11 +117,13 @@ scenes:
         speaker: narrator
         spans: [{text: ミナは}, {text: 小, reading: ちい}, {text: さいケーキを}, {text: 一, reading: ひと}, {text: つ}, {text: 持, reading: も}, {text: って}, {text: 来, reading: き}, {text: ます。}]
         spoken: ミナはちいさいケーキをひとつもってきます。
+        romaji: Mina wa chiisai kēki o hitotsu motte kimasu.
         translation_zh_tw: 米娜拿來一個小蛋糕。
       - id: s04-l03
         speaker: narrator
         spans: [{text: ミナは}, {text: 時計, reading: とけい}, {text: を}, {text: 見, reading: み}, {text: て、ユキを}, {text: 待, reading: ま}, {text: ちます。}]
         spoken: ミナはとけいをみて、ユキをまちます。
+        romaji: Mina wa tokei o mite, Yuki o machimasu.
         translation_zh_tw: 米娜看著時鐘，等優希到來。
   - id: s05
     image: images/0009/s05.webp
@@ -126,11 +141,13 @@ scenes:
         speaker: narrator
         spans: [{text: 時計, reading: とけい}, {text: は}, {text: 三時, reading: さんじ}, {text: です。}, {text: 玄関, reading: げんかん}, {text: のベルが}, {text: 鳴, reading: な}, {text: ります。}]
         spoken: とけいはさんじです。げんかんのベルがなります。
+        romaji: tokei wa sanji desu. genkan no beru ga narimasu.
         translation_zh_tw: 時鐘正好三點。玄關的門鈴響了。
       - id: s05-l02
         speaker: narrator
         spans: [{text: ミナは}, {text: 玄関, reading: げんかん}, {text: へ}, {text: 行, reading: い}, {text: き、ドアを}, {text: 開, reading: あ}, {text: けます。}]
         spoken: ミナはげんかんへいき、ドアをあけます。
+        romaji: Mina wa genkan e iki, doa o akemasu.
         translation_zh_tw: 米娜走到玄關，把門打開。
   - id: s06
     image: images/0009/s06.webp
@@ -148,16 +165,19 @@ scenes:
         speaker: narrator
         spans: [{text: ドアの}, {text: 前, reading: まえ}, {text: にユキがいます。ユキは}, {text: 白, reading: しろ}, {text: い}, {text: 花, reading: はな}, {text: と}, {text: 赤, reading: あか}, {text: い}, {text: 花, reading: はな}, {text: を}, {text: 持, reading: も}, {text: っています。}]
         spoken: ドアのまえにユキがいます。ユキはしろいはなとあかいはなをもっています。
+        romaji: doa no mae ni Yuki ga imasu. Yuki wa shiroi hana to akai hana o motte imasu.
         translation_zh_tw: 優希站在門前。她拿著白色和紅色的花。
       - id: s06-l02
         speaker: yuki
         spans: [{text: ミナさん、こんにちは。この}, {text: 花, reading: はな}, {text: を}, {text: 持, reading: も}, {text: って}, {text: 来, reading: き}, {text: ました。}]
         spoken: ミナさん、こんにちは。このはなをもってきました。
+        romaji: Mina-san, konnichiwa. kono hana o motte kimashita.
         translation_zh_tw: 米娜，你好。我帶了這束花來。
       - id: s06-l03
         speaker: mina
         spans: [{text: ユキさん、ありがとう。}]
         spoken: ユキさん、ありがとう。
+        romaji: Yuki-san, arigatō.
         translation_zh_tw: 優希，謝謝你。
   - id: s07
     image: images/0009/s07.webp
@@ -175,16 +195,19 @@ scenes:
         speaker: narrator
         spans: [{text: ミナとユキは}, {text: 机, reading: つくえ}, {text: の}, {text: 前, reading: まえ}, {text: に}, {text: 座, reading: すわ}, {text: ります。}]
         spoken: ミナとユキはつくえのまえにすわります。
+        romaji: Mina to Yuki wa tsukue no mae ni suwarimasu.
         translation_zh_tw: 兩人在桌前坐下。
       - id: s07-l02
         speaker: narrator
         spans: [{text: ミナは}, {text: 二, reading: ふた}, {text: つのカップにコーヒーを}, {text: 入, reading: い}, {text: れます。}]
         spoken: ミナはふたつのカップにコーヒーをいれます。
+        romaji: Mina wa futatsu no kappu ni kōhī o iremasu.
         translation_zh_tw: 米娜把咖啡倒進兩個杯子裡。
       - id: s07-l03
         speaker: narrator
         spans: [{text: ミナとユキはコーヒーを}, {text: 飲, reading: の}, {text: んで、}, {text: 話, reading: はな}, {text: します。}]
         spoken: ミナとユキはコーヒーをのんで、はなします。
+        romaji: Mina to Yuki wa kōhī o nonde, hanashimasu.
         translation_zh_tw: 兩人喝著咖啡聊天。
   - id: s08
     image: images/0009/s08.webp
@@ -202,14 +225,17 @@ scenes:
         speaker: narrator
         spans: [{text: ミナはケーキを}, {text: 二, reading: ふた}, {text: つに}, {text: 切, reading: き}, {text: ります。ミナとユキはケーキを}, {text: 食, reading: た}, {text: べます。}]
         spoken: ミナはケーキをふたつにきります。ミナとユキはケーキをたべます。
+        romaji: Mina wa kēki o futatsu ni kirimasu. Mina to Yuki wa kēki o tabemasu.
         translation_zh_tw: 米娜把蛋糕切成兩份。兩人一起吃蛋糕。
       - id: s08-l02
         speaker: yuki
         spans: [{text: おいしいです。}]
         spoken: おいしいです。
+        romaji: oishii desu.
         translation_zh_tw: 真好吃。
       - id: s08-l03
         speaker: mina
         spans: [{text: また}, {text: 一緒, reading: いっしょ}, {text: に}, {text: 食, reading: た}, {text: べましょう。}]
         spoken: またいっしょにたべましょう。
+        romaji: mata issho ni tabemashō.
         translation_zh_tw: 下次再一起吃吧。

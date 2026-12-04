@@ -1,4 +1,4 @@
-schema_version: 1
+schema_version: 2
 id: "0008"
 batch: batch-0001
 level: 0A
@@ -6,6 +6,12 @@ slug: shashin-o-torimasu
 title: しゃしんを とります
 summary_zh_tw: 健帶著相機走在商店街，依序拍下紅色郵筒、藍色腳踏車與麵包，接著應米娜的請求拍她與小麥，最後查看當天四張照片。
 speakers: [narrator, ken, mina]
+vocabulary:
+  - {surface: カメラ, reading: かめら, romaji: kamera, lemma: カメラ, translation_zh_tw: 相機, scene_id: s01}
+  - {surface: 写真, reading: しゃしん, romaji: shashin, lemma: 写真, translation_zh_tw: 照片, scene_id: s01}
+  - {surface: ポスト, reading: ぽすと, romaji: posuto, lemma: ポスト, translation_zh_tw: 郵筒, scene_id: s02}
+  - {surface: 自転車, reading: じてんしゃ, romaji: jitensha, lemma: 自転車, translation_zh_tw: 自行車, scene_id: s03}
+  - {surface: 撮ります, reading: とります, romaji: torimasu, lemma: 撮る, translation_zh_tw: 拍攝, scene_id: s02}
 lexical_exceptions:
   - {lemma: カメラ, reason: 貫穿全書並連結拍攝與最後回看的核心物件, supporting_scene_ids: [s01, s02, s03, s04, s05, s06, s07, s08]}
   - {lemma: 撮る, reason: 本書練習「写真を撮ります」所需的核心及物動作, supporting_scene_ids: [s01, s02, s03, s04, s06, s07]}
@@ -29,11 +35,13 @@ scenes:
         speaker: narrator
         spans: [{text: ケンはカメラを}, {text: 持, reading: も}, {text: って、}, {text: 店, reading: みせ}, {text: が}, {text: 多, reading: おお}, {text: い}, {text: 道, reading: みち}, {text: をゆっくり}, {text: 歩, reading: ある}, {text: きます。}]
         spoken: ケンはカメラをもって、みせがおおいみちをゆっくりあるきます。
+        romaji: Ken wa kamera o motte, mise ga ōi michi o yukkuri arukimasu.
         translation_zh_tw: 健帶著相機，慢慢走在店家很多的街道上。
       - id: s01-l02
         speaker: ken
         spans: [{text: 今日, reading: きょう}, {text: は}, {text: 写真, reading: しゃしん}, {text: を}, {text: 撮, reading: と}, {text: ります。}]
         spoken: きょうはしゃしんをとります。
+        romaji: kyō wa shashin o torimasu.
         translation_zh_tw: 今天要來拍照。
   - id: s02
     image: images/0008/s02.webp
@@ -51,11 +59,13 @@ scenes:
         speaker: narrator
         spans: [{text: 道, reading: みち}, {text: の}, {text: 左, reading: ひだり}, {text: に、}, {text: 赤, reading: あか}, {text: いポストがあります。ケンは}, {text: 前, reading: まえ}, {text: で}, {text: 止, reading: と}, {text: まります。}]
         spoken: みちのひだりに、あかいポストがあります。ケンはまえでとまります。
+        romaji: michi no hidari ni, akai posuto ga arimasu. Ken wa mae de tomarimasu.
         translation_zh_tw: 街道左邊有一座紅色郵筒。健停在它前面。
       - id: s02-l02
         speaker: ken
         spans: [{text: 赤, reading: あか}, {text: がきれいです。}, {text: 写真, reading: しゃしん}, {text: を}, {text: 撮, reading: と}, {text: ります。}]
         spoken: あかがきれいです。しゃしんをとります。
+        romaji: aka ga kirei desu. shashin o torimasu.
         translation_zh_tw: 紅色很漂亮，我來拍一張。
   - id: s03
     image: images/0008/s03.webp
@@ -73,16 +83,19 @@ scenes:
         speaker: narrator
         spans: [{text: 店, reading: みせ}, {text: の}, {text: 前, reading: まえ}, {text: に}, {text: 青, reading: あお}, {text: い}, {text: 自転車, reading: じてんしゃ}, {text: があります。}]
         spoken: みせのまえにあおいじてんしゃがあります。
+        romaji: mise no mae ni aoi jitensha ga arimasu.
         translation_zh_tw: 店門前有一輛藍色腳踏車。
       - id: s03-l02
         speaker: narrator
         spans: [{text: ケンは}, {text: 自転車, reading: じてんしゃ}, {text: の}, {text: 前, reading: まえ}, {text: に}, {text: 立, reading: た}, {text: ち、}, {text: 写真, reading: しゃしん}, {text: を}, {text: 撮, reading: と}, {text: ります。}]
         spoken: ケンはじてんしゃのまえにたち、しゃしんをとります。
+        romaji: Ken wa jitensha no mae ni tachi, shashin o torimasu.
         translation_zh_tw: 健站在腳踏車前拍照。
       - id: s03-l03
         speaker: ken
         spans: [{text: この}, {text: 青, reading: あお}, {text: もいいです。}]
         spoken: このあおもいいです。
+        romaji: kono ao mo ii desu.
         translation_zh_tw: 這個藍色也很好看。
   - id: s04
     image: images/0008/s04.webp
@@ -100,11 +113,13 @@ scenes:
         speaker: narrator
         spans: [{text: パンの}, {text: 店, reading: みせ}, {text: の}, {text: 窓, reading: まど}, {text: に、}, {text: 大, reading: おお}, {text: きいパンと}, {text: 小, reading: ちい}, {text: さいパンがあります。}]
         spoken: パンのみせのまどに、おおきいパンとちいさいパンがあります。
+        romaji: pan no mise no mado ni, ōkii pan to chiisai pan ga arimasu.
         translation_zh_tw: 麵包店的櫥窗裡有大麵包和小麵包。
       - id: s04-l02
         speaker: narrator
         spans: [{text: ケンはパンの}, {text: 写真, reading: しゃしん}, {text: も}, {text: 撮, reading: と}, {text: ります。}]
         spoken: ケンはパンのしゃしんもとります。
+        romaji: Ken wa pan no shashin mo torimasu.
         translation_zh_tw: 健也拍下麵包的照片。
   - id: s05
     image: images/0008/s05.webp
@@ -122,11 +137,13 @@ scenes:
         speaker: narrator
         spans: [{text: 少, reading: すこ}, {text: し}, {text: 歩, reading: ある}, {text: くと、ミナが}, {text: 店, reading: みせ}, {text: の}, {text: 前, reading: まえ}, {text: にいます。}]
         spoken: すこしあるくと、ミナがみせのまえにいます。
+        romaji: sukoshi aruku to, Mina ga mise no mae ni imasu.
         translation_zh_tw: 再走一會兒，米娜就在一家店前。
       - id: s05-l02
         speaker: narrator
         spans: [{text: 足, reading: あし}, {text: の}, {text: 前, reading: まえ}, {text: にムギが}, {text: 座, reading: すわ}, {text: っています。ケンはミナとムギを}, {text: 見, reading: み}, {text: つけます。}]
         spoken: あしのまえにムギがすわっています。ケンはミナとムギをみつけます。
+        romaji: ashi no mae ni Mugi ga suwatte imasu. Ken wa Mina to Mugi o mitsukemasu.
         translation_zh_tw: 小麥坐在她腳邊。健看見了米娜和小麥。
   - id: s06
     image: images/0008/s06.webp
@@ -144,11 +161,13 @@ scenes:
         speaker: narrator
         spans: [{text: ミナはムギを}, {text: 抱, reading: だ}, {text: きます。}]
         spoken: ミナはムギをだきます。
+        romaji: Mina wa Mugi o dakimasu.
         translation_zh_tw: 米娜輕輕抱起小麥。
       - id: s06-l02
         speaker: mina
         spans: [{text: ケンさん、ムギと}, {text: 一緒, reading: いっしょ}, {text: の}, {text: 写真, reading: しゃしん}, {text: を}, {text: 撮, reading: と}, {text: ってください。}]
         spoken: ケンさん、ムギといっしょのしゃしんをとってください。
+        romaji: Ken-san, Mugi to issho no shashin o totte kudasai.
         translation_zh_tw: 健，請幫我和小麥拍一張照片。
   - id: s07
     image: images/0008/s07.webp
@@ -166,16 +185,19 @@ scenes:
         speaker: narrator
         spans: [{text: ミナとムギはカメラを}, {text: 見, reading: み}, {text: ます。}]
         spoken: ミナとムギはカメラをみます。
+        romaji: Mina to Mugi wa kamera o mimasu.
         translation_zh_tw: 米娜和小麥看著相機。
       - id: s07-l02
         speaker: narrator
         spans: [{text: ケンはミナとムギの}, {text: 写真, reading: しゃしん}, {text: を}, {text: 撮, reading: と}, {text: ります。}]
         spoken: ケンはミナとムギのしゃしんをとります。
+        romaji: Ken wa Mina to Mugi no shashin o torimasu.
         translation_zh_tw: 健拍下米娜和小麥的照片。
       - id: s07-l03
         speaker: mina
         spans: [{text: ありがとう。}]
         spoken: ありがとう。
+        romaji: arigatō.
         translation_zh_tw: 謝謝。
   - id: s08
     image: images/0008/s08.webp
@@ -193,14 +215,17 @@ scenes:
         speaker: narrator
         spans: [{text: ケンはカメラで}, {text: 写真, reading: しゃしん}, {text: を}, {text: 見, reading: み}, {text: ます。}]
         spoken: ケンはカメラでしゃしんをみます。
+        romaji: Ken wa kamera de shashin o mimasu.
         translation_zh_tw: 健查看相機畫面。
       - id: s08-l02
         speaker: narrator
         spans: [{text: 赤, reading: あか}, {text: いポスト、}, {text: 青, reading: あお}, {text: い}, {text: 自転車, reading: じてんしゃ}, {text: 、パン、ミナとムギの}, {text: 写真, reading: しゃしん}, {text: があります。}]
         spoken: あかいポスト、あおいじてんしゃ、パン、ミナとムギのしゃしんがあります。
+        romaji: akai posuto, aoi jitensha, pan, Mina to Mugi no shashin ga arimasu.
         translation_zh_tw: 畫面排列著紅色郵筒、藍色腳踏車、麵包，以及米娜和小麥的照片。
       - id: s08-l03
         speaker: ken
         spans: [{text: どの}, {text: 写真, reading: しゃしん}, {text: もいいです。}]
         spoken: どのしゃしんもいいです。
+        romaji: dono shashin mo ii desu.
         translation_zh_tw: 每一張照片都很好。
