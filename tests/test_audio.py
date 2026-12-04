@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import importlib
 import importlib.util
 import io
@@ -86,6 +87,40 @@ class ClippedNemoClient(RecordingNemoClient):
         return pcm16_wav_bytes([32_767, -32_768] * 240)
 
 
+def one_line_book():
+    book = load_book(PROJECT_ROOT / "books/level-0a/batch-0001/0001-asa-desu/book.yaml")
+    source_scene = book.scenes[0].model_copy(update={"lines": (book.scenes[0].lines[0],)})
+    return book.model_copy(update={"scenes": (source_scene,)})
+
+
+def stable_json_sha256(value: object) -> str:
+    payload = json.dumps(
+        value,
+        ensure_ascii=False,
+        sort_keys=True,
+        separators=(",", ":"),
+    ).encode("utf-8")
+    return hashlib.sha256(payload).hexdigest()
+
+
+def tamper_audit_field(audit: dict[str, object], field: str) -> None:
+    replacements: dict[str, object] = {
+        "schema_version": 2,
+        "engine_digest": "sha256:" + "0" * 64,
+        "speaker_uuid": "tampered-speaker",
+        "style_id": 99999,
+        "source_text": "たむぱー",
+        "spoken_text": "たむぱー",
+        "applied_pronunciation_rules": ["tampered-rule"],
+    }
+    if field == "query":
+        query = audit[field]
+        assert isinstance(query, dict)
+        query["kana"] = "タムパー'"
+        return
+    audit[field] = replacements[field]
+
+
 def test_synthesize_story_keeps_line_order_applies_pass_parameters_and_reuses_cache(
     tmp_path: Path,
 ) -> None:
@@ -129,6 +164,27 @@ def test_synthesize_story_keeps_line_order_applies_pass_parameters_and_reuses_ca
     assert [line.reused for line in second.lines] == [True, True]
     assert len(client.audio_query_calls) == 2
     assert len(client.synthesis_calls) == 2
+
+
+def test_synthesize_story_rejects_an_unknown_runtime_pass(tmp_path: Path) -> None:
+    audio = importlib.import_module("jgr.audio")
+    client = RecordingNemoClient()
+
+    with pytest.raises(
+        ValueError,
+        match="story pass.*guided_story.*listening_story",
+    ):
+        audio.synthesize_story(
+            one_line_book(),
+            pass_name="preview",
+            cast=load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml"),
+            artifact_root=tmp_path,
+            client=client,
+            pronunciation_dictionary=None,
+        )
+
+    assert client.audio_query_calls == []
+    assert client.synthesis_calls == []
 
 
 def test_pronunciation_dictionary_applies_longest_exact_match_first() -> None:
@@ -356,6 +412,125 @@ def test_synthesis_rejects_a_different_hash_at_the_same_cache_path(tmp_path: Pat
         )
 
 
+def test_synthesis_audit_binds_the_full_query(tmp_path: Path) -> None:
+    audio = importlib.import_module("jgr.audio")
+    build = audio.synthesize_story(
+        one_line_book(),
+        pass_name="guided_story",
+        cast=load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml"),
+        artifact_root=tmp_path,
+        client=RecordingNemoClient(),
+        pronunciation_dictionary=None,
+    )
+
+    audit = json.loads(build.lines[0].query_path.read_text(encoding="utf-8"))
+
+    assert audit.get("query_sha256") == stable_json_sha256(audit["query"])
+
+
+def test_synthesis_rejects_query_and_digest_tampering_with_original_cache_identity(
+    tmp_path: Path,
+) -> None:
+    audio = importlib.import_module("jgr.audio")
+    client = RecordingNemoClient()
+    cast = load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml")
+    book = one_line_book()
+    build = audio.synthesize_story(
+        book,
+        pass_name="guided_story",
+        cast=cast,
+        artifact_root=tmp_path,
+        client=client,
+        pronunciation_dictionary=None,
+    )
+    line = build.lines[0]
+    audit = json.loads(line.query_path.read_text(encoding="utf-8"))
+    recorded_cache_key = audit["cache_key"]
+    recorded_wav_sha256 = audit["wav_sha256"]
+    audit["query"]["kana"] = "タムパー'"
+    audit["query_sha256"] = stable_json_sha256(audit["query"])
+    assert audit["cache_key"] == recorded_cache_key
+    assert audit["wav_sha256"] == recorded_wav_sha256
+    line.query_path.write_text(
+        json.dumps(audit, ensure_ascii=False, sort_keys=True, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+    with pytest.raises(ValueError, match="Cache key collision"):
+        audio.synthesize_story(
+            book,
+            pass_name="guided_story",
+            cast=cast,
+            artifact_root=tmp_path,
+            client=client,
+            pronunciation_dictionary=None,
+        )
+
+    assert len(client.audio_query_calls) == 1
+    assert len(client.synthesis_calls) == 1
+
+
+@pytest.mark.parametrize(
+    "field",
+    [
+        "schema_version",
+        "engine_digest",
+        "speaker_uuid",
+        "style_id",
+        "source_text",
+        "spoken_text",
+        "applied_pronunciation_rules",
+        "query",
+    ],
+)
+@pytest.mark.parametrize("mutation", ["tamper", "omit"])
+def test_synthesis_rejects_incomplete_or_tampered_cached_audit_provenance(
+    tmp_path: Path,
+    field: str,
+    mutation: str,
+) -> None:
+    audio = importlib.import_module("jgr.audio")
+    client = RecordingNemoClient()
+    cast = load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml")
+    book = one_line_book()
+    first = audio.synthesize_story(
+        book,
+        pass_name="guided_story",
+        cast=cast,
+        artifact_root=tmp_path,
+        client=client,
+        pronunciation_dictionary=None,
+    )
+    line = first.lines[0]
+    audit = json.loads(line.query_path.read_text(encoding="utf-8"))
+    recorded_cache_key = audit["cache_key"]
+    recorded_wav_sha256 = audit["wav_sha256"]
+    if mutation == "omit":
+        audit.pop(field)
+    else:
+        tamper_audit_field(audit, field)
+    assert audit["cache_key"] == recorded_cache_key
+    assert audit["wav_sha256"] == recorded_wav_sha256
+    assert audio.sha256_file(line.path) == recorded_wav_sha256
+    line.query_path.write_text(
+        json.dumps(audit, ensure_ascii=False, sort_keys=True, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+    with pytest.raises(ValueError, match=rf"Cached audio audit.*{field}"):
+        audio.synthesize_story(
+            book,
+            pass_name="guided_story",
+            cast=cast,
+            artifact_root=tmp_path,
+            client=client,
+            pronunciation_dictionary=None,
+        )
+
+    assert len(client.audio_query_calls) == 1
+    assert len(client.synthesis_calls) == 1
+
+
 def test_vocabulary_audio_uses_narrator_and_canonical_readings(tmp_path: Path) -> None:
     audio = importlib.import_module("jgr.audio")
     synthesize_vocabulary = getattr(audio, "synthesize_vocabulary", None)
@@ -436,6 +611,79 @@ def test_normalize_story_build_preserves_query_and_cache_provenance(tmp_path: Pa
         assert result.duration_seconds == report.duration_seconds
         assert report.sample_rate == 48_000
         assert report.channels == 1
+
+
+def test_normalize_story_build_rejects_a_mutated_recorded_source(tmp_path: Path) -> None:
+    audio = importlib.import_module("jgr.audio")
+    build = audio.synthesize_story(
+        one_line_book(),
+        pass_name="guided_story",
+        cast=load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml"),
+        artifact_root=tmp_path,
+        client=RecordingNemoClient(),
+        pronunciation_dictionary=None,
+    )
+    source = build.lines[0]
+    source.path.write_bytes(pcm16_wav_bytes([2000, -2000] * 240))
+
+    with pytest.raises(ValueError, match="Source audio has a different SHA-256"):
+        audio.normalize_story_build(
+            build,
+            tmp_path,
+            load_video_profile(PROJECT_ROOT / "config/video.yaml"),
+        )
+
+    assert not (source.path.parent.with_name("guided_story-normalized") / source.path.name).exists()
+
+
+def test_normalize_story_build_never_replaces_a_different_destination(tmp_path: Path) -> None:
+    audio = importlib.import_module("jgr.audio")
+    build = audio.synthesize_story(
+        one_line_book(),
+        pass_name="guided_story",
+        cast=load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml"),
+        artifact_root=tmp_path,
+        client=RecordingNemoClient(),
+        pronunciation_dictionary=None,
+    )
+    source = build.lines[0]
+    destination = source.path.parent.with_name("guided_story-normalized") / source.path.name
+    write_pcm16_wav(destination, [2000, -2000] * 480, sample_rate=48_000)
+    original_bytes = destination.read_bytes()
+    original_sha256 = audio.sha256_file(destination)
+
+    with pytest.raises(ValueError, match="Normalized audio destination has a different SHA-256"):
+        audio.normalize_story_build(
+            build,
+            tmp_path,
+            load_video_profile(PROJECT_ROOT / "config/video.yaml"),
+        )
+
+    assert destination.read_bytes() == original_bytes
+    assert audio.sha256_file(destination) == original_sha256
+
+
+def test_normalize_story_build_reuses_an_identical_destination(tmp_path: Path) -> None:
+    audio = importlib.import_module("jgr.audio")
+    build = audio.synthesize_story(
+        one_line_book(),
+        pass_name="guided_story",
+        cast=load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml"),
+        artifact_root=tmp_path,
+        client=RecordingNemoClient(),
+        pronunciation_dictionary=None,
+    )
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    first = audio.normalize_story_build(build, tmp_path, profile)
+    destination = first.lines[0].path
+    first_inode = destination.stat().st_ino
+    first_bytes = destination.read_bytes()
+
+    second = audio.normalize_story_build(build, tmp_path, profile)
+
+    assert second.lines[0].sha256 == first.lines[0].sha256
+    assert destination.stat().st_ino == first_inode
+    assert destination.read_bytes() == first_bytes
 
 
 def test_normalize_vocabulary_build_preserves_query_and_cache_provenance(tmp_path: Path) -> None:

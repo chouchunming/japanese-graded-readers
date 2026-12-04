@@ -273,7 +273,20 @@ def normalize_audio(input_path: Path, output_path: Path, profile: VideoProfile) 
             raise ValueError(f"Normalized WAV format mismatch: {temporary}")
         if normalized.clipped or normalized.silence_ratio >= 0.99:
             raise ValueError(f"Normalized WAV failed audio quality checks: {temporary}")
-        os.replace(temporary, output_path)
+        try:
+            os.link(temporary, output_path)
+        except FileExistsError:
+            try:
+                existing = inspect_wav(output_path)
+            except (OSError, ValueError) as error:
+                raise ValueError(
+                    f"Invalid normalized audio destination: {output_path}"
+                ) from error
+            if existing.sha256 != normalized.sha256:
+                raise ValueError(
+                    "Normalized audio destination has a different SHA-256: "
+                    f"{output_path}"
+                )
     except subprocess.CalledProcessError as error:
         detail = error.stderr.strip()[-1000:]
         raise RuntimeError(f"ffmpeg audio normalization failed: {detail}") from error
@@ -306,6 +319,26 @@ def _cache_key(
     return hashlib.sha256(serialized).hexdigest()
 
 
+def _stable_json_sha256(value: object) -> str:
+    serialized = json.dumps(
+        value,
+        ensure_ascii=False,
+        sort_keys=True,
+        separators=(",", ":"),
+    ).encode("utf-8")
+    return hashlib.sha256(serialized).hexdigest()
+
+
+def _query_bound_cache_key(*, request_cache_key: str, query_sha256: str) -> str:
+    binding = _stable_json_sha256(
+        {
+            "request_cache_key": request_cache_key,
+            "query_sha256": query_sha256,
+        }
+    )
+    return request_cache_key[:12] + binding[:52]
+
+
 def _atomic_write(path: Path, payload: bytes) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     descriptor, temporary_name = tempfile.mkstemp(prefix=f".{path.name}.", dir=path.parent)
@@ -334,40 +367,77 @@ def _synthesize_clip(
 ) -> _ClipArtifact:
     pronunciation_override = spoken_text if spoken_text != source_text else None
     overrides = parameters.query_overrides()
-    cache_key = _cache_key(
+    request_cache_key = _cache_key(
         engine_digest=engine_digest,
         style_id=assignment.style_id,
         spoken_text=spoken_text,
         pronunciation_override=pronunciation_override,
         query_overrides=overrides,
     )
-    stem = f"{clip_id}-{cache_key[:12]}"
+    stem = f"{clip_id}-{request_cache_key[:12]}"
     wav_path = output_dir / f"{stem}.wav"
     query_path = output_dir / f"{stem}.query.json"
     wav_exists = wav_path.is_file()
     query_exists = query_path.is_file()
     if wav_exists != query_exists:
         raise ValueError(f"Incomplete cached audio artifact pair for {clip_id}")
-    reused = wav_exists and query_exists
+    cached = wav_exists and query_exists
+    reused = False
     query: dict[str, Any] | None = None
-    if reused:
+    if cached:
         try:
             audit = json.loads(query_path.read_text(encoding="utf-8"))
-            recorded_key = audit["cache_key"]
-            recorded_sha256 = audit["wav_sha256"]
-        except (KeyError, TypeError, json.JSONDecodeError) as error:
+        except json.JSONDecodeError as error:
             raise ValueError(f"Invalid cached audio audit: {query_path}") from error
-        if recorded_key != cache_key:
-            raise ValueError(f"Cache key collision for {clip_id}: {recorded_key}")
+        if not isinstance(audit, dict):
+            raise ValueError(f"Invalid cached audio audit: {query_path}")
         actual_sha256 = sha256_file(wav_path)
-        if recorded_sha256 != actual_sha256:
-            raise ValueError(
-                f"Cached audio has a different SHA-256 for {clip_id}: "
-                f"{recorded_sha256} != {actual_sha256}"
-            )
+        expected_audit: dict[str, object] = {
+            "schema_version": 1,
+            "wav_sha256": actual_sha256,
+            "engine_digest": engine_digest,
+            "speaker_uuid": assignment.speaker_uuid,
+            "style_id": assignment.style_id,
+            "source_text": source_text,
+            "spoken_text": spoken_text,
+            "applied_pronunciation_rules": list(applied_pronunciation_rules),
+        }
+        for field, expected in expected_audit.items():
+            actual = audit.get(field)
+            if type(actual) is not type(expected) or actual != expected:
+                if field == "wav_sha256":
+                    raise ValueError(
+                        f"Cached audio has a different SHA-256 for {clip_id}: "
+                        f"{actual} != {expected}"
+                    )
+                raise ValueError(f"Cached audio audit mismatch for {clip_id}: {field}")
+        recorded_query = audit.get("query")
+        if not isinstance(recorded_query, dict):
+            raise ValueError(f"Cached audio audit mismatch for {clip_id}: query")
+        if any(recorded_query.get(key) != value for key, value in overrides.items()):
+            raise ValueError(f"Cached audio audit mismatch for {clip_id}: query")
+        recorded_query_sha256 = audit.get("query_sha256")
+        if (
+            not isinstance(recorded_query_sha256, str)
+            or recorded_query_sha256 != _stable_json_sha256(recorded_query)
+        ):
+            raise ValueError(f"Cached audio audit mismatch for {clip_id}: query")
+        cache_key = _query_bound_cache_key(
+            request_cache_key=request_cache_key,
+            query_sha256=recorded_query_sha256,
+        )
+        recorded_cache_key = audit.get("cache_key")
+        if not isinstance(recorded_cache_key, str) or recorded_cache_key != cache_key:
+            raise ValueError(f"Cache key collision for {clip_id}: {recorded_cache_key}")
+        reused = True
     if not reused:
         query = client.audio_query(spoken_text, assignment.style_id)
         query.update(overrides)
+        query_sha256 = _stable_json_sha256(query)
+        cache_key = _query_bound_cache_key(
+            request_cache_key=request_cache_key,
+            query_sha256=query_sha256,
+        )
         wav = client.synthesize(query, assignment.style_id)
         _atomic_write(wav_path, wav)
     report = inspect_wav(wav_path)
@@ -387,6 +457,7 @@ def _synthesize_clip(
             "spoken_text": spoken_text,
             "applied_pronunciation_rules": list(applied_pronunciation_rules),
             "query": query,
+            "query_sha256": query_sha256,
         }
         _atomic_write(
             query_path,
@@ -434,7 +505,11 @@ def _parameters_for_story_pass(
 ) -> VoicePassParameters:
     if pass_name == "guided_story":
         return cast.passes.guided_story
-    return cast.passes.listening_story
+    if pass_name == "listening_story":
+        return cast.passes.listening_story
+    raise ValueError(
+        f"Unknown story pass {pass_name!r}; expected guided_story or listening_story"
+    )
 
 
 def synthesize_story(
@@ -587,18 +662,13 @@ def normalize_story_build(
     output_dir = (
         artifact_root / "audio" / build.book_id / "v4" / f"{build.pass_name}-normalized"
     )
-    normalized_lines: list[AudioLineArtifact] = []
-    for line in build.lines:
-        report = normalize_audio(line.path, output_dir / line.path.name, profile)
-        normalized_lines.append(
-            replace(
-                line,
-                path=report.path,
-                sha256=report.sha256,
-                duration_seconds=report.duration_seconds,
-            )
-        )
-    return replace(build, lines=tuple(normalized_lines))
+    return replace(
+        build,
+        lines=tuple(
+            _normalize_artifact(line, output_dir=output_dir, profile=profile)
+            for line in build.lines
+        ),
+    )
 
 
 def normalize_vocabulary_build(
@@ -608,17 +678,32 @@ def normalize_vocabulary_build(
 ) -> VocabularyAudioBuild:
     output_dir = artifact_root / "audio" / build.book_id / "v4" / "vocabulary-normalized"
 
-    def normalize_artifact(artifact: VocabularyAudioArtifact) -> VocabularyAudioArtifact:
-        report = normalize_audio(artifact.path, output_dir / artifact.path.name, profile)
-        return replace(
-            artifact,
-            path=report.path,
-            sha256=report.sha256,
-            duration_seconds=report.duration_seconds,
-        )
-
     return replace(
         build,
-        intro=normalize_artifact(build.intro),
-        items=tuple(normalize_artifact(item) for item in build.items),
+        intro=_normalize_artifact(build.intro, output_dir=output_dir, profile=profile),
+        items=tuple(
+            _normalize_artifact(item, output_dir=output_dir, profile=profile)
+            for item in build.items
+        ),
+    )
+
+
+def _normalize_artifact[ArtifactT: (AudioLineArtifact, VocabularyAudioArtifact)](
+    artifact: ArtifactT,
+    *,
+    output_dir: Path,
+    profile: VideoProfile,
+) -> ArtifactT:
+    actual_sha256 = sha256_file(artifact.path)
+    if actual_sha256 != artifact.sha256:
+        raise ValueError(
+            f"Source audio has a different SHA-256: {artifact.path}: "
+            f"{actual_sha256} != {artifact.sha256}"
+        )
+    report = normalize_audio(artifact.path, output_dir / artifact.path.name, profile)
+    return replace(
+        artifact,
+        path=report.path,
+        sha256=report.sha256,
+        duration_seconds=report.duration_seconds,
     )
