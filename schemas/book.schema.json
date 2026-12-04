@@ -35,6 +35,18 @@
           "title": "Id",
           "type": "string"
         },
+        "romaji": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Romaji"
+        },
         "spans": {
           "items": {
             "$ref": "#/$defs/RubySpan"
@@ -181,6 +193,52 @@
       ],
       "title": "SceneSpec",
       "type": "object"
+    },
+    "VocabularySpec": {
+      "additionalProperties": false,
+      "properties": {
+        "lemma": {
+          "title": "Lemma",
+          "type": "string"
+        },
+        "reading": {
+          "title": "Reading",
+          "type": "string"
+        },
+        "romaji": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Romaji"
+        },
+        "scene_id": {
+          "title": "Scene Id",
+          "type": "string"
+        },
+        "surface": {
+          "title": "Surface",
+          "type": "string"
+        },
+        "translation_zh_tw": {
+          "title": "Translation Zh Tw",
+          "type": "string"
+        }
+      },
+      "required": [
+        "surface",
+        "reading",
+        "lemma",
+        "translation_zh_tw",
+        "scene_id"
+      ],
+      "title": "VocabularySpec",
+      "type": "object"
     }
   },
   "additionalProperties": false,
@@ -215,7 +273,10 @@
     },
     "schema_version": {
       "default": 1,
-      "minimum": 1,
+      "enum": [
+        1,
+        2
+      ],
       "title": "Schema Version",
       "type": "integer"
     },
@@ -238,6 +299,14 @@
     "title": {
       "title": "Title",
       "type": "string"
+    },
+    "vocabulary": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/VocabularySpec"
+      },
+      "title": "Vocabulary",
+      "type": "array"
     }
   },
   "required": [

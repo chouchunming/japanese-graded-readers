@@ -40,6 +40,10 @@ class LevelProfile(FrozenModel):
     max_content_exceptions: int = Field(ge=0)
     require_translation: bool
     require_visual_support: bool
+    require_romaji: bool
+    require_kanji_readings: bool
+    romanization_system: Literal["modified_hepburn"]
+    vocabulary_count: CountRange
     allowed_speakers: tuple[str, ...]
     lexicon: tuple[LexiconEntry, ...]
     grammar_ids: tuple[str, ...]

@@ -40,12 +40,103 @@ VALID_BOOK: dict[str, Any] = {
     ],
 }
 
+VALID_V2_BOOK = deepcopy(VALID_BOOK)
+VALID_V2_BOOK.update(
+    schema_version=2,
+    vocabulary=[
+        {
+            "surface": "時計",
+            "reading": "とけい",
+            "romaji": "tokei",
+            "lemma": "時計",
+            "translation_zh_tw": "時鐘",
+            "scene_id": "s01",
+        },
+        {
+            "surface": "朝",
+            "reading": "あさ",
+            "romaji": "asa",
+            "lemma": "朝",
+            "translation_zh_tw": "早晨",
+            "scene_id": "s01",
+        },
+        {
+            "surface": "見ます",
+            "reading": "みます",
+            "romaji": "mimasu",
+            "lemma": "見る",
+            "translation_zh_tw": "看",
+            "scene_id": "s01",
+        },
+        {
+            "surface": "目",
+            "reading": "め",
+            "romaji": "me",
+            "lemma": "目",
+            "translation_zh_tw": "眼睛",
+            "scene_id": "s01",
+        },
+    ],
+)
+VALID_V2_BOOK["scenes"][0]["lines"][0]["romaji"] = "asa desu."
+
 
 def test_valid_book_exposes_display_text() -> None:
     book = BookSpec.model_validate(VALID_BOOK)
 
     assert book.scenes[0].lines[0].display_text == "朝です"
     assert book.scenes[0].continuity.character_details == ()
+
+
+def test_schema_two_book_exposes_reviewed_romaji_and_vocabulary() -> None:
+    book = BookSpec.model_validate(VALID_V2_BOOK)
+    assert book.scenes[0].lines[0].romaji == "asa desu."
+    assert book.vocabulary[0].lemma == "時計"
+    assert book.vocabulary[0].scene_id == "s01"
+
+
+@pytest.mark.parametrize("count", [0, 3, 7])
+def test_schema_two_requires_four_to_six_vocabulary_items(count: int) -> None:
+    value = deepcopy(VALID_V2_BOOK)
+    value["vocabulary"] = (value["vocabulary"] * 2)[:count]
+    with pytest.raises(ValidationError, match="four to six vocabulary items"):
+        BookSpec.model_validate(value)
+
+
+def test_vocabulary_lemma_and_scene_reference_must_be_valid() -> None:
+    duplicate = deepcopy(VALID_V2_BOOK)
+    duplicate["vocabulary"][1]["lemma"] = "時計"
+    with pytest.raises(ValidationError, match="duplicate vocabulary lemma"):
+        BookSpec.model_validate(duplicate)
+    unknown = deepcopy(VALID_V2_BOOK)
+    unknown["vocabulary"][0]["scene_id"] = "s99"
+    with pytest.raises(ValidationError, match="unknown vocabulary scene"):
+        BookSpec.model_validate(unknown)
+
+
+def test_schema_one_rejects_vocabulary() -> None:
+    value = deepcopy(VALID_V2_BOOK)
+    value["schema_version"] = 1
+    with pytest.raises(ValidationError, match="schema 1 does not support vocabulary"):
+        BookSpec.model_validate(value)
+
+
+def test_line_rejects_blank_romaji() -> None:
+    value = deepcopy(VALID_V2_BOOK)
+    value["scenes"][0]["lines"][0]["romaji"] = " "
+    with pytest.raises(ValidationError, match="blank romaji"):
+        BookSpec.model_validate(value)
+
+
+@pytest.mark.parametrize(
+    "field",
+    ["surface", "reading", "romaji", "lemma", "translation_zh_tw", "scene_id"],
+)
+def test_vocabulary_rejects_blank_strings(field: str) -> None:
+    value = deepcopy(VALID_V2_BOOK)
+    value["vocabulary"][0][field] = " "
+    with pytest.raises(ValidationError, match="blank vocabulary field"):
+        BookSpec.model_validate(value)
 
 
 def test_scene_continuity_accepts_canonical_character_location_and_time_ids() -> None:

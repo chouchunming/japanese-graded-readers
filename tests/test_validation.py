@@ -49,6 +49,28 @@ def make_book(*, character_count: int = 200, scene_count: int = 8) -> BookSpec:
     )
 
 
+def make_schema_two_book(*, character_count: int = 200, scene_count: int = 8) -> BookSpec:
+    raw = make_book(character_count=character_count, scene_count=scene_count).model_dump(
+        mode="json"
+    )
+    raw["schema_version"] = 2
+    for scene in raw["scenes"]:
+        for line in scene["lines"]:
+            line["romaji"] = "neko."
+    raw["vocabulary"] = [
+        {
+            "surface": "猫",
+            "reading": "ねこ",
+            "romaji": "neko",
+            "lemma": f"猫-{index}",
+            "translation_zh_tw": f"貓-{index}",
+            "scene_id": raw["scenes"][index - 1]["id"],
+        }
+        for index in range(1, 5)
+    ]
+    return BookSpec.model_validate(raw)
+
+
 @pytest.mark.parametrize(
     ("character_count", "expected_codes"),
     [
@@ -59,7 +81,9 @@ def make_book(*, character_count: int = 200, scene_count: int = 8) -> BookSpec:
     ],
 )
 def test_character_count_boundaries(character_count: int, expected_codes: set[str]) -> None:
-    report = validate_book(make_book(character_count=character_count), load_level_profile("0A"))
+    report = validate_book(
+        make_schema_two_book(character_count=character_count), load_level_profile("0A")
+    )
 
     assert {issue.code for issue in report.errors} == expected_codes
     if expected_codes:
@@ -76,13 +100,87 @@ def test_character_count_boundaries(character_count: int, expected_codes: set[st
     ],
 )
 def test_scene_count_boundaries(scene_count: int, expected_codes: set[str]) -> None:
-    report = validate_book(make_book(scene_count=scene_count), load_level_profile("0A"))
+    report = validate_book(make_schema_two_book(scene_count=scene_count), load_level_profile("0A"))
 
     assert {issue.code for issue in report.errors} == expected_codes
 
 
+def test_level_zero_requires_schema_two_romaji_and_kanji_readings() -> None:
+    raw = make_book().model_dump(mode="json")
+    raw["schema_version"] = 2
+    raw["vocabulary"] = [
+        {
+            "surface": "猫",
+            "reading": "ねこ",
+            "romaji": "neko",
+            "lemma": f"猫-{i}",
+            "translation_zh_tw": "貓",
+            "scene_id": f"s{i:02d}",
+        }
+        for i in range(1, 5)
+    ]
+    for scene in raw["scenes"]:
+        for line in scene["lines"]:
+            line["romaji"] = "neko."
+    raw["scenes"][0]["lines"][0]["romaji"] = None
+    raw["scenes"][1]["lines"][0]["spans"] = [{"text": "猫。"}]
+    report = validate_book(BookSpec.model_validate(raw), load_level_profile("0A"))
+    assert {issue.code for issue in report.errors} >= {
+        "romaji_required",
+        "kanji_reading_required",
+    }
+
+
+@pytest.mark.parametrize("romaji", ["とうきょう", "Tokyo / 東京", "tokei_"])
+def test_level_zero_rejects_noncanonical_romaji_characters(romaji: str) -> None:
+    book = make_schema_two_book()
+    line = book.scenes[0].lines[0].model_copy(update={"romaji": romaji})
+    scene = book.scenes[0].model_copy(update={"lines": (line,)})
+    report = validate_book(
+        book.model_copy(update={"scenes": (scene, *book.scenes[1:])}),
+        load_level_profile("0A"),
+    )
+    assert "romaji_format_invalid" in {issue.code for issue in report.errors}
+
+
+def test_level_zero_policy_errors_use_contract_paths() -> None:
+    profile = load_level_profile("0A")
+    schema_report = validate_book(make_book(), profile)
+    schema_issue = next(
+        issue for issue in schema_report.errors if issue.code == "book_schema_version_required"
+    )
+    assert schema_issue.path == "schema_version"
+
+    book = make_schema_two_book()
+    first_line = book.scenes[0].lines[0].model_copy(update={"romaji": None})
+    first_scene = book.scenes[0].model_copy(update={"lines": (first_line,)})
+    second_line = (
+        book.scenes[1]
+        .lines[0]
+        .model_copy(
+            update={
+                "romaji": "tokei_",
+                "spans": (book.scenes[1].lines[0].spans[0].model_copy(update={"reading": None}),),
+            }
+        )
+    )
+    second_scene = book.scenes[1].model_copy(update={"lines": (second_line,)})
+    invalid_book = book.model_copy(
+        update={
+            "scenes": (first_scene, second_scene, *book.scenes[2:]),
+            "vocabulary": (),
+        }
+    )
+    report = validate_book(invalid_book, profile)
+    issue_paths = {issue.code: issue.path for issue in report.errors}
+    assert issue_paths["romaji_required"] == "scenes[0].lines[0]"
+    assert issue_paths["romaji_format_invalid"] == "scenes[1].lines[0]"
+    assert issue_paths["kanji_reading_required"] == "scenes[1].lines[0]"
+    assert issue_paths["vocabulary_count_invalid"] == "vocabulary"
+
+
 def test_undeclared_speaker_is_reported_even_for_constructed_input() -> None:
-    book = make_book()
+    book = make_schema_two_book()
     scene = book.scenes[0]
     bad_line = scene.lines[0].model_copy(update={"speaker": "ghost"})
     bad_scene = scene.model_copy(update={"lines": (bad_line,)})
@@ -94,7 +192,7 @@ def test_undeclared_speaker_is_reported_even_for_constructed_input() -> None:
 
 
 def test_out_of_lexicon_content_lemma_is_reported() -> None:
-    book = make_book()
+    book = make_schema_two_book()
     scene = book.scenes[0]
     bad_line = scene.lines[0].model_copy(
         update={
@@ -111,7 +209,7 @@ def test_out_of_lexicon_content_lemma_is_reported() -> None:
 
 
 def test_blank_visual_support_and_duplicate_line_ids_are_reported() -> None:
-    book = make_book()
+    book = make_schema_two_book()
     scene = book.scenes[0]
     bad_scene = scene.model_copy(
         update={"visual_zh_tw": " ", "lines": (scene.lines[0], scene.lines[0])}
@@ -126,7 +224,7 @@ def test_blank_visual_support_and_duplicate_line_ids_are_reported() -> None:
 
 
 def test_declared_lexical_exception_allows_content_word() -> None:
-    raw = make_book().model_dump(mode="json")
+    raw = make_schema_two_book().model_dump(mode="json")
     raw["scenes"][0]["lines"][0]["spans"] = [{"text": "宇宙船。"}]
     raw["scenes"][0]["lines"][0]["spoken"] = "うちゅうせん。"
     raw["lexical_exceptions"] = [
@@ -139,7 +237,7 @@ def test_declared_lexical_exception_allows_content_word() -> None:
 
 
 def test_function_words_names_orthographic_variants_and_inflected_exceptions_are_allowed() -> None:
-    raw = make_book().model_dump(mode="json")
+    raw = make_schema_two_book().model_dump(mode="json")
     raw["scenes"][0]["lines"][0]["spans"] = [
         {"text": "ミナは白い靴を履きます。青い空を見て、おいしいパンを食べます。"}
     ]
@@ -159,7 +257,7 @@ def test_function_words_names_orthographic_variants_and_inflected_exceptions_are
 
 
 def test_human_review_warnings_and_notes_are_explicit() -> None:
-    book = make_book()
+    book = make_schema_two_book()
     raw = deepcopy(book.model_dump(mode="json"))
     raw["speakers"] = ["narrator", "mina", "ken", "yuki", "mugi", "sora"]
     for scene in raw["scenes"][:3]:

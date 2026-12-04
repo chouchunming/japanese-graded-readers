@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from datetime import datetime
 from enum import StrEnum
-from typing import Any, Self
+from typing import Any, Literal, Self
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
@@ -35,6 +35,7 @@ class LineSpec(FrozenModel):
     speaker: str
     spans: tuple[RubySpan, ...] = Field(min_length=1)
     spoken: str
+    romaji: str | None = None
     translation_zh_tw: str
 
     @field_validator("id", "speaker", "spoken")
@@ -49,6 +50,13 @@ class LineSpec(FrozenModel):
     def translation_must_not_be_blank(cls, value: str) -> str:
         if not value.strip():
             raise ValueError("blank translation")
+        return value
+
+    @field_validator("romaji")
+    @classmethod
+    def romaji_must_not_be_blank(cls, value: str | None) -> str | None:
+        if value is not None and not value.strip():
+            raise ValueError("blank romaji")
         return value
 
     @property
@@ -101,8 +109,24 @@ class LexicalException(FrozenModel):
         return value
 
 
+class VocabularySpec(FrozenModel):
+    surface: str
+    reading: str
+    romaji: str | None = None
+    lemma: str
+    translation_zh_tw: str
+    scene_id: str
+
+    @field_validator("surface", "reading", "romaji", "lemma", "translation_zh_tw", "scene_id")
+    @classmethod
+    def fields_must_not_be_blank(cls, value: str | None) -> str | None:
+        if value is not None and not value.strip():
+            raise ValueError("blank vocabulary field")
+        return value
+
+
 class BookSpec(FrozenModel):
-    schema_version: int = Field(default=1, ge=1)
+    schema_version: Literal[1, 2] = 1
     id: str
     batch: str
     level: str
@@ -111,6 +135,7 @@ class BookSpec(FrozenModel):
     summary_zh_tw: str
     speakers: tuple[str, ...] = Field(min_length=1)
     lexical_exceptions: tuple[LexicalException, ...] = ()
+    vocabulary: tuple[VocabularySpec, ...] = ()
     scenes: tuple[SceneSpec, ...] = Field(min_length=1)
 
     @field_validator("id", "batch", "level", "slug", "title", "summary_zh_tw")
@@ -137,6 +162,18 @@ class BookSpec(FrozenModel):
             unknown = set(exception.supporting_scene_ids) - known_scenes
             if unknown:
                 raise ValueError(f"unknown supporting scene: {min(unknown)}")
+
+        if self.schema_version == 1 and self.vocabulary:
+            raise ValueError("schema 1 does not support vocabulary")
+        if self.schema_version == 2 and not 4 <= len(self.vocabulary) <= 6:
+            raise ValueError("schema 2 requires four to six vocabulary items")
+
+        vocabulary_lemmas = [item.lemma for item in self.vocabulary]
+        if len(vocabulary_lemmas) != len(set(vocabulary_lemmas)):
+            raise ValueError("duplicate vocabulary lemma")
+        for item in self.vocabulary:
+            if item.scene_id not in known_scenes:
+                raise ValueError(f"unknown vocabulary scene: {item.scene_id}")
         return self
 
 

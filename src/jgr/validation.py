@@ -19,6 +19,7 @@ LEMMA_ALIASES = {
     "あたたかい": "暖かい",
     "おいしい": "美味しい",
 }
+ROMAJI_PATTERN = re.compile(r"[A-Za-zĀĪŪĒŌāīūēō'.,!? -]+")
 
 
 class ValidationIssue(BaseModel):
@@ -67,6 +68,10 @@ def _is_japanese_character(character: str) -> bool:
         or 0xF900 <= codepoint <= 0xFAFF
         or character in {"々", "〆", "ヶ", "ー"}
     )
+
+
+def _contains_kanji(value: str) -> bool:
+    return any(0x3400 <= ord(character) <= 0x9FFF for character in value)
 
 
 def count_japanese_characters(book: BookSpec) -> int:
@@ -172,6 +177,30 @@ def validate_book(book: BookSpec, profile: LevelProfile) -> ValidationReport:
     errors: list[ValidationIssue] = []
     warnings: list[ValidationIssue] = []
     classifications: list[TokenClassification] = []
+
+    if book.schema_version != 2:
+        errors.append(
+            _issue(
+                "schema_version",
+                "book_schema_version_required",
+                f"Level {profile.id} requires book schema version 2",
+                "error",
+            )
+        )
+
+    vocabulary_count = len(book.vocabulary)
+    if not profile.vocabulary_count.min <= vocabulary_count <= profile.vocabulary_count.max:
+        errors.append(
+            _issue(
+                "vocabulary",
+                "vocabulary_count_invalid",
+                (
+                    f"Vocabulary count {vocabulary_count} is outside "
+                    f"{profile.vocabulary_count.min}-{profile.vocabulary_count.max}"
+                ),
+                "error",
+            )
+        )
 
     character_count = count_japanese_characters(book)
     if character_count < profile.character_count.min:
@@ -291,6 +320,39 @@ def validate_book(book: BookSpec, profile: LevelProfile) -> ValidationReport:
             openings.append((scene_path, _first_sentence(scene.lines[0])))
         for line_index, line in enumerate(scene.lines):
             line_path = f"{scene_path}.lines[{line_index}]"
+            if profile.require_romaji:
+                if line.romaji is None or not line.romaji.strip():
+                    errors.append(
+                        _issue(
+                            line_path,
+                            "romaji_required",
+                            "Canonical romaji is required",
+                            "error",
+                        )
+                    )
+                elif ROMAJI_PATTERN.fullmatch(line.romaji) is None:
+                    errors.append(
+                        _issue(
+                            line_path,
+                            "romaji_format_invalid",
+                            (
+                                "Romaji contains characters outside the "
+                                f"{profile.romanization_system} contract"
+                            ),
+                            "error",
+                        )
+                    )
+            if profile.require_kanji_readings and any(
+                _contains_kanji(span.text) and not span.reading for span in line.spans
+            ):
+                errors.append(
+                    _issue(
+                        line_path,
+                        "kanji_reading_required",
+                        "Every span containing kanji requires a reading",
+                        "error",
+                    )
+                )
             if line.speaker not in book.speakers:
                 errors.append(
                     _issue(
