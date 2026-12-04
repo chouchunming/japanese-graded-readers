@@ -2,9 +2,17 @@ from __future__ import annotations
 
 import importlib
 import importlib.util
+from dataclasses import replace
 from pathlib import Path
 
-from jgr.audio import AudioBuild, AudioLineArtifact
+import pytest
+
+from jgr.audio import (
+    AudioBuild,
+    AudioLineArtifact,
+    VocabularyAudioArtifact,
+    VocabularyAudioBuild,
+)
 from jgr.media_config import load_video_profile
 from jgr.models import BookSpec
 
@@ -14,6 +22,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 def two_scene_book() -> BookSpec:
     return BookSpec.model_validate(
         {
+            "schema_version": 2,
             "id": "0001",
             "batch": "batch-0001",
             "level": "0A",
@@ -21,6 +30,40 @@ def two_scene_book() -> BookSpec:
             "title": "時間",
             "summary_zh_tw": "時間測試",
             "speakers": ["narrator"],
+            "vocabulary": [
+                {
+                    "surface": "時計",
+                    "reading": "とけい",
+                    "romaji": "tokei",
+                    "lemma": "時計",
+                    "translation_zh_tw": "時鐘",
+                    "scene_id": "s01",
+                },
+                {
+                    "surface": "朝",
+                    "reading": "あさ",
+                    "romaji": "asa",
+                    "lemma": "朝",
+                    "translation_zh_tw": "早上",
+                    "scene_id": "s01",
+                },
+                {
+                    "surface": "駅",
+                    "reading": "えき",
+                    "romaji": "eki",
+                    "lemma": "駅",
+                    "translation_zh_tw": "車站",
+                    "scene_id": "s02",
+                },
+                {
+                    "surface": "電車",
+                    "reading": "でんしゃ",
+                    "romaji": "densha",
+                    "lemma": "電車",
+                    "translation_zh_tw": "電車",
+                    "scene_id": "s02",
+                },
+            ],
             "scenes": [
                 {
                     "id": "s01",
@@ -30,8 +73,9 @@ def two_scene_book() -> BookSpec:
                         {
                             "id": "s01-l01",
                             "speaker": "narrator",
-                            "spans": [{"text": "朝です。"}],
+                            "spans": [{"text": "朝", "reading": "あさ"}, {"text": "です。"}],
                             "spoken": "あさです。",
+                            "romaji": "asa desu.",
                             "translation_zh_tw": "早上了。",
                         }
                     ],
@@ -44,8 +88,9 @@ def two_scene_book() -> BookSpec:
                         {
                             "id": "s02-l01",
                             "speaker": "narrator",
-                            "spans": [{"text": "駅です。"}],
+                            "spans": [{"text": "駅", "reading": "えき"}, {"text": "です。"}],
                             "spoken": "えきです。",
+                            "romaji": "eki desu.",
                             "translation_zh_tw": "是車站。",
                         }
                     ],
@@ -55,9 +100,9 @@ def two_scene_book() -> BookSpec:
     )
 
 
-def audio_build(pass_name: str) -> AudioBuild:
-    def line(line_id: str, duration: float) -> AudioLineArtifact:
-        path = Path(f"{line_id}.wav")
+def story_audio_build(pass_name: str) -> AudioBuild:
+    def line(line_id: str) -> AudioLineArtifact:
+        path = Path(f"{pass_name}-{line_id}.wav")
         return AudioLineArtifact(
             scene_id=line_id.split("-")[0],
             line_id=line_id,
@@ -69,18 +114,41 @@ def audio_build(pass_name: str) -> AudioBuild:
             path=path,
             query_path=path.with_suffix(".query.json"),
             sha256="b" * 64,
-            duration_seconds=duration,
+            duration_seconds=1.0,
             reused=False,
         )
 
     return AudioBuild(
         book_id="0001",
         pass_name=pass_name,
-        lines=(line("s01-l01", 1.0), line("s02-l01", 1.5)),
+        lines=(line("s01-l01"), line("s02-l01")),
     )
 
 
-def test_two_pass_timeline_is_millisecond_exact_and_monotonic() -> None:
+def vocabulary_audio_build() -> VocabularyAudioBuild:
+    def artifact(item_id: str) -> VocabularyAudioArtifact:
+        path = Path(f"{item_id}.wav")
+        return VocabularyAudioArtifact(
+            item_id=item_id,
+            source_text="test",
+            spoken_text="test",
+            style_id=10003,
+            cache_key="c" * 64,
+            path=path,
+            query_path=path.with_suffix(".query.json"),
+            sha256="d" * 64,
+            duration_seconds=1.0,
+            reused=False,
+        )
+
+    return VocabularyAudioBuild(
+        book_id="0001",
+        intro=artifact("intro"),
+        items=tuple(artifact(f"v{index:02}") for index in range(1, 5)),
+    )
+
+
+def test_semantic_v4_timeline_is_millisecond_exact_and_monotonic() -> None:
     assert importlib.util.find_spec("jgr.timeline") is not None, "timeline module is missing"
     timeline_module = importlib.import_module("jgr.timeline")
     build_timeline = getattr(timeline_module, "build_timeline", None)
@@ -89,30 +157,81 @@ def test_two_pass_timeline_is_millisecond_exact_and_monotonic() -> None:
 
     timeline = build_timeline(
         two_scene_book(),
-        {"preview": audio_build("preview"), "readalong": audio_build("readalong")},
+        {
+            "guided_story": story_audio_build("guided_story"),
+            "listening_story": story_audio_build("listening_story"),
+        },
+        vocabulary_audio_build(),
         profile,
     )
 
-    assert [
-        (
-            cue.kind,
-            cue.pass_name,
-            cue.line_id,
-            cue.start_ms,
-            cue.audio_start_ms,
-            cue.audio_end_ms,
-            cue.end_ms,
-            cue.active_line_id,
-        )
-        for cue in timeline.cues
-    ] == [
-        ("cover", None, None, 0, None, None, 3000, None),
-        ("line", "preview", "s01-l01", 3000, 3350, 4350, 6000, None),
-        ("line", "preview", "s02-l01", 6000, 6350, 7850, 9000, None),
-        ("intermission", None, None, 9000, None, None, 11000, None),
-        ("line", "readalong", "s01-l01", 11000, 11350, 12350, 14000, "s01-l01"),
-        ("line", "readalong", "s02-l01", 14000, 14350, 15850, 17000, "s02-l01"),
-        ("credit", None, None, 17000, None, None, 22000, None),
+    assert [cue.kind for cue in timeline.cues] == [
+        "cover",
+        "guided_story_line",
+        "guided_story_line",
+        "listening_transition",
+        "listening_story_line",
+        "listening_story_line",
+        "vocabulary_intro",
+        "vocabulary_prompt",
+        "vocabulary_reveal",
+        "vocabulary_prompt",
+        "vocabulary_reveal",
+        "vocabulary_prompt",
+        "vocabulary_reveal",
+        "vocabulary_prompt",
+        "vocabulary_reveal",
+        "credit",
     ]
-    assert timeline.duration_ms == 22_000
-    assert all(left.end_ms <= right.start_ms for left, right in zip(timeline.cues, timeline.cues[1:]))
+    assert timeline.duration_ms == 57_000
+    assert timeline.cues[1].start_ms == 3_000
+    assert timeline.cues[3].start_ms == 9_000
+    assert timeline.cues[4].start_ms == 11_000
+    assert timeline.cues[6].start_ms == 17_000
+    assert timeline.cues[7].start_ms == 24_000
+    assert timeline.cues[7].audio_start_ms == 24_250
+    assert timeline.cues[7].audio_end_ms == 25_250
+    assert timeline.cues[7].end_ms == 27_250
+    assert timeline.cues[8].start_ms == 27_250
+    assert timeline.cues[8].audio_start_ms == 27_500
+    assert timeline.cues[8].end_ms == 31_000
+    assert timeline.cues[-1].start_ms == 52_000
+    assert timeline.cues[-1].end_ms == 57_000
+    assert timeline.story_cues == (
+        timeline.cues[1],
+        timeline.cues[2],
+        timeline.cues[4],
+        timeline.cues[5],
+    )
+    assert timeline.audio_cues == tuple(
+        cue for cue in timeline.cues if cue.kind not in {"cover", "listening_transition", "credit"}
+    )
+    assert timeline.cues[1].active_line_id == "s01-l01"
+    assert timeline.cues[1].romaji == "asa desu."
+    assert timeline.cues[4].active_line_id is None
+    assert timeline.cues[7].translation_zh_tw is None
+    assert timeline.cues[7].reading == "とけい"
+    assert timeline.cues[7].vocabulary_index == 1
+    assert timeline.cues[7].lemma == "時計"
+    assert timeline.cues[8].translation_zh_tw == "時鐘"
+    assert all(
+        left.end_ms <= right.start_ms for left, right in zip(timeline.cues, timeline.cues[1:])
+    )
+
+
+def test_vocabulary_card_rejects_audio_that_cannot_fit_before_card_end() -> None:
+    timeline_module = importlib.import_module("jgr.timeline")
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    vocabulary_audio = vocabulary_audio_build()
+    too_long = replace(vocabulary_audio.items[0], duration_seconds=2.5)
+
+    with pytest.raises(ValueError, match="cannot fit inside vocabulary card"):
+        timeline_module.build_timeline(
+            two_scene_book(),
+            {
+                "guided_story": story_audio_build("guided_story"),
+                "listening_story": story_audio_build("listening_story"),
+            },
+            replace(vocabulary_audio, items=(too_long, *vocabulary_audio.items[1:])),
+            profile,
+        )

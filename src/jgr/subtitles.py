@@ -44,12 +44,13 @@ def render_srt(timeline: Timeline, language: SubtitleLanguage) -> str:
         raise ValueError(f"Unsupported subtitle language: {language}")
     blocks: list[str] = []
     previous_end = 0
-    for index, cue in enumerate(timeline.line_cues, start=1):
+    for index, cue in enumerate(timeline.subtitle_cues(language), start=1):
         text = cue.display_text if language == "ja" else cue.translation_zh_tw
+        cue_id = cue.line_id or cue.lemma or cue.kind
         if text is None or not text.strip():
-            raise ValueError(f"Blank {language} subtitle for {cue.line_id}")
+            raise ValueError(f"Blank {language} subtitle for {cue_id}")
         if cue.start_ms < previous_end or cue.end_ms <= cue.start_ms:
-            raise ValueError(f"Overlapping or invalid subtitle cue: {cue.line_id}")
+            raise ValueError(f"Overlapping or invalid subtitle cue: {cue_id}")
         blocks.append(
             f"{index}\n{_format_timestamp(cue.start_ms)} --> "
             f"{_format_timestamp(cue.end_ms)}\n{text}"
