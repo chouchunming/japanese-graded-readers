@@ -50,16 +50,16 @@ roles. The end card credit is exactly `音声：VOICEVOX Nemo`.
 | Black detection | no unexpected black interval detected |
 | Cue-boundary drift | maximum 0.000333 s across all 35 staged cues |
 | Source binding | Timeline, 35 cue frames, 32 WAV files, 35 rendered segments, staged video and final MP4 matched their recorded SHA-256 values |
-| Rendered-content binding | All 35 cue midpoint frames matched their designated source frames; all 32 narration windows contained decoded audio |
-| Completeness gate | Both canonical SRTs, thumbnail and exact credit verified |
+| Rendered-content binding | All 35 cue midpoint frames matched globally and in 120×120 local tiles; all 32 narration windows matched their designated WAV fingerprints |
+| Completeness gate | Both canonical SRTs, thumbnail and canonical rendered `音声：VOICEVOX Nemo` credit verified |
 | Thumbnail | 1280×720, 163,652 bytes, below YouTube's 2 MB limit |
 
 ## Deliverables
 
 | Artifact | SHA-256 |
 | --- | --- |
-| Final MP4 (`0001-final-v2.mp4`) | `1cef185dc031661a613976fa20021ef113062fe0d985ca53d511aa77a67069bb` |
-| Preview MP4 (`0001-preview-v2.mp4`) | `471e87ec14eed5486931947346e26f4958461886b16ee8ff98c347e9eb08868a` |
+| Final MP4 (`0001-final-v3.mp4`) | `1cef185dc031661a613976fa20021ef113062fe0d985ca53d511aa77a67069bb` |
+| Preview MP4 (`0001-preview-v3.mp4`) | `471e87ec14eed5486931947346e26f4958461886b16ee8ff98c347e9eb08868a` |
 | Thumbnail | `98665916123c978346899bce8abaf64f02fe82c545f94327b0de0a114582face` |
 | Japanese SRT | `52f9fda198a80d6f351ed6c07ae1ce5c648357dce97963f38684368af00db56f` |
 | Traditional Chinese SRT | `3b533f59105b720193bdbf594c42b39648f861f20ccba6604f06cf6a9412b968` |
@@ -69,7 +69,9 @@ video. The hearing review should focus on the card-10 narrator, narrator/Mina se
 and the corrected `ミナは目を` phrase near the beginning.
 
 The first render is retained as superseded evidence. It independently rounded every segment and
-accumulated 126 ms of timing drift before the credit. The `v2` render plans every boundary on one
-global 30 fps clock and writes explicit concat durations. The strengthened final gate also rejects
-wrong-frame and silent-narration fixtures, and generated artifacts are installed with an atomic
-no-replace operation so a concurrent different-hash file cannot be overwritten.
+accumulated 126 ms of timing drift before the credit. The `v2`/`v3` renderer plans every boundary on
+one global 30 fps clock and writes explicit concat durations. `v3` was rebuilt with the strengthened
+QA implementation; its final and preview MP4 bytes are identical to `v2`, while its newly generated
+intermediate containers have fresh provenance. The final gate rejects wrong-frame, missing-credit,
+silent-narration and non-silent wrong-audio fixtures. Generated artifacts use an atomic no-replace
+operation so a concurrent different-hash file cannot be overwritten.
