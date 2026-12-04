@@ -10,7 +10,7 @@ import sys
 import tempfile
 import wave
 from collections.abc import Mapping
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import date
 from pathlib import Path
 from typing import Any, Literal, Protocol, Self
@@ -19,8 +19,10 @@ import yaml
 from pydantic import BaseModel, ConfigDict, field_validator, model_validator
 
 from jgr.manifest import sha256_file
-from jgr.media_config import VideoProfile, VoiceCast, VoicePassParameters
+from jgr.media_config import VideoProfile, VoiceAssignment, VoiceCast, VoicePassParameters
 from jgr.models import BookSpec
+
+StoryPassName = Literal["guided_story", "listening_story"]
 
 
 @dataclass(frozen=True)
@@ -65,6 +67,41 @@ class AudioBuild:
     pass_name: str
     lines: tuple[AudioLineArtifact, ...]
     warnings: tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
+class VocabularyAudioArtifact:
+    item_id: str
+    source_text: str
+    spoken_text: str
+    style_id: int
+    cache_key: str
+    path: Path
+    query_path: Path
+    sha256: str
+    duration_seconds: float
+    reused: bool
+
+
+@dataclass(frozen=True)
+class VocabularyAudioBuild:
+    book_id: str
+    intro: VocabularyAudioArtifact
+    items: tuple[VocabularyAudioArtifact, ...]
+    warnings: tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
+class _ClipArtifact:
+    source_text: str
+    spoken_text: str
+    style_id: int
+    cache_key: str
+    path: Path
+    query_path: Path
+    sha256: str
+    duration_seconds: float
+    reused: bool
 
 
 @dataclass(frozen=True)
@@ -283,25 +320,134 @@ def _atomic_write(path: Path, payload: bytes) -> None:
         temporary.unlink(missing_ok=True)
 
 
-def _parameters_for_pass(
+def _synthesize_clip(
+    *,
+    clip_id: str,
+    source_text: str,
+    spoken_text: str,
+    applied_pronunciation_rules: tuple[str, ...],
+    assignment: VoiceAssignment,
+    parameters: VoicePassParameters,
+    engine_digest: str,
+    output_dir: Path,
+    client: NemoSynthesisClient,
+) -> _ClipArtifact:
+    pronunciation_override = spoken_text if spoken_text != source_text else None
+    overrides = parameters.query_overrides()
+    cache_key = _cache_key(
+        engine_digest=engine_digest,
+        style_id=assignment.style_id,
+        spoken_text=spoken_text,
+        pronunciation_override=pronunciation_override,
+        query_overrides=overrides,
+    )
+    stem = f"{clip_id}-{cache_key[:12]}"
+    wav_path = output_dir / f"{stem}.wav"
+    query_path = output_dir / f"{stem}.query.json"
+    wav_exists = wav_path.is_file()
+    query_exists = query_path.is_file()
+    if wav_exists != query_exists:
+        raise ValueError(f"Incomplete cached audio artifact pair for {clip_id}")
+    reused = wav_exists and query_exists
+    query: dict[str, Any] | None = None
+    if reused:
+        try:
+            audit = json.loads(query_path.read_text(encoding="utf-8"))
+            recorded_key = audit["cache_key"]
+            recorded_sha256 = audit["wav_sha256"]
+        except (KeyError, TypeError, json.JSONDecodeError) as error:
+            raise ValueError(f"Invalid cached audio audit: {query_path}") from error
+        if recorded_key != cache_key:
+            raise ValueError(f"Cache key collision for {clip_id}: {recorded_key}")
+        actual_sha256 = sha256_file(wav_path)
+        if recorded_sha256 != actual_sha256:
+            raise ValueError(
+                f"Cached audio has a different SHA-256 for {clip_id}: "
+                f"{recorded_sha256} != {actual_sha256}"
+            )
+    if not reused:
+        query = client.audio_query(spoken_text, assignment.style_id)
+        query.update(overrides)
+        wav = client.synthesize(query, assignment.style_id)
+        _atomic_write(wav_path, wav)
+    report = inspect_wav(wav_path)
+    if report.clipped:
+        raise ValueError(f"Cannot use clipped source WAV: {wav_path}")
+    if report.silence_ratio >= 0.99:
+        raise ValueError(f"Cannot use silent source WAV: {wav_path}")
+    if query is not None:
+        audit = {
+            "schema_version": 1,
+            "cache_key": cache_key,
+            "wav_sha256": report.sha256,
+            "engine_digest": engine_digest,
+            "speaker_uuid": assignment.speaker_uuid,
+            "style_id": assignment.style_id,
+            "source_text": source_text,
+            "spoken_text": spoken_text,
+            "applied_pronunciation_rules": list(applied_pronunciation_rules),
+            "query": query,
+        }
+        _atomic_write(
+            query_path,
+            (json.dumps(audit, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode(
+                "utf-8"
+            ),
+        )
+    return _ClipArtifact(
+        source_text=source_text,
+        spoken_text=spoken_text,
+        style_id=assignment.style_id,
+        cache_key=cache_key,
+        path=wav_path,
+        query_path=query_path,
+        sha256=report.sha256,
+        duration_seconds=report.duration_seconds,
+        reused=reused,
+    )
+
+
+def _pronunciation_for_clip(
+    *,
+    clip_id: str,
+    source_text: str,
+    pronunciation_dictionary: PronunciationDictionary | None,
+) -> tuple[PronunciationResult, tuple[str, ...]]:
+    result = (
+        pronunciation_dictionary.apply(source_text)
+        if pronunciation_dictionary is not None
+        else PronunciationResult(spoken_text=source_text, applied_sources=())
+    )
+    warnings = tuple(
+        f"{clip_id}: pronunciation override applied: {source}"
+        for source in result.applied_sources
+    ) + tuple(
+        f"{clip_id}: pronunciation review required: {warning}"
+        for warning in pronunciation_review_warnings(result.spoken_text)
+    )
+    return result, warnings
+
+
+def _parameters_for_story_pass(
     cast: VoiceCast,
-    pass_name: Literal["preview", "readalong"],
+    pass_name: StoryPassName,
 ) -> VoicePassParameters:
-    return cast.passes.preview if pass_name == "preview" else cast.passes.readalong
+    if pass_name == "guided_story":
+        return cast.passes.guided_story
+    return cast.passes.listening_story
 
 
-def synthesize_book(
+def synthesize_story(
     book: BookSpec,
     *,
-    pass_name: Literal["preview", "readalong"],
+    pass_name: StoryPassName,
     cast: VoiceCast,
     artifact_root: Path,
     client: NemoSynthesisClient,
     pronunciation_dictionary: PronunciationDictionary | None,
 ) -> AudioBuild:
-    parameters = _parameters_for_pass(cast, pass_name)
-    overrides = parameters.query_overrides()
-    output_dir = artifact_root / "audio" / book.id / pass_name
+    parameters = _parameters_for_story_pass(cast, pass_name)
+    output_dir = artifact_root / "audio" / book.id / "v4" / pass_name
     artifacts: list[AudioLineArtifact] = []
     warnings: list[str] = []
 
@@ -310,91 +456,37 @@ def synthesize_book(
             assignment = cast.roles.get(line.speaker)
             if assignment is None:
                 raise ValueError(f"No locked voice assignment for speaker: {line.speaker}")
-            result = (
-                pronunciation_dictionary.apply(line.spoken)
-                if pronunciation_dictionary is not None
-                else PronunciationResult(spoken_text=line.spoken, applied_sources=())
+            result, clip_warnings = _pronunciation_for_clip(
+                clip_id=line.id,
+                source_text=line.spoken,
+                pronunciation_dictionary=pronunciation_dictionary,
             )
-            spoken_text = result.spoken_text
-            pronunciation_override = spoken_text if spoken_text != line.spoken else None
-            for source in result.applied_sources:
-                warnings.append(f"{line.id}: pronunciation override applied: {source}")
-            for warning in pronunciation_review_warnings(spoken_text):
-                warnings.append(f"{line.id}: pronunciation review required: {warning}")
-            cache_key = _cache_key(
+            warnings.extend(clip_warnings)
+            clip = _synthesize_clip(
+                clip_id=line.id,
+                source_text=line.spoken,
+                spoken_text=result.spoken_text,
+                applied_pronunciation_rules=result.applied_sources,
+                assignment=assignment,
+                parameters=parameters,
                 engine_digest=cast.engine.image_digest,
-                style_id=assignment.style_id,
-                spoken_text=spoken_text,
-                pronunciation_override=pronunciation_override,
-                query_overrides=overrides,
+                output_dir=output_dir,
+                client=client,
             )
-            stem = f"{line.id}-{cache_key[:12]}"
-            wav_path = output_dir / f"{stem}.wav"
-            query_path = output_dir / f"{stem}.query.json"
-            wav_exists = wav_path.is_file()
-            query_exists = query_path.is_file()
-            if wav_exists != query_exists:
-                raise ValueError(f"Incomplete cached audio artifact pair for {line.id}")
-            reused = wav_exists and query_exists
-            query: dict[str, Any] | None = None
-            if reused:
-                try:
-                    audit = json.loads(query_path.read_text(encoding="utf-8"))
-                    recorded_key = audit["cache_key"]
-                    recorded_sha256 = audit["wav_sha256"]
-                except (KeyError, TypeError, json.JSONDecodeError) as error:
-                    raise ValueError(f"Invalid cached audio audit: {query_path}") from error
-                if recorded_key != cache_key:
-                    raise ValueError(f"Cache key collision for {line.id}: {recorded_key}")
-                actual_sha256 = sha256_file(wav_path)
-                if recorded_sha256 != actual_sha256:
-                    raise ValueError(
-                        f"Cached audio has a different SHA-256 for {line.id}: "
-                        f"{recorded_sha256} != {actual_sha256}"
-                    )
-            if not reused:
-                query = client.audio_query(spoken_text, assignment.style_id)
-                query.update(overrides)
-                wav = client.synthesize(query, assignment.style_id)
-                _atomic_write(wav_path, wav)
-            report = inspect_wav(wav_path)
-            if report.clipped:
-                raise ValueError(f"Cannot use clipped source WAV: {wav_path}")
-            if report.silence_ratio >= 0.99:
-                raise ValueError(f"Cannot use silent source WAV: {wav_path}")
-            if query is not None:
-                audit = {
-                    "schema_version": 1,
-                    "cache_key": cache_key,
-                    "wav_sha256": report.sha256,
-                    "engine_digest": cast.engine.image_digest,
-                    "speaker_uuid": assignment.speaker_uuid,
-                    "style_id": assignment.style_id,
-                    "source_text": line.spoken,
-                    "spoken_text": spoken_text,
-                    "applied_pronunciation_rules": list(result.applied_sources),
-                    "query": query,
-                }
-                _atomic_write(
-                    query_path,
-                    (json.dumps(audit, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode(
-                        "utf-8"
-                    ),
-                )
             artifacts.append(
                 AudioLineArtifact(
                     scene_id=scene.id,
                     line_id=line.id,
                     speaker=line.speaker,
-                    style_id=assignment.style_id,
-                    source_text=line.spoken,
-                    spoken_text=spoken_text,
-                    cache_key=cache_key,
-                    path=wav_path,
-                    query_path=query_path,
-                    sha256=report.sha256,
-                    duration_seconds=report.duration_seconds,
-                    reused=reused,
+                    style_id=clip.style_id,
+                    source_text=clip.source_text,
+                    spoken_text=clip.spoken_text,
+                    cache_key=clip.cache_key,
+                    path=clip.path,
+                    query_path=clip.query_path,
+                    sha256=clip.sha256,
+                    duration_seconds=clip.duration_seconds,
+                    reused=clip.reused,
                 )
             )
 
@@ -403,4 +495,130 @@ def synthesize_book(
         pass_name=pass_name,
         lines=tuple(artifacts),
         warnings=tuple(warnings),
+    )
+
+
+def _vocabulary_artifact(
+    *,
+    item_id: str,
+    source_text: str,
+    cast: VoiceCast,
+    output_dir: Path,
+    client: NemoSynthesisClient,
+    pronunciation_dictionary: PronunciationDictionary | None,
+) -> tuple[VocabularyAudioArtifact, tuple[str, ...]]:
+    assignment = cast.roles["narrator"]
+    result, warnings = _pronunciation_for_clip(
+        clip_id=item_id,
+        source_text=source_text,
+        pronunciation_dictionary=pronunciation_dictionary,
+    )
+    clip = _synthesize_clip(
+        clip_id=item_id,
+        source_text=source_text,
+        spoken_text=result.spoken_text,
+        applied_pronunciation_rules=result.applied_sources,
+        assignment=assignment,
+        parameters=cast.passes.vocabulary,
+        engine_digest=cast.engine.image_digest,
+        output_dir=output_dir,
+        client=client,
+    )
+    return (
+        VocabularyAudioArtifact(
+            item_id=item_id,
+            source_text=clip.source_text,
+            spoken_text=clip.spoken_text,
+            style_id=clip.style_id,
+            cache_key=clip.cache_key,
+            path=clip.path,
+            query_path=clip.query_path,
+            sha256=clip.sha256,
+            duration_seconds=clip.duration_seconds,
+            reused=clip.reused,
+        ),
+        warnings,
+    )
+
+
+def synthesize_vocabulary(
+    book: BookSpec,
+    *,
+    cast: VoiceCast,
+    artifact_root: Path,
+    client: NemoSynthesisClient,
+    pronunciation_dictionary: PronunciationDictionary | None,
+) -> VocabularyAudioBuild:
+    output_dir = artifact_root / "audio" / book.id / "v4" / "vocabulary"
+    intro, intro_warnings = _vocabulary_artifact(
+        item_id="intro",
+        source_text="ことば",
+        cast=cast,
+        output_dir=output_dir,
+        client=client,
+        pronunciation_dictionary=pronunciation_dictionary,
+    )
+    artifacts: list[VocabularyAudioArtifact] = []
+    warnings = list(intro_warnings)
+    for sequence, vocabulary in enumerate(book.vocabulary, start=1):
+        artifact, artifact_warnings = _vocabulary_artifact(
+            item_id=f"v{sequence:02}",
+            source_text=vocabulary.reading,
+            cast=cast,
+            output_dir=output_dir,
+            client=client,
+            pronunciation_dictionary=pronunciation_dictionary,
+        )
+        artifacts.append(artifact)
+        warnings.extend(artifact_warnings)
+    return VocabularyAudioBuild(
+        book_id=book.id,
+        intro=intro,
+        items=tuple(artifacts),
+        warnings=tuple(warnings),
+    )
+
+
+def normalize_story_build(
+    build: AudioBuild,
+    artifact_root: Path,
+    profile: VideoProfile,
+) -> AudioBuild:
+    output_dir = (
+        artifact_root / "audio" / build.book_id / "v4" / f"{build.pass_name}-normalized"
+    )
+    normalized_lines: list[AudioLineArtifact] = []
+    for line in build.lines:
+        report = normalize_audio(line.path, output_dir / line.path.name, profile)
+        normalized_lines.append(
+            replace(
+                line,
+                path=report.path,
+                sha256=report.sha256,
+                duration_seconds=report.duration_seconds,
+            )
+        )
+    return replace(build, lines=tuple(normalized_lines))
+
+
+def normalize_vocabulary_build(
+    build: VocabularyAudioBuild,
+    artifact_root: Path,
+    profile: VideoProfile,
+) -> VocabularyAudioBuild:
+    output_dir = artifact_root / "audio" / build.book_id / "v4" / "vocabulary-normalized"
+
+    def normalize_artifact(artifact: VocabularyAudioArtifact) -> VocabularyAudioArtifact:
+        report = normalize_audio(artifact.path, output_dir / artifact.path.name, profile)
+        return replace(
+            artifact,
+            path=report.path,
+            sha256=report.sha256,
+            duration_seconds=report.duration_seconds,
+        )
+
+    return replace(
+        build,
+        intro=normalize_artifact(build.intro),
+        items=tuple(normalize_artifact(item) for item in build.items),
     )

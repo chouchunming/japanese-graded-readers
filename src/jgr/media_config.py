@@ -17,7 +17,11 @@ APPROVED_VIDEO_PROFILE: dict[str, int | float | str] = {
     "fps": 30,
     "cover_seconds": 3.0,
     "intermission_seconds": 2.0,
-    "credit_seconds": 4.0,
+    "credit_seconds": 5.0,
+    "vocabulary_intro_seconds": 7.0,
+    "vocabulary_card_seconds": 7.0,
+    "vocabulary_answer_delay_seconds": 2.0,
+    "vocabulary_audio_lead_seconds": 0.25,
     "line_lead_seconds": 0.35,
     "line_tail_seconds": 0.65,
     "scene_min_seconds": 3.0,
@@ -44,6 +48,10 @@ class VideoProfile(BaseModel):
     cover_seconds: float
     intermission_seconds: float
     credit_seconds: float
+    vocabulary_intro_seconds: float
+    vocabulary_card_seconds: float
+    vocabulary_answer_delay_seconds: float
+    vocabulary_audio_lead_seconds: float
     line_lead_seconds: float
     line_tail_seconds: float
     scene_min_seconds: float
@@ -137,14 +145,15 @@ class VoicePassParameters(BaseModel):
 class VoicePasses(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
-    preview: VoicePassParameters
-    readalong: VoicePassParameters
+    guided_story: VoicePassParameters
+    listening_story: VoicePassParameters
+    vocabulary: VoicePassParameters
 
 
 class VoiceCast(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
-    schema_version: Literal[1]
+    schema_version: Literal[2]
     selection_status: Literal["locked"]
     decision_date: date
     decision_source: str

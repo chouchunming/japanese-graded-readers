@@ -10,7 +10,7 @@ from jgr.nemo import NemoSpeaker, NemoStyle
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 
-def test_committed_voice_cast_locks_the_user_selected_cards_and_pass_speeds() -> None:
+def test_committed_voice_cast_locks_the_user_selected_cards() -> None:
     loader = getattr(media_config, "load_voice_cast", None)
     assert loader is not None, "voice cast loader has not been implemented"
 
@@ -30,8 +30,14 @@ def test_committed_voice_cast_locks_the_user_selected_cards_and_pass_speeds() ->
     }
     assert [voice.audition_card for voice in cast.fallback_voices.female] == [13, 16]
     assert [voice.audition_card for voice in cast.fallback_voices.male] == [26]
-    assert cast.passes.preview.speed_scale == 0.88
-    assert cast.passes.readalong.speed_scale == 0.96
+
+
+def test_voice_cast_uses_semantic_story_and_vocabulary_purposes() -> None:
+    cast = media_config.load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml")
+
+    assert cast.passes.guided_story.speed_scale == 0.88
+    assert cast.passes.listening_story.speed_scale == 0.96
+    assert cast.passes.vocabulary.speed_scale == 0.88
 
 
 def test_voice_cast_validation_rejects_a_missing_live_style() -> None:

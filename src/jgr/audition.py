@@ -27,8 +27,8 @@ AUDITION_TEXT = """朝です。今日は、いい天気です。
 
 AUDITION_SPEEDS: tuple[tuple[str, float], ...] = (
     ("default", 1.0),
-    ("preview", 0.88),
-    ("readalong", 0.96),
+    ("guided-story", 0.88),
+    ("listening-story", 0.96),
 )
 
 

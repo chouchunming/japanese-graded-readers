@@ -112,7 +112,7 @@ def test_two_pass_timeline_is_millisecond_exact_and_monotonic() -> None:
         ("intermission", None, None, 9000, None, None, 11000, None),
         ("line", "readalong", "s01-l01", 11000, 11350, 12350, 14000, "s01-l01"),
         ("line", "readalong", "s02-l01", 14000, 14350, 15850, 17000, "s02-l01"),
-        ("credit", None, None, 17000, None, None, 21000, None),
+        ("credit", None, None, 17000, None, None, 22000, None),
     ]
-    assert timeline.duration_ms == 21_000
+    assert timeline.duration_ms == 22_000
     assert all(left.end_ms <= right.start_ms for left, right in zip(timeline.cues, timeline.cues[1:]))

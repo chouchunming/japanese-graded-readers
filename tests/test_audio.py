@@ -3,6 +3,7 @@ from __future__ import annotations
 import importlib
 import importlib.util
 import io
+import json
 import math
 import struct
 import wave
@@ -85,28 +86,28 @@ class ClippedNemoClient(RecordingNemoClient):
         return pcm16_wav_bytes([32_767, -32_768] * 240)
 
 
-def test_synthesize_book_keeps_line_order_applies_pass_parameters_and_reuses_cache(
+def test_synthesize_story_keeps_line_order_applies_pass_parameters_and_reuses_cache(
     tmp_path: Path,
 ) -> None:
     audio = importlib.import_module("jgr.audio")
-    synthesize_book = getattr(audio, "synthesize_book", None)
-    assert synthesize_book is not None, "book synthesis has not been implemented"
+    synthesize_story = getattr(audio, "synthesize_story", None)
+    assert synthesize_story is not None, "semantic story synthesis has not been implemented"
     book = load_book(PROJECT_ROOT / "books/level-0a/batch-0001/0001-asa-desu/book.yaml")
     book = book.model_copy(update={"scenes": (book.scenes[0],)})
     cast = load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml")
     client = RecordingNemoClient()
 
-    first = synthesize_book(
+    first = synthesize_story(
         book,
-        pass_name="preview",
+        pass_name="guided_story",
         cast=cast,
         artifact_root=tmp_path,
         client=client,
         pronunciation_dictionary=None,
     )
-    second = synthesize_book(
+    second = synthesize_story(
         book,
-        pass_name="preview",
+        pass_name="guided_story",
         cast=cast,
         artifact_root=tmp_path,
         client=client,
@@ -121,6 +122,10 @@ def test_synthesize_book_keeps_line_order_applies_pass_parameters_and_reuses_cac
     assert [call[0]["outputSamplingRate"] for call in client.synthesis_calls] == [24_000, 24_000]
     assert all(line.path.is_file() and line.query_path.is_file() for line in first.lines)
     assert [line.path for line in first.lines] == [line.path for line in second.lines]
+    assert all(
+        line.path.parent == tmp_path / "audio" / book.id / "v4" / "guided_story"
+        for line in first.lines
+    )
     assert [line.reused for line in second.lines] == [True, True]
     assert len(client.audio_query_calls) == 2
     assert len(client.synthesis_calls) == 2
@@ -195,17 +200,17 @@ def test_synthesis_applies_pronunciation_override_and_versions_the_cache_path(
     )
     client = RecordingNemoClient()
 
-    original = audio.synthesize_book(
+    original = audio.synthesize_story(
         book,
-        pass_name="preview",
+        pass_name="guided_story",
         cast=cast,
         artifact_root=tmp_path,
         client=client,
         pronunciation_dictionary=None,
     )
-    overridden = audio.synthesize_book(
+    overridden = audio.synthesize_story(
         book,
-        pass_name="preview",
+        pass_name="guided_story",
         cast=cast,
         artifact_root=tmp_path,
         client=client,
@@ -291,9 +296,9 @@ def test_synthesis_carries_pronunciation_review_warnings_into_the_audit(
     book = book.model_copy(update={"scenes": (source_scene,)})
     cast = load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml")
 
-    build = audio.synthesize_book(
+    build = audio.synthesize_story(
         book,
-        pass_name="preview",
+        pass_name="guided_story",
         cast=cast,
         artifact_root=tmp_path,
         client=RecordingNemoClient(),
@@ -313,9 +318,9 @@ def test_synthesis_rejects_clipped_engine_output(tmp_path: Path) -> None:
     cast = load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml")
 
     with pytest.raises(ValueError, match="clipped source WAV"):
-        audio.synthesize_book(
+        audio.synthesize_story(
             book,
-            pass_name="preview",
+            pass_name="guided_story",
             cast=cast,
             artifact_root=tmp_path,
             client=ClippedNemoClient(),
@@ -330,9 +335,9 @@ def test_synthesis_rejects_a_different_hash_at_the_same_cache_path(tmp_path: Pat
     book = book.model_copy(update={"scenes": (source_scene,)})
     cast = load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml")
     client = RecordingNemoClient()
-    first = audio.synthesize_book(
+    first = audio.synthesize_story(
         book,
-        pass_name="preview",
+        pass_name="guided_story",
         cast=cast,
         artifact_root=tmp_path,
         client=client,
@@ -341,11 +346,129 @@ def test_synthesis_rejects_a_different_hash_at_the_same_cache_path(tmp_path: Pat
     first.lines[0].path.write_bytes(pcm16_wav_bytes([2000, -2000] * 240))
 
     with pytest.raises(ValueError, match="different SHA-256"):
-        audio.synthesize_book(
+        audio.synthesize_story(
             book,
-            pass_name="preview",
+            pass_name="guided_story",
             cast=cast,
             artifact_root=tmp_path,
             client=client,
             pronunciation_dictionary=None,
         )
+
+
+def test_vocabulary_audio_uses_narrator_and_canonical_readings(tmp_path: Path) -> None:
+    audio = importlib.import_module("jgr.audio")
+    synthesize_vocabulary = getattr(audio, "synthesize_vocabulary", None)
+    assert synthesize_vocabulary is not None, "vocabulary synthesis has not been implemented"
+    book = load_book(PROJECT_ROOT / "books/level-0a/batch-0001/0001-asa-desu/book.yaml")
+    client = RecordingNemoClient()
+    cast = load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml")
+
+    build = synthesize_vocabulary(
+        book,
+        cast=cast,
+        artifact_root=tmp_path,
+        client=client,
+        pronunciation_dictionary=None,
+    )
+    reused = synthesize_vocabulary(
+        book,
+        cast=cast,
+        artifact_root=tmp_path,
+        client=client,
+        pronunciation_dictionary=None,
+    )
+
+    assert build.intro.item_id == "intro"
+    assert [item.item_id for item in build.items] == ["v01", "v02", "v03", "v04", "v05"]
+    assert client.audio_query_calls[0] == ("ことば", 10003)
+    assert [call[0] for call in client.audio_query_calls[1:]] == [
+        "とけい",
+        "おきます",
+        "そら",
+        "のみます",
+        "かぎ",
+    ]
+    assert {call[0]["speedScale"] for call in client.synthesis_calls} == {0.88}
+    assert {call[1] for call in client.synthesis_calls} == {cast.roles["narrator"].style_id}
+    assert all(
+        item.path.parent == tmp_path / "audio" / book.id / "v4" / "vocabulary"
+        for item in (build.intro, *build.items)
+    )
+    assert all(item.reused for item in (reused.intro, *reused.items))
+    assert len(client.audio_query_calls) == 6
+    audit = json.loads(build.items[0].query_path.read_text(encoding="utf-8"))
+    assert audit["source_text"] == "とけい"
+    assert audit["spoken_text"] == "とけい"
+    assert audit["speaker_uuid"] == cast.roles["narrator"].speaker_uuid
+
+
+def test_normalize_story_build_preserves_query_and_cache_provenance(tmp_path: Path) -> None:
+    audio = importlib.import_module("jgr.audio")
+    normalize_story_build = getattr(audio, "normalize_story_build", None)
+    assert normalize_story_build is not None, "story build normalization has not been implemented"
+    book = load_book(PROJECT_ROOT / "books/level-0a/batch-0001/0001-asa-desu/book.yaml")
+    book = book.model_copy(update={"scenes": (book.scenes[0],)})
+    build = audio.synthesize_story(
+        book,
+        pass_name="guided_story",
+        cast=load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml"),
+        artifact_root=tmp_path,
+        client=RecordingNemoClient(),
+        pronunciation_dictionary=None,
+    )
+
+    normalized = normalize_story_build(
+        build,
+        tmp_path,
+        load_video_profile(PROJECT_ROOT / "config/video.yaml"),
+    )
+
+    assert normalized.book_id == build.book_id
+    assert normalized.pass_name == build.pass_name
+    assert normalized.warnings == build.warnings
+    for source, result in zip(build.lines, normalized.lines, strict=True):
+        report = audio.inspect_wav(result.path)
+        assert result.path.parent.name == "guided_story-normalized"
+        assert result.query_path == source.query_path
+        assert result.cache_key == source.cache_key
+        assert result.sha256 == report.sha256
+        assert result.duration_seconds == report.duration_seconds
+        assert report.sample_rate == 48_000
+        assert report.channels == 1
+
+
+def test_normalize_vocabulary_build_preserves_query_and_cache_provenance(tmp_path: Path) -> None:
+    audio = importlib.import_module("jgr.audio")
+    normalize_vocabulary_build = getattr(audio, "normalize_vocabulary_build", None)
+    assert normalize_vocabulary_build is not None, (
+        "vocabulary build normalization has not been implemented"
+    )
+    book = load_book(PROJECT_ROOT / "books/level-0a/batch-0001/0001-asa-desu/book.yaml")
+    build = audio.synthesize_vocabulary(
+        book,
+        cast=load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml"),
+        artifact_root=tmp_path,
+        client=RecordingNemoClient(),
+        pronunciation_dictionary=None,
+    )
+
+    normalized = normalize_vocabulary_build(
+        build,
+        tmp_path,
+        load_video_profile(PROJECT_ROOT / "config/video.yaml"),
+    )
+
+    assert normalized.book_id == build.book_id
+    assert normalized.warnings == build.warnings
+    source_artifacts = (build.intro, *build.items)
+    normalized_artifacts = (normalized.intro, *normalized.items)
+    for source, result in zip(source_artifacts, normalized_artifacts, strict=True):
+        report = audio.inspect_wav(result.path)
+        assert result.path.parent.name == "vocabulary-normalized"
+        assert result.query_path == source.query_path
+        assert result.cache_key == source.cache_key
+        assert result.sha256 == report.sha256
+        assert result.duration_seconds == report.duration_seconds
+        assert report.sample_rate == 48_000
+        assert report.channels == 1

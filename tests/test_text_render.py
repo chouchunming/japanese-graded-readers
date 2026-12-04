@@ -24,7 +24,11 @@ def test_committed_video_profile_matches_approved_output_contract() -> None:
     assert profile.fps == 30
     assert profile.cover_seconds == 3.0
     assert profile.intermission_seconds == 2.0
-    assert profile.credit_seconds == 4.0
+    assert profile.credit_seconds == 5.0
+    assert profile.vocabulary_intro_seconds == 7.0
+    assert profile.vocabulary_card_seconds == 7.0
+    assert profile.vocabulary_answer_delay_seconds == 2.0
+    assert profile.vocabulary_audio_lead_seconds == 0.25
     assert profile.loudness_lufs == -16.0
     assert profile.true_peak_dbtp == -1.5
     assert profile.video_codec == "libx264"

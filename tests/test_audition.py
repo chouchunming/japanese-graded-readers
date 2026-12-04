@@ -62,10 +62,18 @@ def test_audition_plan_uses_the_same_script_and_three_speeds_for_every_style() -
 
     assert len(plan) == 6
     assert [variant.speed_scale for variant in plan[:3]] == [1.0, 0.88, 0.96]
-    assert [variant.speed_name for variant in plan[:3]] == ["default", "preview", "readalong"]
+    assert [variant.speed_name for variant in plan[:3]] == [
+        "default",
+        "guided-story",
+        "listening-story",
+    ]
     assert plan[0].filename == "01-style-101-default-1.00.wav"
-    assert plan[-1].filename == "06-style-202-readalong-0.96.wav"
-    assert AUDITION_SPEEDS == (("default", 1.0), ("preview", 0.88), ("readalong", 0.96))
+    assert plan[-1].filename == "06-style-202-listening-story-0.96.wav"
+    assert AUDITION_SPEEDS == (
+        ("default", 1.0),
+        ("guided-story", 0.88),
+        ("listening-story", 0.96),
+    )
     assert AUDITION_TEXT.splitlines() == [
         "朝です。今日は、いい天気です。",
         "青いかさは、どこですか。",
