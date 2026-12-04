@@ -1,25 +1,27 @@
 from __future__ import annotations
 
+import array
 import json
+import math
 import re
 import struct
 import subprocess
 import sys
+import tempfile
 from collections.abc import Mapping
 from dataclasses import dataclass
 from pathlib import Path
-from typing import TYPE_CHECKING, Any, cast
+from typing import Any, cast
 
-from PIL import Image
+from PIL import Image, ImageChops, ImageStat
 
-from jgr.manifest import advance_manifest
+from jgr.audio import inspect_wav
+from jgr.manifest import advance_manifest, sha256_file
 from jgr.media_config import VideoProfile
 from jgr.models import BuildManifest, BuildState, TransitionEvidence
 from jgr.subtitles import SubtitleLanguage, parse_srt, render_srt
 from jgr.timeline import Timeline
-
-if TYPE_CHECKING:
-    from jgr.video import VideoBuild
+from jgr.video import VideoBuild, cue_key, plan_frame_spans, timeline_sha256
 
 
 @dataclass(frozen=True)
@@ -62,6 +64,7 @@ class QaReport:
 @dataclass(frozen=True)
 class FinalQaEvidence:
     timeline: Timeline
+    frame_paths: Mapping[str, Path]
     audio_paths: Mapping[str, Path]
     ja_subtitle_path: Path
     zh_tw_subtitle_path: Path
@@ -261,6 +264,23 @@ def validate_final_evidence(
     profile: VideoProfile,
 ) -> tuple[str, ...]:
     errors: list[str] = []
+    expected_frames = {cue_key(cue) for cue in evidence.timeline.cues}
+    actual_frames = set(evidence.frame_paths)
+    missing_frames = sorted(expected_frames - actual_frames)
+    extra_frames = sorted(actual_frames - expected_frames)
+    if missing_frames:
+        errors.append(f"missing cue frames: {', '.join(missing_frames)}")
+    if extra_frames:
+        errors.append(f"unexpected cue frames: {', '.join(extra_frames)}")
+    for key, path in evidence.frame_paths.items():
+        try:
+            with Image.open(path) as frame:
+                frame.load()
+                if frame.size != (profile.width, profile.height):
+                    errors.append(f"frame {key} is {frame.width}x{frame.height}")
+        except (OSError, ValueError) as error:
+            errors.append(f"frame {key} is invalid: {error}")
+
     expected_audio = {
         f"{cue.pass_name}:{cue.line_id}"
         for cue in evidence.timeline.line_cues
@@ -276,6 +296,33 @@ def validate_final_evidence(
     missing_files = sorted(key for key, path in evidence.audio_paths.items() if not path.is_file())
     if missing_files:
         errors.append(f"audio files do not exist: {', '.join(missing_files)}")
+    cue_by_audio_key = {
+        cue_key(cue): cue
+        for cue in evidence.timeline.line_cues
+        if cue.audio_start_ms is not None and cue.audio_end_ms is not None
+    }
+    for key, path in evidence.audio_paths.items():
+        if not path.is_file():
+            continue
+        cue = cue_by_audio_key.get(key)
+        if cue is None:
+            errors.append(f"audio cue timing is missing: {key}")
+            continue
+        try:
+            wav = inspect_wav(path)
+        except (OSError, ValueError) as error:
+            errors.append(f"audio {key} is invalid: {error}")
+            continue
+        if wav.sample_rate != profile.audio_sample_rate or wav.channels != 1:
+            errors.append(
+                f"audio {key} format is {wav.sample_rate} Hz/{wav.channels} channels"
+            )
+        expected_duration = cast(int, cue.audio_end_ms) - cast(int, cue.audio_start_ms)
+        if abs(wav.duration_seconds - expected_duration / 1000) > 0.002:
+            errors.append(
+                f"audio {key} duration is {wav.duration_seconds:.6f}s; "
+                f"expected {expected_duration / 1000:.6f}s"
+            )
 
     subtitle_specs: tuple[tuple[str, Path, SubtitleLanguage], ...] = (
         ("Japanese", evidence.ja_subtitle_path, "ja"),
@@ -309,6 +356,201 @@ def validate_final_evidence(
     return tuple(errors)
 
 
+def _validate_build_provenance(
+    build: VideoBuild,
+    evidence: FinalQaEvidence,
+    profile: VideoProfile,
+) -> tuple[str, ...]:
+    errors: list[str] = []
+    required_values = (
+        build.timeline_sha256,
+        build.frame_sha256,
+        build.audio_sha256,
+        build.segment_sha256,
+        build.staged_sha256,
+        build.output_sha256,
+    )
+    if not all(required_values):
+        errors.append("video build provenance is incomplete")
+        return tuple(errors)
+
+    if timeline_sha256(evidence.timeline) != build.timeline_sha256:
+        errors.append("timeline SHA-256 does not match the video build")
+
+    expected_frame_hashes = dict(build.frame_sha256)
+    if len(expected_frame_hashes) != len(build.frame_sha256):
+        errors.append("video build contains duplicate frame provenance keys")
+    if set(expected_frame_hashes) != set(evidence.frame_paths):
+        errors.append("frame provenance keys do not match QA evidence")
+    for key, expected_hash in expected_frame_hashes.items():
+        path = evidence.frame_paths.get(key)
+        if path is not None and path.is_file() and sha256_file(path) != expected_hash:
+            errors.append(f"frame SHA-256 does not match the video build: {key}")
+
+    expected_audio_hashes = dict(build.audio_sha256)
+    if len(expected_audio_hashes) != len(build.audio_sha256):
+        errors.append("video build contains duplicate audio provenance keys")
+    if set(expected_audio_hashes) != set(evidence.audio_paths):
+        errors.append("audio provenance keys do not match QA evidence")
+    for key, expected_hash in expected_audio_hashes.items():
+        path = evidence.audio_paths.get(key)
+        if path is not None and path.is_file() and sha256_file(path) != expected_hash:
+            errors.append(f"audio SHA-256 does not match the video build: {key}")
+
+    if len(build.segment_paths) != len(build.segment_sha256):
+        errors.append("segment provenance count does not match the video build")
+    segment_hashes = dict(build.segment_sha256)
+    if len(segment_hashes) != len(build.segment_sha256):
+        errors.append("video build contains duplicate segment provenance keys")
+    if {path.name for path in build.segment_paths} != set(segment_hashes):
+        errors.append("segment provenance paths do not match the video build")
+    for path in build.segment_paths:
+        if not path.is_file():
+            errors.append(f"rendered segment does not exist: {path.name}")
+        elif sha256_file(path) != segment_hashes.get(path.name):
+            errors.append(f"rendered segment SHA-256 does not match: {path.name}")
+
+    if not build.staged_path.is_file():
+        errors.append("staged video does not exist")
+    elif sha256_file(build.staged_path) != build.staged_sha256:
+        errors.append("staged video SHA-256 does not match the video build")
+    if not build.output_path.is_file():
+        errors.append("output video does not exist")
+    elif sha256_file(build.output_path) != build.output_sha256:
+        errors.append("output video SHA-256 does not match the video build")
+
+    spans = plan_frame_spans(evidence.timeline, fps=profile.fps)
+    planned_duration = spans[-1].end_frame / profile.fps
+    if abs(planned_duration - build.expected_duration_seconds) > 1 / profile.fps:
+        errors.append("frame plan duration does not match the video build")
+    if len(spans) != len(build.segment_paths):
+        errors.append("frame plan cue count does not match rendered segments")
+    return tuple(errors)
+
+
+def _validate_rendered_frames(
+    path: Path,
+    evidence: FinalQaEvidence,
+    profile: VideoProfile,
+) -> tuple[str, ...]:
+    spans = plan_frame_spans(evidence.timeline, fps=profile.fps)
+    frame_numbers = [span.start_frame + span.frame_count // 2 for span in spans]
+    select = "+".join(f"eq(n\\,{number})" for number in frame_numbers)
+    errors: list[str] = []
+    with tempfile.TemporaryDirectory(prefix="jgr-frame-qa-") as directory:
+        pattern = Path(directory) / "%04d.png"
+        completed = subprocess.run(
+            _protected(
+                [
+                    "ffmpeg",
+                    "-nostdin",
+                    "-hide_banner",
+                    "-loglevel",
+                    "error",
+                    "-i",
+                    str(path),
+                    "-vf",
+                    f"select={select}",
+                    "-fps_mode",
+                    "vfr",
+                    "-frames:v",
+                    str(len(frame_numbers)),
+                    str(pattern),
+                ]
+            ),
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+        if completed.returncode != 0:
+            detail = completed.stderr.strip()[-1000:]
+            return (f"cue frame extraction failed: {detail}",)
+        extracted = sorted(Path(directory).glob("*.png"))
+        if len(extracted) != len(evidence.timeline.cues):
+            return (
+                (
+                    f"cue frame extraction produced {len(extracted)} frames; "
+                    f"expected {len(evidence.timeline.cues)}"
+                ),
+            )
+        for cue, actual_path in zip(evidence.timeline.cues, extracted):
+            key = cue_key(cue)
+            expected_path = evidence.frame_paths.get(key)
+            if expected_path is None or not expected_path.is_file():
+                continue
+            try:
+                with (
+                    Image.open(expected_path).convert("RGB") as expected,
+                    Image.open(actual_path).convert("RGB") as actual,
+                ):
+                    if actual.size != expected.size:
+                        errors.append(f"rendered frame size mismatch: {key}")
+                        continue
+                    difference = ImageChops.difference(expected, actual)
+                    mean_error = sum(ImageStat.Stat(difference).mean) / 3
+                    if mean_error > 8.0:
+                        errors.append(
+                            f"rendered frame mismatch: {key} (mean error {mean_error:.2f})"
+                        )
+            except (OSError, ValueError) as error:
+                errors.append(f"rendered frame comparison failed for {key}: {error}")
+    return tuple(errors)
+
+
+def _validate_rendered_narration(
+    path: Path,
+    evidence: FinalQaEvidence,
+    profile: VideoProfile,
+) -> tuple[str, ...]:
+    completed = subprocess.run(
+        _protected(
+            [
+                "ffmpeg",
+                "-nostdin",
+                "-hide_banner",
+                "-loglevel",
+                "error",
+                "-i",
+                str(path),
+                "-map",
+                "0:a:0",
+                "-ac",
+                "1",
+                "-ar",
+                str(profile.audio_sample_rate),
+                "-f",
+                "s16le",
+                "-",
+            ]
+        ),
+        check=False,
+        capture_output=True,
+    )
+    if completed.returncode != 0:
+        detail = completed.stderr.decode("utf-8", errors="replace").strip()[-1000:]
+        return (f"narration decode failed: {detail}",)
+    samples = array.array("h")
+    samples.frombytes(completed.stdout)
+    if sys.byteorder != "little":
+        samples.byteswap()
+    errors: list[str] = []
+    for cue in evidence.timeline.line_cues:
+        key = cue_key(cue)
+        if cue.audio_start_ms is None or cue.audio_end_ms is None:
+            errors.append(f"narration interval is missing: {key}")
+            continue
+        start = round(cue.audio_start_ms * profile.audio_sample_rate / 1000)
+        end = round(cue.audio_end_ms * profile.audio_sample_rate / 1000)
+        interval = samples[start:end]
+        if not interval:
+            errors.append(f"narration interval is outside decoded audio: {key}")
+            continue
+        rms = math.sqrt(sum(sample * sample for sample in interval) / len(interval))
+        if rms < 50:
+            errors.append(f"silent narration interval: {key} (RMS {rms:.2f})")
+    return tuple(errors)
+
+
 def validate_video(
     build: VideoBuild,
     profile: VideoProfile,
@@ -331,6 +573,9 @@ def validate_video(
         if evidence.timeline.book_id != build.book_id:
             errors.append("QA timeline book ID does not match the video build")
         errors.extend(validate_final_evidence(evidence, profile))
+        errors.extend(_validate_build_provenance(build, evidence, profile))
+        errors.extend(_validate_rendered_frames(build.output_path, evidence, profile))
+        errors.extend(_validate_rendered_narration(build.output_path, evidence, profile))
     expected_video_codec = "h264" if profile.video_codec == "libx264" else profile.video_codec
     checks = (
         (media.video_codec == expected_video_codec, f"video codec is {media.video_codec}"),

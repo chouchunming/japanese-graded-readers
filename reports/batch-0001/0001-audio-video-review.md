@@ -49,7 +49,9 @@ roles. The end card credit is exactly `音声：VOICEVOX Nemo`.
 | Decode | full-file decode completed without errors |
 | Black detection | no unexpected black interval detected |
 | Cue-boundary drift | maximum 0.000333 s across all 35 staged cues |
-| Completeness gate | 32 audio lines, both canonical SRTs, thumbnail and exact credit verified |
+| Source binding | Timeline, 35 cue frames, 32 WAV files, 35 rendered segments, staged video and final MP4 matched their recorded SHA-256 values |
+| Rendered-content binding | All 35 cue midpoint frames matched their designated source frames; all 32 narration windows contained decoded audio |
+| Completeness gate | Both canonical SRTs, thumbnail and exact credit verified |
 | Thumbnail | 1280×720, 163,652 bytes, below YouTube's 2 MB limit |
 
 ## Deliverables
@@ -68,5 +70,6 @@ and the corrected `ミナは目を` phrase near the beginning.
 
 The first render is retained as superseded evidence. It independently rounded every segment and
 accumulated 126 ms of timing drift before the credit. The `v2` render plans every boundary on one
-global 30 fps clock, writes explicit concat durations, and installs generated artifacts without ever
-overwriting a different-hash durable file.
+global 30 fps clock and writes explicit concat durations. The strengthened final gate also rejects
+wrong-frame and silent-narration fixtures, and generated artifacts are installed with an atomic
+no-replace operation so a concurrent different-hash file cannot be overwritten.

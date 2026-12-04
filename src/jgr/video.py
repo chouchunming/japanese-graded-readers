@@ -1,11 +1,13 @@
 from __future__ import annotations
 
+import hashlib
+import json
 import os
 import subprocess
 import sys
 import tempfile
 from collections.abc import Mapping
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 from pathlib import Path
 
 from jgr.manifest import ArtifactCollisionError, sha256_file
@@ -21,6 +23,12 @@ class VideoBuild:
     segment_paths: tuple[Path, ...]
     expected_duration_seconds: float
     preview: bool
+    timeline_sha256: str = ""
+    frame_sha256: tuple[tuple[str, str], ...] = ()
+    audio_sha256: tuple[tuple[str, str], ...] = ()
+    segment_sha256: tuple[tuple[str, str], ...] = ()
+    staged_sha256: str = ""
+    output_sha256: str = ""
 
 
 @dataclass(frozen=True)
@@ -39,6 +47,16 @@ def cue_key(cue: TimelineCue) -> str:
             raise ValueError("Line cue is missing pass or line ID")
         return f"{cue.pass_name}:{cue.line_id}"
     return cue.kind
+
+
+def timeline_sha256(timeline: Timeline) -> str:
+    payload = json.dumps(
+        asdict(timeline),
+        ensure_ascii=False,
+        sort_keys=True,
+        separators=(",", ":"),
+    ).encode("utf-8")
+    return hashlib.sha256(payload).hexdigest()
 
 
 def _protected(command: list[str]) -> list[str]:
@@ -79,14 +97,16 @@ def plan_frame_spans(timeline: Timeline, *, fps: int) -> tuple[FrameSpan, ...]:
 
 
 def install_rendered_artifact(candidate: Path, destination: Path) -> None:
-    if destination.exists():
+    try:
+        os.link(candidate, destination)
+    except FileExistsError:
         if sha256_file(candidate) != sha256_file(destination):
             raise ArtifactCollisionError(
                 f"Artifact at {destination} has a different SHA-256; candidate retained at {candidate}"
             )
         candidate.unlink()
         return
-    candidate.replace(destination)
+    candidate.unlink()
 
 
 def _temporary_output(destination: Path) -> Path:
@@ -266,15 +286,20 @@ def render_book_video(
     build_dir.mkdir(parents=True, exist_ok=True)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     segment_paths: list[Path] = []
+    frame_hashes: dict[str, str] = {}
+    audio_hashes: dict[str, str] = {}
     frame_spans = plan_frame_spans(timeline, fps=profile.fps)
     for index, (cue, frame_span) in enumerate(zip(timeline.cues, frame_spans)):
         key = cue_key(cue)
         frame_path = frame_paths.get(key)
         if frame_path is None or not frame_path.is_file():
             raise ValueError(f"Missing frame for cue: {key}")
+        frame_hashes.setdefault(key, sha256_file(frame_path))
         audio_path = audio_paths.get(key) if cue.kind == "line" else None
         if cue.kind == "line" and (audio_path is None or not audio_path.is_file()):
             raise ValueError(f"Missing audio for cue: {key}")
+        if audio_path is not None:
+            audio_hashes.setdefault(key, sha256_file(audio_path))
         segment_path = build_dir / f"{index:03}-{key.replace(':', '-')}.mkv"
         segment_candidate = _temporary_output(segment_path)
         _run(
@@ -337,4 +362,10 @@ def render_book_video(
         segment_paths=tuple(segment_paths),
         expected_duration_seconds=expected_duration_seconds,
         preview=preview,
+        timeline_sha256=timeline_sha256(timeline),
+        frame_sha256=tuple(sorted(frame_hashes.items())),
+        audio_sha256=tuple(sorted(audio_hashes.items())),
+        segment_sha256=tuple((path.name, sha256_file(path)) for path in segment_paths),
+        staged_sha256=sha256_file(staged_path),
+        output_sha256=sha256_file(output_path),
     )

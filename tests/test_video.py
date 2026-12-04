@@ -111,6 +111,26 @@ def test_rendered_artifact_install_never_overwrites_different_bytes(tmp_path: Pa
     assert different.exists()
 
 
+def test_rendered_artifact_install_handles_a_concurrent_destination(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    video = importlib.import_module("jgr.video")
+    candidate = tmp_path / "candidate.mp4"
+    candidate.write_bytes(b"candidate")
+    destination = tmp_path / "final.mp4"
+
+    def racing_link(_candidate: Path, raced_destination: Path) -> None:
+        raced_destination.write_bytes(b"concurrent")
+        raise FileExistsError
+
+    monkeypatch.setattr(video.os, "link", racing_link)
+    with pytest.raises(ArtifactCollisionError, match="different SHA-256"):
+        video.install_rendered_artifact(candidate, destination)
+
+    assert destination.read_bytes() == b"concurrent"
+    assert candidate.read_bytes() == b"candidate"
+
+
 def test_staged_renderer_builds_a_two_second_fixture(tmp_path: Path) -> None:
     video = importlib.import_module("jgr.video")
     renderer = getattr(video, "render_book_video", None)
@@ -165,5 +185,11 @@ def test_staged_renderer_builds_a_two_second_fixture(tmp_path: Path) -> None:
     assert report.video_codec == "h264"
     assert report.audio_codec == "aac"
     assert report.faststart is True
+    assert build.timeline_sha256
+    assert set(dict(build.frame_sha256)) == {"credit", "preview:l01"}
+    assert set(dict(build.audio_sha256)) == {"preview:l01"}
+    assert len(build.segment_sha256) == 2
+    assert build.staged_sha256
+    assert build.output_sha256
     concat = (tmp_path / "build" / "segments.ffconcat").read_text(encoding="utf-8")
     assert concat.count("duration 1.000000000") == 2

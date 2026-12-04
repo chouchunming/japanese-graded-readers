@@ -3,19 +3,22 @@ from __future__ import annotations
 import importlib
 import importlib.util
 import math
+import struct
 import subprocess
 import sys
+import wave
 from dataclasses import replace
 from pathlib import Path
 
 import pytest
 from PIL import Image
 
+from jgr.manifest import sha256_file
 from jgr.media_config import load_video_profile
 from jgr.models import BuildManifest, BuildState, TransitionEvidence
 from jgr.subtitles import render_srt
 from jgr.timeline import Timeline, TimelineCue
-from jgr.video import VideoBuild
+from jgr.video import render_book_video
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
@@ -84,16 +87,25 @@ def test_probe_media_reports_the_approved_synthetic_fixture(tmp_path: Path) -> N
     assert math.isfinite(loudness.true_peak_dbtp)
     assert loudness.true_peak_dbtp <= 0
 
+
+def _write_sine_wav(path: Path, *, seconds: float = 1.0) -> None:
+    sample_count = round(48_000 * seconds)
+    samples = [
+        round(6000 * math.sin(2 * math.pi * 440 * index / 48_000))
+        for index in range(sample_count)
+    ]
+    with wave.open(str(path), "wb") as writer:
+        writer.setnchannels(1)
+        writer.setsampwidth(2)
+        writer.setframerate(48_000)
+        writer.writeframes(struct.pack(f"<{len(samples)}h", *samples))
+
+
+def test_final_qa_binds_sources_and_rendered_content(tmp_path: Path) -> None:
+    media_qa = importlib.import_module("jgr.media_qa")
     validate_video = getattr(media_qa, "validate_video", None)
     assert validate_video is not None, "video contract validation has not been implemented"
-    build = VideoBuild(
-        book_id="fixture",
-        output_path=fixture,
-        staged_path=tmp_path / "staged.mkv",
-        segment_paths=(),
-        expected_duration_seconds=2.0,
-        preview=False,
-    )
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
     timeline = Timeline(
         book_id="fixture",
         duration_ms=2000,
@@ -103,12 +115,29 @@ def test_probe_media_reports_the_approved_synthetic_fixture(tmp_path: Path) -> N
                 pass_name="preview",
                 line_id="l01",
                 start_ms=0,
+                audio_start_ms=0,
+                audio_end_ms=1000,
                 end_ms=1000,
                 display_text="朝です。",
                 translation_zh_tw="早上了。",
             ),
             TimelineCue(kind="credit", start_ms=1000, end_ms=2000),
         ),
+    )
+    line_frame = tmp_path / "line.png"
+    Image.new("RGB", (1920, 1080), "#315A75").save(line_frame)
+    credit_frame = tmp_path / "credit.png"
+    Image.new("RGB", (1920, 1080), "#F3E8C8").save(credit_frame)
+    audio = tmp_path / "line.wav"
+    _write_sine_wav(audio)
+    build = render_book_video(
+        timeline,
+        frame_paths={"preview:l01": line_frame, "credit": credit_frame},
+        audio_paths={"preview:l01": audio},
+        output_path=tmp_path / "fixture.mp4",
+        build_dir=tmp_path / "build",
+        profile=profile,
+        preview=False,
     )
     ja_srt = tmp_path / "ja.srt"
     ja_srt.write_text(render_srt(timeline, "ja"), encoding="utf-8")
@@ -121,13 +150,13 @@ def test_probe_media_reports_the_approved_synthetic_fixture(tmp_path: Path) -> N
     assert evidence_type is not None and validate_final_evidence is not None
     evidence = evidence_type(
         timeline=timeline,
-        audio_paths={"preview:l01": fixture},
+        frame_paths={"preview:l01": line_frame, "credit": credit_frame},
+        audio_paths={"preview:l01": audio},
         ja_subtitle_path=ja_srt,
         zh_tw_subtitle_path=zh_srt,
         thumbnail_path=thumbnail,
         credit_text="音声：VOICEVOX Nemo",
     )
-    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
     assert validate_final_evidence(evidence, profile) == ()
 
     qa = validate_video(build, profile, evidence=evidence)
@@ -172,6 +201,99 @@ def test_probe_media_reports_the_approved_synthetic_fixture(tmp_path: Path) -> N
         replace(evidence, thumbnail_path=oversized_thumbnail), profile
     )
     assert "thumbnail exceeds 2 MB" in bad_thumbnail
+
+    wrong_video = tmp_path / "wrong-frame.mp4"
+    wrong_frame_command = [
+        "ffmpeg",
+        "-nostdin",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-y",
+        "-f",
+        "lavfi",
+        "-i",
+        "color=c=#315A75:s=1920x1080:r=30:d=2",
+        "-f",
+        "lavfi",
+        "-i",
+        "sine=frequency=440:sample_rate=48000:duration=2",
+        "-c:v",
+        "libx264",
+        "-pix_fmt",
+        "yuv420p",
+        "-r",
+        "30",
+        "-c:a",
+        "aac",
+        "-filter:a",
+        "loudnorm=I=-16:TP=-1.5:LRA=11",
+        "-ar",
+        "48000",
+        "-ac",
+        "2",
+        "-movflags",
+        "+faststart",
+        "-shortest",
+        str(wrong_video),
+    ]
+    wrong_frame_command = (
+        ["caffeinate", "-i", "-m", *wrong_frame_command]
+        if sys.platform == "darwin"
+        else wrong_frame_command
+    )
+    subprocess.run(wrong_frame_command, check=True, capture_output=True)
+    wrong_frame_qa = validate_video(
+        replace(build, output_path=wrong_video, output_sha256=sha256_file(wrong_video)),
+        profile,
+        evidence=evidence,
+    )
+    assert any("rendered frame mismatch" in error for error in wrong_frame_qa.errors)
+
+    silent_video = tmp_path / "silent-narration.mp4"
+    silent_command = [
+        "ffmpeg",
+        "-nostdin",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-y",
+        "-i",
+        str(build.output_path),
+        "-f",
+        "lavfi",
+        "-i",
+        "anullsrc=channel_layout=stereo:sample_rate=48000",
+        "-map",
+        "0:v:0",
+        "-map",
+        "1:a:0",
+        "-c:v",
+        "copy",
+        "-c:a",
+        "aac",
+        "-ar",
+        "48000",
+        "-ac",
+        "2",
+        "-t",
+        "2",
+        "-movflags",
+        "+faststart",
+        str(silent_video),
+    ]
+    silent_command = (
+        ["caffeinate", "-i", "-m", *silent_command]
+        if sys.platform == "darwin"
+        else silent_command
+    )
+    subprocess.run(silent_command, check=True, capture_output=True)
+    silent_qa = validate_video(
+        replace(build, output_path=silent_video, output_sha256=sha256_file(silent_video)),
+        profile,
+        evidence=evidence,
+    )
+    assert any("silent narration interval" in error for error in silent_qa.errors)
 
 
 def test_decode_and_black_frame_checks_reject_bad_media(tmp_path: Path) -> None:
