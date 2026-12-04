@@ -6,6 +6,7 @@ import json
 import shutil
 import struct
 import wave
+from dataclasses import replace
 from pathlib import Path
 from typing import Any
 
@@ -14,7 +15,7 @@ import yaml
 from PIL import Image
 
 from jgr.audio import WavReport, inspect_wav
-from jgr.manifest import sha256_file
+from jgr.manifest import ArtifactCollisionError, sha256_file
 from jgr.media_qa import LoudnessReport, MediaReport, QaReport
 from jgr.models import BuildState
 from jgr.nemo import NemoSpeaker
@@ -130,6 +131,117 @@ def _write_one_scene_book(project_root: Path) -> Path:
         encoding="utf-8",
     )
     return book_dir
+
+
+def _prepare_pipeline_project(tmp_path: Path) -> tuple[Path, Path, Path]:
+    project_root = tmp_path / "project"
+    shutil.copytree(PROJECT_ROOT / "config", project_root / "config")
+    shutil.copytree(PROJECT_ROOT / "assets/fonts", project_root / "assets/fonts")
+    shutil.copytree(PROJECT_ROOT / "src", project_root / "src")
+    book_dir = _write_one_scene_book(project_root)
+    artifact_root = tmp_path / "artifacts"
+    image_path = artifact_root / "images/0001/s01.webp"
+    image_path.parent.mkdir(parents=True)
+    Image.new("RGB", (1920, 1080), "#89A9C2").save(image_path, format="WEBP")
+    return project_root, book_dir, artifact_root
+
+
+def _install_fast_pipeline_fakes(
+    media_pipeline: Any,
+    monkeypatch: pytest.MonkeyPatch,
+    *,
+    after_final_render: Any = None,
+) -> tuple[Any, Any]:
+    monkeypatch.setattr(
+        media_pipeline,
+        "validate_book",
+        lambda *_: ValidationReport(errors=(), warnings=(), tokens=()),
+    )
+
+    def fake_normalize(source: Path, destination: Path, _profile: object) -> WavReport:
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source, destination)
+        return inspect_wav(destination)
+
+    monkeypatch.setattr(media_pipeline, "normalize_audio", fake_normalize)
+
+    def fake_render_video(
+        timeline: object,
+        *,
+        frame_paths: dict[str, Path],
+        audio_paths: dict[str, Path],
+        output_path: Path,
+        build_dir: Path,
+        profile: object,
+        preview: bool,
+    ) -> VideoBuild:
+        _ = profile
+        label = "preview" if preview else "final"
+        assert frame_paths
+        assert audio_paths
+        build_dir.mkdir(parents=True, exist_ok=True)
+        segment = build_dir / "000-cover.mkv"
+        segment.write_bytes(f"segment-{label}".encode())
+        staged = build_dir / "staged.mkv"
+        staged.write_bytes(f"staged-{label}".encode())
+        output_path.parent.mkdir(parents=True, exist_ok=True)
+        output_path.write_bytes(f"video-{label}".encode())
+        if not preview and after_final_render is not None:
+            after_final_render()
+        duration = timeline.duration_ms / 1000
+        return VideoBuild(
+            book_id="0001",
+            output_path=output_path,
+            staged_path=staged,
+            segment_paths=(segment,),
+            expected_duration_seconds=duration,
+            preview=preview,
+            timeline_sha256=timeline_sha256(timeline),
+            frame_sha256=tuple(
+                sorted((key, sha256_file(path)) for key, path in frame_paths.items())
+            ),
+            audio_sha256=tuple(
+                sorted((key, sha256_file(path)) for key, path in audio_paths.items())
+            ),
+            segment_sha256=((segment.name, sha256_file(segment)),),
+            staged_sha256=sha256_file(staged),
+            output_sha256=sha256_file(output_path),
+        )
+
+    def fake_validate_video(
+        build: VideoBuild,
+        _profile: object,
+        *,
+        evidence: object | None = None,
+    ) -> QaReport:
+        assert (evidence is None) is build.preview
+        return QaReport(
+            media=MediaReport(
+                path=build.output_path,
+                duration_seconds=build.expected_duration_seconds,
+                video_streams=1,
+                audio_streams=1,
+                video_codec="h264",
+                pixel_format="yuv420p",
+                width=1920,
+                height=1080,
+                fps=30.0,
+                audio_codec="aac",
+                sample_rate=48_000,
+                audio_channels=2,
+                faststart=True,
+            ),
+            loudness=LoudnessReport(
+                integrated_lufs=-16.0,
+                true_peak_dbtp=-1.5,
+                loudness_range_lu=1.0,
+                threshold_lufs=-26.0,
+            ),
+            black_intervals=(),
+            errors=(),
+        )
+
+    return fake_render_video, fake_validate_video
 
 
 def test_build_book_media_orchestrates_v4_without_mutating_legacy(
@@ -326,6 +438,53 @@ def test_build_book_media_orchestrates_v4_without_mutating_legacy(
         (project_root / "reports/batch-0001/0001-v4-media-qa.json").read_text(encoding="utf-8")
     )
     assert qa_payload["passed"] is True
+    audio_keys = {
+        "audio:guided-story:s01-l01",
+        "audio:listening-story:s01-l01",
+        "audio:vocabulary:intro",
+        "audio:vocabulary:v01",
+        "audio:vocabulary:v02",
+        "audio:vocabulary:v03",
+        "audio:vocabulary:v04",
+    }
+    frame_keys = {
+        f"frame:{name.removesuffix('.png')}"
+        for name in (
+            "cover.png",
+            "guided-story:s01-l01.png",
+            "listening-transition.png",
+            "listening-story:s01-l01.png",
+            "vocabulary:intro.png",
+            "vocabulary:01:prompt.png",
+            "vocabulary:01:reveal.png",
+            "vocabulary:02:prompt.png",
+            "vocabulary:02:reveal.png",
+            "vocabulary:03:prompt.png",
+            "vocabulary:03:reveal.png",
+            "vocabulary:04:prompt.png",
+            "vocabulary:04:reveal.png",
+            "credit.png",
+        )
+    }
+    assert set(qa_payload["outputs"]) == {
+        "preview",
+        "final",
+        "thumbnail",
+        "subtitle-ja",
+        "subtitle-zh-TW",
+        *audio_keys,
+        *frame_keys,
+    }
+    manifest_outputs = {asset.logical_name: asset for asset in result.manifest.outputs}
+    assert set(manifest_outputs) == {*qa_payload["outputs"], "media-qa"}
+    assert all(not Path(asset.uri).is_absolute() for asset in manifest_outputs.values())
+    assert all(len(asset.sha256) == 64 for asset in manifest_outputs.values())
+    transition_outputs = {
+        transition.to_state: {asset.logical_name for asset in transition.evidence.outputs}
+        for transition in result.manifest.history
+    }
+    assert frame_keys <= transition_outputs[BuildState.ASSETS_READY]
+    assert audio_keys <= transition_outputs[BuildState.AUDIO_QC_PASSED]
     assert str(project_root) not in json.dumps(qa_payload)
     assert str(artifact_root) not in json.dumps(qa_payload)
 
@@ -401,3 +560,216 @@ def test_schema_failure_retains_diagnostic_directories_and_legacy_bytes(
     assert (artifact_root / "video/0001/v4/build-final").is_dir()
     assert not (book_dir / "manifest-v4.json").exists()
     assert legacy_manifest.read_bytes() == legacy_before
+
+
+def test_input_mutation_during_render_fails_before_manifest_install(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    legacy_manifest = book_dir / "manifest.json"
+    legacy_before = legacy_manifest.read_bytes()
+    book_path = book_dir / "book.yaml"
+
+    def mutate_book() -> None:
+        book_path.write_text(book_path.read_text(encoding="utf-8") + "\n", encoding="utf-8")
+
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+        after_final_render=mutate_book,
+    )
+
+    with pytest.raises(ValueError, match="Input changed during media build: books/.*/book.yaml"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v4",
+            nemo_client=RecordingNemoClient([]),
+            render_video=render_video,
+            validate_rendered_video=validate_video,
+        )
+
+    assert not (book_dir / "manifest-v4.json").exists()
+    assert legacy_manifest.read_bytes() == legacy_before
+
+
+@pytest.mark.parametrize("symlink_location", ["artifact-audio", "project-reports"])
+def test_descendant_symlink_never_writes_outside_approved_roots(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    symlink_location: str,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    outside = tmp_path / "outside"
+    outside.mkdir()
+    if symlink_location == "artifact-audio":
+        (artifact_root / "audio").symlink_to(outside, target_is_directory=True)
+    else:
+        (project_root / "reports").symlink_to(outside, target_is_directory=True)
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+
+    with pytest.raises(ValueError, match="Output path must not contain symlinks"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v4",
+            nemo_client=RecordingNemoClient([]),
+            render_video=render_video,
+            validate_rendered_video=validate_video,
+        )
+
+    assert list(outside.rglob("*")) == []
+    assert not (book_dir / "manifest-v4.json").exists()
+
+
+@pytest.mark.parametrize(
+    ("failure_case", "expected_error"),
+    [
+        ("invalid-version", ValueError),
+        ("invalid-project-root", ValueError),
+        ("malformed-book", yaml.YAMLError),
+        ("canonical-mismatch", ValueError),
+    ],
+)
+def test_safe_book_scope_retains_diagnostics_for_pre_gate_rejections(
+    tmp_path: Path,
+    failure_case: str,
+    expected_error: type[Exception],
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    artifact_root = tmp_path / "artifacts"
+    project_root = tmp_path / "project"
+    artifact_version = "v4"
+    if failure_case == "invalid-version":
+        project_root.mkdir()
+        book_dir = project_root / "books/level-0a/batch-0001/0001-asa-desu"
+        artifact_version = "v3"
+    elif failure_case == "invalid-project-root":
+        book_dir = tmp_path / "detached/0001-asa-desu"
+        book_dir.mkdir(parents=True)
+    elif failure_case == "malformed-book":
+        book_dir = project_root / "books/level-0a/batch-0001/0001-asa-desu"
+        book_dir.mkdir(parents=True)
+        (book_dir / "book.yaml").write_text("scenes: [\n", encoding="utf-8")
+    else:
+        source = _write_one_scene_book(project_root)
+        book_dir = project_root / "wrong/0001-asa-desu"
+        book_dir.parent.mkdir()
+        source.rename(book_dir)
+
+    with pytest.raises(expected_error):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version=artifact_version,
+            nemo_client=RecordingNemoClient([]),
+        )
+
+    assert (artifact_root / "video/0001/v4/build-preview").is_dir()
+    assert (artifact_root / "video/0001/v4/build-final").is_dir()
+    assert not (book_dir / "manifest-v4.json").exists()
+
+
+def test_invalid_artifact_root_never_bootstraps_diagnostics_through_symlink(
+    tmp_path: Path,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root = tmp_path / "project"
+    project_root.mkdir()
+    book_dir = project_root / "books/level-0a/batch-0001/0001-asa-desu"
+    outside = tmp_path / "outside"
+    outside.mkdir()
+    artifact_root = tmp_path / "artifacts"
+    artifact_root.symlink_to(outside, target_is_directory=True)
+
+    with pytest.raises(ValueError, match="artifact root must not contain symlinks"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v3",
+            nemo_client=RecordingNemoClient([]),
+        )
+
+    assert list(outside.rglob("*")) == []
+
+
+def test_different_hash_collision_preserves_existing_output_and_withholds_manifest(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    existing_subtitle = book_dir / "subtitles/v4/ja.srt"
+    existing_subtitle.parent.mkdir(parents=True)
+    existing_bytes = b"preexisting-different-subtitle\n"
+    existing_subtitle.write_bytes(existing_bytes)
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+
+    with pytest.raises(ArtifactCollisionError, match="different SHA-256"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v4",
+            nemo_client=RecordingNemoClient([]),
+            render_video=render_video,
+            validate_rendered_video=validate_video,
+        )
+
+    assert existing_subtitle.read_bytes() == existing_bytes
+    assert not (book_dir / "manifest-v4.json").exists()
+
+
+@pytest.mark.parametrize("rejected_stage", ["preview", "final"])
+def test_video_qa_failure_retains_diagnostics_and_withholds_manifest(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    rejected_stage: str,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    render_video, passing_validate = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+
+    def reject_selected_stage(
+        build: VideoBuild,
+        profile: object,
+        *,
+        evidence: object | None = None,
+    ) -> QaReport:
+        report = passing_validate(build, profile, evidence=evidence)
+        stage = "preview" if build.preview else "final"
+        if stage == rejected_stage:
+            return replace(report, errors=(f"forced {stage} QA failure",))
+        return report
+
+    with pytest.raises(ValueError, match=rf"{rejected_stage.title()} video QA did not pass"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v4",
+            nemo_client=RecordingNemoClient([]),
+            render_video=render_video,
+            validate_rendered_video=reject_selected_stage,
+        )
+
+    rejected_build_dir = artifact_root / f"video/0001/v4/build-{rejected_stage}"
+    assert rejected_build_dir.is_dir()
+    assert (rejected_build_dir / f".0001-{rejected_stage}-v4.candidate.mp4").is_file()
+    assert not (book_dir / "manifest-v4.json").exists()
