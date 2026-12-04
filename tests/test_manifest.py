@@ -4,10 +4,12 @@ from pathlib import Path
 
 import pytest
 
+from jgr.io import dump_stable_json
 from jgr.manifest import (
     ArtifactCollisionError,
     InvalidStateTransitionError,
     advance_manifest,
+    install_new_manifest,
     invalidate_from,
     register_artifact,
     sha256_file,
@@ -29,6 +31,40 @@ def test_sha256_file_uses_file_bytes(tmp_path: Path) -> None:
     path.write_bytes(b"abc")
 
     assert sha256_file(path) == "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+
+
+def test_new_revision_manifest_never_mutates_or_replaces_legacy_bytes(tmp_path: Path) -> None:
+    legacy = tmp_path / "manifest.json"
+    legacy.write_text('{"book_id":"0001","state":"final_qc_passed"}\n', encoding="utf-8")
+    legacy_before = legacy.read_bytes()
+    revision = BuildManifest(
+        schema_version=2,
+        book_id="0001",
+        artifact_version="v4",
+        supersedes_manifest_sha256=sha256_file(legacy),
+    )
+    destination = tmp_path / "manifest-v4.json"
+    install_new_manifest(revision, destination)
+    assert legacy.read_bytes() == legacy_before
+    assert BuildManifest.model_validate_json(destination.read_text()).artifact_version == "v4"
+    different = revision.model_copy(update={"metadata": {"changed": True}})
+    with pytest.raises(ArtifactCollisionError, match="different SHA-256"):
+        install_new_manifest(different, destination)
+
+
+def test_new_manifest_install_reuses_identical_stable_bytes_and_cleans_candidate(
+    tmp_path: Path,
+) -> None:
+    destination = tmp_path / "nested" / "manifest-v4.json"
+    manifest = BuildManifest(schema_version=2, book_id="0001", artifact_version="v4")
+
+    install_new_manifest(manifest, destination)
+    installed_before = destination.read_bytes()
+    install_new_manifest(manifest, destination)
+
+    assert installed_before == dump_stable_json(manifest).encode("utf-8")
+    assert destination.read_bytes() == installed_before
+    assert list(destination.parent.iterdir()) == [destination]
 
 
 def test_manifest_accepts_only_the_next_state() -> None:

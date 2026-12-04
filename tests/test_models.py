@@ -266,6 +266,23 @@ def test_build_manifest_uses_shared_build_state() -> None:
     assert manifest.state is BuildState.DRAFT
 
 
+def test_committed_schema_one_manifests_keep_legacy_revision_defaults() -> None:
+    project_root = Path(__file__).resolve().parents[1]
+    manifest_paths = sorted(project_root.glob("books/**/manifest.json"))
+
+    assert len(manifest_paths) == 10
+    for manifest_path in manifest_paths:
+        manifest = BuildManifest.model_validate_json(manifest_path.read_text(encoding="utf-8"))
+        assert manifest.schema_version == 1
+        assert manifest.artifact_version == "legacy"
+        assert manifest.supersedes_manifest_sha256 is None
+
+
+def test_build_manifest_rejects_unknown_schema_versions() -> None:
+    with pytest.raises(ValidationError, match="Input should be 1 or 2"):
+        BuildManifest(schema_version=3, book_id="0001")
+
+
 def test_assets_ready_catalog_entry_requires_complete_tracking_fields() -> None:
     value = {
         "id": "0001",

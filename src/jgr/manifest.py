@@ -1,9 +1,12 @@
 from __future__ import annotations
 
 import hashlib
+import os
+import tempfile
 from datetime import UTC, datetime
 from pathlib import Path, PurePosixPath
 
+from jgr.io import dump_stable_json_bytes
 from jgr.models import (
     AssetRef,
     BuildManifest,
@@ -29,6 +32,33 @@ def sha256_file(path: Path) -> str:
         for chunk in iter(lambda: handle.read(1024 * 1024), b""):
             digest.update(chunk)
     return digest.hexdigest()
+
+
+def install_new_manifest(candidate: BuildManifest, destination: Path) -> None:
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    rendered = dump_stable_json_bytes(candidate)
+    candidate_path: Path | None = None
+    try:
+        with tempfile.NamedTemporaryFile(
+            mode="wb",
+            dir=destination.parent,
+            prefix=f".{destination.name}.",
+            delete=False,
+        ) as handle:
+            candidate_path = Path(handle.name)
+            handle.write(rendered)
+            handle.flush()
+            os.fsync(handle.fileno())
+        try:
+            os.link(candidate_path, destination)
+        except FileExistsError as error:
+            if sha256_file(candidate_path) != sha256_file(destination):
+                raise ArtifactCollisionError(
+                    f"Manifest at {destination} has a different SHA-256"
+                ) from error
+    finally:
+        if candidate_path is not None:
+            candidate_path.unlink(missing_ok=True)
 
 
 def advance_manifest(

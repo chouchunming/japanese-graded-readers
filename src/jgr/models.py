@@ -247,8 +247,10 @@ class StateTransition(FrozenModel):
 
 
 class BuildManifest(FrozenModel):
-    schema_version: int = Field(default=1, ge=1)
+    schema_version: Literal[1, 2] = 1
     book_id: str
+    artifact_version: str = "legacy"
+    supersedes_manifest_sha256: str | None = Field(default=None, pattern=r"^[0-9a-f]{64}$")
     state: BuildState = BuildState.DRAFT
     input_sha256: dict[str, str] = Field(default_factory=dict)
     outputs: tuple[AssetRef, ...] = ()

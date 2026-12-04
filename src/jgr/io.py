@@ -32,14 +32,17 @@ def dump_stable_json(value: Any) -> str:
     return json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
 
 
+def dump_stable_json_bytes(value: Any) -> bytes:
+    return dump_stable_json(value).encode("utf-8")
+
+
 def write_stable_json(path: Path, value: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    rendered = dump_stable_json(value)
+    rendered = dump_stable_json_bytes(value)
     temporary_path: Path | None = None
     try:
         with tempfile.NamedTemporaryFile(
-            mode="w",
-            encoding="utf-8",
+            mode="wb",
             dir=path.parent,
             prefix=f".{path.name}.",
             delete=False,
