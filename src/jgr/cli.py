@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import tempfile
 from pathlib import Path
-from typing import Annotated, Any
+from typing import Annotated, Any, Literal, cast
 
 import typer
 from pydantic import ValidationError
@@ -22,6 +22,7 @@ from jgr.io import check_schemas, dump_stable_json, load_book, write_stable_json
 from jgr.levels import load_level_profile
 from jgr.manifest import sha256_file
 from jgr.media_config import FontBundle, load_video_profile
+from jgr.media_pipeline import build_book_media
 from jgr.models import BuildManifest
 from jgr.nemo import (
     DEFAULT_NEMO_BASE_URL,
@@ -42,12 +43,14 @@ batch_app = typer.Typer(help="Validate or export a batch of books.")
 nemo_app = typer.Typer(help="Inspect or use the pinned VOICEVOX Nemo engine.")
 audio_app = typer.Typer(help="Build and inspect deterministic audiobook audio.")
 render_app = typer.Typer(help="Render deterministic audiobook frames.")
+media_app = typer.Typer(help="Build reproducible versioned book media.")
 app.add_typer(schema_app, name="schema")
 app.add_typer(manifest_app, name="manifest")
 app.add_typer(batch_app, name="batch")
 app.add_typer(nemo_app, name="nemo")
 app.add_typer(audio_app, name="audio")
 app.add_typer(render_app, name="render")
+app.add_typer(media_app, name="media")
 
 
 ProjectRootOption = Annotated[
@@ -71,6 +74,10 @@ RequiredArtifactRootOption = Annotated[
     Path,
     typer.Option("--artifact-root", help="External durable root for generated media."),
 ]
+ArtifactVersionOption = Annotated[
+    str,
+    typer.Option("--artifact-version", help="Immutable media artifact version."),
+]
 
 
 def _emit(payload: Any, *, json_output: bool, human: str) -> None:
@@ -93,6 +100,53 @@ def _report_payload(book_id: str, report: ValidationReport) -> dict[str, Any]:
 
 def _book_paths(batch_dir: Path) -> list[Path]:
     return sorted(batch_dir.rglob("book.yaml"), key=lambda path: path.as_posix())
+
+
+@media_app.command("build")
+def media_build_command(
+    book_dir: Path,
+    artifact_root: RequiredArtifactRootOption,
+    artifact_version: ArtifactVersionOption = "v4",
+    base_url: NemoBaseUrlOption = DEFAULT_NEMO_BASE_URL,
+    project_root: ProjectRootOption = DEFAULT_PROJECT_ROOT,
+    json_output: JsonOption = False,
+) -> None:
+    if artifact_version != "v4":
+        raise typer.BadParameter("Only artifact version v4 is supported", param_hint="--artifact-version")
+    with NemoClient.create(base_url) as nemo_client:
+        result = build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version=cast(Literal["v4"], artifact_version),
+            nemo_client=nemo_client,
+        )
+    manifest_path = book_dir / f"manifest-{result.artifact_version}.json"
+    payload = {
+        "book_id": result.book_id,
+        "artifact_version": result.artifact_version,
+        "preview_path": result.preview_path.relative_to(artifact_root).as_posix(),
+        "final_path": result.final_path.relative_to(artifact_root).as_posix(),
+        "thumbnail_path": result.thumbnail_path.relative_to(artifact_root).as_posix(),
+        "ja_subtitle_path": result.ja_subtitle_path.relative_to(project_root).as_posix(),
+        "zh_tw_subtitle_path": result.zh_tw_subtitle_path.relative_to(project_root).as_posix(),
+        "manifest_path": manifest_path.relative_to(project_root).as_posix(),
+        "sha256": {
+            "preview": sha256_file(result.preview_path),
+            "final": sha256_file(result.final_path),
+            "thumbnail": sha256_file(result.thumbnail_path),
+            "ja_subtitle": sha256_file(result.ja_subtitle_path),
+            "zh_tw_subtitle": sha256_file(result.zh_tw_subtitle_path),
+            "manifest": sha256_file(manifest_path),
+        },
+        "duration_seconds": result.qa_report.media.duration_seconds,
+        "qa_passed": result.qa_report.passed,
+    }
+    _emit(
+        payload,
+        json_output=json_output,
+        human=f"Built {result.book_id} {result.artifact_version}: {result.final_path}",
+    )
 
 
 @audio_app.command("inspect")

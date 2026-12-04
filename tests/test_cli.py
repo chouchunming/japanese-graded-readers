@@ -5,7 +5,7 @@ import shutil
 import struct
 import wave
 from pathlib import Path
-from types import TracebackType
+from types import SimpleNamespace, TracebackType
 from typing import Self
 
 import pytest
@@ -14,6 +14,8 @@ from PIL import Image
 from typer.testing import CliRunner
 
 from jgr.cli import app
+from jgr.manifest import sha256_file
+from jgr.models import BuildManifest, BuildState
 from jgr.nemo import NemoSpeaker
 
 runner = CliRunner()
@@ -216,3 +218,127 @@ def test_render_scene_command_writes_a_ruby_frame(tmp_path: Path) -> None:
     output = tmp_path / payload["path"]
     with Image.open(output) as rendered:
         assert rendered.size == (1920, 1080)
+
+
+def test_media_build_emits_private_relative_json(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    project_root = tmp_path / "project"
+    book_dir = project_root / "books/level-0a/batch-0001/0001-asa-desu"
+    book_dir.mkdir(parents=True)
+    artifact_root = tmp_path / "artifacts"
+    preview_path = artifact_root / "video/0001/0001-preview-v4.mp4"
+    final_path = artifact_root / "video/0001/0001-final-v4.mp4"
+    thumbnail_path = artifact_root / "thumbnails/0001-v4.jpg"
+    ja_subtitle_path = book_dir / "subtitles/v4/ja.srt"
+    zh_tw_subtitle_path = book_dir / "subtitles/v4/zh-TW.srt"
+    manifest_path = book_dir / "manifest-v4.json"
+    for path, payload in (
+        (preview_path, b"preview"),
+        (final_path, b"final"),
+        (thumbnail_path, b"thumbnail"),
+        (ja_subtitle_path, b"ja"),
+        (zh_tw_subtitle_path, b"zh-TW"),
+        (manifest_path, b"manifest"),
+    ):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(payload)
+
+    class FakeNemoClient:
+        def __enter__(self) -> Self:
+            return self
+
+        def __exit__(
+            self,
+            exc_type: type[BaseException] | None,
+            exc_value: BaseException | None,
+            traceback: TracebackType | None,
+        ) -> None:
+            _ = (exc_type, exc_value, traceback)
+
+    client = FakeNemoClient()
+
+    def fake_create(base_url: str) -> FakeNemoClient:
+        assert base_url == "http://127.0.0.1:50121"
+        return client
+
+    def fake_build_book_media(**kwargs: object) -> SimpleNamespace:
+        assert kwargs == {
+            "book_dir": book_dir,
+            "project_root": project_root,
+            "artifact_root": artifact_root,
+            "artifact_version": "v4",
+            "nemo_client": client,
+        }
+        return SimpleNamespace(
+            book_id="0001",
+            artifact_version="v4",
+            preview_path=preview_path,
+            final_path=final_path,
+            thumbnail_path=thumbnail_path,
+            ja_subtitle_path=ja_subtitle_path,
+            zh_tw_subtitle_path=zh_tw_subtitle_path,
+            qa_report=SimpleNamespace(
+                passed=True,
+                media=SimpleNamespace(duration_seconds=42.5),
+            ),
+            manifest=BuildManifest(
+                schema_version=2,
+                book_id="0001",
+                artifact_version="v4",
+                state=BuildState.FINAL_QC_PASSED,
+            ),
+        )
+
+    monkeypatch.setattr("jgr.cli.NemoClient.create", staticmethod(fake_create))
+    monkeypatch.setattr("jgr.cli.build_book_media", fake_build_book_media, raising=False)
+
+    result = runner.invoke(
+        app,
+        [
+            "media",
+            "build",
+            str(book_dir),
+            "--artifact-root",
+            str(artifact_root),
+            "--artifact-version",
+            "v4",
+            "--base-url",
+            "http://127.0.0.1:50121",
+            "--project-root",
+            str(project_root),
+            "--json",
+        ],
+    )
+
+    assert result.exit_code == 0, result.output
+    payload = json.loads(result.stdout)
+    assert payload == {
+        "artifact_version": "v4",
+        "book_id": "0001",
+        "duration_seconds": 42.5,
+        "final_path": "video/0001/0001-final-v4.mp4",
+        "ja_subtitle_path": (
+            "books/level-0a/batch-0001/0001-asa-desu/subtitles/v4/ja.srt"
+        ),
+        "manifest_path": "books/level-0a/batch-0001/0001-asa-desu/manifest-v4.json",
+        "preview_path": "video/0001/0001-preview-v4.mp4",
+        "qa_passed": True,
+        "sha256": {
+            "final": sha256_file(final_path),
+            "ja_subtitle": sha256_file(ja_subtitle_path),
+            "manifest": sha256_file(manifest_path),
+            "preview": sha256_file(preview_path),
+            "thumbnail": sha256_file(thumbnail_path),
+            "zh_tw_subtitle": sha256_file(zh_tw_subtitle_path),
+        },
+        "thumbnail_path": "thumbnails/0001-v4.jpg",
+        "zh_tw_subtitle_path": (
+            "books/level-0a/batch-0001/0001-asa-desu/subtitles/v4/zh-TW.srt"
+        ),
+    }
+    serialized = json.dumps(payload)
+    assert str(project_root) not in serialized
+    assert str(artifact_root) not in serialized
+    assert "speaker_uuid" not in serialized
