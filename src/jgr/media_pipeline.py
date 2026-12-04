@@ -180,10 +180,19 @@ def _normalize_story(
         candidate = staging_root / build.pass_name / destination.name
         report = normalize_audio(line.path, candidate, profile)
         _install_candidate(candidate, destination, approved_root=artifact_root)
+        query_destination = destination.with_suffix(".query.json")
+        if line.query_path.name != query_destination.name:
+            raise ValueError(f"Audio query path identity mismatch for {line.line_id}")
+        _install_candidate(
+            line.query_path,
+            query_destination,
+            approved_root=artifact_root,
+        )
         normalized.append(
             replace(
                 line,
                 path=destination,
+                query_path=query_destination,
                 sha256=report.sha256,
                 duration_seconds=report.duration_seconds,
             )
@@ -210,9 +219,18 @@ def _normalize_vocabulary(
         candidate = staging_root / "vocabulary" / destination.name
         report = normalize_audio(artifact.path, candidate, profile)
         _install_candidate(candidate, destination, approved_root=artifact_root)
+        query_destination = destination.with_suffix(".query.json")
+        if artifact.query_path.name != query_destination.name:
+            raise ValueError(f"Audio query path identity mismatch for {artifact.item_id}")
+        _install_candidate(
+            artifact.query_path,
+            query_destination,
+            approved_root=artifact_root,
+        )
         return replace(
             artifact,
             path=destination,
+            query_path=query_destination,
             sha256=report.sha256,
             duration_seconds=report.duration_seconds,
         )
@@ -268,6 +286,25 @@ def _durable_audio_paths(
     paths.update(
         {
             f"audio:vocabulary:{item.item_id}": item.path
+            for item in vocabulary_audio.items
+        }
+    )
+    paths.update(
+        {
+            f"audio-query:guided-story:{line.line_id}": line.query_path
+            for line in story_audio["guided_story"].lines
+        }
+    )
+    paths.update(
+        {
+            f"audio-query:listening-story:{line.line_id}": line.query_path
+            for line in story_audio["listening_story"].lines
+        }
+    )
+    paths["audio-query:vocabulary:intro"] = vocabulary_audio.intro.query_path
+    paths.update(
+        {
+            f"audio-query:vocabulary:{item.item_id}": item.query_path
             for item in vocabulary_audio.items
         }
     )
@@ -791,7 +828,11 @@ def build_book_media(
     asset_names = {
         name for name in output_names if name == "thumbnail" or name.startswith("frame:")
     }
-    audio_names = {name for name in output_names if name.startswith("audio:")}
+    audio_names = {
+        name
+        for name in output_names
+        if name.startswith(("audio:", "audio-query:"))
+    }
     preview_names = output_names - {"final", "media-qa"}
     manifest = BuildManifest(
         schema_version=2,

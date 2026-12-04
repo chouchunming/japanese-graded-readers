@@ -413,6 +413,12 @@ def test_build_book_media_orchestrates_v4_without_mutating_legacy(
     assert len(list((artifact_root / "audio/0001/v4/guided_story").glob("s01-l01-*.wav"))) == 1
     assert len(list((artifact_root / "audio/0001/v4/listening_story").glob("s01-l01-*.wav"))) == 1
     assert len(list((artifact_root / "audio/0001/v4/vocabulary").glob("*.wav"))) == 5
+    durable_wavs = sorted((artifact_root / "audio/0001/v4").rglob("*.wav"))
+    durable_queries = sorted((artifact_root / "audio/0001/v4").rglob("*.query.json"))
+    assert len(durable_wavs) == 7
+    assert {path.relative_to(artifact_root) for path in durable_queries} == {
+        path.with_suffix(".query.json").relative_to(artifact_root) for path in durable_wavs
+    }
     assert {
         path.name
         for path in (artifact_root / "video/0001/v4/frames").glob("*.png")
@@ -447,6 +453,15 @@ def test_build_book_media_orchestrates_v4_without_mutating_legacy(
         "audio:vocabulary:v03",
         "audio:vocabulary:v04",
     }
+    audio_query_keys = {
+        "audio-query:guided-story:s01-l01",
+        "audio-query:listening-story:s01-l01",
+        "audio-query:vocabulary:intro",
+        "audio-query:vocabulary:v01",
+        "audio-query:vocabulary:v02",
+        "audio-query:vocabulary:v03",
+        "audio-query:vocabulary:v04",
+    }
     frame_keys = {
         f"frame:{name.removesuffix('.png')}"
         for name in (
@@ -473,18 +488,22 @@ def test_build_book_media_orchestrates_v4_without_mutating_legacy(
         "subtitle-ja",
         "subtitle-zh-TW",
         *audio_keys,
+        *audio_query_keys,
         *frame_keys,
     }
     manifest_outputs = {asset.logical_name: asset for asset in result.manifest.outputs}
     assert set(manifest_outputs) == {*qa_payload["outputs"], "media-qa"}
     assert all(not Path(asset.uri).is_absolute() for asset in manifest_outputs.values())
     assert all(len(asset.sha256) == 64 for asset in manifest_outputs.values())
+    assert all(
+        manifest_outputs[name].uri.endswith(".query.json") for name in audio_query_keys
+    )
     transition_outputs = {
         transition.to_state: {asset.logical_name for asset in transition.evidence.outputs}
         for transition in result.manifest.history
     }
     assert frame_keys <= transition_outputs[BuildState.ASSETS_READY]
-    assert audio_keys <= transition_outputs[BuildState.AUDIO_QC_PASSED]
+    assert audio_keys | audio_query_keys <= transition_outputs[BuildState.AUDIO_QC_PASSED]
     assert str(project_root) not in json.dumps(qa_payload)
     assert str(artifact_root) not in json.dumps(qa_payload)
 

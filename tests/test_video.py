@@ -314,3 +314,61 @@ def test_staged_renderer_builds_a_semantic_v4_fixture(tmp_path: Path) -> None:
     assert build.output_sha256
     concat = (tmp_path / "build" / "segments.ffconcat").read_text(encoding="utf-8")
     assert concat.count("duration 0.200000000") == 8
+
+
+def test_staged_renderer_builds_byte_deterministic_matroska_intermediates(
+    tmp_path: Path,
+) -> None:
+    video = importlib.import_module("jgr.video")
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    frame = tmp_path / "frame.png"
+    Image.new("RGB", (64, 64), "#315A75").save(frame)
+    audio = tmp_path / "line.wav"
+    samples = [
+        round(6000 * math.sin(2 * math.pi * 440 * index / 48_000))
+        for index in range(48_000)
+    ]
+    with wave.open(str(audio), "wb") as writer:
+        writer.setnchannels(1)
+        writer.setsampwidth(2)
+        writer.setframerate(48_000)
+        writer.writeframes(struct.pack(f"<{len(samples)}h", *samples))
+    timeline = Timeline(
+        book_id="deterministic",
+        duration_ms=1000,
+        cues=(
+            TimelineCue(
+                kind="guided_story_line",
+                pass_name="guided_story",
+                scene_id="s01",
+                line_id="s01-l01",
+                start_ms=0,
+                audio_start_ms=0,
+                audio_end_ms=1000,
+                end_ms=1000,
+                audio_path="guided.wav",
+            ),
+        ),
+    )
+
+    first = video.render_book_video(
+        timeline,
+        frame_paths={"guided-story:s01-l01": frame},
+        audio_paths={"guided-story:s01-l01": audio},
+        output_path=tmp_path / "first.mp4",
+        build_dir=tmp_path / "build-first",
+        profile=profile,
+        preview=True,
+    )
+    second = video.render_book_video(
+        timeline,
+        frame_paths={"guided-story:s01-l01": frame},
+        audio_paths={"guided-story:s01-l01": audio},
+        output_path=tmp_path / "second.mp4",
+        build_dir=tmp_path / "build-second",
+        profile=profile,
+        preview=True,
+    )
+
+    assert first.segment_sha256 == second.segment_sha256
+    assert first.staged_sha256 == second.staged_sha256

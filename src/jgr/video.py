@@ -216,6 +216,8 @@ def build_segment_command(
             str(profile.audio_sample_rate),
             "-ac",
             "1",
+            "-fflags",
+            "+bitexact",
             str(output_path),
         ]
     )
@@ -367,6 +369,8 @@ def render_book_video(
             str(concat_path),
             "-c",
             "copy",
+            "-fflags",
+            "+bitexact",
             str(staged_candidate),
         ]
     )
