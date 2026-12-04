@@ -7,8 +7,10 @@
 
 1. [基礎專案與內容驗證](2026-12-03-japanese-graded-readers-foundation-implementation.md)
 2. [首批十本內容與插畫](2026-12-03-japanese-graded-readers-content-pack-implementation.md)
-3. [VOICEVOX Nemo、字幕與影片](2026-12-03-japanese-graded-readers-audio-video-implementation.md)
+3. [v4 初級學習影片 pilot](../superpowers/plans/2026-12-04-beginner-video-v4-pilot.md)
 4. [GitHub 收尾與 YouTube 不公開發布](2026-12-03-japanese-graded-readers-publishing-implementation.md)
+
+[原 Audio/Video 計畫](2026-12-03-japanese-graded-readers-audio-video-implementation.md) 現為保留實作證據的歷史文件；其學習順序與媒體產製要求已由 v4 plan 取代。
 
 ## 階段交付
 
@@ -28,7 +30,7 @@
 | 0A 長度、詞彙、文法、成人語氣 | Foundation Tasks 2–5；Content Tasks 2–12 |
 | 十個原創題材與溫暖日系插畫 | Content Tasks 1–12 |
 | 固定旁白／男女角色 Nemo 聲線 | Audio/Video Tasks 2–4 |
-| 圖像慢速第一遍、日文跟讀第二遍 | Audio/Video Tasks 5–8 |
+| v4 引導故事第一遍（日文＋ruby＋Level 0A–1D 羅馬字）、image-only 重聽第二遍、延後顯示繁中的單字複習 | v4 Pilot Tasks 4–9；原 Audio/Video Tasks 5–8 已 superseded |
 | 日文時間軸與可開關繁中字幕 | Audio/Video Task 5 |
 | 1080p、發音、音畫與授權 QA | Audio/Video Tasks 6–8 |
 | 私人 GitHub、耐久素材與可恢復 manifest | Foundation Tasks 1–5；Publishing Task 1 |
