@@ -1,6 +1,6 @@
 # Batch 0001 VOICEVOX Nemo 固定班底試聽
 
-- 狀態：`awaiting_user_selection`
+- 狀態：`locked`
 - Engine：VOICEVOX Nemo `0.26.0`
 - Image digest：`sha256:1d84571a9d2e13c7f9281ae12e0f40f88546a1d9ced8465c8e0ba512bf88e262`
 - 引擎顯示聲線：9
@@ -47,12 +47,17 @@
 - 影片與音訊時長差 `0.0083` 秒，小於一幀；完整解碼無錯誤。
 - 已視覺檢查第 01、14、27 卡，覆蓋首、中、末及女／男聲線。
 
-## 使用者選擇（待回覆）
+## 使用者選擇（2026-12-04，Asia/Taipei）
 
-- 旁白：待選
-- Mina 主要女角：待選
-- Ken 主要男角：待選
-- Yuki：待選（可選另一女聲，或與 Mina 同聲系但使用可明確辨識的參數差）
-- 第一／二遍速度：建議 `0.88`／`0.96`，待確認
+- 旁白：卡 10，女声4，style `10003`
+- Mina：卡 01，女声1，style `10005`
+- Yuki：卡 07，女声3，style `10004`
+- Ken：卡 23，男声2，style `10000`
+- 其他女角：卡 13／16，女声5／女声6
+- 其他男角：卡 26，男声3
+- 第一／二遍速度：`0.88`／`0.96`
 
-未取得明確選擇前，不產生正式讀本音訊，也不建立伪裝成已鎖定的 `config/voice-cast.yaml`。
+所有 UUID／style ID 已於 2026-12-04 對 live `/speakers` 重驗。其餘 query 參數固定採同日
+live `/audio_query` 預設值：`pitchScale=0.0`、`intonationScale=1.0`、`volumeScale=1.0`、
+`prePhonemeLength=0.1`、`postPhonemeLength=0.1`。完整可機讀鎖定值見
+`config/voice-cast.yaml`。

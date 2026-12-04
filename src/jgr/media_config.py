@@ -1,13 +1,15 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from datetime import date
 from pathlib import Path
-from typing import Self
+from typing import Literal, Self, cast
 
 import yaml
-from pydantic import BaseModel, ConfigDict, model_validator
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from jgr.manifest import sha256_file
+from jgr.nemo import PINNED_NEMO_IMAGE, PINNED_NEMO_IMAGE_DIGEST, NemoSpeaker
 
 APPROVED_VIDEO_PROFILE: dict[str, int | float | str] = {
     "width": 1920,
@@ -91,3 +93,122 @@ def load_video_profile(path: Path) -> VideoProfile:
     if not isinstance(value, dict):
         raise ValueError(f"Expected a YAML mapping in {path}")  # noqa: TRY004
     return VideoProfile.model_validate(value)
+
+
+class NemoEngineLock(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    version: Literal["0.26.0"]
+    image: str
+    image_digest: str
+    validated_on: date
+
+
+class VoiceAssignment(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    audition_card: int
+    display_name: str
+    speaker_uuid: str
+    style_id: int
+
+
+class FallbackVoices(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    female: tuple[VoiceAssignment, ...]
+    male: tuple[VoiceAssignment, ...]
+
+
+class VoicePassParameters(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True, populate_by_name=True)
+
+    speed_scale: float = Field(alias="speedScale")
+    pitch_scale: float = Field(alias="pitchScale")
+    intonation_scale: float = Field(alias="intonationScale")
+    volume_scale: float = Field(alias="volumeScale")
+    pre_phoneme_length: float = Field(alias="prePhonemeLength")
+    post_phoneme_length: float = Field(alias="postPhonemeLength")
+
+    def query_overrides(self) -> dict[str, float]:
+        return cast(dict[str, float], self.model_dump(by_alias=True))
+
+
+class VoicePasses(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    preview: VoicePassParameters
+    readalong: VoicePassParameters
+
+
+class VoiceCast(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    schema_version: Literal[1]
+    selection_status: Literal["locked"]
+    decision_date: date
+    decision_source: str
+    credit: Literal["VOICEVOX Nemo"]
+    engine: NemoEngineLock
+    roles: dict[str, VoiceAssignment]
+    fallback_voices: FallbackVoices
+    passes: VoicePasses
+
+    @model_validator(mode="after")
+    def must_match_locked_batch_contract(self) -> Self:
+        if self.engine.image != PINNED_NEMO_IMAGE:
+            raise ValueError("voice cast does not use the pinned Nemo image")
+        if self.engine.image_digest != PINNED_NEMO_IMAGE_DIGEST:
+            raise ValueError("voice cast does not use the pinned Nemo image digest")
+        required_roles = {"narrator", "mina", "yuki", "ken"}
+        if set(self.roles) != required_roles:
+            raise ValueError("voice cast must define exactly narrator, mina, yuki, and ken")
+        assignments = [
+            *self.roles.values(),
+            *self.fallback_voices.female,
+            *self.fallback_voices.male,
+        ]
+        cards = [assignment.audition_card for assignment in assignments]
+        if len(cards) != len(set(cards)):
+            raise ValueError("voice cast audition cards must be unique")
+        return self
+
+    def all_assignments(self) -> tuple[VoiceAssignment, ...]:
+        return (
+            *self.roles.values(),
+            *self.fallback_voices.female,
+            *self.fallback_voices.male,
+        )
+
+
+def load_voice_cast(path: Path) -> VoiceCast:
+    value = yaml.safe_load(path.read_text(encoding="utf-8"))
+    if not isinstance(value, dict):
+        raise ValueError(f"Expected a YAML mapping in {path}")  # noqa: TRY004
+    return VoiceCast.model_validate(value)
+
+
+def validate_voice_cast_against_engine(
+    cast_config: VoiceCast,
+    *,
+    engine_version: str,
+    speakers: tuple[NemoSpeaker, ...],
+) -> None:
+    if engine_version != cast_config.engine.version:
+        raise ValueError(
+            f"VOICEVOX Nemo version mismatch: {engine_version} != {cast_config.engine.version}"
+        )
+    speakers_by_uuid = {speaker.speaker_uuid: speaker for speaker in speakers}
+    for assignment in cast_config.all_assignments():
+        speaker = speakers_by_uuid.get(assignment.speaker_uuid)
+        if speaker is None:
+            raise ValueError(f"Missing Nemo speaker UUID: {assignment.speaker_uuid}")
+        if speaker.name != assignment.display_name:
+            raise ValueError(
+                f"Nemo speaker name mismatch for {assignment.speaker_uuid}: "
+                f"{speaker.name} != {assignment.display_name}"
+            )
+        if assignment.style_id not in {style.id for style in speaker.styles}:
+            raise ValueError(
+                f"Missing Nemo style {assignment.style_id} for {assignment.speaker_uuid}"
+            )
