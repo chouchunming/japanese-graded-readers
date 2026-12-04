@@ -22,9 +22,9 @@ The same command was repeated after the final v4 build. All three hashes remaine
 
 | Artifact | Path | SHA-256 |
 | --- | --- | --- |
-| Preview | `/Users/vincent/Dropbox/應用程式/japanese-graded-readers-assets/batch-0001/video/0001/0001-preview-v4.mp4` | `b43499d66daa23862294c669454fd6f7fbe924616d902b2b3a7d085cf91b83a1` |
-| Final | `/Users/vincent/Dropbox/應用程式/japanese-graded-readers-assets/batch-0001/video/0001/0001-final-v4.mp4` | `d1548612e148cb2ecff2e52acb095c78f9bf2839c66f1dada3b1e4c7f25539c1` |
-| Thumbnail | `/Users/vincent/Dropbox/應用程式/japanese-graded-readers-assets/batch-0001/thumbnails/0001-v4.jpg` | `98665916123c978346899bce8abaf64f02fe82c545f94327b0de0a114582face` |
+| Preview | `video/0001/0001-preview-v4.mp4` | `b43499d66daa23862294c669454fd6f7fbe924616d902b2b3a7d085cf91b83a1` |
+| Final | `video/0001/0001-final-v4.mp4` | `d1548612e148cb2ecff2e52acb095c78f9bf2839c66f1dada3b1e4c7f25539c1` |
+| Thumbnail | `thumbnails/0001-v4.jpg` | `98665916123c978346899bce8abaf64f02fe82c545f94327b0de0a114582face` |
 | Japanese subtitles | `books/level-0a/batch-0001/0001-asa-desu/subtitles/v4/ja.srt` | `e24cdfe2aa097d268b02a9ac8d0e70e06bb06f2a828341679acb49111102379e` |
 | Traditional Chinese subtitles | `books/level-0a/batch-0001/0001-asa-desu/subtitles/v4/zh-TW.srt` | `675f26f6aa20da2ea0d8f9fa35e50467a099638e4c62fa14858bfd1a6e2a5c54` |
 | v4 manifest | `books/level-0a/batch-0001/0001-asa-desu/manifest-v4.json` | `fcf36a131ee697a833ff7b5e46098b973d018f3bb8e3ab8ef70f21dd4275aa7f` |
@@ -49,7 +49,7 @@ The same command was repeated after the final v4 build. All three hashes remaine
 | Overall | `passed: true`; no errors |
 
 The deterministic preview and final render stages produced 47 matching Matroska hashes each
-(46 cue segments plus the staged program), and the already approved preview/final MP4 hashes
+(46 cue segments plus the staged program), and the previously QA-passed preview/final MP4 hashes
 remained unchanged.
 
 ## Exhaustive retained audio review
