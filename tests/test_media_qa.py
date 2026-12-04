@@ -17,7 +17,7 @@ from jgr.manifest import sha256_file
 from jgr.media_config import FontBundle, load_video_profile
 from jgr.models import BuildManifest, BuildState, TransitionEvidence
 from jgr.subtitles import render_srt
-from jgr.text_render import render_credit
+from jgr.text_render import EXACT_CREDIT_TEXT, render_credit
 from jgr.timeline import Timeline, TimelineCue
 from jgr.video import render_book_video
 
@@ -165,7 +165,7 @@ def test_final_qa_binds_sources_and_rendered_content(tmp_path: Path) -> None:
         ja_subtitle_path=ja_srt,
         zh_tw_subtitle_path=zh_srt,
         thumbnail_path=thumbnail,
-        credit_text="音声：VOICEVOX Nemo",
+        credit_text=EXACT_CREDIT_TEXT,
     )
     assert validate_final_evidence(evidence, profile) == ()
 

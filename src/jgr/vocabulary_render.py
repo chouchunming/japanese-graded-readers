@@ -209,7 +209,7 @@ def render_vocabulary_card(
         visible_text.append(item.romaji)
 
     if state == "reveal":
-        reveal_region = (left_width + 64, 735, profile.width - 120, 925)
+        reveal_region = (left_width + 64, 735, profile.width - 121, 924)
         draw.rounded_rectangle(reveal_region, radius=28, fill="#E9D8C5")
         bounds = _merge_bounds(
             bounds,

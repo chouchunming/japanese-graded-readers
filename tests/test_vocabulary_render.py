@@ -74,20 +74,38 @@ def test_vocabulary_prompt_hides_chinese_and_reveal_adds_it(tmp_path: Path) -> N
         font_bundle=bundle,
         profile=profile,
     )
+    alternate_prompt = renderer(
+        item.model_copy(update={"translation_zh_tw": "不同翻譯"}),
+        state="prompt",
+        index=1,
+        total=5,
+        illustration_path=source,
+        output_path=tmp_path / "alternate-prompt.png",
+        font_bundle=bundle,
+        profile=profile,
+    )
 
     assert prompt.visible_text == ("ことば 1 / 5", "時計", "とけい", "tokei")
     assert reveal.visible_text == (*prompt.visible_text, "時鐘")
+    assert alternate_prompt.sha256 == prompt.sha256
     assert prompt.sha256 != reveal.sha256
     assert prompt.text_bounds[3] <= profile.text_panel_bottom
     assert reveal.text_bounds[3] <= profile.text_panel_bottom
+    split_x = round(profile.width * 0.58)
     with Image.open(prompt.path) as prompt_image, Image.open(reveal.path) as reveal_image:
+        assert prompt_image.getpixel((split_x - 1, 10)) == (137, 169, 194)
+        assert prompt_image.getpixel((split_x, 10)) == (246, 240, 227)
         difference = ImageChops.difference(
             prompt_image.convert("RGB"),
             reveal_image.convert("RGB"),
         )
         difference_bounds = difference.getbbox()
     assert difference_bounds is not None
-    assert difference_bounds[0] >= round(profile.width * 0.58)
+    reveal_region = (split_x + 64, 735, profile.width - 120, 925)
+    assert difference_bounds[0] >= reveal_region[0]
+    assert difference_bounds[1] >= reveal_region[1]
+    assert difference_bounds[2] <= reveal_region[2]
+    assert difference_bounds[3] <= reveal_region[3]
 
 
 @pytest.mark.parametrize(

@@ -21,7 +21,7 @@ from jgr.manifest import advance_manifest, sha256_file
 from jgr.media_config import FontBundle, VideoProfile
 from jgr.models import BuildManifest, BuildState, TransitionEvidence
 from jgr.subtitles import SubtitleLanguage, parse_srt, render_srt
-from jgr.text_render import render_credit
+from jgr.text_render import EXACT_CREDIT_TEXT, render_credit
 from jgr.timeline import Timeline
 from jgr.video import VideoBuild, cue_key, plan_frame_spans, timeline_sha256
 
@@ -369,7 +369,7 @@ def validate_final_evidence(
         errors.append(f"thumbnail is invalid: {error}")
     if evidence.thumbnail_path.is_file() and evidence.thumbnail_path.stat().st_size > 2 * 1024 * 1024:
         errors.append("thumbnail exceeds 2 MB")
-    if evidence.credit_text != "音声：VOICEVOX Nemo" and "credit text is not exact" not in errors:
+    if evidence.credit_text != EXACT_CREDIT_TEXT and "credit text is not exact" not in errors:
         errors.append("credit text is not exact")
     if evidence.timeline.duration_ms <= 0 or not evidence.timeline.cues:
         errors.append("timeline is empty")

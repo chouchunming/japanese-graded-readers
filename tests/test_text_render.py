@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 import yaml
-from PIL import Image, ImageChops, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFont
 from pydantic import ValidationError
 
 from jgr.io import load_book
@@ -161,6 +161,93 @@ def test_guided_frame_renders_romaji_below_japanese(tmp_path: Path) -> None:
         "ohayō. kyō mo ii asa desu.",
     )
     assert rendered.text_bounds[3] <= profile.text_panel_bottom
+
+    base_font = ImageFont.truetype(str(bundle.sans_jp_path), size=40)
+    ruby_font = ImageFont.truetype(str(bundle.sans_jp_path), size=18)
+    romaji_font = ImageFont.truetype(str(bundle.sans_jp_path), size=18)
+    measurement = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+
+    def line_boxes(
+        line_index: int,
+        start_y: float,
+    ) -> tuple[
+        list[tuple[int, int, int, int]],
+        list[tuple[int, int, int, int]],
+        tuple[int, int, int, int],
+    ]:
+        line = book.scenes[0].lines[line_index]
+        placed = text_render.layout_ruby_spans(
+            line.spans,
+            base_font=base_font,
+            ruby_font=ruby_font,
+            start_x=profile.text_safe_margin,
+            start_y=start_y,
+            max_width=profile.width - 2 * profile.text_safe_margin,
+            ruby_gap=8,
+            line_gap=18,
+        )
+        base_boxes = [
+            measurement.textbbox(
+                (span.base_x, span.base_y),
+                span.text,
+                font=base_font,
+                anchor="lt",
+            )
+            for span in placed
+        ]
+        ruby_boxes = [
+            measurement.textbbox(
+                (span.ruby_x, span.ruby_y),
+                span.reading,
+                font=ruby_font,
+                anchor="lt",
+            )
+            for span in placed
+            if span.reading is not None and span.ruby_x is not None and span.ruby_y is not None
+        ]
+        japanese_bottom = max(box[3] for box in base_boxes)
+        assert line.romaji is not None
+        romaji_box = measurement.textbbox(
+            (profile.text_safe_margin, japanese_bottom + 8),
+            line.romaji,
+            font=romaji_font,
+            anchor="lt",
+        )
+        return base_boxes, ruby_boxes, romaji_box
+
+    def merged(boxes: list[tuple[int, int, int, int]]) -> tuple[int, int, int, int]:
+        return (
+            min(box[0] for box in boxes),
+            min(box[1] for box in boxes),
+            max(box[2] for box in boxes),
+            max(box[3] for box in boxes),
+        )
+
+    active_base, active_ruby, active_romaji = line_boxes(0, 668)
+    inactive_base, inactive_ruby, inactive_romaji = line_boxes(1, active_romaji[3] + 24)
+    assert active_romaji[1] > max(box[3] for box in active_base)
+
+    with Image.open(rendered.path).convert("RGB") as image:
+        def assert_uses_color(
+            bounds: tuple[int, int, int, int],
+            expected: tuple[int, int, int],
+            rejected: tuple[int, int, int],
+        ) -> None:
+            pixels = image.crop(bounds).get_flattened_data()
+            expected_distance = min(
+                sum((channel - target) ** 2 for channel, target in zip(pixel, expected))
+                for pixel in pixels
+            )
+            rejected_distance = min(
+                sum((channel - target) ** 2 for channel, target in zip(pixel, rejected))
+                for pixel in pixels
+            )
+            assert expected_distance < rejected_distance
+
+        for bounds in (merged(active_base), merged(active_ruby), active_romaji):
+            assert_uses_color(bounds, (154, 78, 46), (52, 56, 58))
+        for bounds in (merged(inactive_base), merged(inactive_ruby), inactive_romaji):
+            assert_uses_color(bounds, (52, 56, 58), (154, 78, 46))
 
 
 def test_first_pass_illustration_frame_is_cropped_to_the_video_contract(tmp_path: Path) -> None:
