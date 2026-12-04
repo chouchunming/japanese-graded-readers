@@ -46,6 +46,23 @@ def cue_key(cue: TimelineCue) -> str:
         if cue.pass_name is None or cue.line_id is None:
             raise ValueError("Line cue is missing pass or line ID")
         return f"{cue.pass_name}:{cue.line_id}"
+    if cue.kind in {"guided_story_line", "listening_story_line"}:
+        if cue.line_id is None:
+            raise ValueError(f"Story cue is missing line ID: {cue.kind}")
+        pass_name = {
+            "guided_story_line": "guided-story",
+            "listening_story_line": "listening-story",
+        }[cue.kind]
+        return f"{pass_name}:{cue.line_id}"
+    if cue.kind == "vocabulary_intro":
+        return "vocabulary:intro"
+    if cue.kind in {"vocabulary_prompt", "vocabulary_reveal"}:
+        if cue.vocabulary_index is None:
+            raise ValueError(f"Vocabulary cue is missing an index: {cue.kind}")
+        state = "prompt" if cue.kind == "vocabulary_prompt" else "reveal"
+        return f"vocabulary:{cue.vocabulary_index:02}:{state}"
+    if cue.kind == "listening_transition":
+        return "listening-transition"
     return cue.kind
 
 
@@ -289,14 +306,21 @@ def render_book_video(
     frame_hashes: dict[str, str] = {}
     audio_hashes: dict[str, str] = {}
     frame_spans = plan_frame_spans(timeline, fps=profile.fps)
-    for index, (cue, frame_span) in enumerate(zip(timeline.cues, frame_spans)):
-        key = cue_key(cue)
+    cue_keys = tuple(cue_key(cue) for cue in timeline.cues)
+    seen_keys: set[str] = set()
+    for key in cue_keys:
+        if key in seen_keys:
+            raise ValueError(f"Duplicate cue frame key: {key}")
+        seen_keys.add(key)
+    for index, (cue, key, frame_span) in enumerate(
+        zip(timeline.cues, cue_keys, frame_spans)
+    ):
         frame_path = frame_paths.get(key)
         if frame_path is None or not frame_path.is_file():
             raise ValueError(f"Missing frame for cue: {key}")
         frame_hashes.setdefault(key, sha256_file(frame_path))
-        audio_path = audio_paths.get(key) if cue.kind == "line" else None
-        if cue.kind == "line" and (audio_path is None or not audio_path.is_file()):
+        audio_path = audio_paths.get(key) if cue.audio_path is not None else None
+        if cue.audio_path is not None and (audio_path is None or not audio_path.is_file()):
             raise ValueError(f"Missing audio for cue: {key}")
         if audio_path is not None:
             audio_hashes.setdefault(key, sha256_file(audio_path))

@@ -19,6 +19,70 @@ from jgr.timeline import Timeline, TimelineCue
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 
+def test_semantic_cues_have_stable_frame_and_audio_keys() -> None:
+    video = importlib.import_module("jgr.video")
+    cue_key = getattr(video, "cue_key", None)
+    assert cue_key is not None, "semantic cue keys have not been implemented"
+    guided = TimelineCue(
+        kind="guided_story_line",
+        pass_name="guided_story",
+        line_id="s01-l01",
+        start_ms=0,
+        end_ms=1000,
+    )
+    listening = TimelineCue(
+        kind="listening_story_line",
+        pass_name="listening_story",
+        line_id="s01-l01",
+        start_ms=0,
+        end_ms=1000,
+    )
+    intro = TimelineCue(kind="vocabulary_intro", start_ms=0, end_ms=1000)
+    prompt = TimelineCue(
+        kind="vocabulary_prompt",
+        vocabulary_index=1,
+        start_ms=0,
+        end_ms=1000,
+    )
+    reveal = TimelineCue(
+        kind="vocabulary_reveal",
+        vocabulary_index=1,
+        start_ms=0,
+        end_ms=1000,
+    )
+    credit = TimelineCue(kind="credit", start_ms=0, end_ms=1000)
+
+    assert cue_key(guided) == "guided-story:s01-l01"
+    assert cue_key(listening) == "listening-story:s01-l01"
+    assert cue_key(intro) == "vocabulary:intro"
+    assert cue_key(prompt) == "vocabulary:01:prompt"
+    assert cue_key(reveal) == "vocabulary:01:reveal"
+    assert cue_key(credit) == "credit"
+
+
+def test_staged_renderer_requires_a_unique_frame_key_per_cue(tmp_path: Path) -> None:
+    video = importlib.import_module("jgr.video")
+    timeline = Timeline(
+        book_id="duplicate",
+        duration_ms=2000,
+        cues=(
+            TimelineCue(kind="credit", start_ms=0, end_ms=1000),
+            TimelineCue(kind="credit", start_ms=1000, end_ms=2000),
+        ),
+    )
+
+    with pytest.raises(ValueError, match="Duplicate cue frame key: credit"):
+        video.render_book_video(
+            timeline,
+            frame_paths={},
+            audio_paths={},
+            output_path=tmp_path / "fixture.mp4",
+            build_dir=tmp_path / "build",
+            profile=load_video_profile(PROJECT_ROOT / "config/video.yaml"),
+            preview=True,
+        )
+
+
 def test_ffmpeg_segment_and_final_commands_lock_the_output_contract(tmp_path: Path) -> None:
     assert importlib.util.find_spec("jgr.video") is not None, "video module is missing"
     video = importlib.import_module("jgr.video")
@@ -131,7 +195,7 @@ def test_rendered_artifact_install_handles_a_concurrent_destination(
     assert candidate.read_bytes() == b"candidate"
 
 
-def test_staged_renderer_builds_a_two_second_fixture(tmp_path: Path) -> None:
+def test_staged_renderer_builds_a_semantic_v4_fixture(tmp_path: Path) -> None:
     video = importlib.import_module("jgr.video")
     renderer = getattr(video, "render_book_video", None)
     assert renderer is not None, "staged book renderer has not been implemented"
@@ -150,26 +214,83 @@ def test_staged_renderer_builds_a_two_second_fixture(tmp_path: Path) -> None:
         writer.writeframes(struct.pack(f"<{len(samples)}h", *samples))
     timeline = Timeline(
         book_id="fixture",
-        duration_ms=2000,
+        duration_ms=1600,
         cues=(
+            TimelineCue(kind="cover", start_ms=0, end_ms=200),
             TimelineCue(
-                kind="line",
-                pass_name="preview",
+                kind="guided_story_line",
+                pass_name="guided_story",
                 scene_id="s01",
-                line_id="l01",
-                start_ms=0,
-                audio_start_ms=0,
-                audio_end_ms=1000,
-                end_ms=1000,
+                line_id="s01-l01",
+                start_ms=200,
+                audio_start_ms=200,
+                audio_end_ms=300,
+                end_ms=400,
+                audio_path="guided.wav",
             ),
-            TimelineCue(kind="credit", start_ms=1000, end_ms=2000),
+            TimelineCue(kind="listening_transition", start_ms=400, end_ms=600),
+            TimelineCue(
+                kind="listening_story_line",
+                pass_name="listening_story",
+                scene_id="s01",
+                line_id="s01-l01",
+                start_ms=600,
+                audio_start_ms=600,
+                audio_end_ms=700,
+                end_ms=800,
+                audio_path="listening.wav",
+            ),
+            TimelineCue(
+                kind="vocabulary_intro",
+                start_ms=800,
+                audio_start_ms=800,
+                audio_end_ms=900,
+                end_ms=1000,
+                audio_path="intro.wav",
+            ),
+            TimelineCue(
+                kind="vocabulary_prompt",
+                vocabulary_index=1,
+                start_ms=1000,
+                audio_start_ms=1000,
+                audio_end_ms=1100,
+                end_ms=1200,
+                audio_path="v01.wav",
+            ),
+            TimelineCue(
+                kind="vocabulary_reveal",
+                vocabulary_index=1,
+                start_ms=1200,
+                audio_start_ms=1200,
+                audio_end_ms=1300,
+                end_ms=1400,
+                audio_path="v01.wav",
+            ),
+            TimelineCue(kind="credit", start_ms=1400, end_ms=1600),
         ),
     )
+    frame_keys = {
+        "cover",
+        "guided-story:s01-l01",
+        "listening-transition",
+        "listening-story:s01-l01",
+        "vocabulary:intro",
+        "vocabulary:01:prompt",
+        "vocabulary:01:reveal",
+        "credit",
+    }
+    audio_keys = {
+        "guided-story:s01-l01",
+        "listening-story:s01-l01",
+        "vocabulary:intro",
+        "vocabulary:01:prompt",
+        "vocabulary:01:reveal",
+    }
 
     build = renderer(
         timeline,
-        frame_paths={"preview:l01": frame, "credit": frame},
-        audio_paths={"preview:l01": audio},
+        frame_paths={key: frame for key in frame_keys},
+        audio_paths={key: audio for key in audio_keys},
         output_path=tmp_path / "fixture.mp4",
         build_dir=tmp_path / "build",
         profile=profile,
@@ -178,18 +299,18 @@ def test_staged_renderer_builds_a_two_second_fixture(tmp_path: Path) -> None:
     report = probe_media(build.output_path)
     staged_report = probe_media(build.staged_path)
 
-    assert len(build.segment_paths) == 2
-    assert build.expected_duration_seconds == 2.0
-    assert staged_report.duration_seconds == pytest.approx(2.0, abs=0.001)
-    assert report.duration_seconds == pytest.approx(2.0, abs=1 / 30)
+    assert len(build.segment_paths) == 8
+    assert build.expected_duration_seconds == 1.6
+    assert staged_report.duration_seconds == pytest.approx(1.6, abs=0.001)
+    assert report.duration_seconds == pytest.approx(1.6, abs=1 / 30)
     assert report.video_codec == "h264"
     assert report.audio_codec == "aac"
     assert report.faststart is True
     assert build.timeline_sha256
-    assert set(dict(build.frame_sha256)) == {"credit", "preview:l01"}
-    assert set(dict(build.audio_sha256)) == {"preview:l01"}
-    assert len(build.segment_sha256) == 2
+    assert set(dict(build.frame_sha256)) == frame_keys
+    assert set(dict(build.audio_sha256)) == audio_keys
+    assert len(build.segment_sha256) == 8
     assert build.staged_sha256
     assert build.output_sha256
     concat = (tmp_path / "build" / "segments.ffconcat").read_text(encoding="utf-8")
-    assert concat.count("duration 1.000000000") == 2
+    assert concat.count("duration 0.200000000") == 8

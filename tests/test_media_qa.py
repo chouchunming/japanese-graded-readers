@@ -13,13 +13,22 @@ from pathlib import Path
 import pytest
 from PIL import Image, ImageDraw
 
+from jgr.io import load_book
 from jgr.manifest import sha256_file
 from jgr.media_config import FontBundle, load_video_profile
 from jgr.models import BuildManifest, BuildState, TransitionEvidence
 from jgr.subtitles import render_srt
-from jgr.text_render import EXACT_CREDIT_TEXT, render_credit
+from jgr.text_render import (
+    EXACT_CREDIT_TEXT,
+    render_cover,
+    render_credit,
+    render_illustration_frame,
+    render_intermission,
+    render_scene_frame,
+)
 from jgr.timeline import Timeline, TimelineCue
 from jgr.video import render_book_video
+from jgr.vocabulary_render import render_vocabulary_card, render_vocabulary_intro
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
@@ -106,12 +115,240 @@ def _write_sine_wav(path: Path, *, seconds: float = 1.0) -> None:
         writer.writeframes(struct.pack(f"<{len(samples)}h", *samples))
 
 
+def test_final_evidence_rejects_noncanonical_semantic_states(tmp_path: Path) -> None:
+    media_qa = importlib.import_module("jgr.media_qa")
+    evidence_type = getattr(media_qa, "FinalQaEvidence", None)
+    validate_final_evidence = getattr(media_qa, "validate_final_evidence", None)
+    assert evidence_type is not None and validate_final_evidence is not None
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    font_bundle = FontBundle.from_project_root(PROJECT_ROOT)
+    book = load_book(
+        PROJECT_ROOT / "books/level-0a/batch-0001/0001-asa-desu/book.yaml"
+    )
+    scene = book.scenes[0]
+    line = scene.lines[0]
+    vocabulary = book.vocabulary[0]
+    source = tmp_path / "source.png"
+    Image.new("RGB", (1920, 1080), "#7395AD").save(source)
+    timeline = Timeline(
+        book_id=book.id,
+        duration_ms=13_000,
+        cues=(
+            TimelineCue(kind="cover", start_ms=0, end_ms=1000),
+            TimelineCue(
+                kind="guided_story_line",
+                pass_name="guided_story",
+                scene_id=scene.id,
+                line_id=line.id,
+                image=scene.image,
+                display_text=line.display_text,
+                translation_zh_tw=line.translation_zh_tw,
+                romaji=line.romaji,
+                audio_path="guided.wav",
+                audio_start_ms=1000,
+                audio_end_ms=2000,
+                active_line_id=line.id,
+                start_ms=1000,
+                end_ms=3000,
+            ),
+            TimelineCue(kind="listening_transition", start_ms=3000, end_ms=4000),
+            TimelineCue(
+                kind="listening_story_line",
+                pass_name="listening_story",
+                scene_id=scene.id,
+                line_id=line.id,
+                image=scene.image,
+                display_text=line.display_text,
+                translation_zh_tw=line.translation_zh_tw,
+                romaji=line.romaji,
+                audio_path="listening.wav",
+                audio_start_ms=4000,
+                audio_end_ms=5000,
+                start_ms=4000,
+                end_ms=6000,
+            ),
+            TimelineCue(
+                kind="vocabulary_intro",
+                display_text="ことば",
+                romaji="kotoba",
+                audio_path="intro.wav",
+                audio_start_ms=6000,
+                audio_end_ms=7000,
+                start_ms=6000,
+                end_ms=8000,
+            ),
+            TimelineCue(
+                kind="vocabulary_prompt",
+                scene_id=vocabulary.scene_id,
+                image=scene.image,
+                display_text=vocabulary.surface,
+                romaji=vocabulary.romaji,
+                reading=vocabulary.reading,
+                vocabulary_index=1,
+                lemma=vocabulary.lemma,
+                audio_path="v01.wav",
+                audio_start_ms=8000,
+                audio_end_ms=9000,
+                start_ms=8000,
+                end_ms=10_000,
+            ),
+            TimelineCue(
+                kind="vocabulary_reveal",
+                scene_id=vocabulary.scene_id,
+                image=scene.image,
+                display_text=vocabulary.surface,
+                translation_zh_tw=vocabulary.translation_zh_tw,
+                romaji=vocabulary.romaji,
+                reading=vocabulary.reading,
+                vocabulary_index=1,
+                lemma=vocabulary.lemma,
+                audio_path="v01.wav",
+                audio_start_ms=10_000,
+                audio_end_ms=11_000,
+                start_ms=10_000,
+                end_ms=12_000,
+            ),
+            TimelineCue(kind="credit", start_ms=12_000, end_ms=13_000),
+        ),
+    )
+    frame_paths = {
+        "cover": render_cover(
+            book,
+            illustration_path=source,
+            output_path=tmp_path / "cover.png",
+            font_bundle=font_bundle,
+            profile=profile,
+        ).path,
+        "guided-story:s01-l01": render_scene_frame(
+            scene,
+            active_line_id=line.id,
+            illustration_path=source,
+            output_path=tmp_path / "guided.png",
+            font_bundle=font_bundle,
+            profile=profile,
+        ).path,
+        "listening-transition": render_intermission(
+            output_path=tmp_path / "transition.png",
+            font_bundle=font_bundle,
+            profile=profile,
+        ).path,
+        "listening-story:s01-l01": render_illustration_frame(
+            illustration_path=source,
+            output_path=tmp_path / "listening.png",
+            profile=profile,
+        ).path,
+        "vocabulary:intro": render_vocabulary_intro(
+            output_path=tmp_path / "vocabulary-intro.png",
+            font_bundle=font_bundle,
+            profile=profile,
+        ).path,
+        "vocabulary:01:prompt": render_vocabulary_card(
+            vocabulary,
+            state="prompt",
+            index=1,
+            total=len(book.vocabulary),
+            illustration_path=source,
+            output_path=tmp_path / "vocabulary-prompt.png",
+            font_bundle=font_bundle,
+            profile=profile,
+        ).path,
+        "vocabulary:01:reveal": render_vocabulary_card(
+            vocabulary,
+            state="reveal",
+            index=1,
+            total=len(book.vocabulary),
+            illustration_path=source,
+            output_path=tmp_path / "vocabulary-reveal.png",
+            font_bundle=font_bundle,
+            profile=profile,
+        ).path,
+        "credit": render_credit(
+            output_path=tmp_path / "credit.png",
+            font_bundle=font_bundle,
+            profile=profile,
+        ).path,
+    }
+    audio = tmp_path / "shared.wav"
+    _write_sine_wav(audio)
+    audio_paths = {
+        "guided-story:s01-l01": audio,
+        "listening-story:s01-l01": audio,
+        "vocabulary:intro": audio,
+        "vocabulary:01:prompt": audio,
+        "vocabulary:01:reveal": audio,
+    }
+    ja_srt = tmp_path / "semantic-ja.srt"
+    ja_srt.write_text(render_srt(timeline, "ja"), encoding="utf-8")
+    zh_srt = tmp_path / "semantic-zh-TW.srt"
+    zh_srt.write_text(render_srt(timeline, "zh-TW"), encoding="utf-8")
+    thumbnail = tmp_path / "semantic-thumbnail.jpg"
+    Image.new("RGB", (1280, 720), "#7395AD").save(thumbnail, quality=90)
+    evidence = evidence_type(
+        book=book,
+        timeline=timeline,
+        font_bundle=font_bundle,
+        illustration_paths={scene.image: source},
+        frame_paths=frame_paths,
+        audio_paths=audio_paths,
+        ja_subtitle_path=ja_srt,
+        zh_tw_subtitle_path=zh_srt,
+        thumbnail_path=thumbnail,
+        credit_text=EXACT_CREDIT_TEXT,
+    )
+    assert audio_paths["vocabulary:01:prompt"] == audio_paths["vocabulary:01:reveal"]
+    assert validate_final_evidence(evidence, profile) == ()
+
+    text_bearing_listening = replace(
+        evidence,
+        frame_paths={
+            **frame_paths,
+            "listening-story:s01-l01": frame_paths["guided-story:s01-l01"],
+        },
+    )
+    assert "listening frame is not image-only" in validate_final_evidence(
+        text_bearing_listening, profile
+    )
+    chinese_prompt = replace(
+        evidence,
+        frame_paths={
+            **frame_paths,
+            "vocabulary:01:prompt": frame_paths["vocabulary:01:reveal"],
+        },
+    )
+    assert "vocabulary prompt contains translation" in validate_final_evidence(
+        chinese_prompt, profile
+    )
+    wrong_credit = replace(evidence, credit_text="VOICEVOX")
+    assert "credit text is not exact" in validate_final_evidence(wrong_credit, profile)
+    early_zh_path = tmp_path / "early-zh-TW.srt"
+    early_zh_path.write_text(
+        "1\n00:00:01,000 --> 00:00:03,000\n"
+        f"{line.translation_zh_tw}\n\n"
+        "2\n00:00:04,000 --> 00:00:06,000\n"
+        f"{line.translation_zh_tw}\n\n"
+        "3\n00:00:08,000 --> 00:00:10,000\n"
+        f"{vocabulary.translation_zh_tw}\n\n"
+        "4\n00:00:10,000 --> 00:00:12,000\n"
+        f"{vocabulary.translation_zh_tw}\n",
+        encoding="utf-8",
+    )
+    early_zh_srt = replace(evidence, zh_tw_subtitle_path=early_zh_path)
+    assert "Traditional Chinese subtitles reveal vocabulary too early" in (
+        validate_final_evidence(early_zh_srt, profile)
+    )
+
+
 def test_final_qa_binds_sources_and_rendered_content(tmp_path: Path) -> None:
     media_qa = importlib.import_module("jgr.media_qa")
     validate_video = getattr(media_qa, "validate_video", None)
     assert validate_video is not None, "video contract validation has not been implemented"
     profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
     font_bundle = FontBundle.from_project_root(PROJECT_ROOT)
+    book = load_book(
+        PROJECT_ROOT / "books/level-0a/batch-0001/0001-asa-desu/book.yaml"
+    ).model_copy(update={"id": "fixture"})
+    scene = book.scenes[0]
+    line = scene.lines[0]
     timeline = Timeline(
         book_id="fixture",
         duration_ms=2000,
@@ -119,19 +356,31 @@ def test_final_qa_binds_sources_and_rendered_content(tmp_path: Path) -> None:
             TimelineCue(
                 kind="line",
                 pass_name="preview",
-                line_id="l01",
+                scene_id=scene.id,
+                line_id=line.id,
                 start_ms=0,
                 audio_start_ms=0,
                 audio_end_ms=1000,
                 end_ms=1000,
-                display_text="朝です。",
-                translation_zh_tw="早上了。",
+                display_text=line.display_text,
+                translation_zh_tw=line.translation_zh_tw,
+                active_line_id=line.id,
+                audio_path="line.wav",
             ),
             TimelineCue(kind="credit", start_ms=1000, end_ms=2000),
         ),
     )
+    source_illustration = tmp_path / "source.png"
+    Image.new("RGB", (1920, 1080), "#315A75").save(source_illustration)
     line_frame = tmp_path / "line.png"
-    Image.new("RGB", (1920, 1080), "#315A75").save(line_frame)
+    render_scene_frame(
+        scene,
+        active_line_id=line.id,
+        illustration_path=source_illustration,
+        output_path=line_frame,
+        font_bundle=font_bundle,
+        profile=profile,
+    )
     credit_frame = render_credit(
         output_path=tmp_path / "credit.png",
         font_bundle=font_bundle,
@@ -141,8 +390,8 @@ def test_final_qa_binds_sources_and_rendered_content(tmp_path: Path) -> None:
     _write_sine_wav(audio)
     build = render_book_video(
         timeline,
-        frame_paths={"preview:l01": line_frame, "credit": credit_frame},
-        audio_paths={"preview:l01": audio},
+        frame_paths={"preview:s01-l01": line_frame, "credit": credit_frame},
+        audio_paths={"preview:s01-l01": audio},
         output_path=tmp_path / "fixture.mp4",
         build_dir=tmp_path / "build",
         profile=profile,
@@ -158,10 +407,12 @@ def test_final_qa_binds_sources_and_rendered_content(tmp_path: Path) -> None:
     validate_final_evidence = getattr(media_qa, "validate_final_evidence", None)
     assert evidence_type is not None and validate_final_evidence is not None
     evidence = evidence_type(
+        book=book,
         timeline=timeline,
         font_bundle=font_bundle,
-        frame_paths={"preview:l01": line_frame, "credit": credit_frame},
-        audio_paths={"preview:l01": audio},
+        illustration_paths={scene.image: source_illustration},
+        frame_paths={"preview:s01-l01": line_frame, "credit": credit_frame},
+        audio_paths={"preview:s01-l01": audio},
         ja_subtitle_path=ja_srt,
         zh_tw_subtitle_path=zh_srt,
         thumbnail_path=thumbnail,
@@ -203,7 +454,7 @@ def test_final_qa_binds_sources_and_rendered_content(tmp_path: Path) -> None:
     missing_visible_credit = validate_final_evidence(
         replace(
             evidence,
-            frame_paths={"preview:l01": line_frame, "credit": blank_credit},
+            frame_paths={"preview:s01-l01": line_frame, "credit": blank_credit},
         ),
         profile,
     )
@@ -276,8 +527,8 @@ def test_final_qa_binds_sources_and_rendered_content(tmp_path: Path) -> None:
         image.save(erased_credit_frame)
     erased_credit_build = render_book_video(
         timeline,
-        frame_paths={"preview:l01": line_frame, "credit": erased_credit_frame},
-        audio_paths={"preview:l01": audio},
+        frame_paths={"preview:s01-l01": line_frame, "credit": erased_credit_frame},
+        audio_paths={"preview:s01-l01": audio},
         output_path=tmp_path / "erased-credit.mp4",
         build_dir=tmp_path / "build-erased-credit",
         profile=profile,

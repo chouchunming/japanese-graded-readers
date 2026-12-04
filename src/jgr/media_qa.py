@@ -19,11 +19,19 @@ from PIL import Image, ImageChops, ImageStat
 from jgr.audio import inspect_wav
 from jgr.manifest import advance_manifest, sha256_file
 from jgr.media_config import FontBundle, VideoProfile
-from jgr.models import BuildManifest, BuildState, TransitionEvidence
-from jgr.subtitles import SubtitleLanguage, parse_srt, render_srt
-from jgr.text_render import EXACT_CREDIT_TEXT, render_credit
-from jgr.timeline import Timeline
+from jgr.models import BookSpec, BuildManifest, BuildState, SceneSpec, TransitionEvidence
+from jgr.subtitles import SrtCue, SubtitleLanguage, parse_srt, render_srt
+from jgr.text_render import (
+    EXACT_CREDIT_TEXT,
+    render_cover,
+    render_credit,
+    render_illustration_frame,
+    render_intermission,
+    render_scene_frame,
+)
+from jgr.timeline import Timeline, TimelineCue
 from jgr.video import VideoBuild, cue_key, plan_frame_spans, timeline_sha256
+from jgr.vocabulary_render import CardState, render_vocabulary_card, render_vocabulary_intro
 
 CREDIT_BACKGROUND = "#F6F0E3"
 CREDIT_GLYPH_MASK_THRESHOLD = 10
@@ -69,8 +77,10 @@ class QaReport:
 
 @dataclass(frozen=True)
 class FinalQaEvidence:
+    book: BookSpec
     timeline: Timeline
     font_bundle: FontBundle
+    illustration_paths: Mapping[str, Path]
     frame_paths: Mapping[str, Path]
     audio_paths: Mapping[str, Path]
     ja_subtitle_path: Path
@@ -266,12 +276,164 @@ def _detect_black_intervals(path: Path) -> tuple[tuple[float, float], ...]:
     return tuple((float(match.group("start")), float(match.group("end"))) for match in matches)
 
 
+def _canonical_frame_mismatch(cue: TimelineCue, key: str) -> str:
+    if cue.kind == "listening_story_line":
+        return "listening frame is not image-only"
+    if cue.kind == "vocabulary_prompt":
+        return "vocabulary prompt contains translation"
+    if cue.kind == "credit":
+        return "credit frame does not match the canonical renderer"
+    return f"frame does not match the canonical renderer: {key}"
+
+
+def _validate_canonical_frames(
+    evidence: FinalQaEvidence,
+    profile: VideoProfile,
+) -> tuple[str, ...]:
+    errors: list[str] = []
+    scenes_by_id = {scene.id: scene for scene in evidence.book.scenes}
+
+    def illustration_for(scene_id: str | None) -> tuple[SceneSpec, Path]:
+        if scene_id is None or scene_id not in scenes_by_id:
+            raise ValueError(f"unknown scene: {scene_id}")
+        scene = scenes_by_id[scene_id]
+        illustration = evidence.illustration_paths.get(scene.image)
+        if illustration is None or not illustration.is_file():
+            raise ValueError(f"missing approved illustration: {scene.image}")
+        return scene, illustration
+
+    with tempfile.TemporaryDirectory(prefix="jgr-canonical-frame-qa-") as directory:
+        output_dir = Path(directory)
+        for index, cue in enumerate(evidence.timeline.cues):
+            key = cue_key(cue)
+            output_path = output_dir / f"{index:03}.png"
+            try:
+                if cue.kind == "cover":
+                    first_scene = evidence.book.scenes[0]
+                    illustration = evidence.illustration_paths.get(first_scene.image)
+                    if illustration is None or not illustration.is_file():
+                        raise ValueError(
+                            f"missing approved illustration: {first_scene.image}"
+                        )
+                    rendered = render_cover(
+                        evidence.book,
+                        illustration_path=illustration,
+                        output_path=output_path,
+                        font_bundle=evidence.font_bundle,
+                        profile=profile,
+                    )
+                elif cue.kind in {"line", "guided_story_line"}:
+                    scene, illustration = illustration_for(cue.scene_id)
+                    active_line_id = cue.active_line_id or cue.line_id
+                    if active_line_id is None:
+                        raise ValueError("story cue is missing an active line ID")
+                    rendered = render_scene_frame(
+                        scene,
+                        active_line_id=active_line_id,
+                        illustration_path=illustration,
+                        output_path=output_path,
+                        font_bundle=evidence.font_bundle,
+                        profile=profile,
+                    )
+                elif cue.kind == "listening_story_line":
+                    _, illustration = illustration_for(cue.scene_id)
+                    rendered = render_illustration_frame(
+                        illustration_path=illustration,
+                        output_path=output_path,
+                        profile=profile,
+                    )
+                elif cue.kind == "listening_transition":
+                    rendered = render_intermission(
+                        output_path=output_path,
+                        font_bundle=evidence.font_bundle,
+                        profile=profile,
+                    )
+                elif cue.kind == "vocabulary_intro":
+                    rendered = render_vocabulary_intro(
+                        output_path=output_path,
+                        font_bundle=evidence.font_bundle,
+                        profile=profile,
+                    )
+                elif cue.kind in {"vocabulary_prompt", "vocabulary_reveal"}:
+                    if cue.vocabulary_index is None:
+                        raise ValueError("vocabulary cue is missing an index")
+                    vocabulary = evidence.book.vocabulary[cue.vocabulary_index - 1]
+                    _, illustration = illustration_for(vocabulary.scene_id)
+                    state: CardState = (
+                        "prompt" if cue.kind == "vocabulary_prompt" else "reveal"
+                    )
+                    rendered = render_vocabulary_card(
+                        vocabulary,
+                        state=state,
+                        index=cue.vocabulary_index,
+                        total=len(evidence.book.vocabulary),
+                        illustration_path=illustration,
+                        output_path=output_path,
+                        font_bundle=evidence.font_bundle,
+                        profile=profile,
+                    )
+                elif cue.kind == "credit":
+                    rendered = render_credit(
+                        output_path=output_path,
+                        font_bundle=evidence.font_bundle,
+                        profile=profile,
+                    )
+                else:
+                    raise ValueError(f"unsupported cue kind: {cue.kind}")
+            except (IndexError, OSError, ValueError) as error:
+                errors.append(f"canonical frame validation failed for {key}: {error}")
+                continue
+            evidence_path = evidence.frame_paths.get(key)
+            if (
+                evidence_path is not None
+                and evidence_path.is_file()
+                and sha256_file(evidence_path) != rendered.sha256
+            ):
+                errors.append(_canonical_frame_mismatch(cue, key))
+    return tuple(errors)
+
+
+def _traditional_chinese_vocabulary_is_early(
+    subtitles: Sequence[SrtCue],
+    evidence: FinalQaEvidence,
+) -> bool:
+    prompt_start_by_index = {
+        cue.vocabulary_index: cue.start_ms
+        for cue in evidence.timeline.cues
+        if cue.kind == "vocabulary_prompt" and cue.vocabulary_index is not None
+    }
+    for cue in evidence.timeline.cues:
+        if cue.kind != "vocabulary_reveal" or cue.vocabulary_index is None:
+            continue
+        prompt_start = prompt_start_by_index.get(cue.vocabulary_index)
+        if prompt_start is None:
+            continue
+        try:
+            translation = evidence.book.vocabulary[
+                cue.vocabulary_index - 1
+            ].translation_zh_tw
+        except IndexError:
+            continue
+        if any(
+            subtitle.text == translation
+            and prompt_start <= subtitle.start_ms < cue.start_ms
+            for subtitle in subtitles
+        ):
+            return True
+    return False
+
+
 def validate_final_evidence(
     evidence: FinalQaEvidence,
     profile: VideoProfile,
 ) -> tuple[str, ...]:
     errors: list[str] = []
-    expected_frames = {cue_key(cue) for cue in evidence.timeline.cues}
+    if evidence.book.id != evidence.timeline.book_id:
+        errors.append("book ID does not match QA timeline")
+    expected_frame_keys = tuple(cue_key(cue) for cue in evidence.timeline.cues)
+    expected_frames = set(expected_frame_keys)
+    if len(expected_frames) != len(expected_frame_keys):
+        errors.append("timeline cue frame keys are not unique")
     actual_frames = set(evidence.frame_paths)
     missing_frames = sorted(expected_frames - actual_frames)
     extra_frames = sorted(actual_frames - expected_frames)
@@ -287,27 +449,9 @@ def validate_final_evidence(
                     errors.append(f"frame {key} is {frame.width}x{frame.height}")
         except (OSError, ValueError) as error:
             errors.append(f"frame {key} is invalid: {error}")
-    credit_path = evidence.frame_paths.get("credit")
-    if credit_path is not None and credit_path.is_file():
-        try:
-            with tempfile.TemporaryDirectory(prefix="jgr-credit-qa-") as directory:
-                canonical_credit = render_credit(
-                    output_path=Path(directory) / "credit.png",
-                    font_bundle=evidence.font_bundle,
-                    profile=profile,
-                )
-                if sha256_file(credit_path) != canonical_credit.sha256:
-                    errors.append("credit frame does not match the canonical renderer")
-                if evidence.credit_text != canonical_credit.credit_text:
-                    errors.append("credit text is not exact")
-        except (OSError, ValueError) as error:
-            errors.append(f"canonical credit validation failed: {error}")
+    errors.extend(_validate_canonical_frames(evidence, profile))
 
-    expected_audio = {
-        f"{cue.pass_name}:{cue.line_id}"
-        for cue in evidence.timeline.line_cues
-        if cue.pass_name is not None and cue.line_id is not None
-    }
+    expected_audio = {cue_key(cue) for cue in evidence.timeline.audio_cues}
     actual_audio = set(evidence.audio_paths)
     missing_audio = sorted(expected_audio - actual_audio)
     extra_audio = sorted(actual_audio - expected_audio)
@@ -320,7 +464,7 @@ def validate_final_evidence(
         errors.append(f"audio files do not exist: {', '.join(missing_files)}")
     cue_by_audio_key = {
         cue_key(cue): cue
-        for cue in evidence.timeline.line_cues
+        for cue in evidence.timeline.audio_cues
         if cue.audio_start_ms is not None and cue.audio_end_ms is not None
     }
     for key, path in evidence.audio_paths.items():
@@ -353,7 +497,13 @@ def validate_final_evidence(
     for label, path, language in subtitle_specs:
         try:
             value = path.read_text(encoding="utf-8")
-            parse_srt(value)
+            parsed = parse_srt(value)
+            if language == "zh-TW" and _traditional_chinese_vocabulary_is_early(
+                parsed, evidence
+            ):
+                errors.append(
+                    "Traditional Chinese subtitles reveal vocabulary too early"
+                )
             expected = render_srt(evidence.timeline, language)
             if value != expected:
                 errors.append(f"{label} subtitles do not match the canonical timeline")
@@ -680,7 +830,7 @@ def _validate_rendered_narration(
     if sys.byteorder != "little":
         samples.byteswap()
     errors: list[str] = []
-    for cue in evidence.timeline.line_cues:
+    for cue in evidence.timeline.audio_cues:
         key = cue_key(cue)
         if cue.audio_start_ms is None or cue.audio_end_ms is None:
             errors.append(f"narration interval is missing: {key}")
