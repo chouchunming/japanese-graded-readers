@@ -43,14 +43,62 @@
           "storyboard.yaml": "77c8e436812ac182e2c23f7488414ab9a7333ea180628af10203292103b157ef"
         },
         "outputs": [
-          {"logical_name": "0001-s01-image", "media_type": "image/webp", "sha256": "dce4bd941f3d95d5c37d611e68e2b6ac64b6deea508e56290c351fdf78f87cd6", "size_bytes": 169450, "uri": "images/0001/s01.webp"},
-          {"logical_name": "0001-s02-image", "media_type": "image/webp", "sha256": "c079ab64b25e9b967a0e994833e2f68464fa8171491529f075fda5ca4bceb3d5", "size_bytes": 260490, "uri": "images/0001/s02.webp"},
-          {"logical_name": "0001-s03-image", "media_type": "image/webp", "sha256": "5a15e273ab21a585f84ad0733ca9625e25ca8e2f690ae4db2507f903c3c7bf45", "size_bytes": 280470, "uri": "images/0001/s03.webp"},
-          {"logical_name": "0001-s04-image", "media_type": "image/webp", "sha256": "0427b747481d075656e491a4f8d4bb9cf3aac8f5f02b20449c15bfb2945f5a6e", "size_bytes": 187646, "uri": "images/0001/s04.webp"},
-          {"logical_name": "0001-s05-image", "media_type": "image/webp", "sha256": "a5a3d3e75932a44b677575d59f72f7d41547141b990c4dc2c01e1ea1b932c527", "size_bytes": 224088, "uri": "images/0001/s05.webp"},
-          {"logical_name": "0001-s06-image", "media_type": "image/webp", "sha256": "5ad24c6c7ebfb22ee01576c27398c464803f4aafe63f7d0d98f994c0325b9dbe", "size_bytes": 237810, "uri": "images/0001/s06.webp"},
-          {"logical_name": "0001-s07-image", "media_type": "image/webp", "sha256": "a3a65f3c65f641f854e748662a9b5e11529adb604d5fe267735596755485c48f", "size_bytes": 251666, "uri": "images/0001/s07.webp"},
-          {"logical_name": "0001-s08-image", "media_type": "image/webp", "sha256": "1b1d360c9785ce6ae4bbcf73e994186fa39ba8223eb652b4e48939c377ebbd74", "size_bytes": 329426, "uri": "images/0001/s08.webp"}
+          {
+            "logical_name": "0001-s01-image",
+            "media_type": "image/webp",
+            "sha256": "dce4bd941f3d95d5c37d611e68e2b6ac64b6deea508e56290c351fdf78f87cd6",
+            "size_bytes": 169450,
+            "uri": "images/0001/s01.webp"
+          },
+          {
+            "logical_name": "0001-s02-image",
+            "media_type": "image/webp",
+            "sha256": "c079ab64b25e9b967a0e994833e2f68464fa8171491529f075fda5ca4bceb3d5",
+            "size_bytes": 260490,
+            "uri": "images/0001/s02.webp"
+          },
+          {
+            "logical_name": "0001-s03-image",
+            "media_type": "image/webp",
+            "sha256": "5a15e273ab21a585f84ad0733ca9625e25ca8e2f690ae4db2507f903c3c7bf45",
+            "size_bytes": 280470,
+            "uri": "images/0001/s03.webp"
+          },
+          {
+            "logical_name": "0001-s04-image",
+            "media_type": "image/webp",
+            "sha256": "0427b747481d075656e491a4f8d4bb9cf3aac8f5f02b20449c15bfb2945f5a6e",
+            "size_bytes": 187646,
+            "uri": "images/0001/s04.webp"
+          },
+          {
+            "logical_name": "0001-s05-image",
+            "media_type": "image/webp",
+            "sha256": "a5a3d3e75932a44b677575d59f72f7d41547141b990c4dc2c01e1ea1b932c527",
+            "size_bytes": 224088,
+            "uri": "images/0001/s05.webp"
+          },
+          {
+            "logical_name": "0001-s06-image",
+            "media_type": "image/webp",
+            "sha256": "5ad24c6c7ebfb22ee01576c27398c464803f4aafe63f7d0d98f994c0325b9dbe",
+            "size_bytes": 237810,
+            "uri": "images/0001/s06.webp"
+          },
+          {
+            "logical_name": "0001-s07-image",
+            "media_type": "image/webp",
+            "sha256": "a3a65f3c65f641f854e748662a9b5e11529adb604d5fe267735596755485c48f",
+            "size_bytes": 251666,
+            "uri": "images/0001/s07.webp"
+          },
+          {
+            "logical_name": "0001-s08-image",
+            "media_type": "image/webp",
+            "sha256": "1b1d360c9785ce6ae4bbcf73e994186fa39ba8223eb652b4e48939c377ebbd74",
+            "size_bytes": 329426,
+            "uri": "images/0001/s08.webp"
+          }
         ],
         "qa_report": "reports/batch-0001/0001-content-review.md",
         "tool_version": "jgr 0.1.0"
@@ -58,36 +106,393 @@
       "from_state": "storyboard_ready",
       "timestamp_utc": "2026-12-03T13:50:00Z",
       "to_state": "assets_ready"
+    },
+    {
+      "evidence": {
+        "input_sha256": {
+          "book.yaml": "d8cec51797af89e44facbb64b1ac6ae2e1c50208bdb6aeafadc9aaaf5ce97da1",
+          "config/pronunciation-dictionary.yaml": "b3bb19d7b0d507f58a3ae521f9d199b2cb8dee1f21d16a7605b6815902cbe465",
+          "config/voice-cast.yaml": "e3228b3e0285f6d672577611310dd092e2dbfe4eaa4e3e24f83dbc9531f908ce"
+        },
+        "outputs": [
+          {
+            "logical_name": "0001-preview-s01-l01-audio",
+            "media_type": "audio/wav",
+            "sha256": "be91e77dd146a6c70c821fddd25e6910004b24b39f3288b5d0069ca124943daf",
+            "size_bytes": 684110,
+            "uri": "audio/0001/preview-normalized/s01-l01-0c9d620740d9.wav"
+          },
+          {
+            "logical_name": "0001-preview-s01-l02-audio",
+            "media_type": "audio/wav",
+            "sha256": "4eaf0765e18fabfc4ccde80cfc0f6229db62477b0bce05d5282547f07bdc4cf9",
+            "size_bytes": 213070,
+            "uri": "audio/0001/preview-normalized/s01-l02-165c19f45029.wav"
+          },
+          {
+            "logical_name": "0001-preview-s02-l01-audio",
+            "media_type": "audio/wav",
+            "sha256": "d31671b7954aa4c3056cd1b3f07a0d04930177c75510b7e125be0627ce55f8b6",
+            "size_bytes": 436302,
+            "uri": "audio/0001/preview-normalized/s02-l01-9731cad3e438.wav"
+          },
+          {
+            "logical_name": "0001-preview-s02-l02-audio",
+            "media_type": "audio/wav",
+            "sha256": "8f8734d2794bf8fe23be93d83519aa98f0511476822543eb17b35a017fcae855",
+            "size_bytes": 310350,
+            "uri": "audio/0001/preview-normalized/s02-l02-5060bb5b74c4.wav"
+          },
+          {
+            "logical_name": "0001-preview-s03-l01-audio",
+            "media_type": "audio/wav",
+            "sha256": "7660570570ae3ba37b070a49c6fef3bf1d9b232a745baa509dbd6d4075c428bc",
+            "size_bytes": 577614,
+            "uri": "audio/0001/preview-normalized/s03-l01-75cb4fad1376.wav"
+          },
+          {
+            "logical_name": "0001-preview-s03-l02-audio",
+            "media_type": "audio/wav",
+            "sha256": "866fb1dfaa3ff99ca57812ffb2d41c47073fd458a35bd4a6e8715746b32b0a26",
+            "size_bytes": 158798,
+            "uri": "audio/0001/preview-normalized/s03-l02-a16346d86fce.wav"
+          },
+          {
+            "logical_name": "0001-preview-s04-l01-audio",
+            "media_type": "audio/wav",
+            "sha256": "1b278bf0d73726bd62489b57b8106e81f4726a53fc7abd50b7deee534245bde3",
+            "size_bytes": 345166,
+            "uri": "audio/0001/preview-normalized/s04-l01-2ef3dee02875.wav"
+          },
+          {
+            "logical_name": "0001-preview-s04-l02-audio",
+            "media_type": "audio/wav",
+            "sha256": "a21580a8db2433c3c89e7b88a81783931504e1378debc8e0358598c32c8e36f5",
+            "size_bytes": 138318,
+            "uri": "audio/0001/preview-normalized/s04-l02-cf571889570c.wav"
+          },
+          {
+            "logical_name": "0001-preview-s05-l01-audio",
+            "media_type": "audio/wav",
+            "sha256": "7df0b5b29fb2c4e1f17c388e4e616d9ae86bc5fcb84e86bb3a973e192246df18",
+            "size_bytes": 489550,
+            "uri": "audio/0001/preview-normalized/s05-l01-3fedbf6f1835.wav"
+          },
+          {
+            "logical_name": "0001-preview-s05-l02-audio",
+            "media_type": "audio/wav",
+            "sha256": "c486904ef78fba6ea75eacfc33c588793335e52e3c05fa7ae3617ddeeaf72138",
+            "size_bytes": 110670,
+            "uri": "audio/0001/preview-normalized/s05-l02-4049afdc2867.wav"
+          },
+          {
+            "logical_name": "0001-preview-s06-l01-audio",
+            "media_type": "audio/wav",
+            "sha256": "fde6177183f7ed6fd47ca327393500f6bc3f3879335870d401d08405b4dd33a6",
+            "size_bytes": 268366,
+            "uri": "audio/0001/preview-normalized/s06-l01-a41f58a7b441.wav"
+          },
+          {
+            "logical_name": "0001-preview-s06-l02-audio",
+            "media_type": "audio/wav",
+            "sha256": "352b26cca701f3e702a9ad1e4a5d7116a2b0a200883f5e5ac6a175a6c3c43105",
+            "size_bytes": 363598,
+            "uri": "audio/0001/preview-normalized/s06-l02-f6830ae8f23c.wav"
+          },
+          {
+            "logical_name": "0001-preview-s07-l01-audio",
+            "media_type": "audio/wav",
+            "sha256": "5de3421100c0d22d3387a04a5c51dd8fb6a2e48c68505dc2b4f1c7f0db280dec",
+            "size_bytes": 436302,
+            "uri": "audio/0001/preview-normalized/s07-l01-d5462355f77e.wav"
+          },
+          {
+            "logical_name": "0001-preview-s07-l02-audio",
+            "media_type": "audio/wav",
+            "sha256": "c38f73a7a22250c5df8a18e1c7cf1e662778e248e18218e36f840ddd793f6786",
+            "size_bytes": 239694,
+            "uri": "audio/0001/preview-normalized/s07-l02-605b3fbe5328.wav"
+          },
+          {
+            "logical_name": "0001-preview-s08-l01-audio",
+            "media_type": "audio/wav",
+            "sha256": "9d7ecd727c79be2a2f4350171cedfeb73b8bc6958b9c18469577166fb3c28294",
+            "size_bytes": 517198,
+            "uri": "audio/0001/preview-normalized/s08-l01-1a2a2f4b0277.wav"
+          },
+          {
+            "logical_name": "0001-preview-s08-l02-audio",
+            "media_type": "audio/wav",
+            "sha256": "ce06be4e1506d5e124f0521342428ce618ac61ad25640a97329c49f9f0359ae4",
+            "size_bytes": 170062,
+            "uri": "audio/0001/preview-normalized/s08-l02-a8b3b30fa7c6.wav"
+          },
+          {
+            "logical_name": "0001-readalong-s01-l01-audio",
+            "media_type": "audio/wav",
+            "sha256": "ec78f5dc6ae0cbe7f23b54ebd26c373307b78e82ca9fa7665a40a9a22ae207c2",
+            "size_bytes": 624718,
+            "uri": "audio/0001/readalong-normalized/s01-l01-c45c8cebe1fe.wav"
+          },
+          {
+            "logical_name": "0001-readalong-s01-l02-audio",
+            "media_type": "audio/wav",
+            "sha256": "88b79bd856ef1094442a1c558e51fc7d927232579b8c6f2aa14c48e532644260",
+            "size_bytes": 195662,
+            "uri": "audio/0001/readalong-normalized/s01-l02-cba573156054.wav"
+          },
+          {
+            "logical_name": "0001-readalong-s02-l01-audio",
+            "media_type": "audio/wav",
+            "sha256": "4ddbd1827ce7d3c1c9f45627cf9ecc73d3a786bf8e35e7702a0d43c0fcb6727b",
+            "size_bytes": 398414,
+            "uri": "audio/0001/readalong-normalized/s02-l01-2b6ec1554d3f.wav"
+          },
+          {
+            "logical_name": "0001-readalong-s02-l02-audio",
+            "media_type": "audio/wav",
+            "sha256": "41debadb993c1c1101f3e0e302897040f22452b472987adec21400c35d5848f2",
+            "size_bytes": 281678,
+            "uri": "audio/0001/readalong-normalized/s02-l02-286326368e2d.wav"
+          },
+          {
+            "logical_name": "0001-readalong-s03-l01-audio",
+            "media_type": "audio/wav",
+            "sha256": "91b91e019b23f2ead8daa8b6c7df1c60a833e63eba7654146ded741ca243d066",
+            "size_bytes": 529486,
+            "uri": "audio/0001/readalong-normalized/s03-l01-924c387b7133.wav"
+          },
+          {
+            "logical_name": "0001-readalong-s03-l02-audio",
+            "media_type": "audio/wav",
+            "sha256": "4b2082892f38379bd87c4b1b4c4b12891bd63448e8cb79bf186737b3b4fbe34a",
+            "size_bytes": 143438,
+            "uri": "audio/0001/readalong-normalized/s03-l02-2febbf479c5d.wav"
+          },
+          {
+            "logical_name": "0001-readalong-s04-l01-audio",
+            "media_type": "audio/wav",
+            "sha256": "c120e4ed89d6233ab9eb1198542a1175006a1a1ce0775411a2bc87c26df171ee",
+            "size_bytes": 316494,
+            "uri": "audio/0001/readalong-normalized/s04-l01-669eac4ee986.wav"
+          },
+          {
+            "logical_name": "0001-readalong-s04-l02-audio",
+            "media_type": "audio/wav",
+            "sha256": "087bd99c4de4aa64da36f9f2e41fdfed35d6c56eef9f6d54cd3e04ef609f3362",
+            "size_bytes": 127054,
+            "uri": "audio/0001/readalong-normalized/s04-l02-8d31cdc92367.wav"
+          },
+          {
+            "logical_name": "0001-readalong-s05-l01-audio",
+            "media_type": "audio/wav",
+            "sha256": "a1031db65071394583e46f06c2ff6a5d9ebd01295040378d176025bed49cfe82",
+            "size_bytes": 448590,
+            "uri": "audio/0001/readalong-normalized/s05-l01-ceebe240a8e7.wav"
+          },
+          {
+            "logical_name": "0001-readalong-s05-l02-audio",
+            "media_type": "audio/wav",
+            "sha256": "47867a4795ce7a3c948301ec8aee843fc1326d30804eb292c329f111f1c8412b",
+            "size_bytes": 102478,
+            "uri": "audio/0001/readalong-normalized/s05-l02-4fed3bf74258.wav"
+          },
+          {
+            "logical_name": "0001-readalong-s06-l01-audio",
+            "media_type": "audio/wav",
+            "sha256": "d567e7f20632d6535f35a672e9e281fb032b2f5341507288fe44a3f5f82b616d",
+            "size_bytes": 242766,
+            "uri": "audio/0001/readalong-normalized/s06-l01-e84dba06932c.wav"
+          },
+          {
+            "logical_name": "0001-readalong-s06-l02-audio",
+            "media_type": "audio/wav",
+            "sha256": "f66bd305c613cefc26bc6acbb36ba1a240f6137e1a63ddbdbb0626c5f300d2e3",
+            "size_bytes": 333902,
+            "uri": "audio/0001/readalong-normalized/s06-l02-b78ab9a991b9.wav"
+          },
+          {
+            "logical_name": "0001-readalong-s07-l01-audio",
+            "media_type": "audio/wav",
+            "sha256": "42be51247f091551f642bbec690c194f0bb8116a2101bbc2d007b4005f32ca71",
+            "size_bytes": 402510,
+            "uri": "audio/0001/readalong-normalized/s07-l01-21ef33825d4d.wav"
+          },
+          {
+            "logical_name": "0001-readalong-s07-l02-audio",
+            "media_type": "audio/wav",
+            "sha256": "c1f1fbb811bbf2b893e9124d72b14d7d54bb3dd6f63faebd222bb66e21fa0588",
+            "size_bytes": 225358,
+            "uri": "audio/0001/readalong-normalized/s07-l02-4e5823c8ce98.wav"
+          },
+          {
+            "logical_name": "0001-readalong-s08-l01-audio",
+            "media_type": "audio/wav",
+            "sha256": "c43c6a7b1d2b7fd63785b0a4f61dfe4235261ce03ea7610a0b5fb1f96988da96",
+            "size_bytes": 478286,
+            "uri": "audio/0001/readalong-normalized/s08-l01-92b3005628f6.wav"
+          },
+          {
+            "logical_name": "0001-readalong-s08-l02-audio",
+            "media_type": "audio/wav",
+            "sha256": "072d5fc21960ae042434caa26d9236cd663fa5db61679c293a7460bce6f0862f",
+            "size_bytes": 156750,
+            "uri": "audio/0001/readalong-normalized/s08-l02-b57564daf307.wav"
+          },
+          {
+            "logical_name": "0001-pilot-inputs",
+            "media_type": "application/json",
+            "sha256": "244c0f63fd5259c5b1d0a9711b34a5747f3ecdf7ff6535b815bbeab3a9e58921",
+            "size_bytes": 41980,
+            "uri": "video/0001/pilot-inputs.json"
+          }
+        ],
+        "qa_report": "reports/batch-0001/0001-audio-video-review.md",
+        "tool_version": "jgr 0.1.0"
+      },
+      "from_state": "assets_ready",
+      "timestamp_utc": "2026-12-04T01:39:54.432221Z",
+      "to_state": "audio_qc_passed"
+    },
+    {
+      "evidence": {
+        "input_sha256": {
+          "book.yaml": "d8cec51797af89e44facbb64b1ac6ae2e1c50208bdb6aeafadc9aaaf5ce97da1",
+          "config/pronunciation-dictionary.yaml": "b3bb19d7b0d507f58a3ae521f9d199b2cb8dee1f21d16a7605b6815902cbe465",
+          "config/video.yaml": "07c42d6ac10d8f76c66f73e6e3c6c854a7a23087932c72875f7415af2498b56e",
+          "config/voice-cast.yaml": "e3228b3e0285f6d672577611310dd092e2dbfe4eaa4e3e24f83dbc9531f908ce",
+          "video/0001/pilot-inputs.json": "244c0f63fd5259c5b1d0a9711b34a5747f3ecdf7ff6535b815bbeab3a9e58921"
+        },
+        "outputs": [
+          {
+            "logical_name": "0001-preview-video",
+            "media_type": "video/mp4",
+            "sha256": "e02ab9eb9e995322a632b98e5a4ee5f4374a582c7d7d463a09517ee66b4ffd6c",
+            "size_bytes": 5740086,
+            "uri": "video/0001/0001-preview.mp4"
+          },
+          {
+            "logical_name": "0001-thumbnail",
+            "media_type": "image/jpeg",
+            "sha256": "98665916123c978346899bce8abaf64f02fe82c545f94327b0de0a114582face",
+            "size_bytes": 163652,
+            "uri": "thumbnails/0001.jpg"
+          },
+          {
+            "logical_name": "0001-ja-subtitles",
+            "media_type": "application/x-subrip",
+            "sha256": "52f9fda198a80d6f351ed6c07ae1ce5c648357dce97963f38684368af00db56f",
+            "size_bytes": 2784,
+            "uri": "books/level-0a/batch-0001/0001-asa-desu/subtitles/ja.srt"
+          },
+          {
+            "logical_name": "0001-zh-tw-subtitles",
+            "media_type": "application/x-subrip",
+            "sha256": "3b533f59105b720193bdbf594c42b39648f861f20ccba6604f06cf6a9412b968",
+            "size_bytes": 2370,
+            "uri": "books/level-0a/batch-0001/0001-asa-desu/subtitles/zh-TW.srt"
+          }
+        ],
+        "qa_report": "reports/batch-0001/0001-audio-video-review.md",
+        "tool_version": "jgr 0.1.0"
+      },
+      "from_state": "audio_qc_passed",
+      "timestamp_utc": "2026-12-04T01:39:54.435617Z",
+      "to_state": "preview_rendered"
+    },
+    {
+      "evidence": {
+        "input_sha256": {
+          "book.yaml": "d8cec51797af89e44facbb64b1ac6ae2e1c50208bdb6aeafadc9aaaf5ce97da1",
+          "config/pronunciation-dictionary.yaml": "b3bb19d7b0d507f58a3ae521f9d199b2cb8dee1f21d16a7605b6815902cbe465",
+          "config/video.yaml": "07c42d6ac10d8f76c66f73e6e3c6c854a7a23087932c72875f7415af2498b56e",
+          "config/voice-cast.yaml": "e3228b3e0285f6d672577611310dd092e2dbfe4eaa4e3e24f83dbc9531f908ce",
+          "video/0001/pilot-inputs.json": "244c0f63fd5259c5b1d0a9711b34a5747f3ecdf7ff6535b815bbeab3a9e58921"
+        },
+        "outputs": [
+          {
+            "logical_name": "0001-final-video",
+            "media_type": "video/mp4",
+            "sha256": "01716a4cc54211af1b4823526978c51fce4f7dfcc26fb3da0c2bc7fcb8b81573",
+            "size_bytes": 12936710,
+            "uri": "video/0001/0001-final.mp4"
+          },
+          {
+            "logical_name": "0001-thumbnail",
+            "media_type": "image/jpeg",
+            "sha256": "98665916123c978346899bce8abaf64f02fe82c545f94327b0de0a114582face",
+            "size_bytes": 163652,
+            "uri": "thumbnails/0001.jpg"
+          },
+          {
+            "logical_name": "0001-ja-subtitles",
+            "media_type": "application/x-subrip",
+            "sha256": "52f9fda198a80d6f351ed6c07ae1ce5c648357dce97963f38684368af00db56f",
+            "size_bytes": 2784,
+            "uri": "books/level-0a/batch-0001/0001-asa-desu/subtitles/ja.srt"
+          },
+          {
+            "logical_name": "0001-zh-tw-subtitles",
+            "media_type": "application/x-subrip",
+            "sha256": "3b533f59105b720193bdbf594c42b39648f861f20ccba6604f06cf6a9412b968",
+            "size_bytes": 2370,
+            "uri": "books/level-0a/batch-0001/0001-asa-desu/subtitles/zh-TW.srt"
+          }
+        ],
+        "qa_report": "reports/batch-0001/0001-audio-video-review.md",
+        "tool_version": "jgr 0.1.0"
+      },
+      "from_state": "preview_rendered",
+      "timestamp_utc": "2026-12-04T01:39:54.442073Z",
+      "to_state": "final_qc_passed"
     }
   ],
   "input_sha256": {
     "book.yaml": "d8cec51797af89e44facbb64b1ac6ae2e1c50208bdb6aeafadc9aaaf5ce97da1",
-    "images/0001/s01.webp": "dce4bd941f3d95d5c37d611e68e2b6ac64b6deea508e56290c351fdf78f87cd6",
-    "images/0001/s02.webp": "c079ab64b25e9b967a0e994833e2f68464fa8171491529f075fda5ca4bceb3d5",
-    "images/0001/s03.webp": "5a15e273ab21a585f84ad0733ca9625e25ca8e2f690ae4db2507f903c3c7bf45",
-    "images/0001/s04.webp": "0427b747481d075656e491a4f8d4bb9cf3aac8f5f02b20449c15bfb2945f5a6e",
-    "images/0001/s05.webp": "a5a3d3e75932a44b677575d59f72f7d41547141b990c4dc2c01e1ea1b932c527",
-    "images/0001/s06.webp": "5ad24c6c7ebfb22ee01576c27398c464803f4aafe63f7d0d98f994c0325b9dbe",
-    "images/0001/s07.webp": "a3a65f3c65f641f854e748662a9b5e11529adb604d5fe267735596755485c48f",
-    "images/0001/s08.webp": "1b1d360c9785ce6ae4bbcf73e994186fa39ba8223eb652b4e48939c377ebbd74",
-    "storyboard.yaml": "77c8e436812ac182e2c23f7488414ab9a7333ea180628af10203292103b157ef"
+    "config/pronunciation-dictionary.yaml": "b3bb19d7b0d507f58a3ae521f9d199b2cb8dee1f21d16a7605b6815902cbe465",
+    "config/video.yaml": "07c42d6ac10d8f76c66f73e6e3c6c854a7a23087932c72875f7415af2498b56e",
+    "config/voice-cast.yaml": "e3228b3e0285f6d672577611310dd092e2dbfe4eaa4e3e24f83dbc9531f908ce",
+    "video/0001/pilot-inputs.json": "244c0f63fd5259c5b1d0a9711b34a5747f3ecdf7ff6535b815bbeab3a9e58921"
   },
   "metadata": {
     "character_count": 248,
-    "references": ["mina", "mina_apartment"],
+    "references": [
+      "mina",
+      "mina_apartment"
+    ],
     "scene_count": 8
   },
   "outputs": [
-    {"logical_name": "0001-s01-image", "media_type": "image/webp", "sha256": "dce4bd941f3d95d5c37d611e68e2b6ac64b6deea508e56290c351fdf78f87cd6", "size_bytes": 169450, "uri": "images/0001/s01.webp"},
-    {"logical_name": "0001-s02-image", "media_type": "image/webp", "sha256": "c079ab64b25e9b967a0e994833e2f68464fa8171491529f075fda5ca4bceb3d5", "size_bytes": 260490, "uri": "images/0001/s02.webp"},
-    {"logical_name": "0001-s03-image", "media_type": "image/webp", "sha256": "5a15e273ab21a585f84ad0733ca9625e25ca8e2f690ae4db2507f903c3c7bf45", "size_bytes": 280470, "uri": "images/0001/s03.webp"},
-    {"logical_name": "0001-s04-image", "media_type": "image/webp", "sha256": "0427b747481d075656e491a4f8d4bb9cf3aac8f5f02b20449c15bfb2945f5a6e", "size_bytes": 187646, "uri": "images/0001/s04.webp"},
-    {"logical_name": "0001-s05-image", "media_type": "image/webp", "sha256": "a5a3d3e75932a44b677575d59f72f7d41547141b990c4dc2c01e1ea1b932c527", "size_bytes": 224088, "uri": "images/0001/s05.webp"},
-    {"logical_name": "0001-s06-image", "media_type": "image/webp", "sha256": "5ad24c6c7ebfb22ee01576c27398c464803f4aafe63f7d0d98f994c0325b9dbe", "size_bytes": 237810, "uri": "images/0001/s06.webp"},
-    {"logical_name": "0001-s07-image", "media_type": "image/webp", "sha256": "a3a65f3c65f641f854e748662a9b5e11529adb604d5fe267735596755485c48f", "size_bytes": 251666, "uri": "images/0001/s07.webp"},
-    {"logical_name": "0001-s08-image", "media_type": "image/webp", "sha256": "1b1d360c9785ce6ae4bbcf73e994186fa39ba8223eb652b4e48939c377ebbd74", "size_bytes": 329426, "uri": "images/0001/s08.webp"}
+    {
+      "logical_name": "0001-final-video",
+      "media_type": "video/mp4",
+      "sha256": "01716a4cc54211af1b4823526978c51fce4f7dfcc26fb3da0c2bc7fcb8b81573",
+      "size_bytes": 12936710,
+      "uri": "video/0001/0001-final.mp4"
+    },
+    {
+      "logical_name": "0001-thumbnail",
+      "media_type": "image/jpeg",
+      "sha256": "98665916123c978346899bce8abaf64f02fe82c545f94327b0de0a114582face",
+      "size_bytes": 163652,
+      "uri": "thumbnails/0001.jpg"
+    },
+    {
+      "logical_name": "0001-ja-subtitles",
+      "media_type": "application/x-subrip",
+      "sha256": "52f9fda198a80d6f351ed6c07ae1ce5c648357dce97963f38684368af00db56f",
+      "size_bytes": 2784,
+      "uri": "books/level-0a/batch-0001/0001-asa-desu/subtitles/ja.srt"
+    },
+    {
+      "logical_name": "0001-zh-tw-subtitles",
+      "media_type": "application/x-subrip",
+      "sha256": "3b533f59105b720193bdbf594c42b39648f861f20ccba6604f06cf6a9412b968",
+      "size_bytes": 2370,
+      "uri": "books/level-0a/batch-0001/0001-asa-desu/subtitles/zh-TW.srt"
+    }
   ],
-  "qa_report": "reports/batch-0001/0001-content-review.md",
+  "qa_report": "reports/batch-0001/0001-audio-video-review.md",
   "schema_version": 1,
-  "state": "assets_ready"
+  "state": "final_qc_passed"
 }

@@ -1,0 +1,117 @@
+from __future__ import annotations
+
+import importlib
+import importlib.util
+import math
+import struct
+import wave
+from pathlib import Path
+
+import pytest
+from PIL import Image
+
+from jgr.media_config import load_video_profile
+from jgr.media_qa import probe_media
+from jgr.timeline import Timeline, TimelineCue
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
+
+def test_ffmpeg_segment_and_final_commands_lock_the_output_contract(tmp_path: Path) -> None:
+    assert importlib.util.find_spec("jgr.video") is not None, "video module is missing"
+    video = importlib.import_module("jgr.video")
+    build_segment_command = getattr(video, "build_segment_command", None)
+    build_final_encode_command = getattr(video, "build_final_encode_command", None)
+    assert build_segment_command is not None and build_final_encode_command is not None
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    cue = TimelineCue(
+        kind="line",
+        pass_name="preview",
+        scene_id="s01",
+        line_id="s01-l01",
+        start_ms=3000,
+        audio_start_ms=3350,
+        audio_end_ms=5350,
+        end_ms=6000,
+        audio_path="line.wav",
+    )
+
+    segment = build_segment_command(
+        cue,
+        frame_path=tmp_path / "frame.png",
+        audio_path=tmp_path / "line.wav",
+        output_path=tmp_path / "segment.mkv",
+        profile=profile,
+    )
+    final = build_final_encode_command(
+        staged_path=tmp_path / "staged.mkv",
+        output_path=tmp_path / "final.mp4",
+        profile=profile,
+        preview=False,
+        expected_duration_seconds=3.0,
+    )
+
+    assert segment[0] == "ffmpeg"
+    assert "adelay=350" in " ".join(segment)
+    assert "atrim=duration=3.000" in " ".join(segment)
+    assert [segment[index + 1] for index, value in enumerate(segment[:-1]) if value == "-r"] == ["30"]
+    assert "libx264" in final
+    assert "yuv420p" in final
+    assert "aac" in final
+    assert "48000" in final
+    assert "loudnorm=I=-16.0:TP=-1.5:LRA=11" in final
+    assert "+faststart" in final
+    assert final[final.index("-t") + 1] == "3.000"
+
+
+def test_staged_renderer_builds_a_two_second_fixture(tmp_path: Path) -> None:
+    video = importlib.import_module("jgr.video")
+    renderer = getattr(video, "render_book_video", None)
+    assert renderer is not None, "staged book renderer has not been implemented"
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    frame = tmp_path / "frame.png"
+    Image.new("RGB", (1920, 1080), "#315A75").save(frame)
+    audio = tmp_path / "line.wav"
+    samples = [
+        round(6000 * math.sin(2 * math.pi * 440 * index / 48_000))
+        for index in range(48_000)
+    ]
+    with wave.open(str(audio), "wb") as writer:
+        writer.setnchannels(1)
+        writer.setsampwidth(2)
+        writer.setframerate(48_000)
+        writer.writeframes(struct.pack(f"<{len(samples)}h", *samples))
+    timeline = Timeline(
+        book_id="fixture",
+        duration_ms=2000,
+        cues=(
+            TimelineCue(
+                kind="line",
+                pass_name="preview",
+                scene_id="s01",
+                line_id="l01",
+                start_ms=0,
+                audio_start_ms=0,
+                audio_end_ms=1000,
+                end_ms=1000,
+            ),
+            TimelineCue(kind="credit", start_ms=1000, end_ms=2000),
+        ),
+    )
+
+    build = renderer(
+        timeline,
+        frame_paths={"preview:l01": frame, "credit": frame},
+        audio_paths={"preview:l01": audio},
+        output_path=tmp_path / "fixture.mp4",
+        build_dir=tmp_path / "build",
+        profile=profile,
+        preview=True,
+    )
+    report = probe_media(build.output_path)
+
+    assert len(build.segment_paths) == 2
+    assert report.duration_seconds == pytest.approx(2.0, abs=1 / 30)
+    assert report.video_codec == "h264"
+    assert report.audio_codec == "aac"
+    assert report.faststart is True

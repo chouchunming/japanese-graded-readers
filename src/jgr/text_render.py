@@ -265,6 +265,21 @@ def render_scene_frame(
     )
 
 
+def render_illustration_frame(
+    *,
+    illustration_path: Path,
+    output_path: Path,
+    profile: VideoProfile,
+) -> RenderedImage:
+    canvas = _fit_canvas(illustration_path, (profile.width, profile.height))
+    _save_png(canvas, output_path)
+    return RenderedImage(
+        path=output_path,
+        sha256=sha256_file(output_path),
+        text_bounds=(0, 0, 0, 0),
+    )
+
+
 def render_cover(
     book: BookSpec,
     *,
@@ -347,6 +362,48 @@ def render_credit(
         sha256=sha256_file(output_path),
         text_bounds=_integer_bounds(bounds),
         credit_text=credit,
+    )
+
+
+def render_intermission(
+    *,
+    output_path: Path,
+    font_bundle: FontBundle,
+    profile: VideoProfile,
+) -> RenderedImage:
+    canvas = Image.new("RGB", (profile.width, profile.height), "#F6F0E3")
+    draw = ImageDraw.Draw(canvas)
+    title_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=86)
+    detail_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=48)
+    title = "もういちど"
+    detail = "文字といっしょに"
+    draw.text((profile.width / 2, 440), title, font=title_font, fill="#2D3336", anchor="mm")
+    draw.text(
+        (profile.width / 2, 595),
+        detail,
+        font=detail_font,
+        fill="#9A4E2E",
+        anchor="mm",
+    )
+    bounds = _merged_bounds(
+        draw.textbbox(
+            (profile.width / 2, 440),
+            title,
+            font=title_font,
+            anchor="mm",
+        ),
+        draw.textbbox(
+            (profile.width / 2, 595),
+            detail,
+            font=detail_font,
+            anchor="mm",
+        ),
+    )
+    _save_png(canvas, output_path)
+    return RenderedImage(
+        path=output_path,
+        sha256=sha256_file(output_path),
+        text_bounds=_integer_bounds(bounds),
     )
 
 

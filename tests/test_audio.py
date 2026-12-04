@@ -158,6 +158,18 @@ def test_pronunciation_dictionary_applies_longest_exact_match_first() -> None:
     assert result.applied_sources == ("七時です",)
 
 
+def test_committed_dictionary_disambiguates_mina_particle_before_eye() -> None:
+    audio = importlib.import_module("jgr.audio")
+    dictionary = audio.load_pronunciation_dictionary(
+        PROJECT_ROOT / "config/pronunciation-dictionary.yaml"
+    )
+
+    result = dictionary.apply("とけいをみて、ミナはめをあけます。")
+
+    assert result.spoken_text == "とけいをみて、ミナは、めをあけます。"
+    assert result.applied_sources == ("ミナはめを",)
+
+
 def test_synthesis_applies_pronunciation_override_and_versions_the_cache_path(
     tmp_path: Path,
 ) -> None:

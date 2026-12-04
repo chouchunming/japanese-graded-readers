@@ -208,7 +208,6 @@ def test_committed_catalog_tracks_batch_0001_manifests() -> None:
     assert catalog.batch == "batch-0001"
     assert [entry.id for entry in catalog.books] == [f"{index:04}" for index in range(1, 11)]
     for entry in catalog.books:
-        assert entry.state is BuildState.ASSETS_READY
         assert entry.book_dir is not None
         assert entry.manifest is not None
         assert entry.manifest_sha256 is not None
@@ -216,3 +215,5 @@ def test_committed_catalog_tracks_batch_0001_manifests() -> None:
         manifest_path = project_root / entry.manifest
         assert manifest_path.is_file()
         assert hashlib.sha256(manifest_path.read_bytes()).hexdigest() == entry.manifest_sha256
+        manifest = BuildManifest.model_validate_json(manifest_path.read_text(encoding="utf-8"))
+        assert entry.state is manifest.state

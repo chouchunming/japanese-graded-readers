@@ -131,12 +131,34 @@ def test_scene_frame_is_safe_deterministic_and_visibly_renders_ruby_text(tmp_pat
     assert bottom <= profile.text_panel_bottom
 
 
+def test_first_pass_illustration_frame_is_cropped_to_the_video_contract(tmp_path: Path) -> None:
+    text_render = importlib.import_module("jgr.text_render")
+    renderer = getattr(text_render, "render_illustration_frame", None)
+    assert renderer is not None, "first-pass frame renderer has not been implemented"
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    source = tmp_path / "source.png"
+    Image.new("RGB", (1500, 1000), "#7395AD").save(source)
+
+    rendered = renderer(
+        illustration_path=source,
+        output_path=tmp_path / "frame.png",
+        profile=profile,
+    )
+
+    with Image.open(rendered.path) as image:
+        assert image.size == (1920, 1080)
+    assert rendered.text_bounds == (0, 0, 0, 0)
+
+
 def test_cover_credit_and_thumbnail_use_approved_dimensions_and_credit(tmp_path: Path) -> None:
     text_render = importlib.import_module("jgr.text_render")
     render_cover = getattr(text_render, "render_cover", None)
     render_credit = getattr(text_render, "render_credit", None)
+    render_intermission = getattr(text_render, "render_intermission", None)
     render_thumbnail = getattr(text_render, "render_thumbnail", None)
-    assert all((render_cover, render_credit, render_thumbnail)), "approved card renderers are missing"
+    assert all(
+        (render_cover, render_credit, render_intermission, render_thumbnail)
+    ), "approved card renderers are missing"
     profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
     bundle = FontBundle.from_project_root(PROJECT_ROOT)
     book = load_book(PROJECT_ROOT / "books/level-0a/batch-0001/0001-asa-desu/book.yaml")
@@ -155,6 +177,11 @@ def test_cover_credit_and_thumbnail_use_approved_dimensions_and_credit(tmp_path:
         font_bundle=bundle,
         profile=profile,
     )
+    intermission = render_intermission(
+        output_path=tmp_path / "intermission.png",
+        font_bundle=bundle,
+        profile=profile,
+    )
     thumbnail = render_thumbnail(
         book,
         illustration_path=source,
@@ -165,6 +192,8 @@ def test_cover_credit_and_thumbnail_use_approved_dimensions_and_credit(tmp_path:
     with Image.open(cover.path) as image:
         assert image.size == (1920, 1080)
     with Image.open(credit.path) as image:
+        assert image.size == (1920, 1080)
+    with Image.open(intermission.path) as image:
         assert image.size == (1920, 1080)
     with Image.open(thumbnail.path) as image:
         assert image.size == (1280, 720)
