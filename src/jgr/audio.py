@@ -348,9 +348,42 @@ def _atomic_write(path: Path, payload: bytes) -> None:
             output.write(payload)
             output.flush()
             os.fsync(output.fileno())
-        os.replace(temporary, path)
+        try:
+            os.link(temporary, path)
+        except FileExistsError as error:
+            raise ValueError(f"Cached audio path already exists: {path}") from error
     finally:
         temporary.unlink(missing_ok=True)
+
+
+def _cached_clip_paths(
+    *,
+    output_dir: Path,
+    clip_id: str,
+    request_cache_key: str,
+) -> tuple[Path, Path] | None:
+    if not output_dir.is_dir():
+        return None
+    prefix = f"{clip_id}-{request_cache_key[:12]}"
+    wav_paths = sorted(
+        path
+        for path in output_dir.iterdir()
+        if path.is_file() and path.name.startswith(prefix) and path.name.endswith(".wav")
+    )
+    query_paths = sorted(
+        path
+        for path in output_dir.iterdir()
+        if path.is_file() and path.name.startswith(prefix) and path.name.endswith(".query.json")
+    )
+    if not wav_paths and not query_paths:
+        return None
+    if len(wav_paths) != 1 or len(query_paths) != 1:
+        raise ValueError(f"Incomplete or ambiguous cached audio artifact pair for {clip_id}")
+    wav_path = wav_paths[0]
+    query_path = query_paths[0]
+    if query_path.name != f"{wav_path.stem}.query.json":
+        raise ValueError(f"Incomplete or ambiguous cached audio artifact pair for {clip_id}")
+    return wav_path, query_path
 
 
 def _synthesize_clip(
@@ -374,17 +407,15 @@ def _synthesize_clip(
         pronunciation_override=pronunciation_override,
         query_overrides=overrides,
     )
-    stem = f"{clip_id}-{request_cache_key[:12]}"
-    wav_path = output_dir / f"{stem}.wav"
-    query_path = output_dir / f"{stem}.query.json"
-    wav_exists = wav_path.is_file()
-    query_exists = query_path.is_file()
-    if wav_exists != query_exists:
-        raise ValueError(f"Incomplete cached audio artifact pair for {clip_id}")
-    cached = wav_exists and query_exists
+    cached_paths = _cached_clip_paths(
+        output_dir=output_dir,
+        clip_id=clip_id,
+        request_cache_key=request_cache_key,
+    )
     reused = False
     query: dict[str, Any] | None = None
-    if cached:
+    if cached_paths is not None:
+        wav_path, query_path = cached_paths
         try:
             audit = json.loads(query_path.read_text(encoding="utf-8"))
         except json.JSONDecodeError as error:
@@ -429,6 +460,9 @@ def _synthesize_clip(
         recorded_cache_key = audit.get("cache_key")
         if not isinstance(recorded_cache_key, str) or recorded_cache_key != cache_key:
             raise ValueError(f"Cache key collision for {clip_id}: {recorded_cache_key}")
+        expected_stem = f"{clip_id}-{cache_key}"
+        if wav_path.stem != expected_stem or query_path.name != f"{expected_stem}.query.json":
+            raise ValueError(f"Cached audio path identity mismatch for {clip_id}")
         reused = True
     if not reused:
         query = client.audio_query(spoken_text, assignment.style_id)
@@ -438,6 +472,9 @@ def _synthesize_clip(
             request_cache_key=request_cache_key,
             query_sha256=query_sha256,
         )
+        stem = f"{clip_id}-{cache_key}"
+        wav_path = output_dir / f"{stem}.wav"
+        query_path = output_dir / f"{stem}.query.json"
         wav = client.synthesize(query, assignment.style_id)
         _atomic_write(wav_path, wav)
     report = inspect_wav(wav_path)

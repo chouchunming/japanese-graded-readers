@@ -166,6 +166,131 @@ def test_synthesize_story_keeps_line_order_applies_pass_parameters_and_reuses_ca
     assert len(client.synthesis_calls) == 2
 
 
+def test_synthesis_anchors_the_full_cache_identity_in_both_filenames(tmp_path: Path) -> None:
+    audio = importlib.import_module("jgr.audio")
+    build = audio.synthesize_story(
+        one_line_book(),
+        pass_name="guided_story",
+        cast=load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml"),
+        artifact_root=tmp_path,
+        client=RecordingNemoClient(),
+        pronunciation_dictionary=None,
+    )
+    line = build.lines[0]
+
+    assert len(line.cache_key) == 64
+    assert line.path.name == f"{line.line_id}-{line.cache_key}.wav"
+    assert line.query_path.name == f"{line.line_id}-{line.cache_key}.query.json"
+
+
+@pytest.mark.parametrize("missing", ["wav", "query"])
+def test_synthesis_rejects_an_incomplete_cached_pair(tmp_path: Path, missing: str) -> None:
+    audio = importlib.import_module("jgr.audio")
+    client = RecordingNemoClient()
+    cast = load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml")
+    book = one_line_book()
+    build = audio.synthesize_story(
+        book,
+        pass_name="guided_story",
+        cast=cast,
+        artifact_root=tmp_path,
+        client=client,
+        pronunciation_dictionary=None,
+    )
+    line = build.lines[0]
+    (line.path if missing == "wav" else line.query_path).unlink()
+
+    with pytest.raises(ValueError, match="Incomplete or ambiguous cached audio artifact pair"):
+        audio.synthesize_story(
+            book,
+            pass_name="guided_story",
+            cast=cast,
+            artifact_root=tmp_path,
+            client=client,
+            pronunciation_dictionary=None,
+        )
+
+    assert len(client.audio_query_calls) == 1
+    assert len(client.synthesis_calls) == 1
+
+
+def test_synthesis_rejects_multiple_cached_pairs_for_one_request(tmp_path: Path) -> None:
+    audio = importlib.import_module("jgr.audio")
+    client = RecordingNemoClient()
+    cast = load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml")
+    book = one_line_book()
+    build = audio.synthesize_story(
+        book,
+        pass_name="guided_story",
+        cast=cast,
+        artifact_root=tmp_path,
+        client=client,
+        pronunciation_dictionary=None,
+    )
+    line = build.lines[0]
+    replacement = "0" if line.cache_key[-1] != "0" else "1"
+    extra_stem = f"{line.line_id}-{line.cache_key[:-1]}{replacement}"
+    (line.path.parent / f"{extra_stem}.wav").write_bytes(line.path.read_bytes())
+    (line.path.parent / f"{extra_stem}.query.json").write_bytes(line.query_path.read_bytes())
+
+    with pytest.raises(ValueError, match="Incomplete or ambiguous cached audio artifact pair"):
+        audio.synthesize_story(
+            book,
+            pass_name="guided_story",
+            cast=cast,
+            artifact_root=tmp_path,
+            client=client,
+            pronunciation_dictionary=None,
+        )
+
+    assert len(client.audio_query_calls) == 1
+    assert len(client.synthesis_calls) == 1
+
+
+def test_synthesis_rejects_mismatched_cached_pair_stems(tmp_path: Path) -> None:
+    audio = importlib.import_module("jgr.audio")
+    client = RecordingNemoClient()
+    cast = load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml")
+    book = one_line_book()
+    build = audio.synthesize_story(
+        book,
+        pass_name="guided_story",
+        cast=cast,
+        artifact_root=tmp_path,
+        client=client,
+        pronunciation_dictionary=None,
+    )
+    line = build.lines[0]
+    mismatched = line.query_path.with_name(f"{line.path.stem}-mismatch.query.json")
+    line.query_path.rename(mismatched)
+
+    with pytest.raises(ValueError, match="Incomplete or ambiguous cached audio artifact pair"):
+        audio.synthesize_story(
+            book,
+            pass_name="guided_story",
+            cast=cast,
+            artifact_root=tmp_path,
+            client=client,
+            pronunciation_dictionary=None,
+        )
+
+    assert len(client.audio_query_calls) == 1
+    assert len(client.synthesis_calls) == 1
+
+
+def test_atomic_write_never_replaces_an_existing_cache_path(tmp_path: Path) -> None:
+    audio = importlib.import_module("jgr.audio")
+    destination = tmp_path / "existing.cache"
+    destination.write_bytes(b"original")
+    original_inode = destination.stat().st_ino
+
+    with pytest.raises(ValueError, match="Cached audio path already exists"):
+        audio._atomic_write(destination, b"replacement")
+
+    assert destination.read_bytes() == b"original"
+    assert destination.stat().st_ino == original_inode
+
+
 def test_synthesize_story_rejects_an_unknown_runtime_pass(tmp_path: Path) -> None:
     audio = importlib.import_module("jgr.audio")
     client = RecordingNemoClient()
@@ -466,6 +591,65 @@ def test_synthesis_rejects_query_and_digest_tampering_with_original_cache_identi
             pronunciation_dictionary=None,
         )
 
+    assert len(client.audio_query_calls) == 1
+    assert len(client.synthesis_calls) == 1
+
+
+def test_synthesis_rejects_self_consistent_audit_tampering_without_path_rename(
+    tmp_path: Path,
+) -> None:
+    audio = importlib.import_module("jgr.audio")
+    client = RecordingNemoClient()
+    cast = load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml")
+    book = one_line_book()
+    build = audio.synthesize_story(
+        book,
+        pass_name="guided_story",
+        cast=cast,
+        artifact_root=tmp_path,
+        client=client,
+        pronunciation_dictionary=None,
+    )
+    line = build.lines[0]
+    original_path = line.path
+    original_wav = line.path.read_bytes()
+    original_entries = {path.name for path in line.path.parent.iterdir()}
+    audit = json.loads(line.query_path.read_text(encoding="utf-8"))
+    original_cache_key = audit["cache_key"]
+    original_wav_sha256 = audit["wav_sha256"]
+    audit["query"]["kana"] = "タムパー'"
+    audit["query_sha256"] = stable_json_sha256(audit["query"])
+    request_cache_key = audio._cache_key(
+        engine_digest=cast.engine.image_digest,
+        style_id=line.style_id,
+        spoken_text=line.spoken_text,
+        pronunciation_override=None,
+        query_overrides=cast.passes.guided_story.query_overrides(),
+    )
+    audit["cache_key"] = audio._query_bound_cache_key(
+        request_cache_key=request_cache_key,
+        query_sha256=audit["query_sha256"],
+    )
+    assert audit["cache_key"] != original_cache_key
+    assert audit["wav_sha256"] == original_wav_sha256
+    line.query_path.write_text(
+        json.dumps(audit, ensure_ascii=False, sort_keys=True, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+    with pytest.raises(ValueError, match="path identity"):
+        audio.synthesize_story(
+            book,
+            pass_name="guided_story",
+            cast=cast,
+            artifact_root=tmp_path,
+            client=client,
+            pronunciation_dictionary=None,
+        )
+
+    assert line.path == original_path
+    assert line.path.read_bytes() == original_wav
+    assert {path.name for path in line.path.parent.iterdir()} == original_entries
     assert len(client.audio_query_calls) == 1
     assert len(client.synthesis_calls) == 1
 
