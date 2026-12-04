@@ -50,8 +50,8 @@ roles. The end card credit is exactly `音声：VOICEVOX Nemo`.
 | Black detection | no unexpected black interval detected |
 | Cue-boundary drift | maximum 0.000333 s across all 35 staged cues |
 | Source binding | Timeline, 35 cue frames, 32 WAV files, 35 rendered segments, staged video and final MP4 matched their recorded SHA-256 values |
-| Rendered-content binding | All 35 cue midpoint frames matched globally and in 120×120 local tiles; all 32 narration windows matched their designated WAV fingerprints |
-| Completeness gate | Both canonical SRTs, thumbnail and canonical rendered `音声：VOICEVOX Nemo` credit verified |
+| Rendered-content binding | All 35 cue midpoint frames matched globally and in 120×120 local tiles; the credit glyph mask matched the rendered `音声：VOICEVOX Nemo` text; all 32 narration windows matched their designated WAV fingerprints |
+| Completeness gate | Both canonical SRTs, thumbnail and canonical rendered credit verified |
 | Thumbnail | 1280×720, 163,652 bytes, below YouTube's 2 MB limit |
 
 ## Deliverables
@@ -74,4 +74,5 @@ one global 30 fps clock and writes explicit concat durations. `v3` was rebuilt w
 QA implementation; its final and preview MP4 bytes are identical to `v2`, while its newly generated
 intermediate containers have fresh provenance. The final gate rejects wrong-frame, missing-credit,
 silent-narration and non-silent wrong-audio fixtures. Generated artifacts use an atomic no-replace
-operation so a concurrent different-hash file cannot be overwritten.
+operation so a concurrent different-hash file cannot be overwritten. The final gate also rejects a
+rendered MP4 whose credit line has been erased, even when the rest of the frame remains unchanged.
