@@ -14,9 +14,10 @@ import pytest
 from PIL import Image
 
 from jgr.manifest import sha256_file
-from jgr.media_config import load_video_profile
+from jgr.media_config import FontBundle, load_video_profile
 from jgr.models import BuildManifest, BuildState, TransitionEvidence
 from jgr.subtitles import render_srt
+from jgr.text_render import render_credit
 from jgr.timeline import Timeline, TimelineCue
 from jgr.video import render_book_video
 
@@ -90,10 +91,14 @@ def test_probe_media_reports_the_approved_synthetic_fixture(tmp_path: Path) -> N
 
 def _write_sine_wav(path: Path, *, seconds: float = 1.0) -> None:
     sample_count = round(48_000 * seconds)
-    samples = [
-        round(6000 * math.sin(2 * math.pi * 440 * index / 48_000))
-        for index in range(sample_count)
-    ]
+    phase = 0.0
+    samples: list[int] = []
+    for index in range(sample_count):
+        time = index / 48_000
+        frequency = 260 + 90 * math.sin(2 * math.pi * 2.3 * time)
+        amplitude = 2200 + 3800 * (0.5 + 0.5 * math.sin(2 * math.pi * 3.7 * time))
+        phase += 2 * math.pi * frequency / 48_000
+        samples.append(round(amplitude * math.sin(phase)))
     with wave.open(str(path), "wb") as writer:
         writer.setnchannels(1)
         writer.setsampwidth(2)
@@ -106,6 +111,7 @@ def test_final_qa_binds_sources_and_rendered_content(tmp_path: Path) -> None:
     validate_video = getattr(media_qa, "validate_video", None)
     assert validate_video is not None, "video contract validation has not been implemented"
     profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    font_bundle = FontBundle.from_project_root(PROJECT_ROOT)
     timeline = Timeline(
         book_id="fixture",
         duration_ms=2000,
@@ -126,8 +132,11 @@ def test_final_qa_binds_sources_and_rendered_content(tmp_path: Path) -> None:
     )
     line_frame = tmp_path / "line.png"
     Image.new("RGB", (1920, 1080), "#315A75").save(line_frame)
-    credit_frame = tmp_path / "credit.png"
-    Image.new("RGB", (1920, 1080), "#F3E8C8").save(credit_frame)
+    credit_frame = render_credit(
+        output_path=tmp_path / "credit.png",
+        font_bundle=font_bundle,
+        profile=profile,
+    ).path
     audio = tmp_path / "line.wav"
     _write_sine_wav(audio)
     build = render_book_video(
@@ -150,6 +159,7 @@ def test_final_qa_binds_sources_and_rendered_content(tmp_path: Path) -> None:
     assert evidence_type is not None and validate_final_evidence is not None
     evidence = evidence_type(
         timeline=timeline,
+        font_bundle=font_bundle,
         frame_paths={"preview:l01": line_frame, "credit": credit_frame},
         audio_paths={"preview:l01": audio},
         ja_subtitle_path=ja_srt,
@@ -188,6 +198,16 @@ def test_final_qa_binds_sources_and_rendered_content(tmp_path: Path) -> None:
     assert any("missing audio lines" in error for error in missing_audio)
     wrong_credit = validate_final_evidence(replace(evidence, credit_text="VOICEVOX"), profile)
     assert "credit text is not exact" in wrong_credit
+    blank_credit = tmp_path / "blank-credit.png"
+    Image.new("RGB", (1920, 1080), "#F6F0E3").save(blank_credit)
+    missing_visible_credit = validate_final_evidence(
+        replace(
+            evidence,
+            frame_paths={"preview:l01": line_frame, "credit": blank_credit},
+        ),
+        profile,
+    )
+    assert "credit frame does not match the canonical renderer" in missing_visible_credit
 
     ja_srt.write_text("invalid\n", encoding="utf-8")
     invalid_subtitles = validate_final_evidence(evidence, profile)
@@ -294,6 +314,57 @@ def test_final_qa_binds_sources_and_rendered_content(tmp_path: Path) -> None:
         evidence=evidence,
     )
     assert any("silent narration interval" in error for error in silent_qa.errors)
+
+    wrong_tone_video = tmp_path / "wrong-tone.mp4"
+    wrong_tone_command = [
+        "ffmpeg",
+        "-nostdin",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-y",
+        "-i",
+        str(build.output_path),
+        "-f",
+        "lavfi",
+        "-i",
+        "sine=frequency=880:sample_rate=48000:duration=2",
+        "-map",
+        "0:v:0",
+        "-map",
+        "1:a:0",
+        "-c:v",
+        "copy",
+        "-c:a",
+        "aac",
+        "-filter:a",
+        "loudnorm=I=-16:TP=-1.5:LRA=11",
+        "-ar",
+        "48000",
+        "-ac",
+        "2",
+        "-t",
+        "2",
+        "-movflags",
+        "+faststart",
+        str(wrong_tone_video),
+    ]
+    wrong_tone_command = (
+        ["caffeinate", "-i", "-m", *wrong_tone_command]
+        if sys.platform == "darwin"
+        else wrong_tone_command
+    )
+    subprocess.run(wrong_tone_command, check=True, capture_output=True)
+    wrong_tone_qa = validate_video(
+        replace(
+            build,
+            output_path=wrong_tone_video,
+            output_sha256=sha256_file(wrong_tone_video),
+        ),
+        profile,
+        evidence=evidence,
+    )
+    assert any("narration content mismatch" in error for error in wrong_tone_qa.errors)
 
 
 def test_decode_and_black_frame_checks_reject_bad_media(tmp_path: Path) -> None:

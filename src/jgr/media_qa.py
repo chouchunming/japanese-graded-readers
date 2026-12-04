@@ -8,7 +8,8 @@ import struct
 import subprocess
 import sys
 import tempfile
-from collections.abc import Mapping
+import wave
+from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, cast
@@ -17,9 +18,10 @@ from PIL import Image, ImageChops, ImageStat
 
 from jgr.audio import inspect_wav
 from jgr.manifest import advance_manifest, sha256_file
-from jgr.media_config import VideoProfile
+from jgr.media_config import FontBundle, VideoProfile
 from jgr.models import BuildManifest, BuildState, TransitionEvidence
 from jgr.subtitles import SubtitleLanguage, parse_srt, render_srt
+from jgr.text_render import render_credit
 from jgr.timeline import Timeline
 from jgr.video import VideoBuild, cue_key, plan_frame_spans, timeline_sha256
 
@@ -64,6 +66,7 @@ class QaReport:
 @dataclass(frozen=True)
 class FinalQaEvidence:
     timeline: Timeline
+    font_bundle: FontBundle
     frame_paths: Mapping[str, Path]
     audio_paths: Mapping[str, Path]
     ja_subtitle_path: Path
@@ -280,6 +283,21 @@ def validate_final_evidence(
                     errors.append(f"frame {key} is {frame.width}x{frame.height}")
         except (OSError, ValueError) as error:
             errors.append(f"frame {key} is invalid: {error}")
+    credit_path = evidence.frame_paths.get("credit")
+    if credit_path is not None and credit_path.is_file():
+        try:
+            with tempfile.TemporaryDirectory(prefix="jgr-credit-qa-") as directory:
+                canonical_credit = render_credit(
+                    output_path=Path(directory) / "credit.png",
+                    font_bundle=evidence.font_bundle,
+                    profile=profile,
+                )
+                if sha256_file(credit_path) != canonical_credit.sha256:
+                    errors.append("credit frame does not match the canonical renderer")
+                if evidence.credit_text != canonical_credit.credit_text:
+                    errors.append("credit text is not exact")
+        except (OSError, ValueError) as error:
+            errors.append(f"canonical credit validation failed: {error}")
 
     expected_audio = {
         f"{cue.pass_name}:{cue.line_id}"
@@ -347,7 +365,7 @@ def validate_final_evidence(
         errors.append(f"thumbnail is invalid: {error}")
     if evidence.thumbnail_path.is_file() and evidence.thumbnail_path.stat().st_size > 2 * 1024 * 1024:
         errors.append("thumbnail exceeds 2 MB")
-    if evidence.credit_text != "音声：VOICEVOX Nemo":
+    if evidence.credit_text != "音声：VOICEVOX Nemo" and "credit text is not exact" not in errors:
         errors.append("credit text is not exact")
     if evidence.timeline.duration_ms <= 0 or not evidence.timeline.cues:
         errors.append("timeline is empty")
@@ -488,13 +506,97 @@ def _validate_rendered_frames(
                         continue
                     difference = ImageChops.difference(expected, actual)
                     mean_error = sum(ImageStat.Stat(difference).mean) / 3
-                    if mean_error > 8.0:
+                    tile_error = max(
+                        sum(ImageStat.Stat(difference.crop((x, y, x + 120, y + 120))).mean)
+                        / 3
+                        for y in range(0, difference.height, 120)
+                        for x in range(0, difference.width, 120)
+                    )
+                    if mean_error > 8.0 or tile_error > 8.0:
                         errors.append(
-                            f"rendered frame mismatch: {key} (mean error {mean_error:.2f})"
+                            f"rendered frame mismatch: {key} "
+                            f"(mean error {mean_error:.2f}, tile error {tile_error:.2f})"
                         )
             except (OSError, ValueError) as error:
                 errors.append(f"rendered frame comparison failed for {key}: {error}")
     return tuple(errors)
+
+
+def _read_wav_samples(path: Path) -> array.array[int]:
+    with wave.open(str(path), "rb") as reader:
+        samples = array.array("h")
+        samples.frombytes(reader.readframes(reader.getnframes()))
+    if sys.byteorder != "little":
+        samples.byteswap()
+    return samples
+
+
+def _audio_features(
+    samples: Sequence[int],
+    *,
+    block_size: int,
+) -> tuple[tuple[float, ...], tuple[float, ...]]:
+    energy: list[float] = []
+    zero_crossings: list[float] = []
+    for offset in range(0, len(samples) - block_size + 1, block_size):
+        block = samples[offset : offset + block_size]
+        energy.append(math.log1p(sum(sample * sample for sample in block) / block_size))
+        crossings = sum(
+            (block[index] < 0) != (block[index - 1] < 0)
+            for index in range(1, block_size)
+        )
+        zero_crossings.append(crossings / block_size)
+    return tuple(energy), tuple(zero_crossings)
+
+
+def _pearson_correlation(left: Sequence[float], right: Sequence[float]) -> float:
+    if len(left) != len(right) or len(left) < 2:
+        return 0.0
+    left_mean = sum(left) / len(left)
+    right_mean = sum(right) / len(right)
+    left_energy = sum((value - left_mean) ** 2 for value in left)
+    right_energy = sum((value - right_mean) ** 2 for value in right)
+    if left_energy < 1e-9 or right_energy < 1e-9:
+        return 0.0
+    covariance = sum(
+        (left_value - left_mean) * (right_value - right_mean)
+        for left_value, right_value in zip(left, right)
+    )
+    return covariance / math.sqrt(left_energy * right_energy)
+
+
+def _narration_fingerprint_score(
+    source: Sequence[int],
+    rendered: Sequence[int],
+    *,
+    expected_start: int,
+    expected_end: int,
+    sample_rate: int,
+) -> float:
+    block_size = sample_rate // 100
+    pad_blocks = 12
+    window_start = max(0, expected_start - pad_blocks * block_size)
+    window_end = min(len(rendered), expected_end + pad_blocks * block_size)
+    source_energy, source_crossings = _audio_features(source, block_size=block_size)
+    window_energy, window_crossings = _audio_features(
+        rendered[window_start:window_end],
+        block_size=block_size,
+    )
+    feature_count = len(source_energy)
+    if feature_count < 2 or len(window_energy) < feature_count:
+        return 0.0
+    best = -1.0
+    for offset in range(len(window_energy) - feature_count + 1):
+        energy_score = _pearson_correlation(
+            source_energy,
+            window_energy[offset : offset + feature_count],
+        )
+        crossing_score = _pearson_correlation(
+            source_crossings,
+            window_crossings[offset : offset + feature_count],
+        )
+        best = max(best, 0.7 * energy_score + 0.3 * crossing_score)
+    return best
 
 
 def _validate_rendered_narration(
@@ -548,6 +650,26 @@ def _validate_rendered_narration(
         rms = math.sqrt(sum(sample * sample for sample in interval) / len(interval))
         if rms < 50:
             errors.append(f"silent narration interval: {key} (RMS {rms:.2f})")
+            continue
+        source_path = evidence.audio_paths.get(key)
+        if source_path is None or not source_path.is_file():
+            continue
+        try:
+            source_samples = _read_wav_samples(source_path)
+        except (OSError, EOFError, wave.Error) as error:
+            errors.append(f"narration source decode failed for {key}: {error}")
+            continue
+        fingerprint_score = _narration_fingerprint_score(
+            source_samples,
+            samples,
+            expected_start=start,
+            expected_end=end,
+            sample_rate=profile.audio_sample_rate,
+        )
+        if fingerprint_score < 0.9:
+            errors.append(
+                f"narration content mismatch: {key} (score {fingerprint_score:.3f})"
+            )
     return tuple(errors)
 
 
