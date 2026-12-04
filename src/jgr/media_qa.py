@@ -25,6 +25,10 @@ from jgr.text_render import render_credit
 from jgr.timeline import Timeline
 from jgr.video import VideoBuild, cue_key, plan_frame_spans, timeline_sha256
 
+CREDIT_BACKGROUND = "#F6F0E3"
+CREDIT_GLYPH_MASK_THRESHOLD = 10
+CREDIT_GLYPH_ERROR_THRESHOLD = 20.0
+
 
 @dataclass(frozen=True)
 class MediaReport:
@@ -517,6 +521,46 @@ def _validate_rendered_frames(
                             f"rendered frame mismatch: {key} "
                             f"(mean error {mean_error:.2f}, tile error {tile_error:.2f})"
                         )
+                    if key == "credit":
+                        credit_top = round(expected.height * 520 / 1080)
+                        credit_bottom = round(expected.height * 650 / 1080)
+                        credit_box = (0, credit_top, expected.width, credit_bottom)
+                        expected_credit = expected.crop(credit_box)
+                        actual_credit = actual.crop(credit_box)
+                        background = Image.new(
+                            "RGB", expected_credit.size, CREDIT_BACKGROUND
+                        )
+                        glyph_mask = (
+                            ImageChops.difference(expected_credit, background)
+                            .convert("L")
+                            .point(
+                                lambda value: (
+                                    255
+                                    if value > CREDIT_GLYPH_MASK_THRESHOLD
+                                    else 0
+                                )
+                            )
+                        )
+                        glyph_pixels = glyph_mask.histogram()[255]
+                        if glyph_pixels == 0:
+                            errors.append("rendered credit text mask is empty")
+                        else:
+                            credit_difference = ImageChops.difference(
+                                expected_credit, actual_credit
+                            )
+                            glyph_error = (
+                                sum(
+                                    ImageStat.Stat(
+                                        credit_difference, mask=glyph_mask
+                                    ).mean
+                                )
+                                / 3
+                            )
+                            if glyph_error > CREDIT_GLYPH_ERROR_THRESHOLD:
+                                errors.append(
+                                    "rendered credit text mismatch "
+                                    f"(glyph error {glyph_error:.2f})"
+                                )
             except (OSError, ValueError) as error:
                 errors.append(f"rendered frame comparison failed for {key}: {error}")
     return tuple(errors)

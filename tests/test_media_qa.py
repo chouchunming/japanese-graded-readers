@@ -11,7 +11,7 @@ from dataclasses import replace
 from pathlib import Path
 
 import pytest
-from PIL import Image
+from PIL import Image, ImageDraw
 
 from jgr.manifest import sha256_file
 from jgr.media_config import FontBundle, load_video_profile
@@ -269,6 +269,28 @@ def test_final_qa_binds_sources_and_rendered_content(tmp_path: Path) -> None:
         evidence=evidence,
     )
     assert any("rendered frame mismatch" in error for error in wrong_frame_qa.errors)
+
+    erased_credit_frame = tmp_path / "erased-credit.png"
+    with Image.open(credit_frame).convert("RGB") as image:
+        ImageDraw.Draw(image).rectangle((500, 520, 1420, 650), fill="#F6F0E3")
+        image.save(erased_credit_frame)
+    erased_credit_build = render_book_video(
+        timeline,
+        frame_paths={"preview:l01": line_frame, "credit": erased_credit_frame},
+        audio_paths={"preview:l01": audio},
+        output_path=tmp_path / "erased-credit.mp4",
+        build_dir=tmp_path / "build-erased-credit",
+        profile=profile,
+        preview=False,
+    )
+    erased_credit_qa = validate_video(
+        replace(erased_credit_build, frame_sha256=build.frame_sha256),
+        profile,
+        evidence=evidence,
+    )
+    assert any(
+        "rendered credit text mismatch" in error for error in erased_credit_qa.errors
+    )
 
     silent_video = tmp_path / "silent-narration.mp4"
     silent_command = [
