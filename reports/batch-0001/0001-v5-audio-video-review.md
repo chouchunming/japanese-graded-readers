@@ -1,7 +1,7 @@
 # Book 0001 v5 audio and video review
 
 - Book: `0001` — `あさです`
-- Checked: 2026-12-04 (Asia/Taipei)
+- Checked: 2026-12-05 (Asia/Taipei)
 - Status: automated and visual QA passed; user hearing approval pending
 - Publication: not uploaded to YouTube
 

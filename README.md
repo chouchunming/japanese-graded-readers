@@ -6,14 +6,16 @@ beginners. The longer program is designed to grow toward thousands of original g
 eventually bridge books and short novels.
 
 Current status: all ten `batch-0001` books use canonical schema 2 content, and the reproducible
-versioned media builder is implemented. Book `0001` v4 media was generated locally and passed
-automated and visual QA, but it remains unpublished and explicitly gated on the owner's human
-hearing approval. No local render implies permission to publish or to render the remaining books.
+versioned media builder is implemented. Book `0001` v5 media was generated locally and passed
+automated and visual QA, including an offline immutable-retry check, but it remains unpublished and
+explicitly gated on the owner's human hearing approval. No local render implies permission to
+publish or to render the remaining books.
 
-## v4 beginner learning flow
+## Beginner learning flow
 
 The active Level 0A–1D learning contract uses reviewed Modified Hepburn romaji in the guided story
-and vocabulary cards. Level 2 and above omit romaji by default. Every v4 video follows this order:
+and vocabulary cards. Level 2 and above omit romaji by default. Every current video follows this
+order:
 
 1. 3-second cover with level, book number, Japanese title, and the main illustration.
 2. Guided full story at `speedScale: 0.88`, with illustration, Japanese, ruby, romaji, and
@@ -82,8 +84,9 @@ uv run jgr schema check --json
 uv run jgr manifest show path/to/build-manifest.json --json
 ```
 
-With the pinned Nemo engine available, build the next immutable v5 revision of book `0001` from
-the repository root and emit stable JSON with:
+With the pinned Nemo engine available, build book `0001` in its immutable v5 namespace from the
+repository root and emit stable JSON with the following command. Repeating it against the completed
+v5 artifact set performs a verified idempotent reuse and does not create a new revision.
 
 ```bash
 caffeinate -i -m uv run jgr media build \
