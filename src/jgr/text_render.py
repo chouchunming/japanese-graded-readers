@@ -1,0 +1,385 @@
+from __future__ import annotations
+
+import math
+import os
+import tempfile
+from dataclasses import dataclass
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont, ImageOps
+
+from jgr.manifest import sha256_file
+from jgr.media_config import FontBundle, VideoProfile
+from jgr.models import BookSpec, RubySpan, SceneSpec
+
+Bounds = tuple[float, float, float, float]
+
+
+@dataclass(frozen=True)
+class LaidOutSpan:
+    text: str
+    reading: str | None
+    line_index: int
+    run_x: float
+    run_width: float
+    base_x: float
+    base_y: float
+    base_width: float
+    ruby_x: float | None
+    ruby_y: float | None
+    ruby_width: float | None
+
+
+@dataclass(frozen=True)
+class RenderedImage:
+    path: Path
+    sha256: str
+    text_bounds: tuple[int, int, int, int]
+    credit_text: str | None = None
+
+
+def _text_width(font: ImageFont.FreeTypeFont, text: str) -> float:
+    return float(math.ceil(font.getlength(text)))
+
+
+def _text_height(font: ImageFont.FreeTypeFont, sample: str) -> int:
+    left, top, right, bottom = font.getbbox(sample)
+    _ = (left, right)
+    return math.ceil(bottom - top)
+
+
+def layout_ruby_spans(
+    spans: tuple[RubySpan, ...],
+    *,
+    base_font: ImageFont.FreeTypeFont,
+    ruby_font: ImageFont.FreeTypeFont,
+    start_x: float,
+    start_y: float,
+    max_width: float,
+    ruby_gap: int = 8,
+    line_gap: int = 24,
+) -> tuple[LaidOutSpan, ...]:
+    if max_width <= 0:
+        raise ValueError("max_width must be positive")
+    ruby_height = _text_height(ruby_font, "あ")
+    base_height = _text_height(base_font, "朝です。")
+    row_height = ruby_height + ruby_gap + base_height + line_gap
+    line_index = 0
+    cursor = 0.0
+    placed: list[LaidOutSpan] = []
+
+    for span in spans:
+        base_width = _text_width(base_font, span.text)
+        ruby_width = _text_width(ruby_font, span.reading) if span.reading is not None else None
+        run_width = max(base_width, ruby_width or 0.0)
+        if run_width > max_width:
+            raise ValueError(f"Span is wider than the available line: {span.text}")
+        if cursor > 0 and cursor + run_width > max_width:
+            line_index += 1
+            cursor = 0.0
+        run_x = start_x + cursor
+        row_y = start_y + line_index * row_height
+        base_x = run_x + (run_width - base_width) / 2
+        ruby_x = run_x + (run_width - ruby_width) / 2 if ruby_width is not None else None
+        placed.append(
+            LaidOutSpan(
+                text=span.text,
+                reading=span.reading,
+                line_index=line_index,
+                run_x=run_x,
+                run_width=run_width,
+                base_x=base_x,
+                base_y=row_y + ruby_height + ruby_gap,
+                base_width=base_width,
+                ruby_x=ruby_x,
+                ruby_y=row_y if ruby_width is not None else None,
+                ruby_width=ruby_width,
+            )
+        )
+        cursor += run_width
+    return tuple(placed)
+
+
+def _fit_canvas(path: Path, size: tuple[int, int]) -> Image.Image:
+    with Image.open(path) as source:
+        return ImageOps.fit(
+            source.convert("RGB"),
+            size,
+            method=Image.Resampling.LANCZOS,
+            centering=(0.5, 0.5),
+        ).convert("RGBA")
+
+
+def _save_png(image: Image.Image, output_path: Path) -> None:
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    descriptor, temporary_name = tempfile.mkstemp(
+        prefix=f".{output_path.stem}.",
+        suffix=".png",
+        dir=output_path.parent,
+    )
+    os.close(descriptor)
+    temporary = Path(temporary_name)
+    try:
+        image.convert("RGB").save(temporary, format="PNG", optimize=False, compress_level=9)
+        os.replace(temporary, output_path)
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
+def _save_jpeg(image: Image.Image, output_path: Path) -> None:
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    descriptor, temporary_name = tempfile.mkstemp(
+        prefix=f".{output_path.stem}.",
+        suffix=".jpg",
+        dir=output_path.parent,
+    )
+    os.close(descriptor)
+    temporary = Path(temporary_name)
+    try:
+        image.convert("RGB").save(
+            temporary,
+            format="JPEG",
+            quality=92,
+            subsampling=0,
+            optimize=True,
+        )
+        os.replace(temporary, output_path)
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
+def _merged_bounds(
+    current: Bounds | None,
+    added: Bounds,
+) -> Bounds:
+    if current is None:
+        return added
+    return (
+        min(current[0], added[0]),
+        min(current[1], added[1]),
+        max(current[2], added[2]),
+        max(current[3], added[3]),
+    )
+
+
+def _integer_bounds(bounds: Bounds) -> tuple[int, int, int, int]:
+    return (
+        math.floor(bounds[0]),
+        math.floor(bounds[1]),
+        math.ceil(bounds[2]),
+        math.ceil(bounds[3]),
+    )
+
+
+def render_scene_frame(
+    scene: SceneSpec,
+    *,
+    active_line_id: str,
+    illustration_path: Path,
+    output_path: Path,
+    font_bundle: FontBundle,
+    profile: VideoProfile,
+) -> RenderedImage:
+    if active_line_id not in {line.id for line in scene.lines}:
+        raise ValueError(f"Unknown active line for {scene.id}: {active_line_id}")
+    canvas = _fit_canvas(illustration_path, (profile.width, profile.height))
+    overlay = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    overlay_draw = ImageDraw.Draw(overlay)
+    panel_top = 640
+    overlay_draw.rectangle(
+        (0, panel_top, profile.width, profile.height),
+        fill=(250, 246, 235, 238),
+    )
+    canvas = Image.alpha_composite(canvas, overlay)
+    draw = ImageDraw.Draw(canvas)
+    base_size = 62 if len(scene.lines) == 1 else 50 if len(scene.lines) == 2 else 42
+    ruby_size = round(base_size * 0.45)
+    base_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=base_size)
+    ruby_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=ruby_size)
+    start_x = profile.text_safe_margin
+    max_width = profile.width - 2 * profile.text_safe_margin
+    cursor_y: float = panel_top + 42
+    bounds: Bounds | None = None
+
+    for line in scene.lines:
+        color = "#9A4E2E" if line.id == active_line_id else "#34383A"
+        placed = layout_ruby_spans(
+            line.spans,
+            base_font=base_font,
+            ruby_font=ruby_font,
+            start_x=start_x,
+            start_y=cursor_y,
+            max_width=max_width,
+            ruby_gap=8,
+            line_gap=18,
+        )
+        for span in placed:
+            draw.text((span.base_x, span.base_y), span.text, font=base_font, fill=color, anchor="lt")
+            base_box = draw.textbbox(
+                (span.base_x, span.base_y),
+                span.text,
+                font=base_font,
+                anchor="lt",
+            )
+            bounds = _merged_bounds(bounds, base_box)
+            if span.reading is not None and span.ruby_x is not None and span.ruby_y is not None:
+                draw.text(
+                    (span.ruby_x, span.ruby_y),
+                    span.reading,
+                    font=ruby_font,
+                    fill=color,
+                    anchor="lt",
+                )
+                ruby_box = draw.textbbox(
+                    (span.ruby_x, span.ruby_y),
+                    span.reading,
+                    font=ruby_font,
+                    anchor="lt",
+                )
+                bounds = _merged_bounds(bounds, ruby_box)
+        line_bottom = max(
+            draw.textbbox(
+                (span.base_x, span.base_y),
+                span.text,
+                font=base_font,
+                anchor="lt",
+            )[3]
+            for span in placed
+        )
+        cursor_y = line_bottom + 26
+
+    if bounds is None:
+        raise ValueError(f"Scene has no renderable text: {scene.id}")
+    if (
+        bounds[0] < profile.text_safe_margin
+        or bounds[2] > profile.width - profile.text_safe_margin
+        or bounds[3] > profile.text_panel_bottom
+    ):
+        raise ValueError(f"Scene text exceeds the approved safe area: {scene.id}")
+    integer_bounds = _integer_bounds(bounds)
+    _save_png(canvas, output_path)
+    return RenderedImage(
+        path=output_path,
+        sha256=sha256_file(output_path),
+        text_bounds=integer_bounds,
+    )
+
+
+def render_cover(
+    book: BookSpec,
+    *,
+    illustration_path: Path,
+    output_path: Path,
+    font_bundle: FontBundle,
+    profile: VideoProfile,
+) -> RenderedImage:
+    canvas = _fit_canvas(illustration_path, (profile.width, profile.height))
+    overlay = Image.new("RGBA", canvas.size, (0, 0, 0, 76))
+    canvas = Image.alpha_composite(canvas, overlay)
+    draw = ImageDraw.Draw(canvas)
+    card = (profile.text_safe_margin, 145, 1180, 805)
+    draw.rounded_rectangle(card, radius=42, fill=(250, 246, 235, 238))
+    label_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=42)
+    title_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=112)
+    series_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=36)
+    label = f"LEVEL {book.level}  •  BOOK {book.id}"
+    draw.text((190, 230), label, font=label_font, fill="#5B6468", anchor="lt")
+    draw.text((190, 365), book.title, font=title_font, fill="#2D3336", anchor="lt")
+    draw.text(
+        (190, 670),
+        "Japanese Graded Readers",
+        font=series_font,
+        fill="#9A4E2E",
+        anchor="lt",
+    )
+    bounds = _merged_bounds(
+        draw.textbbox((190, 230), label, font=label_font, anchor="lt"),
+        draw.textbbox((190, 365), book.title, font=title_font, anchor="lt"),
+    )
+    bounds = _merged_bounds(
+        bounds,
+        draw.textbbox(
+            (190, 670),
+            "Japanese Graded Readers",
+            font=series_font,
+            anchor="lt",
+        ),
+    )
+    _save_png(canvas, output_path)
+    return RenderedImage(
+        path=output_path,
+        sha256=sha256_file(output_path),
+        text_bounds=_integer_bounds(bounds),
+    )
+
+
+def render_credit(
+    *,
+    output_path: Path,
+    font_bundle: FontBundle,
+    profile: VideoProfile,
+) -> RenderedImage:
+    canvas = Image.new("RGB", (profile.width, profile.height), "#F6F0E3")
+    draw = ImageDraw.Draw(canvas)
+    title_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=68)
+    detail_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=48)
+    title = "オリジナル制作"
+    credit = "音声：VOICEVOX Nemo"
+    draw.text((profile.width / 2, 430), title, font=title_font, fill="#2D3336", anchor="mm")
+    draw.text((profile.width / 2, 585), credit, font=detail_font, fill="#9A4E2E", anchor="mm")
+    bounds = _merged_bounds(
+        draw.textbbox(
+            (profile.width / 2, 430),
+            title,
+            font=title_font,
+            anchor="mm",
+        ),
+        draw.textbbox(
+            (profile.width / 2, 585),
+            credit,
+            font=detail_font,
+            anchor="mm",
+        ),
+    )
+    _save_png(canvas, output_path)
+    return RenderedImage(
+        path=output_path,
+        sha256=sha256_file(output_path),
+        text_bounds=_integer_bounds(bounds),
+        credit_text=credit,
+    )
+
+
+def render_thumbnail(
+    book: BookSpec,
+    *,
+    illustration_path: Path,
+    output_path: Path,
+    font_bundle: FontBundle,
+) -> RenderedImage:
+    width, height = 1280, 720
+    canvas = _fit_canvas(illustration_path, (width, height))
+    overlay = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    overlay_draw = ImageDraw.Draw(overlay)
+    overlay_draw.rounded_rectangle(
+        (55, 65, 830, 645),
+        radius=34,
+        fill=(35, 42, 45, 218),
+    )
+    canvas = Image.alpha_composite(canvas, overlay)
+    draw = ImageDraw.Draw(canvas)
+    label_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=34)
+    title_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=88)
+    label = f"LEVEL {book.level}  •  {book.id}"
+    draw.text((105, 155), label, font=label_font, fill="#F3DDC4", anchor="lt")
+    draw.text((105, 285), book.title, font=title_font, fill="#FFF9ED", anchor="lt")
+    bounds = _merged_bounds(
+        draw.textbbox((105, 155), label, font=label_font, anchor="lt"),
+        draw.textbbox((105, 285), book.title, font=title_font, anchor="lt"),
+    )
+    _save_jpeg(canvas, output_path)
+    return RenderedImage(
+        path=output_path,
+        sha256=sha256_file(output_path),
+        text_bounds=_integer_bounds(bounds),
+    )

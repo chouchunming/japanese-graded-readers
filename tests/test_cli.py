@@ -10,6 +10,7 @@ from typing import Self
 
 import pytest
 import yaml
+from PIL import Image
 from typer.testing import CliRunner
 
 from jgr.cli import app
@@ -182,3 +183,34 @@ def test_audio_inspect_emits_machine_readable_wav_qa(tmp_path: Path) -> None:
     assert payload["sample_width_bytes"] == 2
     assert payload["sample_rate"] == 24_000
     assert payload["clipped"] is False
+
+
+def test_render_scene_command_writes_a_ruby_frame(tmp_path: Path) -> None:
+    book_dir = PROJECT_ROOT / "books/level-0a/batch-0001/0001-asa-desu"
+    source = tmp_path / "images/0001/s01.webp"
+    source.parent.mkdir(parents=True)
+    Image.new("RGB", (1920, 1080), "#89A9C2").save(source, format="WEBP")
+
+    result = runner.invoke(
+        app,
+        [
+            "render",
+            "scene",
+            str(book_dir),
+            "s01",
+            "s01-l01",
+            "--artifact-root",
+            str(tmp_path),
+            "--project-root",
+            str(PROJECT_ROOT),
+            "--json",
+        ],
+    )
+
+    assert result.exit_code == 0, result.output
+    payload = json.loads(result.stdout)
+    assert payload["book_id"] == "0001"
+    assert payload["line_id"] == "s01-l01"
+    output = tmp_path / payload["path"]
+    with Image.open(output) as rendered:
+        assert rendered.size == (1920, 1080)

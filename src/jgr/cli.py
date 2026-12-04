@@ -21,7 +21,7 @@ from jgr.export import export_book
 from jgr.io import check_schemas, dump_stable_json, load_book, write_stable_json
 from jgr.levels import load_level_profile
 from jgr.manifest import sha256_file
-from jgr.media_config import FontBundle
+from jgr.media_config import FontBundle, load_video_profile
 from jgr.models import BuildManifest
 from jgr.nemo import (
     DEFAULT_NEMO_BASE_URL,
@@ -30,6 +30,7 @@ from jgr.nemo import (
     NemoClient,
     NemoError,
 )
+from jgr.text_render import render_scene_frame
 from jgr.validation import ValidationReport, validate_book
 
 DEFAULT_PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -40,11 +41,13 @@ manifest_app = typer.Typer(help="Inspect build manifests.")
 batch_app = typer.Typer(help="Validate or export a batch of books.")
 nemo_app = typer.Typer(help="Inspect or use the pinned VOICEVOX Nemo engine.")
 audio_app = typer.Typer(help="Build and inspect deterministic audiobook audio.")
+render_app = typer.Typer(help="Render deterministic audiobook frames.")
 app.add_typer(schema_app, name="schema")
 app.add_typer(manifest_app, name="manifest")
 app.add_typer(batch_app, name="batch")
 app.add_typer(nemo_app, name="nemo")
 app.add_typer(audio_app, name="audio")
+app.add_typer(render_app, name="render")
 
 
 ProjectRootOption = Annotated[
@@ -63,6 +66,10 @@ NemoBaseUrlOption = Annotated[
 AuditionArtifactRootOption = Annotated[
     Path,
     typer.Option("--artifact-root", help="External durable root for generated audition media."),
+]
+RequiredArtifactRootOption = Annotated[
+    Path,
+    typer.Option("--artifact-root", help="External durable root for generated media."),
 ]
 
 
@@ -110,6 +117,43 @@ def audio_inspect_command(
         payload,
         json_output=json_output,
         human=f"{path}: {report.duration_seconds:.3f}s, peak={report.peak_ratio:.4f}",
+    )
+
+
+@render_app.command("scene")
+def render_scene_command(
+    book_dir: Path,
+    scene_id: str,
+    active_line_id: str,
+    artifact_root: RequiredArtifactRootOption,
+    project_root: ProjectRootOption = DEFAULT_PROJECT_ROOT,
+    json_output: JsonOption = False,
+) -> None:
+    book = load_book(book_dir / "book.yaml")
+    scene = next((candidate for candidate in book.scenes if candidate.id == scene_id), None)
+    if scene is None:
+        raise typer.BadParameter(f"Unknown scene: {scene_id}")
+    output_path = artifact_root / "video" / book.id / "frames" / f"{active_line_id}.png"
+    rendered = render_scene_frame(
+        scene,
+        active_line_id=active_line_id,
+        illustration_path=artifact_root / scene.image,
+        output_path=output_path,
+        font_bundle=FontBundle.from_project_root(project_root),
+        profile=load_video_profile(project_root / "config" / "video.yaml"),
+    )
+    payload = {
+        "book_id": book.id,
+        "scene_id": scene.id,
+        "line_id": active_line_id,
+        "path": rendered.path.relative_to(artifact_root).as_posix(),
+        "sha256": rendered.sha256,
+        "text_bounds": rendered.text_bounds,
+    }
+    _emit(
+        payload,
+        json_output=json_output,
+        human=f"Rendered {rendered.path}",
     )
 
 
