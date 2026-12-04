@@ -135,6 +135,34 @@ def test_scene_frame_is_safe_deterministic_and_visibly_renders_ruby_text(tmp_pat
     assert bottom <= profile.text_panel_bottom
 
 
+def test_guided_frame_renders_romaji_below_japanese(tmp_path: Path) -> None:
+    text_render = importlib.import_module("jgr.text_render")
+    renderer = getattr(text_render, "render_scene_frame", None)
+    assert renderer is not None, "scene frame renderer has not been implemented"
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    bundle = FontBundle.from_project_root(PROJECT_ROOT)
+    book = load_book(PROJECT_ROOT / "books/level-0a/batch-0001/0001-asa-desu/book.yaml")
+    source = tmp_path / "source.png"
+    Image.new("RGB", (1920, 1080), "#89A9C2").save(source)
+
+    rendered = renderer(
+        book.scenes[0],
+        active_line_id="s01-l01",
+        illustration_path=source,
+        output_path=tmp_path / "guided.png",
+        font_bundle=bundle,
+        profile=profile,
+    )
+
+    assert rendered.visible_text == (
+        "朝です。今は七時です。時計を見て、ミナは目を開けます。",
+        "asa desu. ima wa shichiji desu. tokei o mite, Mina wa me o akemasu.",
+        "おはよう。今日もいい朝です。",
+        "ohayō. kyō mo ii asa desu.",
+    )
+    assert rendered.text_bounds[3] <= profile.text_panel_bottom
+
+
 def test_first_pass_illustration_frame_is_cropped_to_the_video_contract(tmp_path: Path) -> None:
     text_render = importlib.import_module("jgr.text_render")
     renderer = getattr(text_render, "render_illustration_frame", None)
@@ -154,7 +182,7 @@ def test_first_pass_illustration_frame_is_cropped_to_the_video_contract(tmp_path
     assert rendered.text_bounds == (0, 0, 0, 0)
 
 
-def test_cover_credit_and_thumbnail_use_approved_dimensions_and_credit(tmp_path: Path) -> None:
+def test_cover_transition_credit_and_thumbnail_use_exact_canonical_copy(tmp_path: Path) -> None:
     text_render = importlib.import_module("jgr.text_render")
     render_cover = getattr(text_render, "render_cover", None)
     render_credit = getattr(text_render, "render_credit", None)
@@ -202,4 +230,11 @@ def test_cover_credit_and_thumbnail_use_approved_dimensions_and_credit(tmp_path:
     with Image.open(thumbnail.path) as image:
         assert image.size == (1280, 720)
     assert thumbnail.path.stat().st_size < 2_000_000
-    assert credit.credit_text == "音声：VOICEVOX Nemo"
+    assert intermission.visible_text == ("もういちど　ききましょう",)
+    assert credit.visible_text == (
+        "企画・制作：Vincent Chou／Japanese Graded Readers",
+        "音声：VOICEVOX Nemo",
+    )
+    assert credit.credit_text == (
+        "企画・制作：Vincent Chou／Japanese Graded Readers\n音声：VOICEVOX Nemo"
+    )

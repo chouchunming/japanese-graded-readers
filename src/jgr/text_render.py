@@ -14,6 +14,10 @@ from jgr.models import BookSpec, RubySpan, SceneSpec
 
 Bounds = tuple[float, float, float, float]
 
+PRODUCTION_CREDIT = "企画・制作：Vincent Chou／Japanese Graded Readers"
+VOICE_CREDIT = "音声：VOICEVOX Nemo"
+EXACT_CREDIT_TEXT = f"{PRODUCTION_CREDIT}\n{VOICE_CREDIT}"
+
 
 @dataclass(frozen=True)
 class LaidOutSpan:
@@ -36,6 +40,7 @@ class RenderedImage:
     sha256: str
     text_bounds: tuple[int, int, int, int]
     credit_text: str | None = None
+    visible_text: tuple[str, ...] = ()
 
 
 def _text_width(font: ImageFont.FreeTypeFont, text: str) -> float:
@@ -192,17 +197,24 @@ def render_scene_frame(
     )
     canvas = Image.alpha_composite(canvas, overlay)
     draw = ImageDraw.Draw(canvas)
-    base_size = 62 if len(scene.lines) == 1 else 50 if len(scene.lines) == 2 else 42
-    ruby_size = round(base_size * 0.45)
+    if len(scene.lines) == 1:
+        base_size, ruby_size, romaji_size = (48, 22, 20)
+    elif len(scene.lines) == 2:
+        base_size, ruby_size, romaji_size = (40, 18, 18)
+    else:
+        base_size, ruby_size, romaji_size = (34, 15, 16)
     base_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=base_size)
     ruby_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=ruby_size)
+    romaji_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=romaji_size)
     start_x = profile.text_safe_margin
     max_width = profile.width - 2 * profile.text_safe_margin
-    cursor_y: float = panel_top + 42
+    cursor_y: float = panel_top + 28
     bounds: Bounds | None = None
+    visible_text: list[str] = []
 
     for line in scene.lines:
         color = "#9A4E2E" if line.id == active_line_id else "#34383A"
+        visible_text.append(line.display_text)
         placed = layout_ruby_spans(
             line.spans,
             base_font=base_font,
@@ -246,7 +258,26 @@ def render_scene_frame(
             )[3]
             for span in placed
         )
-        cursor_y = line_bottom + 26
+        if line.romaji is not None:
+            romaji_y = line_bottom + 8
+            draw.text(
+                (start_x, romaji_y),
+                line.romaji,
+                font=romaji_font,
+                fill=color,
+                anchor="lt",
+            )
+            romaji_box = draw.textbbox(
+                (start_x, romaji_y),
+                line.romaji,
+                font=romaji_font,
+                anchor="lt",
+            )
+            bounds = _merged_bounds(bounds, romaji_box)
+            visible_text.append(line.romaji)
+            cursor_y = romaji_box[3] + 24
+        else:
+            cursor_y = line_bottom + 24
 
     if bounds is None:
         raise ValueError(f"Scene has no renderable text: {scene.id}")
@@ -262,6 +293,7 @@ def render_scene_frame(
         path=output_path,
         sha256=sha256_file(output_path),
         text_bounds=integer_bounds,
+        visible_text=tuple(visible_text),
     )
 
 
@@ -336,23 +368,33 @@ def render_credit(
 ) -> RenderedImage:
     canvas = Image.new("RGB", (profile.width, profile.height), "#F6F0E3")
     draw = ImageDraw.Draw(canvas)
-    title_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=68)
-    detail_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=48)
-    title = "オリジナル制作"
-    credit = "音声：VOICEVOX Nemo"
-    draw.text((profile.width / 2, 430), title, font=title_font, fill="#2D3336", anchor="mm")
-    draw.text((profile.width / 2, 585), credit, font=detail_font, fill="#9A4E2E", anchor="mm")
+    production_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=48)
+    voice_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=42)
+    draw.text(
+        (profile.width / 2, 455),
+        PRODUCTION_CREDIT,
+        font=production_font,
+        fill="#2D3336",
+        anchor="mm",
+    )
+    draw.text(
+        (profile.width / 2, 585),
+        VOICE_CREDIT,
+        font=voice_font,
+        fill="#9A4E2E",
+        anchor="mm",
+    )
     bounds = _merged_bounds(
         draw.textbbox(
-            (profile.width / 2, 430),
-            title,
-            font=title_font,
+            (profile.width / 2, 455),
+            PRODUCTION_CREDIT,
+            font=production_font,
             anchor="mm",
         ),
         draw.textbbox(
             (profile.width / 2, 585),
-            credit,
-            font=detail_font,
+            VOICE_CREDIT,
+            font=voice_font,
             anchor="mm",
         ),
     )
@@ -361,7 +403,8 @@ def render_credit(
         path=output_path,
         sha256=sha256_file(output_path),
         text_bounds=_integer_bounds(bounds),
-        credit_text=credit,
+        credit_text=EXACT_CREDIT_TEXT,
+        visible_text=(PRODUCTION_CREDIT, VOICE_CREDIT),
     )
 
 
@@ -373,37 +416,27 @@ def render_intermission(
 ) -> RenderedImage:
     canvas = Image.new("RGB", (profile.width, profile.height), "#F6F0E3")
     draw = ImageDraw.Draw(canvas)
-    title_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=86)
-    detail_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=48)
-    title = "もういちど"
-    detail = "文字といっしょに"
-    draw.text((profile.width / 2, 440), title, font=title_font, fill="#2D3336", anchor="mm")
+    title_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=72)
+    title = "もういちど　ききましょう"
     draw.text(
-        (profile.width / 2, 595),
-        detail,
-        font=detail_font,
-        fill="#9A4E2E",
+        (profile.width / 2, profile.height / 2),
+        title,
+        font=title_font,
+        fill="#2D3336",
         anchor="mm",
     )
-    bounds = _merged_bounds(
-        draw.textbbox(
-            (profile.width / 2, 440),
-            title,
-            font=title_font,
-            anchor="mm",
-        ),
-        draw.textbbox(
-            (profile.width / 2, 595),
-            detail,
-            font=detail_font,
-            anchor="mm",
-        ),
+    bounds = draw.textbbox(
+        (profile.width / 2, profile.height / 2),
+        title,
+        font=title_font,
+        anchor="mm",
     )
     _save_png(canvas, output_path)
     return RenderedImage(
         path=output_path,
         sha256=sha256_file(output_path),
         text_bounds=_integer_bounds(bounds),
+        visible_text=(title,),
     )
 
 
