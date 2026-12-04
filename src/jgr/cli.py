@@ -7,6 +7,7 @@ from typing import Annotated, Any
 import typer
 from pydantic import ValidationError
 
+from jgr.audio import inspect_wav
 from jgr.audition import (
     AUDITION_SPEEDS,
     AUDITION_TEXT,
@@ -38,10 +39,12 @@ schema_app = typer.Typer(help="Manage generated JSON schemas.")
 manifest_app = typer.Typer(help="Inspect build manifests.")
 batch_app = typer.Typer(help="Validate or export a batch of books.")
 nemo_app = typer.Typer(help="Inspect or use the pinned VOICEVOX Nemo engine.")
+audio_app = typer.Typer(help="Build and inspect deterministic audiobook audio.")
 app.add_typer(schema_app, name="schema")
 app.add_typer(manifest_app, name="manifest")
 app.add_typer(batch_app, name="batch")
 app.add_typer(nemo_app, name="nemo")
+app.add_typer(audio_app, name="audio")
 
 
 ProjectRootOption = Annotated[
@@ -83,6 +86,31 @@ def _report_payload(book_id: str, report: ValidationReport) -> dict[str, Any]:
 
 def _book_paths(batch_dir: Path) -> list[Path]:
     return sorted(batch_dir.rglob("book.yaml"), key=lambda path: path.as_posix())
+
+
+@audio_app.command("inspect")
+def audio_inspect_command(
+    path: Path,
+    json_output: JsonOption = False,
+) -> None:
+    report = inspect_wav(path)
+    payload = {
+        "path": str(report.path),
+        "sha256": report.sha256,
+        "channels": report.channels,
+        "sample_width_bytes": report.sample_width_bytes,
+        "sample_rate": report.sample_rate,
+        "frame_count": report.frame_count,
+        "duration_seconds": report.duration_seconds,
+        "silence_ratio": report.silence_ratio,
+        "peak_ratio": report.peak_ratio,
+        "clipped": report.clipped,
+    }
+    _emit(
+        payload,
+        json_output=json_output,
+        human=f"{path}: {report.duration_seconds:.3f}s, peak={report.peak_ratio:.4f}",
+    )
 
 
 @app.command("validate")

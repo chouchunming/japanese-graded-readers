@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import json
 import shutil
+import struct
+import wave
 from pathlib import Path
 from types import TracebackType
 from typing import Self
@@ -161,3 +163,22 @@ def test_nemo_inspect_emits_immutable_speaker_ids(monkeypatch: pytest.MonkeyPatc
             }
         ],
     }
+
+
+def test_audio_inspect_emits_machine_readable_wav_qa(tmp_path: Path) -> None:
+    wav_path = tmp_path / "line.wav"
+    with wave.open(str(wav_path), "wb") as writer:
+        writer.setnchannels(1)
+        writer.setsampwidth(2)
+        writer.setframerate(24_000)
+        writer.writeframes(struct.pack("<480h", *([1000, -1000] * 240)))
+
+    result = runner.invoke(app, ["audio", "inspect", str(wav_path), "--json"])
+
+    assert result.exit_code == 0, result.output
+    payload = json.loads(result.stdout)
+    assert payload["path"] == str(wav_path)
+    assert payload["channels"] == 1
+    assert payload["sample_width_bytes"] == 2
+    assert payload["sample_rate"] == 24_000
+    assert payload["clipped"] is False
