@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   quality:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
       - name: Install uv and Python
@@ -20,10 +20,19 @@ jobs:
           enable-cache: true
       - name: Install locked dependencies
         run: uv sync --frozen --dev
-      - name: Install media tools
+      - name: Install pinned FFmpeg 8.1.4
+        env:
+          FFMPEG_ARCHIVE_SHA256: e832b4561680cc0980dbeac8f02c6dcdb5a1a5f97ae8f9ea689df280603bc826
+          FFMPEG_ARCHIVE_URL: https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-03-12-48/ffmpeg-n8.1.4-linux64-gpl-8.1.tar.xz
         run: |
-          sudo apt-get update
-          sudo apt-get install --yes ffmpeg
+          archive_path="${RUNNER_TEMP}/ffmpeg-n8.1.4-linux64-gpl-8.1.tar.xz"
+          tools_path="${RUNNER_TEMP}/ffmpeg-n8.1.4-linux64-gpl-8.1"
+          curl --fail --location --silent --show-error --output "${archive_path}" "${FFMPEG_ARCHIVE_URL}"
+          printf '%s  %s\n' "${FFMPEG_ARCHIVE_SHA256}" "${archive_path}" | sha256sum --check --strict
+          tar --extract --xz --file "${archive_path}" --directory "${RUNNER_TEMP}"
+          printf '%s\n' "${tools_path}/bin" >> "${GITHUB_PATH}"
+          "${tools_path}/bin/ffmpeg" -version
+          "${tools_path}/bin/ffprobe" -version
       - name: Lint
         run: uv run ruff check .
       - name: Typecheck

@@ -27,7 +27,8 @@ roles. The end card credit is exactly `音声：VOICEVOX Nemo`.
 
 ## Timeline, subtitles and text
 
-- Canonical duration: 150.004 seconds.
+- Canonical semantic timeline: 150.004 seconds; globally quantized 30 fps render: exactly 150.000
+  seconds (4,500 frames).
 - Structure: 3-second cover, 16 first-pass lines, 2-second transition, 16 read-along lines and
   4-second credit.
 - Japanese and Traditional Chinese SRT files each contain 32 monotonic, non-overlapping cues and
@@ -39,22 +40,24 @@ roles. The end card credit is exactly `音声：VOICEVOX Nemo`.
 
 | Check | Result |
 | --- | --- |
-| Container duration | 150.033333 s; 0.029333 s from timeline, within one 30 fps frame |
+| Container duration | 150.000000 s; exactly 4,500 frames |
 | Video | H.264, 1920×1080, 30 fps, `yuv420p` |
 | Audio | AAC, 48 kHz, stereo |
-| Integrated loudness | -16.06 LUFS (target -16 LUFS) |
+| Integrated loudness | -16.07 LUFS (target -16 LUFS) |
 | True peak | -4.48 dBTP (limit -1.5 dBTP) |
 | Streaming layout | faststart present |
 | Decode | full-file decode completed without errors |
 | Black detection | no unexpected black interval detected |
+| Cue-boundary drift | maximum 0.000333 s across all 35 staged cues |
+| Completeness gate | 32 audio lines, both canonical SRTs, thumbnail and exact credit verified |
 | Thumbnail | 1280×720, 163,652 bytes, below YouTube's 2 MB limit |
 
 ## Deliverables
 
 | Artifact | SHA-256 |
 | --- | --- |
-| Final MP4 | `01716a4cc54211af1b4823526978c51fce4f7dfcc26fb3da0c2bc7fcb8b81573` |
-| Preview MP4 | `e02ab9eb9e995322a632b98e5a4ee5f4374a582c7d7d463a09517ee66b4ffd6c` |
+| Final MP4 (`0001-final-v2.mp4`) | `1cef185dc031661a613976fa20021ef113062fe0d985ca53d511aa77a67069bb` |
+| Preview MP4 (`0001-preview-v2.mp4`) | `471e87ec14eed5486931947346e26f4958461886b16ee8ff98c347e9eb08868a` |
 | Thumbnail | `98665916123c978346899bce8abaf64f02fe82c545f94327b0de0a114582face` |
 | Japanese SRT | `52f9fda198a80d6f351ed6c07ae1ce5c648357dce97963f38684368af00db56f` |
 | Traditional Chinese SRT | `3b533f59105b720193bdbf594c42b39648f861f20ccba6604f06cf6a9412b968` |
@@ -62,3 +65,8 @@ roles. The end card credit is exactly `音声：VOICEVOX Nemo`.
 User hearing approval is the remaining pilot gate before rendering books 0002–0010 or uploading any
 video. The hearing review should focus on the card-10 narrator, narrator/Mina separation, line pauses,
 and the corrected `ミナは目を` phrase near the beginning.
+
+The first render is retained as superseded evidence. It independently rounded every segment and
+accumulated 126 ms of timing drift before the credit. The `v2` render plans every boundary on one
+global 30 fps clock, writes explicit concat durations, and installs generated artifacts without ever
+overwriting a different-hash durable file.

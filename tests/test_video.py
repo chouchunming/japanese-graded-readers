@@ -5,11 +5,13 @@ import importlib.util
 import math
 import struct
 import wave
+from itertools import pairwise
 from pathlib import Path
 
 import pytest
 from PIL import Image
 
+from jgr.manifest import ArtifactCollisionError
 from jgr.media_config import load_video_profile
 from jgr.media_qa import probe_media
 from jgr.timeline import Timeline, TimelineCue
@@ -38,6 +40,7 @@ def test_ffmpeg_segment_and_final_commands_lock_the_output_contract(tmp_path: Pa
 
     segment = build_segment_command(
         cue,
+        frame_count=90,
         frame_path=tmp_path / "frame.png",
         audio_path=tmp_path / "line.wav",
         output_path=tmp_path / "segment.mkv",
@@ -54,6 +57,7 @@ def test_ffmpeg_segment_and_final_commands_lock_the_output_contract(tmp_path: Pa
     assert segment[0] == "ffmpeg"
     assert "adelay=350" in " ".join(segment)
     assert "atrim=duration=3.000" in " ".join(segment)
+    assert segment[segment.index("-frames:v") + 1] == "90"
     assert [segment[index + 1] for index, value in enumerate(segment[:-1]) if value == "-r"] == ["30"]
     assert "libx264" in final
     assert "yuv420p" in final
@@ -62,6 +66,49 @@ def test_ffmpeg_segment_and_final_commands_lock_the_output_contract(tmp_path: Pa
     assert "loudnorm=I=-16.0:TP=-1.5:LRA=11" in final
     assert "+faststart" in final
     assert final[final.index("-t") + 1] == "3.000"
+
+
+def test_frame_plan_quantizes_absolute_boundaries_without_cumulative_drift() -> None:
+    video = importlib.import_module("jgr.video")
+    plan_frame_spans = getattr(video, "plan_frame_spans", None)
+    assert plan_frame_spans is not None, "global frame planning has not been implemented"
+    cues: list[TimelineCue] = []
+    cursor = 0
+    for index in range(35):
+        end = cursor + 1001 + index % 7
+        cues.append(TimelineCue(kind="credit", start_ms=cursor, end_ms=end))
+        cursor = end
+    timeline = Timeline(book_id="drift", cues=tuple(cues), duration_ms=cursor)
+
+    spans = plan_frame_spans(timeline, fps=30)
+
+    assert spans[0].start_frame == 0
+    assert all(left.end_frame == right.start_frame for left, right in pairwise(spans))
+    assert spans[-1].end_frame == round(timeline.duration_ms * 30 / 1000)
+    for cue, span in zip(timeline.cues, spans):
+        assert abs(span.start_frame / 30 - cue.start_ms / 1000) <= 1 / 60
+        assert abs(span.end_frame / 30 - cue.end_ms / 1000) <= 1 / 60
+
+
+def test_rendered_artifact_install_never_overwrites_different_bytes(tmp_path: Path) -> None:
+    video = importlib.import_module("jgr.video")
+    install_rendered_artifact = getattr(video, "install_rendered_artifact", None)
+    assert install_rendered_artifact is not None, "collision-safe artifact install is missing"
+    destination = tmp_path / "final.mp4"
+    destination.write_bytes(b"approved")
+    identical = tmp_path / "identical.mp4"
+    identical.write_bytes(b"approved")
+
+    install_rendered_artifact(identical, destination)
+
+    assert destination.read_bytes() == b"approved"
+    assert not identical.exists()
+    different = tmp_path / "different.mp4"
+    different.write_bytes(b"changed")
+    with pytest.raises(ArtifactCollisionError, match="different SHA-256"):
+        install_rendered_artifact(different, destination)
+    assert destination.read_bytes() == b"approved"
+    assert different.exists()
 
 
 def test_staged_renderer_builds_a_two_second_fixture(tmp_path: Path) -> None:
@@ -109,9 +156,14 @@ def test_staged_renderer_builds_a_two_second_fixture(tmp_path: Path) -> None:
         preview=True,
     )
     report = probe_media(build.output_path)
+    staged_report = probe_media(build.staged_path)
 
     assert len(build.segment_paths) == 2
+    assert build.expected_duration_seconds == 2.0
+    assert staged_report.duration_seconds == pytest.approx(2.0, abs=0.001)
     assert report.duration_seconds == pytest.approx(2.0, abs=1 / 30)
     assert report.video_codec == "h264"
     assert report.audio_codec == "aac"
     assert report.faststart is True
+    concat = (tmp_path / "build" / "segments.ffconcat").read_text(encoding="utf-8")
+    assert concat.count("duration 1.000000000") == 2
