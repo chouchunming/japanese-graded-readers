@@ -5,10 +5,10 @@ The first production unit is `batch-0001`: ten adult-friendly Level 0A books des
 beginners. The longer program is designed to grow toward thousands of original graded readers and
 eventually bridge books and short novels.
 
-Current status: all ten `batch-0001` books use canonical schema 2 content, and the reproducible v4
-media builder is implemented. Live v4 media has not yet been generated or published; generated media
-remains external and unpublished until its content, audio, video, privacy, and remote read-back gates
-pass.
+Current status: all ten `batch-0001` books use canonical schema 2 content, and the reproducible
+versioned media builder is implemented. Book `0001` v4 media was generated locally and passed
+automated and visual QA, but it remains unpublished and explicitly gated on the owner's human
+hearing approval. No local render implies permission to publish or to render the remaining books.
 
 ## v4 beginner learning flow
 
@@ -82,22 +82,24 @@ uv run jgr schema check --json
 uv run jgr manifest show path/to/build-manifest.json --json
 ```
 
-With the pinned Nemo engine available, build one canonical v4 book and emit stable JSON with:
+With the pinned Nemo engine available, build the next immutable v5 revision of book `0001` from
+the repository root and emit stable JSON with:
 
 ```bash
 caffeinate -i -m uv run jgr media build \
   books/level-0a/batch-0001/0001-asa-desu \
   --artifact-root /absolute/path/to/batch-0001-artifacts \
-  --artifact-version v4 \
+  --artifact-version v5 \
   --base-url http://127.0.0.1:50121 \
-  --project-root /absolute/path/to/japanese-graded-readers \
+  --project-root . \
   --json
 ```
 
-The media command accepts only `v4`. It writes versioned audio, frames, subtitles, thumbnail,
-preview, final video, QA report, and `manifest-v4.json`; it never replaces the legacy `manifest.json`
-or existing v3 media. An existing destination with identical bytes is reused, while a different
-SHA-256 is a hard collision and the v4 manifest is withheld.
+The media command accepts immutable `v4` and `v5` revisions. It writes versioned source and
+normalized audio with linked query provenance, frames, subtitles, thumbnail, preview, final video,
+QA report, and `manifest-<version>.json`; it never replaces `manifest.json` or an earlier revision.
+An identical completed build reuses its verified manifest and outputs without calling Nemo. Any
+different SHA-256 at an immutable destination is a hard collision and the new manifest is withheld.
 
 ## Build states
 

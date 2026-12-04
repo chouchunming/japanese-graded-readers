@@ -139,7 +139,7 @@ Git repository 保存：
 - 生成、驗證、渲染與發布程式；
 - 每批 QA 報告和可重建 manifest。
 
-v4 產物只能使用含 `v4` 的版本化邏輯名稱與路徑，包括 `preview-v4`、`final-v4`、`subtitles/v4/` 與 `manifest-v4.json`。舊 `manifest.json` 及已存在的 v3 影片、證據與雜湊均為不可變歷史；v4 目標若已有相同雜湊可重用，若雜湊不同則停止且不寫入 v4 manifest，不得覆寫。
+每次產物只能使用含 artifact version 的版本化邏輯名稱與路徑，例如 `preview-v5`、`final-v5`、`subtitles/v5/` 與 `manifest-v5.json`。舊 `manifest.json`、v3 與已完成的 v4 影片、證據及雜湊均為不可變歷史；相同版本若已有完整且雜湊一致的 manifest 可直接重用，任何雜湊不同都必須停止，不得覆寫。
 
 大型 WAV、原始高解析插畫和 MP4 不直接提交一般 Git object database。第一批先保存在使用者指定的耐久本機素材庫，並以 manifest 的雜湊和相對 artifact URI 追蹤；成品影片存放於 YouTube。長期量產前另行決定 Git LFS 或相容 S3 的物件儲存，不把暫存目錄或會過期的 CI artifact 當唯一副本。
 
@@ -205,19 +205,19 @@ draft
 9. 上傳十支不公開影片，建立 Level 0A 不公開播放清單。
 10. 把 video ID、播放清單和發布時間寫回 catalog 並再次驗證連結。
 
-在 pinned Nemo engine 可用時，單本 v4 的唯一操作入口是：
+在 pinned Nemo engine 可用時，從 repository root 建立下一個不可變 v5 版本的操作入口是：
 
 ```bash
 caffeinate -i -m uv run jgr media build \
   books/level-0a/batch-0001/0001-asa-desu \
   --artifact-root /absolute/path/to/batch-0001-artifacts \
-  --artifact-version v4 \
+  --artifact-version v5 \
   --base-url http://127.0.0.1:50121 \
-  --project-root /absolute/path/to/japanese-graded-readers \
+  --project-root . \
   --json
 ```
 
-此指令只接受 `v4`，在 schema、聲線、輸入雜湊、渲染與 QA 都通過後，才把 `manifest-v4.json` 作為最後一步寫入。
+此指令接受不可變的 `v4` 或 `v5`；新修正使用 `v5`，在 schema、聲線、輸入雜湊、音訊來源鏈、渲染與 QA 都通過後，才把 `manifest-v5.json` 作為最後一步寫入。Book `0001` 的 v4 已在本機生成但未發布，仍須由使用者完成人工聽感核准。
 
 ## 驗收關卡
 

@@ -342,3 +342,91 @@ def test_media_build_emits_private_relative_json(
     assert str(project_root) not in serialized
     assert str(artifact_root) not in serialized
     assert "speaker_uuid" not in serialized
+
+
+def test_documented_repo_relative_v5_media_invocation_resolves_from_project_root(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    project_root = tmp_path / "project"
+    book_relative = Path("books/level-0a/batch-0001/0001-asa-desu")
+    book_dir = project_root / book_relative
+    book_dir.mkdir(parents=True)
+    artifact_root = tmp_path / "artifacts"
+    preview_path = artifact_root / "video/0001/0001-preview-v5.mp4"
+    final_path = artifact_root / "video/0001/0001-final-v5.mp4"
+    thumbnail_path = artifact_root / "thumbnails/0001-v5.jpg"
+    ja_subtitle_path = book_dir / "subtitles/v5/ja.srt"
+    zh_tw_subtitle_path = book_dir / "subtitles/v5/zh-TW.srt"
+    manifest_path = book_dir / "manifest-v5.json"
+    for path in (
+        preview_path,
+        final_path,
+        thumbnail_path,
+        ja_subtitle_path,
+        zh_tw_subtitle_path,
+        manifest_path,
+    ):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(path.name.encode())
+
+    class FakeNemoClient:
+        def __enter__(self) -> Self:
+            return self
+
+        def __exit__(self, *_: object) -> None:
+            return None
+
+    client = FakeNemoClient()
+    monkeypatch.setattr(
+        "jgr.cli.NemoClient.create",
+        staticmethod(lambda _base_url: client),
+    )
+
+    def fake_build_book_media(**kwargs: object) -> SimpleNamespace:
+        assert kwargs == {
+            "book_dir": book_dir,
+            "project_root": project_root,
+            "artifact_root": artifact_root,
+            "artifact_version": "v5",
+            "nemo_client": client,
+        }
+        return SimpleNamespace(
+            book_id="0001",
+            artifact_version="v5",
+            preview_path=preview_path,
+            final_path=final_path,
+            thumbnail_path=thumbnail_path,
+            ja_subtitle_path=ja_subtitle_path,
+            zh_tw_subtitle_path=zh_tw_subtitle_path,
+            qa_report=SimpleNamespace(
+                passed=True,
+                media=SimpleNamespace(duration_seconds=42.5),
+            ),
+        )
+
+    monkeypatch.setattr("jgr.cli.build_book_media", fake_build_book_media)
+    monkeypatch.chdir(project_root)
+
+    result = runner.invoke(
+        app,
+        [
+            "media",
+            "build",
+            book_relative.as_posix(),
+            "--artifact-root",
+            str(artifact_root),
+            "--artifact-version",
+            "v5",
+            "--base-url",
+            "http://127.0.0.1:50121",
+            "--project-root",
+            ".",
+            "--json",
+        ],
+    )
+
+    assert result.exit_code == 0, result.output
+    payload = json.loads(result.stdout)
+    assert payload["artifact_version"] == "v5"
+    assert payload["manifest_path"] == f"{book_relative.as_posix()}/manifest-v5.json"

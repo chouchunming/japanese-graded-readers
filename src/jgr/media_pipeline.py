@@ -1,15 +1,17 @@
 from __future__ import annotations
 
+import json
 import re
 import tempfile
 from collections.abc import Callable, Mapping
 from dataclasses import asdict, dataclass, replace
 from pathlib import Path, PurePosixPath
-from typing import Literal, Protocol
+from typing import Protocol
 
 from jgr.audio import (
     AudioBuild,
     AudioLineArtifact,
+    MediaArtifactVersion,
     NemoSynthesisClient,
     VocabularyAudioArtifact,
     VocabularyAudioBuild,
@@ -21,6 +23,7 @@ from jgr.audio import (
 from jgr.io import dump_stable_json, load_book
 from jgr.levels import load_level_profile
 from jgr.manifest import (
+    ArtifactCollisionError,
     advance_manifest,
     install_new_manifest,
     register_artifact,
@@ -33,7 +36,15 @@ from jgr.media_config import (
     load_voice_cast,
     validate_voice_cast_against_engine,
 )
-from jgr.media_qa import FinalQaEvidence, QaReport, advance_after_final_qa, validate_video
+from jgr.media_qa import (
+    FinalQaEvidence,
+    LoudnessReport,
+    MediaReport,
+    QaReport,
+    advance_after_final_qa,
+    validate_audio_provenance,
+    validate_video,
+)
 from jgr.models import AssetRef, BookSpec, BuildManifest, BuildState, TransitionEvidence
 from jgr.nemo import NemoSpeaker
 from jgr.subtitles import parse_srt, render_srt
@@ -121,10 +132,15 @@ def _diagnostic_book_id(book_dir: Path) -> str | None:
     return match.group("book_id") if match is not None else None
 
 
-def _prepare_diagnostic_directories(artifact_root: Path, *, book_id: str) -> None:
+def _prepare_diagnostic_directories(
+    artifact_root: Path,
+    *,
+    book_id: str,
+    artifact_version: MediaArtifactVersion,
+) -> None:
     if re.fullmatch(r"[0-9]{4}", book_id) is None:
         return
-    diagnostic_root = artifact_root / "video" / book_id / "v4"
+    diagnostic_root = artifact_root / "video" / book_id / artifact_version
     _prepare_output_directory(
         diagnostic_root / "build-preview",
         approved_root=artifact_root,
@@ -166,6 +182,7 @@ def _normalize_story(
     artifact_root: Path,
     staging_root: Path,
     profile: VideoProfile,
+    artifact_version: MediaArtifactVersion,
 ) -> AudioBuild:
     normalized: list[AudioLineArtifact] = []
     for line in build.lines:
@@ -173,7 +190,7 @@ def _normalize_story(
             artifact_root
             / "audio"
             / build.book_id
-            / "v4"
+            / artifact_version
             / build.pass_name
             / f"{line.line_id}-{line.cache_key}.wav"
         )
@@ -181,23 +198,69 @@ def _normalize_story(
         report = normalize_audio(line.path, candidate, profile)
         _install_candidate(candidate, destination, approved_root=artifact_root)
         query_destination = destination.with_suffix(".query.json")
-        if line.query_path.name != query_destination.name:
+        if line.query_path.name != query_destination.name or line.path.stem != destination.stem:
             raise ValueError(f"Audio query path identity mismatch for {line.line_id}")
-        _install_candidate(
-            line.query_path,
-            query_destination,
-            approved_root=artifact_root,
+        query_path = _install_normalized_audio_audit(
+            source_path=line.path,
+            source_query_path=line.query_path,
+            normalized_path=destination,
+            query_destination=query_destination,
+            staging_root=staging_root / build.pass_name / "audit",
+            artifact_root=artifact_root,
         )
         normalized.append(
             replace(
                 line,
                 path=destination,
-                query_path=query_destination,
+                query_path=query_path,
                 sha256=report.sha256,
                 duration_seconds=report.duration_seconds,
+                source_path=line.path,
+                source_query_path=line.query_path,
+                source_sha256=sha256_file(line.path),
             )
         )
     return replace(build, lines=tuple(normalized))
+
+
+def _install_normalized_audio_audit(
+    *,
+    source_path: Path,
+    source_query_path: Path,
+    normalized_path: Path,
+    query_destination: Path,
+    staging_root: Path,
+    artifact_root: Path,
+) -> Path:
+    try:
+        audit_value = json.loads(source_query_path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as error:
+        raise ValueError(f"Invalid synthesis query audit: {source_query_path}") from error
+    if not isinstance(audit_value, dict):
+        raise TypeError(f"Invalid synthesis query audit: {source_query_path}")
+    source_sha256 = sha256_file(source_path)
+    if audit_value.get("schema_version") != 1 or audit_value.get("wav_sha256") != source_sha256:
+        raise ValueError(f"Synthesis query audit does not match source WAV: {source_query_path}")
+    audit = dict(audit_value)
+    audit.pop("wav_sha256", None)
+    audit.update(
+        {
+            "schema_version": 2,
+            "source_wav_uri": source_path.relative_to(artifact_root).as_posix(),
+            "source_wav_sha256": source_sha256,
+            "normalized_wav_uri": normalized_path.relative_to(artifact_root).as_posix(),
+            "normalized_wav_sha256": sha256_file(normalized_path),
+            "synthesis_query_uri": source_query_path.relative_to(artifact_root).as_posix(),
+            "synthesis_query_sha256": sha256_file(source_query_path),
+        }
+    )
+    _install_text(
+        dump_stable_json(audit),
+        query_destination,
+        staging_root,
+        approved_root=artifact_root,
+    )
+    return query_destination
 
 
 def _normalize_vocabulary(
@@ -206,13 +269,14 @@ def _normalize_vocabulary(
     artifact_root: Path,
     staging_root: Path,
     profile: VideoProfile,
+    artifact_version: MediaArtifactVersion,
 ) -> VocabularyAudioBuild:
     def normalize(artifact: VocabularyAudioArtifact) -> VocabularyAudioArtifact:
         destination = (
             artifact_root
             / "audio"
             / build.book_id
-            / "v4"
+            / artifact_version
             / "vocabulary"
             / f"{artifact.item_id}-{artifact.cache_key}.wav"
         )
@@ -220,19 +284,28 @@ def _normalize_vocabulary(
         report = normalize_audio(artifact.path, candidate, profile)
         _install_candidate(candidate, destination, approved_root=artifact_root)
         query_destination = destination.with_suffix(".query.json")
-        if artifact.query_path.name != query_destination.name:
+        if (
+            artifact.query_path.name != query_destination.name
+            or artifact.path.stem != destination.stem
+        ):
             raise ValueError(f"Audio query path identity mismatch for {artifact.item_id}")
-        _install_candidate(
-            artifact.query_path,
-            query_destination,
-            approved_root=artifact_root,
+        query_path = _install_normalized_audio_audit(
+            source_path=artifact.path,
+            source_query_path=artifact.query_path,
+            normalized_path=destination,
+            query_destination=query_destination,
+            staging_root=staging_root / "vocabulary" / "audit",
+            artifact_root=artifact_root,
         )
         return replace(
             artifact,
             path=destination,
-            query_path=query_destination,
+            query_path=query_path,
             sha256=report.sha256,
             duration_seconds=report.duration_seconds,
+            source_path=artifact.path,
+            source_query_path=artifact.query_path,
+            source_sha256=sha256_file(artifact.path),
         )
 
     return replace(
@@ -272,6 +345,11 @@ def _durable_audio_paths(
     story_audio: Mapping[str, AudioBuild],
     vocabulary_audio: VocabularyAudioBuild,
 ) -> dict[str, Path]:
+    def require_path(path: Path | None, *, logical_name: str) -> Path:
+        if path is None:
+            raise ValueError(f"Audio provenance is incomplete: {logical_name}")
+        return path
+
     paths = {
         f"audio:guided-story:{line.line_id}": line.path
         for line in story_audio["guided_story"].lines
@@ -305,6 +383,68 @@ def _durable_audio_paths(
     paths.update(
         {
             f"audio-query:vocabulary:{item.item_id}": item.query_path
+            for item in vocabulary_audio.items
+        }
+    )
+    paths.update(
+        {
+            f"audio-source:guided-story:{line.line_id}": require_path(
+                line.source_path,
+                logical_name=f"guided-story:{line.line_id}",
+            )
+            for line in story_audio["guided_story"].lines
+        }
+    )
+    paths.update(
+        {
+            f"audio-source:listening-story:{line.line_id}": require_path(
+                line.source_path,
+                logical_name=f"listening-story:{line.line_id}",
+            )
+            for line in story_audio["listening_story"].lines
+        }
+    )
+    paths["audio-source:vocabulary:intro"] = require_path(
+        vocabulary_audio.intro.source_path,
+        logical_name="vocabulary:intro",
+    )
+    paths.update(
+        {
+            f"audio-source:vocabulary:{item.item_id}": require_path(
+                item.source_path,
+                logical_name=f"vocabulary:{item.item_id}",
+            )
+            for item in vocabulary_audio.items
+        }
+    )
+    paths.update(
+        {
+            f"audio-source-query:guided-story:{line.line_id}": require_path(
+                line.source_query_path,
+                logical_name=f"guided-story:{line.line_id}",
+            )
+            for line in story_audio["guided_story"].lines
+        }
+    )
+    paths.update(
+        {
+            f"audio-source-query:listening-story:{line.line_id}": require_path(
+                line.source_query_path,
+                logical_name=f"listening-story:{line.line_id}",
+            )
+            for line in story_audio["listening_story"].lines
+        }
+    )
+    paths["audio-source-query:vocabulary:intro"] = require_path(
+        vocabulary_audio.intro.source_query_path,
+        logical_name="vocabulary:intro",
+    )
+    paths.update(
+        {
+            f"audio-source-query:vocabulary:{item.item_id}": require_path(
+                item.source_query_path,
+                logical_name=f"vocabulary:{item.item_id}",
+            )
             for item in vocabulary_audio.items
         }
     )
@@ -545,12 +685,173 @@ def _manifest_outputs(
     return outputs
 
 
+def _manifest_output_path(
+    asset: AssetRef,
+    *,
+    artifact_root: Path,
+    project_root: Path,
+) -> Path:
+    root = (
+        project_root
+        if asset.logical_name in {"subtitle-ja", "subtitle-zh-TW", "media-qa"}
+        else artifact_root
+    )
+    return _safe_relative_path(root, asset.uri, exists=True)
+
+
+def _load_reusable_media_result(
+    *,
+    manifest_path: Path,
+    book_id: str,
+    artifact_version: MediaArtifactVersion,
+    legacy_sha256: str,
+    input_snapshot: Mapping[str, str],
+    artifact_root: Path,
+    project_root: Path,
+) -> MediaPipelineResult | None:
+    if not manifest_path.exists():
+        return None
+    try:
+        manifest = BuildManifest.model_validate_json(manifest_path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, ValueError) as error:
+        raise ValueError(f"Existing immutable manifest is invalid: {manifest_path}") from error
+    if (
+        manifest.schema_version != 2
+        or manifest.book_id != book_id
+        or manifest.artifact_version != artifact_version
+        or manifest.state is not BuildState.FINAL_QC_PASSED
+        or manifest.supersedes_manifest_sha256 != legacy_sha256
+    ):
+        raise ArtifactCollisionError(
+            f"Existing immutable manifest does not match {book_id} {artifact_version}"
+        )
+    if manifest.input_sha256 != dict(input_snapshot):
+        raise ArtifactCollisionError(
+            f"Existing immutable manifest inputs differ for {book_id} {artifact_version}; "
+            "use a new artifact version"
+        )
+    outputs = {asset.logical_name: asset for asset in manifest.outputs}
+    if len(outputs) != len(manifest.outputs):
+        raise ValueError("Existing immutable manifest contains duplicate output names")
+    required = {
+        "preview",
+        "final",
+        "thumbnail",
+        "subtitle-ja",
+        "subtitle-zh-TW",
+        "media-qa",
+    }
+    missing = sorted(required - set(outputs))
+    if missing:
+        raise ValueError(
+            f"Existing immutable manifest is missing outputs: {', '.join(missing)}"
+        )
+    output_paths: dict[str, Path] = {}
+    for name, asset in outputs.items():
+        try:
+            path = _manifest_output_path(
+                asset,
+                artifact_root=artifact_root,
+                project_root=project_root,
+            )
+        except (OSError, ValueError) as error:
+            raise ValueError(f"Immutable output is unavailable: {name}") from error
+        if path.stat().st_size != asset.size_bytes or sha256_file(path) != asset.sha256:
+            raise ValueError(f"Immutable output SHA-256 does not match: {name}")
+        output_paths[name] = path
+
+    audit_paths = {
+        name: output_paths[name]
+        for name in outputs
+        if name.startswith("audio-query:")
+    }
+    provenance_errors = validate_audio_provenance(artifact_root, audit_paths)
+    if provenance_errors:
+        raise ValueError(
+            "Audio provenance QA did not pass: " + "; ".join(provenance_errors)
+        )
+
+    qa_report_path = output_paths["media-qa"]
+    try:
+        qa_value = json.loads(qa_report_path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError) as error:
+        raise ValueError(f"Existing media QA report is invalid: {qa_report_path}") from error
+    if not isinstance(qa_value, dict):
+        raise TypeError(f"Existing media QA report is invalid: {qa_report_path}")
+    if (
+        qa_value.get("book_id") != book_id
+        or qa_value.get("artifact_version") != artifact_version
+        or qa_value.get("passed") is not True
+        or qa_value.get("errors") != []
+    ):
+        raise ValueError("Existing media QA report did not pass")
+    qa_outputs = qa_value.get("outputs")
+    if not isinstance(qa_outputs, dict) or set(qa_outputs) != set(outputs) - {"media-qa"}:
+        raise ValueError("Existing media QA output inventory does not match the manifest")
+    for name, output in qa_outputs.items():
+        if not isinstance(output, dict):
+            raise TypeError(f"Existing media QA output is invalid: {name}")
+        asset = outputs[name]
+        if output.get("path") != asset.uri or output.get("sha256") != asset.sha256:
+            raise ValueError(f"Existing media QA output does not match the manifest: {name}")
+
+    media = qa_value.get("media")
+    loudness = qa_value.get("loudness")
+    black_intervals = qa_value.get("black_intervals")
+    if not isinstance(media, dict) or not isinstance(loudness, dict) or not isinstance(
+        black_intervals, list
+    ):
+        raise TypeError("Existing media QA measurements are invalid")
+    qa_report = QaReport(
+        media=MediaReport(
+            path=output_paths["final"],
+            duration_seconds=float(media["duration_seconds"]),
+            video_streams=int(media["video_streams"]),
+            audio_streams=int(media["audio_streams"]),
+            video_codec=str(media["video_codec"]),
+            pixel_format=str(media["pixel_format"]),
+            width=int(media["width"]),
+            height=int(media["height"]),
+            fps=float(media["fps"]),
+            audio_codec=str(media["audio_codec"]),
+            sample_rate=int(media["sample_rate"]),
+            audio_channels=int(media["audio_channels"]),
+            faststart=bool(media["faststart"]),
+        ),
+        loudness=LoudnessReport(
+            integrated_lufs=float(loudness["integrated_lufs"]),
+            true_peak_dbtp=float(loudness["true_peak_dbtp"]),
+            loudness_range_lu=float(loudness["loudness_range_lu"]),
+            threshold_lufs=float(loudness["threshold_lufs"]),
+        ),
+        black_intervals=tuple(
+            (float(interval[0]), float(interval[1]))
+            for interval in black_intervals
+            if isinstance(interval, list) and len(interval) == 2
+        ),
+        errors=(),
+    )
+    if len(qa_report.black_intervals) != len(black_intervals):
+        raise ValueError("Existing media QA black intervals are invalid")
+    return MediaPipelineResult(
+        book_id=book_id,
+        artifact_version=artifact_version,
+        preview_path=output_paths["preview"],
+        final_path=output_paths["final"],
+        thumbnail_path=output_paths["thumbnail"],
+        ja_subtitle_path=output_paths["subtitle-ja"],
+        zh_tw_subtitle_path=output_paths["subtitle-zh-TW"],
+        qa_report=qa_report,
+        manifest=manifest,
+    )
+
+
 def build_book_media(
     *,
     book_dir: Path,
     project_root: Path,
     artifact_root: Path,
-    artifact_version: Literal["v4"],
+    artifact_version: MediaArtifactVersion,
     nemo_client: MediaNemoClient,
     render_video: Callable[..., VideoBuild] = render_book_video,
     validate_rendered_video: Callable[..., QaReport] = validate_video,
@@ -562,10 +863,17 @@ def build_book_media(
     )
     artifact_root.mkdir(parents=True, exist_ok=True)
     diagnostic_book_id = _diagnostic_book_id(book_dir)
+    diagnostic_artifact_version: MediaArtifactVersion = (
+        artifact_version if artifact_version in {"v4", "v5"} else "v4"
+    )
     if diagnostic_book_id is not None:
-        _prepare_diagnostic_directories(artifact_root, book_id=diagnostic_book_id)
-    if artifact_version != "v4":
-        raise ValueError("Only artifact version v4 is supported")
+        _prepare_diagnostic_directories(
+            artifact_root,
+            book_id=diagnostic_book_id,
+            artifact_version=diagnostic_artifact_version,
+        )
+    if artifact_version not in {"v4", "v5"}:
+        raise ValueError("Only artifact versions v4 and v5 are supported")
     project_root = _require_resolved_directory(project_root, label="project root", exists=True)
     book_dir = _require_resolved_directory(book_dir, label="book directory", exists=True)
 
@@ -573,7 +881,11 @@ def build_book_media(
     book_sha256_before_load = sha256_file(book_path)
     book = load_book(book_path)
     if diagnostic_book_id is None:
-        _prepare_diagnostic_directories(artifact_root, book_id=book.id)
+        _prepare_diagnostic_directories(
+            artifact_root,
+            book_id=book.id,
+            artifact_version=artifact_version,
+        )
     expected_book_dir = (
         project_root
         / "books"
@@ -583,12 +895,14 @@ def build_book_media(
     )
     if book_dir != expected_book_dir:
         raise ValueError(f"Book directory does not match the canonical project path: {book_dir}")
-    build_preview_dir = artifact_root / "video" / book.id / "v4" / "build-preview"
-    build_final_dir = artifact_root / "video" / book.id / "v4" / "build-final"
+    build_preview_dir = (
+        artifact_root / "video" / book.id / artifact_version / "build-preview"
+    )
+    build_final_dir = artifact_root / "video" / book.id / artifact_version / "build-final"
     _prepare_output_directory(build_preview_dir, approved_root=artifact_root)
     _prepare_output_directory(build_final_dir, approved_root=artifact_root)
     if book.schema_version != 2:
-        raise ValueError("Media v4 requires a schema-2 book")
+        raise ValueError(f"Media {artifact_version} requires a schema-2 book")
 
     illustration_paths = {
         scene.image: _safe_relative_path(artifact_root, scene.image, exists=True)
@@ -614,6 +928,36 @@ def build_book_media(
         codes = ", ".join(issue.code for issue in validation.errors)
         raise ValueError(f"Book failed level validation: {codes}")
 
+    manifest_path = book_dir / f"manifest-{artifact_version}.json"
+    reusable = _load_reusable_media_result(
+        manifest_path=manifest_path,
+        book_id=book.id,
+        artifact_version=artifact_version,
+        legacy_sha256=legacy_sha256,
+        input_snapshot=input_snapshot,
+        artifact_root=artifact_root,
+        project_root=project_root,
+    )
+    if reusable is not None:
+        return reusable
+
+    for relative_directory in (
+        "source/guided_story",
+        "source/listening_story",
+        "source/vocabulary",
+        "guided_story",
+        "listening_story",
+        "vocabulary",
+    ):
+        _prepare_output_directory(
+            artifact_root
+            / "audio"
+            / book.id
+            / artifact_version
+            / relative_directory,
+            approved_root=artifact_root,
+        )
+
     profile = load_video_profile(project_root / "config/video.yaml")
     font_bundle = FontBundle.from_project_root(project_root)
     cast = load_voice_cast(project_root / "config/voice-cast.yaml")
@@ -629,64 +973,90 @@ def build_book_media(
         project_root / "config/pronunciation-dictionary.yaml"
     )
 
-    with tempfile.TemporaryDirectory(prefix=".media-v4-", dir=artifact_root) as directory:
+    with tempfile.TemporaryDirectory(
+        prefix=f".media-{artifact_version}-",
+        dir=artifact_root,
+    ) as directory:
         staging_root = Path(directory)
-        synthesis_root = staging_root / "synthesis"
         normalization_root = staging_root / "normalized"
         guided = synthesize_story(
             book,
             pass_name="guided_story",
             cast=cast,
-            artifact_root=synthesis_root,
+            artifact_root=artifact_root,
             client=nemo_client,
             pronunciation_dictionary=pronunciation,
+            artifact_version=artifact_version,
+            durable_source_cache=True,
         )
         listening = synthesize_story(
             book,
             pass_name="listening_story",
             cast=cast,
-            artifact_root=synthesis_root,
+            artifact_root=artifact_root,
             client=nemo_client,
             pronunciation_dictionary=pronunciation,
+            artifact_version=artifact_version,
+            durable_source_cache=True,
         )
         vocabulary = synthesize_vocabulary(
             book,
             cast=cast,
-            artifact_root=synthesis_root,
+            artifact_root=artifact_root,
             client=nemo_client,
             pronunciation_dictionary=pronunciation,
+            artifact_version=artifact_version,
+            durable_source_cache=True,
         )
         guided = _normalize_story(
             guided,
             artifact_root=artifact_root,
             staging_root=normalization_root,
             profile=profile,
+            artifact_version=artifact_version,
         )
         listening = _normalize_story(
             listening,
             artifact_root=artifact_root,
             staging_root=normalization_root,
             profile=profile,
+            artifact_version=artifact_version,
         )
         vocabulary = _normalize_vocabulary(
             vocabulary,
             artifact_root=artifact_root,
             staging_root=normalization_root,
             profile=profile,
+            artifact_version=artifact_version,
         )
         story_audio = {"guided_story": guided, "listening_story": listening}
+        durable_audio_paths = _durable_audio_paths(story_audio, vocabulary)
+        provenance_errors = validate_audio_provenance(
+            artifact_root,
+            {
+                name: path
+                for name, path in durable_audio_paths.items()
+                if name.startswith("audio-query:")
+            },
+        )
+        if provenance_errors:
+            raise ValueError(
+                "Audio provenance QA did not pass: " + "; ".join(provenance_errors)
+            )
         timeline = build_timeline(book, story_audio, vocabulary, profile)
         frame_paths = _render_frames(
             book=book,
             timeline=timeline,
             illustration_paths=illustration_paths,
             artifact_root=artifact_root,
-            frames_root=artifact_root / "video" / book.id / "v4" / "frames",
+            frames_root=(
+                artifact_root / "video" / book.id / artifact_version / "frames"
+            ),
             staging_root=staging_root / "frames",
             font_bundle=font_bundle,
             profile=profile,
         )
-        thumbnail_path = artifact_root / "thumbnails" / f"{book.id}-v4.jpg"
+        thumbnail_path = artifact_root / "thumbnails" / f"{book.id}-{artifact_version}.jpg"
         thumbnail_candidate = staging_root / "thumbnail.jpg"
         render_thumbnail(
             book,
@@ -721,8 +1091,15 @@ def build_book_media(
         )
 
         audio_paths = _audio_paths(timeline, story_audio, vocabulary)
-        preview_path = artifact_root / "video" / book.id / f"{book.id}-preview-v4.mp4"
-        preview_candidate = build_preview_dir / f".{book.id}-preview-v4.candidate.mp4"
+        preview_path = (
+            artifact_root
+            / "video"
+            / book.id
+            / f"{book.id}-preview-{artifact_version}.mp4"
+        )
+        preview_candidate = (
+            build_preview_dir / f".{book.id}-preview-{artifact_version}.candidate.mp4"
+        )
         _safe_output_path(preview_candidate, approved_root=artifact_root)
         preview_build = render_video(
             timeline,
@@ -742,8 +1119,15 @@ def build_book_media(
             approved_root=artifact_root,
         )
 
-        final_path = artifact_root / "video" / book.id / f"{book.id}-final-v4.mp4"
-        final_candidate = build_final_dir / f".{book.id}-final-v4.candidate.mp4"
+        final_path = (
+            artifact_root
+            / "video"
+            / book.id
+            / f"{book.id}-final-{artifact_version}.mp4"
+        )
+        final_candidate = (
+            build_final_dir / f".{book.id}-final-{artifact_version}.candidate.mp4"
+        )
         _safe_output_path(final_candidate, approved_root=artifact_root)
         final_build = render_video(
             timeline,
@@ -776,12 +1160,17 @@ def build_book_media(
         )
         qa_report = replace(qa_report, media=replace(qa_report.media, path=final_path))
 
-        qa_report_path = project_root / "reports" / book.batch / f"{book.id}-v4-media-qa.json"
+        qa_report_path = (
+            project_root
+            / "reports"
+            / book.batch
+            / f"{book.id}-{artifact_version}-media-qa.json"
+        )
         artifact_paths = {
             "preview": preview_path,
             "final": final_path,
             "thumbnail": thumbnail_path,
-            **_durable_audio_paths(story_audio, vocabulary),
+            **durable_audio_paths,
             **{f"frame:{key}": path for key, path in frame_paths.items()},
         }
         tracked_paths = {
@@ -805,7 +1194,7 @@ def build_book_media(
         )
 
     if sha256_file(legacy_manifest_path) != legacy_sha256:
-        raise RuntimeError("Legacy manifest bytes changed during the v4 media build")
+        raise RuntimeError("Legacy manifest bytes changed during the versioned media build")
     outputs = _manifest_outputs(
         artifact_root=artifact_root,
         project_root=project_root,
@@ -831,7 +1220,9 @@ def build_book_media(
     audio_names = {
         name
         for name in output_names
-        if name.startswith(("audio:", "audio-query:"))
+        if name.startswith(
+            ("audio:", "audio-query:", "audio-source:", "audio-source-query:")
+        )
     }
     preview_names = output_names - {"final", "media-qa"}
     manifest = BuildManifest(
@@ -874,7 +1265,6 @@ def build_book_media(
         transition_evidence(output_names),
         qa_report,
     )
-    manifest_path = book_dir / f"manifest-{artifact_version}.json"
     _verify_input_snapshot(input_paths, input_snapshot)
     _safe_output_path(manifest_path, approved_root=book_dir)
     _prepare_output_directory(manifest_path.parent, approved_root=book_dir)

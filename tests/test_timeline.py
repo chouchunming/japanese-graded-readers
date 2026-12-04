@@ -235,3 +235,21 @@ def test_vocabulary_card_rejects_audio_that_cannot_fit_before_card_end() -> None
             replace(vocabulary_audio, items=(too_long, *vocabulary_audio.items[1:])),
             profile,
         )
+
+
+def test_vocabulary_intro_rejects_audio_that_crosses_the_intro_card_boundary() -> None:
+    timeline_module = importlib.import_module("jgr.timeline")
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    vocabulary_audio = vocabulary_audio_build()
+    overlong_intro = replace(vocabulary_audio.intro, duration_seconds=7.0)
+
+    with pytest.raises(ValueError, match="intro audio cannot fit inside vocabulary intro card"):
+        timeline_module.build_timeline(
+            two_scene_book(),
+            {
+                "guided_story": story_audio_build("guided_story"),
+                "listening_story": story_audio_build("listening_story"),
+            },
+            replace(vocabulary_audio, intro=overlong_intro),
+            profile,
+        )

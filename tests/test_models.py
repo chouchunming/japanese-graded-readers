@@ -129,6 +129,25 @@ def test_line_rejects_blank_romaji() -> None:
 
 
 @pytest.mark.parametrize(
+    "line_id",
+    [
+        "/absolute",
+        "../escape",
+        "nested/escape",
+        r"nested\escape",
+        "%2e%2e%2fescape",
+        "..%2fescape",
+    ],
+)
+def test_line_id_must_be_a_safe_separator_free_identifier(line_id: str) -> None:
+    value = deepcopy(VALID_V2_BOOK)
+    value["scenes"][0]["lines"][0]["id"] = line_id
+
+    with pytest.raises(ValidationError, match="safe separator-free line ID"):
+        BookSpec.model_validate(value)
+
+
+@pytest.mark.parametrize(
     "field",
     ["surface", "reading", "romaji", "lemma", "translation_zh_tw", "scene_id"],
 )

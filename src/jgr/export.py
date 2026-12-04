@@ -7,6 +7,7 @@ from pathlib import Path
 import yaml
 
 from jgr.models import BookSpec, LineSpec
+from jgr.validation import ROMAJI_PATTERN, beginner_level_requires_romaji
 
 
 def _display_with_ruby(line: LineSpec) -> str:
@@ -81,6 +82,16 @@ def _write_fsynced(path: Path, content: str) -> None:
 
 
 def export_book(book: BookSpec, output_dir: Path) -> list[Path]:
+    if book.schema_version == 2 and beginner_level_requires_romaji(book.level):
+        for index, item in enumerate(book.vocabulary):
+            if (
+                item.romaji is None
+                or not item.romaji.strip()
+                or ROMAJI_PATTERN.fullmatch(item.romaji) is None
+            ):
+                raise ValueError(
+                    f"vocabulary[{index}].romaji must contain reviewed Modified Hepburn romaji"
+                )
     rendered = {
         "script.ja.md": _render_script(book),
         "narration.ja.txt": _render_narration(book),

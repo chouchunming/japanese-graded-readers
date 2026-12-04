@@ -3,6 +3,7 @@ from __future__ import annotations
 import os
 from pathlib import Path
 
+import pytest
 import yaml
 
 from jgr.export import export_book
@@ -155,6 +156,21 @@ def test_export_includes_reviewable_romaji_and_vocabulary(tmp_path: Path) -> Non
     assert "1. 時計（とけい） — *tokei* — 時鐘 — `s01`" in (
         tmp_path / "vocabulary.md"
     ).read_text(encoding="utf-8")
+
+
+@pytest.mark.parametrize("romaji", [None, " ", "tokei_"])
+def test_export_rejects_unreviewable_beginner_vocabulary_romaji(
+    tmp_path: Path,
+    romaji: str | None,
+) -> None:
+    book = reviewable_book()
+    first = book.vocabulary[0].model_copy(update={"romaji": romaji})
+    invalid = book.model_copy(update={"vocabulary": (first, *book.vocabulary[1:])})
+
+    with pytest.raises(ValueError, match="vocabulary.*romaji"):
+        export_book(invalid, tmp_path)
+
+    assert list(tmp_path.iterdir()) == []
 
 
 def test_export_does_not_replace_unchanged_files(tmp_path: Path) -> None:

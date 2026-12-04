@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import array
+import hashlib
 import json
 import math
 import re
@@ -11,7 +12,7 @@ import tempfile
 import wave
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 from typing import Any, cast
 
 from PIL import Image, ImageChops, ImageStat
@@ -87,6 +88,119 @@ class FinalQaEvidence:
     zh_tw_subtitle_path: Path
     thumbnail_path: Path
     credit_text: str
+
+
+def _stable_json_sha256(value: object) -> str:
+    payload = json.dumps(
+        value,
+        ensure_ascii=False,
+        sort_keys=True,
+        separators=(",", ":"),
+    ).encode("utf-8")
+    return hashlib.sha256(payload).hexdigest()
+
+
+def _audio_provenance_path(artifact_root: Path, uri: object) -> Path:
+    if not isinstance(uri, str):
+        raise TypeError("provenance URI is not a string")
+    relative = PurePosixPath(uri)
+    if relative.is_absolute() or ".." in relative.parts:
+        raise ValueError(f"provenance URI is unsafe: {uri}")
+    path = artifact_root.joinpath(*relative.parts)
+    resolved_root = artifact_root.resolve(strict=True)
+    resolved = path.resolve(strict=True)
+    if resolved != path or not resolved.is_relative_to(resolved_root):
+        raise ValueError(f"provenance URI escapes artifact root: {uri}")
+    return path
+
+
+def validate_audio_provenance(
+    artifact_root: Path,
+    audit_paths: Mapping[str, Path],
+) -> tuple[str, ...]:
+    errors: list[str] = []
+    shared_fields = (
+        "cache_key",
+        "engine_digest",
+        "speaker_uuid",
+        "style_id",
+        "source_text",
+        "spoken_text",
+        "applied_pronunciation_rules",
+        "query",
+        "query_sha256",
+    )
+    for logical_name, audit_path in sorted(audit_paths.items()):
+        try:
+            if not audit_path.is_file():
+                raise ValueError("provenance audit does not exist")
+            audit_value = json.loads(audit_path.read_text(encoding="utf-8"))
+            if not isinstance(audit_value, dict):
+                raise TypeError("provenance audit is not an object")
+            audit = cast(dict[str, Any], audit_value)
+            if audit.get("schema_version") != 2:
+                raise ValueError("provenance audit schema is not 2")
+            query = audit.get("query")
+            if not isinstance(query, dict):
+                raise TypeError("provenance query is not an object")
+            if audit.get("query_sha256") != _stable_json_sha256(query):
+                raise ValueError("query SHA-256 does not match")
+
+            source_path = _audio_provenance_path(
+                artifact_root,
+                audit.get("source_wav_uri"),
+            )
+            normalized_path = _audio_provenance_path(
+                artifact_root,
+                audit.get("normalized_wav_uri"),
+            )
+            synthesis_query_path = _audio_provenance_path(
+                artifact_root,
+                audit.get("synthesis_query_uri"),
+            )
+            source_sha256 = sha256_file(source_path)
+            normalized_sha256 = sha256_file(normalized_path)
+            synthesis_query_sha256 = sha256_file(synthesis_query_path)
+            if audit.get("source_wav_sha256") != source_sha256:
+                raise ValueError("source WAV SHA-256 does not match")
+            if audit.get("normalized_wav_sha256") != normalized_sha256:
+                raise ValueError("normalized WAV SHA-256 does not match")
+            if audit.get("synthesis_query_sha256") != synthesis_query_sha256:
+                raise ValueError("synthesis query SHA-256 does not match")
+
+            synthesis_value = json.loads(
+                synthesis_query_path.read_text(encoding="utf-8")
+            )
+            if not isinstance(synthesis_value, dict):
+                raise TypeError("synthesis query audit is not an object")
+            synthesis_audit = cast(dict[str, Any], synthesis_value)
+            if synthesis_audit.get("schema_version") != 1:
+                raise ValueError("synthesis query audit schema is not 1")
+            if synthesis_audit.get("wav_sha256") != source_sha256:
+                raise ValueError("synthesis query does not match source WAV")
+            synthesis_query = synthesis_audit.get("query")
+            if not isinstance(synthesis_query, dict):
+                raise TypeError("synthesis query is not an object")
+            if synthesis_audit.get("query_sha256") != _stable_json_sha256(
+                synthesis_query
+            ):
+                raise ValueError("synthesis query SHA-256 does not match")
+            mismatched = next(
+                (
+                    field
+                    for field in shared_fields
+                    if type(audit.get(field)) is not type(synthesis_audit.get(field))
+                    or audit.get(field) != synthesis_audit.get(field)
+                ),
+                None,
+            )
+            if mismatched is not None:
+                raise ValueError(
+                    f"normalized provenance differs from synthesis audit: {mismatched}"
+                )
+        except (OSError, UnicodeError, json.JSONDecodeError, TypeError, ValueError) as error:
+            errors.append(f"{logical_name}: {error}")
+    return tuple(errors)
 
 
 def advance_after_final_qa(
@@ -474,6 +588,11 @@ def validate_final_evidence(
         if cue is None:
             errors.append(f"audio cue timing is missing: {key}")
             continue
+        if (
+            cast(int, cue.audio_start_ms) < cue.start_ms
+            or cast(int, cue.audio_end_ms) > cue.end_ms
+        ):
+            errors.append(f"audio interval exceeds cue boundary: {key}")
         try:
             wav = inspect_wav(path)
         except (OSError, ValueError) as error:

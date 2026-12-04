@@ -2,12 +2,12 @@ from __future__ import annotations
 
 import tempfile
 from pathlib import Path
-from typing import Annotated, Any, Literal, cast
+from typing import Annotated, Any, cast
 
 import typer
 from pydantic import ValidationError
 
-from jgr.audio import inspect_wav
+from jgr.audio import MediaArtifactVersion, inspect_wav
 from jgr.audition import (
     AUDITION_SPEEDS,
     AUDITION_TEXT,
@@ -111,14 +111,21 @@ def media_build_command(
     project_root: ProjectRootOption = DEFAULT_PROJECT_ROOT,
     json_output: JsonOption = False,
 ) -> None:
-    if artifact_version != "v4":
-        raise typer.BadParameter("Only artifact version v4 is supported", param_hint="--artifact-version")
+    if artifact_version not in {"v4", "v5"}:
+        raise typer.BadParameter(
+            "Only artifact versions v4 and v5 are supported",
+            param_hint="--artifact-version",
+        )
+    project_root = project_root.resolve(strict=True)
+    if not book_dir.is_absolute():
+        book_dir = project_root / book_dir
+    book_dir = book_dir.resolve(strict=True)
     with NemoClient.create(base_url) as nemo_client:
         result = build_book_media(
             book_dir=book_dir,
             project_root=project_root,
             artifact_root=artifact_root,
-            artifact_version=cast(Literal["v4"], artifact_version),
+            artifact_version=cast(MediaArtifactVersion, artifact_version),
             nemo_client=nemo_client,
         )
     manifest_path = book_dir / f"manifest-{result.artifact_version}.json"

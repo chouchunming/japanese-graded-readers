@@ -183,6 +183,31 @@ def test_synthesis_anchors_the_full_cache_identity_in_both_filenames(tmp_path: P
     assert line.query_path.name == f"{line.line_id}-{line.cache_key}.query.json"
 
 
+def test_synthesis_rejects_a_path_traversing_line_id_before_engine_calls(
+    tmp_path: Path,
+) -> None:
+    audio = importlib.import_module("jgr.audio")
+    book = one_line_book()
+    line = book.scenes[0].lines[0].model_copy(update={"id": "../../../../escaped"})
+    scene = book.scenes[0].model_copy(update={"lines": (line,)})
+    unsafe = book.model_copy(update={"scenes": (scene,)})
+    client = RecordingNemoClient()
+
+    with pytest.raises(ValueError, match="escapes synthesis output directory"):
+        audio.synthesize_story(
+            unsafe,
+            pass_name="guided_story",
+            cast=load_voice_cast(PROJECT_ROOT / "config/voice-cast.yaml"),
+            artifact_root=tmp_path / "artifacts",
+            client=client,
+            pronunciation_dictionary=None,
+        )
+
+    assert client.audio_query_calls == []
+    assert client.synthesis_calls == []
+    assert not (tmp_path / "escaped").exists()
+
+
 @pytest.mark.parametrize("missing", ["wav", "query"])
 def test_synthesis_rejects_an_incomplete_cached_pair(tmp_path: Path, missing: str) -> None:
     audio = importlib.import_module("jgr.audio")

@@ -20,6 +20,11 @@ LEMMA_ALIASES = {
     "おいしい": "美味しい",
 }
 ROMAJI_PATTERN = re.compile(r"[A-Za-zĀĪŪĒŌāīūēō'.,!? -]+")
+BEGINNER_ROMAJI_LEVEL_PATTERN = re.compile(r"[01][A-D]", re.IGNORECASE)
+
+
+def beginner_level_requires_romaji(level: str) -> bool:
+    return BEGINNER_ROMAJI_LEVEL_PATTERN.fullmatch(level) is not None
 
 
 class ValidationIssue(BaseModel):
@@ -201,6 +206,31 @@ def validate_book(book: BookSpec, profile: LevelProfile) -> ValidationReport:
                 "error",
             )
         )
+
+    if profile.require_romaji:
+        for vocabulary_index, vocabulary in enumerate(book.vocabulary):
+            vocabulary_path = f"vocabulary[{vocabulary_index}].romaji"
+            if vocabulary.romaji is None or not vocabulary.romaji.strip():
+                errors.append(
+                    _issue(
+                        vocabulary_path,
+                        "vocabulary_romaji_required",
+                        "Canonical vocabulary romaji is required",
+                        "error",
+                    )
+                )
+            elif ROMAJI_PATTERN.fullmatch(vocabulary.romaji) is None:
+                errors.append(
+                    _issue(
+                        vocabulary_path,
+                        "vocabulary_romaji_format_invalid",
+                        (
+                            "Vocabulary romaji contains characters outside the "
+                            f"{profile.romanization_system} contract"
+                        ),
+                        "error",
+                    )
+                )
 
     character_count = count_japanese_characters(book)
     if character_count < profile.character_count.min:

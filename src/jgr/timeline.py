@@ -174,6 +174,9 @@ def _append_vocabulary(
     lead_ms = _milliseconds(profile.vocabulary_audio_lead_seconds)
     intro_end = start_ms + _milliseconds(profile.vocabulary_intro_seconds)
     intro_audio_start = start_ms + lead_ms
+    intro_audio_end = intro_audio_start + _milliseconds(audio.intro.duration_seconds)
+    if intro_audio_end > intro_end:
+        raise ValueError("Vocabulary intro audio cannot fit inside vocabulary intro card")
     cues.append(
         TimelineCue(
             kind="vocabulary_intro",
@@ -183,7 +186,7 @@ def _append_vocabulary(
             romaji="kotoba",
             audio_path=str(audio.intro.path),
             audio_start_ms=intro_audio_start,
-            audio_end_ms=intro_audio_start + _milliseconds(audio.intro.duration_seconds),
+            audio_end_ms=intro_audio_end,
         )
     )
     cursor = intro_end

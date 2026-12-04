@@ -83,7 +83,7 @@ file SHA-256 values. The `audio_qc_passed` transition contains exactly 76 audio 
 | Evidence inspected | Result |
 | --- | --- |
 | Cover | clean composition and readable title |
-| Longest/multi-ruby guided frame (`s01-l01`) | Japanese, ruby, romaji, and Chinese layout clean |
+| Longest/multi-ruby guided frame (`s01-l01`) | Japanese, ruby, and romaji layout clean; no embedded Chinese |
 | Listening transition | exact `もういちど　ききましょう` text |
 | Listening frames (`s01`–`s08`, one from every scene) | image-only canonical renders; no study text |
 | Vocabulary intro | exact `ことば` and `kotoba` text |

@@ -23,6 +23,7 @@ from jgr.media_config import VideoProfile, VoiceAssignment, VoiceCast, VoicePass
 from jgr.models import BookSpec
 
 StoryPassName = Literal["guided_story", "listening_story"]
+MediaArtifactVersion = Literal["v4", "v5"]
 
 
 @dataclass(frozen=True)
@@ -59,6 +60,9 @@ class AudioLineArtifact:
     sha256: str
     duration_seconds: float
     reused: bool
+    source_path: Path | None = None
+    source_query_path: Path | None = None
+    source_sha256: str | None = None
 
 
 @dataclass(frozen=True)
@@ -81,6 +85,9 @@ class VocabularyAudioArtifact:
     sha256: str
     duration_seconds: float
     reused: bool
+    source_path: Path | None = None
+    source_query_path: Path | None = None
+    source_sha256: str | None = None
 
 
 @dataclass(frozen=True)
@@ -386,6 +393,15 @@ def _cached_clip_paths(
     return wav_path, query_path
 
 
+def _safe_synthesis_path(output_dir: Path, filename: str) -> Path:
+    output_root = output_dir.resolve(strict=False)
+    candidate = output_dir / filename
+    resolved = candidate.resolve(strict=False)
+    if not resolved.is_relative_to(output_root):
+        raise ValueError(f"Audio path escapes synthesis output directory: {candidate}")
+    return candidate
+
+
 def _synthesize_clip(
     *,
     clip_id: str,
@@ -407,6 +423,7 @@ def _synthesize_clip(
         pronunciation_override=pronunciation_override,
         query_overrides=overrides,
     )
+    _safe_synthesis_path(output_dir, f"{clip_id}-{request_cache_key}.wav")
     cached_paths = _cached_clip_paths(
         output_dir=output_dir,
         clip_id=clip_id,
@@ -473,8 +490,8 @@ def _synthesize_clip(
             query_sha256=query_sha256,
         )
         stem = f"{clip_id}-{cache_key}"
-        wav_path = output_dir / f"{stem}.wav"
-        query_path = output_dir / f"{stem}.query.json"
+        wav_path = _safe_synthesis_path(output_dir, f"{stem}.wav")
+        query_path = _safe_synthesis_path(output_dir, f"{stem}.query.json")
         wav = client.synthesize(query, assignment.style_id)
         _atomic_write(wav_path, wav)
     report = inspect_wav(wav_path)
@@ -557,9 +574,14 @@ def synthesize_story(
     artifact_root: Path,
     client: NemoSynthesisClient,
     pronunciation_dictionary: PronunciationDictionary | None,
+    artifact_version: MediaArtifactVersion = "v4",
+    durable_source_cache: bool = False,
 ) -> AudioBuild:
     parameters = _parameters_for_story_pass(cast, pass_name)
-    output_dir = artifact_root / "audio" / book.id / "v4" / pass_name
+    output_dir = artifact_root / "audio" / book.id / artifact_version
+    if durable_source_cache:
+        output_dir /= "source"
+    output_dir /= pass_name
     artifacts: list[AudioLineArtifact] = []
     warnings: list[str] = []
 
@@ -660,8 +682,13 @@ def synthesize_vocabulary(
     artifact_root: Path,
     client: NemoSynthesisClient,
     pronunciation_dictionary: PronunciationDictionary | None,
+    artifact_version: MediaArtifactVersion = "v4",
+    durable_source_cache: bool = False,
 ) -> VocabularyAudioBuild:
-    output_dir = artifact_root / "audio" / book.id / "v4" / "vocabulary"
+    output_dir = artifact_root / "audio" / book.id / artifact_version
+    if durable_source_cache:
+        output_dir /= "source"
+    output_dir /= "vocabulary"
     intro, intro_warnings = _vocabulary_artifact(
         item_id="intro",
         source_text="ことば",

@@ -3,6 +3,7 @@ from __future__ import annotations
 import importlib
 import io
 import json
+import os
 import shutil
 import struct
 import wave
@@ -415,7 +416,8 @@ def test_build_book_media_orchestrates_v4_without_mutating_legacy(
     assert len(list((artifact_root / "audio/0001/v4/vocabulary").glob("*.wav"))) == 5
     durable_wavs = sorted((artifact_root / "audio/0001/v4").rglob("*.wav"))
     durable_queries = sorted((artifact_root / "audio/0001/v4").rglob("*.query.json"))
-    assert len(durable_wavs) == 7
+    assert len(durable_wavs) == 14
+    assert len(durable_queries) == 14
     assert {path.relative_to(artifact_root) for path in durable_queries} == {
         path.with_suffix(".query.json").relative_to(artifact_root) for path in durable_wavs
     }
@@ -462,6 +464,13 @@ def test_build_book_media_orchestrates_v4_without_mutating_legacy(
         "audio-query:vocabulary:v03",
         "audio-query:vocabulary:v04",
     }
+    audio_source_keys = {
+        name.replace("audio:", "audio-source:", 1) for name in audio_keys
+    }
+    audio_source_query_keys = {
+        name.replace("audio-query:", "audio-source-query:", 1)
+        for name in audio_query_keys
+    }
     frame_keys = {
         f"frame:{name.removesuffix('.png')}"
         for name in (
@@ -489,6 +498,8 @@ def test_build_book_media_orchestrates_v4_without_mutating_legacy(
         "subtitle-zh-TW",
         *audio_keys,
         *audio_query_keys,
+        *audio_source_keys,
+        *audio_source_query_keys,
         *frame_keys,
     }
     manifest_outputs = {asset.logical_name: asset for asset in result.manifest.outputs}
@@ -503,7 +514,10 @@ def test_build_book_media_orchestrates_v4_without_mutating_legacy(
         for transition in result.manifest.history
     }
     assert frame_keys <= transition_outputs[BuildState.ASSETS_READY]
-    assert audio_keys | audio_query_keys <= transition_outputs[BuildState.AUDIO_QC_PASSED]
+    assert (
+        audio_keys | audio_query_keys | audio_source_keys | audio_source_query_keys
+        <= transition_outputs[BuildState.AUDIO_QC_PASSED]
+    )
     assert str(project_root) not in json.dumps(qa_payload)
     assert str(artifact_root) not in json.dumps(qa_payload)
 
@@ -792,3 +806,218 @@ def test_video_qa_failure_retains_diagnostics_and_withholds_manifest(
     assert rejected_build_dir.is_dir()
     assert (rejected_build_dir / f".0001-{rejected_stage}-v4.candidate.mp4").is_file()
     assert not (book_dir / "manifest-v4.json").exists()
+
+
+def test_v5_build_retains_complete_audio_provenance_and_preserves_v4(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    media_qa = importlib.import_module("jgr.media_qa")
+    validate_audio_provenance = getattr(media_qa, "validate_audio_provenance", None)
+    assert validate_audio_provenance is not None
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    v4_manifest = book_dir / "manifest-v4.json"
+    v4_manifest.write_bytes(b"immutable-v4-manifest\n")
+    v4_report = project_root / "reports/batch-0001/0001-v4-media-qa.json"
+    v4_report.parent.mkdir(parents=True)
+    v4_report.write_bytes(b"immutable-v4-report\n")
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+
+    result = media_pipeline.build_book_media(
+        book_dir=book_dir,
+        project_root=project_root,
+        artifact_root=artifact_root,
+        artifact_version="v5",
+        nemo_client=RecordingNemoClient([]),
+        render_video=render_video,
+        validate_rendered_video=validate_video,
+    )
+
+    assert result.artifact_version == "v5"
+    assert (book_dir / "manifest-v5.json").is_file()
+    assert (project_root / "reports/batch-0001/0001-v5-media-qa.json").is_file()
+    assert v4_manifest.read_bytes() == b"immutable-v4-manifest\n"
+    assert v4_report.read_bytes() == b"immutable-v4-report\n"
+    outputs = {asset.logical_name: asset for asset in result.manifest.outputs}
+    normalized_names = {name for name in outputs if name.startswith("audio:")}
+    source_names = {name for name in outputs if name.startswith("audio-source:")}
+    query_names = {name for name in outputs if name.startswith("audio-query:")}
+    source_query_names = {
+        name for name in outputs if name.startswith("audio-source-query:")
+    }
+    assert len(normalized_names) == 7
+    assert len(source_names) == 7
+    assert len(query_names) == 7
+    assert len(source_query_names) == 7
+    audit_paths = {
+        name: artifact_root / outputs[name].uri
+        for name in query_names
+    }
+    assert validate_audio_provenance(artifact_root, audit_paths) == ()
+    for name, audit_path in audit_paths.items():
+        audit = json.loads(audit_path.read_text(encoding="utf-8"))
+        assert audit["schema_version"] == 2
+        source_path = artifact_root / audit["source_wav_uri"]
+        normalized_path = artifact_root / audit["normalized_wav_uri"]
+        source_query_path = artifact_root / audit["synthesis_query_uri"]
+        assert audit["source_wav_sha256"] == sha256_file(source_path)
+        assert audit["normalized_wav_sha256"] == sha256_file(normalized_path)
+        assert audit["synthesis_query_sha256"] == sha256_file(source_query_path)
+        stem = name.removeprefix("audio-query:")
+        assert outputs[f"audio-source:{stem}"].uri == audit["source_wav_uri"]
+        assert outputs[f"audio:{stem}"].uri == audit["normalized_wav_uri"]
+        assert outputs[f"audio-source-query:{stem}"].uri == audit["synthesis_query_uri"]
+
+
+@pytest.mark.parametrize("tampered_artifact", ["query", "source", "normalized"])
+def test_audio_provenance_qa_rejects_every_tampered_chain_link(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    tampered_artifact: str,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    media_qa = importlib.import_module("jgr.media_qa")
+    validate_audio_provenance = getattr(media_qa, "validate_audio_provenance", None)
+    assert validate_audio_provenance is not None
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+    result = media_pipeline.build_book_media(
+        book_dir=book_dir,
+        project_root=project_root,
+        artifact_root=artifact_root,
+        artifact_version="v5",
+        nemo_client=RecordingNemoClient([]),
+        render_video=render_video,
+        validate_rendered_video=validate_video,
+    )
+    outputs = {asset.logical_name: asset for asset in result.manifest.outputs}
+    query_name = "audio-query:guided-story:s01-l01"
+    query_path = artifact_root / outputs[query_name].uri
+    audit = json.loads(query_path.read_text(encoding="utf-8"))
+    if tampered_artifact == "query":
+        audit["query"]["text"] = "tampered"
+        query_path.write_text(
+            json.dumps(audit, ensure_ascii=False, sort_keys=True, indent=2) + "\n",
+            encoding="utf-8",
+        )
+    elif tampered_artifact == "source":
+        (artifact_root / audit["source_wav_uri"]).write_bytes(b"tampered source")
+    else:
+        (artifact_root / audit["normalized_wav_uri"]).write_bytes(b"tampered normalized")
+
+    errors = validate_audio_provenance(artifact_root, {query_name: query_path})
+
+    assert errors
+    assert any(query_name in error for error in errors)
+
+
+def test_identical_v5_retry_reuses_manifest_without_any_nemo_calls(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+    first = media_pipeline.build_book_media(
+        book_dir=book_dir,
+        project_root=project_root,
+        artifact_root=artifact_root,
+        artifact_version="v5",
+        nemo_client=RecordingNemoClient([]),
+        render_video=render_video,
+        validate_rendered_video=validate_video,
+    )
+    manifest_path = book_dir / "manifest-v5.json"
+    original_bytes = manifest_path.read_bytes()
+    original_sha256 = sha256_file(manifest_path)
+    fixed_timestamp = 1_700_000_000_000_000_000
+    os.utime(manifest_path, ns=(fixed_timestamp, fixed_timestamp))
+
+    class ForbiddenNemoClient:
+        def engine_version(self) -> str:
+            raise AssertionError("idempotent retry must not call Nemo")
+
+        def speakers(self) -> tuple[NemoSpeaker, ...]:
+            raise AssertionError("idempotent retry must not call Nemo")
+
+        def audio_query(self, text: str, style_id: int) -> dict[str, Any]:
+            raise AssertionError((text, style_id))
+
+        def synthesize(self, query: dict[str, Any], style_id: int) -> bytes:
+            raise AssertionError((query, style_id))
+
+    second = media_pipeline.build_book_media(
+        book_dir=book_dir,
+        project_root=project_root,
+        artifact_root=artifact_root,
+        artifact_version="v5",
+        nemo_client=ForbiddenNemoClient(),
+        render_video=render_video,
+        validate_rendered_video=validate_video,
+    )
+
+    assert second.manifest == first.manifest
+    assert second.preview_path == first.preview_path
+    assert second.final_path == first.final_path
+    assert manifest_path.read_bytes() == original_bytes
+    assert sha256_file(manifest_path) == original_sha256
+    assert manifest_path.stat().st_mtime_ns == fixed_timestamp
+
+
+def test_retry_after_pre_manifest_failure_reuses_durable_synthesis_cache(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    render_video, passing_validate = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+    first_events: list[str] = []
+
+    def reject_preview(
+        build: VideoBuild,
+        profile: object,
+        *,
+        evidence: object | None = None,
+    ) -> QaReport:
+        report = passing_validate(build, profile, evidence=evidence)
+        return replace(report, errors=("forced preview failure",)) if build.preview else report
+
+    with pytest.raises(ValueError, match="Preview video QA did not pass"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v5",
+            nemo_client=RecordingNemoClient(first_events),
+            render_video=render_video,
+            validate_rendered_video=reject_preview,
+        )
+    assert any(event.startswith("synthesize:") for event in first_events)
+    assert not (book_dir / "manifest-v5.json").exists()
+    second_events: list[str] = []
+
+    media_pipeline.build_book_media(
+        book_dir=book_dir,
+        project_root=project_root,
+        artifact_root=artifact_root,
+        artifact_version="v5",
+        nemo_client=RecordingNemoClient(second_events),
+        render_video=render_video,
+        validate_rendered_video=passing_validate,
+    )
+
+    assert not any(event.startswith(("query:", "synthesize:")) for event in second_events)
+    assert (book_dir / "manifest-v5.json").is_file()

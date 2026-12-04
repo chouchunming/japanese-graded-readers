@@ -143,6 +143,30 @@ def test_level_zero_rejects_noncanonical_romaji_characters(romaji: str) -> None:
     assert "romaji_format_invalid" in {issue.code for issue in report.errors}
 
 
+@pytest.mark.parametrize(
+    ("romaji", "expected_code"),
+    [
+        (None, "vocabulary_romaji_required"),
+        (" ", "vocabulary_romaji_required"),
+        ("tokei_", "vocabulary_romaji_format_invalid"),
+    ],
+)
+def test_level_zero_requires_canonical_vocabulary_romaji(
+    romaji: str | None,
+    expected_code: str,
+) -> None:
+    book = make_schema_two_book()
+    first = book.vocabulary[0].model_copy(update={"romaji": romaji})
+
+    report = validate_book(
+        book.model_copy(update={"vocabulary": (first, *book.vocabulary[1:])}),
+        load_level_profile("0A"),
+    )
+
+    issue = next(issue for issue in report.errors if issue.code == expected_code)
+    assert issue.path == "vocabulary[0].romaji"
+
+
 def test_level_zero_policy_errors_use_contract_paths() -> None:
     profile = load_level_profile("0A")
     schema_report = validate_book(make_book(), profile)

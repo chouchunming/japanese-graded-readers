@@ -336,6 +336,16 @@ def test_final_evidence_rejects_noncanonical_semantic_states(tmp_path: Path) -> 
     assert "Traditional Chinese subtitles reveal vocabulary too early" in (
         validate_final_evidence(early_zh_srt, profile)
     )
+    overlong_intro = replace(timeline.cues[4], audio_end_ms=8_500)
+    overlong_timeline = replace(
+        timeline,
+        cues=(*timeline.cues[:4], overlong_intro, *timeline.cues[5:]),
+    )
+    boundary_errors = validate_final_evidence(
+        replace(evidence, timeline=overlong_timeline),
+        profile,
+    )
+    assert "audio interval exceeds cue boundary: vocabulary:intro" in boundary_errors
 
 
 def test_final_qa_binds_sources_and_rendered_content(tmp_path: Path) -> None:

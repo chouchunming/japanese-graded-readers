@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from datetime import datetime
 from enum import StrEnum
 from typing import Any, Literal, Self
@@ -43,6 +44,13 @@ class LineSpec(FrozenModel):
     def required_text_must_not_be_blank(cls, value: str) -> str:
         if not value.strip():
             raise ValueError("blank required text")
+        return value
+
+    @field_validator("id")
+    @classmethod
+    def id_must_be_safe_and_separator_free(cls, value: str) -> str:
+        if re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", value) is None:
+            raise ValueError("line id must be a safe separator-free line ID")
         return value
 
     @field_validator("translation_zh_tw")
