@@ -986,33 +986,55 @@ def _validate_rendered_narration(
     return tuple(errors)
 
 
-def validate_video(
-    build: VideoBuild,
+def validate_technical_media(
+    path: Path,
     profile: VideoProfile,
     *,
-    evidence: FinalQaEvidence | None = None,
+    expected_duration_seconds: float,
 ) -> QaReport:
-    media = probe_media(build.output_path)
-    loudness = measure_loudness(build.output_path)
+    """Probe and validate the non-semantic final-media contract."""
+    media = probe_media(path)
+    loudness = measure_loudness(path)
     errors: list[str] = []
-    decode_error = _decode_error(build.output_path)
+    decode_error = _decode_error(path)
     if decode_error is not None:
         errors.append(decode_error)
-    black_intervals = _detect_black_intervals(build.output_path)
+    black_intervals = _detect_black_intervals(path)
+    malformed_black_interval = next(
+        (
+            interval
+            for interval in black_intervals
+            if len(interval) != 2
+            or not all(math.isfinite(value) for value in interval)
+            or interval[0] < 0
+            or interval[1] < interval[0]
+        ),
+        None,
+    )
+    if malformed_black_interval is not None:
+        errors.append(f"black interval is invalid: {malformed_black_interval}")
     if black_intervals:
         errors.append(f"unexpected black intervals: {black_intervals}")
-    if evidence is None:
-        if not build.preview:
-            errors.append("final QA evidence is required")
-    else:
-        if evidence.timeline.book_id != build.book_id:
-            errors.append("QA timeline book ID does not match the video build")
-        errors.extend(validate_final_evidence(evidence, profile))
-        errors.extend(_validate_build_provenance(build, evidence, profile))
-        errors.extend(_validate_rendered_frames(build.output_path, evidence, profile))
-        errors.extend(_validate_rendered_narration(build.output_path, evidence, profile))
-    expected_video_codec = "h264" if profile.video_codec == "libx264" else profile.video_codec
+
+    finite_measurements = {
+        "duration": media.duration_seconds,
+        "frame rate": media.fps,
+        "expected duration": expected_duration_seconds,
+        "integrated loudness": loudness.integrated_lufs,
+        "true peak": loudness.true_peak_dbtp,
+        "loudness range": loudness.loudness_range_lu,
+        "loudness threshold": loudness.threshold_lufs,
+    }
+    for label, value in finite_measurements.items():
+        if not math.isfinite(value):
+            errors.append(f"{label} is not finite")
+
+    expected_video_codec = (
+        "h264" if profile.video_codec == "libx264" else profile.video_codec
+    )
     checks = (
+        (media.video_streams == 1, f"video streams is {media.video_streams}"),
+        (media.audio_streams == 1, f"audio streams is {media.audio_streams}"),
         (media.video_codec == expected_video_codec, f"video codec is {media.video_codec}"),
         (media.pixel_format == profile.pixel_format, f"pixel format is {media.pixel_format}"),
         (
@@ -1025,10 +1047,10 @@ def validate_video(
         (media.audio_channels == 2, f"audio channels is {media.audio_channels}"),
         (media.faststart, "faststart atom is missing"),
         (
-            abs(media.duration_seconds - build.expected_duration_seconds) <= 1 / profile.fps,
+            abs(media.duration_seconds - expected_duration_seconds) <= 1 / profile.fps,
             (
                 f"duration is {media.duration_seconds:.3f}s; "
-                f"expected {build.expected_duration_seconds:.3f}s"
+                f"expected {expected_duration_seconds:.3f}s"
             ),
         ),
         (
@@ -1045,5 +1067,35 @@ def validate_video(
         media=media,
         loudness=loudness,
         black_intervals=black_intervals,
+        errors=tuple(errors),
+    )
+
+
+def validate_video(
+    build: VideoBuild,
+    profile: VideoProfile,
+    *,
+    evidence: FinalQaEvidence | None = None,
+) -> QaReport:
+    technical = validate_technical_media(
+        build.output_path,
+        profile,
+        expected_duration_seconds=build.expected_duration_seconds,
+    )
+    errors = list(technical.errors)
+    if evidence is None:
+        if not build.preview:
+            errors.append("final QA evidence is required")
+    else:
+        if evidence.timeline.book_id != build.book_id:
+            errors.append("QA timeline book ID does not match the video build")
+        errors.extend(validate_final_evidence(evidence, profile))
+        errors.extend(_validate_build_provenance(build, evidence, profile))
+        errors.extend(_validate_rendered_frames(build.output_path, evidence, profile))
+        errors.extend(_validate_rendered_narration(build.output_path, evidence, profile))
+    return QaReport(
+        media=technical.media,
+        loudness=technical.loudness,
+        black_intervals=technical.black_intervals,
         errors=tuple(errors),
     )

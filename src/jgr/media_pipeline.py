@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import math
 import re
 import tempfile
 from collections.abc import Callable, Mapping
@@ -43,6 +44,7 @@ from jgr.media_qa import (
     QaReport,
     advance_after_final_qa,
     validate_audio_provenance,
+    validate_technical_media,
     validate_video,
 )
 from jgr.models import AssetRef, BookSpec, BuildManifest, BuildState, TransitionEvidence
@@ -699,15 +701,296 @@ def _manifest_output_path(
     return _safe_relative_path(root, asset.uri, exists=True)
 
 
+def _expected_output_names(book: BookSpec) -> set[str]:
+    line_ids = [line.id for scene in book.scenes for line in scene.lines]
+    if len(line_ids) != len(set(line_ids)):
+        raise ValueError("Media output inventory requires globally unique line IDs")
+    audio_suffixes = {
+        *(f"guided-story:{line_id}" for line_id in line_ids),
+        *(f"listening-story:{line_id}" for line_id in line_ids),
+        "vocabulary:intro",
+        *(f"vocabulary:v{index:02}" for index in range(1, len(book.vocabulary) + 1)),
+    }
+    frame_keys = {
+        "cover",
+        *(f"guided-story:{line_id}" for line_id in line_ids),
+        "listening-transition",
+        *(f"listening-story:{line_id}" for line_id in line_ids),
+        "vocabulary:intro",
+        *(
+            f"vocabulary:{index:02}:{state}"
+            for index in range(1, len(book.vocabulary) + 1)
+            for state in ("prompt", "reveal")
+        ),
+        "credit",
+    }
+    return {
+        "preview",
+        "final",
+        "thumbnail",
+        "subtitle-ja",
+        "subtitle-zh-TW",
+        "media-qa",
+        *(f"{prefix}:{suffix}" for prefix in (
+            "audio",
+            "audio-query",
+            "audio-source",
+            "audio-source-query",
+        ) for suffix in audio_suffixes),
+        *(f"frame:{key}" for key in frame_keys),
+    }
+
+
+def _expected_audio_uri_pattern(
+    logical_name: str,
+    *,
+    book_id: str,
+    artifact_version: MediaArtifactVersion,
+) -> str:
+    prefixes = (
+        "audio-source-query:",
+        "audio-source:",
+        "audio-query:",
+        "audio:",
+    )
+    prefix = next(item for item in prefixes if logical_name.startswith(item))
+    suffix = logical_name.removeprefix(prefix)
+    category, clip_id = suffix.split(":", 1)
+    source = prefix in {"audio-source:", "audio-source-query:"}
+    query = prefix in {"audio-query:", "audio-source-query:"}
+    directory = category.replace("-", "_")
+    namespace = f"audio/{book_id}/{artifact_version}/"
+    if source:
+        namespace += "source/"
+    namespace += f"{directory}/{clip_id}-"
+    extension = r"\.query\.json" if query else r"\.wav"
+    return rf"{re.escape(namespace)}[0-9a-f]{{64}}{extension}"
+
+
+def _validate_output_namespace(
+    asset: AssetRef,
+    *,
+    book: BookSpec,
+    artifact_version: MediaArtifactVersion,
+) -> None:
+    exact_uris = {
+        "preview": f"video/{book.id}/{book.id}-preview-{artifact_version}.mp4",
+        "final": f"video/{book.id}/{book.id}-final-{artifact_version}.mp4",
+        "thumbnail": f"thumbnails/{book.id}-{artifact_version}.jpg",
+        "subtitle-ja": (
+            f"books/level-{book.level.lower()}/{book.batch}/{book.id}-{book.slug}/"
+            f"subtitles/{artifact_version}/ja.srt"
+        ),
+        "subtitle-zh-TW": (
+            f"books/level-{book.level.lower()}/{book.batch}/{book.id}-{book.slug}/"
+            f"subtitles/{artifact_version}/zh-TW.srt"
+        ),
+        "media-qa": f"reports/{book.batch}/{book.id}-{artifact_version}-media-qa.json",
+    }
+    expected_uri = exact_uris.get(asset.logical_name)
+    if expected_uri is not None:
+        matches = asset.uri == expected_uri
+    elif asset.logical_name.startswith("frame:"):
+        frame_key = asset.logical_name.removeprefix("frame:")
+        matches = asset.uri == (
+            f"video/{book.id}/{artifact_version}/frames/{frame_key}.png"
+        )
+    else:
+        pattern = _expected_audio_uri_pattern(
+            asset.logical_name,
+            book_id=book.id,
+            artifact_version=artifact_version,
+        )
+        matches = re.fullmatch(pattern, asset.uri) is not None
+    if not matches:
+        raise ValueError(
+            f"Immutable output is outside the {artifact_version} namespace: "
+            f"{asset.logical_name}"
+        )
+
+
+def _validate_manifest_history(
+    manifest: BuildManifest,
+    *,
+    outputs: Mapping[str, AssetRef],
+    input_snapshot: Mapping[str, str],
+    qa_uri: str,
+) -> None:
+    states = (
+        BuildState.CONTENT_VALIDATED,
+        BuildState.STORYBOARD_READY,
+        BuildState.ASSETS_READY,
+        BuildState.AUDIO_QC_PASSED,
+        BuildState.PREVIEW_RENDERED,
+        BuildState.FINAL_QC_PASSED,
+    )
+    if tuple(transition.to_state for transition in manifest.history) != states:
+        raise ValueError("Existing immutable manifest history is incomplete")
+    from_states = (BuildState.DRAFT, *states[:-1])
+    if tuple(transition.from_state for transition in manifest.history) != from_states:
+        raise ValueError("Existing immutable manifest history is discontinuous")
+    output_names = set(outputs)
+    asset_names = {
+        name for name in output_names if name == "thumbnail" or name.startswith("frame:")
+    }
+    audio_names = {
+        name
+        for name in output_names
+        if name.startswith(
+            ("audio:", "audio-query:", "audio-source:", "audio-source-query:")
+        )
+    }
+    expected_stage_names: tuple[set[str], ...] = (
+        set(),
+        set(),
+        asset_names,
+        audio_names,
+        output_names - {"final", "media-qa"},
+        output_names,
+    )
+    for transition, expected_names in zip(
+        manifest.history,
+        expected_stage_names,
+        strict=True,
+    ):
+        evidence = transition.evidence
+        evidence_outputs = {asset.logical_name: asset for asset in evidence.outputs}
+        if len(evidence_outputs) != len(evidence.outputs):
+            raise ValueError("Existing immutable manifest history has duplicate outputs")
+        if (
+            evidence.tool_version != "jgr 0.1.0"
+            or evidence.input_sha256 != dict(input_snapshot)
+            or evidence.qa_report != qa_uri
+        ):
+            raise ValueError("Existing immutable manifest history evidence is inconsistent")
+        if set(evidence_outputs) != expected_names or any(
+            evidence_outputs[name] != outputs[name] for name in expected_names
+        ):
+            raise ValueError("Existing immutable manifest history output inventory is inconsistent")
+
+
+def _strict_float(mapping: Mapping[str, object], key: str) -> float:
+    value = mapping.get(key)
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        raise TypeError(f"Existing media QA {key} is not numeric")
+    converted = float(value)
+    if not math.isfinite(converted):
+        raise ValueError(f"Existing media QA {key} is not finite")
+    return converted
+
+
+def _strict_int(mapping: Mapping[str, object], key: str) -> int:
+    value = mapping.get(key)
+    if type(value) is not int:
+        raise TypeError(f"Existing media QA {key} is not an integer")
+    return value
+
+
+def _stored_qa_report(
+    qa_value: Mapping[str, object],
+    *,
+    final_path: Path,
+) -> QaReport:
+    media_value = qa_value.get("media")
+    loudness_value = qa_value.get("loudness")
+    black_value = qa_value.get("black_intervals")
+    if (
+        not isinstance(media_value, dict)
+        or not isinstance(loudness_value, dict)
+        or not isinstance(black_value, list)
+    ):
+        raise TypeError("Existing media QA measurements are invalid")
+    media_strings = ("video_codec", "pixel_format", "audio_codec")
+    if any(type(media_value.get(key)) is not str for key in media_strings):
+        raise TypeError("Existing media QA codec measurements are invalid")
+    if type(media_value.get("faststart")) is not bool:
+        raise TypeError("Existing media QA faststart measurement is invalid")
+    intervals: list[tuple[float, float]] = []
+    for interval in black_value:
+        if not isinstance(interval, list) or len(interval) != 2:
+            raise TypeError("Existing media QA black intervals are invalid")
+        values = {"start": interval[0], "end": interval[1]}
+        start = _strict_float(values, "start")
+        end = _strict_float(values, "end")
+        if start < 0 or end < start:
+            raise ValueError("Existing media QA black intervals are invalid")
+        intervals.append((start, end))
+    return QaReport(
+        media=MediaReport(
+            path=final_path,
+            duration_seconds=_strict_float(media_value, "duration_seconds"),
+            video_streams=_strict_int(media_value, "video_streams"),
+            audio_streams=_strict_int(media_value, "audio_streams"),
+            video_codec=media_value["video_codec"],
+            pixel_format=media_value["pixel_format"],
+            width=_strict_int(media_value, "width"),
+            height=_strict_int(media_value, "height"),
+            fps=_strict_float(media_value, "fps"),
+            audio_codec=media_value["audio_codec"],
+            sample_rate=_strict_int(media_value, "sample_rate"),
+            audio_channels=_strict_int(media_value, "audio_channels"),
+            faststart=media_value["faststart"],
+        ),
+        loudness=LoudnessReport(
+            integrated_lufs=_strict_float(loudness_value, "integrated_lufs"),
+            true_peak_dbtp=_strict_float(loudness_value, "true_peak_dbtp"),
+            loudness_range_lu=_strict_float(loudness_value, "loudness_range_lu"),
+            threshold_lufs=_strict_float(loudness_value, "threshold_lufs"),
+        ),
+        black_intervals=tuple(intervals),
+        errors=(),
+    )
+
+
+def _qa_measurements_match(stored: QaReport, fresh: QaReport) -> bool:
+    stored_media = stored.media
+    fresh_media = fresh.media
+    exact_media_fields = (
+        "video_streams",
+        "audio_streams",
+        "video_codec",
+        "pixel_format",
+        "width",
+        "height",
+        "audio_codec",
+        "sample_rate",
+        "audio_channels",
+        "faststart",
+    )
+    if any(
+        getattr(stored_media, field) != getattr(fresh_media, field)
+        for field in exact_media_fields
+    ):
+        return False
+    if abs(stored_media.duration_seconds - fresh_media.duration_seconds) > 0.001:
+        return False
+    if abs(stored_media.fps - fresh_media.fps) > 0.001:
+        return False
+    stored_loudness = stored.loudness
+    fresh_loudness = fresh.loudness
+    if any(
+        abs(getattr(stored_loudness, field) - getattr(fresh_loudness, field)) > 0.01
+        for field in (
+            "integrated_lufs",
+            "true_peak_dbtp",
+            "loudness_range_lu",
+            "threshold_lufs",
+        )
+    ):
+        return False
+    return stored.black_intervals == fresh.black_intervals
+
+
 def _load_reusable_media_result(
     *,
     manifest_path: Path,
-    book_id: str,
+    book: BookSpec,
     artifact_version: MediaArtifactVersion,
     legacy_sha256: str,
     input_snapshot: Mapping[str, str],
     artifact_root: Path,
     project_root: Path,
+    profile: VideoProfile,
 ) -> MediaPipelineResult | None:
     if not manifest_path.exists():
         return None
@@ -717,35 +1000,40 @@ def _load_reusable_media_result(
         raise ValueError(f"Existing immutable manifest is invalid: {manifest_path}") from error
     if (
         manifest.schema_version != 2
-        or manifest.book_id != book_id
+        or manifest.book_id != book.id
         or manifest.artifact_version != artifact_version
         or manifest.state is not BuildState.FINAL_QC_PASSED
         or manifest.supersedes_manifest_sha256 != legacy_sha256
     ):
         raise ArtifactCollisionError(
-            f"Existing immutable manifest does not match {book_id} {artifact_version}"
+            f"Existing immutable manifest does not match {book.id} {artifact_version}"
         )
     if manifest.input_sha256 != dict(input_snapshot):
         raise ArtifactCollisionError(
-            f"Existing immutable manifest inputs differ for {book_id} {artifact_version}; "
+            f"Existing immutable manifest inputs differ for {book.id} {artifact_version}; "
             "use a new artifact version"
         )
     outputs = {asset.logical_name: asset for asset in manifest.outputs}
     if len(outputs) != len(manifest.outputs):
         raise ValueError("Existing immutable manifest contains duplicate output names")
-    required = {
-        "preview",
-        "final",
-        "thumbnail",
-        "subtitle-ja",
-        "subtitle-zh-TW",
-        "media-qa",
-    }
-    missing = sorted(required - set(outputs))
-    if missing:
-        raise ValueError(
-            f"Existing immutable manifest is missing outputs: {', '.join(missing)}"
+    expected_output_names = _expected_output_names(book)
+    if set(outputs) != expected_output_names:
+        raise ValueError("Existing immutable manifest output inventory is not exact")
+    for asset in outputs.values():
+        _validate_output_namespace(
+            asset,
+            book=book,
+            artifact_version=artifact_version,
         )
+    qa_uri = outputs["media-qa"].uri
+    if manifest.qa_report != qa_uri:
+        raise ValueError("Existing immutable manifest QA report URI is inconsistent")
+    _validate_manifest_history(
+        manifest,
+        outputs=outputs,
+        input_snapshot=input_snapshot,
+        qa_uri=qa_uri,
+    )
     output_paths: dict[str, Path] = {}
     for name, asset in outputs.items():
         try:
@@ -770,6 +1058,29 @@ def _load_reusable_media_result(
         raise ValueError(
             "Audio provenance QA did not pass: " + "; ".join(provenance_errors)
         )
+    for name, audit_path in sorted(audit_paths.items()):
+        try:
+            audit = json.loads(audit_path.read_text(encoding="utf-8"))
+        except (OSError, UnicodeError, json.JSONDecodeError) as error:
+            raise ValueError(f"Audio provenance audit is invalid: {name}") from error
+        if not isinstance(audit, dict):
+            raise TypeError(f"Audio provenance audit is invalid: {name}")
+        suffix = name.removeprefix("audio-query:")
+        crosslinks = (
+            ("source_wav_uri", "source_wav_sha256", f"audio-source:{suffix}"),
+            ("normalized_wav_uri", "normalized_wav_sha256", f"audio:{suffix}"),
+            (
+                "synthesis_query_uri",
+                "synthesis_query_sha256",
+                f"audio-source-query:{suffix}",
+            ),
+        )
+        for uri_field, hash_field, linked_name in crosslinks:
+            linked = outputs[linked_name]
+            if audit.get(uri_field) != linked.uri or audit.get(hash_field) != linked.sha256:
+                raise ValueError(
+                    f"Audio provenance does not match manifest output: {name}"
+                )
 
     qa_report_path = output_paths["media-qa"]
     try:
@@ -779,7 +1090,8 @@ def _load_reusable_media_result(
     if not isinstance(qa_value, dict):
         raise TypeError(f"Existing media QA report is invalid: {qa_report_path}")
     if (
-        qa_value.get("book_id") != book_id
+        qa_value.get("schema_version") != 1
+        or qa_value.get("book_id") != book.id
         or qa_value.get("artifact_version") != artifact_version
         or qa_value.get("passed") is not True
         or qa_value.get("errors") != []
@@ -795,46 +1107,27 @@ def _load_reusable_media_result(
         if output.get("path") != asset.uri or output.get("sha256") != asset.sha256:
             raise ValueError(f"Existing media QA output does not match the manifest: {name}")
 
-    media = qa_value.get("media")
-    loudness = qa_value.get("loudness")
-    black_intervals = qa_value.get("black_intervals")
-    if not isinstance(media, dict) or not isinstance(loudness, dict) or not isinstance(
-        black_intervals, list
+    qa_report = _stored_qa_report(qa_value, final_path=output_paths["final"])
+    report_duration = _strict_float(qa_value, "duration_seconds")
+    metadata_duration = _strict_float(manifest.metadata, "duration_seconds")
+    if manifest.metadata.get("qa_passed") is not True:
+        raise ValueError("Existing immutable manifest QA metadata did not pass")
+    if (
+        abs(report_duration - qa_report.media.duration_seconds) > 0.001
+        or abs(metadata_duration - qa_report.media.duration_seconds) > 0.001
     ):
-        raise TypeError("Existing media QA measurements are invalid")
-    qa_report = QaReport(
-        media=MediaReport(
-            path=output_paths["final"],
-            duration_seconds=float(media["duration_seconds"]),
-            video_streams=int(media["video_streams"]),
-            audio_streams=int(media["audio_streams"]),
-            video_codec=str(media["video_codec"]),
-            pixel_format=str(media["pixel_format"]),
-            width=int(media["width"]),
-            height=int(media["height"]),
-            fps=float(media["fps"]),
-            audio_codec=str(media["audio_codec"]),
-            sample_rate=int(media["sample_rate"]),
-            audio_channels=int(media["audio_channels"]),
-            faststart=bool(media["faststart"]),
-        ),
-        loudness=LoudnessReport(
-            integrated_lufs=float(loudness["integrated_lufs"]),
-            true_peak_dbtp=float(loudness["true_peak_dbtp"]),
-            loudness_range_lu=float(loudness["loudness_range_lu"]),
-            threshold_lufs=float(loudness["threshold_lufs"]),
-        ),
-        black_intervals=tuple(
-            (float(interval[0]), float(interval[1]))
-            for interval in black_intervals
-            if isinstance(interval, list) and len(interval) == 2
-        ),
-        errors=(),
+        raise ValueError("Existing media QA duration metadata is inconsistent")
+    fresh_qa = validate_technical_media(
+        output_paths["final"],
+        profile,
+        expected_duration_seconds=metadata_duration,
     )
-    if len(qa_report.black_intervals) != len(black_intervals):
-        raise ValueError("Existing media QA black intervals are invalid")
+    if not fresh_qa.passed:
+        raise ValueError("Fresh technical media QA did not pass: " + "; ".join(fresh_qa.errors))
+    if not _qa_measurements_match(qa_report, fresh_qa):
+        raise ValueError("Existing media QA measurements do not match fresh measurements")
     return MediaPipelineResult(
-        book_id=book_id,
+        book_id=book.id,
         artifact_version=artifact_version,
         preview_path=output_paths["preview"],
         final_path=output_paths["final"],
@@ -928,15 +1221,17 @@ def build_book_media(
         codes = ", ".join(issue.code for issue in validation.errors)
         raise ValueError(f"Book failed level validation: {codes}")
 
+    profile = load_video_profile(project_root / "config/video.yaml")
     manifest_path = book_dir / f"manifest-{artifact_version}.json"
     reusable = _load_reusable_media_result(
         manifest_path=manifest_path,
-        book_id=book.id,
+        book=book,
         artifact_version=artifact_version,
         legacy_sha256=legacy_sha256,
         input_snapshot=input_snapshot,
         artifact_root=artifact_root,
         project_root=project_root,
+        profile=profile,
     )
     if reusable is not None:
         return reusable
@@ -958,7 +1253,6 @@ def build_book_media(
             approved_root=artifact_root,
         )
 
-    profile = load_video_profile(project_root / "config/video.yaml")
     font_bundle = FontBundle.from_project_root(project_root)
     cast = load_voice_cast(project_root / "config/voice-cast.yaml")
     validate_voice_cast_against_engine(

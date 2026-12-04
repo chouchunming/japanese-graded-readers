@@ -98,6 +98,83 @@ def test_probe_media_reports_the_approved_synthetic_fixture(tmp_path: Path) -> N
     assert loudness.true_peak_dbtp <= 0
 
 
+@pytest.mark.parametrize(
+    ("failure_case", "expected_error"),
+    [
+        ("dimensions", "frame size is 1x1"),
+        ("codec", "video codec is vp9"),
+        ("faststart", "faststart atom is missing"),
+        ("loudness", "integrated loudness is 999.00 LUFS"),
+        ("peak", "true peak is 999.00 dBTP"),
+        ("black", "unexpected black intervals"),
+        ("decode", "decode failed"),
+        ("nonfinite", "duration is not finite"),
+    ],
+)
+def test_technical_media_validation_rejects_fresh_contract_failures(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    failure_case: str,
+    expected_error: str,
+) -> None:
+    media_qa = importlib.import_module("jgr.media_qa")
+    validate_technical_media = getattr(media_qa, "validate_technical_media", None)
+    assert validate_technical_media is not None
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    media = media_qa.MediaReport(
+        path=tmp_path / "final.mp4",
+        duration_seconds=10.0,
+        video_streams=1,
+        audio_streams=1,
+        video_codec="h264",
+        pixel_format="yuv420p",
+        width=1920,
+        height=1080,
+        fps=30.0,
+        audio_codec="aac",
+        sample_rate=48_000,
+        audio_channels=2,
+        faststart=True,
+    )
+    loudness = media_qa.LoudnessReport(
+        integrated_lufs=-16.0,
+        true_peak_dbtp=-1.5,
+        loudness_range_lu=1.0,
+        threshold_lufs=-26.0,
+    )
+    black_intervals: tuple[tuple[float, float], ...] = ()
+    decode_error: str | None = None
+    if failure_case == "dimensions":
+        media = replace(media, width=1, height=1)
+    elif failure_case == "codec":
+        media = replace(media, video_codec="vp9")
+    elif failure_case == "faststart":
+        media = replace(media, faststart=False)
+    elif failure_case == "loudness":
+        loudness = replace(loudness, integrated_lufs=999.0)
+    elif failure_case == "peak":
+        loudness = replace(loudness, true_peak_dbtp=999.0)
+    elif failure_case == "black":
+        black_intervals = ((0.0, 1.0),)
+    elif failure_case == "decode":
+        decode_error = "decode failed"
+    else:
+        media = replace(media, duration_seconds=math.nan)
+    monkeypatch.setattr(media_qa, "probe_media", lambda _: media)
+    monkeypatch.setattr(media_qa, "measure_loudness", lambda _: loudness)
+    monkeypatch.setattr(media_qa, "_decode_error", lambda _: decode_error)
+    monkeypatch.setattr(media_qa, "_detect_black_intervals", lambda _: black_intervals)
+
+    report = validate_technical_media(
+        media.path,
+        profile,
+        expected_duration_seconds=10.0,
+    )
+
+    assert not report.passed
+    assert any(expected_error in error for error in report.errors)
+
+
 def _write_sine_wav(path: Path, *, seconds: float = 1.0) -> None:
     sample_count = round(48_000 * seconds)
     phase = 0.0
