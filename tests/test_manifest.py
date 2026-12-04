@@ -1,6 +1,8 @@
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from threading import Barrier
 
 import pytest
 
@@ -47,9 +49,12 @@ def test_new_revision_manifest_never_mutates_or_replaces_legacy_bytes(tmp_path: 
     install_new_manifest(revision, destination)
     assert legacy.read_bytes() == legacy_before
     assert BuildManifest.model_validate_json(destination.read_text()).artifact_version == "v4"
+    installed_before = destination.read_bytes()
     different = revision.model_copy(update={"metadata": {"changed": True}})
     with pytest.raises(ArtifactCollisionError, match="different SHA-256"):
         install_new_manifest(different, destination)
+    assert destination.read_bytes() == installed_before
+    assert {path.name for path in tmp_path.iterdir()} == {"manifest.json", "manifest-v4.json"}
 
 
 def test_new_manifest_install_reuses_identical_stable_bytes_and_cleans_candidate(
@@ -65,6 +70,76 @@ def test_new_manifest_install_reuses_identical_stable_bytes_and_cleans_candidate
     assert installed_before == dump_stable_json(manifest).encode("utf-8")
     assert destination.read_bytes() == installed_before
     assert list(destination.parent.iterdir()) == [destination]
+
+
+def test_concurrent_same_hash_manifest_installers_reuse_one_immutable_destination(
+    tmp_path: Path,
+) -> None:
+    worker_count = 8
+    destination = tmp_path / "manifest-v4.json"
+    manifest = BuildManifest(schema_version=2, book_id="0001", artifact_version="v4")
+    first_barrier = Barrier(worker_count)
+
+    def install_first_contender(_: int) -> int:
+        first_barrier.wait()
+        install_new_manifest(manifest, destination)
+        return destination.stat().st_ino
+
+    with ThreadPoolExecutor(max_workers=worker_count) as executor:
+        first_inodes = tuple(executor.map(install_first_contender, range(worker_count)))
+
+    installed_before = destination.read_bytes()
+    installed_inode = destination.stat().st_ino
+    reuse_barrier = Barrier(worker_count)
+
+    def install_reuse_contender(_: int) -> int:
+        reuse_barrier.wait()
+        install_new_manifest(manifest, destination)
+        return destination.stat().st_ino
+
+    with ThreadPoolExecutor(max_workers=worker_count) as executor:
+        reused_inodes = tuple(executor.map(install_reuse_contender, range(worker_count)))
+
+    assert set(first_inodes) == {installed_inode}
+    assert set(reused_inodes) == {installed_inode}
+    assert installed_before == dump_stable_json(manifest).encode("utf-8")
+    assert destination.read_bytes() == installed_before
+    assert list(tmp_path.iterdir()) == [destination]
+
+
+def test_concurrent_different_hash_manifest_installers_never_replace_winner(
+    tmp_path: Path,
+) -> None:
+    worker_count = 8
+    destination = tmp_path / "manifest-v4.json"
+    contenders = tuple(
+        BuildManifest(
+            schema_version=2,
+            book_id="0001",
+            artifact_version="v4",
+            metadata={"contender": index},
+        )
+        for index in range(worker_count)
+    )
+    contender_bytes = tuple(dump_stable_json(contender).encode("utf-8") for contender in contenders)
+    barrier = Barrier(worker_count)
+
+    def install_contender(contender: BuildManifest) -> str:
+        barrier.wait()
+        try:
+            install_new_manifest(contender, destination)
+        except ArtifactCollisionError:
+            return "collision"
+        return "installed"
+
+    with ThreadPoolExecutor(max_workers=worker_count) as executor:
+        outcomes = tuple(executor.map(install_contender, contenders))
+
+    assert outcomes.count("installed") == 1
+    assert outcomes.count("collision") == worker_count - 1
+    winner_index = outcomes.index("installed")
+    assert destination.read_bytes() == contender_bytes[winner_index]
+    assert list(tmp_path.iterdir()) == [destination]
 
 
 def test_manifest_accepts_only_the_next_state() -> None:
