@@ -1,16 +1,20 @@
 from __future__ import annotations
 
+import errno
+import fcntl
 import hashlib
 import os
+import secrets
 import stat
-import tempfile
+from contextlib import ExitStack
 from dataclasses import dataclass
 from pathlib import Path, PurePosixPath
 from typing import Literal
 
-from jgr.io import load_book
-from jgr.manifest import ArtifactCollisionError, sha256_file
-from jgr.models import AssetRef, BuildManifest, BuildState
+import yaml
+
+from jgr.manifest import ArtifactCollisionError
+from jgr.models import AssetRef, BookSpec, BuildManifest, BuildState
 
 YouTubeVisibility = Literal["public", "unlisted"]
 
@@ -35,68 +39,236 @@ class YouTubeBundleResult:
     files: tuple[Path, ...]
 
 
+@dataclass(frozen=True)
+class _VerifiedSource:
+    asset: AssetRef
+    descriptor: int
+
+
 def _absolute_without_resolving(path: Path) -> Path:
     return Path(os.path.abspath(path))
 
 
-def _reject_symlink_components(path: Path) -> None:
+def _directory_flags() -> int:
+    return (
+        os.O_RDONLY
+        | getattr(os, "O_CLOEXEC", 0)
+        | getattr(os, "O_DIRECTORY", 0)
+        | getattr(os, "O_NOFOLLOW", 0)
+    )
+
+
+def _regular_read_flags() -> int:
+    return os.O_RDONLY | getattr(os, "O_CLOEXEC", 0) | getattr(os, "O_NOFOLLOW", 0)
+
+
+def _raise_anchored_path_error(error: OSError, *, label: str) -> None:
+    if error.errno in {errno.ELOOP, errno.ENOTDIR}:
+        raise ValueError(f"{label} is symlinked or changed during access") from error
+    if error.errno == errno.ENOENT:
+        raise ValueError(f"Missing {label}") from error
+    raise error
+
+
+def _open_directory_at(parent_descriptor: int, name: str, *, label: str) -> int:
+    try:
+        descriptor = os.open(
+            name,
+            _directory_flags(),
+            dir_fd=parent_descriptor,
+        )
+    except OSError as error:
+        _raise_anchored_path_error(error, label=label)
+        raise AssertionError("unreachable")
+    if not stat.S_ISDIR(os.fstat(descriptor).st_mode):
+        os.close(descriptor)
+        raise ValueError(f"{label} must be a directory")
+    return descriptor
+
+
+def _open_absolute_directory(path: Path, *, label: str) -> tuple[Path, int]:
     absolute = _absolute_without_resolving(path)
-    current = Path(absolute.anchor)
-    for part in absolute.parts[1:]:
-        current /= part
-        try:
-            mode = current.lstat().st_mode
-        except FileNotFoundError:
-            break
-        if stat.S_ISLNK(mode):
-            raise ValueError(f"Symlinked paths are not accepted: {current}")
-
-
-def _resolve_directory(path: Path, *, label: str) -> Path:
-    _reject_symlink_components(path)
-    resolved = path.resolve(strict=True)
-    if not resolved.is_dir():
-        raise ValueError(f"{label} must be a directory: {path}")
-    return resolved
-
-
-def _require_contained(path: Path, *, root: Path, label: str) -> None:
     try:
-        path.relative_to(root)
+        descriptor = os.open(absolute.anchor, _directory_flags())
+    except OSError as error:
+        _raise_anchored_path_error(error, label=label)
+        raise AssertionError("unreachable")
+    try:
+        for index, part in enumerate(absolute.parts[1:], start=1):
+            next_descriptor = _open_directory_at(
+                descriptor,
+                part,
+                label=f"{label} component {'/'.join(absolute.parts[1 : index + 1])}",
+            )
+            os.close(descriptor)
+            descriptor = next_descriptor
+    except BaseException:
+        os.close(descriptor)
+        raise
+    return absolute, descriptor
+
+
+def _open_relative_directory(
+    root_descriptor: int,
+    parts: tuple[str, ...],
+    *,
+    label: str,
+) -> int:
+    descriptor = os.dup(root_descriptor)
+    try:
+        for index, part in enumerate(parts, start=1):
+            next_descriptor = _open_directory_at(
+                descriptor,
+                part,
+                label=f"{label} component {'/'.join(parts[:index])}",
+            )
+            os.close(descriptor)
+            descriptor = next_descriptor
+    except BaseException:
+        os.close(descriptor)
+        raise
+    return descriptor
+
+
+def _open_or_create_directory_at(
+    parent_descriptor: int,
+    name: str,
+    *,
+    label: str,
+    mode: int = 0o755,
+) -> int:
+    try:
+        return _open_directory_at(parent_descriptor, name, label=label)
     except ValueError as error:
-        raise ValueError(f"{label} must resolve under {root}") from error
-
-
-def _resolve_regular_file(path: Path, *, root: Path, label: str) -> Path:
-    _reject_symlink_components(path)
+        if not str(error).startswith("Missing "):
+            raise
     try:
-        resolved = path.resolve(strict=True)
-    except FileNotFoundError as error:
-        raise ValueError(f"Missing {label}: {path}") from error
-    _require_contained(resolved, root=root, label=label)
-    if not resolved.is_file() or not stat.S_ISREG(resolved.stat().st_mode):
-        raise ValueError(f"{label} must be a regular file: {path}")
-    return resolved
+        os.mkdir(name, mode=mode, dir_fd=parent_descriptor)
+    except FileExistsError:
+        pass
+    return _open_directory_at(parent_descriptor, name, label=label)
 
 
-def _resolve_manifest_uri(*, root: Path, asset: AssetRef) -> Path:
+def _open_or_create_absolute_directory(path: Path, *, label: str) -> tuple[Path, int]:
+    absolute = _absolute_without_resolving(path)
+    descriptor = os.open(absolute.anchor, _directory_flags())
+    try:
+        for index, part in enumerate(absolute.parts[1:], start=1):
+            next_descriptor = _open_or_create_directory_at(
+                descriptor,
+                part,
+                label=f"{label} component {'/'.join(absolute.parts[1 : index + 1])}",
+            )
+            os.close(descriptor)
+            descriptor = next_descriptor
+    except BaseException:
+        os.close(descriptor)
+        raise
+    return absolute, descriptor
+
+
+def _open_or_create_relative_directory(
+    root_descriptor: int,
+    parts: tuple[str, ...],
+    *,
+    label: str,
+) -> int:
+    descriptor = os.dup(root_descriptor)
+    try:
+        for index, part in enumerate(parts, start=1):
+            next_descriptor = _open_or_create_directory_at(
+                descriptor,
+                part,
+                label=f"{label} component {'/'.join(parts[:index])}",
+            )
+            os.close(descriptor)
+            descriptor = next_descriptor
+    except BaseException:
+        os.close(descriptor)
+        raise
+    return descriptor
+
+
+def _open_relative_regular_file(
+    root_descriptor: int,
+    parts: tuple[str, ...],
+    *,
+    label: str,
+) -> int:
+    if not parts:
+        raise ValueError(f"Missing {label}")
+    parent_descriptor = _open_relative_directory(
+        root_descriptor,
+        parts[:-1],
+        label=label,
+    )
+    try:
+        try:
+            descriptor = os.open(
+                parts[-1],
+                _regular_read_flags(),
+                dir_fd=parent_descriptor,
+            )
+        except OSError as error:
+            _raise_anchored_path_error(error, label=label)
+            raise AssertionError("unreachable")
+    finally:
+        os.close(parent_descriptor)
+    if not stat.S_ISREG(os.fstat(descriptor).st_mode):
+        os.close(descriptor)
+        raise ValueError(f"{label} must be a regular file")
+    return descriptor
+
+
+def _read_descriptor(descriptor: int) -> bytes:
+    os.lseek(descriptor, 0, os.SEEK_SET)
+    chunks: list[bytes] = []
+    while chunk := os.read(descriptor, 1024 * 1024):
+        chunks.append(chunk)
+    os.lseek(descriptor, 0, os.SEEK_SET)
+    return b"".join(chunks)
+
+
+def _read_relative_file(
+    root_descriptor: int,
+    parts: tuple[str, ...],
+    *,
+    label: str,
+) -> bytes:
+    descriptor = _open_relative_regular_file(root_descriptor, parts, label=label)
+    try:
+        return _read_descriptor(descriptor)
+    finally:
+        os.close(descriptor)
+
+
+def _decode_utf8(payload: bytes, *, label: str) -> str:
+    try:
+        return payload.decode("utf-8")
+    except UnicodeDecodeError as error:
+        raise ValueError(f"{label} must be valid UTF-8") from error
+
+
+def _load_book(payload: bytes) -> BookSpec:
+    data = yaml.safe_load(_decode_utf8(payload, label="book specification"))
+    if not isinstance(data, dict):
+        raise ValueError("Expected a YAML mapping in book specification")  # noqa: TRY004
+    return BookSpec.model_validate(data)
+
+
+def _require_safe_component(value: str, *, label: str) -> None:
+    if not value or value in {".", ".."} or "/" in value or "\\" in value:
+        raise ValueError(f"{label} must be a single path component")
+
+
+def _relative_uri_parts(asset: AssetRef) -> tuple[str, ...]:
     uri = asset.uri
     uri_path = PurePosixPath(uri)
     if not uri or "\\" in uri or uri_path.is_absolute() or ".." in uri_path.parts:
         raise ValueError(
             f"Artifact path for {asset.logical_name} must be relative and cannot traverse"
         )
-    candidate = root.joinpath(*uri_path.parts)
-    return _resolve_regular_file(
-        candidate,
-        root=root,
-        label=f"manifest output {asset.logical_name}",
-    )
-
-
-def _require_safe_component(value: str, *, label: str) -> None:
-    if not value or value in {".", ".."} or "/" in value or "\\" in value:
-        raise ValueError(f"{label} must be a single path component")
+    return uri_path.parts
 
 
 def _load_required_outputs(manifest: BuildManifest) -> dict[str, AssetRef]:
@@ -113,47 +285,45 @@ def _load_required_outputs(manifest: BuildManifest) -> dict[str, AssetRef]:
     return selected
 
 
-def _verify_source(asset: AssetRef, path: Path) -> None:
-    actual_size = path.stat().st_size
+def _sha256_descriptor(descriptor: int) -> str:
+    digest = hashlib.sha256()
+    os.lseek(descriptor, 0, os.SEEK_SET)
+    while chunk := os.read(descriptor, 1024 * 1024):
+        digest.update(chunk)
+    os.lseek(descriptor, 0, os.SEEK_SET)
+    return digest.hexdigest()
+
+
+def _verify_source(asset: AssetRef, descriptor: int) -> None:
+    actual_size = os.fstat(descriptor).st_size
     if actual_size != asset.size_bytes:
         raise ValueError(
             f"Manifest output {asset.logical_name} size drift: "
             f"expected {asset.size_bytes}, received {actual_size}"
         )
-    actual_sha256 = sha256_file(path)
-    if actual_sha256 != asset.sha256:
+    if _sha256_descriptor(descriptor) != asset.sha256:
         raise ValueError(f"Manifest output {asset.logical_name} SHA-256 drift")
 
 
-def _read_utf8(path: Path, *, label: str) -> tuple[bytes, str]:
-    payload = path.read_bytes()
-    try:
-        return payload, payload.decode("utf-8")
-    except UnicodeDecodeError as error:
-        raise ValueError(f"{label} must be valid UTF-8") from error
-
-
-def _load_metadata(metadata_dir: Path, *, book_dir: Path) -> tuple[bytes, bytes]:
-    title_path = _resolve_regular_file(
-        metadata_dir / "title.txt",
-        root=book_dir,
+def _load_metadata(book_descriptor: int, *, artifact_version: str) -> tuple[bytes, bytes]:
+    metadata_parts = ("youtube", artifact_version)
+    title_bytes = _read_relative_file(
+        book_descriptor,
+        (*metadata_parts, "title.txt"),
         label="YouTube title",
     )
-    description_path = _resolve_regular_file(
-        metadata_dir / "description.txt",
-        root=book_dir,
+    description_bytes = _read_relative_file(
+        book_descriptor,
+        (*metadata_parts, "description.txt"),
         label="YouTube description",
     )
-    title_bytes, title = _read_utf8(title_path, label="YouTube title")
-    description_bytes, description = _read_utf8(
-        description_path,
-        label="YouTube description",
-    )
+    title = _decode_utf8(title_bytes, label="YouTube title")
+    description = _decode_utf8(description_bytes, label="YouTube description")
     if (
         not title_bytes.endswith(b"\n")
         or title_bytes.endswith(b"\n\n")
         or b"\r" in title_bytes
-        or title.count("\n") != 1
+        or len(title.splitlines()) != 1
         or not title.removesuffix("\n").strip()
     ):
         raise ValueError("YouTube title must be one nonblank line ending in one newline")
@@ -202,100 +372,268 @@ def _checklist_bytes(
     return content.encode("utf-8")
 
 
-def _write_synced(path: Path, payload: bytes) -> None:
-    with path.open("xb") as handle:
-        handle.write(payload)
-        handle.flush()
-        os.fsync(handle.fileno())
+def _open_new_file(directory_descriptor: int, name: str) -> int:
+    return os.open(
+        name,
+        os.O_WRONLY
+        | os.O_CREAT
+        | os.O_EXCL
+        | getattr(os, "O_CLOEXEC", 0)
+        | getattr(os, "O_NOFOLLOW", 0),
+        0o600,
+        dir_fd=directory_descriptor,
+    )
 
 
-def _copy_verified_source(source: Path, destination: Path, asset: AssetRef) -> None:
-    flags = os.O_RDONLY | getattr(os, "O_NOFOLLOW", 0)
-    source_fd = os.open(source, flags)
-    digest = hashlib.sha256()
-    copied = 0
+def _write_synced(directory_descriptor: int, name: str, payload: bytes) -> None:
+    descriptor = _open_new_file(directory_descriptor, name)
     try:
-        source_stat = os.fstat(source_fd)
-        if not stat.S_ISREG(source_stat.st_mode):
-            raise ValueError(f"Manifest output {asset.logical_name} is not a regular file")
-        with (
-            os.fdopen(source_fd, "rb", closefd=False) as source_handle,
-            destination.open("xb") as destination_handle,
-        ):
-            for chunk in iter(lambda: source_handle.read(1024 * 1024), b""):
-                destination_handle.write(chunk)
-                digest.update(chunk)
-                copied += len(chunk)
-            destination_handle.flush()
-            os.fsync(destination_handle.fileno())
-        final_stat = os.fstat(source_fd)
-    finally:
-        os.close(source_fd)
-    if (
-        source_stat.st_dev != final_stat.st_dev
-        or source_stat.st_ino != final_stat.st_ino
-        or source_stat.st_size != final_stat.st_size
-        or copied != asset.size_bytes
-    ):
-        raise ValueError(f"Manifest output {asset.logical_name} size drift during copy")
-    if digest.hexdigest() != asset.sha256:
-        raise ValueError(f"Manifest output {asset.logical_name} SHA-256 drift during copy")
-
-
-def _fsync_directory(path: Path) -> None:
-    descriptor = os.open(path, os.O_RDONLY | getattr(os, "O_DIRECTORY", 0))
-    try:
+        view = memoryview(payload)
+        while view:
+            written = os.write(descriptor, view)
+            view = view[written:]
         os.fsync(descriptor)
     finally:
         os.close(descriptor)
 
 
-def _files_equal(left: Path, right: Path) -> bool:
-    if left.stat().st_size != right.stat().st_size:
-        return False
-    with left.open("rb") as left_handle, right.open("rb") as right_handle:
-        while True:
-            left_chunk = left_handle.read(1024 * 1024)
-            right_chunk = right_handle.read(1024 * 1024)
-            if left_chunk != right_chunk:
-                return False
-            if not left_chunk:
-                return True
+def _copy_verified_source(
+    source: _VerifiedSource,
+    destination_descriptor: int,
+    destination_name: str,
+) -> None:
+    source_stat = os.fstat(source.descriptor)
+    destination = _open_new_file(destination_descriptor, destination_name)
+    digest = hashlib.sha256()
+    copied = 0
+    try:
+        os.lseek(source.descriptor, 0, os.SEEK_SET)
+        while chunk := os.read(source.descriptor, 1024 * 1024):
+            view = memoryview(chunk)
+            while view:
+                written = os.write(destination, view)
+                view = view[written:]
+            digest.update(chunk)
+            copied += len(chunk)
+        os.fsync(destination)
+        final_stat = os.fstat(source.descriptor)
+        os.lseek(source.descriptor, 0, os.SEEK_SET)
+    finally:
+        os.close(destination)
+    if (
+        source_stat.st_dev != final_stat.st_dev
+        or source_stat.st_ino != final_stat.st_ino
+        or source_stat.st_size != final_stat.st_size
+        or copied != source.asset.size_bytes
+    ):
+        raise ValueError(f"Manifest output {source.asset.logical_name} size drift during copy")
+    if digest.hexdigest() != source.asset.sha256:
+        raise ValueError(f"Manifest output {source.asset.logical_name} SHA-256 drift during copy")
 
 
-def _require_identical_bundle(staged: Path, installed: Path) -> None:
-    if installed.is_symlink() or not installed.is_dir():
-        raise ArtifactCollisionError(f"YouTube bundle collision at {installed}")
-    expected_names = {path.name for path in staged.iterdir()}
-    installed_names = {path.name for path in installed.iterdir()}
-    if installed_names != expected_names:
-        raise ArtifactCollisionError(
-            f"YouTube bundle inventory collision at {installed}"
-        )
-    for name in sorted(expected_names):
-        staged_path = staged / name
-        installed_path = installed / name
-        if installed_path.is_symlink() or not installed_path.is_file():
-            raise ArtifactCollisionError(f"YouTube bundle collision at {installed_path}")
-        if not _files_equal(staged_path, installed_path):
-            raise ArtifactCollisionError(f"YouTube bundle byte collision at {installed_path}")
-
-
-def _prepare_output_parent(output_root: Path, relative_parent: Path) -> Path:
-    _reject_symlink_components(output_root)
-    resolved_output_root = output_root.resolve(strict=False)
-    resolved_output_root.mkdir(parents=True, exist_ok=True)
-    _reject_symlink_components(resolved_output_root)
-    parent = resolved_output_root / relative_parent
-    parent.mkdir(parents=True, exist_ok=True)
-    _reject_symlink_components(parent)
-    resolved_parent = parent.resolve(strict=True)
-    _require_contained(
-        resolved_parent,
-        root=resolved_output_root,
-        label="YouTube bundle destination",
+def _sha256_relative_file(directory_descriptor: int, name: str) -> str:
+    descriptor = _open_relative_regular_file(
+        directory_descriptor,
+        (name,),
+        label=f"staged payload {name}",
     )
-    return resolved_parent
+    try:
+        return _sha256_descriptor(descriptor)
+    finally:
+        os.close(descriptor)
+
+
+def _files_equal(left_descriptor: int, right_descriptor: int) -> bool:
+    if os.fstat(left_descriptor).st_size != os.fstat(right_descriptor).st_size:
+        return False
+    os.lseek(left_descriptor, 0, os.SEEK_SET)
+    os.lseek(right_descriptor, 0, os.SEEK_SET)
+    while True:
+        left_chunk = os.read(left_descriptor, 1024 * 1024)
+        right_chunk = os.read(right_descriptor, 1024 * 1024)
+        if left_chunk != right_chunk:
+            return False
+        if not left_chunk:
+            return True
+
+
+def _require_identical_bundle(
+    staged_descriptor: int,
+    installed_descriptor: int,
+    *,
+    installed_path: Path,
+    expected_names: tuple[str, ...],
+) -> None:
+    installed_names = set(os.listdir(installed_descriptor))
+    if installed_names != set(expected_names):
+        raise ArtifactCollisionError(
+            f"YouTube bundle inventory collision at {installed_path}"
+        )
+    for name in expected_names:
+        staged_file = _open_relative_regular_file(
+            staged_descriptor,
+            (name,),
+            label=f"staged payload {name}",
+        )
+        try:
+            installed_file = _open_relative_regular_file(
+                installed_descriptor,
+                (name,),
+                label=f"installed payload {name}",
+            )
+            try:
+                if not _files_equal(staged_file, installed_file):
+                    raise ArtifactCollisionError(
+                        f"YouTube bundle byte collision at {installed_path / name}"
+                    )
+            finally:
+                os.close(installed_file)
+        finally:
+            os.close(staged_file)
+
+
+def _create_staging_directory(
+    parent_descriptor: int,
+    *,
+    artifact_version: str,
+) -> tuple[str, int]:
+    for _ in range(100):
+        name = f".{artifact_version}.{secrets.token_hex(8)}"
+        try:
+            os.mkdir(name, mode=0o700, dir_fd=parent_descriptor)
+        except FileExistsError:
+            continue
+        return name, _open_directory_at(
+            parent_descriptor,
+            name,
+            label="YouTube staging directory",
+        )
+    raise FileExistsError("Unable to allocate a private YouTube staging directory")
+
+
+def _cleanup_staging(
+    parent_descriptor: int,
+    staging_descriptor: int,
+    staging_name: str,
+) -> None:
+    for name in os.listdir(staging_descriptor):
+        os.unlink(name, dir_fd=staging_descriptor)
+    os.rmdir(staging_name, dir_fd=parent_descriptor)
+
+
+def _entry_exists(directory_descriptor: int, name: str) -> bool:
+    try:
+        os.stat(name, dir_fd=directory_descriptor, follow_symlinks=False)
+    except FileNotFoundError:
+        return False
+    return True
+
+
+def _open_destination_lock(parent_descriptor: int, *, artifact_version: str) -> int:
+    lock_name = f".youtube-bundle-{artifact_version}.lock"
+    existing_flags = (
+        os.O_RDWR | getattr(os, "O_CLOEXEC", 0) | getattr(os, "O_NOFOLLOW", 0)
+    )
+    create_flags = existing_flags | os.O_CREAT | os.O_EXCL
+    while True:
+        try:
+            descriptor = os.open(
+                lock_name,
+                existing_flags,
+                dir_fd=parent_descriptor,
+            )
+        except FileNotFoundError:
+            try:
+                descriptor = os.open(
+                    lock_name,
+                    create_flags,
+                    0o600,
+                    dir_fd=parent_descriptor,
+                )
+            except (FileExistsError, FileNotFoundError):
+                continue
+        break
+    if not stat.S_ISREG(os.fstat(descriptor).st_mode):
+        os.close(descriptor)
+        raise ValueError("YouTube bundle destination lock must be a regular file")
+    fcntl.flock(descriptor, fcntl.LOCK_EX)
+    return descriptor
+
+
+def _install_or_reuse(
+    *,
+    parent_descriptor: int,
+    staging_descriptor: int,
+    staging_name: str,
+    destination_name: str,
+    destination_path: Path,
+    expected_names: tuple[str, ...],
+    artifact_version: str,
+) -> bool:
+    lock_descriptor = _open_destination_lock(
+        parent_descriptor,
+        artifact_version=artifact_version,
+    )
+    try:
+        if _entry_exists(parent_descriptor, destination_name):
+            installed_descriptor = _open_directory_at(
+                parent_descriptor,
+                destination_name,
+                label="installed YouTube bundle",
+            )
+            try:
+                _require_identical_bundle(
+                    staging_descriptor,
+                    installed_descriptor,
+                    installed_path=destination_path,
+                    expected_names=expected_names,
+                )
+            finally:
+                os.close(installed_descriptor)
+            return False
+        try:
+            os.rename(
+                staging_name,
+                destination_name,
+                src_dir_fd=parent_descriptor,
+                dst_dir_fd=parent_descriptor,
+            )
+        except OSError:
+            if not _entry_exists(parent_descriptor, destination_name):
+                raise
+            installed_descriptor = _open_directory_at(
+                parent_descriptor,
+                destination_name,
+                label="installed YouTube bundle",
+            )
+            try:
+                _require_identical_bundle(
+                    staging_descriptor,
+                    installed_descriptor,
+                    installed_path=destination_path,
+                    expected_names=expected_names,
+                )
+            finally:
+                os.close(installed_descriptor)
+            return False
+        os.fsync(parent_descriptor)
+        return True
+    finally:
+        fcntl.flock(lock_descriptor, fcntl.LOCK_UN)
+        os.close(lock_descriptor)
+
+
+def _book_relative_parts(book_dir: Path, project_root: Path) -> tuple[str, ...]:
+    absolute_book = _absolute_without_resolving(
+        project_root / book_dir if not book_dir.is_absolute() else book_dir
+    )
+    try:
+        relative = absolute_book.relative_to(project_root)
+    except ValueError as error:
+        raise ValueError(f"book directory must resolve under {project_root}") from error
+    if not relative.parts:
+        raise ValueError("book directory must be below project root")
+    return relative.parts
 
 
 def build_youtube_bundle(
@@ -313,117 +651,155 @@ def build_youtube_bundle(
         raise ValueError("YouTube visibility must be public or unlisted")
     _require_safe_component(artifact_version, label="artifact version")
 
-    project_root = _resolve_directory(project_root, label="project root")
-    artifact_root = _resolve_directory(artifact_root, label="artifact root")
-    if not book_dir.is_absolute():
-        book_dir = project_root / book_dir
-    book_dir = _resolve_directory(book_dir, label="book directory")
-    _require_contained(book_dir, root=project_root, label="book directory")
-
-    book_path = _resolve_regular_file(
-        book_dir / "book.yaml",
-        root=book_dir,
-        label="book specification",
-    )
-    manifest_path = _resolve_regular_file(
-        book_dir / f"manifest-{artifact_version}.json",
-        root=book_dir,
-        label="build manifest",
-    )
-    book = load_book(book_path)
-    manifest = BuildManifest.model_validate_json(manifest_path.read_text(encoding="utf-8"))
-    if manifest.book_id != book.id:
-        raise ValueError(
-            f"Manifest book ID {manifest.book_id} does not match book ID {book.id}"
+    with ExitStack() as stack:
+        project_path, project_descriptor = _open_absolute_directory(
+            project_root,
+            label="project root",
         )
-    if manifest.artifact_version != artifact_version:
-        raise ValueError(
-            f"Manifest artifact version {manifest.artifact_version} does not match "
-            f"requested version {artifact_version}"
+        stack.callback(os.close, project_descriptor)
+        _, artifact_descriptor = _open_absolute_directory(
+            artifact_root,
+            label="artifact root",
         )
-    if manifest.state is not BuildState.FINAL_QC_PASSED:
-        raise ValueError("Manifest state must be final_qc_passed")
-
-    for value, label in (
-        (book.batch, "book batch"),
-        (book.id, "book ID"),
-        (book.slug, "book slug"),
-    ):
-        _require_safe_component(value, label=label)
-
-    selected = _load_required_outputs(manifest)
-    source_roots = {
-        "final": artifact_root,
-        "thumbnail": artifact_root,
-        "subtitle-ja": project_root,
-        "subtitle-zh-TW": project_root,
-    }
-    sources = {
-        logical_name: _resolve_manifest_uri(
-            root=source_roots[logical_name],
-            asset=selected[logical_name],
+        stack.callback(os.close, artifact_descriptor)
+        book_parts = _book_relative_parts(book_dir, project_path)
+        book_descriptor = _open_relative_directory(
+            project_descriptor,
+            book_parts,
+            label="book directory",
         )
-        for logical_name in REQUIRED_OUTPUTS
-    }
-    for logical_name in REQUIRED_OUTPUTS:
-        _verify_source(selected[logical_name], sources[logical_name])
+        stack.callback(os.close, book_descriptor)
 
-    title_bytes, description_bytes = _load_metadata(
-        book_dir / "youtube" / artifact_version,
-        book_dir=book_dir,
-    )
-    destination_names = {
-        "final": f"{book.id}-final-{artifact_version}.mp4",
-        "thumbnail": f"{book.id}-thumbnail-{artifact_version}.jpg",
-        "subtitle-ja": f"{book.id}-ja-{artifact_version}.srt",
-        "subtitle-zh-TW": f"{book.id}-zh-TW-{artifact_version}.srt",
-    }
-    relative_parent = Path(book.batch) / f"{book.id}-{book.slug}"
-    output_parent = _prepare_output_parent(output_root, relative_parent)
-    bundle_dir = output_parent / artifact_version
-
-    staging_path = Path(tempfile.mkdtemp(prefix=f".{artifact_version}.", dir=output_parent))
-    installed = False
-    try:
-        for logical_name in REQUIRED_OUTPUTS:
-            _copy_verified_source(
-                sources[logical_name],
-                staging_path / destination_names[logical_name],
-                selected[logical_name],
+        book = _load_book(
+            _read_relative_file(
+                book_descriptor,
+                ("book.yaml",),
+                label="book specification",
             )
-        _write_synced(staging_path / "title.txt", title_bytes)
-        _write_synced(staging_path / "description.txt", description_bytes)
-        _write_synced(
-            staging_path / "upload-checklist.md",
-            _checklist_bytes(
-                book_id=book.id,
-                artifact_version=artifact_version,
-                visibility=visibility,
-            ),
         )
-        payload_names = sorted(path.name for path in staging_path.iterdir())
-        checksums = "".join(
-            f"{sha256_file(staging_path / name)}  {name}\n" for name in payload_names
-        ).encode("ascii")
-        _write_synced(staging_path / "checksums.sha256", checksums)
-        _fsync_directory(staging_path)
+        manifest = BuildManifest.model_validate_json(
+            _read_relative_file(
+                book_descriptor,
+                (f"manifest-{artifact_version}.json",),
+                label="build manifest",
+            )
+        )
+        if manifest.book_id != book.id:
+            raise ValueError(
+                f"Manifest book ID {manifest.book_id} does not match book ID {book.id}"
+            )
+        if manifest.artifact_version != artifact_version:
+            raise ValueError(
+                f"Manifest artifact version {manifest.artifact_version} does not match "
+                f"requested version {artifact_version}"
+            )
+        if manifest.state is not BuildState.FINAL_QC_PASSED:
+            raise ValueError("Manifest state must be final_qc_passed")
 
-        if os.path.lexists(bundle_dir):
-            _require_identical_bundle(staging_path, bundle_dir)
-        else:
-            try:
-                staging_path.rename(bundle_dir)
-                installed = True
-                _fsync_directory(output_parent)
-            except FileExistsError:
-                _require_identical_bundle(staging_path, bundle_dir)
-    finally:
-        if not installed and staging_path.exists():
-            for path in staging_path.iterdir():
-                path.unlink()
-            staging_path.rmdir()
+        for value, label in (
+            (book.batch, "book batch"),
+            (book.id, "book ID"),
+            (book.slug, "book slug"),
+        ):
+            _require_safe_component(value, label=label)
 
-    files = tuple(sorted(bundle_dir.iterdir(), key=lambda path: path.name))
+        selected = _load_required_outputs(manifest)
+        source_descriptors = {
+            "final": artifact_descriptor,
+            "thumbnail": artifact_descriptor,
+            "subtitle-ja": project_descriptor,
+            "subtitle-zh-TW": project_descriptor,
+        }
+        sources: dict[str, _VerifiedSource] = {}
+        for logical_name in REQUIRED_OUTPUTS:
+            asset = selected[logical_name]
+            descriptor = _open_relative_regular_file(
+                source_descriptors[logical_name],
+                _relative_uri_parts(asset),
+                label=f"manifest output {logical_name}",
+            )
+            stack.callback(os.close, descriptor)
+            _verify_source(asset, descriptor)
+            sources[logical_name] = _VerifiedSource(asset=asset, descriptor=descriptor)
+
+        title_bytes, description_bytes = _load_metadata(
+            book_descriptor,
+            artifact_version=artifact_version,
+        )
+        destination_names = {
+            "final": f"{book.id}-final-{artifact_version}.mp4",
+            "thumbnail": f"{book.id}-thumbnail-{artifact_version}.jpg",
+            "subtitle-ja": f"{book.id}-ja-{artifact_version}.srt",
+            "subtitle-zh-TW": f"{book.id}-zh-TW-{artifact_version}.srt",
+        }
+
+        output_path, output_descriptor = _open_or_create_absolute_directory(
+            output_root,
+            label="output root",
+        )
+        stack.callback(os.close, output_descriptor)
+        relative_parent = (book.batch, f"{book.id}-{book.slug}")
+        output_parent_path = output_path.joinpath(*relative_parent)
+        output_parent_descriptor = _open_or_create_relative_directory(
+            output_descriptor,
+            relative_parent,
+            label="YouTube bundle destination",
+        )
+        stack.callback(os.close, output_parent_descriptor)
+        bundle_dir = output_parent_path / artifact_version
+
+        staging_name, staging_descriptor = _create_staging_directory(
+            output_parent_descriptor,
+            artifact_version=artifact_version,
+        )
+        installed = False
+        try:
+            for logical_name in REQUIRED_OUTPUTS:
+                _copy_verified_source(
+                    sources[logical_name],
+                    staging_descriptor,
+                    destination_names[logical_name],
+                )
+            _write_synced(staging_descriptor, "title.txt", title_bytes)
+            _write_synced(staging_descriptor, "description.txt", description_bytes)
+            _write_synced(
+                staging_descriptor,
+                "upload-checklist.md",
+                _checklist_bytes(
+                    book_id=book.id,
+                    artifact_version=artifact_version,
+                    visibility=visibility,
+                ),
+            )
+            payload_names = tuple(
+                sorted((*destination_names.values(), "title.txt", "description.txt", "upload-checklist.md"))
+            )
+            checksums = "".join(
+                f"{_sha256_relative_file(staging_descriptor, name)}  {name}\n"
+                for name in payload_names
+            ).encode("ascii")
+            _write_synced(staging_descriptor, "checksums.sha256", checksums)
+            expected_names = tuple(sorted((*payload_names, "checksums.sha256")))
+            os.fsync(staging_descriptor)
+            installed = _install_or_reuse(
+                parent_descriptor=output_parent_descriptor,
+                staging_descriptor=staging_descriptor,
+                staging_name=staging_name,
+                destination_name=artifact_version,
+                destination_path=bundle_dir,
+                expected_names=expected_names,
+                artifact_version=artifact_version,
+            )
+        finally:
+            if not installed:
+                _cleanup_staging(
+                    output_parent_descriptor,
+                    staging_descriptor,
+                    staging_name,
+                )
+            os.close(staging_descriptor)
+
+    files = tuple(bundle_dir / name for name in expected_names)
     return YouTubeBundleResult(
         book_id=book.id,
         artifact_version=artifact_version,

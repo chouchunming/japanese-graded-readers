@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import os
 import shutil
+import threading
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -11,7 +13,7 @@ import yaml
 from jgr.io import write_stable_json
 from jgr.manifest import ArtifactCollisionError, sha256_file
 from jgr.models import AssetRef, BuildManifest, BuildState
-from jgr.youtube_bundle import build_youtube_bundle
+from jgr.youtube_bundle import YouTubeBundleResult, build_youtube_bundle
 
 FIXTURE = Path(__file__).parent / "fixtures" / "minimal-book"
 REQUIRED_LOGICAL_NAMES = ("final", "thumbnail", "subtitle-ja", "subtitle-zh-TW")
@@ -294,7 +296,20 @@ def test_build_rejects_symlinked_manifest_source(tmp_path: Path) -> None:
     assert not fixture.bundle_dir.exists()
 
 
-@pytest.mark.parametrize("title", ["\n", "first line\nsecond line\n", "no newline", "two\n\n"])
+@pytest.mark.parametrize(
+    "title",
+    [
+        "\n",
+        "first line\nsecond line\n",
+        "no newline",
+        "two\n\n",
+        "first\u2028second\n",
+        "first\x85second\n",
+        "first\x0bsecond\n",
+        "first\x0csecond\n",
+        "first\r\n",
+    ],
+)
 def test_build_rejects_blank_multiline_or_malformed_title(tmp_path: Path, title: str) -> None:
     fixture = _make_fixture(tmp_path)
     (fixture.book_dir / "youtube/v8/title.txt").write_text(title, encoding="utf-8")
@@ -378,6 +393,132 @@ def test_build_rejects_existing_bundle_with_extra_file(tmp_path: Path) -> None:
     assert not any(path.name.startswith(".v8.") for path in fixture.bundle_dir.parent.iterdir())
 
 
+def test_concurrent_different_bundles_preserve_winner_and_report_collision(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    fixture = _make_fixture(tmp_path)
+    from jgr import youtube_bundle
+
+    install_barrier = threading.Barrier(2)
+    original_install = youtube_bundle._install_or_reuse
+
+    def synchronized_install(*args: object, **kwargs: object) -> bool:
+        install_barrier.wait(timeout=5)
+        return original_install(*args, **kwargs)
+
+    monkeypatch.setattr(youtube_bundle, "_install_or_reuse", synchronized_install)
+
+    def build(visibility: str) -> YouTubeBundleResult | BaseException:
+        try:
+            return build_youtube_bundle(
+                book_dir=fixture.book_dir,
+                project_root=fixture.project_root,
+                artifact_root=fixture.artifact_root,
+                output_root=fixture.output_root,
+                artifact_version="v8",
+                visibility=visibility,  # type: ignore[arg-type]
+            )
+        except BaseException as error:  # noqa: BLE001
+            return error
+
+    with ThreadPoolExecutor(max_workers=2) as executor:
+        outcomes = list(executor.map(build, ("public", "unlisted")))
+
+    successes = [outcome for outcome in outcomes if isinstance(outcome, YouTubeBundleResult)]
+    collisions = [outcome for outcome in outcomes if isinstance(outcome, ArtifactCollisionError)]
+    assert len(successes) == 1
+    assert len(collisions) == 1, outcomes
+    winner = successes[0]
+    checklist = (fixture.bundle_dir / "upload-checklist.md").read_text(encoding="utf-8")
+    assert f"Visibility: {winner.visibility}" in checklist
+    assert not any(path.name.startswith(".v8.") for path in fixture.bundle_dir.parent.iterdir())
+
+
+def test_artifact_parent_swap_before_open_fails_closed(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    fixture = _make_fixture(tmp_path)
+    source_parent = fixture.artifact_root / "video/0002"
+    source_path = source_parent / "0002-final-v8.mp4"
+    parked_parent = fixture.artifact_root / "video/0002-original"
+    outside_parent = tmp_path / "outside-video"
+    outside_parent.mkdir()
+    outside_path = outside_parent / source_path.name
+    outside_path.write_bytes(source_path.read_bytes())
+    outside_before = outside_path.read_bytes()
+    original_open = os.open
+    swapped = False
+
+    def racing_open(path: object, flags: int, *args: object, **kwargs: object) -> int:
+        nonlocal swapped
+        dir_fd = kwargs.get("dir_fd")
+        if not swapped and (Path(path) == source_path or (path == "0002" and dir_fd is not None)):
+            source_parent.rename(parked_parent)
+            source_parent.symlink_to(outside_parent, target_is_directory=True)
+            swapped = True
+        return original_open(path, flags, *args, **kwargs)  # type: ignore[arg-type]
+
+    monkeypatch.setattr(os, "open", racing_open)
+
+    with pytest.raises(ValueError, match="(symlink|changed)"):
+        fixture.build()
+
+    assert swapped
+    assert not fixture.bundle_dir.exists()
+    assert outside_path.read_bytes() == outside_before
+
+
+def test_metadata_parent_swap_before_read_fails_closed(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    fixture = _make_fixture(tmp_path)
+    metadata_parent = fixture.book_dir / "youtube"
+    parked_parent = fixture.book_dir / "youtube-original"
+    outside_parent = tmp_path / "outside-youtube"
+    shutil.copytree(metadata_parent, outside_parent)
+    outside_before = {
+        path.relative_to(outside_parent): path.read_bytes()
+        for path in outside_parent.rglob("*")
+        if path.is_file()
+    }
+    original_open = os.open
+    original_read_bytes = Path.read_bytes
+    swapped = False
+
+    def swap_parent() -> None:
+        nonlocal swapped
+        metadata_parent.rename(parked_parent)
+        metadata_parent.symlink_to(outside_parent, target_is_directory=True)
+        swapped = True
+
+    def racing_open(path: object, flags: int, *args: object, **kwargs: object) -> int:
+        if not swapped and path == "youtube" and kwargs.get("dir_fd") is not None:
+            swap_parent()
+        return original_open(path, flags, *args, **kwargs)  # type: ignore[arg-type]
+
+    def racing_read_bytes(path: Path) -> bytes:
+        if not swapped and path == metadata_parent / "v8/title.txt":
+            swap_parent()
+        return original_read_bytes(path)
+
+    monkeypatch.setattr(os, "open", racing_open)
+    monkeypatch.setattr(Path, "read_bytes", racing_read_bytes)
+
+    with pytest.raises(ValueError, match="(symlink|changed)"):
+        fixture.build()
+
+    assert swapped
+    assert not fixture.bundle_dir.exists()
+    assert {
+        path.relative_to(outside_parent): path.read_bytes()
+        for path in outside_parent.rglob("*")
+        if path.is_file()
+    } == outside_before
+
+
 def test_checksums_cover_payloads_in_stable_filename_order(tmp_path: Path) -> None:
     fixture = _make_fixture(tmp_path)
 
@@ -404,6 +545,34 @@ def test_failed_build_leaves_no_partial_bundle_or_staging_directory(tmp_path: Pa
     assert not fixture.bundle_dir.exists()
     if fixture.bundle_dir.parent.exists():
         assert list(fixture.bundle_dir.parent.iterdir()) == []
+
+
+def test_mid_staging_failure_removes_partial_payload_and_staging_directory(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    fixture = _make_fixture(tmp_path)
+    from jgr import youtube_bundle
+
+    original_copy = youtube_bundle._copy_verified_source
+    copied = 0
+
+    def fail_after_first_copy(*args: object, **kwargs: object) -> None:
+        nonlocal copied
+        original_copy(*args, **kwargs)
+        copied += 1
+        if copied == 1:
+            raise OSError("injected mid-staging failure")
+
+    monkeypatch.setattr(youtube_bundle, "_copy_verified_source", fail_after_first_copy)
+
+    with pytest.raises(OSError, match="injected mid-staging failure"):
+        fixture.build()
+
+    assert copied == 1
+    assert not fixture.bundle_dir.exists()
+    assert fixture.bundle_dir.parent.is_dir()
+    assert list(fixture.bundle_dir.parent.iterdir()) == []
 
 
 def test_build_never_mutates_canonical_source_bytes(tmp_path: Path) -> None:
