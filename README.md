@@ -9,13 +9,15 @@ Current status: book `0001` uses canonical schema 3 content and its immutable v7
 automated and original-resolution visual QA, including an engine-off immutable-reuse check. It is
 the current reproducible per-unit Japanese, furigana, and romaji alignment pilot. The immutable v6
 candidate is historical because its source snapshot omitted the alignment implementation modules;
-v4 and v5 also remain historical revisions. Books `0002`–`0010` remain schema 2 and were not
-rendered in this correction. Book `0001` has not yet been uploaded to YouTube. The owner has
-explicitly authorized an unlisted pilot upload under the disclosure policy recorded in
-`reports/batch-0001/0001-v7-youtube-metadata.md`: the work is identified as a Japanese self-study
-project that may contain errors, and viewers are invited to report specific issues for correction.
-This authorization does not imply professional language review and does not permit rendering the
-remaining books.
+v4 and v5 also remain historical revisions. Book `0001` is publicly accessible with the approved
+title, owner-confirmed v7 thumbnail, and `ja` plus `zh-TW` caption tracks. Its remote description
+retains two leading spaces on each non-empty line after the first paragraph, so it is not recorded
+as a byte-exact match to the tracked public copy. Books `0002`–`0010` remain schema 2 and have not
+yet been rendered in v8; v8 is their initial media rollout format. Book `0002` has not been
+uploaded, and owner review remains pending before its planned public upload. The disclosure policy
+in the per-book YouTube metadata identifies the work as a Japanese self-study project that may
+contain errors and invites viewers to report specific issues for correction; it does not imply
+professional language review.
 
 ## Beginner learning flow
 
@@ -59,6 +61,10 @@ JSON schemas, the Level 0A profile, the project-owned 350-lemma lexicon, and gra
 tracked in Git. Generated images, WAV audio, and MP4 video live in the external durable artifact
 store and are referenced by logical name, relative URI, and SHA-256. Credentials, tokens, engine
 binaries, and large media must never be committed.
+
+Upload-ready copies are assembled under `output/youtube/` from accepted manifests and tracked
+`title.txt` and `description.txt` sources. These bundles are local deliverables ignored by Git.
+The owner must review the final video and bundle before a manual public upload.
 
 ## Local setup and quality gates
 
@@ -123,8 +129,10 @@ different SHA-256 at an immutable destination is a hard collision and the new ma
 | `final_qc_passed` | Final audio/video/subtitle and rights checks passed. |
 | `github_recorded` | The private GitHub checkpoint and metadata were read back successfully. |
 | `youtube_unlisted` | YouTube confirmed the uploaded item is unlisted by remote read-back. |
+| `youtube_public` | YouTube confirmed the uploaded item is public by remote read-back. |
 
-State transitions are sequential and evidence-backed. A changed canonical input invalidates every
-dependent downstream state. GitHub must remain private, and YouTube must remain unlisted unless the
-owner explicitly authorizes a visibility change. If either setting cannot be confirmed from the
-remote service, publication fails closed.
+State transitions are sequential and evidence-backed through `github_recorded`, then branch to
+either `youtube_unlisted` or `youtube_public` according to the owner-authorized visibility. A
+changed canonical input invalidates every dependent downstream state. GitHub must remain private,
+and the selected YouTube state must be confirmed by remote read-back. If either setting cannot be
+confirmed from the remote service, publication fails closed.
