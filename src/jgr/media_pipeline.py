@@ -90,26 +90,37 @@ def predecessor_manifest(
     book_dir: Path,
     artifact_version: MediaArtifactVersion,
 ) -> Path:
-    return (
-        book_dir / "manifest-v5.json"
-        if artifact_version == "v6"
-        else book_dir / "manifest.json"
-    )
+    if artifact_version == "v7":
+        return book_dir / "manifest-v6.json"
+    if artifact_version == "v6":
+        return book_dir / "manifest-v5.json"
+    return book_dir / "manifest.json"
 
 
-def _validated_v6_predecessor_sha256(path: Path, *, book: BookSpec) -> str:
+def _validated_predecessor_sha256(
+    path: Path,
+    *,
+    book: BookSpec,
+    artifact_version: MediaArtifactVersion,
+) -> str:
+    expected_predecessor_version = {
+        "v6": "v5",
+        "v7": "v6",
+    }.get(artifact_version)
+    if expected_predecessor_version is None:
+        raise ValueError(f"Artifact {artifact_version} does not use a versioned predecessor")
     try:
         predecessor_bytes = path.read_bytes()
         manifest = BuildManifest.model_validate_json(predecessor_bytes)
     except (OSError, ValueError) as error:
-        raise ValueError(f"Invalid v6 predecessor manifest: {path}") from error
+        raise ValueError(f"Invalid {artifact_version} predecessor manifest: {path}") from error
     if (
         manifest.schema_version != 2
         or manifest.book_id != book.id
-        or manifest.artifact_version != "v5"
+        or manifest.artifact_version != expected_predecessor_version
         or manifest.state is not BuildState.FINAL_QC_PASSED
     ):
-        raise ValueError(f"Invalid v6 predecessor manifest: {path}")
+        raise ValueError(f"Invalid {artifact_version} predecessor manifest: {path}")
     return hashlib.sha256(predecessor_bytes).hexdigest()
 
 
@@ -1201,7 +1212,7 @@ def build_book_media(
     artifact_root.mkdir(parents=True, exist_ok=True)
     diagnostic_book_id = _diagnostic_book_id(book_dir)
     diagnostic_artifact_version: MediaArtifactVersion = (
-        artifact_version if artifact_version in {"v4", "v5", "v6"} else "v4"
+        artifact_version if artifact_version in {"v4", "v5", "v6", "v7"} else "v4"
     )
     if diagnostic_book_id is not None:
         _prepare_diagnostic_directories(
@@ -1209,8 +1220,8 @@ def build_book_media(
             book_id=diagnostic_book_id,
             artifact_version=diagnostic_artifact_version,
         )
-    if artifact_version not in {"v4", "v5", "v6"}:
-        raise ValueError("Only artifact versions v4, v5, and v6 are supported")
+    if artifact_version not in {"v4", "v5", "v6", "v7"}:
+        raise ValueError("Only artifact versions v4, v5, v6, and v7 are supported")
     project_root = _require_resolved_directory(project_root, label="project root", exists=True)
     book_dir = _require_resolved_directory(book_dir, label="book directory", exists=True)
 
@@ -1250,12 +1261,17 @@ def build_book_media(
     }
     predecessor_path = predecessor_manifest(book_dir, artifact_version)
     if not predecessor_path.is_file():
-        label = "v6 predecessor" if artifact_version == "v6" else "legacy"
+        label = (
+            f"{artifact_version} predecessor"
+            if artifact_version in {"v6", "v7"}
+            else "legacy"
+        )
         raise FileNotFoundError(f"Missing {label} manifest: {predecessor_path}")
-    if artifact_version == "v6":
-        predecessor_sha256 = _validated_v6_predecessor_sha256(
+    if artifact_version in {"v6", "v7"}:
+        predecessor_sha256 = _validated_predecessor_sha256(
             predecessor_path,
             book=book,
+            artifact_version=artifact_version,
         )
     else:
         predecessor_sha256 = sha256_file(predecessor_path)
@@ -1269,7 +1285,7 @@ def build_book_media(
     predecessor_input_name = predecessor_path.relative_to(project_root).as_posix()
     trusted_sha256 = (
         {predecessor_input_name: predecessor_sha256}
-        if artifact_version == "v6"
+        if artifact_version in {"v6", "v7"}
         else None
     )
     input_snapshot = _snapshot_inputs(
@@ -1558,7 +1574,13 @@ def build_book_media(
         )
 
     if sha256_file(predecessor_path) != predecessor_sha256:
-        label = "V5 predecessor" if artifact_version == "v6" else "Legacy"
+        label = (
+            "V6 predecessor"
+            if artifact_version == "v7"
+            else "V5 predecessor"
+            if artifact_version == "v6"
+            else "Legacy"
+        )
         raise RuntimeError(f"{label} manifest bytes changed during the versioned media build")
     outputs = _manifest_outputs(
         artifact_root=artifact_root,

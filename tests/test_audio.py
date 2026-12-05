@@ -37,6 +37,12 @@ def write_pcm16_wav(path: Path, samples: list[int], *, sample_rate: int = 1000) 
         writer.writeframes(struct.pack(f"<{len(samples)}h", *samples))
 
 
+def test_v7_requires_schema_three() -> None:
+    audio = importlib.import_module("jgr.audio")
+
+    assert audio.required_book_schema("v7") == 3
+
+
 def test_inspect_wav_reports_pcm_duration_silence_peak_and_clipping(tmp_path: Path) -> None:
     assert importlib.util.find_spec("jgr.audio") is not None, "audio module has not been implemented"
     audio = importlib.import_module("jgr.audio")

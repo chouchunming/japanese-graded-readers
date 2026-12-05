@@ -188,6 +188,22 @@ def _write_v5_predecessor(book_dir: Path) -> Path:
     return path
 
 
+def _write_v6_predecessor(book_dir: Path) -> Path:
+    path = book_dir / "manifest-v6.json"
+    path.write_text(
+        dump_stable_json(
+            BuildManifest(
+                schema_version=2,
+                book_id="0001",
+                artifact_version="v6",
+                state=BuildState.FINAL_QC_PASSED,
+            )
+        ),
+        encoding="utf-8",
+    )
+    return path
+
+
 def _install_fast_pipeline_fakes(
     media_pipeline: Any,
     monkeypatch: pytest.MonkeyPatch,
@@ -1534,6 +1550,29 @@ def test_v6_requires_schema_three_before_engine_calls(tmp_path: Path) -> None:
         )
 
 
+def test_v7_predecessor_is_v6_manifest(tmp_path: Path) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    book_dir = tmp_path / "book"
+
+    assert media_pipeline.predecessor_manifest(book_dir, "v7") == (
+        book_dir / "manifest-v6.json"
+    )
+
+
+def test_v7_requires_schema_three_before_engine_calls(tmp_path: Path) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+
+    with pytest.raises(ValueError, match="schema-3"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v7",
+            nemo_client=_ForbiddenNemoClient(),
+        )
+
+
 @pytest.mark.parametrize("artifact_version", ["v4", "v5"])
 def test_v4_and_v5_still_require_schema_two(
     tmp_path: Path,
@@ -1635,6 +1674,195 @@ def test_v6_manifest_supersedes_exact_v5_manifest_hash(
         transition.evidence.input_sha256[predecessor_name] == predecessor_sha256
         for transition in result.manifest.history
     )
+
+
+def test_v7_uses_only_v7_audio_video_thumbnail_subtitle_frame_and_qa_paths(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    _write_v6_predecessor(book_dir)
+    _promote_book_to_schema_three(book_dir)
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+
+    result = media_pipeline.build_book_media(
+        book_dir=book_dir,
+        project_root=project_root,
+        artifact_root=artifact_root,
+        artifact_version="v7",
+        nemo_client=RecordingNemoClient([]),
+        render_video=render_video,
+        validate_rendered_video=validate_video,
+    )
+
+    outputs = {asset.logical_name: asset.uri for asset in result.manifest.outputs}
+    assert result.preview_path == artifact_root / "video/0001/0001-preview-v7.mp4"
+    assert result.final_path == artifact_root / "video/0001/0001-final-v7.mp4"
+    assert result.thumbnail_path == artifact_root / "thumbnails/0001-v7.jpg"
+    assert result.ja_subtitle_path == book_dir / "subtitles/v7/ja.srt"
+    assert result.zh_tw_subtitle_path == book_dir / "subtitles/v7/zh-TW.srt"
+    assert all(
+        uri.startswith("audio/0001/v7/")
+        for name, uri in outputs.items()
+        if name.startswith(
+            ("audio:", "audio-query:", "audio-source:", "audio-source-query:")
+        )
+    )
+    assert all(
+        uri.startswith("video/0001/v7/frames/")
+        for name, uri in outputs.items()
+        if name.startswith("frame:")
+    )
+    assert outputs["preview"] == "video/0001/0001-preview-v7.mp4"
+    assert outputs["final"] == "video/0001/0001-final-v7.mp4"
+    assert outputs["thumbnail"] == "thumbnails/0001-v7.jpg"
+    assert "/subtitles/v7/" in outputs["subtitle-ja"]
+    assert "/subtitles/v7/" in outputs["subtitle-zh-TW"]
+    assert outputs["media-qa"] == "reports/batch-0001/0001-v7-media-qa.json"
+
+
+def test_v7_manifest_supersedes_exact_v6_manifest_hash(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    predecessor = _write_v6_predecessor(book_dir)
+    predecessor_bytes = predecessor.read_bytes()
+    predecessor_sha256 = hashlib.sha256(predecessor_bytes).hexdigest()
+    _promote_book_to_schema_three(book_dir)
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+
+    result = media_pipeline.build_book_media(
+        book_dir=book_dir,
+        project_root=project_root,
+        artifact_root=artifact_root,
+        artifact_version="v7",
+        nemo_client=RecordingNemoClient([]),
+        render_video=render_video,
+        validate_rendered_video=validate_video,
+    )
+
+    predecessor_name = predecessor.relative_to(project_root).as_posix()
+    assert result.manifest.schema_version == 2
+    assert result.manifest.supersedes_manifest_sha256 == predecessor_sha256
+    assert result.manifest.input_sha256[predecessor_name] == predecessor_sha256
+    assert all(
+        transition.evidence.input_sha256[predecessor_name] == predecessor_sha256
+        for transition in result.manifest.history
+    )
+
+
+@pytest.mark.parametrize(
+    "alignment_source",
+    ["src/jgr/alignment.py", "src/jgr/alignment_render.py"],
+)
+def test_v7_alignment_sources_are_inputs_and_mutation_invalidates_fast_reuse(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    alignment_source: str,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    _write_v6_predecessor(book_dir)
+    _promote_book_to_schema_three(book_dir)
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+    result = media_pipeline.build_book_media(
+        book_dir=book_dir,
+        project_root=project_root,
+        artifact_root=artifact_root,
+        artifact_version="v7",
+        nemo_client=RecordingNemoClient([]),
+        render_video=render_video,
+        validate_rendered_video=validate_video,
+    )
+    manifest_path = book_dir / "manifest-v7.json"
+    manifest_bytes = manifest_path.read_bytes()
+    required_sources = {"src/jgr/alignment.py", "src/jgr/alignment_render.py"}
+
+    assert required_sources <= result.manifest.input_sha256.keys()
+    assert all(
+        required_sources <= transition.evidence.input_sha256.keys()
+        for transition in result.manifest.history
+    )
+
+    source_path = project_root / alignment_source
+    source_path.write_bytes(source_path.read_bytes() + b"\n# provenance mutation\n")
+
+    with pytest.raises(ArtifactCollisionError, match="manifest inputs differ"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v7",
+            nemo_client=_ForbiddenNemoClient(),
+            render_video=render_video,
+            validate_rendered_video=validate_video,
+        )
+
+    assert manifest_path.read_bytes() == manifest_bytes
+
+
+def test_v7_rejects_predecessor_substitution_after_structure_validation(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    predecessor = _write_v6_predecessor(book_dir)
+    _promote_book_to_schema_three(book_dir)
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+    validate_json = BuildManifest.model_validate_json
+    substituted = False
+
+    def validate_then_substitute(data: str | bytes) -> BuildManifest:
+        nonlocal substituted
+        manifest = validate_json(data)
+        if not substituted:
+            predecessor.write_bytes(
+                b'{"schema_version":2,"book_id":"wrong","artifact_version":"v6"}\n'
+            )
+            substituted = True
+        return manifest
+
+    monkeypatch.setattr(
+        BuildManifest,
+        "model_validate_json",
+        staticmethod(validate_then_substitute),
+    )
+    events: list[str] = []
+
+    with pytest.raises(ValueError, match="Input changed during media build: .*manifest-v6.json"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v7",
+            nemo_client=RecordingNemoClient(events),
+            render_video=render_video,
+            validate_rendered_video=validate_video,
+        )
+
+    assert substituted
+    assert events == []
+    assert not (book_dir / "manifest-v7.json").exists()
+    assert not (artifact_root / "video/0001/0001-preview-v7.mp4").exists()
+    assert not (artifact_root / "video/0001/0001-final-v7.mp4").exists()
+    assert not (artifact_root / "thumbnails/0001-v7.jpg").exists()
+    assert not (project_root / "reports/batch-0001/0001-v7-media-qa.json").exists()
 
 
 @pytest.mark.parametrize(
@@ -1850,6 +2078,74 @@ def test_v6_collision_cannot_change_existing_v4_or_v5_bytes(
             project_root=project_root,
             artifact_root=artifact_root,
             artifact_version="v6",
+            nemo_client=RecordingNemoClient([]),
+            render_video=render_video,
+            validate_rendered_video=validate_video,
+        )
+
+    assert versioned_snapshot() == before
+
+
+def test_failed_v7_build_cannot_change_existing_v4_v5_or_v6_bytes(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+    for artifact_version in ("v4", "v5"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version=artifact_version,
+            nemo_client=RecordingNemoClient([]),
+            render_video=render_video,
+            validate_rendered_video=validate_video,
+        )
+    _promote_book_to_schema_three(book_dir)
+    media_pipeline.build_book_media(
+        book_dir=book_dir,
+        project_root=project_root,
+        artifact_root=artifact_root,
+        artifact_version="v6",
+        nemo_client=RecordingNemoClient([]),
+        render_video=render_video,
+        validate_rendered_video=validate_video,
+    )
+
+    def versioned_snapshot() -> dict[str, bytes]:
+        snapshot: dict[str, bytes] = {}
+        for label, root in (("project", project_root), ("artifact", artifact_root)):
+            for path in root.rglob("*"):
+                if not path.is_file():
+                    continue
+                relative = path.relative_to(root).as_posix()
+                namespaced = f"/{relative}"
+                if any(
+                    f"/{version}/" in namespaced
+                    or f"-{version}." in namespaced
+                    or f"-{version}-" in namespaced
+                    for version in ("v4", "v5", "v6")
+                ):
+                    snapshot[f"{label}:{relative}"] = path.read_bytes()
+        return snapshot
+
+    before = versioned_snapshot()
+    assert before
+    collision = book_dir / "subtitles/v7/ja.srt"
+    collision.parent.mkdir(parents=True)
+    collision.write_bytes(b"preexisting-v7-subtitle\n")
+
+    with pytest.raises(ArtifactCollisionError, match="different SHA-256"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v7",
             nemo_client=RecordingNemoClient([]),
             render_video=render_video,
             validate_rendered_video=validate_video,
