@@ -5,11 +5,12 @@ The first production unit is `batch-0001`: ten adult-friendly Level 0A books des
 beginners. The longer program is designed to grow toward thousands of original graded readers and
 eventually bridge books and short novels.
 
-Current status: all ten `batch-0001` books use canonical schema 2 content, and the reproducible
-versioned media builder is implemented. Book `0001` v5 media was generated locally and passed
-automated and visual QA, including an offline immutable-retry check, but it remains unpublished and
-explicitly gated on the owner's human hearing approval. No local render implies permission to
-publish or to render the remaining books.
+Current status: book `0001` uses canonical schema 3 content and its immutable v6 media passed
+automated and visual QA, including an offline immutable-retry check. The per-unit Japanese,
+furigana, and romaji alignment is complete. Books `0002`–`0010` remain schema 2 and were not
+rendered in this correction. The v4 and v5 pilots remain immutable historical revisions. Book
+`0001` is unpublished and explicitly gated on the owner's human hearing approval; no YouTube upload
+has occurred. No local render implies permission to publish or to render the remaining books.
 
 ## Beginner learning flow
 
@@ -18,8 +19,8 @@ and vocabulary cards. Level 2 and above omit romaji by default. Every current vi
 order:
 
 1. 3-second cover with level, book number, Japanese title, and the main illustration.
-2. Guided full story at `speedScale: 0.88`, with illustration, Japanese, ruby, romaji, and
-   sentence-level highlighting.
+2. Guided full story at `speedScale: 0.88`, with illustration and aligned units whose Japanese,
+   furigana, and romaji occupy three centred rows; the current spoken units are highlighted.
 3. 2-second `もういちど　ききましょう` transition.
 4. Image-only full-story listening pass at `speedScale: 0.96`; no embedded Japanese, ruby, romaji,
    or Traditional Chinese appears on these frames.
@@ -84,21 +85,21 @@ uv run jgr schema check --json
 uv run jgr manifest show path/to/build-manifest.json --json
 ```
 
-With the pinned Nemo engine available, build book `0001` in its immutable v5 namespace from the
+With the pinned Nemo engine available, build book `0001` in its immutable v6 namespace from the
 repository root and emit stable JSON with the following command. Repeating it against the completed
-v5 artifact set performs a verified idempotent reuse and does not create a new revision.
+v6 artifact set performs a verified idempotent reuse and does not create a new revision.
 
 ```bash
 caffeinate -i -m uv run jgr media build \
   books/level-0a/batch-0001/0001-asa-desu \
   --artifact-root /absolute/path/to/batch-0001-artifacts \
-  --artifact-version v5 \
+  --artifact-version v6 \
   --base-url http://127.0.0.1:50121 \
   --project-root . \
   --json
 ```
 
-The media command accepts immutable `v4` and `v5` revisions. It writes versioned source and
+The media command accepts immutable `v4`, `v5`, and `v6` revisions. It writes versioned source and
 normalized audio with linked query provenance, frames, subtitles, thumbnail, preview, final video,
 QA report, and `manifest-<version>.json`; it never replaces `manifest.json` or an earlier revision.
 An identical completed build reuses its verified manifest and outputs without calling Nemo. Any
