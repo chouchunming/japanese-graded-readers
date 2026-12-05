@@ -10,9 +10,12 @@ automated and original-resolution visual QA, including an engine-off immutable-r
 the current reproducible per-unit Japanese, furigana, and romaji alignment pilot. The immutable v6
 candidate is historical because its source snapshot omitted the alignment implementation modules;
 v4 and v5 also remain historical revisions. Books `0002`–`0010` remain schema 2 and were not
-rendered in this correction. Book `0001` is unpublished and explicitly gated on the owner's human
-hearing approval; no YouTube upload has occurred. No local render implies permission to publish or
-to render the remaining books.
+rendered in this correction. Book `0001` has not yet been uploaded to YouTube. The owner has
+explicitly authorized an unlisted pilot upload under the disclosure policy recorded in
+`reports/batch-0001/0001-v7-youtube-metadata.md`: the work is identified as a Japanese self-study
+project that may contain errors, and viewers are invited to report specific issues for correction.
+This authorization does not imply professional language review and does not permit rendering the
+remaining books.
 
 ## Beginner learning flow
 

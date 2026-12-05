@@ -2,8 +2,8 @@
 
 - Book: `0001` — `あさです`
 - Checked: 2026-12-05 (Asia/Taipei)
-- Status: automated and original-resolution visual QA passed; owner hearing approval pending
-- Publication: unpublished; no YouTube upload occurred
+- Status: automated and original-resolution visual QA passed; no professional language review is claimed
+- Publication: owner authorized an unlisted pilot with the required self-study/error-correction disclosure; upload has not yet occurred
 
 ## Build identity and immutable lineage
 
@@ -100,9 +100,14 @@ reuse without an engine and returned the same manifest and deliverable hashes. T
 205-record v7 inventory was identical before and after the retry, with records SHA-256
 `4401b4126640c5dafb6669878a26324e20a2450d6653feb342362c6c563715cf`.
 
-## Hearing hand-off
+## Publication decision
 
-Automated and original-resolution visual QA passed. Human hearing approval has not been claimed.
-The owner should check voice identity, pronunciation, pacing, pauses, guided/listening contrast,
-vocabulary clarity, and overall comfort. Books `0002`–`0010` remain schema 2 and were not rendered,
-and no YouTube upload occurred.
+Automated and original-resolution visual QA passed. The owner cannot independently audit Japanese
+correctness and does not claim that the material was reviewed by a Japanese teacher or native
+speaker. The owner explicitly authorized an unlisted pilot upload only with a prominent disclosure
+that this is a Japanese self-study project, errors may exist, and viewers are invited to identify
+specific issues for verification and correction. The exact approved upload copy is recorded in
+`0001-v7-youtube-metadata.md`.
+
+Books `0002`–`0010` remain schema 2 and were not rendered. At the time of this review update, no
+YouTube upload had occurred.
