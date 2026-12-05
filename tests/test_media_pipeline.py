@@ -204,6 +204,93 @@ def _write_v6_predecessor(book_dir: Path) -> Path:
     return path
 
 
+def _write_v8_baseline(
+    book_dir: Path,
+    *,
+    book_id: str = "0001",
+    artifact_version: str = "legacy",
+    state: BuildState = BuildState.ASSETS_READY,
+) -> Path:
+    path = book_dir / "manifest.json"
+    path.write_text(
+        dump_stable_json(
+            BuildManifest(
+                schema_version=1,
+                book_id=book_id,
+                artifact_version=artifact_version,
+                state=state,
+            )
+        ),
+        encoding="utf-8",
+    )
+    return path
+
+
+def _seed_book_0001_versioned_fixture_bytes(
+    project_root: Path,
+    book_dir: Path,
+    artifact_root: Path,
+) -> None:
+    for artifact_version in ("v4", "v5", "v6", "v7"):
+        paths = (
+            book_dir / f"manifest-{artifact_version}.json",
+            book_dir / f"subtitles/{artifact_version}/ja.srt",
+            project_root / f"reports/batch-0001/0001-{artifact_version}-media-qa.json",
+            artifact_root / f"audio/0001/{artifact_version}/fixture.wav",
+            artifact_root / f"video/0001/{artifact_version}/frames/cover.png",
+            artifact_root / f"video/0001/0001-preview-{artifact_version}.mp4",
+            artifact_root / f"thumbnails/0001-{artifact_version}.jpg",
+        )
+        for path in paths:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(f"immutable-{artifact_version}:{path.name}\n".encode())
+
+
+def _book_0001_baseline_and_versioned_fixture_bytes(
+    project_root: Path,
+    book_dir: Path,
+    artifact_root: Path,
+) -> dict[str, bytes]:
+    snapshot: dict[str, bytes] = {}
+    baseline = book_dir / "manifest.json"
+    if baseline.is_file():
+        snapshot[f"project:{baseline.relative_to(project_root).as_posix()}"] = (
+            baseline.read_bytes()
+        )
+    for label, root in (("project", project_root), ("artifact", artifact_root)):
+        for path in root.rglob("*"):
+            if not path.is_file():
+                continue
+            relative = path.relative_to(root).as_posix()
+            namespaced = f"/{relative}"
+            if "0001" in relative and any(
+                f"/{version}/" in namespaced
+                or f"-{version}." in namespaced
+                or f"-{version}-" in namespaced
+                for version in ("v4", "v5", "v6", "v7")
+            ):
+                snapshot[f"{label}:{relative}"] = path.read_bytes()
+    return snapshot
+
+
+def _book_0001_v8_output_files(
+    project_root: Path,
+    artifact_root: Path,
+) -> set[str]:
+    outputs: set[str] = set()
+    for label, root in (("project", project_root), ("artifact", artifact_root)):
+        for path in root.rglob("*"):
+            if not path.is_file():
+                continue
+            relative = path.relative_to(root).as_posix()
+            namespaced = f"/{relative}"
+            if "0001" in relative and (
+                "/v8/" in namespaced or "-v8." in namespaced or "-v8-" in namespaced
+            ):
+                outputs.add(f"{label}:{relative}")
+    return outputs
+
+
 def _install_fast_pipeline_fakes(
     media_pipeline: Any,
     monkeypatch: pytest.MonkeyPatch,
@@ -1571,6 +1658,87 @@ def test_v7_requires_schema_three_before_engine_calls(tmp_path: Path) -> None:
             artifact_version="v7",
             nemo_client=_ForbiddenNemoClient(),
         )
+
+
+def test_v8_predecessor_is_assets_ready_baseline(tmp_path: Path) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    book_dir = tmp_path / "0002-aoi-kasa"
+    assert media_pipeline.predecessor_manifest(book_dir, "v8") == book_dir / "manifest.json"
+
+
+@pytest.mark.parametrize(
+    ("failure_case", "expected_error"),
+    [
+        pytest.param("schema_two", "schema-3", id="schema_two"),
+        pytest.param("missing_baseline", "Missing v8 predecessor", id="missing_baseline"),
+        pytest.param("wrong_book", "Invalid v8 predecessor manifest", id="wrong_book"),
+        pytest.param("wrong_state", "Invalid v8 predecessor manifest", id="wrong_state"),
+        pytest.param("wrong_artifact", "Invalid v8 predecessor manifest", id="wrong_artifact"),
+        pytest.param(
+            "post_validation_mutation",
+            "Input changed during media build: .*manifest.json",
+            id="post_validation_mutation",
+        ),
+    ],
+)
+def test_v8_rejects_invalid_initial_rollout_lineage_before_nemo_or_output_install(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    failure_case: str,
+    expected_error: str,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    baseline = _write_v8_baseline(book_dir)
+    if failure_case != "schema_two":
+        _promote_book_to_schema_three(book_dir)
+    if failure_case == "missing_baseline":
+        baseline.unlink()
+    elif failure_case == "wrong_book":
+        _write_v8_baseline(book_dir, book_id="9999")
+    elif failure_case == "wrong_state":
+        _write_v8_baseline(book_dir, state=BuildState.FINAL_QC_PASSED)
+    elif failure_case == "wrong_artifact":
+        _write_v8_baseline(book_dir, artifact_version="v7")
+    elif failure_case == "post_validation_mutation":
+        original_sha256_file = media_pipeline.sha256_file
+        baseline_bytes = baseline.read_bytes()
+
+        def mutate_baseline_for_snapshot(path: Path) -> str:
+            if path == baseline:
+                baseline.write_bytes(baseline_bytes + b"mutation-after-validation\n")
+                try:
+                    return original_sha256_file(path)
+                finally:
+                    baseline.write_bytes(baseline_bytes)
+            return original_sha256_file(path)
+
+        monkeypatch.setattr(media_pipeline, "sha256_file", mutate_baseline_for_snapshot)
+
+    _seed_book_0001_versioned_fixture_bytes(project_root, book_dir, artifact_root)
+    immutable_before = _book_0001_baseline_and_versioned_fixture_bytes(
+        project_root,
+        book_dir,
+        artifact_root,
+    )
+    assert immutable_before
+    assert _book_0001_v8_output_files(project_root, artifact_root) == set()
+
+    with pytest.raises((FileNotFoundError, ValueError), match=expected_error):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v8",
+            nemo_client=_ForbiddenNemoClient(),
+        )
+
+    assert _book_0001_baseline_and_versioned_fixture_bytes(
+        project_root,
+        book_dir,
+        artifact_root,
+    ) == immutable_before
+    assert _book_0001_v8_output_files(project_root, artifact_root) == set()
 
 
 @pytest.mark.parametrize(

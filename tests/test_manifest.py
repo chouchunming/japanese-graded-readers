@@ -158,6 +158,12 @@ def test_manifest_accepts_only_the_next_state() -> None:
         advance_manifest(advanced, BuildState.DRAFT, evidence("book.yaml"))
 
 
+def test_public_is_an_alternative_remote_terminal_state() -> None:
+    manifest = BuildManifest(book_id="0002", state=BuildState.GITHUB_RECORDED)
+    public = advance_manifest(manifest, BuildState.YOUTUBE_PUBLIC, evidence("remote"))
+    assert public.state is BuildState.YOUTUBE_PUBLIC
+
+
 def test_changed_canonical_input_invalidates_all_downstream_evidence() -> None:
     manifest = BuildManifest(book_id="0001")
     manifest = advance_manifest(manifest, BuildState.CONTENT_VALIDATED, evidence("book.yaml"))

@@ -598,3 +598,87 @@ def test_cli_accepts_v7_and_passes_it_to_pipeline(
     payload = json.loads(result.stdout)
     assert payload["artifact_version"] == "v7"
     assert payload["manifest_path"].endswith("/manifest-v7.json")
+
+
+def test_cli_accepts_v8_and_passes_it_to_pipeline(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    project_root = tmp_path / "project"
+    book_dir = project_root / "books/level-0a/batch-0001/0002-aoi-kasa"
+    book_dir.mkdir(parents=True)
+    artifact_root = tmp_path / "artifacts"
+    preview_path = artifact_root / "video/0002/0002-preview-v8.mp4"
+    final_path = artifact_root / "video/0002/0002-final-v8.mp4"
+    thumbnail_path = artifact_root / "thumbnails/0002-v8.jpg"
+    ja_subtitle_path = book_dir / "subtitles/v8/ja.srt"
+    zh_tw_subtitle_path = book_dir / "subtitles/v8/zh-TW.srt"
+    manifest_path = book_dir / "manifest-v8.json"
+    for path in (
+        preview_path,
+        final_path,
+        thumbnail_path,
+        ja_subtitle_path,
+        zh_tw_subtitle_path,
+        manifest_path,
+    ):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(path.name.encode())
+
+    class FakeNemoClient:
+        def __enter__(self) -> Self:
+            return self
+
+        def __exit__(self, *_: object) -> None:
+            return None
+
+    client = FakeNemoClient()
+    monkeypatch.setattr(
+        "jgr.cli.NemoClient.create",
+        staticmethod(lambda _base_url: client),
+    )
+
+    def fake_build_book_media(**kwargs: object) -> SimpleNamespace:
+        assert kwargs == {
+            "book_dir": book_dir,
+            "project_root": project_root,
+            "artifact_root": artifact_root,
+            "artifact_version": "v8",
+            "nemo_client": client,
+        }
+        return SimpleNamespace(
+            book_id="0002",
+            artifact_version="v8",
+            preview_path=preview_path,
+            final_path=final_path,
+            thumbnail_path=thumbnail_path,
+            ja_subtitle_path=ja_subtitle_path,
+            zh_tw_subtitle_path=zh_tw_subtitle_path,
+            qa_report=SimpleNamespace(
+                passed=True,
+                media=SimpleNamespace(duration_seconds=42.5),
+            ),
+        )
+
+    monkeypatch.setattr("jgr.cli.build_book_media", fake_build_book_media)
+
+    result = runner.invoke(
+        app,
+        [
+            "media",
+            "build",
+            str(book_dir),
+            "--artifact-root",
+            str(artifact_root),
+            "--artifact-version",
+            "v8",
+            "--project-root",
+            str(project_root),
+            "--json",
+        ],
+    )
+
+    assert result.exit_code == 0, result.output
+    payload = json.loads(result.stdout)
+    assert payload["artifact_version"] == "v8"
+    assert payload["manifest_path"].endswith("/manifest-v8.json")

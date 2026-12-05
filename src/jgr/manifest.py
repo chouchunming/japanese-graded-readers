@@ -15,7 +15,21 @@ from jgr.models import (
     TransitionEvidence,
 )
 
-STATE_ORDER = tuple(BuildState)
+VALID_NEXT_STATES = {
+    BuildState.DRAFT: {BuildState.CONTENT_VALIDATED},
+    BuildState.CONTENT_VALIDATED: {BuildState.STORYBOARD_READY},
+    BuildState.STORYBOARD_READY: {BuildState.ASSETS_READY},
+    BuildState.ASSETS_READY: {BuildState.AUDIO_QC_PASSED},
+    BuildState.AUDIO_QC_PASSED: {BuildState.PREVIEW_RENDERED},
+    BuildState.PREVIEW_RENDERED: {BuildState.FINAL_QC_PASSED},
+    BuildState.FINAL_QC_PASSED: {BuildState.GITHUB_RECORDED},
+    BuildState.GITHUB_RECORDED: {
+        BuildState.YOUTUBE_UNLISTED,
+        BuildState.YOUTUBE_PUBLIC,
+    },
+    BuildState.YOUTUBE_UNLISTED: set(),
+    BuildState.YOUTUBE_PUBLIC: set(),
+}
 
 
 class InvalidStateTransitionError(ValueError):
@@ -66,8 +80,7 @@ def advance_manifest(
     target: BuildState,
     evidence: TransitionEvidence,
 ) -> BuildManifest:
-    current_index = STATE_ORDER.index(manifest.state)
-    if current_index + 1 >= len(STATE_ORDER) or STATE_ORDER[current_index + 1] is not target:
+    if target not in VALID_NEXT_STATES[manifest.state]:
         raise InvalidStateTransitionError(
             f"Target must be the next state after {manifest.state.value}: {target.value}"
         )

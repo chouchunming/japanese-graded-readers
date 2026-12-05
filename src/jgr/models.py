@@ -250,6 +250,7 @@ class BuildState(StrEnum):
     FINAL_QC_PASSED = "final_qc_passed"
     GITHUB_RECORDED = "github_recorded"
     YOUTUBE_UNLISTED = "youtube_unlisted"
+    YOUTUBE_PUBLIC = "youtube_public"
 
 
 class CatalogEntry(FrozenModel):
@@ -273,6 +274,7 @@ class CatalogEntry(FrozenModel):
             BuildState.FINAL_QC_PASSED,
             BuildState.GITHUB_RECORDED,
             BuildState.YOUTUBE_UNLISTED,
+            BuildState.YOUTUBE_PUBLIC,
         }
         if any(tracking) and not all(tracking):
             raise ValueError("complete artifact tracking requires book_dir, manifest, and manifest_sha256")

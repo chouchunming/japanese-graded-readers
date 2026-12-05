@@ -23,11 +23,11 @@ from jgr.media_config import VideoProfile, VoiceAssignment, VoiceCast, VoicePass
 from jgr.models import BookSpec
 
 StoryPassName = Literal["guided_story", "listening_story"]
-MediaArtifactVersion = Literal["v4", "v5", "v6", "v7"]
+MediaArtifactVersion = Literal["v4", "v5", "v6", "v7", "v8"]
 
 
 def required_book_schema(artifact_version: MediaArtifactVersion) -> Literal[2, 3]:
-    return 3 if artifact_version in {"v6", "v7"} else 2
+    return 3 if artifact_version in {"v6", "v7", "v8"} else 2
 
 
 @dataclass(frozen=True)

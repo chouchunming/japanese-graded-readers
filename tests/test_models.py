@@ -588,6 +588,29 @@ def test_assets_ready_catalog_entry_requires_complete_tracking_fields() -> None:
     assert entry.manifest_sha256 == "a" * 64
 
 
+def test_youtube_public_catalog_entry_requires_complete_tracking_fields() -> None:
+    value = {
+        "id": "0002",
+        "batch": "batch-0001",
+        "level": "0A",
+        "slug": "aoi-kasa",
+        "title": "あおいかさ",
+        "state": "youtube_public",
+    }
+
+    with pytest.raises(ValidationError, match="complete artifact tracking"):
+        CatalogEntry.model_validate(value)
+
+    value.update(
+        book_dir="books/level-0a/batch-0001/0002-aoi-kasa",
+        manifest="books/level-0a/batch-0001/0002-aoi-kasa/manifest.json",
+        manifest_sha256="b" * 64,
+    )
+
+    entry = CatalogEntry.model_validate(value)
+    assert entry.state is BuildState.YOUTUBE_PUBLIC
+
+
 def test_committed_catalog_entries_have_truthful_revision_tracking() -> None:
     project_root = Path(__file__).resolve().parents[1]
     catalog = Catalog.model_validate(
