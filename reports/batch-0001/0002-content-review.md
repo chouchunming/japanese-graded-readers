@@ -6,7 +6,7 @@
 - Content validation: pass（0 errors, 0 automated warnings）
 - Alignment schema: 3（17/17 story lines and 5/5 vocabulary items compose their reviewed text, reading, and romaji）
 - Consistency review: pass（`白色記號` matches s07; s04 now uses the established office entrance）
-- Human gates: naturalness pass; adult tone pass; image semantics pass
+- Review boundary: engineering/content-alignment pass; adult visual tone pass; image semantics pass. Japanese naturalness and pronunciation remain unverified; no professional Japanese-language review is claimed
 - References: `mina`, `ken`, office entrance continuity, visual style v1
 
 ## Scene review
@@ -25,9 +25,10 @@
 ## Editorial review
 
 The ownership contrast remains understandable without depending on the name tag: green and white
-handle charms carry the visual distinction from discovery through the final walk. `この＋名詞`,
-`わたしの／ケンさんの`, simple questions and the past opening are natural in context. The
-Traditional Chinese translation uses natural Taiwan phrasing, and Japanese exports contain no
-translation text. The schema-3 unit review found no final word-boundary markers and no drift from
-the canonical spoken or romaji lines. Original PNG masters and approved WebP derivatives are stored
-externally.
+handle charms carry the visual distinction from discovery through the final walk. The schema-3
+review verified that `この＋名詞`, `わたしの／ケンさんの`, the simple questions, and the past
+opening reconstruct exactly from their aligned display text, readings, spoken lines, and romaji;
+it did not evaluate Japanese naturalness or pronunciation. The Traditional Chinese translation
+uses natural Taiwan phrasing, and Japanese exports contain no translation text. The schema-3 unit
+review found no final word-boundary markers and no drift from the canonical spoken or romaji lines.
+Original PNG masters and approved WebP derivatives are stored externally.
