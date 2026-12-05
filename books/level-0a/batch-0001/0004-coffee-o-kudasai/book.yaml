@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 id: "0004"
 batch: batch-0001
 level: 0A
@@ -7,11 +7,41 @@ title: コーヒーを ください
 summary_zh_tw: 米娜走進咖啡店，向在吧台服務的健點一杯熱咖啡與起司蛋糕，最後坐在窗邊享用。
 speakers: [narrator, mina, ken]
 vocabulary:
-  - {surface: カフェ, reading: かふぇ, romaji: kafe, lemma: カフェ, translation_zh_tw: 咖啡店, scene_id: s01}
-  - {surface: メニュー, reading: めにゅー, romaji: menyū, lemma: メニュー, translation_zh_tw: 菜單, scene_id: s02}
-  - {surface: コーヒー, reading: こーひー, romaji: kōhī, lemma: コーヒー, translation_zh_tw: 咖啡, scene_id: s03}
-  - {surface: ケーキ, reading: けーき, romaji: kēki, lemma: ケーキ, translation_zh_tw: 蛋糕, scene_id: s04}
-  - {surface: 座ります, reading: すわります, romaji: suwarimasu, lemma: 座る, translation_zh_tw: 坐下, scene_id: s08}
+  - surface: カフェ
+    reading: かふぇ
+    romaji: kafe
+    lemma: カフェ
+    translation_zh_tw: 咖啡店
+    scene_id: s01
+    spans: [{text: カフェ, reading: かふぇ, romaji: kafe}]
+  - surface: メニュー
+    reading: めにゅー
+    romaji: menyū
+    lemma: メニュー
+    translation_zh_tw: 菜單
+    scene_id: s02
+    spans: [{text: メニュー, reading: めにゅー, romaji: menyū}]
+  - surface: コーヒー
+    reading: こーひー
+    romaji: kōhī
+    lemma: コーヒー
+    translation_zh_tw: 咖啡
+    scene_id: s03
+    spans: [{text: コーヒー, reading: こーひー, romaji: kōhī}]
+  - surface: ケーキ
+    reading: けーき
+    romaji: kēki
+    lemma: ケーキ
+    translation_zh_tw: 蛋糕
+    scene_id: s04
+    spans: [{text: ケーキ, reading: けーき, romaji: kēki}]
+  - surface: 座ります
+    reading: すわります
+    romaji: suwarimasu
+    lemma: 座る
+    translation_zh_tw: 坐下
+    scene_id: s08
+    spans: [{text: 座ります, reading: すわります, romaji: suwarimasu}]
 lexical_exceptions:
   - {lemma: カフェ, reason: 成人點餐情境的核心地點, supporting_scene_ids: [s01, s08]}
   - {lemma: メニュー, reason: 點餐選擇的必要可視物件, supporting_scene_ids: [s02]}
@@ -37,13 +67,28 @@ scenes:
     lines:
       - id: s01-l01
         speaker: narrator
-        spans: [{text: ミナはカフェに}, {text: 入, reading: はい}, {text: ります。ケンは}, {text: 店, reading: みせ}, {text: の}, {text: 中, reading: なか}, {text: にいます。}]
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: カフェ, romaji: kafe, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 入, reading: はい, romaji: hai}
+          - {text: ります。, romaji: rimasu., space_after: true}
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 店, reading: みせ, romaji: mise, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 中, reading: なか, romaji: naka, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: います。, romaji: imasu.}
         spoken: ミナはカフェにはいります。ケンはみせのなかにいます。
         romaji: Mina wa kafe ni hairimasu. Ken wa mise no naka ni imasu.
         translation_zh_tw: 米娜走進咖啡店。健在店裡。
       - id: s01-l02
         speaker: ken
-        spans: [{text: こんにちは。どうぞ。}]
+        spans:
+          - {text: こんにちは。, romaji: konnichiwa., space_after: true}
+          - {text: どうぞ。, romaji: dōzo.}
         spoken: こんにちは。どうぞ。
         romaji: konnichiwa. dōzo.
         translation_zh_tw: 你好，歡迎光臨。
@@ -60,13 +105,38 @@ scenes:
     lines:
       - id: s02-l01
         speaker: narrator
-        spans: [{text: ミナは}, {text: 写真, reading: しゃしん}, {text: のメニューを}, {text: 見, reading: み}, {text: ます。コーヒーと}, {text: 白, reading: しろ}, {text: いケーキと}, {text: 黒, reading: くろ}, {text: いケーキがあります。}]
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 写真, reading: しゃしん, romaji: shashin, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: メニュー, romaji: menyū, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 見, reading: み, romaji: mi}
+          - {text: ます。, romaji: masu., space_after: true}
+          - {text: コーヒー, romaji: kōhī, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: 白, reading: しろ, romaji: shiro}
+          - {text: い, romaji: i, space_after: true}
+          - {text: ケーキ, romaji: kēki, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: 黒, reading: くろ, romaji: kuro}
+          - {text: い, romaji: i, space_after: true}
+          - {text: ケーキ, romaji: kēki, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: あります。, romaji: arimasu.}
         spoken: ミナはしゃしんのメニューをみます。コーヒーとしろいケーキとくろいケーキがあります。
         romaji: Mina wa shashin no menyū o mimasu. kōhī to shiroi kēki to kuroi kēki ga arimasu.
         translation_zh_tw: 米娜看著圖片菜單。上面有咖啡、白色蛋糕和黑色蛋糕。
       - id: s02-l02
         speaker: mina
-        spans: [{text: どのケーキがいいですか。}]
+        spans:
+          - {text: どの, romaji: dono, space_after: true}
+          - {text: ケーキ, romaji: kēki, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: いい, romaji: ii, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: か。, romaji: ka.}
         spoken: どのケーキがいいですか。
         romaji: dono kēki ga ii desu ka.
         translation_zh_tw: 哪一種蛋糕好呢？
@@ -83,13 +153,23 @@ scenes:
     lines:
       - id: s03-l01
         speaker: mina
-        spans: [{text: あたたかいコーヒーを}, {text: 一杯, reading: いっぱい}, {text: ください。}]
+        spans:
+          - {text: あたたかい, romaji: atatakai, space_after: true}
+          - {text: コーヒー, romaji: kōhī, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 一杯, reading: いっぱい, romaji: ippai, space_after: true}
+          - {text: ください。, romaji: kudasai.}
         spoken: あたたかいコーヒーをいっぱいください。
         romaji: atatakai kōhī o ippai kudasai.
         translation_zh_tw: 請給我一杯熱咖啡。
       - id: s03-l02
         speaker: ken
-        spans: [{text: はい。あたたかいコーヒーですね。}]
+        spans:
+          - {text: はい。, romaji: hai., space_after: true}
+          - {text: あたたかい, romaji: atatakai, space_after: true}
+          - {text: コーヒー, romaji: kōhī, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: ね。, romaji: ne.}
         spoken: はい。あたたかいコーヒーですね。
         romaji: hai. atatakai kōhī desu ne.
         translation_zh_tw: 好的，一杯熱咖啡。
@@ -106,13 +186,36 @@ scenes:
     lines:
       - id: s04-l01
         speaker: ken
-        spans: [{text: チーズケーキとチョコレートケーキがあります。どのケーキがいいですか。}]
+        spans:
+          - {text: チーズケーキ, romaji: chīzukēki, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: チョコレートケーキ, romaji: chokorētokēki, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: あります。, romaji: arimasu., space_after: true}
+          - {text: どの, romaji: dono, space_after: true}
+          - {text: ケーキ, romaji: kēki, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: いい, romaji: ii, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: か。, romaji: ka.}
         spoken: チーズケーキとチョコレートケーキがあります。どのケーキがいいですか。
         romaji: chīzukēki to chokorētokēki ga arimasu. dono kēki ga ii desu ka.
         translation_zh_tw: 有起司蛋糕和巧克力蛋糕。你想要哪一種？
       - id: s04-l02
         speaker: narrator
-        spans: [{text: ミナは}, {text: 白, reading: しろ}, {text: いケーキと}, {text: 黒, reading: くろ}, {text: いケーキを}, {text: 見, reading: み}, {text: ます。}]
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 白, reading: しろ, romaji: shiro}
+          - {text: い, romaji: i, space_after: true}
+          - {text: ケーキ, romaji: kēki, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: 黒, reading: くろ, romaji: kuro}
+          - {text: い, romaji: i, space_after: true}
+          - {text: ケーキ, romaji: kēki, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 見, reading: み, romaji: mi}
+          - {text: ます。, romaji: masu.}
         spoken: ミナはしろいケーキとくろいケーキをみます。
         romaji: Mina wa shiroi kēki to kuroi kēki o mimasu.
         translation_zh_tw: 米娜看著白色蛋糕和黑色蛋糕。
@@ -129,13 +232,21 @@ scenes:
     lines:
       - id: s05-l01
         speaker: mina
-        spans: [{text: このチーズケーキをください。}]
+        spans:
+          - {text: この, romaji: kono, space_after: true}
+          - {text: チーズケーキ, romaji: chīzukēki, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: ください。, romaji: kudasai.}
         spoken: このチーズケーキをください。
         romaji: kono chīzukēki o kudasai.
         translation_zh_tw: 請給我這個起司蛋糕。
       - id: s05-l02
         speaker: ken
-        spans: [{text: はい。チーズケーキですね。}]
+        spans:
+          - {text: はい。, romaji: hai., space_after: true}
+          - {text: チーズケーキ, romaji: chīzukēki, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: ね。, romaji: ne.}
         spoken: はい。チーズケーキですね。
         romaji: hai. chīzukēki desu ne.
         translation_zh_tw: 好的，是起司蛋糕。
@@ -152,13 +263,28 @@ scenes:
     lines:
       - id: s06-l01
         speaker: narrator
-        spans: [{text: ケンはコーヒーとチーズケーキをトレーに}, {text: 置, reading: お}, {text: きます。}]
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: コーヒー, romaji: kōhī, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: チーズケーキ, romaji: chīzukēki, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: トレー, romaji: torē, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 置, reading: お, romaji: o}
+          - {text: きます。, romaji: kimasu.}
         spoken: ケンはコーヒーとチーズケーキをトレーにおきます。
         romaji: Ken wa kōhī to chīzukēki o torē ni okimasu.
         translation_zh_tw: 健把咖啡和起司蛋糕放到托盤上。
       - id: s06-l02
         speaker: ken
-        spans: [{text: コーヒーとケーキです。どうぞ。}]
+        spans:
+          - {text: コーヒー, romaji: kōhī, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: ケーキ, romaji: kēki, space_after: true}
+          - {text: です。, romaji: desu., space_after: true}
+          - {text: どうぞ。, romaji: dōzo.}
         spoken: コーヒーとケーキです。どうぞ。
         romaji: kōhī to kēki desu. dōzo.
         translation_zh_tw: 這是你的咖啡和蛋糕，請用。
@@ -175,13 +301,19 @@ scenes:
     lines:
       - id: s07-l01
         speaker: mina
-        spans: [{text: ありがとう。}]
+        spans: [{text: ありがとう。, romaji: arigatō.}]
         spoken: ありがとう。
         romaji: arigatō.
         translation_zh_tw: 謝謝。
       - id: s07-l02
         speaker: narrator
-        spans: [{text: ミナはトレーを}, {text: 持, reading: も}, {text: ちます。}]
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: トレー, romaji: torē, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 持, reading: も, romaji: mo}
+          - {text: ちます。, romaji: chimasu.}
         spoken: ミナはトレーをもちます。
         romaji: Mina wa torē o mochimasu.
         translation_zh_tw: 米娜拿著托盤。
@@ -198,13 +330,32 @@ scenes:
     lines:
       - id: s08-l01
         speaker: narrator
-        spans: [{text: ミナは}, {text: 窓, reading: まど}, {text: の}, {text: 前, reading: まえ}, {text: に}, {text: 座, reading: すわ}, {text: ります。コーヒーを}, {text: 飲, reading: の}, {text: み、ケーキを}, {text: 食, reading: た}, {text: べます。}]
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 窓, reading: まど, romaji: mado, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 前, reading: まえ, romaji: mae, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 座, reading: すわ, romaji: suwa}
+          - {text: ります。, romaji: rimasu., space_after: true}
+          - {text: コーヒー, romaji: kōhī, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 飲, reading: の, romaji: "no"}
+          - {text: み、, romaji: "mi,", space_after: true}
+          - {text: ケーキ, romaji: kēki, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 食, reading: た, romaji: ta}
+          - {text: べます。, romaji: bemasu.}
         spoken: ミナはまどのまえにすわります。コーヒーをのみ、ケーキをたべます。
         romaji: Mina wa mado no mae ni suwarimasu. kōhī o nomi, kēki o tabemasu.
         translation_zh_tw: 米娜坐在窗邊，喝咖啡、吃蛋糕。
       - id: s08-l02
         speaker: mina
-        spans: [{text: あたたかくて、おいしいです。}]
+        spans:
+          - {text: あたたかくて、, romaji: "atatakakute,", space_after: true}
+          - {text: おいしい, romaji: oishii, space_after: true}
+          - {text: です。, romaji: desu.}
         spoken: あたたかくて、おいしいです。
         romaji: atatakakute, oishii desu.
         translation_zh_tw: 暖暖的，很好吃。

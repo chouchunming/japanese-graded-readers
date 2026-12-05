@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 id: "0003"
 batch: batch-0001
 level: 0A
@@ -7,11 +7,41 @@ title: えきで
 summary_zh_tw: 健在小車站先走到二號月台，發現方向不對後詢問站務員，改到一號月台與米娜會合。
 speakers: [narrator, ken, yuki, mina]
 vocabulary:
-  - {surface: 駅, reading: えき, romaji: eki, lemma: 駅, translation_zh_tw: 車站, scene_id: s01}
-  - {surface: 切符, reading: きっぷ, romaji: kippu, lemma: 切符, translation_zh_tw: 車票, scene_id: s02}
-  - {surface: 電車, reading: でんしゃ, romaji: densha, lemma: 電車, translation_zh_tw: 電車, scene_id: s04}
-  - {surface: ホーム, reading: ほーむ, romaji: hōmu, lemma: ホーム, translation_zh_tw: 月台, scene_id: s03}
-  - {surface: 階段, reading: かいだん, romaji: kaidan, lemma: 階段, translation_zh_tw: 樓梯, scene_id: s06}
+  - surface: 駅
+    reading: えき
+    romaji: eki
+    lemma: 駅
+    translation_zh_tw: 車站
+    scene_id: s01
+    spans: [{text: 駅, reading: えき, romaji: eki}]
+  - surface: 切符
+    reading: きっぷ
+    romaji: kippu
+    lemma: 切符
+    translation_zh_tw: 車票
+    scene_id: s02
+    spans: [{text: 切符, reading: きっぷ, romaji: kippu}]
+  - surface: 電車
+    reading: でんしゃ
+    romaji: densha
+    lemma: 電車
+    translation_zh_tw: 電車
+    scene_id: s04
+    spans: [{text: 電車, reading: でんしゃ, romaji: densha}]
+  - surface: ホーム
+    reading: ほーむ
+    romaji: hōmu
+    lemma: ホーム
+    translation_zh_tw: 月台
+    scene_id: s03
+    spans: [{text: ホーム, reading: ほーむ, romaji: hōmu}]
+  - surface: 階段
+    reading: かいだん
+    romaji: kaidan
+    lemma: 階段
+    translation_zh_tw: 樓梯
+    scene_id: s06
+    spans: [{text: 階段, reading: かいだん, romaji: kaidan}]
 lexical_exceptions:
   - {lemma: 切符, reason: 搭車情境中的核心可視物件, supporting_scene_ids: [s02]}
   - {lemma: 一枚, reason: 購買一張車票的必要量詞, supporting_scene_ids: [s02]}
@@ -36,13 +66,33 @@ scenes:
     lines:
       - id: s01-l01
         speaker: narrator
-        spans: [{text: ケンは}, {text: 小, reading: ちい}, {text: さい}, {text: 駅, reading: えき}, {text: へ}, {text: 来, reading: き}, {text: ました。}, {text: 今日, reading: きょう}, {text: はミナと}, {text: 町, reading: まち}, {text: へ}, {text: 行, reading: い}, {text: きます。}]
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 小, reading: ちい, romaji: chii}
+          - {text: さい, romaji: sai, space_after: true}
+          - {text: 駅, reading: えき, romaji: eki, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 来, reading: き, romaji: ki}
+          - {text: ました。, romaji: mashita., space_after: true}
+          - {text: 今日, reading: きょう, romaji: kyō, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: 町, reading: まち, romaji: machi, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: きます。, romaji: kimasu.}
         spoken: ケンはちいさいえきへきました。きょうはミナとまちへいきます。
         romaji: Ken wa chiisai eki e kimashita. kyō wa Mina to machi e ikimasu.
         translation_zh_tw: 下午，健來到一座小車站。今天要和米娜一起去城裡。
       - id: s01-l02
         speaker: ken
-        spans: [{text: 電車, reading: でんしゃ}, {text: に}, {text: 乗, reading: の}, {text: ります。}]
+        spans:
+          - {text: 電車, reading: でんしゃ, romaji: densha, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 乗, reading: の, romaji: "no"}
+          - {text: ります。, romaji: rimasu.}
         spoken: でんしゃにのります。
         romaji: densha ni norimasu.
         translation_zh_tw: 我要搭電車。
@@ -59,13 +109,33 @@ scenes:
     lines:
       - id: s02-l01
         speaker: narrator
-        spans: [{text: ケンは}, {text: 切符, reading: きっぷ}, {text: を}, {text: 一枚, reading: いちまい}, {text: 買, reading: か}, {text: います。}, {text: 小, reading: ちい}, {text: さい}, {text: 切符, reading: きっぷ}, {text: を}, {text: 手, reading: て}, {text: に}, {text: 持, reading: も}, {text: ちます。}]
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 切符, reading: きっぷ, romaji: kippu, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 一枚, reading: いちまい, romaji: ichimai, space_after: true}
+          - {text: 買, reading: か, romaji: ka}
+          - {text: います。, romaji: imasu., space_after: true}
+          - {text: 小, reading: ちい, romaji: chii}
+          - {text: さい, romaji: sai, space_after: true}
+          - {text: 切符, reading: きっぷ, romaji: kippu, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 手, reading: て, romaji: te, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 持, reading: も, romaji: mo}
+          - {text: ちます。, romaji: chimasu.}
         spoken: ケンはきっぷをいちまいかいます。ちいさいきっぷをてにもちます。
         romaji: Ken wa kippu o ichimai kaimasu. chiisai kippu o te ni mochimasu.
         translation_zh_tw: 健買了一張車票，把小車票拿在手上。
       - id: s02-l02
         speaker: ken
-        spans: [{text: 切符, reading: きっぷ}, {text: があります。}, {text: 大丈夫, reading: だいじょうぶ}, {text: です。}]
+        spans:
+          - {text: 切符, reading: きっぷ, romaji: kippu, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: あります。, romaji: arimasu., space_after: true}
+          - {text: 大丈夫, reading: だいじょうぶ, romaji: daijōbu, space_after: true}
+          - {text: です。, romaji: desu.}
         spoken: きっぷがあります。だいじょうぶです。
         romaji: kippu ga arimasu. daijōbu desu.
         translation_zh_tw: 車票有了，沒問題。
@@ -83,13 +153,32 @@ scenes:
     lines:
       - id: s03-l01
         speaker: narrator
-        spans: [{text: ケンは}, {text: 二番, reading: にばん}, {text: ホームへ}, {text: 行, reading: い}, {text: きます。そこで}, {text: 電車, reading: でんしゃ}, {text: を}, {text: 待, reading: ま}, {text: ちます。}]
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 二番, reading: にばん, romaji: niban, space_after: true}
+          - {text: ホーム, romaji: hōmu, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: きます。, romaji: kimasu., space_after: true}
+          - {text: そこ, romaji: soko, space_after: true}
+          - {text: で, romaji: de, space_after: true}
+          - {text: 電車, reading: でんしゃ, romaji: densha, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 待, reading: ま, romaji: ma}
+          - {text: ちます。, romaji: chimasu.}
         spoken: ケンはにばんホームへいきます。そこででんしゃをまちます。
         romaji: Ken wa niban hōmu e ikimasu. soko de densha o machimasu.
         translation_zh_tw: 健走到二號月台，在那裡等電車。
       - id: s03-l02
         speaker: ken
-        spans: [{text: 二番, reading: にばん}, {text: ホームはここですね。}]
+        spans:
+          - {text: 二番, reading: にばん, romaji: niban, space_after: true}
+          - {text: ホーム, romaji: hōmu, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: ここ, romaji: koko, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: ね。, romaji: ne.}
         spoken: にばんホームはここですね。
         romaji: niban hōmu wa koko desu ne.
         translation_zh_tw: 二號月台就是這裡吧。
@@ -107,13 +196,32 @@ scenes:
     lines:
       - id: s04-l01
         speaker: narrator
-        spans: [{text: 電車, reading: でんしゃ}, {text: が}, {text: 来, reading: き}, {text: ます。でも、}, {text: 矢印, reading: やじるし}, {text: は}, {text: 町, reading: まち}, {text: と}, {text: 反対, reading: はんたい}, {text: です。}]
+        spans:
+          - {text: 電車, reading: でんしゃ, romaji: densha, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: 来, reading: き, romaji: ki}
+          - {text: ます。, romaji: masu., space_after: true}
+          - {text: でも、, romaji: "demo,", space_after: true}
+          - {text: 矢印, reading: やじるし, romaji: yajirushi, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 町, reading: まち, romaji: machi, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: 反対, reading: はんたい, romaji: hantai, space_after: true}
+          - {text: です。, romaji: desu.}
         spoken: でんしゃがきます。でも、やじるしはまちとはんたいです。
         romaji: densha ga kimasu. demo, yajirushi wa machi to hantai desu.
         translation_zh_tw: 電車來了。但是箭頭指向與城裡相反的方向。
       - id: s04-l02
         speaker: ken
-        spans: [{text: この}, {text: 電車, reading: でんしゃ}, {text: は}, {text: 町, reading: まち}, {text: へ}, {text: 行, reading: い}, {text: きますか。}]
+        spans:
+          - {text: この, romaji: kono, space_after: true}
+          - {text: 電車, reading: でんしゃ, romaji: densha, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 町, reading: まち, romaji: machi, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: きます, romaji: kimasu, space_after: true}
+          - {text: か。, romaji: ka.}
         spoken: このでんしゃはまちへいきますか。
         romaji: kono densha wa machi e ikimasu ka.
         translation_zh_tw: 這班電車會去城裡嗎？
@@ -131,13 +239,28 @@ scenes:
     lines:
       - id: s05-l01
         speaker: ken
-        spans: [{text: ユキさん、}, {text: 町, reading: まち}, {text: へ}, {text: 行, reading: い}, {text: く}, {text: 電車, reading: でんしゃ}, {text: はどこですか。}]
+        spans:
+          - {text: ユキさん、, romaji: "Yuki-san,", space_after: true}
+          - {text: 町, reading: まち, romaji: machi, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: く, romaji: ku, space_after: true}
+          - {text: 電車, reading: でんしゃ, romaji: densha, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: どこ, romaji: doko, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: か。, romaji: ka.}
         spoken: ユキさん、まちへいくでんしゃはどこですか。
         romaji: Yuki-san, machi e iku densha wa doko desu ka.
         translation_zh_tw: 由紀，去城裡的電車在哪裡？
       - id: s05-l02
         speaker: yuki
-        spans: [{text: 一番, reading: いちばん}, {text: ホームです。あそこです。}]
+        spans:
+          - {text: 一番, reading: いちばん, romaji: ichiban, space_after: true}
+          - {text: ホーム, romaji: hōmu, space_after: true}
+          - {text: です。, romaji: desu., space_after: true}
+          - {text: あそこ, romaji: asoko, space_after: true}
+          - {text: です。, romaji: desu.}
         spoken: いちばんホームです。あそこです。
         romaji: ichiban hōmu desu. asoko desu.
         translation_zh_tw: 在一號月台，就在那邊。
@@ -155,13 +278,28 @@ scenes:
     lines:
       - id: s06-l01
         speaker: narrator
-        spans: [{text: ケンは}, {text: 階段, reading: かいだん}, {text: を}, {text: 使, reading: つか}, {text: います。}, {text: 一番, reading: いちばん}, {text: ホームへ}, {text: 行, reading: い}, {text: きます。}]
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 階段, reading: かいだん, romaji: kaidan, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 使, reading: つか, romaji: tsuka}
+          - {text: います。, romaji: imasu., space_after: true}
+          - {text: 一番, reading: いちばん, romaji: ichiban, space_after: true}
+          - {text: ホーム, romaji: hōmu, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: きます。, romaji: kimasu.}
         spoken: ケンはかいだんをつかいます。いちばんホームへいきます。
         romaji: Ken wa kaidan o tsukaimasu. ichiban hōmu e ikimasu.
         translation_zh_tw: 健走樓梯，前往一號月台。
       - id: s06-l02
         speaker: ken
-        spans: [{text: あそこへ}, {text: 行, reading: い}, {text: きます。}]
+        spans:
+          - {text: あそこ, romaji: asoko, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: きます。, romaji: kimasu.}
         spoken: あそこへいきます。
         romaji: asoko e ikimasu.
         translation_zh_tw: 我到那邊去。
@@ -179,13 +317,33 @@ scenes:
     lines:
       - id: s07-l01
         speaker: narrator
-        spans: [{text: 一番, reading: いちばん}, {text: ホームでミナが}, {text: 待, reading: ま}, {text: っています。ケンを}, {text: 見, reading: み}, {text: て、}, {text: 笑, reading: わら}, {text: います。}]
+        spans:
+          - {text: 一番, reading: いちばん, romaji: ichiban, space_after: true}
+          - {text: ホーム, romaji: hōmu, space_after: true}
+          - {text: で, romaji: de, space_after: true}
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: 待, reading: ま, romaji: ma}
+          - {text: って, romaji: tte, space_after: true}
+          - {text: います。, romaji: imasu., space_after: true}
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 見, reading: み, romaji: mi}
+          - {text: て、, romaji: "te,", space_after: true}
+          - {text: 笑, reading: わら, romaji: wara}
+          - {text: います。, romaji: imasu.}
         spoken: いちばんホームでミナがまっています。ケンをみて、わらいます。
         romaji: ichiban hōmu de Mina ga matte imasu. Ken o mite, waraimasu.
         translation_zh_tw: 米娜在一號月台等著。她看見健，笑了起來。
       - id: s07-l02
         speaker: mina
-        spans: [{text: ケンさん、ここです。ここですよ。}]
+        spans:
+          - {text: ケンさん、, romaji: "Ken-san,", space_after: true}
+          - {text: ここ, romaji: koko, space_after: true}
+          - {text: です。, romaji: desu., space_after: true}
+          - {text: ここ, romaji: koko, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: よ。, romaji: yo.}
         spoken: ケンさん、ここです。ここですよ。
         romaji: Ken-san, koko desu. koko desu yo.
         translation_zh_tw: 健，在這裡。就是這裡喔。
@@ -203,13 +361,36 @@ scenes:
     lines:
       - id: s08-l01
         speaker: narrator
-        spans: [{text: ミナとケンは}, {text: 一番, reading: いちばん}, {text: ホームから}, {text: 電車, reading: でんしゃ}, {text: に}, {text: 乗, reading: の}, {text: ります。}, {text: 電車, reading: でんしゃ}, {text: は}, {text: 町, reading: まち}, {text: へ}, {text: 行, reading: い}, {text: きます。}]
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 一番, reading: いちばん, romaji: ichiban, space_after: true}
+          - {text: ホーム, romaji: hōmu, space_after: true}
+          - {text: から, romaji: kara, space_after: true}
+          - {text: 電車, reading: でんしゃ, romaji: densha, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 乗, reading: の, romaji: "no"}
+          - {text: ります。, romaji: rimasu., space_after: true}
+          - {text: 電車, reading: でんしゃ, romaji: densha, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 町, reading: まち, romaji: machi, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: きます。, romaji: kimasu.}
         spoken: ミナとケンはいちばんホームからでんしゃにのります。でんしゃはまちへいきます。
         romaji: Mina to Ken wa ichiban hōmu kara densha ni norimasu. densha wa machi e ikimasu.
         translation_zh_tw: 米娜和健從一號月台上車。電車開往城裡。
       - id: s08-l02
         speaker: ken
-        spans: [{text: よかったです。いっしょに}, {text: 行, reading: い}, {text: きましょう。}]
+        spans:
+          - {text: よかった, romaji: yokatta, space_after: true}
+          - {text: です。, romaji: desu., space_after: true}
+          - {text: いっしょ, romaji: issho, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: きましょう。, romaji: kimashō.}
         spoken: よかったです。いっしょにいきましょう。
         romaji: yokatta desu. issho ni ikimashō.
         translation_zh_tw: 太好了。我們一起走吧。

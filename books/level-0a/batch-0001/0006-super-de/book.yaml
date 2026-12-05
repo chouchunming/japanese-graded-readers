@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 id: "0006"
 batch: batch-0001
 level: 0A
@@ -7,11 +7,41 @@ title: スーパーで
 summary_zh_tw: 健拿著四樣物品的圖像清單到超市購物，依序把紅蘿蔔、蛋、米放進購物籃，詢問咖哩的位置後集齊物品並裝進環保袋回家。
 speakers: [narrator, ken]
 vocabulary:
-  - {surface: 店, reading: みせ, romaji: mise, lemma: 店, translation_zh_tw: 商店, scene_id: s01}
-  - {surface: かご, reading: かご, romaji: kago, lemma: かご, translation_zh_tw: 購物籃, scene_id: s02}
-  - {surface: 人参, reading: にんじん, romaji: ninjin, lemma: 人参, translation_zh_tw: 胡蘿蔔, scene_id: s03}
-  - {surface: 卵, reading: たまご, romaji: tamago, lemma: 卵, translation_zh_tw: 雞蛋, scene_id: s04}
-  - {surface: 袋, reading: ふくろ, romaji: fukuro, lemma: 袋, translation_zh_tw: 袋子, scene_id: s08}
+  - surface: 店
+    reading: みせ
+    romaji: mise
+    lemma: 店
+    translation_zh_tw: 商店
+    scene_id: s01
+    spans: [{text: 店, reading: みせ, romaji: mise}]
+  - surface: かご
+    reading: かご
+    romaji: kago
+    lemma: かご
+    translation_zh_tw: 購物籃
+    scene_id: s02
+    spans: [{text: かご, romaji: kago}]
+  - surface: 人参
+    reading: にんじん
+    romaji: ninjin
+    lemma: 人参
+    translation_zh_tw: 胡蘿蔔
+    scene_id: s03
+    spans: [{text: 人参, reading: にんじん, romaji: ninjin}]
+  - surface: 卵
+    reading: たまご
+    romaji: tamago
+    lemma: 卵
+    translation_zh_tw: 雞蛋
+    scene_id: s04
+    spans: [{text: 卵, reading: たまご, romaji: tamago}]
+  - surface: 袋
+    reading: ふくろ
+    romaji: fukuro
+    lemma: 袋
+    translation_zh_tw: 袋子
+    scene_id: s08
+    spans: [{text: 袋, reading: ふくろ, romaji: fukuro}]
 lexical_exceptions:
   - {lemma: リスト, reason: 四樣採買順序與最後核對所需的核心圖像清單, supporting_scene_ids: [s01, s07]}
   - {lemma: かご, reason: 逐幕累加並呈現採買內容的核心可視容器, supporting_scene_ids: [s02, s03, s04, s05, s06, s07]}
@@ -37,13 +67,37 @@ scenes:
     lines:
       - id: s01-l01
         speaker: narrator
-        spans: [{text: ケンは}, {text: 大, reading: おお}, {text: きい}, {text: 店, reading: みせ}, {text: に}, {text: 来, reading: き}, {text: ます。}, {text: 紙, reading: かみ}, {text: のリストを}, {text: 見, reading: み}, {text: ます。}]
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 大, reading: おお, romaji: ō}
+          - {text: きい, romaji: kii, space_after: true}
+          - {text: 店, reading: みせ, romaji: mise, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 来, reading: き, romaji: ki}
+          - {text: ます。, romaji: masu., space_after: true}
+          - {text: 紙, reading: かみ, romaji: kami, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: リスト, romaji: risuto, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 見, reading: み, romaji: mi}
+          - {text: ます。, romaji: masu.}
         spoken: ケンはおおきいみせにきます。かみのリストをみます。
         romaji: Ken wa ōkii mise ni kimasu. kami no risuto o mimasu.
         translation_zh_tw: 健來到一間大商店，查看紙上的清單。
       - id: s01-l02
         speaker: ken
-        spans: [{text: 人参, reading: にんじん}, {text: 、}, {text: 卵, reading: たまご}, {text: 、}, {text: 米, reading: こめ}, {text: 、カレー。}, {text: 四, reading: よっ}, {text: つです。}]
+        spans:
+          - {text: 人参, reading: にんじん, romaji: ninjin}
+          - {text: 、, romaji: ",", space_after: true}
+          - {text: 卵, reading: たまご, romaji: tamago}
+          - {text: 、, romaji: ",", space_after: true}
+          - {text: 米, reading: こめ, romaji: kome}
+          - {text: 、, romaji: ",", space_after: true}
+          - {text: カレー。, romaji: karē., space_after: true}
+          - {text: 四, reading: よっ, romaji: yot}
+          - {text: つ, romaji: tsu, space_after: true}
+          - {text: です。, romaji: desu.}
         spoken: にんじん、たまご、こめ、カレー。よっつです。
         romaji: ninjin, tamago, kome, karē. yottsu desu.
         translation_zh_tw: 紅蘿蔔、蛋、米、咖哩，一共四樣。
@@ -60,13 +114,31 @@ scenes:
     lines:
       - id: s02-l01
         speaker: narrator
-        spans: [{text: ケンは}, {text: 店, reading: みせ}, {text: の}, {text: 前, reading: まえ}, {text: で、}, {text: 緑, reading: みどり}, {text: のかごを}, {text: 取, reading: と}, {text: ります。}]
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 店, reading: みせ, romaji: mise, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 前, reading: まえ, romaji: mae, space_after: true}
+          - {text: で、, romaji: "de,", space_after: true}
+          - {text: 緑, reading: みどり, romaji: midori, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: かご, romaji: kago, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 取, reading: と, romaji: to}
+          - {text: ります。, romaji: rimasu.}
         spoken: ケンはみせのまえで、みどりのかごをとります。
         romaji: Ken wa mise no mae de, midori no kago o torimasu.
         translation_zh_tw: 健在商店入口前拿了一個綠色購物籃。
       - id: s02-l02
         speaker: ken
-        spans: [{text: 今, reading: いま}, {text: から}, {text: 四, reading: よっ}, {text: つ}, {text: 買, reading: か}, {text: います。}]
+        spans:
+          - {text: 今, reading: いま, romaji: ima, space_after: true}
+          - {text: から, romaji: kara, space_after: true}
+          - {text: 四, reading: よっ, romaji: yot}
+          - {text: つ, romaji: tsu, space_after: true}
+          - {text: 買, reading: か, romaji: ka}
+          - {text: います。, romaji: imasu.}
         spoken: いまからよっつかいます。
         romaji: ima kara yottsu kaimasu.
         translation_zh_tw: 接下來要買四樣東西。
@@ -84,13 +156,32 @@ scenes:
     lines:
       - id: s03-l01
         speaker: narrator
-        spans: [{text: 野菜, reading: やさい}, {text: の}, {text: 前, reading: まえ}, {text: に、}, {text: 赤, reading: あか}, {text: い}, {text: 人参, reading: にんじん}, {text: があります。}]
+        spans:
+          - {text: 野菜, reading: やさい, romaji: yasai, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 前, reading: まえ, romaji: mae, space_after: true}
+          - {text: に、, romaji: "ni,", space_after: true}
+          - {text: 赤, reading: あか, romaji: aka}
+          - {text: い, romaji: i, space_after: true}
+          - {text: 人参, reading: にんじん, romaji: ninjin, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: あります。, romaji: arimasu.}
         spoken: やさいのまえに、あかいにんじんがあります。
         romaji: yasai no mae ni, akai ninjin ga arimasu.
         translation_zh_tw: 蔬菜區前有紅蘿蔔。
       - id: s03-l02
         speaker: narrator
-        spans: [{text: ケンは}, {text: 人参, reading: にんじん}, {text: を}, {text: 二本, reading: にほん}, {text: 、かごに}, {text: 入, reading: い}, {text: れます。}]
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 人参, reading: にんじん, romaji: ninjin, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 二本, reading: にほん, romaji: nihon}
+          - {text: 、, romaji: ",", space_after: true}
+          - {text: かご, romaji: kago, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 入, reading: い, romaji: i}
+          - {text: れます。, romaji: remasu.}
         spoken: ケンはにんじんをにほん、かごにいれます。
         romaji: Ken wa ninjin o nihon, kago ni iremasu.
         translation_zh_tw: 健把兩根紅蘿蔔放進購物籃。
@@ -107,13 +198,31 @@ scenes:
     lines:
       - id: s04-l01
         speaker: narrator
-        spans: [{text: 白, reading: しろ}, {text: い}, {text: 卵, reading: たまご}, {text: もあります。ケンは}, {text: 卵, reading: たまご}, {text: をかごに}, {text: 入, reading: い}, {text: れます。}]
+        spans:
+          - {text: 白, reading: しろ, romaji: shiro}
+          - {text: い, romaji: i, space_after: true}
+          - {text: 卵, reading: たまご, romaji: tamago, space_after: true}
+          - {text: も, romaji: mo, space_after: true}
+          - {text: あります。, romaji: arimasu., space_after: true}
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 卵, reading: たまご, romaji: tamago, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: かご, romaji: kago, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 入, reading: い, romaji: i}
+          - {text: れます。, romaji: remasu.}
         spoken: しろいたまごもあります。ケンはたまごをかごにいれます。
         romaji: shiroi tamago mo arimasu. Ken wa tamago o kago ni iremasu.
         translation_zh_tw: 這裡也有白色的蛋。健把蛋放進購物籃。
       - id: s04-l02
         speaker: ken
-        spans: [{text: 人参, reading: にんじん}, {text: と}, {text: 卵, reading: たまご}, {text: があります。}]
+        spans:
+          - {text: 人参, reading: にんじん, romaji: ninjin, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: 卵, reading: たまご, romaji: tamago, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: あります。, romaji: arimasu.}
         spoken: にんじんとたまごがあります。
         romaji: ninjin to tamago ga arimasu.
         translation_zh_tw: 現在有紅蘿蔔和蛋了。
@@ -130,13 +239,30 @@ scenes:
     lines:
       - id: s05-l01
         speaker: narrator
-        spans: [{text: ケンは}, {text: 米, reading: こめ}, {text: を}, {text: 見, reading: み}, {text: つけます。}, {text: 小, reading: ちい}, {text: さい}, {text: 米, reading: こめ}, {text: をかごに}, {text: 入, reading: い}, {text: れます。}]
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 米, reading: こめ, romaji: kome, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 見, reading: み, romaji: mi}
+          - {text: つけます。, romaji: tsukemasu., space_after: true}
+          - {text: 小, reading: ちい, romaji: chii}
+          - {text: さい, romaji: sai, space_after: true}
+          - {text: 米, reading: こめ, romaji: kome, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: かご, romaji: kago, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 入, reading: い, romaji: i}
+          - {text: れます。, romaji: remasu.}
         spoken: ケンはこめをみつけます。ちいさいこめをかごにいれます。
         romaji: Ken wa kome o mitsukemasu. chiisai kome o kago ni iremasu.
         translation_zh_tw: 健找到米，把一小袋米放進購物籃。
       - id: s05-l02
         speaker: ken
-        spans: [{text: 米, reading: こめ}, {text: もありました。}]
+        spans:
+          - {text: 米, reading: こめ, romaji: kome, space_after: true}
+          - {text: も, romaji: mo, space_after: true}
+          - {text: ありました。, romaji: arimashita.}
         spoken: こめもありました。
         romaji: kome mo arimashita.
         translation_zh_tw: 米也找到了。
@@ -154,19 +280,45 @@ scenes:
     lines:
       - id: s06-l01
         speaker: narrator
-        spans: [{text: ケンはカレーを}, {text: 探, reading: さが}, {text: します。}, {text: 店員, reading: てんいん}, {text: に}, {text: 聞, reading: き}, {text: きます。}]
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: カレー, romaji: karē, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 探, reading: さが, romaji: saga}
+          - {text: します。, romaji: shimasu., space_after: true}
+          - {text: 店員, reading: てんいん, romaji: "ten'in", space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 聞, reading: き, romaji: ki}
+          - {text: きます。, romaji: kimasu.}
         spoken: ケンはカレーをさがします。てんいんにききます。
         romaji: Ken wa karē o sagashimasu. ten'in ni kikimasu.
         translation_zh_tw: 健尋找咖哩，向店員詢問。
       - id: s06-l02
         speaker: ken
-        spans: [{text: カレーはどこですか。}]
+        spans:
+          - {text: カレー, romaji: karē, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: どこ, romaji: doko, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: か。, romaji: ka.}
         spoken: カレーはどこですか。
         romaji: karē wa doko desu ka.
         translation_zh_tw: 請問咖哩在哪裡？
       - id: s06-l03
         speaker: narrator
-        spans: [{text: カレーは}, {text: 右, reading: みぎ}, {text: にあります。ケンはかごに}, {text: 入, reading: い}, {text: れます。}]
+        spans:
+          - {text: カレー, romaji: karē, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 右, reading: みぎ, romaji: migi, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: あります。, romaji: arimasu., space_after: true}
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: かご, romaji: kago, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 入, reading: い, romaji: i}
+          - {text: れます。, romaji: remasu.}
         spoken: カレーはみぎにあります。ケンはかごにいれます。
         romaji: karē wa migi ni arimasu. Ken wa kago ni iremasu.
         translation_zh_tw: 咖哩在右邊。健把它放進購物籃。
@@ -184,13 +336,35 @@ scenes:
     lines:
       - id: s07-l01
         speaker: narrator
-        spans: [{text: ケンはリストを}, {text: 見, reading: み}, {text: ます。かごの}, {text: 中, reading: なか}, {text: も}, {text: 見, reading: み}, {text: ます。}]
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: リスト, romaji: risuto, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 見, reading: み, romaji: mi}
+          - {text: ます。, romaji: masu., space_after: true}
+          - {text: かご, romaji: kago, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 中, reading: なか, romaji: naka, space_after: true}
+          - {text: も, romaji: mo, space_after: true}
+          - {text: 見, reading: み, romaji: mi}
+          - {text: ます。, romaji: masu.}
         spoken: ケンはリストをみます。かごのなかもみます。
         romaji: Ken wa risuto o mimasu. kago no naka mo mimasu.
         translation_zh_tw: 在結帳櫃檯前，健再次查看清單。
       - id: s07-l02
         speaker: ken
-        spans: [{text: 人参, reading: にんじん}, {text: 、}, {text: 卵, reading: たまご}, {text: 、}, {text: 米, reading: こめ}, {text: 、カレー。}, {text: 四, reading: よっ}, {text: つあります。}]
+        spans:
+          - {text: 人参, reading: にんじん, romaji: ninjin}
+          - {text: 、, romaji: ",", space_after: true}
+          - {text: 卵, reading: たまご, romaji: tamago}
+          - {text: 、, romaji: ",", space_after: true}
+          - {text: 米, reading: こめ, romaji: kome}
+          - {text: 、, romaji: ",", space_after: true}
+          - {text: カレー。, romaji: karē., space_after: true}
+          - {text: 四, reading: よっ, romaji: yot}
+          - {text: つ, romaji: tsu, space_after: true}
+          - {text: あります。, romaji: arimasu.}
         spoken: にんじん、たまご、こめ、カレー。よっつあります。
         romaji: ninjin, tamago, kome, karē. yottsu arimasu.
         translation_zh_tw: 紅蘿蔔、蛋、米、咖哩，四樣都在。
@@ -208,13 +382,38 @@ scenes:
     lines:
       - id: s08-l01
         speaker: narrator
-        spans: [{text: ケンは}, {text: 四, reading: よっ}, {text: つを}, {text: 緑, reading: みどり}, {text: の}, {text: 袋, reading: ふくろ}, {text: に}, {text: 入, reading: い}, {text: れます。}, {text: 袋, reading: ふくろ}, {text: を}, {text: 持, reading: も}, {text: って、}, {text: 家, reading: いえ}, {text: に}, {text: 帰, reading: かえ}, {text: ります。}]
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 四, reading: よっ, romaji: yot}
+          - {text: つ, romaji: tsu, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 緑, reading: みどり, romaji: midori, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 袋, reading: ふくろ, romaji: fukuro, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 入, reading: い, romaji: i}
+          - {text: れます。, romaji: remasu., space_after: true}
+          - {text: 袋, reading: ふくろ, romaji: fukuro, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 持, reading: も, romaji: mo}
+          - {text: って、, romaji: "tte,", space_after: true}
+          - {text: 家, reading: いえ, romaji: ie, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 帰, reading: かえ, romaji: kae}
+          - {text: ります。, romaji: rimasu.}
         spoken: ケンはよっつをみどりのふくろにいれます。ふくろをもって、いえにかえります。
         romaji: Ken wa yottsu o midori no fukuro ni iremasu. fukuro o motte, ie ni kaerimasu.
         translation_zh_tw: 健把四樣東西裝進綠色環保袋，提著袋子回家。
       - id: s08-l02
         speaker: ken
-        spans: [{text: 今日, reading: きょう}, {text: はカレーを}, {text: 作, reading: つく}, {text: ります。}]
+        spans:
+          - {text: 今日, reading: きょう, romaji: kyō, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: カレー, romaji: karē, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 作, reading: つく, romaji: tsuku}
+          - {text: ります。, romaji: rimasu.}
         spoken: きょうはカレーをつくります。
         romaji: kyō wa karē o tsukurimasu.
         translation_zh_tw: 今天要煮咖哩。

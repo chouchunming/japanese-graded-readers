@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 id: "0005"
 batch: batch-0001
 level: 0A
@@ -7,11 +7,41 @@ title: ねこは どこ？
 summary_zh_tw: 米娜回家後找不到橘白貓小麥。她逐一查看椅子下、床上、箱子裡與窗簾後，最後發現小麥蜷在自己的肩背包裡。
 speakers: [narrator, mina, mugi]
 vocabulary:
-  - {surface: 椅子, reading: いす, romaji: isu, lemma: 椅子, translation_zh_tw: 椅子, scene_id: s02}
-  - {surface: ベッド, reading: べっど, romaji: beddo, lemma: ベッド, translation_zh_tw: 床, scene_id: s03}
-  - {surface: 箱, reading: はこ, romaji: hako, lemma: 箱, translation_zh_tw: 箱子, scene_id: s04}
-  - {surface: 後ろ, reading: うしろ, romaji: ushiro, lemma: 後ろ, translation_zh_tw: 後面, scene_id: s05}
-  - {surface: 抱きます, reading: だきます, romaji: dakimasu, lemma: 抱く, translation_zh_tw: 抱, scene_id: s08}
+  - surface: 椅子
+    reading: いす
+    romaji: isu
+    lemma: 椅子
+    translation_zh_tw: 椅子
+    scene_id: s02
+    spans: [{text: 椅子, reading: いす, romaji: isu}]
+  - surface: ベッド
+    reading: べっど
+    romaji: beddo
+    lemma: ベッド
+    translation_zh_tw: 床
+    scene_id: s03
+    spans: [{text: ベッド, reading: べっど, romaji: beddo}]
+  - surface: 箱
+    reading: はこ
+    romaji: hako
+    lemma: 箱
+    translation_zh_tw: 箱子
+    scene_id: s04
+    spans: [{text: 箱, reading: はこ, romaji: hako}]
+  - surface: 後ろ
+    reading: うしろ
+    romaji: ushiro
+    lemma: 後ろ
+    translation_zh_tw: 後面
+    scene_id: s05
+    spans: [{text: 後ろ, reading: うしろ, romaji: ushiro}]
+  - surface: 抱きます
+    reading: だきます
+    romaji: dakimasu
+    lemma: 抱く
+    translation_zh_tw: 抱
+    scene_id: s08
+    spans: [{text: 抱きます, reading: だきます, romaji: dakimasu}]
 lexical_exceptions:
   - {lemma: 箱, reason: 練習「中にいます」所需的核心可視容器, supporting_scene_ids: [s04]}
   - {lemma: カーテン, reason: 練習「前／後ろ」並引導尋找線索的固定家中物件, supporting_scene_ids: [s01, s05, s06]}
@@ -37,13 +67,32 @@ scenes:
     lines:
       - id: s01-l01
         speaker: narrator
-        spans: [{text: ミナは}, {text: 家, reading: いえ}, {text: に}, {text: 帰, reading: かえ}, {text: ります。}, {text: 鞄, reading: かばん}, {text: をカーテンの}, {text: 前, reading: まえ}, {text: に}, {text: 置, reading: お}, {text: きます。}]
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 家, reading: いえ, romaji: ie, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 帰, reading: かえ, romaji: kae}
+          - {text: ります。, romaji: rimasu., space_after: true}
+          - {text: 鞄, reading: かばん, romaji: kaban, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: カーテン, romaji: kāten, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 前, reading: まえ, romaji: mae, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 置, reading: お, romaji: o}
+          - {text: きます。, romaji: kimasu.}
         spoken: ミナはいえにかえります。かばんをカーテンのまえにおきます。
         romaji: Mina wa ie ni kaerimasu. kaban o kāten no mae ni okimasu.
         translation_zh_tw: 米娜回到家，把肩背包放在窗簾前。
       - id: s01-l02
         speaker: mina
-        spans: [{text: ムギ、どこにいますか。}]
+        spans:
+          - {text: ムギ、, romaji: "Mugi,", space_after: true}
+          - {text: どこ, romaji: doko, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: います, romaji: imasu, space_after: true}
+          - {text: か。, romaji: ka.}
         spoken: ムギ、どこにいますか。
         romaji: Mugi, doko ni imasu ka.
         translation_zh_tw: 小麥，你在哪裡？
@@ -60,13 +109,30 @@ scenes:
     lines:
       - id: s02-l01
         speaker: narrator
-        spans: [{text: ミナは}, {text: 椅子, reading: いす}, {text: の}, {text: 下, reading: した}, {text: を}, {text: 見, reading: み}, {text: ます。ねこはいません。}]
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 椅子, reading: いす, romaji: isu, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 下, reading: した, romaji: shita, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 見, reading: み, romaji: mi}
+          - {text: ます。, romaji: masu., space_after: true}
+          - {text: ねこ, romaji: neko, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: いません。, romaji: imasen.}
         spoken: ミナはいすのしたをみます。ねこはいません。
         romaji: Mina wa isu no shita o mimasu. neko wa imasen.
         translation_zh_tw: 米娜查看椅子下面，沒有貓。
       - id: s02-l02
         speaker: mina
-        spans: [{text: 椅子, reading: いす}, {text: の}, {text: 下, reading: した}, {text: にはいません。}]
+        spans:
+          - {text: 椅子, reading: いす, romaji: isu, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 下, reading: した, romaji: shita, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: いません。, romaji: imasen.}
         spoken: いすのしたにはいません。
         romaji: isu no shita ni wa imasen.
         translation_zh_tw: 椅子下面沒有。
@@ -83,13 +149,29 @@ scenes:
     lines:
       - id: s03-l01
         speaker: narrator
-        spans: [{text: ベッドの}, {text: 上, reading: うえ}, {text: も}, {text: 見, reading: み}, {text: ます。ここにもねこはいません。}]
+        spans:
+          - {text: ベッド, romaji: beddo, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 上, reading: うえ, romaji: ue, space_after: true}
+          - {text: も, romaji: mo, space_after: true}
+          - {text: 見, reading: み, romaji: mi}
+          - {text: ます。, romaji: masu., space_after: true}
+          - {text: ここ, romaji: koko, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: も, romaji: mo, space_after: true}
+          - {text: ねこ, romaji: neko, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: いません。, romaji: imasen.}
         spoken: ベッドのうえもみます。ここにもねこはいません。
         romaji: beddo no ue mo mimasu. koko ni mo neko wa imasen.
         translation_zh_tw: 她也查看床上，這裡也沒有貓。
       - id: s03-l02
         speaker: mina
-        spans: [{text: ムギ、どこですか。}]
+        spans:
+          - {text: ムギ、, romaji: "Mugi,", space_after: true}
+          - {text: どこ, romaji: doko, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: か。, romaji: ka.}
         spoken: ムギ、どこですか。
         romaji: Mugi, doko desu ka.
         translation_zh_tw: 小麥，你在哪裡？
@@ -106,13 +188,32 @@ scenes:
     lines:
       - id: s04-l01
         speaker: narrator
-        spans: [{text: 部屋, reading: へや}, {text: に}, {text: 大, reading: おお}, {text: きい}, {text: 箱, reading: はこ}, {text: があります。ミナは}, {text: 箱, reading: はこ}, {text: を}, {text: 開, reading: あ}, {text: けます。}]
+        spans:
+          - {text: 部屋, reading: へや, romaji: heya, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 大, reading: おお, romaji: ō}
+          - {text: きい, romaji: kii, space_after: true}
+          - {text: 箱, reading: はこ, romaji: hako, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: あります。, romaji: arimasu., space_after: true}
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 箱, reading: はこ, romaji: hako, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 開, reading: あ, romaji: a}
+          - {text: けます。, romaji: kemasu.}
         spoken: へやにおおきいはこがあります。ミナははこをあけます。
         romaji: heya ni ōkii hako ga arimasu. Mina wa hako o akemasu.
         translation_zh_tw: 房間裡有一個大箱子。米娜把箱子打開。
       - id: s04-l02
         speaker: mina
-        spans: [{text: 箱, reading: はこ}, {text: の}, {text: 中, reading: なか}, {text: にもいません。}]
+        spans:
+          - {text: 箱, reading: はこ, romaji: hako, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 中, reading: なか, romaji: naka, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: も, romaji: mo, space_after: true}
+          - {text: いません。, romaji: imasen.}
         spoken: はこのなかにもいません。
         romaji: hako no naka ni mo imasen.
         translation_zh_tw: 箱子裡也沒有。
@@ -130,13 +231,34 @@ scenes:
     lines:
       - id: s05-l01
         speaker: narrator
-        spans: [{text: カーテンの}, {text: 後, reading: うし}, {text: ろから、}, {text: 小, reading: ちい}, {text: さい}, {text: 音, reading: おと}, {text: がします。}]
+        spans:
+          - {text: カーテン, romaji: kāten, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 後, reading: うし, romaji: ushi}
+          - {text: ろ, romaji: ro, space_after: true}
+          - {text: から、, romaji: "kara,", space_after: true}
+          - {text: 小, reading: ちい, romaji: chii}
+          - {text: さい, romaji: sai, space_after: true}
+          - {text: 音, reading: おと, romaji: oto, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: します。, romaji: shimasu.}
         spoken: カーテンのうしろから、ちいさいおとがします。
         romaji: kāten no ushiro kara, chiisai oto ga shimasu.
         translation_zh_tw: 窗簾後方傳來一個小小的聲音。
       - id: s05-l02
         speaker: narrator
-        spans: [{text: ミナは}, {text: 後, reading: うし}, {text: ろを}, {text: 見, reading: み}, {text: ます。でも、ムギはいません。}]
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 後, reading: うし, romaji: ushi}
+          - {text: ろ, romaji: ro, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 見, reading: み, romaji: mi}
+          - {text: ます。, romaji: masu., space_after: true}
+          - {text: でも、, romaji: "demo,", space_after: true}
+          - {text: ムギ, romaji: Mugi, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: いません。, romaji: imasen.}
         spoken: ミナはうしろをみます。でも、ムギはいません。
         romaji: Mina wa ushiro o mimasu. demo, Mugi wa imasen.
         translation_zh_tw: 米娜查看後方，可是小麥不在那裡。
@@ -153,13 +275,29 @@ scenes:
     lines:
       - id: s06-l01
         speaker: narrator
-        spans: [{text: すると、カーテンの}, {text: 前, reading: まえ}, {text: の}, {text: 鞄, reading: かばん}, {text: が}, {text: 少, reading: すこ}, {text: し}, {text: 動, reading: うご}, {text: きます。}]
+        spans:
+          - {text: する, romaji: suru, space_after: true}
+          - {text: と、, romaji: "to,", space_after: true}
+          - {text: カーテン, romaji: kāten, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 前, reading: まえ, romaji: mae, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 鞄, reading: かばん, romaji: kaban, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: 少, reading: すこ, romaji: suko}
+          - {text: し, romaji: shi, space_after: true}
+          - {text: 動, reading: うご, romaji: ugo}
+          - {text: きます。, romaji: kimasu.}
         spoken: すると、カーテンのまえのかばんがすこしうごきます。
         romaji: suru to, kāten no mae no kaban ga sukoshi ugokimasu.
         translation_zh_tw: 這時，窗簾前的肩背包輕輕動了一下。
       - id: s06-l02
         speaker: mina
-        spans: [{text: この}, {text: 中, reading: なか}, {text: ですか。}]
+        spans:
+          - {text: この, romaji: kono, space_after: true}
+          - {text: 中, reading: なか, romaji: naka, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: か。, romaji: ka.}
         spoken: このなかですか。
         romaji: kono naka desu ka.
         translation_zh_tw: 是在這裡面嗎？
@@ -176,13 +314,30 @@ scenes:
     lines:
       - id: s07-l01
         speaker: narrator
-        spans: [{text: ミナは}, {text: 鞄, reading: かばん}, {text: を}, {text: 開, reading: あ}, {text: けます。ムギが}, {text: 中, reading: なか}, {text: にいます。}]
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 鞄, reading: かばん, romaji: kaban, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 開, reading: あ, romaji: a}
+          - {text: けます。, romaji: kemasu., space_after: true}
+          - {text: ムギ, romaji: Mugi, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: 中, reading: なか, romaji: naka, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: います。, romaji: imasu.}
         spoken: ミナはかばんをあけます。ムギがなかにいます。
         romaji: Mina wa kaban o akemasu. Mugi ga naka ni imasu.
         translation_zh_tw: 米娜打開肩背包。小麥就在裡面。
       - id: s07-l02
         speaker: narrator
-        spans: [{text: 丸, reading: まる}, {text: くなって、}, {text: 寝, reading: ね}, {text: ています。}]
+        spans:
+          - {text: 丸, reading: まる, romaji: maru}
+          - {text: く, romaji: ku, space_after: true}
+          - {text: なって、, romaji: "natte,", space_after: true}
+          - {text: 寝, reading: ね, romaji: ne}
+          - {text: て, romaji: te, space_after: true}
+          - {text: います。, romaji: imasu.}
         spoken: まるくなって、ねています。
         romaji: maruku natte, nete imasu.
         translation_zh_tw: 牠蜷成一團睡著了。
@@ -199,19 +354,38 @@ scenes:
     lines:
       - id: s08-l01
         speaker: narrator
-        spans: [{text: ミナは}, {text: 笑, reading: わら}, {text: います。ムギを}, {text: 鞄, reading: かばん}, {text: からゆっくり}, {text: 出, reading: だ}, {text: して、}, {text: 抱, reading: だ}, {text: きます。}]
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 笑, reading: わら, romaji: wara}
+          - {text: います。, romaji: imasu., space_after: true}
+          - {text: ムギ, romaji: Mugi, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 鞄, reading: かばん, romaji: kaban, space_after: true}
+          - {text: から, romaji: kara, space_after: true}
+          - {text: ゆっくり, romaji: yukkuri, space_after: true}
+          - {text: 出, reading: だ, romaji: da}
+          - {text: して、, romaji: "shite,", space_after: true}
+          - {text: 抱, reading: だ, romaji: da}
+          - {text: きます。, romaji: kimasu.}
         spoken: ミナはわらいます。ムギをかばんからゆっくりだして、だきます。
         romaji: Mina wa waraimasu. Mugi o kaban kara yukkuri dashite, dakimasu.
         translation_zh_tw: 米娜笑了，慢慢把小麥從包裡抱出來。
       - id: s08-l02
         speaker: mina
-        spans: [{text: ムギ、ここにいたんですね。}]
+        spans:
+          - {text: ムギ、, romaji: "Mugi,", space_after: true}
+          - {text: ここ, romaji: koko, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: いたん, romaji: itan, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: ね。, romaji: ne.}
         spoken: ムギ、ここにいたんですね。
         romaji: Mugi, koko ni itan desu ne.
         translation_zh_tw: 小麥，原來你在這裡啊。
       - id: s08-l03
         speaker: mugi
-        spans: [{text: にゃあ。}]
+        spans: [{text: にゃあ。, romaji: nyā.}]
         spoken: にゃあ。
         romaji: nyā.
         translation_zh_tw: 喵。
