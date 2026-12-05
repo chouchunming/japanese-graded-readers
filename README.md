@@ -122,10 +122,10 @@ different SHA-256 at an immutable destination is a hard collision and the new ma
 | State | Meaning |
 | --- | --- |
 | `draft` | Canonical content is still being written. |
-| `content_validated` | Automated content checks passed; human naturalness review is recorded. |
+| `content_validated` | Automated content and format checks passed; outstanding human-review requirements are recorded. |
 | `storyboard_ready` | Every scene brief, prompt, image path, and continuity note is reviewed. |
 | `assets_ready` | Required external images and related hashes are registered. |
-| `audio_qc_passed` | VOICEVOX output passed pronunciation, pacing, and role checks. |
+| `audio_qc_passed` | VOICEVOX technical audio, pacing, role, and provenance checks passed; pronunciation correctness is not implied. |
 | `preview_rendered` | A complete preview video exists for review. |
 | `final_qc_passed` | Final audio/video/subtitle and rights checks passed. |
 | `github_recorded` | The private GitHub checkpoint and metadata were read back successfully. |
