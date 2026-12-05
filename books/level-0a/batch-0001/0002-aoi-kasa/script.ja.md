@@ -32,9 +32,9 @@
 
 ## s04
 
-ケンは店（みせ）の前（まえ）で雨（あめ）を見（み）ています。かさはありません。
+ケンは入口（いりぐち）で雨（あめ）を見（み）ています。かさはありません。
 
-*Ken wa mise no mae de ame o mite imasu. kasa wa arimasen.*
+*Ken wa iriguchi de ame o mite imasu. kasa wa arimasen.*
 
 雨（あめ）ですね。どうしましょう。
 

@@ -280,6 +280,54 @@ def test_schema_three_alignment_validation_uses_stable_codes_and_paths() -> None
     }
 
 
+@pytest.mark.parametrize(
+    ("violation", "expected_code", "path_suffix"),
+    [
+        ("missing_unit_romaji", "alignment_unit_romaji_required", "spans[0].romaji"),
+        ("final_space_after", "alignment_final_boundary_invalid", "space_after"),
+        ("canonical_romaji_drift", "line_romaji_alignment_mismatch", "romaji"),
+    ],
+)
+def test_schema_three_validation_rejects_story_alignment_contract_violations(
+    violation: str,
+    expected_code: str,
+    path_suffix: str,
+) -> None:
+    book = make_schema_three_book()
+    scene = book.scenes[0]
+    line = scene.lines[0]
+    if violation == "missing_unit_romaji":
+        first = line.spans[0].model_copy(update={"romaji": None})
+        invalid_line = line.model_copy(update={"spans": (first, *line.spans[1:])})
+    elif violation == "final_space_after":
+        final = line.spans[-1].model_copy(update={"space_after": True})
+        invalid_line = line.model_copy(update={"spans": (*line.spans[:-1], final)})
+    else:
+        invalid_line = line.model_copy(update={"romaji": "wrong"})
+    invalid_scene = scene.model_copy(update={"lines": (invalid_line,)})
+    invalid_book = book.model_copy(
+        update={"scenes": (invalid_scene, *book.scenes[1:])}
+    )
+
+    report = validate_book(invalid_book, load_level_profile("0A"))
+
+    assert any(
+        issue.code == expected_code and issue.path.endswith(path_suffix)
+        for issue in report.errors
+    )
+
+
+def test_book_0002_reviewed_alignment_passes_level_validation() -> None:
+    book = load_book(
+        Path(__file__).resolve().parents[1]
+        / "books/level-0a/batch-0001/0002-aoi-kasa/book.yaml"
+    )
+
+    report = validate_book(book, load_level_profile("0A"))
+
+    assert report.errors == ()
+
+
 @pytest.mark.parametrize("reading", [None, " "])
 def test_schema_three_validation_reports_missing_kanji_readings_at_unit_paths(
     reading: str | None,

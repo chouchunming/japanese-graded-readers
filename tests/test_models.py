@@ -14,8 +14,9 @@ from jgr.io import check_schemas, dump_stable_json, export_schemas, load_book, w
 from jgr.manifest import sha256_file
 from jgr.models import BookSpec, BuildManifest, BuildState, Catalog, CatalogEntry, RubySpan
 
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 BOOK_0001_DIR = (
-    Path(__file__).resolve().parents[1]
+    PROJECT_ROOT
     / "books"
     / "level-0a"
     / "batch-0001"
@@ -221,6 +222,28 @@ def test_book_0001_uses_reviewed_schema_three_alignment() -> None:
         assert compose_spoken_text(item.spans) == item.reading
         assert compose_romaji(item.spans) == item.romaji
         assert all(not span.space_after for span in item.spans)
+
+
+def test_book_0002_uses_reviewed_schema_three_alignment() -> None:
+    book = load_book(
+        PROJECT_ROOT / "books/level-0a/batch-0001/0002-aoi-kasa/book.yaml"
+    )
+    assert book.schema_version == 3
+    assert "白色記號" in book.summary_zh_tw
+    assert "黃色記號" not in book.summary_zh_tw
+    assert all(
+        compose_spoken_text(line.spans) == line.spoken
+        and compose_romaji(line.spans) == line.romaji
+        for scene in book.scenes
+        for line in scene.lines
+    )
+    s04_l01 = next(
+        line for scene in book.scenes for line in scene.lines if line.id == "s04-l01"
+    )
+    assert s04_l01.display_text == "ケンは入口で雨を見ています。かさはありません。"
+    assert s04_l01.spoken == "ケンはいりぐちであめをみています。かさはありません。"
+    assert s04_l01.romaji == "Ken wa iriguchi de ame o mite imasu. kasa wa arimasen."
+    assert s04_l01.translation_zh_tw == "健在入口處望著雨。他沒有傘。"
 
 
 @pytest.mark.parametrize(

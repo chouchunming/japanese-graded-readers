@@ -2,8 +2,10 @@
 
 - Level: 0A
 - Scenes: 8
-- Japanese character count: 319
+- Japanese character count: 318
 - Content validation: pass（0 errors, 0 automated warnings）
+- Alignment schema: 3（17/17 story lines and 5/5 vocabulary items compose their reviewed text, reading, and romaji）
+- Consistency review: pass（`白色記號` matches s07; s04 now uses the established office entrance）
 - Human gates: naturalness pass; adult tone pass; image semantics pass
 - References: `mina`, `ken`, office entrance continuity, visual style v1
 
@@ -26,4 +28,6 @@ The ownership contrast remains understandable without depending on the name tag:
 handle charms carry the visual distinction from discovery through the final walk. `この＋名詞`,
 `わたしの／ケンさんの`, simple questions and the past opening are natural in context. The
 Traditional Chinese translation uses natural Taiwan phrasing, and Japanese exports contain no
-translation text. Original PNG masters and approved WebP derivatives are stored externally.
+translation text. The schema-3 unit review found no final word-boundary markers and no drift from
+the canonical spoken or romaji lines. Original PNG masters and approved WebP derivatives are stored
+externally.

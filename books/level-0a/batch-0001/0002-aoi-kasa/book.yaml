@@ -1,24 +1,63 @@
-schema_version: 2
+schema_version: 3
 id: "0002"
 batch: batch-0001
 level: 0A
 slug: aoi-kasa
 title: あおい かさ
-summary_zh_tw: 下班後下起雨，米娜拿錯了藍傘；她把傘還給健，也找回有黃色記號的自己的傘。
+summary_zh_tw: 下班後下起雨，米娜拿錯了藍傘；她把傘還給健，也找回有白色記號的自己的傘。
 speakers: [narrator, mina, ken]
 vocabulary:
-  - {surface: かさ, reading: かさ, romaji: kasa, lemma: かさ, translation_zh_tw: 雨傘, scene_id: s01}
-  - {surface: 雨, reading: あめ, romaji: ame, lemma: 雨, translation_zh_tw: 雨, scene_id: s01}
-  - {surface: 持ち手, reading: もちて, romaji: mochite, lemma: 持ち手, translation_zh_tw: 傘柄, scene_id: s03}
-  - {surface: 名札, reading: なふだ, romaji: nafuda, lemma: 名札, translation_zh_tw: 姓名牌, scene_id: s03}
-  - {surface: 笑います, reading: わらいます, romaji: waraimasu, lemma: 笑う, translation_zh_tw: 笑, scene_id: s06}
+  - surface: かさ
+    reading: かさ
+    romaji: kasa
+    lemma: かさ
+    translation_zh_tw: 雨傘
+    scene_id: s01
+    spans: [{text: かさ, romaji: kasa}]
+  - surface: 雨
+    reading: あめ
+    romaji: ame
+    lemma: 雨
+    translation_zh_tw: 雨
+    scene_id: s01
+    spans: [{text: 雨, reading: あめ, romaji: ame}]
+  - surface: 持ち手
+    reading: もちて
+    romaji: mochite
+    lemma: 持ち手
+    translation_zh_tw: 傘柄
+    scene_id: s03
+    spans:
+      - {text: 持, reading: も, romaji: mo}
+      - {text: ち, romaji: chi}
+      - {text: 手, reading: て, romaji: te}
+  - surface: 名札
+    reading: なふだ
+    romaji: nafuda
+    lemma: 名札
+    translation_zh_tw: 姓名牌
+    scene_id: s03
+    spans:
+      - {text: 名, reading: な, romaji: na}
+      - {text: 札, reading: ふだ, romaji: fuda}
+  - surface: 笑います
+    reading: わらいます
+    romaji: waraimasu
+    lemma: 笑う
+    translation_zh_tw: 笑
+    scene_id: s06
+    spans:
+      - {text: 笑, reading: わら, romaji: wara}
+      - {text: い, romaji: i}
+      - {text: ま, romaji: ma}
+      - {text: す, romaji: su}
 lexical_exceptions:
   - {lemma: 仕事, reason: 成人下班情境的核心詞彙, supporting_scene_ids: [s01]}
-  - {lemma: 終わる, reason: 下班與過去式練習的核心動作, supporting_scene_ids: [s01]}
   - {lemma: かさ立て, reason: 拿傘與找傘場景的必要可視地點, supporting_scene_ids: [s01, s02, s07]}
   - {lemma: 一本, reason: 區分一把與兩把傘的必要量詞, supporting_scene_ids: [s02, s07]}
   - {lemma: 名札, reason: 誤拿雨傘的重要可視線索, supporting_scene_ids: [s03]}
   - {lemma: 持ち手, reason: 雨傘辨識記號所在的必要部位, supporting_scene_ids: [s03]}
+  - {lemma: 入口, reason: 辦公大樓入口場景的必要地點, supporting_scene_ids: [s04]}
   - {lemma: しるし, reason: 不依賴姓名文字也能理解歸屬的視覺線索, supporting_scene_ids: [s03, s05, s07]}
   - {lemma: 二本, reason: 結尾確認兩把傘的必要量詞, supporting_scene_ids: [s08]}
 scenes:
@@ -37,13 +76,36 @@ scenes:
     lines:
       - id: s01-l01
         speaker: narrator
-        spans: [{text: 仕事, reading: しごと}, {text: が}, {text: 終, reading: お}, {text: わりました。}, {text: 外, reading: そと}, {text: は}, {text: 雨, reading: あめ}, {text: です。ミナはかさ}, {text: 立, reading: た}, {text: てへ}, {text: 行, reading: い}, {text: きます。}]
+        spans:
+          - {text: 仕事, reading: しごと, romaji: shigoto, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: 終, reading: お, romaji: o}
+          - {text: わりました。, romaji: warimashita., space_after: true}
+          - {text: 外, reading: そと, romaji: soto, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 雨, reading: あめ, romaji: ame, space_after: true}
+          - {text: です。, romaji: desu., space_after: true}
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: かさ, romaji: kasa}
+          - {text: 立, reading: た, romaji: ta}
+          - {text: て, romaji: te, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: きます。, romaji: kimasu.}
         spoken: しごとがおわりました。そとはあめです。ミナはかさたてへいきます。
         romaji: shigoto ga owarimashita. soto wa ame desu. Mina wa kasatate e ikimasu.
         translation_zh_tw: 工作結束了。外面正在下雨。米娜走向傘架。
       - id: s01-l02
         speaker: mina
-        spans: [{text: 青, reading: あお}, {text: いかさはどこですか。}]
+        spans:
+          - {text: 青, reading: あお, romaji: ao}
+          - {text: い, romaji: i, space_after: true}
+          - {text: かさ, romaji: kasa, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: どこ, romaji: doko, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: か。, romaji: ka.}
         spoken: あおいかさはどこですか。
         romaji: aoi kasa wa doko desu ka.
         translation_zh_tw: 藍色的傘在哪裡呢？
@@ -60,13 +122,39 @@ scenes:
     lines:
       - id: s02-l01
         speaker: narrator
-        spans: [{text: かさ}, {text: 立, reading: た}, {text: てに}, {text: 青, reading: あお}, {text: いかさが}, {text: 一本, reading: いっぽん}, {text: あります。ミナはそのかさを}, {text: 手, reading: て}, {text: に}, {text: 取, reading: と}, {text: ります。}]
+        spans:
+          - {text: かさ, romaji: kasa}
+          - {text: 立, reading: た, romaji: ta}
+          - {text: て, romaji: te, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 青, reading: あお, romaji: ao}
+          - {text: い, romaji: i, space_after: true}
+          - {text: かさ, romaji: kasa, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: 一本, reading: いっぽん, romaji: ippon, space_after: true}
+          - {text: あります。, romaji: arimasu., space_after: true}
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: その, romaji: sono, space_after: true}
+          - {text: かさ, romaji: kasa, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 手, reading: て, romaji: te, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 取, reading: と, romaji: to}
+          - {text: ります。, romaji: rimasu.}
         spoken: かさたてにあおいかさがいっぽんあります。ミナはそのかさをてにとります。
         romaji: kasatate ni aoi kasa ga ippon arimasu. Mina wa sono kasa o te ni torimasu.
         translation_zh_tw: 傘架上有一把藍傘。米娜把它拿起來。
       - id: s02-l02
         speaker: mina
-        spans: [{text: このかさがわたしのですね。}]
+        spans:
+          - {text: この, romaji: kono, space_after: true}
+          - {text: かさ, romaji: kasa, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: わたし, romaji: watashi, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: ね。, romaji: ne.}
         spoken: このかさがわたしのですね。
         romaji: kono kasa ga watashi no desu ne.
         translation_zh_tw: 這就是我的傘吧。
@@ -82,13 +170,38 @@ scenes:
     lines:
       - id: s03-l01
         speaker: narrator
-        spans: [{text: 外, reading: そと}, {text: へ}, {text: 出, reading: で}, {text: ると、}, {text: 持, reading: も}, {text: ち}, {text: 手, reading: て}, {text: に}, {text: 小, reading: ちい}, {text: さい}, {text: 名札, reading: なふだ}, {text: があります。}, {text: 緑, reading: みどり}, {text: のしるしもあります。}]
+        spans:
+          - {text: 外, reading: そと, romaji: soto, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 出, reading: で, romaji: de}
+          - {text: る, romaji: ru, space_after: true}
+          - {text: と、, romaji: "to,", space_after: true}
+          - {text: 持, reading: も, romaji: mo}
+          - {text: ち, romaji: chi}
+          - {text: 手, reading: て, romaji: te, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 小, reading: ちい, romaji: chii}
+          - {text: さい, romaji: sai, space_after: true}
+          - {text: 名札, reading: なふだ, romaji: nafuda, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: あります。, romaji: arimasu., space_after: true}
+          - {text: 緑, reading: みどり, romaji: midori, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: しるし, romaji: shirushi, space_after: true}
+          - {text: も, romaji: mo, space_after: true}
+          - {text: あります。, romaji: arimasu.}
         spoken: そとへでると、もちてにちいさいなふだがあります。みどりのしるしもあります。
         romaji: soto e deru to, mochite ni chiisai nafuda ga arimasu. midori no shirushi mo arimasu.
         translation_zh_tw: 一走到外面，她看到傘把上有個小名牌，也有綠色的記號。
       - id: s03-l02
         speaker: mina
-        spans: [{text: ケンと}, {text: 書, reading: か}, {text: いてあります。}]
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: 書, reading: か, romaji: ka}
+          - {text: い, romaji: i}
+          - {text: て, romaji: te, space_after: true}
+          - {text: あります。, romaji: arimasu.}
         spoken: ケンとかいてあります。
         romaji: Ken to kaite arimasu.
         translation_zh_tw: 咦，上面寫著「健」。
@@ -105,13 +218,35 @@ scenes:
     lines:
       - id: s04-l01
         speaker: narrator
-        spans: [{text: ケンは}, {text: 店, reading: みせ}, {text: の}, {text: 前, reading: まえ}, {text: で}, {text: 雨, reading: あめ}, {text: を}, {text: 見, reading: み}, {text: ています。かさはありません。}]
-        spoken: ケンはみせのまえであめをみています。かさはありません。
-        romaji: Ken wa mise no mae de ame o mite imasu. kasa wa arimasen.
-        translation_zh_tw: 健在店門前望著雨。他沒有傘。
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 入口, reading: いりぐち, romaji: iriguchi, space_after: true}
+          - {text: で, romaji: de, space_after: true}
+          - {text: 雨, reading: あめ, romaji: ame, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 見, reading: み, romaji: mi}
+          - {text: て, romaji: te, space_after: true}
+          - {text: い, romaji: i}
+          - {text: ま, romaji: ma}
+          - {text: す。, romaji: su., space_after: true}
+          - {text: かさ, romaji: kasa, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: あ, romaji: a}
+          - {text: り, romaji: ri}
+          - {text: ま, romaji: ma}
+          - {text: せん。, romaji: sen.}
+        spoken: ケンはいりぐちであめをみています。かさはありません。
+        romaji: Ken wa iriguchi de ame o mite imasu. kasa wa arimasen.
+        translation_zh_tw: 健在入口處望著雨。他沒有傘。
       - id: s04-l02
         speaker: ken
-        spans: [{text: 雨, reading: あめ}, {text: ですね。どうしましょう。}]
+        spans:
+          - {text: 雨, reading: あめ, romaji: ame, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: ね。, romaji: ne., space_after: true}
+          - {text: どう, romaji: dō, space_after: true}
+          - {text: しましょう。, romaji: shimashō.}
         spoken: あめですね。どうしましょう。
         romaji: ame desu ne. dō shimashō.
         translation_zh_tw: 下雨了呢。該怎麼辦呢？
@@ -127,13 +262,35 @@ scenes:
     lines:
       - id: s05-l01
         speaker: mina
-        spans: [{text: ケンさん、この}, {text: 青, reading: あお}, {text: いかさはケンさんのですか。}]
+        spans:
+          - {text: ケンさん、, romaji: "Ken-san,", space_after: true}
+          - {text: この, romaji: kono, space_after: true}
+          - {text: 青, reading: あお, romaji: ao}
+          - {text: い, romaji: i, space_after: true}
+          - {text: かさ, romaji: kasa, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: ケンさん, romaji: Ken-san, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: か。, romaji: ka.}
         spoken: ケンさん、このあおいかさはケンさんのですか。
         romaji: Ken-san, kono aoi kasa wa Ken-san no desu ka.
         translation_zh_tw: 健，這是你的傘嗎？
       - id: s05-l02
         speaker: narrator
-        spans: [{text: ミナは}, {text: 青, reading: あお}, {text: いかさと}, {text: 緑, reading: みどり}, {text: のしるしを}, {text: 見, reading: み}, {text: せます。}]
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 青, reading: あお, romaji: ao}
+          - {text: い, romaji: i, space_after: true}
+          - {text: かさ, romaji: kasa, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: 緑, reading: みどり, romaji: midori, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: しるし, romaji: shirushi, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 見, reading: み, romaji: mi}
+          - {text: せます。, romaji: semasu.}
         spoken: ミナはあおいかさとみどりのしるしをみせます。
         romaji: Mina wa aoi kasa to midori no shirushi o misemasu.
         translation_zh_tw: 米娜把藍傘和綠色的記號給他看。
@@ -149,13 +306,30 @@ scenes:
     lines:
       - id: s06-l01
         speaker: ken
-        spans: [{text: はい、わたしのです。ありがとう。}]
+        spans:
+          - {text: はい、, romaji: "hai,", space_after: true}
+          - {text: わたし, romaji: watashi, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: です。, romaji: desu., space_after: true}
+          - {text: ありがとう。, romaji: arigatō.}
         spoken: はい、わたしのです。ありがとう。
         romaji: hai, watashi no desu. arigatō.
         translation_zh_tw: 是的，是我的。非常謝謝你。
       - id: s06-l02
         speaker: narrator
-        spans: [{text: ケンはかさを}, {text: 持, reading: も}, {text: ち、ミナを}, {text: 見, reading: み}, {text: て}, {text: 笑, reading: わら}, {text: います。}]
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: かさ, romaji: kasa, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 持, reading: も, romaji: mo}
+          - {text: ち、, romaji: "chi,", space_after: true}
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 見, reading: み, romaji: mi}
+          - {text: て, romaji: te, space_after: true}
+          - {text: 笑, reading: わら, romaji: wara}
+          - {text: います。, romaji: imasu.}
         spoken: ケンはかさをもち、ミナをみてわらいます。
         romaji: Ken wa kasa o mochi, Mina o mite waraimasu.
         translation_zh_tw: 健拿著傘，看著米娜笑了。
@@ -172,13 +346,41 @@ scenes:
     lines:
       - id: s07-l01
         speaker: narrator
-        spans: [{text: ミナはかさ}, {text: 立, reading: た}, {text: てへ}, {text: 行, reading: い}, {text: きます。}, {text: 大, reading: おお}, {text: きい}, {text: 黒, reading: くろ}, {text: いかさの}, {text: 後, reading: うし}, {text: ろに、もう}, {text: 一本, reading: いっぽん}, {text: あります。}]
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: かさ, romaji: kasa}
+          - {text: 立, reading: た, romaji: ta}
+          - {text: て, romaji: te, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: きます。, romaji: kimasu., space_after: true}
+          - {text: 大, reading: おお, romaji: ō}
+          - {text: きい, romaji: kii, space_after: true}
+          - {text: 黒, reading: くろ, romaji: kuro}
+          - {text: い, romaji: i, space_after: true}
+          - {text: かさ, romaji: kasa, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 後, reading: うし, romaji: ushi}
+          - {text: ろ, romaji: ro, space_after: true}
+          - {text: に、, romaji: "ni,", space_after: true}
+          - {text: もう, romaji: mō, space_after: true}
+          - {text: 一本, reading: いっぽん, romaji: ippon, space_after: true}
+          - {text: あります。, romaji: arimasu.}
         spoken: ミナはかさたてへいきます。おおきいくろいかさのうしろに、もういっぽんあります。
         romaji: Mina wa kasatate e ikimasu. ōkii kuroi kasa no ushiro ni, mō ippon arimasu.
         translation_zh_tw: 米娜回到傘架。大黑傘後面還有一把傘。
       - id: s07-l02
         speaker: mina
-        spans: [{text: ありました。}, {text: 白, reading: しろ}, {text: いしるしはわたしのです。}]
+        spans:
+          - {text: ありました。, romaji: arimashita., space_after: true}
+          - {text: 白, reading: しろ, romaji: shiro}
+          - {text: い, romaji: i, space_after: true}
+          - {text: しるし, romaji: shirushi, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: わたし, romaji: watashi, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: です。, romaji: desu.}
         spoken: ありました。しろいしるしはわたしのです。
         romaji: arimashita. shiroi shirushi wa watashi no desu.
         translation_zh_tw: 找到了。有白色記號的才是我的。
@@ -195,19 +397,51 @@ scenes:
     lines:
       - id: s08-l01
         speaker: narrator
-        spans: [{text: ミナはかさを}, {text: 一本, reading: いっぽん}, {text: 持, reading: も}, {text: ちます。ケンも}, {text: 一本, reading: いっぽん}, {text: 持, reading: も}, {text: ちます。}, {text: 雨, reading: あめ}, {text: の}, {text: 道, reading: みち}, {text: をいっしょに}, {text: 歩, reading: ある}, {text: きます。}]
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: かさ, romaji: kasa, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 一本, reading: いっぽん, romaji: ippon, space_after: true}
+          - {text: 持, reading: も, romaji: mo}
+          - {text: ちます。, romaji: chimasu., space_after: true}
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: も, romaji: mo, space_after: true}
+          - {text: 一本, reading: いっぽん, romaji: ippon, space_after: true}
+          - {text: 持, reading: も, romaji: mo}
+          - {text: ちます。, romaji: chimasu., space_after: true}
+          - {text: 雨, reading: あめ, romaji: ame, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 道, reading: みち, romaji: michi, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: いっしょ, romaji: issho, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 歩, reading: ある, romaji: aru}
+          - {text: きます。, romaji: kimasu.}
         spoken: ミナはかさをいっぽんもちます。ケンもいっぽんもちます。あめのみちをいっしょにあるきます。
         romaji: Mina wa kasa o ippon mochimasu. Ken mo ippon mochimasu. ame no michi o issho ni arukimasu.
         translation_zh_tw: 米娜拿一把傘，健也拿一把傘。他們一起走在雨中的街道上。
       - id: s08-l02
         speaker: ken
-        spans: [{text: 青, reading: あお}, {text: いかさが}, {text: 二本, reading: にほん}, {text: ですね。}]
+        spans:
+          - {text: 青, reading: あお, romaji: ao}
+          - {text: い, romaji: i, space_after: true}
+          - {text: かさ, romaji: kasa, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: 二本, reading: にほん, romaji: nihon, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: ね。, romaji: ne.}
         spoken: あおいかさがにほんですね。
         romaji: aoi kasa ga nihon desu ne.
         translation_zh_tw: 是兩把藍傘呢。
       - id: s08-l03
         speaker: mina
-        spans: [{text: はい。わたしのかさです。}]
+        spans:
+          - {text: はい。, romaji: hai., space_after: true}
+          - {text: わたし, romaji: watashi, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: かさ, romaji: kasa, space_after: true}
+          - {text: です。, romaji: desu.}
         spoken: はい。わたしのかさです。
         romaji: hai. watashi no kasa desu.
         translation_zh_tw: 是啊，這是我的傘。

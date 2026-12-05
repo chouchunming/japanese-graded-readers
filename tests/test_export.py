@@ -277,6 +277,39 @@ def test_schema_three_export_rejects_unit_composition_drift(
 
 
 @pytest.mark.parametrize(
+    ("violation", "message"),
+    [
+        ("missing_unit_romaji", r"spans\[0\]\.romaji"),
+        ("final_space_after", "cannot end with space_after"),
+        ("canonical_romaji_drift", "romaji does not match alignment units"),
+    ],
+)
+def test_schema_three_export_rejects_story_alignment_contract_violations(
+    tmp_path: Path,
+    violation: str,
+    message: str,
+) -> None:
+    book = aligned_book()
+    scene = book.scenes[0]
+    line = scene.lines[0]
+    if violation == "missing_unit_romaji":
+        first = line.spans[0].model_copy(update={"romaji": None})
+        invalid_line = line.model_copy(update={"spans": (first, *line.spans[1:])})
+    elif violation == "final_space_after":
+        final = line.spans[-1].model_copy(update={"space_after": True})
+        invalid_line = line.model_copy(update={"spans": (*line.spans[:-1], final)})
+    else:
+        invalid_line = line.model_copy(update={"romaji": "asa de su."})
+    invalid_scene = scene.model_copy(update={"lines": (invalid_line,)})
+    invalid = book.model_copy(update={"scenes": (invalid_scene, *book.scenes[1:])})
+
+    with pytest.raises(ValueError, match=message):
+        export_book(invalid, tmp_path)
+
+    assert list(tmp_path.iterdir()) == []
+
+
+@pytest.mark.parametrize(
     ("target", "reading", "path_pattern"),
     [
         ("story", None, r"scenes\[0\].*reading"),
