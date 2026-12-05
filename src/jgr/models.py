@@ -223,7 +223,11 @@ class BookSpec(FrozenModel):
 
     @staticmethod
     def _validate_schema_three_units(units: tuple[RubySpan, ...]) -> None:
-        if any(_contains_kanji(unit.text) and not unit.reading for unit in units):
+        if any(
+            _contains_kanji(unit.text)
+            and (unit.reading is None or not unit.reading.strip())
+            for unit in units
+        ):
             raise ValueError("schema 3 requires readings on kanji alignment units")
         if any(
             unit.romaji is None

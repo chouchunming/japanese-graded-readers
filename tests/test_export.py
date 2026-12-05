@@ -254,31 +254,39 @@ def test_schema_three_export_rejects_unit_composition_drift(
 
 
 @pytest.mark.parametrize(
-    ("target", "path_pattern"),
+    ("target", "reading", "path_pattern"),
     [
-        ("story", r"scenes\[0\].*reading"),
-        ("vocabulary", r"vocabulary\[0\].*reading"),
+        ("story", None, r"scenes\[0\].*reading"),
+        ("story", " ", r"scenes\[0\].*reading"),
+        ("vocabulary", None, r"vocabulary\[0\].*reading"),
+        ("vocabulary", " ", r"vocabulary\[0\].*reading"),
     ],
 )
 def test_schema_three_export_rejects_missing_kanji_unit_reading(
     tmp_path: Path,
     target: str,
+    reading: str | None,
     path_pattern: str,
 ) -> None:
     book = aligned_book()
     if target == "story":
         scene = book.scenes[0]
         line = scene.lines[0]
-        span = line.spans[0].model_copy(update={"reading": None})
+        span = line.spans[0].model_copy(update={"reading": reading})
         invalid_line = line.model_copy(
-            update={"spans": (span, *line.spans[1:]), "spoken": "朝です。"}
+            update={
+                "spans": (span, *line.spans[1:]),
+                "spoken": "朝です。" if reading is None else f"{reading}です。",
+            }
         )
         invalid_scene = scene.model_copy(update={"lines": (invalid_line,)})
         invalid = book.model_copy(update={"scenes": (invalid_scene, *book.scenes[1:])})
     else:
         item = book.vocabulary[0]
-        span = item.spans[0].model_copy(update={"reading": None})
-        invalid_item = item.model_copy(update={"reading": "時計", "spans": (span,)})
+        span = item.spans[0].model_copy(update={"reading": reading})
+        invalid_item = item.model_copy(
+            update={"reading": "時計" if reading is None else reading, "spans": (span,)}
+        )
         invalid = book.model_copy(update={"vocabulary": (invalid_item, *book.vocabulary[1:])})
 
     with pytest.raises(ValueError, match=path_pattern):

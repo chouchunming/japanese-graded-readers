@@ -95,7 +95,9 @@ def _require_reviewed_romaji(value: str | None, path: str) -> None:
 
 def _guard_alignment_units(units: tuple[AlignmentUnit, ...], path: str) -> None:
     for unit_index, unit in enumerate(units):
-        if any(0x3400 <= ord(character) <= 0x9FFF for character in unit.text) and not unit.reading:
+        if any(0x3400 <= ord(character) <= 0x9FFF for character in unit.text) and (
+            unit.reading is None or not unit.reading.strip()
+        ):
             raise ValueError(
                 f"{path}[{unit_index}].reading is required for kanji alignment units"
             )

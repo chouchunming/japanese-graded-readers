@@ -171,6 +171,30 @@ def test_schema_three_requires_reading_on_every_kanji_story_and_vocabulary_unit(
         BookSpec.model_validate(value)
 
 
+@pytest.mark.parametrize("target", ["story", "vocabulary"])
+def test_schema_three_alignment_validator_rejects_constructed_blank_kanji_reading(
+    target: str,
+) -> None:
+    book = BookSpec.model_validate(VALID_V3_BOOK)
+    if target == "story":
+        scene = book.scenes[0]
+        line = scene.lines[0]
+        span = line.spans[0].model_copy(update={"reading": " "})
+        invalid_line = line.model_copy(
+            update={"spans": (span, *line.spans[1:]), "spoken": " です。"}
+        )
+        invalid_scene = scene.model_copy(update={"lines": (invalid_line,)})
+        invalid = book.model_copy(update={"scenes": (invalid_scene,)})
+    else:
+        item = book.vocabulary[0]
+        span = item.spans[0].model_copy(update={"reading": " "})
+        invalid_item = item.model_copy(update={"reading": " けい", "spans": (span, *item.spans[1:])})
+        invalid = book.model_copy(update={"vocabulary": (invalid_item, *book.vocabulary[1:])})
+
+    with pytest.raises(ValueError, match="schema 3 requires readings on kanji alignment units"):
+        invalid._validate_schema_three_alignment()
+
+
 @pytest.mark.parametrize(
     "span_path",
     [

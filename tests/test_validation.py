@@ -280,23 +280,27 @@ def test_schema_three_alignment_validation_uses_stable_codes_and_paths() -> None
     }
 
 
-def test_schema_three_validation_reports_missing_kanji_readings_at_unit_paths() -> None:
+@pytest.mark.parametrize("reading", [None, " "])
+def test_schema_three_validation_reports_missing_kanji_readings_at_unit_paths(
+    reading: str | None,
+) -> None:
     book = make_schema_three_book()
     first_scene = book.scenes[0]
     first_line = first_scene.lines[0]
-    story_span = first_line.spans[0].model_copy(update={"reading": None})
+    story_span = first_line.spans[0].model_copy(update={"reading": reading})
     invalid_line = first_line.model_copy(
         update={
             "spans": (story_span, *first_line.spans[1:]),
-            "spoken": "猫。" + "ねこ。" * (len(first_line.spans) - 1),
+            "spoken": ("猫。" if reading is None else f"{reading}。")
+            + "ねこ。" * (len(first_line.spans) - 1),
         }
     )
     invalid_scene = first_scene.model_copy(update={"lines": (invalid_line,)})
 
     first_vocabulary = book.vocabulary[0]
-    vocabulary_span = first_vocabulary.spans[0].model_copy(update={"reading": None})
+    vocabulary_span = first_vocabulary.spans[0].model_copy(update={"reading": reading})
     invalid_vocabulary = first_vocabulary.model_copy(
-        update={"reading": "猫", "spans": (vocabulary_span,)}
+        update={"reading": "猫" if reading is None else reading, "spans": (vocabulary_span,)}
     )
     invalid_book = book.model_copy(
         update={

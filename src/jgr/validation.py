@@ -111,7 +111,9 @@ def _validate_alignment_units(
     issues: list[ValidationIssue] = []
     for unit_index, unit in enumerate(units):
         unit_path = f"{path}[{unit_index}]"
-        if _contains_kanji(unit.text) and not unit.reading:
+        if _contains_kanji(unit.text) and (
+            unit.reading is None or not unit.reading.strip()
+        ):
             issues.append(
                 _issue(
                     f"{unit_path}.reading",
