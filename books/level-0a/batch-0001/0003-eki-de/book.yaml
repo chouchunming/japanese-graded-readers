@@ -1,0 +1,396 @@
+schema_version: 3
+id: "0003"
+batch: batch-0001
+level: 0A
+slug: eki-de
+title: えきで
+summary_zh_tw: 健在小車站先走到二號月台，發現方向不對後詢問站務員，改到一號月台與米娜會合。
+speakers: [narrator, ken, yuki, mina]
+vocabulary:
+  - surface: 駅
+    reading: えき
+    romaji: eki
+    lemma: 駅
+    translation_zh_tw: 車站
+    scene_id: s01
+    spans: [{text: 駅, reading: えき, romaji: eki}]
+  - surface: 切符
+    reading: きっぷ
+    romaji: kippu
+    lemma: 切符
+    translation_zh_tw: 車票
+    scene_id: s02
+    spans: [{text: 切符, reading: きっぷ, romaji: kippu}]
+  - surface: 電車
+    reading: でんしゃ
+    romaji: densha
+    lemma: 電車
+    translation_zh_tw: 電車
+    scene_id: s04
+    spans: [{text: 電車, reading: でんしゃ, romaji: densha}]
+  - surface: ホーム
+    reading: ほーむ
+    romaji: hōmu
+    lemma: ホーム
+    translation_zh_tw: 月台
+    scene_id: s03
+    spans: [{text: ホーム, reading: ほーむ, romaji: hōmu}]
+  - surface: 階段
+    reading: かいだん
+    romaji: kaidan
+    lemma: 階段
+    translation_zh_tw: 樓梯
+    scene_id: s06
+    spans: [{text: 階段, reading: かいだん, romaji: kaidan}]
+lexical_exceptions:
+  - {lemma: 切符, reason: 搭車情境中的核心可視物件, supporting_scene_ids: [s02]}
+  - {lemma: 一枚, reason: 購買一張車票的必要量詞, supporting_scene_ids: [s02]}
+  - {lemma: 二番ホーム, reason: 誤到月台的核心位置提示, supporting_scene_ids: [s03]}
+  - {lemma: 矢印, reason: 不依賴文字理解方向錯誤的視覺線索, supporting_scene_ids: [s04]}
+  - {lemma: 反対, reason: 說明列車方向錯誤的必要表達, supporting_scene_ids: [s04]}
+  - {lemma: 一番ホーム, reason: 正確月台的核心位置提示, supporting_scene_ids: [s05, s06, s07, s08]}
+  - {lemma: 階段, reason: 從二號移動到一號月台的必要可視路徑, supporting_scene_ids: [s06]}
+scenes:
+  - id: s01
+    image: images/0003/s01.webp
+    visual_zh_tw: 下午，健背著小包抵達一座只有兩個月台的小車站入口。
+    image_prompt_en: >-
+      Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+      grain, mature simplified adult proportions, clear readable action, 16:9 composition. Use the
+      approved Ken and small urban station references. In soft afternoon light Ken arrives at a
+      generic compact station entrance with his small dark shoulder bag, moss-green overshirt,
+      beige T-shirt and charcoal trousers. A glimpse of two opposing platforms is visible inside,
+      but no dense signage. Keep Ken and entrance above the lower subtitle-safe area; no camera,
+      real rail branding, timetable text, crowd, watermark or childlike proportions.
+    continuity: {characters: [ken], location: small_urban_station, time: afternoon}
+    lines:
+      - id: s01-l01
+        speaker: narrator
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 小, reading: ちい, romaji: chii}
+          - {text: さい, romaji: sai, space_after: true}
+          - {text: 駅, reading: えき, romaji: eki, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 来, reading: き, romaji: ki}
+          - {text: ました。, romaji: mashita., space_after: true}
+          - {text: 今日, reading: きょう, romaji: kyō, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: 町, reading: まち, romaji: machi, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: きます。, romaji: kimasu.}
+        spoken: ケンはちいさいえきへきました。きょうはミナとまちへいきます。
+        romaji: Ken wa chiisai eki e kimashita. kyō wa Mina to machi e ikimasu.
+        translation_zh_tw: 下午，健來到一座小車站。今天要和米娜一起去城裡。
+      - id: s01-l02
+        speaker: ken
+        spans:
+          - {text: 電車, reading: でんしゃ, romaji: densha, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 乗, reading: の, romaji: "no"}
+          - {text: ります。, romaji: rimasu.}
+        spoken: でんしゃにのります。
+        romaji: densha ni norimasu.
+        translation_zh_tw: 我要搭電車。
+  - id: s02
+    image: images/0003/s02.webp
+    visual_zh_tw: 車站內，健在簡單的售票機前買一張車票，手中清楚拿著一張小票卡。
+    image_prompt_en: >-
+      Same approved Ken and generic compact station. Ken uses a simple unbranded ticket machine and
+      receives exactly one small paper ticket, clearly visible in his hand. Medium view with natural
+      hand anatomy, moss-green overshirt and small shoulder bag consistent. The machine may use plain
+      color blocks and one coin slot but no readable words, prices, brand or complex interface. Keep
+      ticket and face above lower 20% subtitle-safe area; no crowd, camera or real railway design.
+    continuity: {characters: [ken], location: small_urban_station, time: afternoon}
+    lines:
+      - id: s02-l01
+        speaker: narrator
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 切符, reading: きっぷ, romaji: kippu, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 一枚, reading: いちまい, romaji: ichimai, space_after: true}
+          - {text: 買, reading: か, romaji: ka}
+          - {text: います。, romaji: imasu., space_after: true}
+          - {text: 小, reading: ちい, romaji: chii}
+          - {text: さい, romaji: sai, space_after: true}
+          - {text: 切符, reading: きっぷ, romaji: kippu, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 手, reading: て, romaji: te, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 持, reading: も, romaji: mo}
+          - {text: ちます。, romaji: chimasu.}
+        spoken: ケンはきっぷをいちまいかいます。ちいさいきっぷをてにもちます。
+        romaji: Ken wa kippu o ichimai kaimasu. chiisai kippu o te ni mochimasu.
+        translation_zh_tw: 健買了一張車票，把小車票拿在手上。
+      - id: s02-l02
+        speaker: ken
+        spans:
+          - {text: 切符, reading: きっぷ, romaji: kippu, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: あります。, romaji: arimasu., space_after: true}
+          - {text: 大丈夫, reading: だいじょうぶ, romaji: daijōbu, space_after: true}
+          - {text: です。, romaji: desu.}
+        spoken: きっぷがあります。だいじょうぶです。
+        romaji: kippu ga arimasu. daijōbu desu.
+        translation_zh_tw: 車票有了，沒問題。
+  - id: s03
+    image: images/0003/s03.webp
+    visual_zh_tw: 健站在標有大型圓形「2」圖示的二號月台上等車，對面可見一號月台。
+    image_prompt_en: >-
+      Approved Ken waits on platform 2 of the same small urban station. Use the approved station
+      reference geometry: two opposing platforms, tracks horizontal, warm wood bench and blue-gray
+      steel. Show one large generic circle containing only the numeral 2 near Ken; platform 1 is
+      visible across the tracks. Ken holds his one ticket and small shoulder bag. Wide eye-level view,
+      safe margins and lower subtitle-safe zone clear; no train yet, real logo, timetable, dense text,
+      crowd, camera or watermark.
+    continuity: {characters: [ken], location: small_urban_station_platform_2, time: afternoon}
+    lines:
+      - id: s03-l01
+        speaker: narrator
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 二番, reading: にばん, romaji: niban, space_after: true}
+          - {text: ホーム, romaji: hōmu, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: きます。, romaji: kimasu., space_after: true}
+          - {text: そこ, romaji: soko, space_after: true}
+          - {text: で, romaji: de, space_after: true}
+          - {text: 電車, reading: でんしゃ, romaji: densha, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 待, reading: ま, romaji: ma}
+          - {text: ちます。, romaji: chimasu.}
+        spoken: ケンはにばんホームへいきます。そこででんしゃをまちます。
+        romaji: Ken wa niban hōmu e ikimasu. soko de densha o machimasu.
+        translation_zh_tw: 健走到二號月台，在那裡等電車。
+      - id: s03-l02
+        speaker: ken
+        spans:
+          - {text: 二番, reading: にばん, romaji: niban, space_after: true}
+          - {text: ホーム, romaji: hōmu, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: ここ, romaji: koko, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: ね。, romaji: ne.}
+        spoken: にばんホームはここですね。
+        romaji: niban hōmu wa koko desu ne.
+        translation_zh_tw: 二號月台就是這裡吧。
+  - id: s04
+    image: images/0003/s04.webp
+    visual_zh_tw: 二號月台的列車駛近，但大型方向箭頭指向與健目的地相反的方向，他停下腳步查看。
+    image_prompt_en: >-
+      Same approved Ken on platform 2 as a generic train approaches. A large simple direction arrow
+      beside the platform-2 circle points away from a small generic town icon, making the wrong
+      direction visually clear without words. Ken pauses, compares the arrow and train, and looks
+      uncertain. Preserve station track orientation, ticket, bag and afternoon light. Wide readable
+      composition with the arrow and Ken above the subtitle-safe area; no rail branding, destination
+      text, timetable, crowd, camera or watermark.
+    continuity: {characters: [ken], location: small_urban_station_platform_2, time: afternoon}
+    lines:
+      - id: s04-l01
+        speaker: narrator
+        spans:
+          - {text: 電車, reading: でんしゃ, romaji: densha, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: 来, reading: き, romaji: ki}
+          - {text: ます。, romaji: masu., space_after: true}
+          - {text: でも、, romaji: "demo,", space_after: true}
+          - {text: 矢印, reading: やじるし, romaji: yajirushi, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 町, reading: まち, romaji: machi, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: 反対, reading: はんたい, romaji: hantai, space_after: true}
+          - {text: です。, romaji: desu.}
+        spoken: でんしゃがきます。でも、やじるしはまちとはんたいです。
+        romaji: densha ga kimasu. demo, yajirushi wa machi to hantai desu.
+        translation_zh_tw: 電車來了。但是箭頭指向與城裡相反的方向。
+      - id: s04-l02
+        speaker: ken
+        spans:
+          - {text: この, romaji: kono, space_after: true}
+          - {text: 電車, reading: でんしゃ, romaji: densha, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 町, reading: まち, romaji: machi, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: きます, romaji: kimasu, space_after: true}
+          - {text: か。, romaji: ka.}
+        spoken: このでんしゃはまちへいきますか。
+        romaji: kono densha wa machi e ikimasu ka.
+        translation_zh_tw: 這班電車會去城裡嗎？
+  - id: s05
+    image: images/0003/s05.webp
+    visual_zh_tw: 二號月台上，健向穿著樸素站務背心的由紀詢問；她指向對面的大型「1」圖示。
+    image_prompt_en: >-
+      Same station and platform 2. Use approved Ken and Yuki references. Yuki acts as a generic
+      station attendant in a plain navy vest over her pale-blue blouse, with no logo or cap. Ken
+      politely asks her while holding his ticket; Yuki answers by pointing clearly across the tracks
+      to one large generic circle containing only the numeral 1. Medium two-shot, natural hands,
+      mature adult proportions and stable station geography. No timetable text, real uniform marks,
+      crowd, brand, camera or watermark; keep faces and numeral above lower subtitle-safe area.
+    continuity: {characters: [ken, yuki], location: small_urban_station_platform_2, time: afternoon}
+    lines:
+      - id: s05-l01
+        speaker: ken
+        spans:
+          - {text: ユキさん、, romaji: "Yuki-san,", space_after: true}
+          - {text: 町, reading: まち, romaji: machi, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: く, romaji: ku, space_after: true}
+          - {text: 電車, reading: でんしゃ, romaji: densha, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: どこ, romaji: doko, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: か。, romaji: ka.}
+        spoken: ユキさん、まちへいくでんしゃはどこですか。
+        romaji: Yuki-san, machi e iku densha wa doko desu ka.
+        translation_zh_tw: 由紀，去城裡的電車在哪裡？
+      - id: s05-l02
+        speaker: yuki
+        spans:
+          - {text: 一番, reading: いちばん, romaji: ichiban, space_after: true}
+          - {text: ホーム, romaji: hōmu, space_after: true}
+          - {text: です。, romaji: desu., space_after: true}
+          - {text: あそこ, romaji: asoko, space_after: true}
+          - {text: です。, romaji: desu.}
+        spoken: いちばんホームです。あそこです。
+        romaji: ichiban hōmu desu. asoko desu.
+        translation_zh_tw: 在一號月台，就在那邊。
+  - id: s06
+    image: images/0003/s06.webp
+    visual_zh_tw: 健拿著車票走上跨越鐵軌的樓梯，朝大型圓形「1」圖示前進。
+    image_prompt_en: >-
+      Approved Ken moves from platform 2 toward platform 1 using the station's simple overhead
+      stairs. Show the horizontal tracks below and a large generic circle containing only the numeral
+      1 ahead, with a clear directional arrow. Ken climbs naturally while holding his ticket and
+      wearing the same shoulder bag. Warm afternoon light, blue-gray steel and concrete continuity,
+      wide 16:9 view; no dense signs, rail logo, timetable, crowd, camera, watermark or unsafe low
+      focal action.
+    continuity: {characters: [ken], location: small_urban_station_stairs, time: afternoon}
+    lines:
+      - id: s06-l01
+        speaker: narrator
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 階段, reading: かいだん, romaji: kaidan, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 使, reading: つか, romaji: tsuka}
+          - {text: います。, romaji: imasu., space_after: true}
+          - {text: 一番, reading: いちばん, romaji: ichiban, space_after: true}
+          - {text: ホーム, romaji: hōmu, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: きます。, romaji: kimasu.}
+        spoken: ケンはかいだんをつかいます。いちばんホームへいきます。
+        romaji: Ken wa kaidan o tsukaimasu. ichiban hōmu e ikimasu.
+        translation_zh_tw: 健走樓梯，前往一號月台。
+      - id: s06-l02
+        speaker: ken
+        spans:
+          - {text: あそこ, romaji: asoko, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: きます。, romaji: kimasu.}
+        spoken: あそこへいきます。
+        romaji: asoko e ikimasu.
+        translation_zh_tw: 我到那邊去。
+  - id: s07
+    image: images/0003/s07.webp
+    visual_zh_tw: 一號月台的大型「1」圖示旁，米娜已在等候，微笑向走來的健揮手。
+    image_prompt_en: >-
+      Use approved Mina, Ken and station references on platform 1. Mina waits beside one large generic
+      circle containing only the numeral 1 and waves to Ken as he arrives from the stairs. Mina wears
+      mustard cardigan, ivory top, navy trousers and brown shoulder bag; Ken keeps his green overshirt,
+      ticket and small bag. The correct-direction arrow points toward the town icon. Warm adult reunion,
+      natural hands, stable tracks and afternoon light; no train yet, brands, dense text, crowd, camera
+      or watermark, and keep faces above lower subtitle-safe area.
+    continuity: {characters: [mina, ken], location: small_urban_station_platform_1, time: afternoon}
+    lines:
+      - id: s07-l01
+        speaker: narrator
+        spans:
+          - {text: 一番, reading: いちばん, romaji: ichiban, space_after: true}
+          - {text: ホーム, romaji: hōmu, space_after: true}
+          - {text: で, romaji: de, space_after: true}
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: 待, reading: ま, romaji: ma}
+          - {text: って, romaji: tte, space_after: true}
+          - {text: います。, romaji: imasu., space_after: true}
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 見, reading: み, romaji: mi}
+          - {text: て、, romaji: "te,", space_after: true}
+          - {text: 笑, reading: わら, romaji: wara}
+          - {text: います。, romaji: imasu.}
+        spoken: いちばんホームでミナがまっています。ケンをみて、わらいます。
+        romaji: ichiban hōmu de Mina ga matte imasu. Ken o mite, waraimasu.
+        translation_zh_tw: 米娜在一號月台等著。她看見健，笑了起來。
+      - id: s07-l02
+        speaker: mina
+        spans:
+          - {text: ケンさん、, romaji: "Ken-san,", space_after: true}
+          - {text: ここ, romaji: koko, space_after: true}
+          - {text: です。, romaji: desu., space_after: true}
+          - {text: ここ, romaji: koko, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: よ。, romaji: yo.}
+        spoken: ケンさん、ここです。ここですよ。
+        romaji: Ken-san, koko desu. koko desu yo.
+        translation_zh_tw: 健，在這裡。就是這裡喔。
+  - id: s08
+    image: images/0003/s08.webp
+    visual_zh_tw: 一號月台上，方向正確的無品牌電車停靠，米娜與健一起上車。
+    image_prompt_en: >-
+      Same approved Mina, Ken and station references on platform 1. A clean generic unbranded train
+      has stopped beside the large platform-1 circle and correct-direction arrow. Mina and Ken board
+      together through one open door, both clearly above the platform edge and moving safely. Preserve
+      outfits, bags, ticket, station orientation and afternoon light. Wide eye-level 16:9 conclusion,
+      no real rail livery, destination words, timetable, crowd, camera, watermark or focal action in
+      the lower subtitle-safe area.
+    continuity: {characters: [mina, ken], location: small_urban_station_platform_1, time: afternoon}
+    lines:
+      - id: s08-l01
+        speaker: narrator
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 一番, reading: いちばん, romaji: ichiban, space_after: true}
+          - {text: ホーム, romaji: hōmu, space_after: true}
+          - {text: から, romaji: kara, space_after: true}
+          - {text: 電車, reading: でんしゃ, romaji: densha, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 乗, reading: の, romaji: "no"}
+          - {text: ります。, romaji: rimasu., space_after: true}
+          - {text: 電車, reading: でんしゃ, romaji: densha, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 町, reading: まち, romaji: machi, space_after: true}
+          - {text: へ, romaji: e, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: きます。, romaji: kimasu.}
+        spoken: ミナとケンはいちばんホームからでんしゃにのります。でんしゃはまちへいきます。
+        romaji: Mina to Ken wa ichiban hōmu kara densha ni norimasu. densha wa machi e ikimasu.
+        translation_zh_tw: 米娜和健從一號月台上車。電車開往城裡。
+      - id: s08-l02
+        speaker: ken
+        spans:
+          - {text: よかった, romaji: yokatta, space_after: true}
+          - {text: です。, romaji: desu., space_after: true}
+          - {text: いっしょ, romaji: issho, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 行, reading: い, romaji: i}
+          - {text: きましょう。, romaji: kimashō.}
+        spoken: よかったです。いっしょにいきましょう。
+        romaji: yokatta desu. issho ni ikimashō.
+        translation_zh_tw: 太好了。我們一起走吧。

@@ -1,0 +1,350 @@
+{
+  "$defs": {
+    "LexicalException": {
+      "additionalProperties": false,
+      "properties": {
+        "lemma": {
+          "title": "Lemma",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "supporting_scene_ids": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Supporting Scene Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "lemma",
+        "reason",
+        "supporting_scene_ids"
+      ],
+      "title": "LexicalException",
+      "type": "object"
+    },
+    "LineSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "romaji": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Romaji"
+        },
+        "spans": {
+          "items": {
+            "$ref": "#/$defs/RubySpan"
+          },
+          "minItems": 1,
+          "title": "Spans",
+          "type": "array"
+        },
+        "speaker": {
+          "title": "Speaker",
+          "type": "string"
+        },
+        "spoken": {
+          "title": "Spoken",
+          "type": "string"
+        },
+        "translation_zh_tw": {
+          "title": "Translation Zh Tw",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "speaker",
+        "spans",
+        "spoken",
+        "translation_zh_tw"
+      ],
+      "title": "LineSpec",
+      "type": "object"
+    },
+    "RubySpan": {
+      "additionalProperties": false,
+      "properties": {
+        "reading": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reading"
+        },
+        "romaji": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Romaji"
+        },
+        "space_after": {
+          "default": false,
+          "title": "Space After",
+          "type": "boolean"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "title": "RubySpan",
+      "type": "object"
+    },
+    "SceneContinuity": {
+      "additionalProperties": false,
+      "properties": {
+        "carry_over": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Carry Over",
+          "type": "array"
+        },
+        "character_details": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Character Details",
+          "type": "array"
+        },
+        "characters": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Characters",
+          "type": "array"
+        },
+        "location": {
+          "default": "",
+          "title": "Location",
+          "type": "string"
+        },
+        "location_details": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Location Details",
+          "type": "array"
+        },
+        "time": {
+          "default": "",
+          "title": "Time",
+          "type": "string"
+        }
+      },
+      "title": "SceneContinuity",
+      "type": "object"
+    },
+    "SceneSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "continuity": {
+          "$ref": "#/$defs/SceneContinuity"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "image": {
+          "title": "Image",
+          "type": "string"
+        },
+        "image_prompt_en": {
+          "default": "",
+          "title": "Image Prompt En",
+          "type": "string"
+        },
+        "lines": {
+          "items": {
+            "$ref": "#/$defs/LineSpec"
+          },
+          "minItems": 1,
+          "title": "Lines",
+          "type": "array"
+        },
+        "visual_zh_tw": {
+          "title": "Visual Zh Tw",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "image",
+        "visual_zh_tw",
+        "lines"
+      ],
+      "title": "SceneSpec",
+      "type": "object"
+    },
+    "VocabularySpec": {
+      "additionalProperties": false,
+      "properties": {
+        "lemma": {
+          "title": "Lemma",
+          "type": "string"
+        },
+        "reading": {
+          "title": "Reading",
+          "type": "string"
+        },
+        "romaji": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Romaji"
+        },
+        "scene_id": {
+          "title": "Scene Id",
+          "type": "string"
+        },
+        "spans": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/RubySpan"
+          },
+          "title": "Spans",
+          "type": "array"
+        },
+        "surface": {
+          "title": "Surface",
+          "type": "string"
+        },
+        "translation_zh_tw": {
+          "title": "Translation Zh Tw",
+          "type": "string"
+        }
+      },
+      "required": [
+        "surface",
+        "reading",
+        "lemma",
+        "translation_zh_tw",
+        "scene_id"
+      ],
+      "title": "VocabularySpec",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "batch": {
+      "title": "Batch",
+      "type": "string"
+    },
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "level": {
+      "title": "Level",
+      "type": "string"
+    },
+    "lexical_exceptions": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/LexicalException"
+      },
+      "title": "Lexical Exceptions",
+      "type": "array"
+    },
+    "scenes": {
+      "items": {
+        "$ref": "#/$defs/SceneSpec"
+      },
+      "minItems": 1,
+      "title": "Scenes",
+      "type": "array"
+    },
+    "schema_version": {
+      "default": 1,
+      "enum": [
+        1,
+        2,
+        3
+      ],
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "slug": {
+      "title": "Slug",
+      "type": "string"
+    },
+    "speakers": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Speakers",
+      "type": "array"
+    },
+    "summary_zh_tw": {
+      "title": "Summary Zh Tw",
+      "type": "string"
+    },
+    "title": {
+      "title": "Title",
+      "type": "string"
+    },
+    "vocabulary": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/VocabularySpec"
+      },
+      "title": "Vocabulary",
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "batch",
+    "level",
+    "slug",
+    "title",
+    "summary_zh_tw",
+    "speakers",
+    "scenes"
+  ],
+  "title": "BookSpec",
+  "type": "object"
+}

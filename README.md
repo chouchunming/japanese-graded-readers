@@ -1,16 +1,141 @@
 # Japanese Graded Readers
 
 This private pilot builds an original, reproducible Japanese graded-reader audiobook library.
-The first production unit is `batch-0001`: ten adult-friendly Level 0A books designed for
-beginning learners.
+The first production unit is `batch-0001`: ten adult-friendly Level 0A books designed for complete
+beginners. The longer program is designed to grow toward thousands of original graded readers and
+eventually bridge books and short novels.
 
-Canonical book specifications, validation rules, scripts, subtitles, and build manifests are
-versioned here. Generated images, WAV audio, and MP4 video remain in an external durable asset
-store and are referenced by hash; large generated media must not be committed to Git.
+Current status: books `0001`–`0010` use canonical schema 3 content with per-unit Japanese,
+furigana, and romaji alignment. Book `0001` has accepted immutable v7 media that passed automated
+and original-resolution visual QA, including an engine-off immutable-reuse check. The immutable v6
+candidate is historical because its source snapshot omitted the alignment implementation modules;
+v4 and v5 also remain historical revisions. Book `0001` is publicly accessible with the approved
+title, owner-confirmed v7 thumbnail, and `ja` plus `zh-TW` caption tracks. Its remote description
+retains two leading spaces on each non-empty line after the first paragraph, so it is not recorded
+as a byte-exact match to the tracked public copy. Book `0002` has accepted immutable v8 media that
+passed automated and original-resolution visual QA, including an engine-off immutable-reuse check;
+owner review and publication remain pending. Books `0003`–`0010` have no generated media; v8
+remains their future initial media rollout format. The disclosure policy in the per-book
+YouTube metadata identifies the work as a Japanese self-study project that may contain errors and
+invites viewers to report specific issues for correction; it does not imply professional language
+review.
 
-## Status
+## Beginner learning flow
 
-- Repository: private pilot
-- Current batch: `batch-0001`
-- Current level: Level 0A
-- Generated media: external and unpublished until the relevant quality gates pass
+The active Level 0A–1D learning contract uses reviewed Modified Hepburn romaji in the guided story
+and vocabulary cards. Level 2 and above omit romaji by default. Every current video follows this
+order:
+
+1. 3-second cover with level, book number, Japanese title, and the main illustration.
+2. Guided full story at `speedScale: 0.88`, with illustration and aligned units whose Japanese,
+   furigana, and romaji occupy three centred rows; the current spoken units are highlighted.
+3. 2-second `もういちど　ききましょう` transition.
+4. Image-only full-story listening pass at `speedScale: 0.96`; no embedded Japanese, ruby, romaji,
+   or Traditional Chinese appears on these frames.
+5. A 7-second `ことば` / `kotoba` introduction followed by four to six 7-second vocabulary
+   cards (five by default). Each card uses approximately 58% illustration and 42% text panel. The
+   prompt shows progress, Japanese, reading, and romaji and plays the word once; Traditional Chinese
+   appears only after that audio ends plus at least 2 seconds, then the same word plays again.
+6. 5-second credit with exactly:
+
+   ```text
+   企画・制作：Vincent Chou／Japanese Graded Readers
+   音声：VOICEVOX Nemo
+   ```
+
+Japanese and Traditional Chinese SRT files remain optional external subtitle tracks for both story
+passes. The listening pass is “image-only” only with respect to embedded video text.
+
+## Canonical and generated files
+
+Each book's `book.yaml` is the only hand-edited source for displayed Japanese, spoken Japanese,
+reviewed romaji, vocabulary, Traditional Chinese translation, scene briefs, and image prompts.
+These files are deterministic exports and must not be edited independently:
+
+- `script.ja.md`
+- `narration.ja.txt`
+- `translation.zh-TW.md`
+- `storyboard.yaml`
+- `vocabulary.md`
+
+JSON schemas, the Level 0A profile, the project-owned 350-lemma lexicon, and grammar guidance are
+tracked in Git. Generated images, WAV audio, and MP4 video live in the external durable artifact
+store and are referenced by logical name, relative URI, and SHA-256. Credentials, tokens, engine
+binaries, and large media must never be committed.
+
+Upload-ready copies are assembled under `output/youtube/` from accepted manifests and tracked
+`title.txt` and `description.txt` sources. These bundles are local deliverables ignored by Git.
+The owner must review the final video and bundle before a manual public upload.
+
+## Local setup and quality gates
+
+Python 3.12 and [uv](https://docs.astral.sh/uv/) are required. On macOS, keep every computation as
+a direct child of `caffeinate`:
+
+```bash
+caffeinate -i -m uv sync --frozen --dev
+caffeinate -i -m uv run ruff check .
+caffeinate -i -m uv run mypy src
+caffeinate -i -m uv run pytest --cov=jgr --cov-report=term-missing
+caffeinate -i -m uv run jgr schema check --json
+caffeinate -i -m uv run jgr batch validate books/level-0a/batch-0001 --json
+caffeinate -i -m uv run jgr batch export books/level-0a/batch-0001 --check --json
+caffeinate -i -m git diff --check
+```
+
+## Operator commands
+
+All commands accept explicit repository or artifact boundaries where relevant and support stable
+JSON output for automation.
+
+```bash
+uv run jgr validate books/level-0a/batch-0001/0001-example --json
+uv run jgr export books/level-0a/batch-0001/0001-example --json
+uv run jgr batch validate books/level-0a/batch-0001 --json
+uv run jgr batch export books/level-0a/batch-0001 --check --json
+uv run jgr schema check --json
+uv run jgr manifest show path/to/build-manifest.json --json
+```
+
+With the pinned Nemo engine available, build book `0002` in its immutable v8 namespace from the
+repository root and emit stable JSON with the following command. Repeating it against the completed
+v8 artifact set performs a verified idempotent reuse and does not create a new revision.
+
+```bash
+caffeinate -i -m uv run jgr media build \
+  books/level-0a/batch-0001/0002-aoi-kasa \
+  --artifact-root /absolute/path/to/batch-0001-artifacts \
+  --artifact-version v8 \
+  --base-url http://127.0.0.1:50121 \
+  --project-root . \
+  --json
+```
+
+The media command accepts immutable `v4`, `v5`, `v6`, `v7`, and `v8` revisions. Book `0001` uses
+accepted v7 media and book `0002` uses accepted v8 media; books `0003`–`0010` remain unrendered. It
+writes versioned source and normalized audio with linked query provenance, frames, subtitles,
+thumbnail, preview, final video, QA report, and `manifest-<version>.json`; it never replaces
+`manifest.json` or an earlier revision. An identical completed build reuses its verified manifest
+and outputs without calling Nemo. Any different SHA-256 at an immutable destination is a hard
+collision and the new manifest is withheld.
+
+## Build states
+
+| State | Meaning |
+| --- | --- |
+| `draft` | Canonical content is still being written. |
+| `content_validated` | Automated content and format checks passed; outstanding human-review requirements are recorded. |
+| `storyboard_ready` | Every scene brief, prompt, image path, and continuity note is reviewed. |
+| `assets_ready` | Required external images and related hashes are registered. |
+| `audio_qc_passed` | VOICEVOX technical audio, pacing, role, and provenance checks passed; pronunciation correctness is not implied. |
+| `preview_rendered` | A complete preview video exists for review. |
+| `final_qc_passed` | Final audio/video/subtitle and rights checks passed. |
+| `github_recorded` | The private GitHub checkpoint and metadata were read back successfully. |
+| `youtube_unlisted` | YouTube confirmed the uploaded item is unlisted by remote read-back. |
+| `youtube_public` | YouTube confirmed the uploaded item is public by remote read-back. |
+
+State transitions are sequential and evidence-backed through `github_recorded`, then branch to
+either `youtube_unlisted` or `youtube_public` according to the owner-authorized visibility. A
+changed canonical input invalidates every dependent downstream state. GitHub must remain private,
+and the selected YouTube state must be confirmed by remote read-back. If either setting cannot be
+confirmed from the remote service, publication fails closed.

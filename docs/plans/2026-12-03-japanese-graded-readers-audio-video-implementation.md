@@ -1,4 +1,24 @@
-# VOICEVOX Nemo Audio and Two-Pass Video Implementation Plan
+# VOICEVOX Nemo Audio and Two-Pass Video Implementation Plan (superseded historical plan)
+
+> **Superseded on 2026-12-04.** This file preserves the original v3 implementation plan and its
+> completed evidence as historical context. Do not execute its old display order, pass names,
+> four-second credit, or former card copy as active requirements. The approved contract is
+> `docs/superpowers/specs/2026-12-04-beginner-video-learning-design.md`, implemented by
+> `docs/superpowers/plans/2026-12-04-beginner-video-v4-pilot.md`.
+>
+> The active v4 order is: 3-second cover → guided story with Japanese, ruby, and Level 0A–1D
+> romaji at `0.88` → 2-second `もういちど　ききましょう` transition → image-only
+> listening story at `0.96` → 7-second vocabulary intro → four to six 7-second 58/42
+> vocabulary cards, whose Traditional Chinese answer appears only after the first audio plus at
+> least two seconds → 5-second exact credit
+> `企画・制作：Vincent Chou／Japanese Graded Readers\n音声：VOICEVOX Nemo`. The v4 builder is
+> `jgr media build`; it preserves all v3 bytes and refuses different-hash v4 collisions.
+>
+> **Superseded sections:** the Architecture paragraph and Global Constraints bullets describing
+> the old display pass order are historical; Task 1's `credit_seconds: 4.0`, Tasks 3–5's
+> `preview`/`readalong` meanings, and Tasks 5–8's old timeline, frame, subtitle, render, and QA
+> instructions are likewise historical. Keep their evidence unchanged; use the v4 plan for all
+> current work.
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
@@ -119,10 +139,13 @@ Run:
 ```bash
 caffeinate -i -m docker pull voicevox/voicevox_nemo_engine:cpu-ubuntu24.04-0.26.0
 docker image inspect voicevox/voicevox_nemo_engine:cpu-ubuntu24.04-0.26.0 --format '{{json .RepoDigests}}'
-caffeinate -i -m docker run --rm --name jgr-nemo-0-26-0 -p 127.0.0.1:50121:50021 voicevox/voicevox_nemo_engine:cpu-ubuntu24.04-0.26.0
+caffeinate -i -m docker run --rm --name jgr-nemo-0-26-0 -p 127.0.0.1:50121:50121 voicevox/voicevox_nemo_engine:cpu-ubuntu24.04-0.26.0
 ```
 
-The container runs in a tracked terminal/session and is stopped on task completion or interruption. In another protected command call `jgr nemo inspect --json`; expected: engine `0.26.0` and nine Nemo voice entries. Record the full digest and returned IDs without changing them.
+The container runs in a tracked terminal/session and is stopped on task completion or interruption. The
+pinned 0.26.0 image was live-verified to listen on container port `50121`, even though older Docker
+examples use `50021`. In another protected command call `jgr nemo inspect --json`; expected: engine
+`0.26.0` and nine Nemo voice entries. Record the full digest and returned IDs without changing them.
 
 - [ ] **Step 4: Add official source and terms records**
 

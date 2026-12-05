@@ -1,0 +1,241 @@
+schema_version: 3
+id: "0009"
+batch: batch-0001
+level: 0A
+slug: sanji-ni-kimasu
+title: さんじに きます
+summary_zh_tw: 米娜整理桌面，準備兩個杯子和一個小蛋糕，三點門鈴響起，優希帶著花來訪，兩人一起喝咖啡、聊天並分享蛋糕。
+speakers: [narrator, mina, yuki]
+vocabulary:
+  - {surface: 時計, reading: とけい, romaji: tokei, lemma: 時計, translation_zh_tw: 時鐘, scene_id: s01, spans: [{text: 時計, reading: とけい, romaji: tokei}]}
+  - {surface: 机, reading: つくえ, romaji: tsukue, lemma: 机, translation_zh_tw: 桌子, scene_id: s01, spans: [{text: 机, reading: つくえ, romaji: tsukue}]}
+  - {surface: 片付けます, reading: かたづけます, romaji: katazukemasu, lemma: 片付ける, translation_zh_tw: 整理, scene_id: s01, spans: [{text: 片付, reading: かたづ, romaji: katazu}, {text: けます, romaji: kemasu}]}
+  - {surface: カップ, reading: かっぷ, romaji: kappu, lemma: カップ, translation_zh_tw: 杯子, scene_id: s03, spans: [{text: カップ, reading: かっぷ, romaji: kappu}]}
+  - {surface: 花, reading: はな, romaji: hana, lemma: 花, translation_zh_tw: 花, scene_id: s06, spans: [{text: 花, reading: はな, romaji: hana}]}
+lexical_exceptions:
+  - {lemma: 片付ける, reason: 來客前整理桌面的核心成人日常動作且由物品移動前後清楚呈現, supporting_scene_ids: [s01, s02]}
+  - {lemma: カップ, reason: 兩人喝熱咖啡所需且全書以白色與藍色兩只固定杯子反覆呈現, supporting_scene_ids: [s03, s04, s07, s08]}
+  - {lemma: ケーキ, reason: 來客茶點的核心物件且以唯一一個小蛋糕提供明確圖像支援, supporting_scene_ids: [s04, s07, s08]}
+  - {lemma: ベル, reason: 三點來客抵達的可聽事件並由玄關門鈴與後續開門直接支援, supporting_scene_ids: [s05]}
+  - {lemma: 鳴る, reason: 門鈴聲發生的核心動作並由米娜立即前往玄關形成因果, supporting_scene_ids: [s05]}
+  - {lemma: 時, reason: 兩點準備與三點抵達的時間順序核心且以兩次清楚時鐘畫面支援, supporting_scene_ids: [s01, s05]}
+  - {lemma: つ, reason: 以一個蛋糕與兩個杯子的固定數量建立視覺對照, supporting_scene_ids: [s03, s04, s07, s08]}
+  - {lemma: 入れる, reason: 把咖啡倒進兩只杯子的核心成人日常動作且由明確倒入畫面支援, supporting_scene_ids: [s07]}
+scenes:
+  - id: s01
+    image: images/0009/s01.webp
+    visual_zh_tw: 下午兩點，米娜在公寓客廳看牆上兩點整的時鐘，矮桌上散放著書和紙，她準備在優希三點來訪前整理。
+    image_prompt_en: >-
+      Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+      grain, mature simplified adult proportions, 16:9. Use approved Mina and apartment references.
+      Afternoon in Mina's compact living room: wall clock clearly shows exactly 2:00 with simple hands
+      and no numerals required. Mina wears mustard cardigan, ivory top and navy trousers and looks from
+      the clock to a low wooden table holding only several books and loose blank papers. Establish the
+      room, table and tidy adult mood before a guest arrives. No Yuki, cat, food, cups, readable text,
+      logo or watermark; keep Mina, clock and tabletop above lower subtitle-safe area.
+    continuity: {characters: [mina], location: mina_apartment_living_room, time: afternoon_1400}
+    lines:
+      - id: s01-l01
+        speaker: narrator
+        spans: [{text: 今日, reading: きょう, romaji: kyō, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: ユキ, romaji: Yuki, space_after: true}, {text: が, romaji: ga, space_after: true}, {text: ミナ, romaji: Mina, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: 家, reading: いえ, romaji: ie, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 来, reading: き, romaji: ki}, {text: ます。, romaji: masu., space_after: true}, {text: 三時, reading: さんじ, romaji: sanji, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 来, reading: き, romaji: ki}, {text: ます。, romaji: masu.}]
+        spoken: きょうはユキがミナのいえにきます。さんじにきます。
+        romaji: kyō wa Yuki ga Mina no ie ni kimasu. sanji ni kimasu.
+        translation_zh_tw: 今天優希要來米娜家。她三點會到。
+      - id: s01-l02
+        speaker: narrator
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 時計, reading: とけい, romaji: tokei, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 見, reading: み, romaji: mi}, {text: ます。, romaji: masu., space_after: true}, {text: 今, reading: いま, romaji: ima, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 二時, reading: にじ, romaji: niji, space_after: true}, {text: です。, romaji: desu.}]
+        spoken: ミナはとけいをみます。いまはにじです。
+        romaji: Mina wa tokei o mimasu. ima wa niji desu.
+        translation_zh_tw: 米娜看了時鐘。現在是兩點。
+      - id: s01-l03
+        speaker: mina
+        spans: [{text: 今, reading: いま, romaji: ima}, {text: 、, romaji: ",", space_after: true}, {text: 机, reading: つくえ, romaji: tsukue, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 片付, reading: かたづ, romaji: katazu}, {text: けます。, romaji: kemasu.}]
+        spoken: いま、つくえをかたづけます。
+        romaji: ima, tsukue o katazukemasu.
+        translation_zh_tw: 現在來整理桌子。
+  - id: s02
+    image: images/0009/s02.webp
+    visual_zh_tw: 米娜把矮桌上的書移到窗下的小層架，將白紙疊整齊放在書上，桌面完全清空。
+    image_prompt_en: >-
+      Same approved Mina, outfit, apartment and low wooden table. Mina tidies the table in one clear
+      action: she places the same books on a small shelf below the window and stacks the same blank papers
+      neatly on top of them. The low table is now completely empty and clean. Show before-to-after meaning
+      through the objects in their new location, without split panels. Same 2:00-ish afternoon light. No
+      Yuki, cat, cups, cake, flowers, readable paper, logo or watermark; natural hands and adult proportions,
+      all important objects above lower 20%.
+    continuity: {characters: [mina], location: mina_apartment_living_room, time: afternoon_after_1400}
+    lines:
+      - id: s02-l02
+        speaker: narrator
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 本, reading: ほん, romaji: hon, space_after: true}, {text: と, romaji: to, space_after: true}, {text: 紙, reading: かみ, romaji: kami, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 片付, reading: かたづ, romaji: katazu}, {text: けます。, romaji: kemasu., space_after: true}, {text: 本, reading: ほん, romaji: hon, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 窓, reading: まど, romaji: mado, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: 下, reading: した, romaji: shita, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 置, reading: お, romaji: o}, {text: きます。, romaji: kimasu.}]
+        spoken: ミナはほんとかみをかたづけます。ほんはまどのしたにおきます。
+        romaji: Mina wa hon to kami o katazukemasu. hon wa mado no shita ni okimasu.
+        translation_zh_tw: 米娜把書和紙收好。她把書放在窗戶下方。
+  - id: s03
+    image: images/0009/s03.webp
+    visual_zh_tw: 米娜從廚房拿來恰好兩只固定杯子，一白一藍，並排放到已清空的矮桌上。
+    image_prompt_en: >-
+      Same Mina, apartment, afternoon and now-empty low table. Mina carries exactly TWO ceramic coffee
+      cups from the kitchen: one plain white cup and one plain muted-blue cup, both with handles and no
+      saucers or markings. She sets the two cups side by side on the empty table. Keep these exact cup
+      colors and shapes for later scenes. The books and blank papers remain neatly on the window shelf.
+      No third cup, cake, flowers, Yuki, cat, readable text, logo or watermark; natural hands, adult scale,
+      cups and face above lower subtitle-safe area.
+    continuity: {characters: [mina], location: mina_apartment_living_room, time: afternoon_preparation}
+    lines:
+      - id: s03-l01
+        speaker: narrator
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 台所, reading: だいどころ, romaji: daidokoro, space_after: true}, {text: から, romaji: kara, space_after: true}, {text: カップ, romaji: kappu, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 二, reading: ふた, romaji: futa}, {text: つ, romaji: tsu, space_after: true}, {text: 持, reading: も, romaji: mo}, {text: って, romaji: tte, space_after: true}, {text: 来, reading: き, romaji: ki}, {text: ます。, romaji: masu.}]
+        spoken: ミナはだいどころからカップをふたつもってきます。
+        romaji: Mina wa daidokoro kara kappu o futatsu motte kimasu.
+        translation_zh_tw: 米娜從廚房拿來兩個杯子。
+      - id: s03-l02
+        speaker: narrator
+        spans: [{text: 白, reading: しろ, romaji: shiro}, {text: い, romaji: i, space_after: true}, {text: カップ, romaji: kappu, space_after: true}, {text: と, romaji: to, space_after: true}, {text: 青, reading: あお, romaji: ao}, {text: い, romaji: i, space_after: true}, {text: カップ, romaji: kappu, space_after: true}, {text: です。, romaji: desu.}]
+        spoken: しろいカップとあおいカップです。
+        romaji: shiroi kappu to aoi kappu desu.
+        translation_zh_tw: 一個是白色杯子，一個是藍色杯子。
+      - id: s03-l03
+        speaker: narrator
+        spans: [{text: 二, reading: ふた, romaji: futa}, {text: つ, romaji: tsu, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: カップ, romaji: kappu, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 机, reading: つくえ, romaji: tsukue, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: 上, reading: うえ, romaji: ue, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 置, reading: お, romaji: o}, {text: きます。, romaji: kimasu.}]
+        spoken: ふたつのカップをつくえのうえにおきます。
+        romaji: futatsu no kappu o tsukue no ue ni okimasu.
+        translation_zh_tw: 她把兩個杯子放在桌上。
+  - id: s04
+    image: images/0009/s04.webp
+    visual_zh_tw: 桌上白、藍兩杯之間新增恰好一個小圓蛋糕，米娜坐在旁邊看時鐘等待，沒有其他食物。
+    image_prompt_en: >-
+      Same apartment, Mina, empty-table continuity and exact two cups: one white and one muted blue. Mina
+      brings exactly ONE small round undecorated cake on one plain plate and places it between the two cups.
+      No slices yet and no other food. She then sits beside the table and glances toward the wall clock as
+      she waits; time is approaching 3:00. Books and blank papers remain on the window shelf. No Yuki,
+      flowers, cat, extra cup, readable text, logos or watermark. Warm mature composition with cake, both
+      cups, Mina and clock above lower 20%.
+    continuity: {characters: [mina], location: mina_apartment_living_room, time: afternoon_near_1500}
+    lines:
+      - id: s04-l01
+        speaker: narrator
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 小, reading: ちい, romaji: chii}, {text: さい, romaji: sai, space_after: true}, {text: ケーキ, romaji: kēki, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 一, reading: ひと, romaji: hito}, {text: つ, romaji: tsu, space_after: true}, {text: 持, reading: も, romaji: mo}, {text: って, romaji: tte, space_after: true}, {text: 来, reading: き, romaji: ki}, {text: ます。, romaji: masu.}]
+        spoken: ミナはちいさいケーキをひとつもってきます。
+        romaji: Mina wa chiisai kēki o hitotsu motte kimasu.
+        translation_zh_tw: 米娜拿來一個小蛋糕。
+      - id: s04-l03
+        speaker: narrator
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 時計, reading: とけい, romaji: tokei, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 見, reading: み, romaji: mi}, {text: て、, romaji: "te,", space_after: true}, {text: ユキ, romaji: Yuki, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 待, reading: ま, romaji: ma}, {text: ちます。, romaji: chimasu.}]
+        spoken: ミナはとけいをみて、ユキをまちます。
+        romaji: Mina wa tokei o mite, Yuki o machimasu.
+        translation_zh_tw: 米娜看著時鐘，等優希到來。
+  - id: s05
+    image: images/0009/s05.webp
+    visual_zh_tw: 時鐘正好三點，玄關門鈴發亮，米娜從客廳走向門口並把門打開；桌上的兩杯一蛋糕留在背景。
+    image_prompt_en: >-
+      Same Mina apartment at exactly 3:00, shown by simple wall-clock hands. A small plain doorbell beside
+      the apartment door lights once, with no written sound effect. Mina walks from the living room to the
+      entry and opens the door. In the background the low table still holds exactly the same white cup,
+      blue cup and one intact small cake. No guest visible yet, no flowers, cat, extra tableware, words,
+      logo or watermark. Use a clear interior-to-entry composition, natural hand on door, mature adult
+      proportions, all important elements above lower subtitle-safe area.
+    continuity: {characters: [mina], location: mina_apartment_entry, time: afternoon_1500}
+    lines:
+      - id: s05-l01
+        speaker: narrator
+        spans: [{text: 時計, reading: とけい, romaji: tokei, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 三時, reading: さんじ, romaji: sanji, space_after: true}, {text: です。, romaji: desu., space_after: true}, {text: 玄関, reading: げんかん, romaji: genkan, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: ベル, romaji: beru, space_after: true}, {text: が, romaji: ga, space_after: true}, {text: 鳴, reading: な, romaji: na}, {text: ります。, romaji: rimasu.}]
+        spoken: とけいはさんじです。げんかんのベルがなります。
+        romaji: tokei wa sanji desu. genkan no beru ga narimasu.
+        translation_zh_tw: 時鐘正好三點。玄關的門鈴響了。
+      - id: s05-l02
+        speaker: narrator
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 玄関, reading: げんかん, romaji: genkan, space_after: true}, {text: へ, romaji: e, space_after: true}, {text: 行, reading: い, romaji: i}, {text: き、, romaji: "ki,", space_after: true}, {text: ドア, romaji: doa, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 開, reading: あ, romaji: a}, {text: けます。, romaji: kemasu.}]
+        spoken: ミナはげんかんへいき、ドアをあけます。
+        romaji: Mina wa genkan e iki, doa o akemasu.
+        translation_zh_tw: 米娜走到玄關，把門打開。
+  - id: s06
+    image: images/0009/s06.webp
+    visual_zh_tw: 優希站在門外，穿藍灰外套、提米色托特包，雙手拿著白色與紅色花束送給米娜，兩人微笑打招呼。
+    image_prompt_en: >-
+      Same apartment doorway and approved Mina. Outside stands approved adult Yuki with short dark-brown
+      bob, blue-gray coat over pale-blue blouse and cream tote. Yuki offers one modest bouquet composed only
+      of white and red flowers with green leaves, holding it toward Mina with both hands. Mina smiles in her
+      mustard cardigan and receives her friend. Preserve warm afternoon light and realistic adult scale.
+      No cups or cake in foreground, no cat, wrapping text, readable sign, logo, crowd or watermark; natural
+      hands, both faces and bouquet above lower 20%.
+    continuity: {characters: [mina, yuki], location: mina_apartment_doorway, time: afternoon_1500}
+    lines:
+      - id: s06-l01
+        speaker: narrator
+        spans: [{text: ドア, romaji: doa, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: 前, reading: まえ, romaji: mae, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: ユキ, romaji: Yuki, space_after: true}, {text: が, romaji: ga, space_after: true}, {text: います。, romaji: imasu., space_after: true}, {text: ユキ, romaji: Yuki, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 白, reading: しろ, romaji: shiro}, {text: い, romaji: i, space_after: true}, {text: 花, reading: はな, romaji: hana, space_after: true}, {text: と, romaji: to, space_after: true}, {text: 赤, reading: あか, romaji: aka}, {text: い, romaji: i, space_after: true}, {text: 花, reading: はな, romaji: hana, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 持, reading: も, romaji: mo}, {text: って, romaji: tte, space_after: true}, {text: います。, romaji: imasu.}]
+        spoken: ドアのまえにユキがいます。ユキはしろいはなとあかいはなをもっています。
+        romaji: doa no mae ni Yuki ga imasu. Yuki wa shiroi hana to akai hana o motte imasu.
+        translation_zh_tw: 優希站在門前。她拿著白色和紅色的花。
+      - id: s06-l02
+        speaker: yuki
+        spans: [{text: ミナさん、, romaji: "Mina-san,", space_after: true}, {text: こんにちは。, romaji: konnichiwa., space_after: true}, {text: この, romaji: kono, space_after: true}, {text: 花, reading: はな, romaji: hana, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 持, reading: も, romaji: mo}, {text: って, romaji: tte, space_after: true}, {text: 来, reading: き, romaji: ki}, {text: ました。, romaji: mashita.}]
+        spoken: ミナさん、こんにちは。このはなをもってきました。
+        romaji: Mina-san, konnichiwa. kono hana o motte kimashita.
+        translation_zh_tw: 米娜，你好。我帶了這束花來。
+      - id: s06-l03
+        speaker: mina
+        spans: [{text: ユキさん、, romaji: "Yuki-san,", space_after: true}, {text: ありがとう。, romaji: arigatō.}]
+        spoken: ユキさん、ありがとう。
+        romaji: Yuki-san, arigatō.
+        translation_zh_tw: 優希，謝謝你。
+  - id: s07
+    image: images/0009/s07.webp
+    visual_zh_tw: 白紅花束已插在一只透明花瓶裡，米娜和優希坐在矮桌兩側，米娜把咖啡倒入原本的一白一藍兩杯，小蛋糕仍完整。
+    image_prompt_en: >-
+      Same living room and exact objects. The red-and-white bouquet now stands in one simple clear vase by
+      the window. Mina and Yuki sit on opposite sides of the low table. Mina pours coffee from one plain
+      glass carafe into the exact TWO cups only: one white and one muted blue. The one small round cake is
+      still whole on its plate. Yuki listens and smiles; cream tote rests by her chair. No third cup, extra
+      food, cat, readable labels, logo or watermark. Natural pouring hands, warm adult conversation, faces,
+      coffee stream, cups, cake and flowers above lower subtitle-safe area.
+    continuity: {characters: [mina, yuki], location: mina_apartment_living_room, time: afternoon_coffee}
+    lines:
+      - id: s07-l01
+        speaker: narrator
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: と, romaji: to, space_after: true}, {text: ユキ, romaji: Yuki, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 机, reading: つくえ, romaji: tsukue, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: 前, reading: まえ, romaji: mae, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 座, reading: すわ, romaji: suwa}, {text: ります。, romaji: rimasu.}]
+        spoken: ミナとユキはつくえのまえにすわります。
+        romaji: Mina to Yuki wa tsukue no mae ni suwarimasu.
+        translation_zh_tw: 兩人在桌前坐下。
+      - id: s07-l02
+        speaker: narrator
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 二, reading: ふた, romaji: futa}, {text: つ, romaji: tsu, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: カップ, romaji: kappu, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: コーヒー, romaji: kōhī, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 入, reading: い, romaji: i}, {text: れます。, romaji: remasu.}]
+        spoken: ミナはふたつのカップにコーヒーをいれます。
+        romaji: Mina wa futatsu no kappu ni kōhī o iremasu.
+        translation_zh_tw: 米娜把咖啡倒進兩個杯子裡。
+      - id: s07-l03
+        speaker: narrator
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: と, romaji: to, space_after: true}, {text: ユキ, romaji: Yuki, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: コーヒー, romaji: kōhī, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 飲, reading: の, romaji: "no"}, {text: んで、, romaji: "nde,", space_after: true}, {text: 話, reading: はな, romaji: hana}, {text: します。, romaji: shimasu.}]
+        spoken: ミナとユキはコーヒーをのんで、はなします。
+        romaji: Mina to Yuki wa kōhī o nonde, hanashimasu.
+        translation_zh_tw: 兩人喝著咖啡聊天。
+  - id: s08
+    image: images/0009/s08.webp
+    visual_zh_tw: 小蛋糕已切成恰好兩塊，各放在米娜與優希面前；兩杯咖啡和白紅花仍在，兩人享用蛋糕並相約再聚。
+    image_prompt_en: >-
+      Same two adult friends, apartment, low table and object continuity. The single small cake has now
+      been cut into exactly TWO equal pieces, one on a plain plate before Mina and one before Yuki; no cake
+      remains elsewhere. The same white and blue coffee cups are beside them, and the same red-and-white
+      bouquet remains in its clear vase. Both women enjoy a bite and smile in relaxed conversation. No
+      extra cup, slice, guest, cat, readable text, logo or watermark. Warm closing medium-wide view with
+      faces, two cake pieces, two cups and flowers above lower 20%.
+    continuity: {characters: [mina, yuki], location: mina_apartment_living_room, time: late_afternoon}
+    lines:
+      - id: s08-l01
+        speaker: narrator
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: ケーキ, romaji: kēki, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 二, reading: ふた, romaji: futa}, {text: つ, romaji: tsu, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 切, reading: き, romaji: ki}, {text: ります。, romaji: rimasu., space_after: true}, {text: ミナ, romaji: Mina, space_after: true}, {text: と, romaji: to, space_after: true}, {text: ユキ, romaji: Yuki, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: ケーキ, romaji: kēki, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 食, reading: た, romaji: ta}, {text: べます。, romaji: bemasu.}]
+        spoken: ミナはケーキをふたつにきります。ミナとユキはケーキをたべます。
+        romaji: Mina wa kēki o futatsu ni kirimasu. Mina to Yuki wa kēki o tabemasu.
+        translation_zh_tw: 米娜把蛋糕切成兩份。兩人一起吃蛋糕。
+      - id: s08-l02
+        speaker: yuki
+        spans: [{text: おいしい, romaji: oishii, space_after: true}, {text: です。, romaji: desu.}]
+        spoken: おいしいです。
+        romaji: oishii desu.
+        translation_zh_tw: 真好吃。
+      - id: s08-l03
+        speaker: mina
+        spans: [{text: また, romaji: mata, space_after: true}, {text: 一緒, reading: いっしょ, romaji: issho, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 食, reading: た, romaji: ta}, {text: べましょう。, romaji: bemashō.}]
+        spoken: またいっしょにたべましょう。
+        romaji: mata issho ni tabemashō.
+        translation_zh_tw: 下次再一起吃吧。

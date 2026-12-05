@@ -1,0 +1,361 @@
+schema_version: 3
+id: "0004"
+batch: batch-0001
+level: 0A
+slug: coffee-o-kudasai
+title: コーヒーを ください
+summary_zh_tw: 米娜走進咖啡店，向在吧台服務的健點一杯熱咖啡與起司蛋糕，最後坐在窗邊享用。
+speakers: [narrator, mina, ken]
+vocabulary:
+  - surface: カフェ
+    reading: かふぇ
+    romaji: kafe
+    lemma: カフェ
+    translation_zh_tw: 咖啡店
+    scene_id: s01
+    spans: [{text: カフェ, reading: かふぇ, romaji: kafe}]
+  - surface: メニュー
+    reading: めにゅー
+    romaji: menyū
+    lemma: メニュー
+    translation_zh_tw: 菜單
+    scene_id: s02
+    spans: [{text: メニュー, reading: めにゅー, romaji: menyū}]
+  - surface: コーヒー
+    reading: こーひー
+    romaji: kōhī
+    lemma: コーヒー
+    translation_zh_tw: 咖啡
+    scene_id: s03
+    spans: [{text: コーヒー, reading: こーひー, romaji: kōhī}]
+  - surface: ケーキ
+    reading: けーき
+    romaji: kēki
+    lemma: ケーキ
+    translation_zh_tw: 蛋糕
+    scene_id: s04
+    spans: [{text: ケーキ, reading: けーき, romaji: kēki}]
+  - surface: 座ります
+    reading: すわります
+    romaji: suwarimasu
+    lemma: 座る
+    translation_zh_tw: 坐下
+    scene_id: s08
+    spans: [{text: 座ります, reading: すわります, romaji: suwarimasu}]
+lexical_exceptions:
+  - {lemma: カフェ, reason: 成人點餐情境的核心地點, supporting_scene_ids: [s01, s08]}
+  - {lemma: メニュー, reason: 點餐選擇的必要可視物件, supporting_scene_ids: [s02]}
+  - {lemma: 一杯, reason: 點一杯咖啡的必要量詞, supporting_scene_ids: [s03]}
+  - {lemma: チーズ, reason: 起司蛋糕選項的必要辨識詞, supporting_scene_ids: [s04, s05, s06, s07, s08]}
+  - {lemma: チョコレート, reason: 兩種蛋糕選項之一, supporting_scene_ids: [s04]}
+  - {lemma: トレー, reason: 取餐與座位連續性的必要可視道具, supporting_scene_ids: [s06, s07, s08]}
+  - {lemma: ケーキ, reason: 點心類別在選擇與享用場景反覆出現, supporting_scene_ids: [s02, s04, s05, s06, s07, s08]}
+  - {lemma: どうぞ, reason: 服務情境中自然且高頻的交付用語, supporting_scene_ids: [s01, s06]}
+scenes:
+  - id: s01
+    image: images/0004/s01.webp
+    visual_zh_tw: 午後，米娜推開安靜咖啡店的門，健穿著素色圍裙在左側吧台後向她打招呼。
+    image_prompt_en: >-
+      Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+      grain, mature simplified adult proportions, 16:9. Use approved Mina, Ken and quiet cafe
+      references. Afternoon: Mina enters the cafe through the front door in mustard cardigan, ivory
+      top, navy trousers and brown shoulder bag. Ken stands behind the counter at camera-left wearing
+      his moss-green overshirt under a plain beige apron and greets her. Preserve pale wood, cream
+      plaster, muted teal seats and window tables at right. No menu text, logos, brands, crowd,
+      watermark or childlike proportions; keep faces above lower subtitle-safe area.
+    continuity: {characters: [mina, ken], location: quiet_cafe, time: afternoon}
+    lines:
+      - id: s01-l01
+        speaker: narrator
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: カフェ, romaji: kafe, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 入, reading: はい, romaji: hai}
+          - {text: ります。, romaji: rimasu., space_after: true}
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 店, reading: みせ, romaji: mise, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 中, reading: なか, romaji: naka, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: います。, romaji: imasu.}
+        spoken: ミナはカフェにはいります。ケンはみせのなかにいます。
+        romaji: Mina wa kafe ni hairimasu. Ken wa mise no naka ni imasu.
+        translation_zh_tw: 米娜走進咖啡店。健在店裡。
+      - id: s01-l02
+        speaker: ken
+        spans:
+          - {text: こんにちは。, romaji: konnichiwa., space_after: true}
+          - {text: どうぞ。, romaji: dōzo.}
+        spoken: こんにちは。どうぞ。
+        romaji: konnichiwa. dōzo.
+        translation_zh_tw: 你好，歡迎光臨。
+  - id: s02
+    image: images/0004/s02.webp
+    visual_zh_tw: 吧台前，米娜看著只有咖啡與兩種蛋糕圖片的簡潔圖像菜單。
+    image_prompt_en: >-
+      Same Mina, Ken and quiet cafe references. At the counter Mina studies a compact picture-only
+      menu showing exactly one hot coffee cup and two cake pictures: pale cheesecake and dark
+      chocolate cake. Ken waits calmly behind the counter in plain beige apron. Medium view, menu
+      pictures large enough to understand, same afternoon window light and clothing. No words,
+      prices, logos, brands, extra food, crowd or watermark; keep menu and faces above lower 20%.
+    continuity: {characters: [mina, ken], location: quiet_cafe_counter, time: afternoon}
+    lines:
+      - id: s02-l01
+        speaker: narrator
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 写真, reading: しゃしん, romaji: shashin, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: メニュー, romaji: menyū, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 見, reading: み, romaji: mi}
+          - {text: ます。, romaji: masu., space_after: true}
+          - {text: コーヒー, romaji: kōhī, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: 白, reading: しろ, romaji: shiro}
+          - {text: い, romaji: i, space_after: true}
+          - {text: ケーキ, romaji: kēki, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: 黒, reading: くろ, romaji: kuro}
+          - {text: い, romaji: i, space_after: true}
+          - {text: ケーキ, romaji: kēki, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: あります。, romaji: arimasu.}
+        spoken: ミナはしゃしんのメニューをみます。コーヒーとしろいケーキとくろいケーキがあります。
+        romaji: Mina wa shashin no menyū o mimasu. kōhī to shiroi kēki to kuroi kēki ga arimasu.
+        translation_zh_tw: 米娜看著圖片菜單。上面有咖啡、白色蛋糕和黑色蛋糕。
+      - id: s02-l02
+        speaker: mina
+        spans:
+          - {text: どの, romaji: dono, space_after: true}
+          - {text: ケーキ, romaji: kēki, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: いい, romaji: ii, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: か。, romaji: ka.}
+        spoken: どのケーキがいいですか。
+        romaji: dono kēki ga ii desu ka.
+        translation_zh_tw: 哪一種蛋糕好呢？
+  - id: s03
+    image: images/0004/s03.webp
+    visual_zh_tw: 米娜指著菜單上的熱咖啡圖片，向吧台後的健點一杯熱咖啡。
+    image_prompt_en: >-
+      Same counter and approved characters. Mina points naturally to the single steaming coffee
+      picture on the blank menu while politely ordering one hot coffee. Ken listens behind the
+      counter in plain apron. Show one finger, one coffee picture and one plain empty cup nearby as
+      clear referents; preserve outfits and cafe layout. No words, price, logo, brand, extra hands,
+      crowd or watermark; keep gesture and faces above subtitle-safe area.
+    continuity: {characters: [mina, ken], location: quiet_cafe_counter, time: afternoon}
+    lines:
+      - id: s03-l01
+        speaker: mina
+        spans:
+          - {text: あたたかい, romaji: atatakai, space_after: true}
+          - {text: コーヒー, romaji: kōhī, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 一杯, reading: いっぱい, romaji: ippai, space_after: true}
+          - {text: ください。, romaji: kudasai.}
+        spoken: あたたかいコーヒーをいっぱいください。
+        romaji: atatakai kōhī o ippai kudasai.
+        translation_zh_tw: 請給我一杯熱咖啡。
+      - id: s03-l02
+        speaker: ken
+        spans:
+          - {text: はい。, romaji: hai., space_after: true}
+          - {text: あたたかい, romaji: atatakai, space_after: true}
+          - {text: コーヒー, romaji: kōhī, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: ね。, romaji: ne.}
+        spoken: はい。あたたかいコーヒーですね。
+        romaji: hai. atatakai kōhī desu ne.
+        translation_zh_tw: 好的，一杯熱咖啡。
+  - id: s04
+    image: images/0004/s04.webp
+    visual_zh_tw: 健在蛋糕櫃中指向左邊淡色起司蛋糕與右邊深色巧克力蛋糕，請米娜選擇。
+    image_prompt_en: >-
+      Same approved Mina, Ken and cafe. Behind a small clean cake case Ken presents exactly two clear
+      choices: pale cheesecake on the left and dark chocolate cake on the right. He gestures with an
+      open hand while Mina compares them. No other desserts. Preserve counter orientation, plain
+      apron, outfits and afternoon light. Medium two-shot with both cake choices and faces above lower
+      subtitle-safe area; no labels, words, prices, brands, logos, crowd or watermark.
+    continuity: {characters: [mina, ken], location: quiet_cafe_counter, time: afternoon}
+    lines:
+      - id: s04-l01
+        speaker: ken
+        spans:
+          - {text: チーズケーキ, romaji: chīzukēki, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: チョコレートケーキ, romaji: chokorētokēki, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: あります。, romaji: arimasu., space_after: true}
+          - {text: どの, romaji: dono, space_after: true}
+          - {text: ケーキ, romaji: kēki, space_after: true}
+          - {text: が, romaji: ga, space_after: true}
+          - {text: いい, romaji: ii, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: か。, romaji: ka.}
+        spoken: チーズケーキとチョコレートケーキがあります。どのケーキがいいですか。
+        romaji: chīzukēki to chokorētokēki ga arimasu. dono kēki ga ii desu ka.
+        translation_zh_tw: 有起司蛋糕和巧克力蛋糕。你想要哪一種？
+      - id: s04-l02
+        speaker: narrator
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 白, reading: しろ, romaji: shiro}
+          - {text: い, romaji: i, space_after: true}
+          - {text: ケーキ, romaji: kēki, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: 黒, reading: くろ, romaji: kuro}
+          - {text: い, romaji: i, space_after: true}
+          - {text: ケーキ, romaji: kēki, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 見, reading: み, romaji: mi}
+          - {text: ます。, romaji: masu.}
+        spoken: ミナはしろいケーキとくろいケーキをみます。
+        romaji: Mina wa shiroi kēki to kuroi kēki o mimasu.
+        translation_zh_tw: 米娜看著白色蛋糕和黑色蛋糕。
+  - id: s05
+    image: images/0004/s05.webp
+    visual_zh_tw: 米娜指向左邊的淡色起司蛋糕做出選擇，健點頭確認。
+    image_prompt_en: >-
+      Same cafe counter and characters. Mina clearly points to the pale cheesecake on the left and
+      chooses it; Ken nods in confirmation. The dark chocolate cake remains visible on the right only
+      as the unchosen alternative. Natural hands, plain apron, stable cake-case geometry and afternoon
+      light. No other cakes, labels, price, words, logos, brands, crowd or watermark; keep selected
+      cheesecake and faces above the lower 20% safe zone.
+    continuity: {characters: [mina, ken], location: quiet_cafe_counter, time: afternoon}
+    lines:
+      - id: s05-l01
+        speaker: mina
+        spans:
+          - {text: この, romaji: kono, space_after: true}
+          - {text: チーズケーキ, romaji: chīzukēki, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: ください。, romaji: kudasai.}
+        spoken: このチーズケーキをください。
+        romaji: kono chīzukēki o kudasai.
+        translation_zh_tw: 請給我這個起司蛋糕。
+      - id: s05-l02
+        speaker: ken
+        spans:
+          - {text: はい。, romaji: hai., space_after: true}
+          - {text: チーズケーキ, romaji: chīzukēki, space_after: true}
+          - {text: です, romaji: desu, space_after: true}
+          - {text: ね。, romaji: ne.}
+        spoken: はい。チーズケーキですね。
+        romaji: hai. chīzukēki desu ne.
+        translation_zh_tw: 好的，是起司蛋糕。
+  - id: s06
+    image: images/0004/s06.webp
+    visual_zh_tw: 健把一杯熱咖啡與一片起司蛋糕放在同一個木托盤上，準備交給米娜。
+    image_prompt_en: >-
+      Same counter and approved Ken. Ken places exactly one steaming plain coffee and exactly one
+      slice of pale cheesecake on one small wooden tray. No chocolate cake appears. Mina waits on the
+      customer side. Show the two ordered items clearly with natural hands, same plain apron and cafe
+      layout. Medium view, tray and faces above lower subtitle-safe area; no receipt text, extra food,
+      logo, brand, crowd or watermark.
+    continuity: {characters: [mina, ken], location: quiet_cafe_counter, time: afternoon}
+    lines:
+      - id: s06-l01
+        speaker: narrator
+        spans:
+          - {text: ケン, romaji: Ken, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: コーヒー, romaji: kōhī, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: チーズケーキ, romaji: chīzukēki, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: トレー, romaji: torē, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 置, reading: お, romaji: o}
+          - {text: きます。, romaji: kimasu.}
+        spoken: ケンはコーヒーとチーズケーキをトレーにおきます。
+        romaji: Ken wa kōhī to chīzukēki o torē ni okimasu.
+        translation_zh_tw: 健把咖啡和起司蛋糕放到托盤上。
+      - id: s06-l02
+        speaker: ken
+        spans:
+          - {text: コーヒー, romaji: kōhī, space_after: true}
+          - {text: と, romaji: to, space_after: true}
+          - {text: ケーキ, romaji: kēki, space_after: true}
+          - {text: です。, romaji: desu., space_after: true}
+          - {text: どうぞ。, romaji: dōzo.}
+        spoken: コーヒーとケーキです。どうぞ。
+        romaji: kōhī to kēki desu. dōzo.
+        translation_zh_tw: 這是你的咖啡和蛋糕，請用。
+  - id: s07
+    image: images/0004/s07.webp
+    visual_zh_tw: 吧台前，米娜用雙手接過放著熱咖啡與起司蛋糕的木托盤，向健道謝。
+    image_prompt_en: >-
+      Same counter and approved characters. Mina receives the same wooden tray with exactly one hot
+      coffee and one pale cheesecake from Ken, using both hands in a plausible safe handoff. They
+      smile and Mina thanks him. Preserve outfits, plain apron, cup, cake and tray identity. Medium
+      two-shot with hands and faces above lower subtitle-safe area; no chocolate cake, extra dishes,
+      receipt text, brands, logos, crowd or watermark.
+    continuity: {characters: [mina, ken], location: quiet_cafe_counter, time: afternoon}
+    lines:
+      - id: s07-l01
+        speaker: mina
+        spans: [{text: ありがとう。, romaji: arigatō.}]
+        spoken: ありがとう。
+        romaji: arigatō.
+        translation_zh_tw: 謝謝。
+      - id: s07-l02
+        speaker: narrator
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: トレー, romaji: torē, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 持, reading: も, romaji: mo}
+          - {text: ちます。, romaji: chimasu.}
+        spoken: ミナはトレーをもちます。
+        romaji: Mina wa torē o mochimasu.
+        translation_zh_tw: 米娜拿著托盤。
+  - id: s08
+    image: images/0004/s08.webp
+    visual_zh_tw: 米娜坐在右側窗邊座位，桌上仍是一杯熱咖啡與一片起司蛋糕，她愉快地享用。
+    image_prompt_en: >-
+      Same approved Mina and quiet cafe reference at the camera-right window table. Mina sits calmly
+      with the same wooden tray, exactly one hot coffee and one pale cheesecake, enjoying a bite while
+      soft afternoon light enters from the window. Preserve mustard cardigan, brown bag on the chair,
+      muted teal seat and uncluttered adult mood. Medium-wide view with face and food above lower 20%
+      subtitle-safe zone; no chocolate cake, extra food, text, brands, logos, crowd or watermark.
+    continuity: {characters: [mina], location: quiet_cafe_window_table, time: afternoon}
+    lines:
+      - id: s08-l01
+        speaker: narrator
+        spans:
+          - {text: ミナ, romaji: Mina, space_after: true}
+          - {text: は, romaji: wa, space_after: true}
+          - {text: 窓, reading: まど, romaji: mado, space_after: true}
+          - {text: の, romaji: "no", space_after: true}
+          - {text: 前, reading: まえ, romaji: mae, space_after: true}
+          - {text: に, romaji: ni, space_after: true}
+          - {text: 座, reading: すわ, romaji: suwa}
+          - {text: ります。, romaji: rimasu., space_after: true}
+          - {text: コーヒー, romaji: kōhī, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 飲, reading: の, romaji: "no"}
+          - {text: み、, romaji: "mi,", space_after: true}
+          - {text: ケーキ, romaji: kēki, space_after: true}
+          - {text: を, romaji: o, space_after: true}
+          - {text: 食, reading: た, romaji: ta}
+          - {text: べます。, romaji: bemasu.}
+        spoken: ミナはまどのまえにすわります。コーヒーをのみ、ケーキをたべます。
+        romaji: Mina wa mado no mae ni suwarimasu. kōhī o nomi, kēki o tabemasu.
+        translation_zh_tw: 米娜坐在窗邊，喝咖啡、吃蛋糕。
+      - id: s08-l02
+        speaker: mina
+        spans:
+          - {text: あたたかくて、, romaji: "atatakakute,", space_after: true}
+          - {text: おいしい, romaji: oishii, space_after: true}
+          - {text: です。, romaji: desu.}
+        spoken: あたたかくて、おいしいです。
+        romaji: atatakakute, oishii desu.
+        translation_zh_tw: 暖暖的，很好吃。

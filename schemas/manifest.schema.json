@@ -1,0 +1,207 @@
+{
+  "$defs": {
+    "AssetRef": {
+      "additionalProperties": false,
+      "properties": {
+        "logical_name": {
+          "title": "Logical Name",
+          "type": "string"
+        },
+        "media_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Media Type"
+        },
+        "sha256": {
+          "title": "Sha256",
+          "type": "string"
+        },
+        "size_bytes": {
+          "minimum": 0,
+          "title": "Size Bytes",
+          "type": "integer"
+        },
+        "uri": {
+          "title": "Uri",
+          "type": "string"
+        }
+      },
+      "required": [
+        "logical_name",
+        "uri",
+        "sha256",
+        "size_bytes"
+      ],
+      "title": "AssetRef",
+      "type": "object"
+    },
+    "BuildState": {
+      "enum": [
+        "draft",
+        "content_validated",
+        "storyboard_ready",
+        "assets_ready",
+        "audio_qc_passed",
+        "preview_rendered",
+        "final_qc_passed",
+        "github_recorded",
+        "youtube_unlisted",
+        "youtube_public"
+      ],
+      "title": "BuildState",
+      "type": "string"
+    },
+    "StateTransition": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence": {
+          "$ref": "#/$defs/TransitionEvidence"
+        },
+        "from_state": {
+          "$ref": "#/$defs/BuildState"
+        },
+        "timestamp_utc": {
+          "format": "date-time",
+          "title": "Timestamp Utc",
+          "type": "string"
+        },
+        "to_state": {
+          "$ref": "#/$defs/BuildState"
+        }
+      },
+      "required": [
+        "from_state",
+        "to_state",
+        "timestamp_utc",
+        "evidence"
+      ],
+      "title": "StateTransition",
+      "type": "object"
+    },
+    "TransitionEvidence": {
+      "additionalProperties": false,
+      "properties": {
+        "input_sha256": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Input Sha256",
+          "type": "object"
+        },
+        "outputs": {
+          "items": {
+            "$ref": "#/$defs/AssetRef"
+          },
+          "title": "Outputs",
+          "type": "array"
+        },
+        "qa_report": {
+          "title": "Qa Report",
+          "type": "string"
+        },
+        "tool_version": {
+          "title": "Tool Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "tool_version",
+        "input_sha256",
+        "outputs",
+        "qa_report"
+      ],
+      "title": "TransitionEvidence",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "artifact_version": {
+      "default": "legacy",
+      "title": "Artifact Version",
+      "type": "string"
+    },
+    "book_id": {
+      "title": "Book Id",
+      "type": "string"
+    },
+    "history": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/StateTransition"
+      },
+      "title": "History",
+      "type": "array"
+    },
+    "input_sha256": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Input Sha256",
+      "type": "object"
+    },
+    "metadata": {
+      "additionalProperties": true,
+      "title": "Metadata",
+      "type": "object"
+    },
+    "outputs": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/AssetRef"
+      },
+      "title": "Outputs",
+      "type": "array"
+    },
+    "qa_report": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Qa Report"
+    },
+    "schema_version": {
+      "default": 1,
+      "enum": [
+        1,
+        2
+      ],
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "state": {
+      "$ref": "#/$defs/BuildState",
+      "default": "draft"
+    },
+    "supersedes_manifest_sha256": {
+      "anyOf": [
+        {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Supersedes Manifest Sha256"
+    }
+  },
+  "required": [
+    "book_id"
+  ],
+  "title": "BuildManifest",
+  "type": "object"
+}
