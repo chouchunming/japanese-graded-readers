@@ -653,6 +653,8 @@ def _manifest_input_paths(
         project_root / "src/jgr/nemo.py",
         project_root / "src/jgr/audio.py",
         project_root / "src/jgr/timeline.py",
+        project_root / "src/jgr/alignment.py",
+        project_root / "src/jgr/alignment_render.py",
         project_root / "src/jgr/text_render.py",
         project_root / "src/jgr/vocabulary_render.py",
         project_root / "src/jgr/subtitles.py",

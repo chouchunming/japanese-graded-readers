@@ -1637,6 +1637,59 @@ def test_v6_manifest_supersedes_exact_v5_manifest_hash(
     )
 
 
+@pytest.mark.parametrize(
+    "alignment_source",
+    ["src/jgr/alignment.py", "src/jgr/alignment_render.py"],
+)
+def test_v6_alignment_sources_are_inputs_and_mutation_invalidates_fast_reuse(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    alignment_source: str,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    _write_v5_predecessor(book_dir)
+    _promote_book_to_schema_three(book_dir)
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+    result = media_pipeline.build_book_media(
+        book_dir=book_dir,
+        project_root=project_root,
+        artifact_root=artifact_root,
+        artifact_version="v6",
+        nemo_client=RecordingNemoClient([]),
+        render_video=render_video,
+        validate_rendered_video=validate_video,
+    )
+    manifest_path = book_dir / "manifest-v6.json"
+    manifest_bytes = manifest_path.read_bytes()
+    required_sources = {"src/jgr/alignment.py", "src/jgr/alignment_render.py"}
+
+    assert required_sources <= result.manifest.input_sha256.keys()
+    assert all(
+        required_sources <= transition.evidence.input_sha256.keys()
+        for transition in result.manifest.history
+    )
+
+    source_path = project_root / alignment_source
+    source_path.write_bytes(source_path.read_bytes() + b"\n# provenance mutation\n")
+
+    with pytest.raises(ArtifactCollisionError, match="manifest inputs differ"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v6",
+            nemo_client=_ForbiddenNemoClient(),
+            render_video=render_video,
+            validate_rendered_video=validate_video,
+        )
+
+    assert manifest_path.read_bytes() == manifest_bytes
+
+
 def test_v6_rejects_predecessor_substitution_after_structure_validation(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,
