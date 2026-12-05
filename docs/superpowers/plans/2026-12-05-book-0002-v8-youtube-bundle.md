@@ -1,5 +1,9 @@
 # Book 0002 v8 Video and Centralized YouTube Bundle Implementation Plan
 
+> **Execution note (2026-12-05):** Tasks 1–4 are complete. Tasks 5–8 are
+> superseded by `2026-12-05-books-0002-0010-schema3-rollout-and-book-0002-v8.md`
+> after the owner expanded schema-3 migration to books `0002`–`0010`.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Build book `0002` as an immutable, reviewed v8 graded-reader video and assemble complete local YouTube upload bundles for books `0001` and `0002` under one `output/youtube/` tree.
@@ -556,9 +560,15 @@ Expected: every command exits 0; all ten books validate and have current exports
 - [ ] **Step 2: Prove scope and immutable predecessors**
 
 Compare book `0001`, books `0003`–`0010`, and book `0002/manifest.json`
-against commit `1fc5269`. Require a non-vacuous zero diff for every protected
-path. Hash the actual external book `0001` artifact inventory and the book
-`0002` illustration inventory for the live-build baseline.
+against commit `1fc5269`. For book `0001`, require all 22 tracked paths present
+at that baseline to remain byte-identical and allow exactly one new path:
+`youtube/v7/title.txt`. Require that file to contain exactly the 73-byte UTF-8
+line `日文分級讀本 0A #0001｜あさです｜附羅馬字・繁中字幕\n` with SHA-256
+`27561fa78dccee9cbe92b876fb794cf3b8290eb48862151de56a831c16d612e1`;
+no other new or changed book-`0001` path is allowed. Require non-vacuous zero
+diffs for books `0003`–`0010` and book `0002/manifest.json`. Hash the actual
+external book `0001` artifact inventory and the book `0002` illustration
+inventory for the live-build baseline.
 
 - [ ] **Step 3: Review the source gate**
 

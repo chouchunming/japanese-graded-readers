@@ -2,7 +2,7 @@
 
 Date: 2026-12-05
 
-Status: Approved in conversation; awaiting review of this written specification
+Status: Approved in conversation and in written review
 
 Supersedes the remaining, not-yet-executed source-gate and hand-off scope in
 `2026-12-05-book-0002-v8-youtube-bundle-design.md`. The completed v8 lineage,
@@ -96,8 +96,10 @@ batch instead of being accepted by approximation.
 
 Before editing each batch, create a canonical semantic projection for each book
 that excludes only `schema_version`, story `spans`, and vocabulary `spans`.
-Serialize it deterministically and record its SHA-256. After migration, require
-the projection hash to remain identical.
+Before removing story spans, preserve their composed `display_text` in the
+projection so visible Japanese remains protected. Serialize the result
+deterministically and record its SHA-256. After migration, require the
+projection hash to remain identical.
 
 Add a repository-backed batch contract test that:
 
