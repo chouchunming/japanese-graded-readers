@@ -5,12 +5,14 @@ The first production unit is `batch-0001`: ten adult-friendly Level 0A books des
 beginners. The longer program is designed to grow toward thousands of original graded readers and
 eventually bridge books and short novels.
 
-Current status: book `0001` uses canonical schema 3 content and its immutable v6 media passed
-automated and visual QA, including an offline immutable-retry check. The per-unit Japanese,
-furigana, and romaji alignment is complete. Books `0002`–`0010` remain schema 2 and were not
-rendered in this correction. The v4 and v5 pilots remain immutable historical revisions. Book
-`0001` is unpublished and explicitly gated on the owner's human hearing approval; no YouTube upload
-has occurred. No local render implies permission to publish or to render the remaining books.
+Current status: book `0001` uses canonical schema 3 content and its immutable v7 media passed
+automated and original-resolution visual QA, including an engine-off immutable-reuse check. It is
+the current reproducible per-unit Japanese, furigana, and romaji alignment pilot. The immutable v6
+candidate is historical because its source snapshot omitted the alignment implementation modules;
+v4 and v5 also remain historical revisions. Books `0002`–`0010` remain schema 2 and were not
+rendered in this correction. Book `0001` is unpublished and explicitly gated on the owner's human
+hearing approval; no YouTube upload has occurred. No local render implies permission to publish or
+to render the remaining books.
 
 ## Beginner learning flow
 
@@ -85,23 +87,23 @@ uv run jgr schema check --json
 uv run jgr manifest show path/to/build-manifest.json --json
 ```
 
-With the pinned Nemo engine available, build book `0001` in its immutable v6 namespace from the
+With the pinned Nemo engine available, build book `0001` in its immutable v7 namespace from the
 repository root and emit stable JSON with the following command. Repeating it against the completed
-v6 artifact set performs a verified idempotent reuse and does not create a new revision.
+v7 artifact set performs a verified idempotent reuse and does not create a new revision.
 
 ```bash
 caffeinate -i -m uv run jgr media build \
   books/level-0a/batch-0001/0001-asa-desu \
   --artifact-root /absolute/path/to/batch-0001-artifacts \
-  --artifact-version v6 \
+  --artifact-version v7 \
   --base-url http://127.0.0.1:50121 \
   --project-root . \
   --json
 ```
 
-The media command accepts immutable `v4`, `v5`, and `v6` revisions. It writes versioned source and
-normalized audio with linked query provenance, frames, subtitles, thumbnail, preview, final video,
-QA report, and `manifest-<version>.json`; it never replaces `manifest.json` or an earlier revision.
+The media command accepts immutable `v4`, `v5`, `v6`, and `v7` revisions. It writes versioned source
+and normalized audio with linked query provenance, frames, subtitles, thumbnail, preview, final
+video, QA report, and `manifest-<version>.json`; it never replaces `manifest.json` or an earlier revision.
 An identical completed build reuses its verified manifest and outputs without calling Nemo. Any
 different SHA-256 at an immutable destination is a hard collision and the new manifest is withheld.
 
