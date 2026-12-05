@@ -111,6 +111,15 @@ def _validate_alignment_units(
     issues: list[ValidationIssue] = []
     for unit_index, unit in enumerate(units):
         unit_path = f"{path}[{unit_index}]"
+        if _contains_kanji(unit.text) and not unit.reading:
+            issues.append(
+                _issue(
+                    f"{unit_path}.reading",
+                    "alignment_unit_reading_required",
+                    "Schema 3 kanji alignment units require a reading",
+                    "error",
+                )
+            )
         if unit.romaji is None or not unit.romaji.strip():
             issues.append(
                 _issue(

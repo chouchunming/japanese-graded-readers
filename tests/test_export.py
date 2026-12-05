@@ -253,6 +253,40 @@ def test_schema_three_export_rejects_unit_composition_drift(
     assert list(tmp_path.iterdir()) == []
 
 
+@pytest.mark.parametrize(
+    ("target", "path_pattern"),
+    [
+        ("story", r"scenes\[0\].*reading"),
+        ("vocabulary", r"vocabulary\[0\].*reading"),
+    ],
+)
+def test_schema_three_export_rejects_missing_kanji_unit_reading(
+    tmp_path: Path,
+    target: str,
+    path_pattern: str,
+) -> None:
+    book = aligned_book()
+    if target == "story":
+        scene = book.scenes[0]
+        line = scene.lines[0]
+        span = line.spans[0].model_copy(update={"reading": None})
+        invalid_line = line.model_copy(
+            update={"spans": (span, *line.spans[1:]), "spoken": "朝です。"}
+        )
+        invalid_scene = scene.model_copy(update={"lines": (invalid_line,)})
+        invalid = book.model_copy(update={"scenes": (invalid_scene, *book.scenes[1:])})
+    else:
+        item = book.vocabulary[0]
+        span = item.spans[0].model_copy(update={"reading": None})
+        invalid_item = item.model_copy(update={"reading": "時計", "spans": (span,)})
+        invalid = book.model_copy(update={"vocabulary": (invalid_item, *book.vocabulary[1:])})
+
+    with pytest.raises(ValueError, match=path_pattern):
+        export_book(invalid, tmp_path)
+
+    assert list(tmp_path.iterdir()) == []
+
+
 def test_schema_two_export_rejects_unreviewable_line_romaji(tmp_path: Path) -> None:
     book = reviewable_book()
     scene = book.scenes[0]

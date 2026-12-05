@@ -155,6 +155,22 @@ def test_schema_three_requires_alignment_romaji_on_every_story_and_vocabulary_un
         BookSpec.model_validate(value)
 
 
+@pytest.mark.parametrize("target", ["story", "vocabulary"])
+def test_schema_three_requires_reading_on_every_kanji_story_and_vocabulary_unit(
+    target: str,
+) -> None:
+    value = deepcopy(VALID_V3_BOOK)
+    if target == "story":
+        value["scenes"][0]["lines"][0]["spans"][0].pop("reading")
+        value["scenes"][0]["lines"][0]["spoken"] = "朝です。"
+    else:
+        value["vocabulary"][0]["spans"][0].pop("reading")
+        value["vocabulary"][0]["reading"] = "時けい"
+
+    with pytest.raises(ValidationError, match="schema 3 requires readings on kanji alignment units"):
+        BookSpec.model_validate(value)
+
+
 @pytest.mark.parametrize(
     "span_path",
     [
@@ -212,10 +228,13 @@ def test_schema_three_rejects_vocabulary_surface_reading_and_romaji_drift(
 
 
 def test_schema_two_books_and_schema_two_manifests_remain_readable() -> None:
-    book = BookSpec.model_validate(VALID_V2_BOOK)
+    legacy_value = deepcopy(VALID_V2_BOOK)
+    legacy_value["scenes"][0]["lines"][0]["spans"][0].pop("reading")
+    book = BookSpec.model_validate(legacy_value)
     manifest = BuildManifest.model_validate({"schema_version": 2, "book_id": book.id})
 
     assert book.schema_version == 2
+    assert book.scenes[0].lines[0].spans[0].reading is None
     assert all(span.romaji is None for span in book.scenes[0].lines[0].spans)
     assert all(item.spans == () for item in book.vocabulary)
     assert manifest.schema_version == 2

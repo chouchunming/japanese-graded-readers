@@ -15,6 +15,10 @@ from jgr.alignment import (
 )
 
 
+def _contains_kanji(value: str) -> bool:
+    return any(0x3400 <= ord(character) <= 0x9FFF for character in value)
+
+
 class FrozenModel(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
@@ -219,6 +223,8 @@ class BookSpec(FrozenModel):
 
     @staticmethod
     def _validate_schema_three_units(units: tuple[RubySpan, ...]) -> None:
+        if any(_contains_kanji(unit.text) and not unit.reading for unit in units):
+            raise ValueError("schema 3 requires readings on kanji alignment units")
         if any(
             unit.romaji is None
             or not unit.romaji.strip()
