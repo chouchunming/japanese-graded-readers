@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 id: "0010"
 batch: batch-0001
 level: 0A
@@ -7,11 +7,11 @@ title: あおい しおり
 summary_zh_tw: 漫長一天結束後，米娜在家門前發現優希送來的小盒子，裡面有藍色書籤和道謝小卡；她把書籤放進書裡、閱讀並打電話致謝，隔天帶一朵小花送給優希。
 speakers: [narrator, mina, yuki]
 vocabulary:
-  - {surface: 箱, reading: はこ, romaji: hako, lemma: 箱, translation_zh_tw: 箱子, scene_id: s02}
-  - {surface: しおり, reading: しおり, romaji: shiori, lemma: しおり, translation_zh_tw: 書籤, scene_id: s03}
-  - {surface: 紙, reading: かみ, romaji: kami, lemma: 紙, translation_zh_tw: 紙, scene_id: s03}
-  - {surface: 花, reading: はな, romaji: hana, lemma: 花, translation_zh_tw: 花, scene_id: s02}
-  - {surface: 読みます, reading: よみます, romaji: yomimasu, lemma: 読む, translation_zh_tw: 閱讀, scene_id: s06}
+  - {surface: 箱, reading: はこ, romaji: hako, lemma: 箱, translation_zh_tw: 箱子, scene_id: s02, spans: [{text: 箱, reading: はこ, romaji: hako}]}
+  - {surface: しおり, reading: しおり, romaji: shiori, lemma: しおり, translation_zh_tw: 書籤, scene_id: s03, spans: [{text: しおり, romaji: shiori}]}
+  - {surface: 紙, reading: かみ, romaji: kami, lemma: 紙, translation_zh_tw: 紙, scene_id: s03, spans: [{text: 紙, reading: かみ, romaji: kami}]}
+  - {surface: 花, reading: はな, romaji: hana, lemma: 花, translation_zh_tw: 花, scene_id: s02, spans: [{text: 花, reading: はな, romaji: hana}]}
+  - {surface: 読みます, reading: よみます, romaji: yomimasu, lemma: 読む, translation_zh_tw: 閱讀, scene_id: s06, spans: [{text: 読, reading: よ, romaji: yo}, {text: みます, romaji: mimasu}]}
 lexical_exceptions:
   - {lemma: 疲れる, reason: 漫長一天後的成人日常感受並由返家姿態與後續安靜閱讀支援, supporting_scene_ids: [s01]}
   - {lemma: 箱, reason: 裝著書籤與小卡的核心物件且從門前、開啟到內容物保持連續, supporting_scene_ids: [s02, s03]}
@@ -36,13 +36,13 @@ scenes:
     lines:
       - id: s01-l01
         speaker: narrator
-        spans: [{text: 長, reading: なが}, {text: い}, {text: 一日, reading: いちにち}, {text: が}, {text: 終, reading: お}, {text: わりました。ミナは}, {text: 家, reading: いえ}, {text: に}, {text: 帰, reading: かえ}, {text: ります。}]
+        spans: [{text: 長, reading: なが, romaji: naga}, {text: い, romaji: i, space_after: true}, {text: 一日, reading: いちにち, romaji: ichinichi, space_after: true}, {text: が, romaji: ga, space_after: true}, {text: 終, reading: お, romaji: o}, {text: わりました。, romaji: warimashita., space_after: true}, {text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 家, reading: いえ, romaji: ie, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 帰, reading: かえ, romaji: kae}, {text: ります。, romaji: rimasu.}]
         spoken: ながいいちにちがおわりました。ミナはいえにかえります。
         romaji: nagai ichinichi ga owarimashita. Mina wa ie ni kaerimasu.
         translation_zh_tw: 漫長的一天結束了。米娜回到家。
       - id: s01-l02
         speaker: narrator
-        spans: [{text: ミナは}, {text: 少, reading: すこ}, {text: し}, {text: 疲, reading: つか}, {text: れています。}]
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 少, reading: すこ, romaji: suko}, {text: し, romaji: shi, space_after: true}, {text: 疲, reading: つか, romaji: tsuka}, {text: れて, romaji: rete, space_after: true}, {text: います。, romaji: imasu.}]
         spoken: ミナはすこしつかれています。
         romaji: Mina wa sukoshi tsukarete imasu.
         translation_zh_tw: 米娜有一點累。
@@ -60,13 +60,13 @@ scenes:
     lines:
       - id: s02-l01
         speaker: narrator
-        spans: [{text: 玄関, reading: げんかん}, {text: の}, {text: 前, reading: まえ}, {text: に}, {text: 小, reading: ちい}, {text: さい}, {text: 箱, reading: はこ}, {text: があります。}]
+        spans: [{text: 玄関, reading: げんかん, romaji: genkan, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: 前, reading: まえ, romaji: mae, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 小, reading: ちい, romaji: chii}, {text: さい, romaji: sai, space_after: true}, {text: 箱, reading: はこ, romaji: hako, space_after: true}, {text: が, romaji: ga, space_after: true}, {text: あります。, romaji: arimasu.}]
         spoken: げんかんのまえにちいさいはこがあります。
         romaji: genkan no mae ni chiisai hako ga arimasu.
         translation_zh_tw: 玄關門前有一個小盒子。
       - id: s02-l02
         speaker: narrator
-        spans: [{text: 箱, reading: はこ}, {text: には}, {text: 青, reading: あお}, {text: い}, {text: 花, reading: はな}, {text: の}, {text: 絵, reading: え}, {text: があります。ミナは}, {text: 箱, reading: はこ}, {text: を}, {text: 見, reading: み}, {text: ます。}]
+        spans: [{text: 箱, reading: はこ, romaji: hako, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 青, reading: あお, romaji: ao}, {text: い, romaji: i, space_after: true}, {text: 花, reading: はな, romaji: hana, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: 絵, reading: え, romaji: e, space_after: true}, {text: が, romaji: ga, space_after: true}, {text: あります。, romaji: arimasu., space_after: true}, {text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 箱, reading: はこ, romaji: hako, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 見, reading: み, romaji: mi}, {text: ます。, romaji: masu.}]
         spoken: はこにはあおいはなのえがあります。ミナははこをみます。
         romaji: hako ni wa aoi hana no e ga arimasu. Mina wa hako o mimasu.
         translation_zh_tw: 盒子上有藍色花朵圖案。米娜看著盒子。
@@ -84,19 +84,19 @@ scenes:
     lines:
       - id: s03-l01
         speaker: narrator
-        spans: [{text: ミナは}, {text: 箱, reading: はこ}, {text: を}, {text: 持, reading: も}, {text: って、}, {text: 家, reading: いえ}, {text: に}, {text: 入, reading: はい}, {text: ります。}, {text: 箱, reading: はこ}, {text: を}, {text: 開, reading: あ}, {text: けます。}]
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 箱, reading: はこ, romaji: hako, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 持, reading: も, romaji: mo}, {text: って、, romaji: "tte,", space_after: true}, {text: 家, reading: いえ, romaji: ie, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 入, reading: はい, romaji: hai}, {text: ります。, romaji: rimasu., space_after: true}, {text: 箱, reading: はこ, romaji: hako, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 開, reading: あ, romaji: a}, {text: けます。, romaji: kemasu.}]
         spoken: ミナははこをもって、いえにはいります。はこをあけます。
         romaji: Mina wa hako o motte, ie ni hairimasu. hako o akemasu.
         translation_zh_tw: 米娜拿著盒子進屋，然後把盒子打開。
       - id: s03-l02
         speaker: narrator
-        spans: [{text: 中, reading: なか}, {text: に}, {text: 青, reading: あお}, {text: いしおりと}, {text: 小, reading: ちい}, {text: さい}, {text: 紙, reading: かみ}, {text: があります。}]
+        spans: [{text: 中, reading: なか, romaji: naka, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 青, reading: あお, romaji: ao}, {text: い, romaji: i, space_after: true}, {text: しおり, romaji: shiori, space_after: true}, {text: と, romaji: to, space_after: true}, {text: 小, reading: ちい, romaji: chii}, {text: さい, romaji: sai, space_after: true}, {text: 紙, reading: かみ, romaji: kami, space_after: true}, {text: が, romaji: ga, space_after: true}, {text: あります。, romaji: arimasu.}]
         spoken: なかにあおいしおりとちいさいかみがあります。
         romaji: naka ni aoi shiori to chiisai kami ga arimasu.
         translation_zh_tw: 裡面有一枚藍色書籤和一張小紙卡。
       - id: s03-l03
         speaker: narrator
-        spans: [{text: しおりにも}, {text: 青, reading: あお}, {text: い}, {text: 花, reading: はな}, {text: の}, {text: 絵, reading: え}, {text: があります。}]
+        spans: [{text: しおり, romaji: shiori, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: も, romaji: mo, space_after: true}, {text: 青, reading: あお, romaji: ao}, {text: い, romaji: i, space_after: true}, {text: 花, reading: はな, romaji: hana, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: 絵, reading: え, romaji: e, space_after: true}, {text: が, romaji: ga, space_after: true}, {text: あります。, romaji: arimasu.}]
         spoken: しおりにもあおいはなのえがあります。
         romaji: shiori ni mo aoi hana no e ga arimasu.
         translation_zh_tw: 書籤上也有藍色花朵圖案。
@@ -114,13 +114,13 @@ scenes:
     lines:
       - id: s04-l01
         speaker: narrator
-        spans: [{text: 紙, reading: かみ}, {text: には「}, {text: 昨日, reading: きのう}, {text: はありがとう。ユキ」とあります。}]
+        spans: [{text: 紙, reading: かみ, romaji: kami, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: は「, romaji: wa, space_after: true}, {text: 昨日, reading: きのう, romaji: kinō, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: ありがとう。, romaji: arigatō., space_after: true}, {text: ユキ」, romaji: Yuki, space_after: true}, {text: と, romaji: to, space_after: true}, {text: あります。, romaji: arimasu.}]
         spoken: かみには「きのうはありがとう。ユキ」とあります。
         romaji: kami ni wa kinō wa arigatō. Yuki to arimasu.
         translation_zh_tw: 紙卡上寫著：「昨天謝謝你。優希。」
       - id: s04-l02
         speaker: narrator
-        spans: [{text: ミナは}, {text: 紙, reading: かみ}, {text: を}, {text: 読, reading: よ}, {text: んで、}, {text: 笑, reading: わら}, {text: います。}]
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 紙, reading: かみ, romaji: kami, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 読, reading: よ, romaji: yo}, {text: んで、, romaji: "nde,", space_after: true}, {text: 笑, reading: わら, romaji: wara}, {text: います。, romaji: imasu.}]
         spoken: ミナはかみをよんで、わらいます。
         romaji: Mina wa kami o yonde, waraimasu.
         translation_zh_tw: 米娜讀完小卡，笑了起來。
@@ -138,13 +138,13 @@ scenes:
     lines:
       - id: s05-l01
         speaker: narrator
-        spans: [{text: 夜, reading: よる}, {text: 、ミナは}, {text: 青, reading: あお}, {text: い}, {text: 本, reading: ほん}, {text: を}, {text: 開, reading: ひら}, {text: きます。}]
+        spans: [{text: 夜, reading: よる, romaji: yoru}, {text: 、, romaji: ",", space_after: true}, {text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 青, reading: あお, romaji: ao}, {text: い, romaji: i, space_after: true}, {text: 本, reading: ほん, romaji: hon, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 開, reading: ひら, romaji: hira}, {text: きます。, romaji: kimasu.}]
         spoken: よる、ミナはあおいほんをひらきます。
         romaji: yoru, Mina wa aoi hon o hirakimasu.
         translation_zh_tw: 晚上，米娜打開一本藍色的書。
       - id: s05-l02
         speaker: narrator
-        spans: [{text: 青, reading: あお}, {text: いしおりを}, {text: 本, reading: ほん}, {text: の}, {text: 中, reading: なか}, {text: に}, {text: 置, reading: お}, {text: きます。}]
+        spans: [{text: 青, reading: あお, romaji: ao}, {text: い, romaji: i, space_after: true}, {text: しおり, romaji: shiori, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 本, reading: ほん, romaji: hon, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: 中, reading: なか, romaji: naka, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 置, reading: お, romaji: o}, {text: きます。, romaji: kimasu.}]
         spoken: あおいしおりをほんのなかにおきます。
         romaji: aoi shiori o hon no naka ni okimasu.
         translation_zh_tw: 她把藍色書籤放進書裡。
@@ -162,13 +162,13 @@ scenes:
     lines:
       - id: s06-l01
         speaker: narrator
-        spans: [{text: ミナはソファに}, {text: 座, reading: すわ}, {text: って、}, {text: 本, reading: ほん}, {text: を}, {text: 読, reading: よ}, {text: みます。}]
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: ソファ, romaji: sofa, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 座, reading: すわ, romaji: suwa}, {text: って、, romaji: "tte,", space_after: true}, {text: 本, reading: ほん, romaji: hon, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 読, reading: よ, romaji: yo}, {text: みます。, romaji: mimasu.}]
         spoken: ミナはソファにすわって、ほんをよみます。
         romaji: Mina wa sofa ni suwatte, hon o yomimasu.
         translation_zh_tw: 米娜坐在沙發上看書。
       - id: s06-l02
         speaker: narrator
-        spans: [{text: 青, reading: あお}, {text: いしおりも}, {text: 本, reading: ほん}, {text: と}, {text: 一緒, reading: いっしょ}, {text: です。}]
+        spans: [{text: 青, reading: あお, romaji: ao}, {text: い, romaji: i, space_after: true}, {text: しおり, romaji: shiori, space_after: true}, {text: も, romaji: mo, space_after: true}, {text: 本, reading: ほん, romaji: hon, space_after: true}, {text: と, romaji: to, space_after: true}, {text: 一緒, reading: いっしょ, romaji: issho, space_after: true}, {text: です。, romaji: desu.}]
         spoken: あおいしおりもほんといっしょです。
         romaji: aoi shiori mo hon to issho desu.
         translation_zh_tw: 藍色書籤也和書在一起。
@@ -186,19 +186,19 @@ scenes:
     lines:
       - id: s07-l01
         speaker: narrator
-        spans: [{text: ミナは}, {text: 電話, reading: でんわ}, {text: でユキと}, {text: 話, reading: はな}, {text: します。}]
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 電話, reading: でんわ, romaji: denwa, space_after: true}, {text: で, romaji: de, space_after: true}, {text: ユキ, romaji: Yuki, space_after: true}, {text: と, romaji: to, space_after: true}, {text: 話, reading: はな, romaji: hana}, {text: します。, romaji: shimasu.}]
         spoken: ミナはでんわでユキとはなします。
         romaji: Mina wa denwa de Yuki to hanashimasu.
         translation_zh_tw: 米娜用電話和優希說話。
       - id: s07-l02
         speaker: mina
-        spans: [{text: ユキさん、ありがとう。}, {text: 本, reading: ほん}, {text: と}, {text: 一緒, reading: いっしょ}, {text: に}, {text: 使, reading: つか}, {text: います。}]
+        spans: [{text: ユキさん、, romaji: "Yuki-san,", space_after: true}, {text: ありがとう。, romaji: arigatō., space_after: true}, {text: 本, reading: ほん, romaji: hon, space_after: true}, {text: と, romaji: to, space_after: true}, {text: 一緒, reading: いっしょ, romaji: issho, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 使, reading: つか, romaji: tsuka}, {text: います。, romaji: imasu.}]
         spoken: ユキさん、ありがとう。ほんといっしょにつかいます。
         romaji: Yuki-san, arigatō. hon to issho ni tsukaimasu.
         translation_zh_tw: 優希，謝謝你的藍色書籤。我會和書一起使用它。
       - id: s07-l03
         speaker: yuki
-        spans: [{text: はい。たくさん}, {text: 読, reading: よ}, {text: んでください。}]
+        spans: [{text: はい。, romaji: hai., space_after: true}, {text: たくさん, romaji: takusan, space_after: true}, {text: 読, reading: よ, romaji: yo}, {text: んで, romaji: nde, space_after: true}, {text: ください。, romaji: kudasai.}]
         spoken: はい。たくさんよんでください。
         romaji: hai. takusan yonde kudasai.
         translation_zh_tw: 好呀，請多多閱讀。
@@ -217,19 +217,19 @@ scenes:
     lines:
       - id: s08-l01
         speaker: narrator
-        spans: [{text: 今日, reading: きょう}, {text: 、ミナはユキに}, {text: 会, reading: あ}, {text: います。}, {text: 小, reading: ちい}, {text: さい}, {text: 赤, reading: あか}, {text: い}, {text: 花, reading: はな}, {text: を}, {text: 一, reading: ひと}, {text: つ}, {text: 持, reading: も}, {text: っています。}]
+        spans: [{text: 今日, reading: きょう, romaji: kyō}, {text: 、, romaji: ",", space_after: true}, {text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: ユキ, romaji: Yuki, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 会, reading: あ, romaji: a}, {text: います。, romaji: imasu., space_after: true}, {text: 小, reading: ちい, romaji: chii}, {text: さい, romaji: sai, space_after: true}, {text: 赤, reading: あか, romaji: aka}, {text: い, romaji: i, space_after: true}, {text: 花, reading: はな, romaji: hana, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 一, reading: ひと, romaji: hito}, {text: つ, romaji: tsu, space_after: true}, {text: 持, reading: も, romaji: mo}, {text: って, romaji: tte, space_after: true}, {text: います。, romaji: imasu.}]
         spoken: きょう、ミナはユキにあいます。ちいさいあかいはなをひとつもっています。
         romaji: kyō, Mina wa Yuki ni aimasu. chiisai akai hana o hitotsu motte imasu.
         translation_zh_tw: 今天，米娜和優希見面。她手上拿著一朵小紅花。
       - id: s08-l02
         speaker: mina
-        spans: [{text: ユキさん、この}, {text: 花, reading: はな}, {text: をどうぞ。}]
+        spans: [{text: ユキさん、, romaji: "Yuki-san,", space_after: true}, {text: この, romaji: kono, space_after: true}, {text: 花, reading: はな, romaji: hana, space_after: true}, {text: を, romaji: o, space_after: true}, {text: どうぞ。, romaji: dōzo.}]
         spoken: ユキさん、このはなをどうぞ。
         romaji: Yuki-san, kono hana o dōzo.
         translation_zh_tw: 優希，這朵花送你。
       - id: s08-l03
         speaker: yuki
-        spans: [{text: ありがとう、ミナさん。}]
+        spans: [{text: ありがとう、, romaji: "arigatō,", space_after: true}, {text: ミナさん。, romaji: Mina-san.}]
         spoken: ありがとう、ミナさん。
         romaji: arigatō, Mina-san.
         translation_zh_tw: 謝謝你，米娜。

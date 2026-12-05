@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 id: "0009"
 batch: batch-0001
 level: 0A
@@ -7,11 +7,11 @@ title: さんじに きます
 summary_zh_tw: 米娜整理桌面，準備兩個杯子和一個小蛋糕，三點門鈴響起，優希帶著花來訪，兩人一起喝咖啡、聊天並分享蛋糕。
 speakers: [narrator, mina, yuki]
 vocabulary:
-  - {surface: 時計, reading: とけい, romaji: tokei, lemma: 時計, translation_zh_tw: 時鐘, scene_id: s01}
-  - {surface: 机, reading: つくえ, romaji: tsukue, lemma: 机, translation_zh_tw: 桌子, scene_id: s01}
-  - {surface: 片付けます, reading: かたづけます, romaji: katazukemasu, lemma: 片付ける, translation_zh_tw: 整理, scene_id: s01}
-  - {surface: カップ, reading: かっぷ, romaji: kappu, lemma: カップ, translation_zh_tw: 杯子, scene_id: s03}
-  - {surface: 花, reading: はな, romaji: hana, lemma: 花, translation_zh_tw: 花, scene_id: s06}
+  - {surface: 時計, reading: とけい, romaji: tokei, lemma: 時計, translation_zh_tw: 時鐘, scene_id: s01, spans: [{text: 時計, reading: とけい, romaji: tokei}]}
+  - {surface: 机, reading: つくえ, romaji: tsukue, lemma: 机, translation_zh_tw: 桌子, scene_id: s01, spans: [{text: 机, reading: つくえ, romaji: tsukue}]}
+  - {surface: 片付けます, reading: かたづけます, romaji: katazukemasu, lemma: 片付ける, translation_zh_tw: 整理, scene_id: s01, spans: [{text: 片付, reading: かたづ, romaji: katazu}, {text: けます, romaji: kemasu}]}
+  - {surface: カップ, reading: かっぷ, romaji: kappu, lemma: カップ, translation_zh_tw: 杯子, scene_id: s03, spans: [{text: カップ, reading: かっぷ, romaji: kappu}]}
+  - {surface: 花, reading: はな, romaji: hana, lemma: 花, translation_zh_tw: 花, scene_id: s06, spans: [{text: 花, reading: はな, romaji: hana}]}
 lexical_exceptions:
   - {lemma: 片付ける, reason: 來客前整理桌面的核心成人日常動作且由物品移動前後清楚呈現, supporting_scene_ids: [s01, s02]}
   - {lemma: カップ, reason: 兩人喝熱咖啡所需且全書以白色與藍色兩只固定杯子反覆呈現, supporting_scene_ids: [s03, s04, s07, s08]}
@@ -37,19 +37,19 @@ scenes:
     lines:
       - id: s01-l01
         speaker: narrator
-        spans: [{text: 今日, reading: きょう}, {text: はユキがミナの}, {text: 家, reading: いえ}, {text: に}, {text: 来, reading: き}, {text: ます。}, {text: 三時, reading: さんじ}, {text: に}, {text: 来, reading: き}, {text: ます。}]
+        spans: [{text: 今日, reading: きょう, romaji: kyō, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: ユキ, romaji: Yuki, space_after: true}, {text: が, romaji: ga, space_after: true}, {text: ミナ, romaji: Mina, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: 家, reading: いえ, romaji: ie, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 来, reading: き, romaji: ki}, {text: ます。, romaji: masu., space_after: true}, {text: 三時, reading: さんじ, romaji: sanji, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 来, reading: き, romaji: ki}, {text: ます。, romaji: masu.}]
         spoken: きょうはユキがミナのいえにきます。さんじにきます。
         romaji: kyō wa Yuki ga Mina no ie ni kimasu. sanji ni kimasu.
         translation_zh_tw: 今天優希要來米娜家。她三點會到。
       - id: s01-l02
         speaker: narrator
-        spans: [{text: ミナは}, {text: 時計, reading: とけい}, {text: を}, {text: 見, reading: み}, {text: ます。}, {text: 今, reading: いま}, {text: は}, {text: 二時, reading: にじ}, {text: です。}]
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 時計, reading: とけい, romaji: tokei, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 見, reading: み, romaji: mi}, {text: ます。, romaji: masu., space_after: true}, {text: 今, reading: いま, romaji: ima, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 二時, reading: にじ, romaji: niji, space_after: true}, {text: です。, romaji: desu.}]
         spoken: ミナはとけいをみます。いまはにじです。
         romaji: Mina wa tokei o mimasu. ima wa niji desu.
         translation_zh_tw: 米娜看了時鐘。現在是兩點。
       - id: s01-l03
         speaker: mina
-        spans: [{text: 今, reading: いま}, {text: 、}, {text: 机, reading: つくえ}, {text: を}, {text: 片付, reading: かたづ}, {text: けます。}]
+        spans: [{text: 今, reading: いま, romaji: ima}, {text: 、, romaji: ",", space_after: true}, {text: 机, reading: つくえ, romaji: tsukue, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 片付, reading: かたづ, romaji: katazu}, {text: けます。, romaji: kemasu.}]
         spoken: いま、つくえをかたづけます。
         romaji: ima, tsukue o katazukemasu.
         translation_zh_tw: 現在來整理桌子。
@@ -67,7 +67,7 @@ scenes:
     lines:
       - id: s02-l02
         speaker: narrator
-        spans: [{text: ミナは}, {text: 本, reading: ほん}, {text: と}, {text: 紙, reading: かみ}, {text: を}, {text: 片付, reading: かたづ}, {text: けます。}, {text: 本, reading: ほん}, {text: は}, {text: 窓, reading: まど}, {text: の}, {text: 下, reading: した}, {text: に}, {text: 置, reading: お}, {text: きます。}]
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 本, reading: ほん, romaji: hon, space_after: true}, {text: と, romaji: to, space_after: true}, {text: 紙, reading: かみ, romaji: kami, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 片付, reading: かたづ, romaji: katazu}, {text: けます。, romaji: kemasu., space_after: true}, {text: 本, reading: ほん, romaji: hon, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 窓, reading: まど, romaji: mado, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: 下, reading: した, romaji: shita, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 置, reading: お, romaji: o}, {text: きます。, romaji: kimasu.}]
         spoken: ミナはほんとかみをかたづけます。ほんはまどのしたにおきます。
         romaji: Mina wa hon to kami o katazukemasu. hon wa mado no shita ni okimasu.
         translation_zh_tw: 米娜把書和紙收好。她把書放在窗戶下方。
@@ -85,19 +85,19 @@ scenes:
     lines:
       - id: s03-l01
         speaker: narrator
-        spans: [{text: ミナは}, {text: 台所, reading: だいどころ}, {text: からカップを}, {text: 二, reading: ふた}, {text: つ}, {text: 持, reading: も}, {text: って}, {text: 来, reading: き}, {text: ます。}]
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 台所, reading: だいどころ, romaji: daidokoro, space_after: true}, {text: から, romaji: kara, space_after: true}, {text: カップ, romaji: kappu, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 二, reading: ふた, romaji: futa}, {text: つ, romaji: tsu, space_after: true}, {text: 持, reading: も, romaji: mo}, {text: って, romaji: tte, space_after: true}, {text: 来, reading: き, romaji: ki}, {text: ます。, romaji: masu.}]
         spoken: ミナはだいどころからカップをふたつもってきます。
         romaji: Mina wa daidokoro kara kappu o futatsu motte kimasu.
         translation_zh_tw: 米娜從廚房拿來兩個杯子。
       - id: s03-l02
         speaker: narrator
-        spans: [{text: 白, reading: しろ}, {text: いカップと}, {text: 青, reading: あお}, {text: いカップです。}]
+        spans: [{text: 白, reading: しろ, romaji: shiro}, {text: い, romaji: i, space_after: true}, {text: カップ, romaji: kappu, space_after: true}, {text: と, romaji: to, space_after: true}, {text: 青, reading: あお, romaji: ao}, {text: い, romaji: i, space_after: true}, {text: カップ, romaji: kappu, space_after: true}, {text: です。, romaji: desu.}]
         spoken: しろいカップとあおいカップです。
         romaji: shiroi kappu to aoi kappu desu.
         translation_zh_tw: 一個是白色杯子，一個是藍色杯子。
       - id: s03-l03
         speaker: narrator
-        spans: [{text: 二, reading: ふた}, {text: つのカップを}, {text: 机, reading: つくえ}, {text: の}, {text: 上, reading: うえ}, {text: に}, {text: 置, reading: お}, {text: きます。}]
+        spans: [{text: 二, reading: ふた, romaji: futa}, {text: つ, romaji: tsu, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: カップ, romaji: kappu, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 机, reading: つくえ, romaji: tsukue, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: 上, reading: うえ, romaji: ue, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 置, reading: お, romaji: o}, {text: きます。, romaji: kimasu.}]
         spoken: ふたつのカップをつくえのうえにおきます。
         romaji: futatsu no kappu o tsukue no ue ni okimasu.
         translation_zh_tw: 她把兩個杯子放在桌上。
@@ -115,13 +115,13 @@ scenes:
     lines:
       - id: s04-l01
         speaker: narrator
-        spans: [{text: ミナは}, {text: 小, reading: ちい}, {text: さいケーキを}, {text: 一, reading: ひと}, {text: つ}, {text: 持, reading: も}, {text: って}, {text: 来, reading: き}, {text: ます。}]
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 小, reading: ちい, romaji: chii}, {text: さい, romaji: sai, space_after: true}, {text: ケーキ, romaji: kēki, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 一, reading: ひと, romaji: hito}, {text: つ, romaji: tsu, space_after: true}, {text: 持, reading: も, romaji: mo}, {text: って, romaji: tte, space_after: true}, {text: 来, reading: き, romaji: ki}, {text: ます。, romaji: masu.}]
         spoken: ミナはちいさいケーキをひとつもってきます。
         romaji: Mina wa chiisai kēki o hitotsu motte kimasu.
         translation_zh_tw: 米娜拿來一個小蛋糕。
       - id: s04-l03
         speaker: narrator
-        spans: [{text: ミナは}, {text: 時計, reading: とけい}, {text: を}, {text: 見, reading: み}, {text: て、ユキを}, {text: 待, reading: ま}, {text: ちます。}]
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 時計, reading: とけい, romaji: tokei, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 見, reading: み, romaji: mi}, {text: て、, romaji: "te,", space_after: true}, {text: ユキ, romaji: Yuki, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 待, reading: ま, romaji: ma}, {text: ちます。, romaji: chimasu.}]
         spoken: ミナはとけいをみて、ユキをまちます。
         romaji: Mina wa tokei o mite, Yuki o machimasu.
         translation_zh_tw: 米娜看著時鐘，等優希到來。
@@ -139,13 +139,13 @@ scenes:
     lines:
       - id: s05-l01
         speaker: narrator
-        spans: [{text: 時計, reading: とけい}, {text: は}, {text: 三時, reading: さんじ}, {text: です。}, {text: 玄関, reading: げんかん}, {text: のベルが}, {text: 鳴, reading: な}, {text: ります。}]
+        spans: [{text: 時計, reading: とけい, romaji: tokei, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 三時, reading: さんじ, romaji: sanji, space_after: true}, {text: です。, romaji: desu., space_after: true}, {text: 玄関, reading: げんかん, romaji: genkan, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: ベル, romaji: beru, space_after: true}, {text: が, romaji: ga, space_after: true}, {text: 鳴, reading: な, romaji: na}, {text: ります。, romaji: rimasu.}]
         spoken: とけいはさんじです。げんかんのベルがなります。
         romaji: tokei wa sanji desu. genkan no beru ga narimasu.
         translation_zh_tw: 時鐘正好三點。玄關的門鈴響了。
       - id: s05-l02
         speaker: narrator
-        spans: [{text: ミナは}, {text: 玄関, reading: げんかん}, {text: へ}, {text: 行, reading: い}, {text: き、ドアを}, {text: 開, reading: あ}, {text: けます。}]
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 玄関, reading: げんかん, romaji: genkan, space_after: true}, {text: へ, romaji: e, space_after: true}, {text: 行, reading: い, romaji: i}, {text: き、, romaji: "ki,", space_after: true}, {text: ドア, romaji: doa, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 開, reading: あ, romaji: a}, {text: けます。, romaji: kemasu.}]
         spoken: ミナはげんかんへいき、ドアをあけます。
         romaji: Mina wa genkan e iki, doa o akemasu.
         translation_zh_tw: 米娜走到玄關，把門打開。
@@ -163,19 +163,19 @@ scenes:
     lines:
       - id: s06-l01
         speaker: narrator
-        spans: [{text: ドアの}, {text: 前, reading: まえ}, {text: にユキがいます。ユキは}, {text: 白, reading: しろ}, {text: い}, {text: 花, reading: はな}, {text: と}, {text: 赤, reading: あか}, {text: い}, {text: 花, reading: はな}, {text: を}, {text: 持, reading: も}, {text: っています。}]
+        spans: [{text: ドア, romaji: doa, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: 前, reading: まえ, romaji: mae, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: ユキ, romaji: Yuki, space_after: true}, {text: が, romaji: ga, space_after: true}, {text: います。, romaji: imasu., space_after: true}, {text: ユキ, romaji: Yuki, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 白, reading: しろ, romaji: shiro}, {text: い, romaji: i, space_after: true}, {text: 花, reading: はな, romaji: hana, space_after: true}, {text: と, romaji: to, space_after: true}, {text: 赤, reading: あか, romaji: aka}, {text: い, romaji: i, space_after: true}, {text: 花, reading: はな, romaji: hana, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 持, reading: も, romaji: mo}, {text: って, romaji: tte, space_after: true}, {text: います。, romaji: imasu.}]
         spoken: ドアのまえにユキがいます。ユキはしろいはなとあかいはなをもっています。
         romaji: doa no mae ni Yuki ga imasu. Yuki wa shiroi hana to akai hana o motte imasu.
         translation_zh_tw: 優希站在門前。她拿著白色和紅色的花。
       - id: s06-l02
         speaker: yuki
-        spans: [{text: ミナさん、こんにちは。この}, {text: 花, reading: はな}, {text: を}, {text: 持, reading: も}, {text: って}, {text: 来, reading: き}, {text: ました。}]
+        spans: [{text: ミナさん、, romaji: "Mina-san,", space_after: true}, {text: こんにちは。, romaji: konnichiwa., space_after: true}, {text: この, romaji: kono, space_after: true}, {text: 花, reading: はな, romaji: hana, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 持, reading: も, romaji: mo}, {text: って, romaji: tte, space_after: true}, {text: 来, reading: き, romaji: ki}, {text: ました。, romaji: mashita.}]
         spoken: ミナさん、こんにちは。このはなをもってきました。
         romaji: Mina-san, konnichiwa. kono hana o motte kimashita.
         translation_zh_tw: 米娜，你好。我帶了這束花來。
       - id: s06-l03
         speaker: mina
-        spans: [{text: ユキさん、ありがとう。}]
+        spans: [{text: ユキさん、, romaji: "Yuki-san,", space_after: true}, {text: ありがとう。, romaji: arigatō.}]
         spoken: ユキさん、ありがとう。
         romaji: Yuki-san, arigatō.
         translation_zh_tw: 優希，謝謝你。
@@ -193,19 +193,19 @@ scenes:
     lines:
       - id: s07-l01
         speaker: narrator
-        spans: [{text: ミナとユキは}, {text: 机, reading: つくえ}, {text: の}, {text: 前, reading: まえ}, {text: に}, {text: 座, reading: すわ}, {text: ります。}]
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: と, romaji: to, space_after: true}, {text: ユキ, romaji: Yuki, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 机, reading: つくえ, romaji: tsukue, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: 前, reading: まえ, romaji: mae, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 座, reading: すわ, romaji: suwa}, {text: ります。, romaji: rimasu.}]
         spoken: ミナとユキはつくえのまえにすわります。
         romaji: Mina to Yuki wa tsukue no mae ni suwarimasu.
         translation_zh_tw: 兩人在桌前坐下。
       - id: s07-l02
         speaker: narrator
-        spans: [{text: ミナは}, {text: 二, reading: ふた}, {text: つのカップにコーヒーを}, {text: 入, reading: い}, {text: れます。}]
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: 二, reading: ふた, romaji: futa}, {text: つ, romaji: tsu, space_after: true}, {text: の, romaji: "no", space_after: true}, {text: カップ, romaji: kappu, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: コーヒー, romaji: kōhī, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 入, reading: い, romaji: i}, {text: れます。, romaji: remasu.}]
         spoken: ミナはふたつのカップにコーヒーをいれます。
         romaji: Mina wa futatsu no kappu ni kōhī o iremasu.
         translation_zh_tw: 米娜把咖啡倒進兩個杯子裡。
       - id: s07-l03
         speaker: narrator
-        spans: [{text: ミナとユキはコーヒーを}, {text: 飲, reading: の}, {text: んで、}, {text: 話, reading: はな}, {text: します。}]
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: と, romaji: to, space_after: true}, {text: ユキ, romaji: Yuki, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: コーヒー, romaji: kōhī, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 飲, reading: の, romaji: "no"}, {text: んで、, romaji: "nde,", space_after: true}, {text: 話, reading: はな, romaji: hana}, {text: します。, romaji: shimasu.}]
         spoken: ミナとユキはコーヒーをのんで、はなします。
         romaji: Mina to Yuki wa kōhī o nonde, hanashimasu.
         translation_zh_tw: 兩人喝著咖啡聊天。
@@ -223,19 +223,19 @@ scenes:
     lines:
       - id: s08-l01
         speaker: narrator
-        spans: [{text: ミナはケーキを}, {text: 二, reading: ふた}, {text: つに}, {text: 切, reading: き}, {text: ります。ミナとユキはケーキを}, {text: 食, reading: た}, {text: べます。}]
+        spans: [{text: ミナ, romaji: Mina, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: ケーキ, romaji: kēki, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 二, reading: ふた, romaji: futa}, {text: つ, romaji: tsu, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 切, reading: き, romaji: ki}, {text: ります。, romaji: rimasu., space_after: true}, {text: ミナ, romaji: Mina, space_after: true}, {text: と, romaji: to, space_after: true}, {text: ユキ, romaji: Yuki, space_after: true}, {text: は, romaji: wa, space_after: true}, {text: ケーキ, romaji: kēki, space_after: true}, {text: を, romaji: o, space_after: true}, {text: 食, reading: た, romaji: ta}, {text: べます。, romaji: bemasu.}]
         spoken: ミナはケーキをふたつにきります。ミナとユキはケーキをたべます。
         romaji: Mina wa kēki o futatsu ni kirimasu. Mina to Yuki wa kēki o tabemasu.
         translation_zh_tw: 米娜把蛋糕切成兩份。兩人一起吃蛋糕。
       - id: s08-l02
         speaker: yuki
-        spans: [{text: おいしいです。}]
+        spans: [{text: おいしい, romaji: oishii, space_after: true}, {text: です。, romaji: desu.}]
         spoken: おいしいです。
         romaji: oishii desu.
         translation_zh_tw: 真好吃。
       - id: s08-l03
         speaker: mina
-        spans: [{text: また}, {text: 一緒, reading: いっしょ}, {text: に}, {text: 食, reading: た}, {text: べましょう。}]
+        spans: [{text: また, romaji: mata, space_after: true}, {text: 一緒, reading: いっしょ, romaji: issho, space_after: true}, {text: に, romaji: ni, space_after: true}, {text: 食, reading: た, romaji: ta}, {text: べましょう。, romaji: bemashō.}]
         spoken: またいっしょにたべましょう。
         romaji: mata issho ni tabemashō.
         translation_zh_tw: 下次再一起吃吧。
