@@ -3,6 +3,7 @@ from __future__ import annotations
 import importlib
 import importlib.util
 from itertools import pairwise
+from math import sqrt
 from pathlib import Path
 
 import pytest
@@ -27,6 +28,9 @@ _STORY_WORD_GAP = 18.0
 _STORY_READING_GAP = 8.0
 _STORY_ROMAJI_GAP = 8.0
 _STORY_LINE_GAP = 18.0
+_PALETTE_MAX_BLEND_DISTANCE = 2.0
+_PALETTE_MIN_ALPHA = 0.55
+_PALETTE_MAX_ENDPOINT_DISTANCE = 120.0
 
 
 def _story_fonts(bundle: FontBundle, line_count: int) -> AlignmentFonts:
@@ -127,10 +131,10 @@ def _assert_box_uses_palette(
     pixels = [pixel for pixel in image.crop(bounds).get_flattened_data() if pixel != background]
     assert pixels
 
-    def distance_to_blend(
+    def blend_metrics(
         pixel: tuple[int, ...],
         foreground: tuple[int, int, int],
-    ) -> float:
+    ) -> tuple[float, float, float]:
         direction = tuple(
             foreground_channel - background_channel
             for foreground_channel, background_channel in zip(foreground, background)
@@ -145,18 +149,27 @@ def _assert_box_uses_palette(
             )
         ) / magnitude
         alpha = min(1.0, max(0.0, alpha))
-        return sum(
-            (
-                pixel_channel
-                - (background_channel + alpha * direction_channel)
-            )
-            ** 2
-            for pixel_channel, background_channel, direction_channel in zip(
-                pixel,
-                background,
-                direction,
+        blend_distance = sqrt(
+            sum(
+                (
+                    pixel_channel
+                    - (background_channel + alpha * direction_channel)
+                )
+                ** 2
+                for pixel_channel, background_channel, direction_channel in zip(
+                    pixel,
+                    background,
+                    direction,
+                )
             )
         )
+        endpoint_distance = sqrt(
+            sum(
+                (pixel_channel - foreground_channel) ** 2
+                for pixel_channel, foreground_channel in zip(pixel, foreground)
+            )
+        )
+        return blend_distance, alpha, endpoint_distance
 
     sample = max(
         pixels,
@@ -165,9 +178,72 @@ def _assert_box_uses_palette(
             for pixel_channel, background_channel in zip(pixel, background)
         ),
     )
-    expected_distance = distance_to_blend(sample, expected)
-    rejected_distance = distance_to_blend(sample, rejected)
+    expected_distance, expected_alpha, endpoint_distance = blend_metrics(sample, expected)
+    rejected_distance, _, _ = blend_metrics(sample, rejected)
+    # Across all 77 approved story row boxes, bundled-font rendering measured
+    # residual <= 0.704, alpha >= 0.595, and endpoint distance <= 106.20.
+    assert expected_distance <= _PALETTE_MAX_BLEND_DISTANCE
+    assert expected_alpha >= _PALETTE_MIN_ALPHA
+    assert endpoint_distance <= _PALETTE_MAX_ENDPOINT_DISTANCE
     assert expected_distance < rejected_distance
+
+
+@pytest.mark.parametrize(
+    ("wrong_colour", "expected", "rejected"),
+    (
+        ((255, 0, 0), _ACTIVE, _INACTIVE),
+        ((255, 128, 0), _ACTIVE, _INACTIVE),
+        ((0, 0, 0), _INACTIVE, _ACTIVE),
+        ((0, 0, 64), _INACTIVE, _ACTIVE),
+    ),
+    ids=("pure-red", "orange", "black", "navy"),
+)
+def test_story_palette_probe_rejects_wrong_colours(
+    wrong_colour: tuple[int, int, int],
+    expected: tuple[int, int, int],
+    rejected: tuple[int, int, int],
+) -> None:
+    image = Image.new("RGB", (24, 24), (250, 246, 235))
+    bounds = (4.0, 4.0, 16.0, 16.0)
+    ImageDraw.Draw(image).rectangle(bounds, fill=wrong_colour)
+
+    with pytest.raises(AssertionError):
+        _assert_box_uses_palette(
+            image,
+            bounds,
+            expected=expected,
+            rejected=rejected,
+        )
+
+
+@pytest.mark.parametrize(
+    ("expected", "rejected", "opacity"),
+    ((_ACTIVE, _INACTIVE, 0.60), (_INACTIVE, _ACTIVE, 0.71)),
+    ids=("active", "inactive"),
+)
+def test_story_palette_probe_accepts_antialiased_approved_colours(
+    expected: tuple[int, int, int],
+    rejected: tuple[int, int, int],
+    opacity: float,
+) -> None:
+    background = (250, 246, 235)
+    antialiased = tuple(
+        round(
+            background_channel
+            + opacity * (expected_channel - background_channel)
+        )
+        for background_channel, expected_channel in zip(background, expected)
+    )
+    image = Image.new("RGB", (24, 24), background)
+    bounds = (4.0, 4.0, 16.0, 16.0)
+    ImageDraw.Draw(image).rectangle(bounds, fill=antialiased)
+
+    _assert_box_uses_palette(
+        image,
+        bounds,
+        expected=expected,
+        rejected=rejected,
+    )
 
 
 def test_committed_video_profile_matches_approved_output_contract() -> None:
