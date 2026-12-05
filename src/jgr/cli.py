@@ -33,6 +33,10 @@ from jgr.nemo import (
 )
 from jgr.text_render import render_scene_frame
 from jgr.validation import ValidationReport, validate_book
+from jgr.youtube_bundle import (
+    YouTubeVisibility,
+    build_youtube_bundle,
+)
 
 DEFAULT_PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
@@ -44,6 +48,7 @@ nemo_app = typer.Typer(help="Inspect or use the pinned VOICEVOX Nemo engine.")
 audio_app = typer.Typer(help="Build and inspect deterministic audiobook audio.")
 render_app = typer.Typer(help="Render deterministic audiobook frames.")
 media_app = typer.Typer(help="Build reproducible versioned book media.")
+youtube_app = typer.Typer(help="Assemble verified YouTube upload bundles.")
 app.add_typer(schema_app, name="schema")
 app.add_typer(manifest_app, name="manifest")
 app.add_typer(batch_app, name="batch")
@@ -51,6 +56,7 @@ app.add_typer(nemo_app, name="nemo")
 app.add_typer(audio_app, name="audio")
 app.add_typer(render_app, name="render")
 app.add_typer(media_app, name="media")
+app.add_typer(youtube_app, name="youtube")
 
 
 ProjectRootOption = Annotated[
@@ -81,6 +87,18 @@ ArtifactVersionOption = Annotated[
         help="Immutable media artifact version (v4, v5, v6, v7, or v8).",
     ),
 ]
+OutputRootOption = Annotated[
+    Path,
+    typer.Option("--output-root", help="Local root for verified upload bundles."),
+]
+YouTubeArtifactVersionOption = Annotated[
+    str,
+    typer.Option("--artifact-version", help="Accepted artifact version (v7 or v8)."),
+]
+YouTubeVisibilityOption = Annotated[
+    str,
+    typer.Option("--visibility", help="Upload visibility (public or unlisted)."),
+]
 
 
 def _emit(payload: Any, *, json_output: bool, human: str) -> None:
@@ -103,6 +121,57 @@ def _report_payload(book_id: str, report: ValidationReport) -> dict[str, Any]:
 
 def _book_paths(batch_dir: Path) -> list[Path]:
     return sorted(batch_dir.rglob("book.yaml"), key=lambda path: path.as_posix())
+
+
+@youtube_app.command("bundle")
+def youtube_bundle_command(
+    book_dir: Path,
+    artifact_root: RequiredArtifactRootOption,
+    output_root: OutputRootOption,
+    artifact_version: YouTubeArtifactVersionOption,
+    visibility: YouTubeVisibilityOption,
+    project_root: ProjectRootOption = DEFAULT_PROJECT_ROOT,
+    json_output: JsonOption = False,
+) -> None:
+    if artifact_version not in {"v7", "v8"}:
+        raise typer.BadParameter(
+            "Only artifact versions v7 and v8 are supported",
+            param_hint="--artifact-version",
+        )
+    if visibility not in {"public", "unlisted"}:
+        raise typer.BadParameter(
+            "Only public and unlisted visibility are supported",
+            param_hint="--visibility",
+        )
+    project_root = project_root.resolve(strict=True)
+    artifact_root = artifact_root.resolve(strict=True)
+    output_root = output_root.resolve(strict=False)
+    if not book_dir.is_absolute():
+        book_dir = project_root / book_dir
+    book_dir = book_dir.resolve(strict=True)
+    result = build_youtube_bundle(
+        book_dir=book_dir,
+        project_root=project_root,
+        artifact_root=artifact_root,
+        output_root=output_root,
+        artifact_version=artifact_version,
+        visibility=cast(YouTubeVisibility, visibility),
+    )
+    payload = {
+        "book_id": result.book_id,
+        "artifact_version": result.artifact_version,
+        "visibility": result.visibility,
+        "bundle_dir": str(result.bundle_dir),
+        "files": [
+            {"name": path.relative_to(result.bundle_dir).as_posix(), "sha256": sha256_file(path)}
+            for path in result.files
+        ],
+    }
+    _emit(
+        payload,
+        json_output=json_output,
+        human=f"Assembled {result.book_id} {result.artifact_version}: {result.bundle_dir}",
+    )
 
 
 @media_app.command("build")

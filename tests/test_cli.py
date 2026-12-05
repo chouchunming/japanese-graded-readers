@@ -17,6 +17,7 @@ from jgr.cli import app
 from jgr.manifest import sha256_file
 from jgr.models import BuildManifest, BuildState
 from jgr.nemo import NemoSpeaker
+from jgr.youtube_bundle import YouTubeBundleResult
 
 runner = CliRunner()
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -682,3 +683,119 @@ def test_cli_accepts_v8_and_passes_it_to_pipeline(
     payload = json.loads(result.stdout)
     assert payload["artifact_version"] == "v8"
     assert payload["manifest_path"].endswith("/manifest-v8.json")
+
+
+def test_youtube_bundle_emits_relative_file_hashes(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    project_root = tmp_path / "project"
+    book_dir = project_root / "books/level-0a/batch-0001/0002-aoi-kasa"
+    artifact_root = tmp_path / "artifacts"
+    output_root = tmp_path / "upload-output"
+    bundle_dir = output_root / "batch-0001/0002-aoi-kasa/v8"
+    for directory in (book_dir, artifact_root, bundle_dir):
+        directory.mkdir(parents=True)
+    filenames = (
+        "0002-final-v8.mp4",
+        "0002-ja-v8.srt",
+        "0002-thumbnail-v8.jpg",
+        "0002-zh-TW-v8.srt",
+        "checksums.sha256",
+        "description.txt",
+        "title.txt",
+        "upload-checklist.md",
+    )
+    files = tuple(bundle_dir / filename for filename in filenames)
+    for path in files:
+        path.write_bytes(path.name.encode("utf-8"))
+
+    def fake_build_youtube_bundle(**kwargs: object) -> YouTubeBundleResult:
+        assert kwargs == {
+            "book_dir": book_dir,
+            "project_root": project_root,
+            "artifact_root": artifact_root,
+            "output_root": output_root,
+            "artifact_version": "v8",
+            "visibility": "public",
+        }
+        return YouTubeBundleResult(
+            book_id="0002",
+            artifact_version="v8",
+            visibility="public",
+            bundle_dir=bundle_dir,
+            files=files,
+        )
+
+    monkeypatch.setattr("jgr.cli.build_youtube_bundle", fake_build_youtube_bundle)
+
+    result = runner.invoke(
+        app,
+        [
+            "youtube",
+            "bundle",
+            str(book_dir),
+            "--artifact-root",
+            str(artifact_root),
+            "--output-root",
+            str(output_root),
+            "--artifact-version",
+            "v8",
+            "--visibility",
+            "public",
+            "--project-root",
+            str(project_root),
+            "--json",
+        ],
+    )
+
+    assert result.exit_code == 0, result.output
+    assert json.loads(result.stdout) == {
+        "artifact_version": "v8",
+        "book_id": "0002",
+        "bundle_dir": str(bundle_dir),
+        "files": [
+            {"name": path.name, "sha256": sha256_file(path)}
+            for path in files
+        ],
+        "visibility": "public",
+    }
+
+
+@pytest.mark.parametrize(
+    ("option", "value"),
+    [("--artifact-version", "v6"), ("--visibility", "private")],
+)
+def test_youtube_bundle_rejects_unsupported_options(
+    tmp_path: Path,
+    option: str,
+    value: str,
+) -> None:
+    project_root = tmp_path / "project"
+    book_dir = project_root / "book"
+    artifact_root = tmp_path / "artifacts"
+    output_root = tmp_path / "output"
+    for directory in (book_dir, artifact_root):
+        directory.mkdir(parents=True)
+    arguments = [
+        "youtube",
+        "bundle",
+        str(book_dir),
+        "--artifact-root",
+        str(artifact_root),
+        "--output-root",
+        str(output_root),
+        "--artifact-version",
+        "v8",
+        "--visibility",
+        "public",
+        "--project-root",
+        str(project_root),
+        "--json",
+    ]
+    arguments[arguments.index(option) + 1] = value
+
+    result = runner.invoke(app, arguments)
+
+    assert result.exit_code == 2
+    assert option in result.output
