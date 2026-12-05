@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import re
@@ -96,10 +97,11 @@ def predecessor_manifest(
     )
 
 
-def _validate_v6_predecessor(path: Path, *, book: BookSpec) -> None:
+def _validated_v6_predecessor_sha256(path: Path, *, book: BookSpec) -> str:
     try:
-        manifest = BuildManifest.model_validate_json(path.read_text(encoding="utf-8"))
-    except (OSError, UnicodeError, ValueError) as error:
+        predecessor_bytes = path.read_bytes()
+        manifest = BuildManifest.model_validate_json(predecessor_bytes)
+    except (OSError, ValueError) as error:
         raise ValueError(f"Invalid v6 predecessor manifest: {path}") from error
     if (
         manifest.schema_version != 2
@@ -108,6 +110,7 @@ def _validate_v6_predecessor(path: Path, *, book: BookSpec) -> None:
         or manifest.state is not BuildState.FINAL_QC_PASSED
     ):
         raise ValueError(f"Invalid v6 predecessor manifest: {path}")
+    return hashlib.sha256(predecessor_bytes).hexdigest()
 
 
 def _require_resolved_directory(path: Path, *, label: str, exists: bool) -> Path:
@@ -672,8 +675,20 @@ def _manifest_input_paths(
     return input_paths
 
 
-def _snapshot_inputs(input_paths: Mapping[str, Path]) -> dict[str, str]:
-    return {name: sha256_file(path) for name, path in input_paths.items()}
+def _snapshot_inputs(
+    input_paths: Mapping[str, Path],
+    *,
+    trusted_sha256: Mapping[str, str] | None = None,
+) -> dict[str, str]:
+    trusted = trusted_sha256 or {}
+    snapshot: dict[str, str] = {}
+    for name, path in input_paths.items():
+        actual = sha256_file(path)
+        expected = trusted.get(name)
+        if expected is not None and actual != expected:
+            raise ValueError(f"Input changed during media build: {name}")
+        snapshot[name] = expected if expected is not None else actual
+    return snapshot
 
 
 def _verify_input_snapshot(
@@ -1236,8 +1251,12 @@ def build_book_media(
         label = "v6 predecessor" if artifact_version == "v6" else "legacy"
         raise FileNotFoundError(f"Missing {label} manifest: {predecessor_path}")
     if artifact_version == "v6":
-        _validate_v6_predecessor(predecessor_path, book=book)
-    predecessor_sha256 = sha256_file(predecessor_path)
+        predecessor_sha256 = _validated_v6_predecessor_sha256(
+            predecessor_path,
+            book=book,
+        )
+    else:
+        predecessor_sha256 = sha256_file(predecessor_path)
     input_paths = _manifest_input_paths(
         book=book,
         book_dir=book_dir,
@@ -1245,7 +1264,16 @@ def build_book_media(
         project_root=project_root,
         illustration_paths=illustration_paths,
     )
-    input_snapshot = _snapshot_inputs(input_paths)
+    predecessor_input_name = predecessor_path.relative_to(project_root).as_posix()
+    trusted_sha256 = (
+        {predecessor_input_name: predecessor_sha256}
+        if artifact_version == "v6"
+        else None
+    )
+    input_snapshot = _snapshot_inputs(
+        input_paths,
+        trusted_sha256=trusted_sha256,
+    )
     book_input_name = book_path.relative_to(project_root).as_posix()
     if input_snapshot[book_input_name] != book_sha256_before_load:
         raise ValueError(f"Input changed during media build: {book_input_name}")

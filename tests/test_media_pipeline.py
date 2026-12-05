@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import importlib
 import io
 import json
@@ -1608,7 +1609,8 @@ def test_v6_manifest_supersedes_exact_v5_manifest_hash(
     media_pipeline = importlib.import_module("jgr.media_pipeline")
     project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
     predecessor = _write_v5_predecessor(book_dir)
-    predecessor_sha256 = sha256_file(predecessor)
+    predecessor_bytes = predecessor.read_bytes()
+    predecessor_sha256 = hashlib.sha256(predecessor_bytes).hexdigest()
     _promote_book_to_schema_three(book_dir)
     render_video, validate_video = _install_fast_pipeline_fakes(
         media_pipeline,
@@ -1633,6 +1635,58 @@ def test_v6_manifest_supersedes_exact_v5_manifest_hash(
         transition.evidence.input_sha256[predecessor_name] == predecessor_sha256
         for transition in result.manifest.history
     )
+
+
+def test_v6_rejects_predecessor_substitution_after_structure_validation(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    predecessor = _write_v5_predecessor(book_dir)
+    _promote_book_to_schema_three(book_dir)
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+    validate_json = BuildManifest.model_validate_json
+    substituted = False
+
+    def validate_then_substitute(data: str | bytes) -> BuildManifest:
+        nonlocal substituted
+        manifest = validate_json(data)
+        if not substituted:
+            predecessor.write_bytes(
+                b'{"schema_version":2,"book_id":"wrong","artifact_version":"v5"}\n'
+            )
+            substituted = True
+        return manifest
+
+    monkeypatch.setattr(
+        BuildManifest,
+        "model_validate_json",
+        staticmethod(validate_then_substitute),
+    )
+    events: list[str] = []
+
+    with pytest.raises(ValueError, match="Input changed during media build: .*manifest-v5.json"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v6",
+            nemo_client=RecordingNemoClient(events),
+            render_video=render_video,
+            validate_rendered_video=validate_video,
+        )
+
+    assert substituted
+    assert events == []
+    assert not (book_dir / "manifest-v6.json").exists()
+    assert not (artifact_root / "video/0001/0001-preview-v6.mp4").exists()
+    assert not (artifact_root / "video/0001/0001-final-v6.mp4").exists()
+    assert not (artifact_root / "thumbnails/0001-v6.jpg").exists()
+    assert not (project_root / "reports/batch-0001/0001-v6-media-qa.json").exists()
 
 
 @pytest.mark.parametrize("redirected_output", ["audio", "frame"])
