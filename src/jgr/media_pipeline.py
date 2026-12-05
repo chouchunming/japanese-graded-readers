@@ -18,6 +18,7 @@ from jgr.audio import (
     VocabularyAudioBuild,
     load_pronunciation_dictionary,
     normalize_audio,
+    required_book_schema,
     synthesize_story,
     synthesize_vocabulary,
 )
@@ -68,7 +69,7 @@ from jgr.vocabulary_render import render_vocabulary_card, render_vocabulary_intr
 @dataclass(frozen=True)
 class MediaPipelineResult:
     book_id: str
-    artifact_version: str
+    artifact_version: MediaArtifactVersion
     preview_path: Path
     final_path: Path
     thumbnail_path: Path
@@ -82,6 +83,31 @@ class MediaNemoClient(NemoSynthesisClient, Protocol):
     def engine_version(self) -> str: ...
 
     def speakers(self) -> tuple[NemoSpeaker, ...]: ...
+
+
+def predecessor_manifest(
+    book_dir: Path,
+    artifact_version: MediaArtifactVersion,
+) -> Path:
+    return (
+        book_dir / "manifest-v5.json"
+        if artifact_version == "v6"
+        else book_dir / "manifest.json"
+    )
+
+
+def _validate_v6_predecessor(path: Path, *, book: BookSpec) -> None:
+    try:
+        manifest = BuildManifest.model_validate_json(path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, ValueError) as error:
+        raise ValueError(f"Invalid v6 predecessor manifest: {path}") from error
+    if (
+        manifest.schema_version != 2
+        or manifest.book_id != book.id
+        or manifest.artifact_version != "v5"
+        or manifest.state is not BuildState.FINAL_QC_PASSED
+    ):
+        raise ValueError(f"Invalid v6 predecessor manifest: {path}")
 
 
 def _require_resolved_directory(path: Path, *, label: str, exists: bool) -> Path:
@@ -599,13 +625,14 @@ def _manifest_input_paths(
     *,
     book: BookSpec,
     book_dir: Path,
+    predecessor_manifest_path: Path,
     project_root: Path,
     illustration_paths: Mapping[str, Path],
 ) -> dict[str, Path]:
     level = book.level.lower()
     paths = (
         book_dir / "book.yaml",
-        book_dir / "manifest.json",
+        predecessor_manifest_path,
         project_root / "config/video.yaml",
         project_root / "config/voice-cast.yaml",
         project_root / "config/pronunciation-dictionary.yaml",
@@ -986,7 +1013,7 @@ def _load_reusable_media_result(
     manifest_path: Path,
     book: BookSpec,
     artifact_version: MediaArtifactVersion,
-    legacy_sha256: str,
+    predecessor_sha256: str,
     input_snapshot: Mapping[str, str],
     artifact_root: Path,
     project_root: Path,
@@ -1003,7 +1030,7 @@ def _load_reusable_media_result(
         or manifest.book_id != book.id
         or manifest.artifact_version != artifact_version
         or manifest.state is not BuildState.FINAL_QC_PASSED
-        or manifest.supersedes_manifest_sha256 != legacy_sha256
+        or manifest.supersedes_manifest_sha256 != predecessor_sha256
     ):
         raise ArtifactCollisionError(
             f"Existing immutable manifest does not match {book.id} {artifact_version}"
@@ -1157,7 +1184,7 @@ def build_book_media(
     artifact_root.mkdir(parents=True, exist_ok=True)
     diagnostic_book_id = _diagnostic_book_id(book_dir)
     diagnostic_artifact_version: MediaArtifactVersion = (
-        artifact_version if artifact_version in {"v4", "v5"} else "v4"
+        artifact_version if artifact_version in {"v4", "v5", "v6"} else "v4"
     )
     if diagnostic_book_id is not None:
         _prepare_diagnostic_directories(
@@ -1165,8 +1192,8 @@ def build_book_media(
             book_id=diagnostic_book_id,
             artifact_version=diagnostic_artifact_version,
         )
-    if artifact_version not in {"v4", "v5"}:
-        raise ValueError("Only artifact versions v4 and v5 are supported")
+    if artifact_version not in {"v4", "v5", "v6"}:
+        raise ValueError("Only artifact versions v4, v5, and v6 are supported")
     project_root = _require_resolved_directory(project_root, label="project root", exists=True)
     book_dir = _require_resolved_directory(book_dir, label="book directory", exists=True)
 
@@ -1194,20 +1221,27 @@ def build_book_media(
     build_final_dir = artifact_root / "video" / book.id / artifact_version / "build-final"
     _prepare_output_directory(build_preview_dir, approved_root=artifact_root)
     _prepare_output_directory(build_final_dir, approved_root=artifact_root)
-    if book.schema_version != 2:
-        raise ValueError(f"Media {artifact_version} requires a schema-2 book")
+    required_schema = required_book_schema(artifact_version)
+    if book.schema_version != required_schema:
+        raise ValueError(
+            f"Media {artifact_version} requires a schema-{required_schema} book"
+        )
 
     illustration_paths = {
         scene.image: _safe_relative_path(artifact_root, scene.image, exists=True)
         for scene in book.scenes
     }
-    legacy_manifest_path = book_dir / "manifest.json"
-    if not legacy_manifest_path.is_file():
-        raise FileNotFoundError(f"Missing legacy manifest: {legacy_manifest_path}")
-    legacy_sha256 = sha256_file(legacy_manifest_path)
+    predecessor_path = predecessor_manifest(book_dir, artifact_version)
+    if not predecessor_path.is_file():
+        label = "v6 predecessor" if artifact_version == "v6" else "legacy"
+        raise FileNotFoundError(f"Missing {label} manifest: {predecessor_path}")
+    if artifact_version == "v6":
+        _validate_v6_predecessor(predecessor_path, book=book)
+    predecessor_sha256 = sha256_file(predecessor_path)
     input_paths = _manifest_input_paths(
         book=book,
         book_dir=book_dir,
+        predecessor_manifest_path=predecessor_path,
         project_root=project_root,
         illustration_paths=illustration_paths,
     )
@@ -1227,7 +1261,7 @@ def build_book_media(
         manifest_path=manifest_path,
         book=book,
         artifact_version=artifact_version,
-        legacy_sha256=legacy_sha256,
+        predecessor_sha256=predecessor_sha256,
         input_snapshot=input_snapshot,
         artifact_root=artifact_root,
         project_root=project_root,
@@ -1337,7 +1371,13 @@ def build_book_media(
             raise ValueError(
                 "Audio provenance QA did not pass: " + "; ".join(provenance_errors)
             )
-        timeline = build_timeline(book, story_audio, vocabulary, profile)
+        timeline = build_timeline(
+            book,
+            story_audio,
+            vocabulary,
+            profile,
+            artifact_version=artifact_version,
+        )
         frame_paths = _render_frames(
             book=book,
             timeline=timeline,
@@ -1487,8 +1527,9 @@ def build_book_media(
             approved_root=project_root,
         )
 
-    if sha256_file(legacy_manifest_path) != legacy_sha256:
-        raise RuntimeError("Legacy manifest bytes changed during the versioned media build")
+    if sha256_file(predecessor_path) != predecessor_sha256:
+        label = "V5 predecessor" if artifact_version == "v6" else "Legacy"
+        raise RuntimeError(f"{label} manifest bytes changed during the versioned media build")
     outputs = _manifest_outputs(
         artifact_root=artifact_root,
         project_root=project_root,
@@ -1523,7 +1564,7 @@ def build_book_media(
         schema_version=2,
         book_id=book.id,
         artifact_version=artifact_version,
-        supersedes_manifest_sha256=legacy_sha256,
+        supersedes_manifest_sha256=predecessor_sha256,
         metadata={
             "duration_seconds": qa_report.media.duration_seconds,
             "qa_passed": qa_report.passed,

@@ -76,7 +76,10 @@ RequiredArtifactRootOption = Annotated[
 ]
 ArtifactVersionOption = Annotated[
     str,
-    typer.Option("--artifact-version", help="Immutable media artifact version."),
+    typer.Option(
+        "--artifact-version",
+        help="Immutable media artifact version (v4, v5, or v6).",
+    ),
 ]
 
 
@@ -111,9 +114,9 @@ def media_build_command(
     project_root: ProjectRootOption = DEFAULT_PROJECT_ROOT,
     json_output: JsonOption = False,
 ) -> None:
-    if artifact_version not in {"v4", "v5"}:
+    if artifact_version not in {"v4", "v5", "v6"}:
         raise typer.BadParameter(
-            "Only artifact versions v4 and v5 are supported",
+            "Only artifact versions v4, v5, and v6 are supported",
             param_hint="--artifact-version",
         )
     project_root = project_root.resolve(strict=True)

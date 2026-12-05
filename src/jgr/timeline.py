@@ -4,7 +4,13 @@ from collections.abc import Mapping
 from dataclasses import dataclass, replace
 from typing import Literal
 
-from jgr.audio import AudioBuild, StoryPassName, VocabularyAudioBuild
+from jgr.audio import (
+    AudioBuild,
+    MediaArtifactVersion,
+    StoryPassName,
+    VocabularyAudioBuild,
+    required_book_schema,
+)
 from jgr.media_config import VideoProfile
 from jgr.models import BookSpec
 
@@ -249,9 +255,14 @@ def build_timeline(
     story_audio: Mapping[str, AudioBuild],
     vocabulary_audio: VocabularyAudioBuild,
     profile: VideoProfile,
+    *,
+    artifact_version: MediaArtifactVersion = "v4",
 ) -> Timeline:
-    if book.schema_version != 2:
-        raise ValueError("Semantic v4 timeline requires a schema-2 book")
+    required_schema = required_book_schema(artifact_version)
+    if book.schema_version != required_schema:
+        raise ValueError(
+            f"Semantic {artifact_version} timeline requires a schema-{required_schema} book"
+        )
     if set(story_audio) != {"guided_story", "listening_story"}:
         raise ValueError("Timeline requires guided_story and listening_story audio builds")
 

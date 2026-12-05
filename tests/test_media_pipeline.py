@@ -16,9 +16,10 @@ import yaml
 from PIL import Image
 
 from jgr.audio import WavReport, inspect_wav
+from jgr.io import dump_stable_json
 from jgr.manifest import ArtifactCollisionError, sha256_file
 from jgr.media_qa import LoudnessReport, MediaReport, QaReport
-from jgr.models import BuildState
+from jgr.models import BuildManifest, BuildState
 from jgr.nemo import NemoSpeaker
 from jgr.validation import ValidationReport
 from jgr.video import VideoBuild, timeline_sha256
@@ -145,6 +146,45 @@ def _prepare_pipeline_project(tmp_path: Path) -> tuple[Path, Path, Path]:
     image_path.parent.mkdir(parents=True)
     Image.new("RGB", (1920, 1080), "#89A9C2").save(image_path, format="WEBP")
     return project_root, book_dir, artifact_root
+
+
+def _promote_book_to_schema_three(book_dir: Path) -> None:
+    book_path = book_dir / "book.yaml"
+    book = yaml.safe_load(book_path.read_text(encoding="utf-8"))
+    book["schema_version"] = 3
+    line = book["scenes"][0]["lines"][0]
+    line["spans"] = [
+        {"text": "朝", "reading": "あさ", "romaji": "asa", "space_after": True},
+        {"text": "です。", "romaji": "desu."},
+    ]
+    for vocabulary in book["vocabulary"]:
+        vocabulary["spans"] = [
+            {
+                "text": vocabulary["surface"],
+                "reading": vocabulary["reading"],
+                "romaji": vocabulary["romaji"],
+            }
+        ]
+    book_path.write_text(
+        yaml.safe_dump(book, allow_unicode=True, sort_keys=False),
+        encoding="utf-8",
+    )
+
+
+def _write_v5_predecessor(book_dir: Path) -> Path:
+    path = book_dir / "manifest-v5.json"
+    path.write_text(
+        dump_stable_json(
+            BuildManifest(
+                schema_version=2,
+                book_id="0001",
+                artifact_version="v5",
+                state=BuildState.FINAL_QC_PASSED,
+            )
+        ),
+        encoding="utf-8",
+    )
+    return path
 
 
 def _install_fast_pipeline_fakes(
@@ -1477,3 +1517,235 @@ def test_retry_after_pre_manifest_failure_reuses_durable_synthesis_cache(
 
     assert not any(event.startswith(("query:", "synthesize:")) for event in second_events)
     assert (book_dir / "manifest-v5.json").is_file()
+
+
+def test_v6_requires_schema_three_before_engine_calls(tmp_path: Path) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+
+    with pytest.raises(ValueError, match="schema-3"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v6",
+            nemo_client=_ForbiddenNemoClient(),
+        )
+
+
+@pytest.mark.parametrize("artifact_version", ["v4", "v5"])
+def test_v4_and_v5_still_require_schema_two(
+    tmp_path: Path,
+    artifact_version: str,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    _promote_book_to_schema_three(book_dir)
+
+    with pytest.raises(ValueError, match="schema-2"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version=artifact_version,
+            nemo_client=_ForbiddenNemoClient(),
+        )
+
+
+def test_v6_uses_only_v6_audio_video_thumbnail_subtitle_frame_and_qa_paths(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    _write_v5_predecessor(book_dir)
+    _promote_book_to_schema_three(book_dir)
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+
+    result = media_pipeline.build_book_media(
+        book_dir=book_dir,
+        project_root=project_root,
+        artifact_root=artifact_root,
+        artifact_version="v6",
+        nemo_client=RecordingNemoClient([]),
+        render_video=render_video,
+        validate_rendered_video=validate_video,
+    )
+
+    outputs = {asset.logical_name: asset.uri for asset in result.manifest.outputs}
+    assert result.preview_path == artifact_root / "video/0001/0001-preview-v6.mp4"
+    assert result.final_path == artifact_root / "video/0001/0001-final-v6.mp4"
+    assert result.thumbnail_path == artifact_root / "thumbnails/0001-v6.jpg"
+    assert result.ja_subtitle_path == book_dir / "subtitles/v6/ja.srt"
+    assert result.zh_tw_subtitle_path == book_dir / "subtitles/v6/zh-TW.srt"
+    assert all(
+        uri.startswith("audio/0001/v6/")
+        for name, uri in outputs.items()
+        if name.startswith(
+            ("audio:", "audio-query:", "audio-source:", "audio-source-query:")
+        )
+    )
+    assert all(
+        uri.startswith("video/0001/v6/frames/")
+        for name, uri in outputs.items()
+        if name.startswith("frame:")
+    )
+    assert outputs["preview"] == "video/0001/0001-preview-v6.mp4"
+    assert outputs["final"] == "video/0001/0001-final-v6.mp4"
+    assert outputs["thumbnail"] == "thumbnails/0001-v6.jpg"
+    assert "/subtitles/v6/" in outputs["subtitle-ja"]
+    assert "/subtitles/v6/" in outputs["subtitle-zh-TW"]
+    assert outputs["media-qa"] == "reports/batch-0001/0001-v6-media-qa.json"
+
+
+def test_v6_manifest_supersedes_exact_v5_manifest_hash(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    predecessor = _write_v5_predecessor(book_dir)
+    predecessor_sha256 = sha256_file(predecessor)
+    _promote_book_to_schema_three(book_dir)
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+
+    result = media_pipeline.build_book_media(
+        book_dir=book_dir,
+        project_root=project_root,
+        artifact_root=artifact_root,
+        artifact_version="v6",
+        nemo_client=RecordingNemoClient([]),
+        render_video=render_video,
+        validate_rendered_video=validate_video,
+    )
+
+    predecessor_name = predecessor.relative_to(project_root).as_posix()
+    assert result.manifest.schema_version == 2
+    assert result.manifest.supersedes_manifest_sha256 == predecessor_sha256
+    assert result.manifest.input_sha256[predecessor_name] == predecessor_sha256
+    assert all(
+        transition.evidence.input_sha256[predecessor_name] == predecessor_sha256
+        for transition in result.manifest.history
+    )
+
+
+@pytest.mark.parametrize("redirected_output", ["audio", "frame"])
+def test_v6_fast_reuse_rejects_redirected_or_mixed_version_outputs(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    redirected_output: str,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    _write_v5_predecessor(book_dir)
+    _promote_book_to_schema_three(book_dir)
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+    result = media_pipeline.build_book_media(
+        book_dir=book_dir,
+        project_root=project_root,
+        artifact_root=artifact_root,
+        artifact_version="v6",
+        nemo_client=RecordingNemoClient([]),
+        render_video=render_video,
+        validate_rendered_video=validate_video,
+    )
+    logical_name = (
+        "audio:guided-story:s01-l01" if redirected_output == "audio" else "frame:cover"
+    )
+    asset = next(
+        output for output in result.manifest.outputs if output.logical_name == logical_name
+    )
+    redirected_uri = asset.uri.replace("/v6/", "/v5/")
+    redirected_path = artifact_root / redirected_uri
+    redirected_path.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(artifact_root / asset.uri, redirected_path)
+    report_path = project_root / "reports/batch-0001/0001-v6-media-qa.json"
+    report = json.loads(report_path.read_text(encoding="utf-8"))
+    report["outputs"][logical_name]["path"] = redirected_uri
+    manifest_path, manifest = _rehash_media_qa(
+        project_root=project_root,
+        book_dir=book_dir,
+        report=report,
+        artifact_version="v6",
+    )
+    _replace_manifest_asset(manifest, logical_name, uri=redirected_uri)
+    _write_json(manifest_path, manifest)
+
+    with pytest.raises(ValueError, match="v6 namespace"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v6",
+            nemo_client=_ForbiddenNemoClient(),
+            render_video=render_video,
+            validate_rendered_video=validate_video,
+        )
+
+
+def test_v6_collision_cannot_change_existing_v4_or_v5_bytes(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+    for artifact_version in ("v4", "v5"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version=artifact_version,
+            nemo_client=RecordingNemoClient([]),
+            render_video=render_video,
+            validate_rendered_video=validate_video,
+        )
+
+    def versioned_snapshot() -> dict[str, str]:
+        snapshot: dict[str, str] = {}
+        for label, root in (("project", project_root), ("artifact", artifact_root)):
+            for path in root.rglob("*"):
+                if not path.is_file():
+                    continue
+                relative = path.relative_to(root).as_posix()
+                namespaced = f"/{relative}"
+                if any(
+                    f"/{version}/" in namespaced
+                    or f"-{version}." in namespaced
+                    or f"-{version}-" in namespaced
+                    for version in ("v4", "v5")
+                ):
+                    snapshot[f"{label}:{relative}"] = sha256_file(path)
+        return snapshot
+
+    before = versioned_snapshot()
+    assert before
+    _promote_book_to_schema_three(book_dir)
+    collision = book_dir / "subtitles/v6/ja.srt"
+    collision.parent.mkdir(parents=True)
+    collision.write_bytes(b"preexisting-v6-subtitle\n")
+
+    with pytest.raises(ArtifactCollisionError, match="different SHA-256"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v6",
+            nemo_client=RecordingNemoClient([]),
+            render_video=render_video,
+            validate_rendered_video=validate_video,
+        )
+
+    assert versioned_snapshot() == before

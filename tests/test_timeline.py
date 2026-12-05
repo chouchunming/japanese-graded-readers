@@ -100,6 +100,28 @@ def two_scene_book() -> BookSpec:
     )
 
 
+def schema_three_book() -> BookSpec:
+    value = two_scene_book().model_dump(mode="json")
+    value["schema_version"] = 3
+    for scene in value["scenes"]:
+        for line in scene["lines"]:
+            romaji_units = line["romaji"].split()
+            for index, (span, romaji) in enumerate(
+                zip(line["spans"], romaji_units, strict=True)
+            ):
+                span["romaji"] = romaji
+                span["space_after"] = index < len(line["spans"]) - 1
+    for vocabulary in value["vocabulary"]:
+        vocabulary["spans"] = [
+            {
+                "text": vocabulary["surface"],
+                "reading": vocabulary["reading"],
+                "romaji": vocabulary["romaji"],
+            }
+        ]
+    return BookSpec.model_validate(value)
+
+
 def story_audio_build(pass_name: str) -> AudioBuild:
     def line(line_id: str) -> AudioLineArtifact:
         path = Path(f"{pass_name}-{line_id}.wav")
@@ -253,3 +275,32 @@ def test_vocabulary_intro_rejects_audio_that_crosses_the_intro_card_boundary() -
             replace(vocabulary_audio, intro=overlong_intro),
             profile,
         )
+
+
+def test_schema_three_timeline_preserves_existing_cue_order_and_timing() -> None:
+    timeline_module = importlib.import_module("jgr.timeline")
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    story_audio = {
+        "guided_story": story_audio_build("guided_story"),
+        "listening_story": story_audio_build("listening_story"),
+    }
+    vocabulary_audio = vocabulary_audio_build()
+    existing = timeline_module.build_timeline(
+        two_scene_book(),
+        story_audio,
+        vocabulary_audio,
+        profile,
+    )
+
+    schema_three = timeline_module.build_timeline(
+        schema_three_book(),
+        story_audio,
+        vocabulary_audio,
+        profile,
+        artifact_version="v6",
+    )
+
+    assert schema_three == existing
+    assert [cue.pass_name for cue in schema_three.cues] == [
+        cue.pass_name for cue in existing.cues
+    ]
