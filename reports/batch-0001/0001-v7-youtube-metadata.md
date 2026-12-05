@@ -14,7 +14,7 @@
 - Japanese subtitle SHA-256: `e24cdfe2aa097d268b02a9ac8d0e70e06bb06f2a828341679acb49111102379e`
 - Traditional Chinese subtitle source: `books/level-0a/batch-0001/0001-asa-desu/subtitles/v7/zh-TW.srt`
 - Traditional Chinese subtitle SHA-256: `675f26f6aa20da2ea0d8f9fa35e50467a099638e4c62fa14858bfd1a6e2a5c54`
-- Publication state: not uploaded
+- Publication state: uploaded but remote acceptance failed; do not mark `youtube_unlisted`
 
 ## Title
 
@@ -37,9 +37,18 @@ I am learning Japanese myself. This graded reader has not been professionally pr
 #日文學習 #日本語 #分級讀本 #JapaneseGradedReader #VOICEVOX
 ```
 
-## Post-upload record
+## Post-upload read-back
 
-After remote read-back, record the video ID, canonical URL, upload time, confirmed `unlisted`
-visibility, exact title/description match, thumbnail status, and the presence of both the Japanese
-and Traditional Chinese subtitle tracks with correct language labels. Do not mark the catalog as
-`youtube_unlisted` until those checks pass.
+- Checked: `2026-12-05T18:36:07+08:00`
+- Video ID: `aCEqpUclQ5k`
+- Canonical URL: `https://www.youtube.com/watch?v=aCEqpUclQ5k`
+- Channel ID: `UCXFj9stQjZbQk-qlcUQBvUw` — matches the owner-confirmed target
+- Remote title: `0001 早安` — does not match the approved title
+- Remote description: empty — the required learner disclosure and credits are missing
+- Remote visibility: `isUnlisted: false`; the watch page is accessible without authentication — fails the required `unlisted` gate
+- Remote captions: no caption tracks returned — Japanese and Traditional Chinese tracks are missing or not yet available
+- Remote thumbnail: a YouTube thumbnail is present; the approved custom-thumbnail match could not be established from public metadata
+- Acceptance: failed; keep the catalog below `youtube_unlisted`
+
+Re-run remote read-back after correcting visibility, title, description, thumbnail, and both caption
+tracks. Do not mark the catalog as `youtube_unlisted` until every check passes.
