@@ -190,16 +190,16 @@ Expected: all checks pass and one focused commit is created.
 |---|---|
 | `s01-l01` | `朝{あさ}/asa \| で/de · す。/su. \| 今{いま}/ima \| は/wa \| 七{しち}/shichi · 時{じ}/ji \| で/de · す。/su. \| 時{と}/to · 計{けい}/kei \| を/o \| 見{み}/mi · て、/te, \| ミ/Mi · ナ/na \| は/wa \| 目{め}/me \| を/o \| 開{あ}/a · け/ke · ま/ma · す。/su.` |
 | `s01-l02` | `お/o · は/ha · よう。/yō. \| 今日{きょう}/kyō \| も/mo \| い/i · い/i \| 朝{あさ}/asa \| で/de · す。/su.` |
-| `s02-l01` | `ミ/Mi · ナ/na \| は/wa \| ベッド/beddo \| か/ka · ら/ra \| 起{お}/o · き/ki · ま/ma · す。/su. \| 今日{きょう}/kyō \| も/mo \| 仕{し}/shi · 事{ごと}/goto \| が/ga \| あ/a · り/ri · ま/ma · す。/su.` |
+| `s02-l01` | `ミ/Mi · ナ/na \| は/wa \| ベ/be · ッド/ddo \| か/ka · ら/ra \| 起{お}/o · き/ki · ま/ma · す。/su. \| 今日{きょう}/kyō \| も/mo \| 仕{し}/shi · 事{ごと}/goto \| が/ga \| あ/a · り/ri · ま/ma · す。/su.` |
 | `s02-l02` | `水{みず}/mizu \| も/mo \| 飲{の}/no · み/mi · ま/ma · す。/su. \| 今日{きょう}/kyō \| も/mo \| 早{はや}/haya · く/ku \| 起{お}/o · き/ki · ま/ma · し/shi · た。/ta.` |
 | `s03-l01` | `カー/kā · テ/te · ン/n \| と/to \| 窓{まど}/mado \| を/o \| 開{あ}/a · け/ke · ま/ma · す。/su. \| 空{そら}/sora \| は/wa \| 青{あお}/ao · い/i \| で/de · す。/su. \| い/i · い/i \| 天{てん}/ten · 気{き}/ki \| で/de · す。/su.` |
 | `s03-l02` | `青{あお}/ao · い/i \| 空{そら}/sora \| が/ga \| 好{す}/su · き/ki \| で/de · す。/su.` |
-| `s04-l01` | `顔{かお}/kao \| を/o \| 洗{あら}/ara · い/i · ま/ma · す。/su. \| 白{しろ}/shiro · い/i \| シャツ/shatsu \| を/o \| 着{き}/ki · ま/ma · す。/su.` |
+| `s04-l01` | `顔{かお}/kao \| を/o \| 洗{あら}/ara · い/i · ま/ma · す。/su. \| 白{しろ}/shiro · い/i \| シャ/sha · ツ/tsu \| を/o \| 着{き}/ki · ま/ma · す。/su.` |
 | `s04-l02` | `ミ/Mi · ナ/na \| は/wa \| 元{げん}/gen · 気{き}/ki \| で/de · す。/su.` |
-| `s05-l01` | `台所{だいどころ}/daidokoro \| で/de \| パ/pa · ン/n \| を/o \| 食{た}/ta · べ/be · ま/ma · す。/su. \| あ/a · た/ta · た/ta · か/ka · い/i \| コー/kō · ヒー/hī \| も/mo \| 飲{の}/no · み/mi · ま/ma · す。/su.` |
+| `s05-l01` | `台{だい}/dai · 所{どころ}/dokoro \| で/de \| パ/pa · ン/n \| を/o \| 食{た}/ta · べ/be · ま/ma · す。/su. \| あ/a · た/ta · た/ta · か/ka · い/i \| コー/kō · ヒー/hī \| も/mo \| 飲{の}/no · み/mi · ま/ma · す。/su.` |
 | `s05-l02` | `お/o · い/i · し/shi · い/i \| で/de · す。/su.` |
 | `s06-l01` | `お/o · 金{かね}/kane \| と/to \| 電{でん}/den · 話{わ}/wa \| と/to \| 鍵{かぎ}/kagi \| を/o \| 持{も}/mo · ち/chi · ま/ma · す。/su.` |
-| `s06-l02` | `あ/a · り/ri · ま/ma · す。/su. \| 大丈夫{だいじょうぶ}/daijōbu \| で/de · す。/su. \| 鞄{かばん}/kaban \| を/o \| 持{も}/mo · ち/chi · ま/ma · す。/su.` |
+| `s06-l02` | `あ/a · り/ri · ま/ma · す。/su. \| 大{だい}/dai · 丈{じょう}/jō · 夫{ぶ}/bu \| で/de · す。/su. \| 鞄{かばん}/kaban \| を/o \| 持{も}/mo · ち/chi · ま/ma · す。/su.` |
 | `s07-l01` | `ミ/Mi · ナ/na \| は/wa \| 玄{げん}/gen · 関{かん}/kan \| で/de \| 靴{くつ}/kutsu \| を/o \| 履{は}/ha · き/ki · ま/ma · す。/su. \| ド/do · ア/a \| を/o \| 閉{し}/shi · め/me · ま/ma · す。/su.` |
 | `s07-l02` | `い/i · って/tte · き/ki · ま/ma · す。/su. \| 今日{きょう}/kyō \| も/mo \| 行{い}/i · き/ki · ま/ma · す。/su.` |
 | `s08-l01` | `明{あか}/aka · る/ru · い/i \| 道{みち}/michi \| を/o \| ゆ/yu · っく/kku · り/ri \| 歩{ある}/aru · き/ki · ま/ma · す。/su. \| 新{あたら}/atara · し/shi · い/i \| 日{ひ}/hi \| が/ga \| 始{はじ}/haji · ま/ma · り/ri · ま/ma · す。/su.` |
