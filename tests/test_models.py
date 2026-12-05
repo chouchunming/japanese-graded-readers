@@ -9,9 +9,10 @@ import pytest
 import yaml
 from pydantic import ValidationError
 
+from jgr.alignment import compose_romaji, compose_spoken_text, word_groups
 from jgr.io import check_schemas, dump_stable_json, export_schemas, load_book, write_stable_json
 from jgr.manifest import sha256_file
-from jgr.models import BookSpec, BuildManifest, BuildState, Catalog, CatalogEntry
+from jgr.models import BookSpec, BuildManifest, BuildState, Catalog, CatalogEntry, RubySpan
 
 VALID_BOOK: dict[str, Any] = {
     "schema_version": 1,
@@ -80,6 +81,26 @@ VALID_V2_BOOK.update(
 )
 VALID_V2_BOOK["scenes"][0]["lines"][0]["romaji"] = "asa desu."
 
+VALID_V3_BOOK = deepcopy(VALID_V2_BOOK)
+VALID_V3_BOOK["schema_version"] = 3
+VALID_V3_BOOK["scenes"][0]["lines"][0].update(
+    spans=[
+        {"text": "朝", "reading": "あさ", "romaji": "asa", "space_after": True},
+        {"text": "で", "romaji": "de"},
+        {"text": "す。", "romaji": "su."},
+    ],
+    spoken="あさです。",
+    romaji="asa desu.",
+)
+VALID_V3_BOOK["vocabulary"][0]["spans"] = [
+    {"text": "時", "reading": "と", "romaji": "to"},
+    {"text": "計", "reading": "けい", "romaji": "kei"},
+]
+for item in VALID_V3_BOOK["vocabulary"][1:]:
+    item["spans"] = [
+        {"text": item["surface"], "reading": item["reading"], "romaji": item["romaji"]}
+    ]
+
 
 def test_valid_book_exposes_display_text() -> None:
     book = BookSpec.model_validate(VALID_BOOK)
@@ -93,6 +114,111 @@ def test_schema_two_book_exposes_reviewed_romaji_and_vocabulary() -> None:
     assert book.scenes[0].lines[0].romaji == "asa desu."
     assert book.vocabulary[0].lemma == "時計"
     assert book.vocabulary[0].scene_id == "s01"
+
+
+def test_schema_three_alignment_units_compose_canonical_text() -> None:
+    book = BookSpec.model_validate(VALID_V3_BOOK)
+    line = book.scenes[0].lines[0]
+
+    assert compose_romaji(line.spans) == "asa desu."
+    assert word_groups(line.spans) == (line.spans[:1], line.spans[1:])
+
+
+def test_irregular_compound_is_one_valid_alignment_unit() -> None:
+    span = RubySpan(text="今日", reading="きょう", romaji="kyō")
+    assert compose_spoken_text((span,)) == "きょう"
+    assert compose_romaji((span,)) == "kyō"
+
+
+@pytest.mark.parametrize(
+    "span_path",
+    [
+        ("scenes", 0, "lines", 0, "spans", 0),
+        ("vocabulary", 0, "spans", 0),
+    ],
+)
+@pytest.mark.parametrize("romaji", [None, " ", "to kei"])
+def test_schema_three_requires_alignment_romaji_on_every_story_and_vocabulary_unit(
+    span_path: tuple[str | int, ...],
+    romaji: str | None,
+) -> None:
+    value = deepcopy(VALID_V3_BOOK)
+    target: Any = value
+    for part in span_path:
+        target = target[part]
+    if romaji is None:
+        target.pop("romaji")
+    else:
+        target["romaji"] = romaji
+
+    with pytest.raises(ValidationError, match="schema 3 requires whitespace-free unit romaji"):
+        BookSpec.model_validate(value)
+
+
+@pytest.mark.parametrize(
+    "span_path",
+    [
+        ("scenes", 0, "lines", 0, "spans"),
+        ("vocabulary", 0, "spans"),
+    ],
+)
+def test_schema_three_rejects_space_after_on_final_unit(
+    span_path: tuple[str | int, ...],
+) -> None:
+    value = deepcopy(VALID_V3_BOOK)
+    target: Any = value
+    for part in span_path:
+        target = target[part]
+    target[-1]["space_after"] = True
+
+    with pytest.raises(ValidationError, match="final alignment unit cannot set space_after"):
+        BookSpec.model_validate(value)
+
+
+def test_schema_three_rejects_line_romaji_drift() -> None:
+    value = deepcopy(VALID_V3_BOOK)
+    value["scenes"][0]["lines"][0]["romaji"] = "asa de su."
+
+    with pytest.raises(ValidationError, match="line romaji does not match alignment units"):
+        BookSpec.model_validate(value)
+
+
+def test_schema_three_rejects_line_spoken_drift() -> None:
+    value = deepcopy(VALID_V3_BOOK)
+    value["scenes"][0]["lines"][0]["spoken"] = "あさです"
+
+    with pytest.raises(ValidationError, match="line spoken does not match alignment units"):
+        BookSpec.model_validate(value)
+
+
+@pytest.mark.parametrize(
+    ("field", "value", "message"),
+    [
+        ("surface", "時", "vocabulary surface does not match alignment units"),
+        ("reading", "とき", "vocabulary reading does not match alignment units"),
+        ("romaji", "toke", "vocabulary romaji does not match alignment units"),
+    ],
+)
+def test_schema_three_rejects_vocabulary_surface_reading_and_romaji_drift(
+    field: str,
+    value: str,
+    message: str,
+) -> None:
+    raw = deepcopy(VALID_V3_BOOK)
+    raw["vocabulary"][0][field] = value
+
+    with pytest.raises(ValidationError, match=message):
+        BookSpec.model_validate(raw)
+
+
+def test_schema_two_books_and_schema_two_manifests_remain_readable() -> None:
+    book = BookSpec.model_validate(VALID_V2_BOOK)
+    manifest = BuildManifest.model_validate({"schema_version": 2, "book_id": book.id})
+
+    assert book.schema_version == 2
+    assert all(span.romaji is None for span in book.scenes[0].lines[0].spans)
+    assert all(item.spans == () for item in book.vocabulary)
+    assert manifest.schema_version == 2
 
 
 @pytest.mark.parametrize("count", [0, 3, 7])

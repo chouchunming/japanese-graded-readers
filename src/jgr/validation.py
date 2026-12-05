@@ -8,6 +8,13 @@ from typing import Literal
 from pydantic import BaseModel, ConfigDict
 from sudachipy import dictionary, tokenizer  # type: ignore[import-untyped]
 
+from jgr.alignment import (
+    AlignmentUnit,
+    compose_display_text,
+    compose_reading,
+    compose_romaji,
+    compose_spoken_text,
+)
 from jgr.levels import LevelProfile
 from jgr.models import BookSpec, LineSpec
 
@@ -97,6 +104,46 @@ def _first_sentence(line: LineSpec) -> str:
     return re.split(r"[。！？!?]", line.display_text, maxsplit=1)[0].strip()
 
 
+def _validate_alignment_units(
+    units: tuple[AlignmentUnit, ...],
+    path: str,
+) -> list[ValidationIssue]:
+    issues: list[ValidationIssue] = []
+    for unit_index, unit in enumerate(units):
+        unit_path = f"{path}[{unit_index}]"
+        if unit.romaji is None or not unit.romaji.strip():
+            issues.append(
+                _issue(
+                    f"{unit_path}.romaji",
+                    "alignment_unit_romaji_required",
+                    "Schema 3 alignment units require reviewed romaji",
+                    "error",
+                )
+            )
+        elif (
+            any(character.isspace() for character in unit.romaji)
+            or ROMAJI_PATTERN.fullmatch(unit.romaji) is None
+        ):
+            issues.append(
+                _issue(
+                    f"{unit_path}.romaji",
+                    "alignment_unit_romaji_format_invalid",
+                    "Alignment unit romaji must be canonical and whitespace-free",
+                    "error",
+                )
+            )
+    if units and units[-1].space_after:
+        issues.append(
+            _issue(
+                f"{path}[{len(units) - 1}].space_after",
+                "alignment_final_boundary_invalid",
+                "The final alignment unit cannot end with a word boundary",
+                "error",
+            )
+        )
+    return issues
+
+
 def _katakana_to_hiragana(value: str) -> str:
     return "".join(
         chr(ord(character) - 0x60) if "ァ" <= character <= "ヶ" else character
@@ -183,12 +230,12 @@ def validate_book(book: BookSpec, profile: LevelProfile) -> ValidationReport:
     warnings: list[ValidationIssue] = []
     classifications: list[TokenClassification] = []
 
-    if book.schema_version != 2:
+    if book.schema_version not in {2, 3}:
         errors.append(
             _issue(
                 "schema_version",
                 "book_schema_version_required",
-                f"Level {profile.id} requires book schema version 2",
+                f"Level {profile.id} requires book schema version 2 or 3",
                 "error",
             )
         )
@@ -228,6 +275,40 @@ def validate_book(book: BookSpec, profile: LevelProfile) -> ValidationReport:
                             "Vocabulary romaji contains characters outside the "
                             f"{profile.romanization_system} contract"
                         ),
+                        "error",
+                    )
+                )
+
+    if book.schema_version == 3:
+        for vocabulary_index, vocabulary in enumerate(book.vocabulary):
+            vocabulary_path = f"vocabulary[{vocabulary_index}]"
+            errors.extend(
+                _validate_alignment_units(vocabulary.spans, f"{vocabulary_path}.spans")
+            )
+            if vocabulary.surface != compose_display_text(vocabulary.spans):
+                errors.append(
+                    _issue(
+                        f"{vocabulary_path}.surface",
+                        "vocabulary_surface_alignment_mismatch",
+                        "Vocabulary surface does not match its alignment units",
+                        "error",
+                    )
+                )
+            if vocabulary.reading != compose_reading(vocabulary.spans):
+                errors.append(
+                    _issue(
+                        f"{vocabulary_path}.reading",
+                        "vocabulary_reading_alignment_mismatch",
+                        "Vocabulary reading does not match its alignment units",
+                        "error",
+                    )
+                )
+            if vocabulary.romaji != compose_romaji(vocabulary.spans):
+                errors.append(
+                    _issue(
+                        f"{vocabulary_path}.romaji",
+                        "vocabulary_romaji_alignment_mismatch",
+                        "Vocabulary romaji does not match its alignment units",
                         "error",
                     )
                 )
@@ -350,6 +431,26 @@ def validate_book(book: BookSpec, profile: LevelProfile) -> ValidationReport:
             openings.append((scene_path, _first_sentence(scene.lines[0])))
         for line_index, line in enumerate(scene.lines):
             line_path = f"{scene_path}.lines[{line_index}]"
+            if book.schema_version == 3:
+                errors.extend(_validate_alignment_units(line.spans, f"{line_path}.spans"))
+                if line.spoken != compose_spoken_text(line.spans):
+                    errors.append(
+                        _issue(
+                            f"{line_path}.spoken",
+                            "line_spoken_alignment_mismatch",
+                            "Line spoken text does not match its alignment units",
+                            "error",
+                        )
+                    )
+                if line.romaji != compose_romaji(line.spans):
+                    errors.append(
+                        _issue(
+                            f"{line_path}.romaji",
+                            "line_romaji_alignment_mismatch",
+                            "Line romaji does not match its alignment units",
+                            "error",
+                        )
+                    )
             if profile.require_romaji:
                 if line.romaji is None or not line.romaji.strip():
                     errors.append(

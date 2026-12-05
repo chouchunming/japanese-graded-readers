@@ -71,6 +71,33 @@ def make_schema_two_book(*, character_count: int = 200, scene_count: int = 8) ->
     return BookSpec.model_validate(raw)
 
 
+def make_schema_three_book(*, character_count: int = 200, scene_count: int = 8) -> BookSpec:
+    raw = make_book(character_count=character_count, scene_count=scene_count).model_dump(
+        mode="json"
+    )
+    raw["schema_version"] = 3
+    for scene in raw["scenes"]:
+        line = scene["lines"][0]
+        count = len(line["spans"][0]["text"].removesuffix("。").split("。"))
+        line["spans"] = [
+            {"text": "猫。", "reading": "ねこ", "romaji": "neko."} for _ in range(count)
+        ]
+        line["romaji"] = "neko." * count
+    raw["vocabulary"] = [
+        {
+            "surface": "猫",
+            "reading": "ねこ",
+            "romaji": "neko",
+            "spans": [{"text": "猫", "reading": "ねこ", "romaji": "neko"}],
+            "lemma": f"猫-{index}",
+            "translation_zh_tw": f"貓-{index}",
+            "scene_id": raw["scenes"][index - 1]["id"],
+        }
+        for index in range(1, 5)
+    ]
+    return BookSpec.model_validate(raw)
+
+
 @pytest.mark.parametrize(
     ("character_count", "expected_codes"),
     [
@@ -201,6 +228,62 @@ def test_level_zero_policy_errors_use_contract_paths() -> None:
     assert issue_paths["romaji_format_invalid"] == "scenes[1].lines[0]"
     assert issue_paths["kanji_reading_required"] == "scenes[1].lines[0]"
     assert issue_paths["vocabulary_count_invalid"] == "vocabulary"
+
+
+def test_schema_three_alignment_validation_uses_stable_codes_and_paths() -> None:
+    book = make_schema_three_book()
+    first_scene = book.scenes[0]
+    first_line = first_scene.lines[0]
+    missing_romaji = first_line.spans[0].model_copy(update={"romaji": None})
+    final_boundary = first_line.spans[-1].model_copy(update={"space_after": True})
+    invalid_line = first_line.model_copy(
+        update={
+            "spans": (missing_romaji, *first_line.spans[1:-1], final_boundary),
+            "spoken": "ねこ",
+            "romaji": "neko_",
+        }
+    )
+    invalid_scene = first_scene.model_copy(update={"lines": (invalid_line,)})
+
+    first_vocabulary = book.vocabulary[0]
+    invalid_vocabulary_span = first_vocabulary.spans[0].model_copy(
+        update={"romaji": "ne ko", "space_after": True}
+    )
+    invalid_vocabulary = first_vocabulary.model_copy(
+        update={
+            "surface": "犬",
+            "reading": "いぬ",
+            "romaji": "inu",
+            "spans": (invalid_vocabulary_span,),
+        }
+    )
+    invalid_book = book.model_copy(
+        update={
+            "scenes": (invalid_scene, *book.scenes[1:]),
+            "vocabulary": (invalid_vocabulary, *book.vocabulary[1:]),
+        }
+    )
+
+    report = validate_book(invalid_book, load_level_profile("0A"))
+    issue_paths = {(issue.code, issue.path) for issue in report.errors}
+
+    assert issue_paths >= {
+        ("alignment_unit_romaji_required", "scenes[0].lines[0].spans[0].romaji"),
+        ("alignment_final_boundary_invalid", "scenes[0].lines[0].spans[24].space_after"),
+        ("line_spoken_alignment_mismatch", "scenes[0].lines[0].spoken"),
+        ("line_romaji_alignment_mismatch", "scenes[0].lines[0].romaji"),
+        ("alignment_unit_romaji_format_invalid", "vocabulary[0].spans[0].romaji"),
+        ("alignment_final_boundary_invalid", "vocabulary[0].spans[0].space_after"),
+        ("vocabulary_surface_alignment_mismatch", "vocabulary[0].surface"),
+        ("vocabulary_reading_alignment_mismatch", "vocabulary[0].reading"),
+        ("vocabulary_romaji_alignment_mismatch", "vocabulary[0].romaji"),
+    }
+
+
+def test_level_zero_accepts_schema_three() -> None:
+    report = validate_book(make_schema_three_book(), load_level_profile("0A"))
+
+    assert "book_schema_version_required" not in {issue.code for issue in report.errors}
 
 
 def test_undeclared_speaker_is_reported_even_for_constructed_input() -> None:

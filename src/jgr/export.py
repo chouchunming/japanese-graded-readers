@@ -6,6 +6,13 @@ from pathlib import Path
 
 import yaml
 
+from jgr.alignment import (
+    AlignmentUnit,
+    compose_display_text,
+    compose_reading,
+    compose_romaji,
+    compose_spoken_text,
+)
 from jgr.models import BookSpec, LineSpec
 from jgr.validation import ROMAJI_PATTERN, beginner_level_requires_romaji
 
@@ -81,17 +88,59 @@ def _write_fsynced(path: Path, content: str) -> None:
         os.fsync(handle.fileno())
 
 
+def _require_reviewed_romaji(value: str | None, path: str) -> None:
+    if value is None or not value.strip() or ROMAJI_PATTERN.fullmatch(value) is None:
+        raise ValueError(f"{path} must contain reviewed Modified Hepburn romaji")
+
+
+def _guard_alignment_units(units: tuple[AlignmentUnit, ...], path: str) -> None:
+    for unit_index, unit in enumerate(units):
+        if (
+            unit.romaji is None
+            or not unit.romaji.strip()
+            or any(character.isspace() for character in unit.romaji)
+            or ROMAJI_PATTERN.fullmatch(unit.romaji) is None
+        ):
+            raise ValueError(
+                f"{path}[{unit_index}].romaji must contain reviewed alignment units romaji"
+            )
+    if units and units[-1].space_after:
+        raise ValueError(f"{path}[{len(units) - 1}] alignment units cannot end with space_after")
+
+
+def _guard_schema_three_alignment(book: BookSpec) -> None:
+    for scene_index, scene in enumerate(book.scenes):
+        for line_index, line in enumerate(scene.lines):
+            line_path = f"scenes[{scene_index}].lines[{line_index}]"
+            _guard_alignment_units(line.spans, f"{line_path}.spans")
+            if line.spoken != compose_spoken_text(line.spans):
+                raise ValueError(f"{line_path}.spoken does not match alignment units")
+            if line.romaji != compose_romaji(line.spans):
+                raise ValueError(f"{line_path}.romaji does not match alignment units")
+
+    for vocabulary_index, item in enumerate(book.vocabulary):
+        item_path = f"vocabulary[{vocabulary_index}]"
+        _guard_alignment_units(item.spans, f"{item_path}.spans")
+        if item.surface != compose_display_text(item.spans):
+            raise ValueError(f"{item_path}.surface does not match alignment units")
+        if item.reading != compose_reading(item.spans):
+            raise ValueError(f"{item_path}.reading does not match alignment units")
+        if item.romaji != compose_romaji(item.spans):
+            raise ValueError(f"{item_path}.romaji does not match alignment units")
+
+
 def export_book(book: BookSpec, output_dir: Path) -> list[Path]:
-    if book.schema_version == 2 and beginner_level_requires_romaji(book.level):
-        for index, item in enumerate(book.vocabulary):
-            if (
-                item.romaji is None
-                or not item.romaji.strip()
-                or ROMAJI_PATTERN.fullmatch(item.romaji) is None
-            ):
-                raise ValueError(
-                    f"vocabulary[{index}].romaji must contain reviewed Modified Hepburn romaji"
+    if book.schema_version in {2, 3} and beginner_level_requires_romaji(book.level):
+        for scene_index, scene in enumerate(book.scenes):
+            for line_index, line in enumerate(scene.lines):
+                _require_reviewed_romaji(
+                    line.romaji,
+                    f"scenes[{scene_index}].lines[{line_index}].romaji",
                 )
+        for index, item in enumerate(book.vocabulary):
+            _require_reviewed_romaji(item.romaji, f"vocabulary[{index}].romaji")
+    if book.schema_version == 3:
+        _guard_schema_three_alignment(book)
     rendered = {
         "script.ja.md": _render_script(book),
         "narration.ja.txt": _render_narration(book),

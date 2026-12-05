@@ -100,6 +100,31 @@ def reviewable_book() -> BookSpec:
     return BookSpec.model_validate(value)
 
 
+def aligned_book() -> BookSpec:
+    value = reviewable_book().model_dump(mode="json")
+    value["schema_version"] = 3
+    value["scenes"][0]["lines"][0].update(
+        spans=[
+            {"text": "朝", "reading": "あさ", "romaji": "asa", "space_after": True},
+            {"text": "で", "romaji": "de"},
+            {"text": "す。", "romaji": "su."},
+        ],
+        spoken="あさです。",
+    )
+    value["scenes"][1]["lines"][0].update(
+        spans=[
+            {"text": "猫", "reading": "ねこ", "romaji": "neko", "space_after": True},
+            {"text": "で", "romaji": "de"},
+            {"text": "す。", "romaji": "su."},
+        ]
+    )
+    for item in value["vocabulary"]:
+        item["spans"] = [
+            {"text": item["surface"], "reading": item["reading"], "romaji": item["romaji"]}
+        ]
+    return BookSpec.model_validate(value)
+
+
 def test_export_book_writes_exact_stable_text(tmp_path: Path) -> None:
     written = export_book(two_scene_book(), tmp_path)
 
@@ -156,6 +181,89 @@ def test_export_includes_reviewable_romaji_and_vocabulary(tmp_path: Path) -> Non
     assert "1. 時計（とけい） — *tokei* — 時鐘 — `s01`" in (
         tmp_path / "vocabulary.md"
     ).read_text(encoding="utf-8")
+
+
+def test_schema_two_export_format_remains_unchanged(tmp_path: Path) -> None:
+    export_book(reviewable_book(), tmp_path)
+
+    assert (tmp_path / "script.ja.md").read_text(encoding="utf-8") == (
+        "# あさです\n\n"
+        "## s01\n\n朝（あさ）です\n\n*asa desu.*\n\n"
+        "## s02\n\n猫（ねこ）です。\n\n*neko desu.*\n"
+    )
+    assert (tmp_path / "narration.ja.txt").read_text(encoding="utf-8") == (
+        "s01-l01\tnarrator\tあさです。\n"
+        "s02-l01\tmina\tねこです。\n"
+    )
+    assert (tmp_path / "vocabulary.md").read_text(encoding="utf-8") == (
+        "# あさです — ことば\n\n"
+        "1. 時計（とけい） — *tokei* — 時鐘 — `s01`\n\n"
+        "2. 朝（あさ） — *asa* — 早晨 — `s01`\n\n"
+        "3. 猫（ねこ） — *neko* — 貓 — `s02`\n\n"
+        "4. 見ます（みます） — *mimasu* — 看 — `s02`\n"
+    )
+
+
+def test_schema_three_export_uses_canonical_public_fields_only(tmp_path: Path) -> None:
+    generated = export_book(aligned_book(), tmp_path)
+
+    assert [path.name for path in generated] == [
+        "narration.ja.txt",
+        "script.ja.md",
+        "storyboard.yaml",
+        "translation.zh-TW.md",
+        "vocabulary.md",
+    ]
+    assert (tmp_path / "narration.ja.txt").read_text(encoding="utf-8") == (
+        "s01-l01\tnarrator\tあさです。\n"
+        "s02-l01\tmina\tねこです。\n"
+    )
+    assert (tmp_path / "translation.zh-TW.md").read_text(encoding="utf-8") == (
+        "# あさです — 繁體中文\n\n"
+        "## s01\n\n- s01-l01: 早上了。\n\n"
+        "## s02\n\n- s02-l01: 是貓。\n"
+    )
+    public_text = "".join(path.read_text(encoding="utf-8") for path in generated)
+    assert "space_after" not in public_text
+    assert "romaji:" not in public_text
+
+
+@pytest.mark.parametrize("target", ["story", "vocabulary"])
+def test_schema_three_export_rejects_unit_composition_drift(
+    tmp_path: Path,
+    target: str,
+) -> None:
+    book = aligned_book()
+    if target == "story":
+        scene = book.scenes[0]
+        line = scene.lines[0]
+        span = line.spans[0].model_copy(update={"romaji": "wrong"})
+        invalid_line = line.model_copy(update={"spans": (span, *line.spans[1:])})
+        invalid_scene = scene.model_copy(update={"lines": (invalid_line,)})
+        invalid = book.model_copy(update={"scenes": (invalid_scene, *book.scenes[1:])})
+    else:
+        item = book.vocabulary[0]
+        span = item.spans[0].model_copy(update={"text": "時"})
+        invalid_item = item.model_copy(update={"spans": (span,)})
+        invalid = book.model_copy(update={"vocabulary": (invalid_item, *book.vocabulary[1:])})
+
+    with pytest.raises(ValueError, match="alignment units"):
+        export_book(invalid, tmp_path)
+
+    assert list(tmp_path.iterdir()) == []
+
+
+def test_schema_two_export_rejects_unreviewable_line_romaji(tmp_path: Path) -> None:
+    book = reviewable_book()
+    scene = book.scenes[0]
+    line = scene.lines[0].model_copy(update={"romaji": "asa_"})
+    invalid_scene = scene.model_copy(update={"lines": (line,)})
+    invalid = book.model_copy(update={"scenes": (invalid_scene, *book.scenes[1:])})
+
+    with pytest.raises(ValueError, match="lines.*romaji"):
+        export_book(invalid, tmp_path)
+
+    assert list(tmp_path.iterdir()) == []
 
 
 @pytest.mark.parametrize("romaji", [None, " ", "tokei_"])

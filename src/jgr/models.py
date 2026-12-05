@@ -7,6 +7,13 @@ from typing import Any, Literal, Self
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
+from jgr.alignment import (
+    compose_display_text,
+    compose_reading,
+    compose_romaji,
+    compose_spoken_text,
+)
+
 
 class FrozenModel(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
@@ -15,6 +22,8 @@ class FrozenModel(BaseModel):
 class RubySpan(FrozenModel):
     text: str
     reading: str | None = None
+    romaji: str | None = None
+    space_after: bool = False
 
     @field_validator("text")
     @classmethod
@@ -69,7 +78,7 @@ class LineSpec(FrozenModel):
 
     @property
     def display_text(self) -> str:
-        return "".join(span.text for span in self.spans)
+        return compose_display_text(self.spans)
 
 
 class SceneContinuity(FrozenModel):
@@ -121,6 +130,7 @@ class VocabularySpec(FrozenModel):
     surface: str
     reading: str
     romaji: str | None = None
+    spans: tuple[RubySpan, ...] = ()
     lemma: str
     translation_zh_tw: str
     scene_id: str
@@ -134,7 +144,7 @@ class VocabularySpec(FrozenModel):
 
 
 class BookSpec(FrozenModel):
-    schema_version: Literal[1, 2] = 1
+    schema_version: Literal[1, 2, 3] = 1
     id: str
     batch: str
     level: str
@@ -173,8 +183,10 @@ class BookSpec(FrozenModel):
 
         if self.schema_version == 1 and self.vocabulary:
             raise ValueError("schema 1 does not support vocabulary")
-        if self.schema_version == 2 and not 4 <= len(self.vocabulary) <= 6:
-            raise ValueError("schema 2 requires four to six vocabulary items")
+        if self.schema_version in {2, 3} and not 4 <= len(self.vocabulary) <= 6:
+            raise ValueError(
+                f"schema {self.schema_version} requires four to six vocabulary items"
+            )
 
         vocabulary_lemmas = [item.lemma for item in self.vocabulary]
         if len(vocabulary_lemmas) != len(set(vocabulary_lemmas)):
@@ -182,7 +194,40 @@ class BookSpec(FrozenModel):
         for item in self.vocabulary:
             if item.scene_id not in known_scenes:
                 raise ValueError(f"unknown vocabulary scene: {item.scene_id}")
+
+        if self.schema_version == 3:
+            self._validate_schema_three_alignment()
         return self
+
+    def _validate_schema_three_alignment(self) -> None:
+        for scene in self.scenes:
+            for line in scene.lines:
+                self._validate_schema_three_units(line.spans)
+                if line.spoken != compose_spoken_text(line.spans):
+                    raise ValueError("line spoken does not match alignment units")
+                if line.romaji != compose_romaji(line.spans):
+                    raise ValueError("line romaji does not match alignment units")
+
+        for item in self.vocabulary:
+            self._validate_schema_three_units(item.spans)
+            if item.surface != compose_display_text(item.spans):
+                raise ValueError("vocabulary surface does not match alignment units")
+            if item.reading != compose_reading(item.spans):
+                raise ValueError("vocabulary reading does not match alignment units")
+            if item.romaji != compose_romaji(item.spans):
+                raise ValueError("vocabulary romaji does not match alignment units")
+
+    @staticmethod
+    def _validate_schema_three_units(units: tuple[RubySpan, ...]) -> None:
+        if any(
+            unit.romaji is None
+            or not unit.romaji.strip()
+            or any(character.isspace() for character in unit.romaji)
+            for unit in units
+        ):
+            raise ValueError("schema 3 requires whitespace-free unit romaji")
+        if units and units[-1].space_after:
+            raise ValueError("final alignment unit cannot set space_after")
 
 
 class BuildState(StrEnum):
