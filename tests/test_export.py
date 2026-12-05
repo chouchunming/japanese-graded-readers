@@ -7,7 +7,16 @@ import pytest
 import yaml
 
 from jgr.export import export_book
+from jgr.io import load_book
 from jgr.models import BookSpec
+
+BOOK_0001_DIR = (
+    Path(__file__).resolve().parents[1]
+    / "books"
+    / "level-0a"
+    / "batch-0001"
+    / "0001-asa-desu"
+)
 
 
 def two_scene_book() -> BookSpec:
@@ -226,6 +235,20 @@ def test_schema_three_export_uses_canonical_public_fields_only(tmp_path: Path) -
     public_text = "".join(path.read_text(encoding="utf-8") for path in generated)
     assert "space_after" not in public_text
     assert "romaji:" not in public_text
+
+
+def test_book_0001_derived_exports_match_canonical_book(tmp_path: Path) -> None:
+    generated = export_book(load_book(BOOK_0001_DIR / "book.yaml"), tmp_path)
+
+    assert [path.name for path in generated] == [
+        "narration.ja.txt",
+        "script.ja.md",
+        "storyboard.yaml",
+        "translation.zh-TW.md",
+        "vocabulary.md",
+    ]
+    for generated_path in generated:
+        assert generated_path.read_bytes() == (BOOK_0001_DIR / generated_path.name).read_bytes()
 
 
 @pytest.mark.parametrize("target", ["story", "vocabulary"])

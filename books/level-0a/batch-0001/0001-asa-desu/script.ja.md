@@ -2,7 +2,7 @@
 
 ## s01
 
-朝（あさ）です。今（いま）は七時（しちじ）です。時計（とけい）を見（み）て、ミナは目（め）を開（あ）けます。
+朝（あさ）です。今（いま）は七（しち）時（じ）です。時（と）計（けい）を見（み）て、ミナは目（め）を開（あ）けます。
 
 *asa desu. ima wa shichiji desu. tokei o mite, Mina wa me o akemasu.*
 
@@ -12,7 +12,7 @@
 
 ## s02
 
-ミナはベッドから起（お）きます。今日（きょう）も仕事（しごと）があります。
+ミナはベッドから起（お）きます。今日（きょう）も仕（し）事（ごと）があります。
 
 *Mina wa beddo kara okimasu. kyō mo shigoto ga arimasu.*
 
@@ -22,7 +22,7 @@
 
 ## s03
 
-カーテンと窓（まど）を開（あ）けます。空（そら）は青（あお）いです。いい天気（てんき）です。
+カーテンと窓（まど）を開（あ）けます。空（そら）は青（あお）いです。いい天（てん）気（き）です。
 
 *kāten to mado o akemasu. sora wa aoi desu. ii tenki desu.*
 
@@ -36,13 +36,13 @@
 
 *kao o araimasu. shiroi shatsu o kimasu.*
 
-ミナは元気（げんき）です。
+ミナは元（げん）気（き）です。
 
 *Mina wa genki desu.*
 
 ## s05
 
-台所（だいどころ）でパンを食（た）べます。あたたかいコーヒーも飲（の）みます。
+台（だい）所（どころ）でパンを食（た）べます。あたたかいコーヒーも飲（の）みます。
 
 *daidokoro de pan o tabemasu. atatakai kōhī mo nomimasu.*
 
@@ -52,17 +52,17 @@
 
 ## s06
 
-お金（かね）と電話（でんわ）と鍵（かぎ）を持（も）ちます。
+お金（かね）と電（でん）話（わ）と鍵（かぎ）を持（も）ちます。
 
 *okane to denwa to kagi o mochimasu.*
 
-あります。大丈夫（だいじょうぶ）です。鞄（かばん）を持（も）ちます。
+あります。大（だい）丈（じょう）夫（ぶ）です。鞄（かばん）を持（も）ちます。
 
 *arimasu. daijōbu desu. kaban o mochimasu.*
 
 ## s07
 
-ミナは玄関（げんかん）で靴（くつ）を履（は）きます。ドアを閉（し）めます。
+ミナは玄（げん）関（かん）で靴（くつ）を履（は）きます。ドアを閉（し）めます。
 
 *Mina wa genkan de kutsu o hakimasu. doa o shimemasu.*
 
@@ -76,6 +76,6 @@
 
 *akarui michi o yukkuri arukimasu. atarashii hi ga hajimarimasu.*
 
-今日（きょう）も元気（げんき）に行（い）きます。
+今日（きょう）も元（げん）気（き）に行（い）きます。
 
 *kyō mo genki ni ikimasu.*

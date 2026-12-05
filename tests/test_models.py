@@ -14,6 +14,60 @@ from jgr.io import check_schemas, dump_stable_json, export_schemas, load_book, w
 from jgr.manifest import sha256_file
 from jgr.models import BookSpec, BuildManifest, BuildState, Catalog, CatalogEntry, RubySpan
 
+BOOK_0001_DIR = (
+    Path(__file__).resolve().parents[1]
+    / "books"
+    / "level-0a"
+    / "batch-0001"
+    / "0001-asa-desu"
+)
+
+BOOK_0001_LINE_ROMAJI = {
+    "s01-l01": "asa desu. ima wa shichiji desu. tokei o mite, Mina wa me o akemasu.",
+    "s01-l02": "ohayō. kyō mo ii asa desu.",
+    "s02-l01": "Mina wa beddo kara okimasu. kyō mo shigoto ga arimasu.",
+    "s02-l02": "mizu mo nomimasu. kyō mo hayaku okimashita.",
+    "s03-l01": "kāten to mado o akemasu. sora wa aoi desu. ii tenki desu.",
+    "s03-l02": "aoi sora ga suki desu.",
+    "s04-l01": "kao o araimasu. shiroi shatsu o kimasu.",
+    "s04-l02": "Mina wa genki desu.",
+    "s05-l01": "daidokoro de pan o tabemasu. atatakai kōhī mo nomimasu.",
+    "s05-l02": "oishii desu.",
+    "s06-l01": "okane to denwa to kagi o mochimasu.",
+    "s06-l02": "arimasu. daijōbu desu. kaban o mochimasu.",
+    "s07-l01": "Mina wa genkan de kutsu o hakimasu. doa o shimemasu.",
+    "s07-l02": "ittekimasu. kyō mo ikimasu.",
+    "s08-l01": "akarui michi o yukkuri arukimasu. atarashii hi ga hajimarimasu.",
+    "s08-l02": "kyō mo genki ni ikimasu.",
+}
+
+BOOK_0001_WORDS = {
+    "s01-l01": ("朝", "です。", "今", "は", "七時", "です。", "時計", "を", "見て、", "ミナ", "は", "目", "を", "開けます。"),
+    "s01-l02": ("おはよう。", "今日", "も", "いい", "朝", "です。"),
+    "s02-l01": ("ミナ", "は", "ベッド", "から", "起きます。", "今日", "も", "仕事", "が", "あります。"),
+    "s02-l02": ("水", "も", "飲みます。", "今日", "も", "早く", "起きました。"),
+    "s03-l01": ("カーテン", "と", "窓", "を", "開けます。", "空", "は", "青い", "です。", "いい", "天気", "です。"),
+    "s03-l02": ("青い", "空", "が", "好き", "です。"),
+    "s04-l01": ("顔", "を", "洗います。", "白い", "シャツ", "を", "着ます。"),
+    "s04-l02": ("ミナ", "は", "元気", "です。"),
+    "s05-l01": ("台所", "で", "パン", "を", "食べます。", "あたたかい", "コーヒー", "も", "飲みます。"),
+    "s05-l02": ("おいしい", "です。"),
+    "s06-l01": ("お金", "と", "電話", "と", "鍵", "を", "持ちます。"),
+    "s06-l02": ("あります。", "大丈夫", "です。", "鞄", "を", "持ちます。"),
+    "s07-l01": ("ミナ", "は", "玄関", "で", "靴", "を", "履きます。", "ドア", "を", "閉めます。"),
+    "s07-l02": ("いってきます。", "今日", "も", "行きます。"),
+    "s08-l01": ("明るい", "道", "を", "ゆっくり", "歩きます。", "新しい", "日", "が", "始まります。"),
+    "s08-l02": ("今日", "も", "元気", "に", "行きます。"),
+}
+
+BOOK_0001_VOCABULARY_UNITS = {
+    "時計": (("時", "と", "to"), ("計", "けい", "kei")),
+    "起きます": (("起", "お", "o"), ("き", None, "ki"), ("ま", None, "ma"), ("す", None, "su")),
+    "空": (("空", "そら", "sora"),),
+    "飲みます": (("飲", "の", "no"), ("み", None, "mi"), ("ま", None, "ma"), ("す", None, "su")),
+    "鍵": (("鍵", "かぎ", "kagi"),),
+}
+
 VALID_BOOK: dict[str, Any] = {
     "schema_version": 1,
     "id": "0001",
@@ -128,6 +182,45 @@ def test_irregular_compound_is_one_valid_alignment_unit() -> None:
     span = RubySpan(text="今日", reading="きょう", romaji="kyō")
     assert compose_spoken_text((span,)) == "きょう"
     assert compose_romaji((span,)) == "kyō"
+
+
+def test_book_0001_uses_reviewed_schema_three_alignment() -> None:
+    book = load_book(BOOK_0001_DIR / "book.yaml")
+    lines = {line.id: line for scene in book.scenes for line in scene.lines}
+
+    assert book.schema_version == 3
+    assert set(lines) == set(BOOK_0001_LINE_ROMAJI)
+    assert {
+        line_id: compose_romaji(line.spans) for line_id, line in lines.items()
+    } == BOOK_0001_LINE_ROMAJI
+    assert {
+        line_id: tuple("".join(span.text for span in group) for group in word_groups(line.spans))
+        for line_id, line in lines.items()
+    } == BOOK_0001_WORDS
+
+    today_units = [
+        span
+        for line in lines.values()
+        for span in line.spans
+        if "今日" in span.text
+    ]
+    assert len(today_units) == 5
+    assert all(
+        (span.text, span.reading, span.romaji) == ("今日", "きょう", "kyō")
+        for span in today_units
+    )
+
+    vocabulary = {item.surface: item for item in book.vocabulary}
+    assert set(vocabulary) == set(BOOK_0001_VOCABULARY_UNITS)
+    for surface, expected_units in BOOK_0001_VOCABULARY_UNITS.items():
+        item = vocabulary[surface]
+        assert tuple(
+            (span.text, span.reading, span.romaji) for span in item.spans
+        ) == expected_units
+        assert "".join(span.text for span in item.spans) == item.surface
+        assert compose_spoken_text(item.spans) == item.reading
+        assert compose_romaji(item.spans) == item.romaji
+        assert all(not span.space_after for span in item.spans)
 
 
 @pytest.mark.parametrize(
