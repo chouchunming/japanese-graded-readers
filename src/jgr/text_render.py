@@ -8,6 +8,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
+from jgr.alignment_render import AlignmentFonts, draw_alignment_spans, layout_alignment_spans
 from jgr.manifest import sha256_file
 from jgr.media_config import FontBundle, VideoProfile
 from jgr.models import BookSpec, RubySpan, SceneSpec
@@ -17,6 +18,11 @@ Bounds = tuple[float, float, float, float]
 PRODUCTION_CREDIT = "企画・制作：Vincent Chou／Japanese Graded Readers"
 VOICE_CREDIT = "音声：VOICEVOX Nemo"
 EXACT_CREDIT_TEXT = f"{PRODUCTION_CREDIT}\n{VOICE_CREDIT}"
+_ALIGNMENT_UNIT_GAP = 3.0
+_ALIGNMENT_WORD_GAP = 18.0
+_ALIGNMENT_READING_GAP = 8.0
+_ALIGNMENT_ROMAJI_GAP = 8.0
+_ALIGNMENT_LINE_GAP = 18.0
 
 
 @dataclass(frozen=True)
@@ -206,6 +212,11 @@ def render_scene_frame(
     base_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=base_size)
     ruby_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=ruby_size)
     romaji_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=romaji_size)
+    alignment_fonts = AlignmentFonts(
+        reading=ruby_font,
+        japanese=base_font,
+        romaji=romaji_font,
+    )
     start_x = profile.text_safe_margin
     max_width = profile.width - 2 * profile.text_safe_margin
     cursor_y: float = panel_top + 28
@@ -215,6 +226,31 @@ def render_scene_frame(
     for line in scene.lines:
         color = "#9A4E2E" if line.id == active_line_id else "#34383A"
         visible_text.append(line.display_text)
+        if line.romaji is not None and all(span.romaji is not None for span in line.spans):
+            alignment_layout = layout_alignment_spans(
+                line.spans,
+                fonts=alignment_fonts,
+                start_x=start_x,
+                start_y=cursor_y,
+                max_width=max_width,
+                unit_gap=_ALIGNMENT_UNIT_GAP,
+                word_gap=_ALIGNMENT_WORD_GAP,
+                reading_gap=_ALIGNMENT_READING_GAP,
+                romaji_gap=_ALIGNMENT_ROMAJI_GAP,
+                line_gap=_ALIGNMENT_LINE_GAP,
+            )
+            line_bounds = draw_alignment_spans(
+                draw,
+                alignment_layout,
+                fonts=alignment_fonts,
+                reading_fill=color,
+                japanese_fill=color,
+                romaji_fill=color,
+            )
+            bounds = _merged_bounds(bounds, line_bounds)
+            visible_text.append(line.romaji)
+            cursor_y = line_bounds[3] + 24
+            continue
         placed = layout_ruby_spans(
             line.spans,
             base_font=base_font,

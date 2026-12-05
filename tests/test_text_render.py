@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import importlib
 import importlib.util
+from itertools import pairwise
 from pathlib import Path
 
 import pytest
@@ -9,11 +10,164 @@ import yaml
 from PIL import Image, ImageChops, ImageDraw, ImageFont
 from pydantic import ValidationError
 
+from jgr.alignment_render import (
+    AlignmentFonts,
+    LaidOutAlignmentUnit,
+    layout_alignment_spans,
+)
 from jgr.io import load_book
 from jgr.media_config import FontBundle, load_video_profile
-from jgr.models import RubySpan
+from jgr.models import LineSpec, RubySpan, SceneSpec
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
+_ACTIVE = (154, 78, 46)
+_INACTIVE = (52, 56, 58)
+_STORY_UNIT_GAP = 3.0
+_STORY_WORD_GAP = 18.0
+_STORY_READING_GAP = 8.0
+_STORY_ROMAJI_GAP = 8.0
+_STORY_LINE_GAP = 18.0
+
+
+def _story_fonts(bundle: FontBundle, line_count: int) -> AlignmentFonts:
+    if line_count == 1:
+        japanese_size, reading_size, romaji_size = (48, 22, 20)
+    elif line_count == 2:
+        japanese_size, reading_size, romaji_size = (40, 18, 18)
+    else:
+        japanese_size, reading_size, romaji_size = (34, 15, 16)
+    return AlignmentFonts(
+        reading=ImageFont.truetype(str(bundle.sans_jp_path), size=reading_size),
+        japanese=ImageFont.truetype(str(bundle.sans_jp_path), size=japanese_size),
+        romaji=ImageFont.truetype(str(bundle.sans_jp_path), size=romaji_size),
+    )
+
+
+def _alignment_row_boxes(
+    unit: LaidOutAlignmentUnit,
+    *,
+    fonts: AlignmentFonts,
+    measurement: ImageDraw.ImageDraw,
+) -> tuple[tuple[int, int, int, int], ...]:
+    boxes: list[tuple[int, int, int, int]] = []
+    if (
+        unit.span.reading is not None
+        and unit.reading_x is not None
+        and unit.reading_y is not None
+    ):
+        boxes.append(
+            measurement.textbbox(
+                (unit.reading_x, unit.reading_y),
+                unit.span.reading,
+                font=fonts.reading,
+                anchor="lt",
+            )
+        )
+    boxes.append(
+        measurement.textbbox(
+            (unit.japanese_x, unit.japanese_y),
+            unit.span.text,
+            font=fonts.japanese,
+            anchor="lt",
+        )
+    )
+    assert unit.span.romaji is not None
+    boxes.append(
+        measurement.textbbox(
+            (unit.romaji_x, unit.romaji_y),
+            unit.span.romaji,
+            font=fonts.romaji,
+            anchor="lt",
+        )
+    )
+    return tuple(boxes)
+
+
+def _story_alignment_layouts(
+    scene: SceneSpec,
+    *,
+    bundle: FontBundle,
+    profile_width: int,
+    text_safe_margin: int,
+) -> tuple[AlignmentFonts, tuple[tuple[LaidOutAlignmentUnit, ...], ...]]:
+    fonts = _story_fonts(bundle, len(scene.lines))
+    measurement = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    cursor_y = 668.0
+    layouts: list[tuple[LaidOutAlignmentUnit, ...]] = []
+    for line in scene.lines:
+        layout = layout_alignment_spans(
+            line.spans,
+            fonts=fonts,
+            start_x=text_safe_margin,
+            start_y=cursor_y,
+            max_width=profile_width - 2 * text_safe_margin,
+            unit_gap=_STORY_UNIT_GAP,
+            word_gap=_STORY_WORD_GAP,
+            reading_gap=_STORY_READING_GAP,
+            romaji_gap=_STORY_ROMAJI_GAP,
+            line_gap=_STORY_LINE_GAP,
+        )
+        layouts.append(layout)
+        cursor_y = max(
+            box[3]
+            for unit in layout
+            for box in _alignment_row_boxes(unit, fonts=fonts, measurement=measurement)
+        ) + 24
+    return fonts, tuple(layouts)
+
+
+def _assert_box_uses_palette(
+    image: Image.Image,
+    bounds: tuple[float, float, float, float],
+    *,
+    expected: tuple[int, int, int],
+    rejected: tuple[int, int, int],
+) -> None:
+    background = image.getpixel((image.width - 1, round((bounds[1] + bounds[3]) / 2)))
+    pixels = [pixel for pixel in image.crop(bounds).get_flattened_data() if pixel != background]
+    assert pixels
+
+    def distance_to_blend(
+        pixel: tuple[int, ...],
+        foreground: tuple[int, int, int],
+    ) -> float:
+        direction = tuple(
+            foreground_channel - background_channel
+            for foreground_channel, background_channel in zip(foreground, background)
+        )
+        magnitude = sum(channel * channel for channel in direction)
+        alpha = sum(
+            (pixel_channel - background_channel) * direction_channel
+            for pixel_channel, background_channel, direction_channel in zip(
+                pixel,
+                background,
+                direction,
+            )
+        ) / magnitude
+        alpha = min(1.0, max(0.0, alpha))
+        return sum(
+            (
+                pixel_channel
+                - (background_channel + alpha * direction_channel)
+            )
+            ** 2
+            for pixel_channel, background_channel, direction_channel in zip(
+                pixel,
+                background,
+                direction,
+            )
+        )
+
+    sample = max(
+        pixels,
+        key=lambda pixel: sum(
+            (pixel_channel - background_channel) ** 2
+            for pixel_channel, background_channel in zip(pixel, background)
+        ),
+    )
+    expected_distance = distance_to_blend(sample, expected)
+    rejected_distance = distance_to_blend(sample, rejected)
+    assert expected_distance < rejected_distance
 
 
 def test_committed_video_profile_matches_approved_output_contract() -> None:
@@ -135,7 +289,9 @@ def test_scene_frame_is_safe_deterministic_and_visibly_renders_ruby_text(tmp_pat
     assert bottom <= profile.text_panel_bottom
 
 
-def test_guided_frame_renders_romaji_below_japanese(tmp_path: Path) -> None:
+def test_guided_schema_three_frame_centres_romaji_under_every_unit(
+    tmp_path: Path,
+) -> None:
     text_render = importlib.import_module("jgr.text_render")
     renderer = getattr(text_render, "render_scene_frame", None)
     assert renderer is not None, "scene frame renderer has not been implemented"
@@ -161,93 +317,248 @@ def test_guided_frame_renders_romaji_below_japanese(tmp_path: Path) -> None:
         "ohayō. kyō mo ii asa desu.",
     )
     assert rendered.text_bounds[3] <= profile.text_panel_bottom
-
-    base_font = ImageFont.truetype(str(bundle.sans_jp_path), size=40)
-    ruby_font = ImageFont.truetype(str(bundle.sans_jp_path), size=18)
-    romaji_font = ImageFont.truetype(str(bundle.sans_jp_path), size=18)
+    fonts, layouts = _story_alignment_layouts(
+        book.scenes[0],
+        bundle=bundle,
+        profile_width=profile.width,
+        text_safe_margin=profile.text_safe_margin,
+    )
     measurement = ImageDraw.Draw(Image.new("RGB", (1, 1)))
 
-    def line_boxes(
-        line_index: int,
-        start_y: float,
-    ) -> tuple[
-        list[tuple[int, int, int, int]],
-        list[tuple[int, int, int, int]],
-        tuple[int, int, int, int],
-    ]:
-        line = book.scenes[0].lines[line_index]
-        placed = text_render.layout_ruby_spans(
-            line.spans,
-            base_font=base_font,
-            ruby_font=ruby_font,
-            start_x=profile.text_safe_margin,
-            start_y=start_y,
-            max_width=profile.width - 2 * profile.text_safe_margin,
-            ruby_gap=8,
-            line_gap=18,
-        )
-        base_boxes = [
-            measurement.textbbox(
-                (span.base_x, span.base_y),
-                span.text,
-                font=base_font,
-                anchor="lt",
-            )
-            for span in placed
-        ]
-        ruby_boxes = [
-            measurement.textbbox(
-                (span.ruby_x, span.ruby_y),
-                span.reading,
-                font=ruby_font,
-                anchor="lt",
-            )
-            for span in placed
-            if span.reading is not None and span.ruby_x is not None and span.ruby_y is not None
-        ]
-        japanese_bottom = max(box[3] for box in base_boxes)
-        assert line.romaji is not None
-        romaji_box = measurement.textbbox(
-            (profile.text_safe_margin, japanese_bottom + 8),
-            line.romaji,
-            font=romaji_font,
-            anchor="lt",
-        )
-        return base_boxes, ruby_boxes, romaji_box
+    with Image.open(rendered.path).convert("RGB") as image:
+        assert image.size == (1920, 1080)
+        for layout in layouts:
+            for unit in layout:
+                center = unit.column_x + unit.column_width / 2
+                assert unit.japanese_x + unit.japanese_width / 2 == pytest.approx(
+                    center,
+                    abs=1.0,
+                )
+                assert unit.romaji_x + unit.romaji_width / 2 == pytest.approx(
+                    center,
+                    abs=1.0,
+                )
+                if unit.reading_x is not None and unit.reading_width is not None:
+                    assert unit.reading_x + unit.reading_width / 2 == pytest.approx(
+                        center,
+                        abs=1.0,
+                    )
+                for box in _alignment_row_boxes(
+                    unit,
+                    fonts=fonts,
+                    measurement=measurement,
+                ):
+                    _assert_box_uses_palette(
+                        image,
+                        box,
+                        expected=_ACTIVE if unit in layouts[0] else _INACTIVE,
+                        rejected=_INACTIVE if unit in layouts[0] else _ACTIVE,
+                    )
 
-    def merged(boxes: list[tuple[int, int, int, int]]) -> tuple[int, int, int, int]:
-        return (
-            min(box[0] for box in boxes),
-            min(box[1] for box in boxes),
-            max(box[2] for box in boxes),
-            max(box[3] for box in boxes),
-        )
 
-    active_base, active_ruby, active_romaji = line_boxes(0, 668)
-    inactive_base, inactive_ruby, inactive_romaji = line_boxes(1, active_romaji[3] + 24)
-    assert active_romaji[1] > max(box[3] for box in active_base)
+def test_guided_active_and_inactive_colours_apply_to_all_three_rows(
+    tmp_path: Path,
+) -> None:
+    text_render = importlib.import_module("jgr.text_render")
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    bundle = FontBundle.from_project_root(PROJECT_ROOT)
+    book = load_book(PROJECT_ROOT / "books/level-0a/batch-0001/0001-asa-desu/book.yaml")
+    source = tmp_path / "source.png"
+    Image.new("RGB", (1920, 1080), "#89A9C2").save(source)
+    rendered = text_render.render_scene_frame(
+        book.scenes[0],
+        active_line_id="s01-l01",
+        illustration_path=source,
+        output_path=tmp_path / "guided.png",
+        font_bundle=bundle,
+        profile=profile,
+    )
+    fonts, layouts = _story_alignment_layouts(
+        book.scenes[0],
+        bundle=bundle,
+        profile_width=profile.width,
+        text_safe_margin=profile.text_safe_margin,
+    )
+    measurement = ImageDraw.Draw(Image.new("RGB", (1, 1)))
 
     with Image.open(rendered.path).convert("RGB") as image:
-        def assert_uses_color(
-            bounds: tuple[int, int, int, int],
-            expected: tuple[int, int, int],
-            rejected: tuple[int, int, int],
-        ) -> None:
-            pixels = image.crop(bounds).get_flattened_data()
-            expected_distance = min(
-                sum((channel - target) ** 2 for channel, target in zip(pixel, expected))
-                for pixel in pixels
+        for line_index, layout in enumerate(layouts):
+            expected, rejected = (
+                (_ACTIVE, _INACTIVE) if line_index == 0 else (_INACTIVE, _ACTIVE)
             )
-            rejected_distance = min(
-                sum((channel - target) ** 2 for channel, target in zip(pixel, rejected))
-                for pixel in pixels
-            )
-            assert expected_distance < rejected_distance
+            for unit in layout:
+                for box in _alignment_row_boxes(
+                    unit,
+                    fonts=fonts,
+                    measurement=measurement,
+                ):
+                    _assert_box_uses_palette(
+                        image,
+                        box,
+                        expected=expected,
+                        rejected=rejected,
+                    )
 
-        for bounds in (merged(active_base), merged(active_ruby), active_romaji):
-            assert_uses_color(bounds, (154, 78, 46), (52, 56, 58))
-        for bounds in (merged(inactive_base), merged(inactive_ruby), inactive_romaji):
-            assert_uses_color(bounds, (52, 56, 58), (154, 78, 46))
+
+def test_guided_long_line_wraps_only_at_reviewed_word_boundaries(
+    tmp_path: Path,
+) -> None:
+    text_render = importlib.import_module("jgr.text_render")
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    bundle = FontBundle.from_project_root(PROJECT_ROOT)
+    spans = tuple(
+        span
+        for word_index in range(15)
+        for span in (
+            RubySpan(text="時", reading="と", romaji="to"),
+            RubySpan(
+                text="計",
+                reading="けい",
+                romaji="kei",
+                space_after=word_index < 14,
+            ),
+        )
+    )
+    line = LineSpec(
+        id="long-l01",
+        speaker="narrator",
+        spans=spans,
+        spoken="とけい" * 15,
+        romaji=" ".join("tokei" for _ in range(15)),
+        translation_zh_tw="時鐘",
+    )
+    scene = SceneSpec(
+        id="long",
+        image="long.png",
+        visual_zh_tw="長行換行測試",
+        lines=(line,),
+    )
+    source = tmp_path / "source.png"
+    Image.new("RGB", (1920, 1080), "#89A9C2").save(source)
+    fonts, (layout,) = _story_alignment_layouts(
+        scene,
+        bundle=bundle,
+        profile_width=profile.width,
+        text_safe_margin=profile.text_safe_margin,
+    )
+    assert {unit.line_index for unit in layout} == {0, 1}
+    for previous, current in pairwise(layout):
+        if previous.line_index != current.line_index:
+            assert previous.span.space_after
+    for index in range(0, len(layout), 2):
+        assert layout[index].line_index == layout[index + 1].line_index
+
+    rendered = text_render.render_scene_frame(
+        scene,
+        active_line_id=line.id,
+        illustration_path=source,
+        output_path=tmp_path / "wrapped.png",
+        font_bundle=bundle,
+        profile=profile,
+    )
+    measurement = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    with Image.open(rendered.path).convert("RGB") as image:
+        for unit in layout:
+            for box in _alignment_row_boxes(
+                unit,
+                fonts=fonts,
+                measurement=measurement,
+            ):
+                _assert_box_uses_palette(
+                    image,
+                    box,
+                    expected=_ACTIVE,
+                    rejected=_INACTIVE,
+                )
+    assert rendered.text_bounds[3] <= profile.text_panel_bottom
+
+
+def test_schema_two_guided_frame_retains_legacy_rendering_path(
+    tmp_path: Path,
+) -> None:
+    text_render = importlib.import_module("jgr.text_render")
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    bundle = FontBundle.from_project_root(PROJECT_ROOT)
+    book = load_book(PROJECT_ROOT / "books/level-0a/batch-0001/0001-asa-desu/book.yaml")
+    original = book.scenes[0].lines[1]
+    legacy_line = original.model_copy(
+        update={
+            "spans": tuple(
+                RubySpan(text=span.text, reading=span.reading) for span in original.spans
+            )
+        }
+    )
+    legacy_scene = book.scenes[0].model_copy(update={"lines": (legacy_line,)})
+    source = tmp_path / "source.png"
+    Image.new("RGB", (1920, 1080), "#89A9C2").save(source)
+    rendered = text_render.render_scene_frame(
+        legacy_scene,
+        active_line_id=legacy_line.id,
+        illustration_path=source,
+        output_path=tmp_path / "legacy.png",
+        font_bundle=bundle,
+        profile=profile,
+    )
+
+    base_font = ImageFont.truetype(str(bundle.sans_jp_path), size=48)
+    ruby_font = ImageFont.truetype(str(bundle.sans_jp_path), size=22)
+    romaji_font = ImageFont.truetype(str(bundle.sans_jp_path), size=20)
+    measurement = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    placed = text_render.layout_ruby_spans(
+        legacy_line.spans,
+        base_font=base_font,
+        ruby_font=ruby_font,
+        start_x=profile.text_safe_margin,
+        start_y=668,
+        max_width=profile.width - 2 * profile.text_safe_margin,
+        ruby_gap=8,
+        line_gap=18,
+    )
+    japanese_bottom = max(
+        measurement.textbbox(
+            (span.base_x, span.base_y),
+            span.text,
+            font=base_font,
+            anchor="lt",
+        )[3]
+        for span in placed
+    )
+    assert legacy_line.romaji is not None
+    romaji_box = measurement.textbbox(
+        (profile.text_safe_margin, japanese_bottom + 8),
+        legacy_line.romaji,
+        font=romaji_font,
+        anchor="lt",
+    )
+    with Image.open(rendered.path).convert("RGB") as image:
+        _assert_box_uses_palette(
+            image,
+            romaji_box,
+            expected=_ACTIVE,
+            rejected=_INACTIVE,
+        )
+    assert rendered.visible_text == (legacy_line.display_text, legacy_line.romaji)
+    assert rendered.text_bounds[3] <= profile.text_panel_bottom
+
+
+def test_listening_frame_contains_no_alignment_text(tmp_path: Path) -> None:
+    text_render = importlib.import_module("jgr.text_render")
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    source = tmp_path / "source.png"
+    Image.new("RGB", (1920, 1080), "#7395AD").save(source)
+    rendered = text_render.render_illustration_frame(
+        illustration_path=source,
+        output_path=tmp_path / "listening.png",
+        profile=profile,
+    )
+
+    with Image.open(rendered.path).convert("RGB") as image, Image.open(source).convert(
+        "RGB"
+    ) as expected:
+        assert image.size == (1920, 1080)
+        assert ImageChops.difference(image, expected).getbbox() is None
+    assert rendered.text_bounds == (0, 0, 0, 0)
+    assert rendered.visible_text == ()
 
 
 def test_first_pass_illustration_frame_is_cropped_to_the_video_contract(tmp_path: Path) -> None:

@@ -8,6 +8,7 @@ from typing import Literal
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
+from jgr.alignment_render import AlignmentFonts, draw_alignment_spans, layout_alignment_spans
 from jgr.manifest import sha256_file
 from jgr.media_config import FontBundle, VideoProfile
 from jgr.models import VocabularySpec
@@ -20,6 +21,12 @@ _BACKGROUND = "#F6F0E3"
 _DARK = "#2D3336"
 _MUTED = "#5B6468"
 _ACCENT = "#9A4E2E"
+_ALIGNMENT_TOP = 250.0
+_ALIGNMENT_UNIT_GAP = 8.0
+_ALIGNMENT_WORD_GAP = 24.0
+_ALIGNMENT_READING_GAP = 12.0
+_ALIGNMENT_ROMAJI_GAP = 14.0
+_ALIGNMENT_LINE_GAP = 24.0
 
 
 def _merge_bounds(current: Bounds | None, added: Bounds) -> Bounds:
@@ -174,38 +181,71 @@ def render_vocabulary_card(
         font=label_font,
         fill=_MUTED,
     )
-    bounds = _merge_bounds(
-        bounds,
-        _draw_centered_text(
-            draw,
-            center=(panel_center_x, 330),
-            text=item.surface,
-            font=surface_font,
-            fill=_DARK,
-        ),
-    )
-    bounds = _merge_bounds(
-        bounds,
-        _draw_centered_text(
-            draw,
-            center=(panel_center_x, 485),
-            text=item.reading,
-            font=reading_font,
-            fill=_DARK,
-        ),
-    )
     visible_text = [label, item.surface, item.reading]
-    if item.romaji is not None:
+    if item.spans:
+        alignment_fonts = AlignmentFonts(
+            reading=reading_font,
+            japanese=surface_font,
+            romaji=romaji_font,
+        )
+        alignment_start_x = left_width + 64
+        alignment_layout = layout_alignment_spans(
+            item.spans,
+            fonts=alignment_fonts,
+            start_x=alignment_start_x,
+            start_y=_ALIGNMENT_TOP,
+            max_width=profile.width - profile.text_safe_margin - alignment_start_x,
+            unit_gap=_ALIGNMENT_UNIT_GAP,
+            word_gap=_ALIGNMENT_WORD_GAP,
+            reading_gap=_ALIGNMENT_READING_GAP,
+            romaji_gap=_ALIGNMENT_ROMAJI_GAP,
+            line_gap=_ALIGNMENT_LINE_GAP,
+            center_lines=True,
+        )
+        bounds = _merge_bounds(
+            bounds,
+            draw_alignment_spans(
+                draw,
+                alignment_layout,
+                fonts=alignment_fonts,
+                reading_fill=_DARK,
+                japanese_fill=_DARK,
+                romaji_fill=_ACCENT,
+            ),
+        )
+    else:
         bounds = _merge_bounds(
             bounds,
             _draw_centered_text(
                 draw,
-                center=(panel_center_x, 590),
-                text=item.romaji,
-                font=romaji_font,
-                fill=_ACCENT,
+                center=(panel_center_x, 330),
+                text=item.surface,
+                font=surface_font,
+                fill=_DARK,
             ),
         )
+        bounds = _merge_bounds(
+            bounds,
+            _draw_centered_text(
+                draw,
+                center=(panel_center_x, 485),
+                text=item.reading,
+                font=reading_font,
+                fill=_DARK,
+            ),
+        )
+        if item.romaji is not None:
+            bounds = _merge_bounds(
+                bounds,
+                _draw_centered_text(
+                    draw,
+                    center=(panel_center_x, 590),
+                    text=item.romaji,
+                    font=romaji_font,
+                    fill=_ACCENT,
+                ),
+            )
+    if item.romaji is not None:
         visible_text.append(item.romaji)
 
     if state == "reveal":
