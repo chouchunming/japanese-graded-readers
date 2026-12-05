@@ -1573,6 +1573,78 @@ def test_v7_requires_schema_three_before_engine_calls(tmp_path: Path) -> None:
         )
 
 
+@pytest.mark.parametrize(
+    ("artifact_version", "predecessor_version"),
+    [
+        pytest.param("v6", "v5", id="v6"),
+        pytest.param("v7", "v6", id="v7"),
+    ],
+)
+@pytest.mark.parametrize(
+    "invalid_field",
+    [
+        pytest.param("schema_version", id="wrong_schema"),
+        pytest.param("book_id", id="wrong_book"),
+        pytest.param("artifact_version", id="wrong_version"),
+        pytest.param("state", id="non_final"),
+    ],
+)
+def test_versioned_media_rejects_structurally_invalid_predecessor_before_nemo(
+    tmp_path: Path,
+    artifact_version: str,
+    predecessor_version: str,
+    invalid_field: str,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    _promote_book_to_schema_three(book_dir)
+    predecessor_path = book_dir / f"manifest-{predecessor_version}.json"
+    predecessor_payload: dict[str, object] = {
+        "schema_version": 2,
+        "book_id": "0001",
+        "artifact_version": predecessor_version,
+        "state": BuildState.FINAL_QC_PASSED.value,
+    }
+    invalid_values: dict[str, object] = {
+        "schema_version": 1,
+        "book_id": "9999",
+        "artifact_version": artifact_version,
+        "state": BuildState.PREVIEW_RENDERED.value,
+    }
+    predecessor_payload[invalid_field] = invalid_values[invalid_field]
+    _write_json(predecessor_path, predecessor_payload)
+    predecessor_bytes = predecessor_path.read_bytes()
+
+    def artifact_snapshot() -> dict[str, bytes]:
+        return {
+            path.relative_to(artifact_root).as_posix(): path.read_bytes()
+            for path in artifact_root.rglob("*")
+            if path.is_file()
+        }
+
+    artifacts_before = artifact_snapshot()
+    manifest_path = book_dir / f"manifest-{artifact_version}.json"
+    subtitle_dir = book_dir / "subtitles" / artifact_version
+    qa_report_path = (
+        project_root / f"reports/batch-0001/0001-{artifact_version}-media-qa.json"
+    )
+
+    with pytest.raises(ValueError, match=rf"Invalid {artifact_version} predecessor manifest"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version=artifact_version,
+            nemo_client=_ForbiddenNemoClient(),
+        )
+
+    assert predecessor_path.read_bytes() == predecessor_bytes
+    assert artifact_snapshot() == artifacts_before
+    assert not manifest_path.exists()
+    assert not subtitle_dir.exists()
+    assert not qa_report_path.exists()
+
+
 @pytest.mark.parametrize("artifact_version", ["v4", "v5"])
 def test_v4_and_v5_still_require_schema_two(
     tmp_path: Path,
