@@ -3,6 +3,9 @@
 - Visibility: `unlisted`
 - Category: `Education`
 - Audience: not made for kids
+- Target channel ID: `UCXFj9stQjZbQk-qlcUQBvUw`
+- Target channel Studio URL: `https://studio.youtube.com/channel/UCXFj9stQjZbQk-qlcUQBvUw`
+- Channel confirmation: owner confirmed this channel is dedicated to the graded-reader project
 - Upload source: `video/0001/0001-final-v7.mp4`
 - Upload-source SHA-256: `8cdcaf5ca53837b98b79385ac5200c21bb3feab1c62098b1068ab981c59661c6`
 - Thumbnail source: `thumbnails/0001-v7.jpg`

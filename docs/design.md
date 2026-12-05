@@ -299,8 +299,9 @@ caffeinate -i -m uv run jgr media build \
 
 這些條件不改變設計，但會影響實作和發布方式：
 
+YouTube 目標頻道已由使用者確認為 `UCXFj9stQjZbQk-qlcUQBvUw`，專門存放本專案的分級讀本。實際上傳前仍須在已登入的 YouTube Studio 工作階段讀回相同頻道 ID，並確認帳號具備建立不公開影片、字幕、縮圖和播放清單的權限。
+
 - 私人 GitHub repository 要建立在目前已登入的哪個 GitHub 帳號或 organization；
-- YouTube 要使用哪個已登入頻道，以及是否具備建立不公開影片和播放清單的授權；
 - 第一批大型素材在本機耐久儲存中的確切路徑與可用容量；
 - VOICEVOX Nemo 安裝、聲線試音與最終三聲線選擇；
 - 插畫生成工具的可用性、授權與每批成本上限。
