@@ -5,19 +5,19 @@ The first production unit is `batch-0001`: ten adult-friendly Level 0A books des
 beginners. The longer program is designed to grow toward thousands of original graded readers and
 eventually bridge books and short novels.
 
-Current status: book `0001` uses canonical schema 3 content and its immutable v7 media passed
-automated and original-resolution visual QA, including an engine-off immutable-reuse check. It is
-the current reproducible per-unit Japanese, furigana, and romaji alignment pilot. The immutable v6
+Current status: books `0001`–`0010` use canonical schema 3 content with per-unit Japanese,
+furigana, and romaji alignment. Book `0001` has accepted immutable v7 media that passed automated
+and original-resolution visual QA, including an engine-off immutable-reuse check. The immutable v6
 candidate is historical because its source snapshot omitted the alignment implementation modules;
 v4 and v5 also remain historical revisions. Book `0001` is publicly accessible with the approved
 title, owner-confirmed v7 thumbnail, and `ja` plus `zh-TW` caption tracks. Its remote description
 retains two leading spaces on each non-empty line after the first paragraph, so it is not recorded
-as a byte-exact match to the tracked public copy. Books `0002`–`0010` remain schema 2 and have not
-yet been rendered in v8; v8 is their initial media rollout format. Book `0002` has not been
-uploaded, and owner review remains pending before its planned public upload. The disclosure policy
-in the per-book YouTube metadata identifies the work as a Japanese self-study project that may
-contain errors and invites viewers to report specific issues for correction; it does not imply
-professional language review.
+as a byte-exact match to the tracked public copy. Book `0002` is the v8 media target, but its v8
+media, owner review, and publication remain pending. Books `0003`–`0010` have no generated media;
+v8 remains their future initial media rollout format. The disclosure policy in the per-book
+YouTube metadata identifies the work as a Japanese self-study project that may contain errors and
+invites viewers to report specific issues for correction; it does not imply professional language
+review.
 
 ## Beginner learning flow
 
@@ -110,9 +110,10 @@ caffeinate -i -m uv run jgr media build \
   --json
 ```
 
-The media command accepts immutable `v4`, `v5`, `v6`, and `v7` revisions. It writes versioned source
-and normalized audio with linked query provenance, frames, subtitles, thumbnail, preview, final
-video, QA report, and `manifest-<version>.json`; it never replaces `manifest.json` or an earlier revision.
+The media command accepts immutable `v4`, `v5`, `v6`, `v7`, and `v8` revisions. Book `0001` uses
+accepted v7 media; book `0002` is the pending v8 build target. It writes versioned source and
+normalized audio with linked query provenance, frames, subtitles, thumbnail, preview, final video,
+QA report, and `manifest-<version>.json`; it never replaces `manifest.json` or an earlier revision.
 An identical completed build reuses its verified manifest and outputs without calling Nemo. Any
 different SHA-256 at an immutable destination is a hard collision and the new manifest is withheld.
 
