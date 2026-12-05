@@ -11,6 +11,7 @@ from typing import Self
 import pytest
 import yaml
 from PIL import Image
+from rich.text import Text
 from typer.testing import CliRunner
 
 from jgr.cli import app
@@ -798,4 +799,4 @@ def test_youtube_bundle_rejects_unsupported_options(
     result = runner.invoke(app, arguments)
 
     assert result.exit_code == 2
-    assert option in result.output
+    assert option in Text.from_ansi(result.output).plain
