@@ -393,6 +393,226 @@ def test_build_rejects_existing_bundle_with_extra_file(tmp_path: Path) -> None:
     assert not any(path.name.startswith(".v8.") for path in fixture.bundle_dir.parent.iterdir())
 
 
+def test_parent_fsync_failure_after_rename_preserves_complete_bundle_for_retry(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    fixture = _make_fixture(tmp_path)
+    original_fsync = os.fsync
+    failed = False
+
+    def fail_parent_fsync_after_install(descriptor: int) -> None:
+        nonlocal failed
+        descriptor_stat = os.fstat(descriptor)
+        if not failed and fixture.bundle_dir.is_dir():
+            parent_stat = fixture.bundle_dir.parent.stat()
+            if (
+                descriptor_stat.st_dev == parent_stat.st_dev
+                and descriptor_stat.st_ino == parent_stat.st_ino
+            ):
+                failed = True
+                raise OSError("injected post-rename parent fsync failure")
+        original_fsync(descriptor)
+
+    monkeypatch.setattr(os, "fsync", fail_parent_fsync_after_install)
+
+    with pytest.raises(OSError, match="injected post-rename parent fsync failure"):
+        fixture.build()
+
+    expected_names = {
+        "0002-final-v8.mp4",
+        "0002-thumbnail-v8.jpg",
+        "0002-ja-v8.srt",
+        "0002-zh-TW-v8.srt",
+        "title.txt",
+        "description.txt",
+        "upload-checklist.md",
+        "checksums.sha256",
+    }
+    assert failed
+    assert fixture.bundle_dir.is_dir()
+    assert {path.name for path in fixture.bundle_dir.iterdir()} == expected_names
+    installed_bytes = {
+        path.name: path.read_bytes() for path in fixture.bundle_dir.iterdir()
+    }
+
+    result = fixture.build()
+
+    assert result.bundle_dir == fixture.bundle_dir
+    assert {path.name: path.read_bytes() for path in fixture.bundle_dir.iterdir()} == installed_bytes
+    assert not any(path.name.startswith(".v8.") for path in fixture.bundle_dir.parent.iterdir())
+
+
+@pytest.mark.parametrize("destination_kind", ["symlink", "file"])
+def test_build_rejects_invalid_existing_bundle_entry_as_collision(
+    tmp_path: Path,
+    destination_kind: str,
+) -> None:
+    fixture = _make_fixture(tmp_path)
+    fixture.bundle_dir.parent.mkdir(parents=True)
+    outside = tmp_path / "outside-bundle"
+    outside.mkdir()
+    outside_marker = outside / "marker.txt"
+    outside_marker.write_text("outside\n", encoding="utf-8")
+    if destination_kind == "symlink":
+        fixture.bundle_dir.symlink_to(outside, target_is_directory=True)
+    else:
+        fixture.bundle_dir.write_text("not a directory\n", encoding="utf-8")
+
+    with pytest.raises(ArtifactCollisionError, match="collision"):
+        fixture.build()
+
+    if destination_kind == "symlink":
+        assert fixture.bundle_dir.is_symlink()
+        assert outside_marker.read_text(encoding="utf-8") == "outside\n"
+    else:
+        assert fixture.bundle_dir.read_text(encoding="utf-8") == "not a directory\n"
+    assert not any(path.name.startswith(".v8.") for path in fixture.bundle_dir.parent.iterdir())
+
+
+@pytest.mark.parametrize("payload_kind", ["symlink", "directory"])
+def test_build_rejects_invalid_existing_payload_as_collision(
+    tmp_path: Path,
+    payload_kind: str,
+) -> None:
+    fixture = _make_fixture(tmp_path)
+    fixture.build()
+    payload = fixture.bundle_dir / "title.txt"
+    payload.unlink()
+    outside = tmp_path / "outside-title.txt"
+    outside.write_text("outside\n", encoding="utf-8")
+    if payload_kind == "symlink":
+        payload.symlink_to(outside)
+    else:
+        payload.mkdir()
+
+    with pytest.raises(ArtifactCollisionError, match="collision"):
+        fixture.build()
+
+    if payload_kind == "symlink":
+        assert payload.is_symlink()
+        assert outside.read_text(encoding="utf-8") == "outside\n"
+    else:
+        assert payload.is_dir()
+    assert not any(path.name.startswith(".v8.") for path in fixture.bundle_dir.parent.iterdir())
+
+
+def test_build_rejects_existing_fifo_payload_promptly_as_collision(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    fixture = _make_fixture(tmp_path)
+    fixture.build()
+    payload = fixture.bundle_dir / "title.txt"
+    payload.unlink()
+    os.mkfifo(payload)
+    installed_inode = fixture.bundle_dir.stat().st_ino
+    original_open = os.open
+
+    def require_nonblocking_installed_open(
+        path: object,
+        flags: int,
+        *args: object,
+        **kwargs: object,
+    ) -> int:
+        dir_fd = kwargs.get("dir_fd")
+        if (
+            path == "title.txt"
+            and isinstance(dir_fd, int)
+            and os.fstat(dir_fd).st_ino == installed_inode
+        ):
+            assert flags & os.O_NONBLOCK, "installed FIFO open must be nonblocking"
+        return original_open(path, flags, *args, **kwargs)  # type: ignore[arg-type]
+
+    monkeypatch.setattr(os, "open", require_nonblocking_installed_open)
+
+    with pytest.raises(ArtifactCollisionError, match="collision"):
+        fixture.build()
+
+    assert payload.is_fifo()
+    assert not any(path.name.startswith(".v8.") for path in fixture.bundle_dir.parent.iterdir())
+
+
+def test_build_rejects_payload_swapped_to_fifo_before_open_as_collision(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    fixture = _make_fixture(tmp_path)
+    fixture.build()
+    payload = fixture.bundle_dir / "title.txt"
+    installed_inode = fixture.bundle_dir.stat().st_ino
+    original_open = os.open
+    swapped = False
+
+    def swap_payload_to_fifo_before_open(
+        path: object,
+        flags: int,
+        *args: object,
+        **kwargs: object,
+    ) -> int:
+        nonlocal swapped
+        dir_fd = kwargs.get("dir_fd")
+        if (
+            not swapped
+            and path == "title.txt"
+            and isinstance(dir_fd, int)
+            and os.fstat(dir_fd).st_ino == installed_inode
+        ):
+            payload.unlink()
+            os.mkfifo(payload)
+            swapped = True
+            assert flags & os.O_NONBLOCK, "raced FIFO open must be nonblocking"
+        return original_open(path, flags, *args, **kwargs)  # type: ignore[arg-type]
+
+    monkeypatch.setattr(os, "open", swap_payload_to_fifo_before_open)
+
+    with pytest.raises(ArtifactCollisionError, match="collision"):
+        fixture.build()
+
+    assert swapped
+    assert payload.is_fifo()
+    assert not any(path.name.startswith(".v8.") for path in fixture.bundle_dir.parent.iterdir())
+
+
+def test_build_converts_installed_payload_missing_race_to_collision(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    fixture = _make_fixture(tmp_path)
+    fixture.build()
+    payload = fixture.bundle_dir / "title.txt"
+    installed_inode = fixture.bundle_dir.stat().st_ino
+    original_open = os.open
+    removed = False
+
+    def remove_installed_payload_before_open(
+        path: object,
+        flags: int,
+        *args: object,
+        **kwargs: object,
+    ) -> int:
+        nonlocal removed
+        dir_fd = kwargs.get("dir_fd")
+        if (
+            not removed
+            and path == "title.txt"
+            and isinstance(dir_fd, int)
+            and os.fstat(dir_fd).st_ino == installed_inode
+        ):
+            payload.unlink()
+            removed = True
+        return original_open(path, flags, *args, **kwargs)  # type: ignore[arg-type]
+
+    monkeypatch.setattr(os, "open", remove_installed_payload_before_open)
+
+    with pytest.raises(ArtifactCollisionError, match="collision"):
+        fixture.build()
+
+    assert removed
+    assert not payload.exists()
+    assert not any(path.name.startswith(".v8.") for path in fixture.bundle_dir.parent.iterdir())
+
+
 def test_concurrent_different_bundles_preserve_winner_and_report_collision(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,

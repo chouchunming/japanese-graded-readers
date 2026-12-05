@@ -9,7 +9,7 @@ import stat
 from contextlib import ExitStack
 from dataclasses import dataclass
 from pathlib import Path, PurePosixPath
-from typing import Literal
+from typing import Literal, NoReturn
 
 import yaml
 
@@ -43,6 +43,11 @@ class YouTubeBundleResult:
 class _VerifiedSource:
     asset: AssetRef
     descriptor: int
+
+
+@dataclass
+class _StagingOwnership:
+    transferred: bool = False
 
 
 def _absolute_without_resolving(path: Path) -> Path:
@@ -457,6 +462,78 @@ def _files_equal(left_descriptor: int, right_descriptor: int) -> bool:
             return True
 
 
+def _raise_installed_collision(
+    path: Path,
+    detail: str,
+    *,
+    error: BaseException | None = None,
+) -> NoReturn:
+    collision = ArtifactCollisionError(f"YouTube bundle collision at {path}: {detail}")
+    if error is not None:
+        raise collision from error
+    raise collision
+
+
+def _same_entry(left: os.stat_result, right: os.stat_result) -> bool:
+    return left.st_dev == right.st_dev and left.st_ino == right.st_ino
+
+
+def _open_installed_bundle(
+    parent_descriptor: int,
+    name: str,
+    *,
+    installed_path: Path,
+) -> int:
+    try:
+        entry_stat = os.stat(name, dir_fd=parent_descriptor, follow_symlinks=False)
+    except OSError as error:
+        _raise_installed_collision(installed_path, "destination changed", error=error)
+    if not stat.S_ISDIR(entry_stat.st_mode):
+        _raise_installed_collision(installed_path, "destination is not a directory")
+    try:
+        descriptor = os.open(name, _directory_flags(), dir_fd=parent_descriptor)
+    except OSError as error:
+        _raise_installed_collision(installed_path, "destination cannot be opened", error=error)
+    try:
+        opened_stat = os.fstat(descriptor)
+    except OSError as error:
+        os.close(descriptor)
+        _raise_installed_collision(installed_path, "destination changed", error=error)
+    if not stat.S_ISDIR(opened_stat.st_mode) or not _same_entry(entry_stat, opened_stat):
+        os.close(descriptor)
+        _raise_installed_collision(installed_path, "destination changed during access")
+    return descriptor
+
+
+def _open_installed_payload(
+    installed_descriptor: int,
+    name: str,
+    *,
+    installed_path: Path,
+) -> int:
+    payload_path = installed_path / name
+    try:
+        entry_stat = os.stat(name, dir_fd=installed_descriptor, follow_symlinks=False)
+    except OSError as error:
+        _raise_installed_collision(payload_path, "payload changed", error=error)
+    if not stat.S_ISREG(entry_stat.st_mode):
+        _raise_installed_collision(payload_path, "payload is not a regular file")
+    flags = _regular_read_flags() | getattr(os, "O_NONBLOCK", 0)
+    try:
+        descriptor = os.open(name, flags, dir_fd=installed_descriptor)
+    except OSError as error:
+        _raise_installed_collision(payload_path, "payload cannot be opened", error=error)
+    try:
+        opened_stat = os.fstat(descriptor)
+    except OSError as error:
+        os.close(descriptor)
+        _raise_installed_collision(payload_path, "payload changed", error=error)
+    if not stat.S_ISREG(opened_stat.st_mode) or not _same_entry(entry_stat, opened_stat):
+        os.close(descriptor)
+        _raise_installed_collision(payload_path, "payload changed during access")
+    return descriptor
+
+
 def _require_identical_bundle(
     staged_descriptor: int,
     installed_descriptor: int,
@@ -464,7 +541,10 @@ def _require_identical_bundle(
     installed_path: Path,
     expected_names: tuple[str, ...],
 ) -> None:
-    installed_names = set(os.listdir(installed_descriptor))
+    try:
+        installed_names = set(os.listdir(installed_descriptor))
+    except OSError as error:
+        _raise_installed_collision(installed_path, "inventory cannot be read", error=error)
     if installed_names != set(expected_names):
         raise ArtifactCollisionError(
             f"YouTube bundle inventory collision at {installed_path}"
@@ -476,13 +556,21 @@ def _require_identical_bundle(
             label=f"staged payload {name}",
         )
         try:
-            installed_file = _open_relative_regular_file(
+            installed_file = _open_installed_payload(
                 installed_descriptor,
-                (name,),
-                label=f"installed payload {name}",
+                name,
+                installed_path=installed_path,
             )
             try:
-                if not _files_equal(staged_file, installed_file):
+                try:
+                    identical = _files_equal(staged_file, installed_file)
+                except OSError as error:
+                    _raise_installed_collision(
+                        installed_path / name,
+                        "payload changed during comparison",
+                        error=error,
+                    )
+                if not identical:
                     raise ArtifactCollisionError(
                         f"YouTube bundle byte collision at {installed_path / name}"
                     )
@@ -569,6 +657,7 @@ def _install_or_reuse(
     destination_path: Path,
     expected_names: tuple[str, ...],
     artifact_version: str,
+    ownership: _StagingOwnership,
 ) -> bool:
     lock_descriptor = _open_destination_lock(
         parent_descriptor,
@@ -576,10 +665,10 @@ def _install_or_reuse(
     )
     try:
         if _entry_exists(parent_descriptor, destination_name):
-            installed_descriptor = _open_directory_at(
+            installed_descriptor = _open_installed_bundle(
                 parent_descriptor,
                 destination_name,
-                label="installed YouTube bundle",
+                installed_path=destination_path,
             )
             try:
                 _require_identical_bundle(
@@ -598,13 +687,14 @@ def _install_or_reuse(
                 src_dir_fd=parent_descriptor,
                 dst_dir_fd=parent_descriptor,
             )
+            ownership.transferred = True
         except OSError:
             if not _entry_exists(parent_descriptor, destination_name):
                 raise
-            installed_descriptor = _open_directory_at(
+            installed_descriptor = _open_installed_bundle(
                 parent_descriptor,
                 destination_name,
-                label="installed YouTube bundle",
+                installed_path=destination_path,
             )
             try:
                 _require_identical_bundle(
@@ -752,7 +842,7 @@ def build_youtube_bundle(
             output_parent_descriptor,
             artifact_version=artifact_version,
         )
-        installed = False
+        ownership = _StagingOwnership()
         try:
             for logical_name in REQUIRED_OUTPUTS:
                 _copy_verified_source(
@@ -781,7 +871,7 @@ def build_youtube_bundle(
             _write_synced(staging_descriptor, "checksums.sha256", checksums)
             expected_names = tuple(sorted((*payload_names, "checksums.sha256")))
             os.fsync(staging_descriptor)
-            installed = _install_or_reuse(
+            _install_or_reuse(
                 parent_descriptor=output_parent_descriptor,
                 staging_descriptor=staging_descriptor,
                 staging_name=staging_name,
@@ -789,9 +879,10 @@ def build_youtube_bundle(
                 destination_path=bundle_dir,
                 expected_names=expected_names,
                 artifact_version=artifact_version,
+                ownership=ownership,
             )
         finally:
-            if not installed:
+            if not ownership.transferred:
                 _cleanup_staging(
                     output_parent_descriptor,
                     staging_descriptor,
