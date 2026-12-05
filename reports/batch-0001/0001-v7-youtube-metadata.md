@@ -30,16 +30,16 @@ Do not copy this internal metadata report.
 
 ## Post-upload read-back
 
-- Checked: `2026-12-05T18:36:07+08:00`
+- Checked: `2026-12-05T19:30:29+08:00`
 - Video ID: `aCEqpUclQ5k`
 - Canonical URL: `https://www.youtube.com/watch?v=aCEqpUclQ5k`
 - Channel ID: `UCXFj9stQjZbQk-qlcUQBvUw` — matches the owner-confirmed target
 - Remote title: `0001 早安` — does not match the approved title
-- Remote description: contains this internal metadata report and therefore does not match the approved public description
+- Remote description: contains the approved public content, but every non-empty line after the first paragraph begins with two extra spaces; it is not a byte-for-byte match for `books/level-0a/batch-0001/0001-asa-desu/youtube/v7/description.txt`
 - Remote visibility: `isUnlisted: false`; the watch page is accessible without authentication — fails the required `unlisted` gate
 - Remote captions: `ja` and `zh-TW` caption tracks are present
 - Remote thumbnail: a YouTube thumbnail is present; the approved custom-thumbnail match could not be established from public metadata
-- Acceptance: failed; `isUnlisted` remains `false` and the remote description remains mismatched; keep the catalog below `youtube_unlisted`
+- Acceptance: failed; `isUnlisted` remains `false` and the remote description has the two-space-per-line mismatch described above; keep the catalog below `youtube_unlisted`
 
 Re-run remote read-back after correcting visibility, title, description, and thumbnail. Do not mark
 the catalog as `youtube_unlisted` until every check passes.
