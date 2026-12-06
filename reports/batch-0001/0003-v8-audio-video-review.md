@@ -13,7 +13,7 @@
 | Current artifact revision | `v8` |
 | Manifest state | `final_qc_passed` |
 | Manifest SHA-256 | `4393a51b0d8c0d4e5109b8af262c793e2cefdacb4da6f8edc64a23384b40f641` |
-| Immutable predecessor | `manifest.json` — `d108cd79b6180ec59dc9a6d2d502d6c7872ccb26dd42858dc33464aa5ef85149` |
+| Immutable predecessor | `manifest.json` — `d108cd79c8b473c3bd99c788bc0679f3469785f29c79fcaddb38befb3c235149` |
 | Input inventory | 35 source and artifact hashes, all independently rehashed |
 | Manifest inventory | 204 outputs; unique logical names and URIs; no mixed-version namespace |
 | Engine | VOICEVOX Nemo `0.26.0` |
