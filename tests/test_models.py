@@ -284,9 +284,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "pan-o-tsukurimasu",
         "パンを つくります",
-        "assets_ready",
-        "books/level-0a/batch-0002/0012-pan-o-tsukurimasu/manifest.json",
-        "4deb335710f3b179bf607a6808c4210c5dd1cc48417fc607a5b5208af439f981",
+        "youtube_public",
+        "books/level-0a/batch-0002/0012-pan-o-tsukurimasu/manifest-v8.json",
+        "8df9456647f46e767924575f6939649a4d4632293c08b3c2e3f48609241f276d",
     ),
     (
         "0013",
