@@ -45,7 +45,6 @@ def _parser() -> argparse.ArgumentParser:
         choices=("private", "unlisted", "public"),
         help="Required with --execute; never inferred from a checklist",
     )
-    parser.add_argument("--expected-channel-id", default=DEFAULT_CHANNEL_ID)
     parser.add_argument("--token-file", type=Path, default=_default_token_path())
     parser.add_argument("--receipt-file", type=Path)
     parser.add_argument(
@@ -76,7 +75,7 @@ def main(argv: Sequence[str] | None = None) -> int:
                     "bundle_fingerprint": plan.fingerprint,
                     "title": plan.title,
                     "captions": [caption.language for caption in plan.captions],
-                    "expected_channel_id": args.expected_channel_id,
+                    "expected_channel_id": DEFAULT_CHANNEL_ID,
                     "client_secrets_validated": str(client_secrets.parent),
                     "receipt_file": str(receipt_path),
                     "remote_mutations": False,
@@ -95,7 +94,6 @@ def main(argv: Sequence[str] | None = None) -> int:
         plan,
         gateway=gateway,
         receipt_path=receipt_path,
-        expected_channel_id=args.expected_channel_id,
         privacy_status=args.privacy_status,
         notify_subscribers=args.notify_subscribers,
     )

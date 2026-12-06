@@ -104,6 +104,12 @@ completed run also reads back the title, description, visibility, channel, categ
 setting, thumbnail presence, and `ja` plus `zh-TW` caption tracks. Never commit the OAuth JSON,
 token, receipts, or generated upload bundles.
 
+The destination channel is fixed in code and cannot be overridden from the command line. A
+per-bundle owner-only lock serializes concurrent invocations. Before creating a video, the command
+writes a durable in-progress claim; if the process loses the remote response before it can record a
+video ID, later runs stop and require checking YouTube Studio before that claim is removed. This
+fail-closed case avoids silently creating a duplicate when the prior remote result is uncertain.
+
 ## Local setup and quality gates
 
 Python 3.12 and [uv](https://docs.astral.sh/uv/) are required. On macOS, keep every computation as

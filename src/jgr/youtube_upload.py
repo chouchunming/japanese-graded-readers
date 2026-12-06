@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import fcntl
 import hashlib
 import importlib
 import json
@@ -8,14 +9,16 @@ import random
 import re
 import tempfile
 import time
-from collections.abc import Callable
+from collections.abc import Callable, Iterator
+from contextlib import contextmanager
 from dataclasses import asdict, dataclass, replace
 from pathlib import Path
 from typing import Any, Literal, Protocol, cast
+from urllib.parse import urlsplit
 
 DEFAULT_CHANNEL_ID = "UCXFj9stQjZbQk-qlcUQBvUw"
 YOUTUBE_SCOPE = "https://www.googleapis.com/auth/youtube.force-ssl"
-TRANSIENT_HTTP_STATUSES = frozenset({500, 502, 503, 504})
+TRANSIENT_HTTP_STATUSES = frozenset({429, 500, 502, 503, 504})
 PrivacyStatus = Literal["private", "unlisted", "public"]
 
 
@@ -40,6 +43,15 @@ class UploadBundle:
 
 
 @dataclass(frozen=True)
+class RemoteCaption:
+    caption_id: str
+    language: str
+    name: str
+    is_draft: bool
+    status: str
+
+
+@dataclass(frozen=True)
 class RemoteVideo:
     video_id: str
     channel_id: str
@@ -49,7 +61,8 @@ class RemoteVideo:
     privacy_status: str
     self_declared_made_for_kids: bool
     has_custom_thumbnail: bool
-    caption_languages: tuple[str, ...]
+    upload_status: str
+    captions: tuple[RemoteCaption, ...]
 
 
 @dataclass(frozen=True)
@@ -206,9 +219,28 @@ def resolve_client_secrets(path: Path) -> Path:
     except (json.JSONDecodeError, UnicodeDecodeError) as error:
         raise ValueError(f"OAuth client secrets file is not valid JSON: {candidate}") from error
     installed = document.get("installed") if isinstance(document, dict) else None
-    required = {"client_id", "client_secret", "auth_uri", "token_uri", "redirect_uris"}
-    if not isinstance(installed, dict) or not required.issubset(installed):
+    if not isinstance(installed, dict):
+        raise ValueError("OAuth Client ID must be configured as a Desktop app")  # noqa: TRY004
+    string_fields = ("client_id", "client_secret", "auth_uri", "token_uri")
+    if any(not isinstance(installed.get(field), str) or not installed[field] for field in string_fields):
+        raise ValueError("OAuth Client ID must contain complete Desktop app credentials")
+    if not cast(str, installed["client_id"]).endswith(".apps.googleusercontent.com"):
         raise ValueError("OAuth Client ID must be configured as a Desktop app")
+    for field in ("auth_uri", "token_uri"):
+        endpoint = urlsplit(cast(str, installed[field]))
+        if endpoint.scheme != "https" or not endpoint.netloc:
+            raise ValueError("OAuth Client ID must contain valid Desktop app HTTPS endpoints")
+    redirect_uris = installed.get("redirect_uris")
+    if not isinstance(redirect_uris, list) or not redirect_uris:
+        raise ValueError("OAuth Client ID must contain a Desktop app loopback redirect URI")
+    loopback_hosts = {"localhost", "127.0.0.1", "::1"}
+    if not any(
+        isinstance(uri, str)
+        and urlsplit(uri).scheme == "http"
+        and urlsplit(uri).hostname in loopback_hosts
+        for uri in redirect_uris
+    ):
+        raise ValueError("OAuth Client ID must contain a Desktop app loopback redirect URI")
     return candidate.resolve()
 
 
@@ -233,7 +265,15 @@ def _http_status(error: BaseException) -> int | None:
 
 
 def _is_transient(error: BaseException) -> bool:
-    return isinstance(error, OSError) or _http_status(error) in TRANSIENT_HTTP_STATUSES
+    is_httplib2_transport = any(
+        base.__name__ == "HttpLib2Error" or base.__module__.split(".", maxsplit=1)[0] == "httplib2"
+        for base in type(error).__mro__
+    )
+    return (
+        isinstance(error, OSError)
+        or is_httplib2_transport
+        or _http_status(error) in TRANSIENT_HTTP_STATUSES
+    )
 
 
 def resumable_upload(
@@ -324,6 +364,28 @@ def write_receipt(path: Path, receipt: UploadReceipt) -> None:
     _atomic_owner_only_text(path, serialized)
 
 
+@contextmanager
+def _receipt_lock(receipt_path: Path) -> Iterator[None]:
+    lock_path = receipt_path.with_name(f"{receipt_path.name}.lock")
+    lock_path.parent.mkdir(parents=True, exist_ok=True)
+    if lock_path.is_symlink():
+        raise ValueError(f"Upload lock must not be a symlink: {lock_path}")
+    flags = os.O_CREAT | os.O_RDWR
+    flags |= getattr(os, "O_CLOEXEC", 0)
+    flags |= getattr(os, "O_NOFOLLOW", 0)
+    try:
+        descriptor = os.open(lock_path, flags, 0o600)
+    except OSError as error:
+        raise ValueError(f"Unable to open safe upload lock: {lock_path}") from error
+    try:
+        os.fchmod(descriptor, 0o600)
+        fcntl.flock(descriptor, fcntl.LOCK_EX)
+        yield
+    finally:
+        fcntl.flock(descriptor, fcntl.LOCK_UN)
+        os.close(descriptor)
+
+
 def _validate_receipt(
     receipt: UploadReceipt,
     *,
@@ -343,11 +405,11 @@ def _validate_remote(
     remote: RemoteVideo,
     *,
     plan: UploadBundle,
-    expected_channel_id: str,
+    receipt: UploadReceipt,
     privacy_status: str,
 ) -> None:
     mismatches: list[str] = []
-    if remote.channel_id != expected_channel_id:
+    if remote.channel_id != DEFAULT_CHANNEL_ID:
         mismatches.append("channel")
     if remote.title != plan.title:
         mismatches.append("title")
@@ -359,13 +421,62 @@ def _validate_remote(
         mismatches.append("privacy")
     if remote.self_declared_made_for_kids:
         mismatches.append("made-for-kids")
+    if remote.upload_status != "processed":
+        mismatches.append(f"upload status {remote.upload_status!r}")
     if not remote.has_custom_thumbnail:
-        mismatches.append("thumbnail")
-    missing_captions = {caption.language for caption in plan.captions} - set(remote.caption_languages)
-    if missing_captions:
-        mismatches.append(f"captions {sorted(missing_captions)}")
+        mismatches.append("custom thumbnail")
+    tracks_by_id = {caption.caption_id: caption for caption in remote.captions}
+    for caption in plan.captions:
+        expected_id = receipt.captions.get(caption.language)
+        track = tracks_by_id.get(expected_id or "")
+        expected_name = f"JGR {caption.language} {plan.fingerprint[:12]}"
+        if track is None:
+            mismatches.append(f"caption {caption.language} ID")
+        elif (
+            track.language != caption.language
+            or track.name != expected_name
+            or track.is_draft
+            or track.status != "serving"
+        ):
+            mismatches.append(f"caption {caption.language} state")
     if mismatches:
         raise ValueError(f"YouTube remote read-back mismatch: {', '.join(mismatches)}")
+
+
+def _validate_remote_identity(
+    remote: RemoteVideo,
+    *,
+    plan: UploadBundle,
+    privacy_status: str,
+) -> None:
+    mismatches: list[str] = []
+    if remote.channel_id != DEFAULT_CHANNEL_ID:
+        mismatches.append("channel")
+    if remote.title != plan.title:
+        mismatches.append("title")
+    if remote.description != plan.description:
+        mismatches.append("description")
+    if remote.category_id != "27":
+        mismatches.append("category")
+    if remote.privacy_status != privacy_status:
+        mismatches.append("privacy")
+    if remote.self_declared_made_for_kids:
+        mismatches.append("made-for-kids")
+    if remote.upload_status not in {"uploaded", "processed"}:
+        mismatches.append(f"upload status {remote.upload_status!r}")
+    if mismatches:
+        raise ValueError(f"YouTube remote read-back mismatch: {', '.join(mismatches)}")
+
+
+def _remote_is_pending(remote: RemoteVideo, *, receipt: UploadReceipt) -> bool:
+    if remote.upload_status == "uploaded" or not remote.has_custom_thumbnail:
+        return True
+    tracks_by_id = {caption.caption_id: caption for caption in remote.captions}
+    for expected_id in receipt.captions.values():
+        track = tracks_by_id.get(expected_id)
+        if track is None or track.status == "syncing":
+            return True
+    return False
 
 
 def upload_bundle(
@@ -373,17 +484,45 @@ def upload_bundle(
     *,
     gateway: YouTubeGateway,
     receipt_path: Path,
-    expected_channel_id: str,
     privacy_status: PrivacyStatus,
     notify_subscribers: bool,
+    readback_attempts: int = 60,
+    readback_delay: float = 5.0,
+    sleep: Callable[[float], None] = time.sleep,
 ) -> UploadReceipt:
     """Upload or resume one bundle and confirm the resulting remote state."""
 
+    if readback_attempts < 1:
+        raise ValueError("readback_attempts must be at least 1")
+    with _receipt_lock(receipt_path):
+        return _upload_bundle_locked(
+            plan,
+            gateway=gateway,
+            receipt_path=receipt_path,
+            privacy_status=privacy_status,
+            notify_subscribers=notify_subscribers,
+            readback_attempts=readback_attempts,
+            readback_delay=readback_delay,
+            sleep=sleep,
+        )
+
+
+def _upload_bundle_locked(
+    plan: UploadBundle,
+    *,
+    gateway: YouTubeGateway,
+    receipt_path: Path,
+    privacy_status: PrivacyStatus,
+    notify_subscribers: bool,
+    readback_attempts: int,
+    readback_delay: float,
+    sleep: Callable[[float], None],
+) -> UploadReceipt:
     authenticated_channel = gateway.authenticated_channel_id()
-    if authenticated_channel != expected_channel_id:
+    if authenticated_channel != DEFAULT_CHANNEL_ID:
         raise ValueError(
             "Authenticated YouTube channel does not match the expected channel: "
-            f"expected {expected_channel_id}, got {authenticated_channel}"
+            f"expected {DEFAULT_CHANNEL_ID}, got {authenticated_channel}"
         )
 
     receipt = read_receipt(receipt_path)
@@ -391,24 +530,31 @@ def upload_bundle(
         _validate_receipt(
             receipt,
             plan=plan,
-            expected_channel_id=expected_channel_id,
+            expected_channel_id=DEFAULT_CHANNEL_ID,
             privacy_status=privacy_status,
         )
+        if not receipt.video_id:
+            raise ValueError(
+                "An in-progress claim exists without a confirmed video ID; inspect YouTube Studio "
+                "before manually removing the receipt"
+            )
     else:
+        receipt = UploadReceipt(
+            bundle_fingerprint=plan.fingerprint,
+            expected_channel_id=DEFAULT_CHANNEL_ID,
+            privacy_status=privacy_status,
+            video_id="",
+            thumbnail_set=False,
+            captions={},
+            complete=False,
+        )
+        write_receipt(receipt_path, receipt)
         video_id = gateway.insert_video(
             plan,
             privacy_status=privacy_status,
             notify_subscribers=notify_subscribers,
         )
-        receipt = UploadReceipt(
-            bundle_fingerprint=plan.fingerprint,
-            expected_channel_id=expected_channel_id,
-            privacy_status=privacy_status,
-            video_id=video_id,
-            thumbnail_set=False,
-            captions={},
-            complete=False,
-        )
+        receipt = replace(receipt, video_id=video_id)
         write_receipt(receipt_path, receipt)
 
     if not receipt.thumbnail_set:
@@ -424,11 +570,19 @@ def upload_bundle(
         receipt = replace(receipt, captions=captions, complete=False)
         write_receipt(receipt_path, receipt)
 
-    remote = gateway.read_back(receipt.video_id)
+    remote: RemoteVideo | None = None
+    for attempt in range(readback_attempts):
+        remote = gateway.read_back(receipt.video_id)
+        _validate_remote_identity(remote, plan=plan, privacy_status=privacy_status)
+        if not _remote_is_pending(remote, receipt=receipt):
+            break
+        if attempt + 1 < readback_attempts:
+            sleep(readback_delay)
+    assert remote is not None
     _validate_remote(
         remote,
         plan=plan,
-        expected_channel_id=expected_channel_id,
+        receipt=receipt,
         privacy_status=privacy_status,
     )
     receipt = replace(receipt, complete=True)
@@ -518,6 +672,8 @@ class GoogleYouTubeGateway:
                 isinstance(snippet, dict)
                 and snippet.get("language") == caption.language
                 and snippet.get("name") == deterministic_name
+                and not bool(snippet.get("isDraft", False))
+                and snippet.get("status") in {"serving", "syncing"}
                 and isinstance(item.get("id"), str)
             ):
                 return cast(str, item["id"])
@@ -548,7 +704,7 @@ class GoogleYouTubeGateway:
 
     def read_back(self, video_id: str) -> RemoteVideo:
         response = _execute_with_backoff(
-            self._service.videos().list(part="snippet,status", id=video_id)
+            self._service.videos().list(part="snippet,status,contentDetails", id=video_id)
         )
         items = response.get("items", [])
         if not isinstance(items, list) or len(items) != 1 or not isinstance(items[0], dict):
@@ -556,21 +712,32 @@ class GoogleYouTubeGateway:
         item = items[0]
         snippet = item.get("snippet", {})
         status = item.get("status", {})
-        if not isinstance(snippet, dict) or not isinstance(status, dict):
+        content_details = item.get("contentDetails", {})
+        if (
+            not isinstance(snippet, dict)
+            or not isinstance(status, dict)
+            or not isinstance(content_details, dict)
+        ):
             raise TypeError("YouTube remote video has an invalid response shape")
         captions = _execute_with_backoff(
-            self._service.captions().list(part="snippet", videoId=video_id)
+            self._service.captions().list(part="id,snippet", videoId=video_id)
         )
-        languages = sorted(
-            {
-                caption_snippet["language"]
-                for caption in captions.get("items", [])
-                if isinstance(caption, dict)
-                and isinstance((caption_snippet := caption.get("snippet")), dict)
-                and isinstance(caption_snippet.get("language"), str)
-            }
-        )
-        thumbnails = snippet.get("thumbnails", {})
+        remote_captions: list[RemoteCaption] = []
+        for caption_item in captions.get("items", []):
+            if not isinstance(caption_item, dict):
+                continue
+            caption_snippet = caption_item.get("snippet")
+            if not isinstance(caption_snippet, dict) or not isinstance(caption_item.get("id"), str):
+                continue
+            remote_captions.append(
+                RemoteCaption(
+                    caption_id=cast(str, caption_item["id"]),
+                    language=str(caption_snippet.get("language", "")),
+                    name=str(caption_snippet.get("name", "")),
+                    is_draft=bool(caption_snippet.get("isDraft", False)),
+                    status=str(caption_snippet.get("status", "")),
+                )
+            )
         return RemoteVideo(
             video_id=video_id,
             channel_id=str(snippet.get("channelId", "")),
@@ -579,8 +746,9 @@ class GoogleYouTubeGateway:
             category_id=str(snippet.get("categoryId", "")),
             privacy_status=str(status.get("privacyStatus", "")),
             self_declared_made_for_kids=bool(status.get("selfDeclaredMadeForKids", False)),
-            has_custom_thumbnail=isinstance(thumbnails, dict) and bool(thumbnails),
-            caption_languages=tuple(languages),
+            has_custom_thumbnail=bool(content_details.get("hasCustomThumbnail", False)),
+            upload_status=str(status.get("uploadStatus", "")),
+            captions=tuple(remote_captions),
         )
 
 

@@ -3,6 +3,10 @@ from __future__ import annotations
 import hashlib
 import json
 import stat
+import subprocess
+import sys
+import threading
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
 from pathlib import Path
 from typing import Any
@@ -11,6 +15,7 @@ import pytest
 
 from jgr.youtube_upload import (
     DEFAULT_CHANNEL_ID,
+    RemoteCaption,
     RemoteVideo,
     UploadReceipt,
     build_video_body,
@@ -133,6 +138,27 @@ def test_resolve_client_secrets_rejects_web_client(tmp_path: Path) -> None:
         resolve_client_secrets(credential)
 
 
+def test_resolve_client_secrets_rejects_empty_desktop_fields(tmp_path: Path) -> None:
+    credential = tmp_path / "client.json"
+    credential.write_text(
+        json.dumps(
+            {
+                "installed": {
+                    "client_id": "",
+                    "client_secret": "",
+                    "auth_uri": "not-a-url",
+                    "token_uri": "",
+                    "redirect_uris": [],
+                }
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    with pytest.raises(ValueError, match="Desktop app"):
+        resolve_client_secrets(credential)
+
+
 def test_build_video_body_sets_explicit_safety_metadata(tmp_path: Path) -> None:
     plan = load_upload_bundle(_make_bundle(tmp_path))
 
@@ -198,6 +224,29 @@ def test_resumable_upload_does_not_retry_permanent_error() -> None:
         resumable_upload(request, sleep=lambda _: None, random_value=lambda: 0.0)
 
 
+def test_resumable_upload_retries_rate_limit_response() -> None:
+    request = _ResumableRequest([_TransientError(429), {"id": "video-123"}])
+    delays: list[float] = []
+
+    assert resumable_upload(
+        request,
+        sleep=delays.append,
+        random_value=lambda: 0.5,
+    ) == {"id": "video-123"}
+    assert delays == [1.0]
+
+
+def test_resumable_upload_retries_httplib2_transport_error() -> None:
+    transport_error = type("ServerNotFoundError", (Exception,), {"__module__": "httplib2"})
+    request = _ResumableRequest([transport_error(), {"id": "video-123"}])
+
+    assert resumable_upload(
+        request,
+        sleep=lambda _: None,
+        random_value=lambda: 0.0,
+    ) == {"id": "video-123"}
+
+
 def test_receipt_round_trip_is_owner_only_and_rejects_symlink(tmp_path: Path) -> None:
     path = tmp_path / "receipts/0004-v8.json"
     receipt = UploadReceipt(
@@ -260,7 +309,17 @@ class _FakeGateway:
             privacy_status="public",
             self_declared_made_for_kids=False,
             has_custom_thumbnail=True,
-            caption_languages=("ja", "zh-TW"),
+            upload_status="processed",
+            captions=tuple(
+                RemoteCaption(
+                    caption_id=f"caption-{caption.language}",
+                    language=caption.language,
+                    name=f"JGR {caption.language} {self.plan.fingerprint[:12]}",
+                    is_draft=False,
+                    status="serving",
+                )
+                for caption in self.plan.captions
+            ),
         )
 
 
@@ -273,7 +332,6 @@ def test_upload_bundle_writes_receipt_and_reuses_video_id(tmp_path: Path) -> Non
         plan,
         gateway=gateway,
         receipt_path=receipt_path,
-        expected_channel_id=DEFAULT_CHANNEL_ID,
         privacy_status="public",
         notify_subscribers=False,
     )
@@ -281,7 +339,6 @@ def test_upload_bundle_writes_receipt_and_reuses_video_id(tmp_path: Path) -> Non
         plan,
         gateway=gateway,
         receipt_path=receipt_path,
-        expected_channel_id=DEFAULT_CHANNEL_ID,
         privacy_status="public",
         notify_subscribers=False,
     )
@@ -315,7 +372,6 @@ def test_upload_bundle_resumes_partial_receipt_without_new_video(tmp_path: Path)
         plan,
         gateway=gateway,
         receipt_path=receipt_path,
-        expected_channel_id=DEFAULT_CHANNEL_ID,
         privacy_status="public",
         notify_subscribers=False,
     )
@@ -335,7 +391,6 @@ def test_upload_bundle_fails_before_insert_for_wrong_channel(tmp_path: Path) -> 
             plan,
             gateway=gateway,
             receipt_path=tmp_path / "receipt.json",
-            expected_channel_id=DEFAULT_CHANNEL_ID,
             privacy_status="public",
             notify_subscribers=False,
         )
@@ -362,7 +417,6 @@ def test_upload_bundle_rejects_receipt_for_different_bundle(tmp_path: Path) -> N
             plan,
             gateway=_FakeGateway(plan),
             receipt_path=receipt_path,
-            expected_channel_id=DEFAULT_CHANNEL_ID,
             privacy_status="public",
             notify_subscribers=False,
         )
@@ -387,7 +441,6 @@ def test_upload_bundle_rejects_receipt_visibility_change(tmp_path: Path) -> None
             plan,
             gateway=_FakeGateway(plan),
             receipt_path=receipt_path,
-            expected_channel_id=DEFAULT_CHANNEL_ID,
             privacy_status="public",
             notify_subscribers=False,
         )
@@ -401,7 +454,6 @@ def test_completed_receipt_still_requires_matching_remote_readback(tmp_path: Pat
         plan,
         gateway=gateway,
         receipt_path=receipt_path,
-        expected_channel_id=DEFAULT_CHANNEL_ID,
         privacy_status="public",
         notify_subscribers=False,
     )
@@ -413,7 +465,165 @@ def test_completed_receipt_still_requires_matching_remote_readback(tmp_path: Pat
             plan,
             gateway=gateway,
             receipt_path=receipt_path,
-            expected_channel_id=DEFAULT_CHANNEL_ID,
             privacy_status="public",
             notify_subscribers=False,
         )
+
+
+def test_upload_bundle_serializes_concurrent_insertions(tmp_path: Path) -> None:
+    plan = load_upload_bundle(_make_bundle(tmp_path))
+    receipt_path = tmp_path / "receipt.json"
+    gateway = _FakeGateway(plan)
+    first_insert_started = threading.Event()
+    release_first_insert = threading.Event()
+    original_insert = gateway.insert_video
+
+    def blocked_insert(*args: Any, **kwargs: Any) -> str:
+        first_insert_started.set()
+        assert release_first_insert.wait(timeout=5)
+        return original_insert(*args, **kwargs)
+
+    gateway.insert_video = blocked_insert  # type: ignore[method-assign]
+
+    def run() -> UploadReceipt:
+        return upload_bundle(
+            plan,
+            gateway=gateway,
+            receipt_path=receipt_path,
+            privacy_status="public",
+            notify_subscribers=False,
+        )
+
+    with ThreadPoolExecutor(max_workers=2) as executor:
+        first = executor.submit(run)
+        assert first_insert_started.wait(timeout=5)
+        second = executor.submit(run)
+        release_first_insert.set()
+        assert first.result(timeout=5).complete is True
+        assert second.result(timeout=5).complete is True
+
+    assert gateway.insert_calls == 1
+
+
+def test_upload_bundle_leaves_fail_closed_claim_when_insert_result_is_uncertain(
+    tmp_path: Path,
+) -> None:
+    plan = load_upload_bundle(_make_bundle(tmp_path))
+    receipt_path = tmp_path / "receipt.json"
+    first_gateway = _FakeGateway(plan)
+
+    def uncertain_insert(*args: Any, **kwargs: Any) -> str:
+        del args, kwargs
+        first_gateway.insert_calls += 1
+        raise ConnectionError("response lost after remote mutation")
+
+    first_gateway.insert_video = uncertain_insert  # type: ignore[method-assign]
+    with pytest.raises(ConnectionError):
+        upload_bundle(
+            plan,
+            gateway=first_gateway,
+            receipt_path=receipt_path,
+            privacy_status="public",
+            notify_subscribers=False,
+        )
+
+    second_gateway = _FakeGateway(plan)
+    with pytest.raises(ValueError, match="in-progress claim"):
+        upload_bundle(
+            plan,
+            gateway=second_gateway,
+            receipt_path=receipt_path,
+            privacy_status="public",
+            notify_subscribers=False,
+        )
+    assert second_gateway.insert_calls == 0
+
+
+class _EventuallyReadyGateway(_FakeGateway):
+    def __init__(self, plan: Any) -> None:
+        super().__init__(plan)
+        self.read_calls = 0
+
+    def read_back(self, video_id: str) -> RemoteVideo:
+        remote = super().read_back(video_id)
+        self.read_calls += 1
+        if self.read_calls == 1:
+            return replace(
+                remote,
+                upload_status="uploaded",
+                has_custom_thumbnail=False,
+                captions=tuple(replace(caption, status="syncing") for caption in remote.captions),
+            )
+        return remote
+
+
+def test_upload_bundle_polls_until_processing_thumbnail_and_captions_are_ready(
+    tmp_path: Path,
+) -> None:
+    plan = load_upload_bundle(_make_bundle(tmp_path))
+    gateway = _EventuallyReadyGateway(plan)
+    delays: list[float] = []
+
+    result = upload_bundle(
+        plan,
+        gateway=gateway,
+        receipt_path=tmp_path / "receipt.json",
+        privacy_status="public",
+        notify_subscribers=False,
+        readback_attempts=2,
+        readback_delay=0.25,
+        sleep=delays.append,
+    )
+
+    assert result.complete is True
+    assert gateway.read_calls == 2
+    assert delays == [0.25]
+
+
+def test_upload_bundle_rejects_wrong_caption_id_even_when_language_matches(
+    tmp_path: Path,
+) -> None:
+    plan = load_upload_bundle(_make_bundle(tmp_path))
+    gateway = _FakeGateway(plan)
+    original_read_back = gateway.read_back
+
+    def wrong_caption(video_id: str) -> RemoteVideo:
+        remote = original_read_back(video_id)
+        return replace(
+            remote,
+            captions=(replace(remote.captions[0], caption_id="stale-caption"), *remote.captions[1:]),
+        )
+
+    gateway.read_back = wrong_caption  # type: ignore[method-assign]
+    with pytest.raises(ValueError, match="caption"):
+        upload_bundle(
+            plan,
+            gateway=gateway,
+            receipt_path=tmp_path / "receipt.json",
+            privacy_status="public",
+            notify_subscribers=False,
+            readback_attempts=1,
+            sleep=lambda _: None,
+        )
+
+
+def test_script_does_not_allow_expected_channel_override() -> None:
+    script = Path(__file__).parents[1] / "scripts/upload_youtube.py"
+
+    result = subprocess.run(
+        [
+            sys.executable,
+            str(script),
+            "/unused/bundle",
+            "--client-secrets",
+            "/unused/oauth.json",
+            "--expected-channel-id",
+            "another-channel",
+        ],
+        capture_output=True,
+        check=False,
+        text=True,
+    )
+
+    assert result.returncode == 2
+    assert "unrecognized arguments: --expected-channel-id another-channel" in result.stderr
