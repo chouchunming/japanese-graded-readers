@@ -6,9 +6,9 @@
 
 *Mina wa daidokoro de ocha o tsukurimasu.*
 
-お茶（おちゃ）とお湯（おゆ）を机（つくえ）に置きます。（おきます）
+お茶（おちゃ）と急須（きゅうす）とお湯（おゆ）をお盆（おぼん）に置きます。（おきます）
 
-*ocha to oyu o tsukue ni okimasu.*
+*ocha to kyūsu to oyu o obon ni okimasu.*
 
 ## s02
 
@@ -42,9 +42,9 @@
 
 ## s05
 
-お茶（おちゃ）を三つ（みっつ）のコップに入れます。（いれます）
+お茶（おちゃ）を三つ（みっつ）のコップに注ぎます。（そそぎます）
 
-*ocha o mittsu no koppu ni iremasu.*
+*ocha o mittsu no koppu ni sosogimasu.*
 
 お茶（おちゃ）は温かい（あたたかい）です。
 

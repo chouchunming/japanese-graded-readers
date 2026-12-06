@@ -20,6 +20,7 @@ from jgr.validation import count_japanese_characters
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 BATCH_ROOT = PROJECT_ROOT / "books/level-0a/batch-0001"
 BATCH_0002_ROOT = PROJECT_ROOT / "books/level-0a/batch-0002"
+BATCH_0002_REPORT_ROOT = PROJECT_ROOT / "reports/batch-0002"
 PATTERN_MAP = PROJECT_ROOT / "docs/content/batch-0002-pattern-map.md"
 REGISTERED_SPEAKERS = {"narrator", "mina", "yuki", "ken", "mugi"}
 
@@ -128,7 +129,7 @@ BATCH_0002_CONTRACTS = {
     "0017-atarashii-kutsu": (18, "17900af7669ba6846609e73fa2026514597bfa78c46c5ebb85a41dd9a34ba858"),
     "0018-omoi-kaban": (16, "7ddaf2e66aefddf529e14a094534f2281450fd6e56aeb37a657a2e5ce6251b00"),
     "0019-yoru-no-sanpo": (18, "f9de82189b305d536d7942f4c0ab6965f3a3a2ce4d39faaeffae40a24ca6db0f"),
-    "0020-ocha-o-nomimashou": (16, "ea1e2b609fa976fe3247b3f7eeaf2e2ea5fbb918120c2a9d0de334333ec7d212"),
+    "0020-ocha-o-nomimashou": (16, "271aae4b0a84798d80e45a850cc1d04070d1114b59b16e1a468cfc09079c922a"),
 }
 
 BATCH_0002_GRAMMAR_WITNESSES = {
@@ -234,6 +235,38 @@ def test_batch_0002_required_grammar_has_canonical_line_witnesses(
             f"{book.id} {grammar_id} witness {line_id} no longer matches "
             f"{japanese_pattern!r}: {line.display_text!r}"
         )
+
+
+def test_batch_0002_tea_staging_keeps_tray_teapot_and_pouring_coherent() -> None:
+    book = load_book(BATCH_0002_ROOT / "0020-ocha-o-nomimashou/book.yaml")
+    scenes_by_id = {scene.id: scene for scene in book.scenes}
+    lines_by_id = {
+        line.id: line
+        for scene in book.scenes
+        for line in scene.lines
+    }
+    exceptions = {
+        exception.lemma: exception.supporting_scene_ids
+        for exception in book.lexical_exceptions
+    }
+
+    assert lines_by_id["s01-l02"].display_text == "お茶と急須とお湯をお盆に置きます。"
+    assert lines_by_id["s01-l02"].translation_zh_tw == "她把茶葉、茶壺和熱水放到托盤上。"
+    assert lines_by_id["s05-l01"].display_text == "お茶を三つのコップに注ぎます。"
+    assert "托盤" in scenes_by_id["s01"].visual_zh_tw
+    assert "teapot" in scenes_by_id["s01"].image_prompt_en
+    assert "tray" in scenes_by_id["s01"].image_prompt_en
+    assert "s01" in exceptions["急須"]
+    assert "s01" in exceptions["お盆"]
+
+
+def test_batch_0002_reports_do_not_contain_known_zh_tw_typo() -> None:
+    report = (BATCH_0002_REPORT_ROOT / "0016-content-review.md").read_text(
+        encoding="utf-8"
+    )
+
+    assert "陬述" not in report
+    assert "敘述" in report
 
 
 @pytest.mark.parametrize(("directory_name", "design"), BATCH_0002_DESIGN.items())

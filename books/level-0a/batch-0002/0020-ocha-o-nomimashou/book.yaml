@@ -78,8 +78,8 @@ lexical_exceptions:
     supporting_scene_ids: ["s03"]
   -
     lemma: "注ぐ"
-    reason: "熱水從壺中倒入茶壺的單一水流支援動作"
-    supporting_scene_ids: ["s04"]
+    reason: "熱水倒入急須與茶倒入三個杯子的水流都清楚可見"
+    supporting_scene_ids: ["s04", "s05"]
   -
     lemma: "つ"
     reason: "三個杯子有嚴格可見數量"
@@ -89,9 +89,9 @@ lexical_exceptions:
     reason: "茶葉、茶壺、三杯茶與共同飲用從準備到結尾持續可見"
     supporting_scene_ids: ["s01", "s02", "s04", "s05", "s06", "s08"]
   -
-    lemma: "入れる"
-    reason: "三杯茶的倒入結果以杯中液面與茶氣清楚呈現"
-    supporting_scene_ids: ["s05"]
+    lemma: "お盆"
+    reason: "茶葉、急須與熱水壺在同一托盤上準備"
+    supporting_scene_ids: ["s01"]
   -
     lemma: "こと"
     reason: "桌上的書與購物袋作為當日話題的可視提示"
@@ -162,6 +162,15 @@ scenes:
             romaji: "to"
             space_after: true
           -
+            text: "急須"
+            reading: "きゅうす"
+            romaji: "kyūsu"
+            space_after: true
+          -
+            text: "と"
+            romaji: "to"
+            space_after: true
+          -
             text: "お湯"
             reading: "おゆ"
             romaji: "oyu"
@@ -171,9 +180,9 @@ scenes:
             romaji: "o"
             space_after: true
           -
-            text: "机"
-            reading: "つくえ"
-            romaji: "tsukue"
+            text: "お盆"
+            reading: "おぼん"
+            romaji: "obon"
             space_after: true
           -
             text: "に"
@@ -183,9 +192,9 @@ scenes:
             text: "置きます。"
             reading: "おきます"
             romaji: "okimasu."
-        spoken: "おちゃとおゆをつくえにおきます。"
-        romaji: "ocha to oyu o tsukue ni okimasu."
-        translation_zh_tw: "她把茶和熱水放在桌上。"
+        spoken: "おちゃときゅうすとおゆをおぼんにおきます。"
+        romaji: "ocha to kyūsu to oyu o obon ni okimasu."
+        translation_zh_tw: "她把茶葉、茶壺和熱水放到托盤上。"
   -
     id: "s02"
     image: "images/0020/s02.webp"
@@ -471,11 +480,11 @@ scenes:
             romaji: "ni"
             space_after: true
           -
-            text: "入れます。"
-            reading: "いれます"
-            romaji: "iremasu."
-        spoken: "おちゃをみっつのコップにいれます。"
-        romaji: "ocha o mittsu no koppu ni iremasu."
+            text: "注ぎます。"
+            reading: "そそぎます"
+            romaji: "sosogimasu."
+        spoken: "おちゃをみっつのコップにそそぎます。"
+        romaji: "ocha o mittsu no koppu ni sosogimasu."
         translation_zh_tw: "把茶倒入三只杯子裡。"
       -
         id: "s05-l02"
