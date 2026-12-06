@@ -284,8 +284,7 @@ class CatalogEntry(FrozenModel):
 
 
 class Catalog(FrozenModel):
-    schema_version: int = Field(default=1, ge=1)
-    batch: str
+    schema_version: Literal[2] = 2
     books: tuple[CatalogEntry, ...] = ()
 
 

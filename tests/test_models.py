@@ -156,6 +156,142 @@ for item in VALID_V3_BOOK["vocabulary"][1:]:
         {"text": item["surface"], "reading": item["reading"], "romaji": item["romaji"]}
     ]
 
+CATALOG_PROJECTION_FIELDS = (
+    "id",
+    "batch",
+    "slug",
+    "state",
+    "manifest",
+    "manifest_sha256",
+)
+
+BATCH_0001_CATALOG_PROJECTION = (
+    (
+        "0001",
+        "batch-0001",
+        "asa-desu",
+        "final_qc_passed",
+        "books/level-0a/batch-0001/0001-asa-desu/manifest-v7.json",
+        "674a10c2745a73e86f4b8f0e819c124503c0ae86e931bd6d150ba12a22a49f99",
+    ),
+    (
+        "0002",
+        "batch-0001",
+        "aoi-kasa",
+        "final_qc_passed",
+        "books/level-0a/batch-0001/0002-aoi-kasa/manifest-v8.json",
+        "5bde97ebdc319da80f226759d65971e564388ceaaf1ca4f0fb70c2f5cae99736",
+    ),
+    (
+        "0003",
+        "batch-0001",
+        "eki-de",
+        "final_qc_passed",
+        "books/level-0a/batch-0001/0003-eki-de/manifest-v8.json",
+        "4393a51b0d8c0d4e5109b8af262c793e2cefdacb4da6f8edc64a23384b40f641",
+    ),
+    (
+        "0004",
+        "batch-0001",
+        "coffee-o-kudasai",
+        "final_qc_passed",
+        "books/level-0a/batch-0001/0004-coffee-o-kudasai/manifest-v8.json",
+        "61464224aa50eb3f519b91e2351070708ee234106dd3e45a08461b9d72d55fd0",
+    ),
+    (
+        "0005",
+        "batch-0001",
+        "neko-wa-doko",
+        "final_qc_passed",
+        "books/level-0a/batch-0001/0005-neko-wa-doko/manifest-v8.json",
+        "9c4c15dee6cddab5fafd612e026310cd2de0e926ac6258880caf2c515b5151f2",
+    ),
+    (
+        "0006",
+        "batch-0001",
+        "super-de",
+        "final_qc_passed",
+        "books/level-0a/batch-0001/0006-super-de/manifest-v8.json",
+        "500772bc269214b25c64200c65ea3c11ffb71be41cf9c687b86510f8e53f0afc",
+    ),
+    (
+        "0007",
+        "batch-0001",
+        "kyou-wa-yasumi",
+        "final_qc_passed",
+        "books/level-0a/batch-0001/0007-kyou-wa-yasumi/manifest-v8.json",
+        "4876faa6bea4b590e225dda962f2513e32ed911d7c9ca4ee26dc4f9a2743ec05",
+    ),
+    (
+        "0008",
+        "batch-0001",
+        "shashin-o-torimasu",
+        "final_qc_passed",
+        "books/level-0a/batch-0001/0008-shashin-o-torimasu/manifest-v8.json",
+        "827f23e2c5d11d9d1b8ea23219c974b8cd0f77af38af9b260f7a588623e6ec0f",
+    ),
+    (
+        "0009",
+        "batch-0001",
+        "sanji-ni-kimasu",
+        "final_qc_passed",
+        "books/level-0a/batch-0001/0009-sanji-ni-kimasu/manifest-v8.json",
+        "849176867e11b6d34e6192ebe5fc68dcf2fdcbc6e79628655e5e5ab2af88d8f2",
+    ),
+    (
+        "0010",
+        "batch-0001",
+        "aoi-shiori",
+        "final_qc_passed",
+        "books/level-0a/batch-0001/0010-aoi-shiori/manifest-v8.json",
+        "043161cfefb1959b67965b11120834db36ad5ba26d22345b3400216b1cd2cf28",
+    ),
+)
+
+VALID_SCHEMA_TWO_CATALOG: dict[str, Any] = {
+    "schema_version": 2,
+    "books": [
+        {
+            "id": "0099",
+            "batch": "batch-0099",
+            "level": "0A",
+            "slug": "schema-two-fixture",
+            "title": "スキーマ2",
+            "state": "youtube_public",
+            "book_dir": "books/level-0a/batch-0099/0099-schema-two-fixture",
+            "manifest": (
+                "books/level-0a/batch-0099/0099-schema-two-fixture/manifest-v1.json"
+            ),
+            "manifest_sha256": "a" * 64,
+        }
+    ],
+}
+
+VALID_SCHEMA_TWO_CATALOG_PROJECTION = (
+    (
+        "0099",
+        "batch-0099",
+        "schema-two-fixture",
+        "youtube_public",
+        "books/level-0a/batch-0099/0099-schema-two-fixture/manifest-v1.json",
+        "a" * 64,
+    ),
+)
+
+
+def _catalog_projection(value: dict[str, Any]) -> tuple[tuple[Any, ...], ...]:
+    return tuple(
+        tuple(entry.get(field) for field in CATALOG_PROJECTION_FIELDS)
+        for entry in value["books"]
+    )
+
+
+def _assert_catalog_projection(
+    value: dict[str, Any], expected: tuple[tuple[Any, ...], ...]
+) -> None:
+    assert value.get("schema_version") == 2
+    assert _catalog_projection(value) == expected
+
 
 def test_valid_book_exposes_display_text() -> None:
     book = BookSpec.model_validate(VALID_BOOK)
@@ -587,6 +723,50 @@ def test_build_manifest_rejects_unknown_schema_versions() -> None:
         BuildManifest(schema_version=3, book_id="0001")
 
 
+def test_catalog_accepts_exactly_schema_two_without_top_level_batch() -> None:
+    catalog = Catalog.model_validate(VALID_SCHEMA_TWO_CATALOG)
+
+    assert catalog.schema_version == 2
+    assert catalog.books[0].batch == "batch-0099"
+
+    schema_one = deepcopy(VALID_SCHEMA_TWO_CATALOG)
+    schema_one["schema_version"] = 1
+    with pytest.raises(ValidationError, match="Input should be 2"):
+        Catalog.model_validate(schema_one)
+
+    top_level_batch = deepcopy(VALID_SCHEMA_TWO_CATALOG)
+    top_level_batch["batch"] = "batch-0099"
+    with pytest.raises(ValidationError, match="Extra inputs are not permitted"):
+        Catalog.model_validate(top_level_batch)
+
+
+@pytest.mark.parametrize(
+    ("entry_level", "deleted_fields"),
+    [
+        (False, ("schema_version",)),
+        (True, ("batch",)),
+        (True, ("manifest", "manifest_sha256")),
+        (True, ("state",)),
+    ],
+    ids=[
+        "schema-version",
+        "entry-batch",
+        "manifest-tracking",
+        "youtube-public-state",
+    ],
+)
+def test_schema_two_catalog_projection_detects_deleted_release_evidence(
+    entry_level: bool, deleted_fields: tuple[str, ...]
+) -> None:
+    value = deepcopy(VALID_SCHEMA_TWO_CATALOG)
+    target = value["books"][0] if entry_level else value
+    for field in deleted_fields:
+        target.pop(field)
+
+    with pytest.raises(AssertionError):
+        _assert_catalog_projection(value, VALID_SCHEMA_TWO_CATALOG_PROJECTION)
+
+
 def test_assets_ready_catalog_entry_requires_complete_tracking_fields() -> None:
     value = {
         "id": "0001",
@@ -636,9 +816,10 @@ def test_youtube_public_catalog_entry_requires_complete_tracking_fields() -> Non
 
 def test_committed_catalog_entries_have_truthful_revision_tracking() -> None:
     project_root = Path(__file__).resolve().parents[1]
-    catalog = Catalog.model_validate(
-        yaml.safe_load((project_root / "catalog/books.yaml").read_text())
-    )
+    raw_catalog = yaml.safe_load((project_root / "catalog/books.yaml").read_text())
+    _assert_catalog_projection(raw_catalog, BATCH_0001_CATALOG_PROJECTION)
+
+    catalog = Catalog.model_validate(raw_catalog)
     assert [entry.id for entry in catalog.books] == [f"{index:04}" for index in range(1, 11)]
     for entry in catalog.books:
         if entry.manifest is None:

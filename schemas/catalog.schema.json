@@ -94,10 +94,6 @@
   },
   "additionalProperties": false,
   "properties": {
-    "batch": {
-      "title": "Batch",
-      "type": "string"
-    },
     "books": {
       "default": [],
       "items": {
@@ -107,15 +103,12 @@
       "type": "array"
     },
     "schema_version": {
-      "default": 1,
-      "minimum": 1,
+      "const": 2,
+      "default": 2,
       "title": "Schema Version",
       "type": "integer"
     }
   },
-  "required": [
-    "batch"
-  ],
   "title": "Catalog",
   "type": "object"
 }
