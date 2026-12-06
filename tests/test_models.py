@@ -294,9 +294,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "bus-wa-mada",
         "バスは まだ？",
-        "assets_ready",
-        "books/level-0a/batch-0002/0013-bus-wa-mada/manifest.json",
-        "25104bf6e22a49c937f234a07c2f57bf06dc2c9f2515b56a3fa685e113f40424",
+        "youtube_public",
+        "books/level-0a/batch-0002/0013-bus-wa-mada/manifest-v8.json",
+        "84cc1314cb25afd10f9efad9a9125d414f4f479421f01b63c71a69c4182b3129",
     ),
     (
         "0014",
