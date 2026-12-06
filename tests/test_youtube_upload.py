@@ -159,6 +159,18 @@ def test_resolve_client_secrets_rejects_empty_desktop_fields(tmp_path: Path) -> 
         resolve_client_secrets(credential)
 
 
+def test_resolve_client_secrets_rejects_non_google_oauth_endpoints(tmp_path: Path) -> None:
+    credential = tmp_path / "client.json"
+    _client_secrets(credential)
+    document = json.loads(credential.read_text(encoding="utf-8"))
+    document["installed"]["auth_uri"] = "https://evil.example/authorize"
+    document["installed"]["token_uri"] = "https://evil.example/token"
+    credential.write_text(json.dumps(document), encoding="utf-8")
+
+    with pytest.raises(ValueError, match="Google Desktop app endpoints"):
+        resolve_client_secrets(credential)
+
+
 def test_build_video_body_sets_explicit_safety_metadata(tmp_path: Path) -> None:
     plan = load_upload_bundle(_make_bundle(tmp_path))
 
@@ -607,7 +619,14 @@ def test_upload_bundle_rejects_wrong_caption_id_even_when_language_matches(
         )
 
 
-def test_script_does_not_allow_expected_channel_override() -> None:
+@pytest.mark.parametrize(
+    ("option", "value"),
+    [
+        ("--expected-channel-id", "another-channel"),
+        ("--receipt-file", "/tmp/alternate-receipt.json"),
+    ],
+)
+def test_script_does_not_allow_identity_or_receipt_override(option: str, value: str) -> None:
     script = Path(__file__).parents[1] / "scripts/upload_youtube.py"
 
     result = subprocess.run(
@@ -617,8 +636,8 @@ def test_script_does_not_allow_expected_channel_override() -> None:
             "/unused/bundle",
             "--client-secrets",
             "/unused/oauth.json",
-            "--expected-channel-id",
-            "another-channel",
+            option,
+            value,
         ],
         capture_output=True,
         check=False,
@@ -626,4 +645,4 @@ def test_script_does_not_allow_expected_channel_override() -> None:
     )
 
     assert result.returncode == 2
-    assert "unrecognized arguments: --expected-channel-id another-channel" in result.stderr
+    assert f"unrecognized arguments: {option} {value}" in result.stderr

@@ -46,7 +46,6 @@ def _parser() -> argparse.ArgumentParser:
         help="Required with --execute; never inferred from a checklist",
     )
     parser.add_argument("--token-file", type=Path, default=_default_token_path())
-    parser.add_argument("--receipt-file", type=Path)
     parser.add_argument(
         "--notify-subscribers",
         action="store_true",
@@ -60,9 +59,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     args = parser.parse_args(argv)
     plan = load_upload_bundle(args.bundle_dir)
     client_secrets = resolve_client_secrets(args.client_secrets)
-    receipt_path = args.receipt_file or _default_receipt_path(
-        args.bundle_dir, plan.book_id, plan.artifact_version
-    )
+    receipt_path = _default_receipt_path(args.bundle_dir, plan.book_id, plan.artifact_version)
 
     if not args.execute:
         print(

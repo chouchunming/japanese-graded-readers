@@ -226,10 +226,12 @@ def resolve_client_secrets(path: Path) -> Path:
         raise ValueError("OAuth Client ID must contain complete Desktop app credentials")
     if not cast(str, installed["client_id"]).endswith(".apps.googleusercontent.com"):
         raise ValueError("OAuth Client ID must be configured as a Desktop app")
-    for field in ("auth_uri", "token_uri"):
-        endpoint = urlsplit(cast(str, installed[field]))
-        if endpoint.scheme != "https" or not endpoint.netloc:
-            raise ValueError("OAuth Client ID must contain valid Desktop app HTTPS endpoints")
+    official_endpoints = {
+        "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+        "token_uri": "https://oauth2.googleapis.com/token",
+    }
+    if any(installed[field] != endpoint for field, endpoint in official_endpoints.items()):
+        raise ValueError("OAuth Client ID must contain the official Google Desktop app endpoints")
     redirect_uris = installed.get("redirect_uris")
     if not isinstance(redirect_uris, list) or not redirect_uris:
         raise ValueError("OAuth Client ID must contain a Desktop app loopback redirect URI")
