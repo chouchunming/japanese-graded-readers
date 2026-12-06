@@ -12,10 +12,10 @@ candidate is historical because its source snapshot omitted the alignment implem
 v4 and v5 also remain historical revisions. Book `0001` is publicly accessible with the approved
 title, owner-confirmed v7 thumbnail, and `ja` plus `zh-TW` caption tracks. Its remote description
 retains two leading spaces on each non-empty line after the first paragraph, so it is not recorded
-as a byte-exact match to the tracked public copy. Book `0002` has accepted immutable v8 media that
-passed automated and original-resolution visual QA, including an engine-off immutable-reuse check;
-owner review and publication remain pending. Books `0003`–`0010` have no generated media; v8
-remains their future initial media rollout format. The disclosure policy in the per-book
+as a byte-exact match to the tracked public copy. Books `0002`–`0010` have accepted immutable v8
+media that passed automated and original-resolution visual QA, including engine-off immutable-reuse
+checks. Their verified local YouTube bundles are assembled under the common `output/youtube/` root;
+owner review and remote publication verification remain separate gates. The disclosure policy in the per-book
 YouTube metadata identifies the work as a Japanese self-study project that may contain errors and
 invites viewers to report specific issues for correction; it does not imply professional language
 review.
@@ -65,7 +65,50 @@ binaries, and large media must never be committed.
 
 Upload-ready copies are assembled under `output/youtube/` from accepted manifests and tracked
 `title.txt` and `description.txt` sources. These bundles are local deliverables ignored by Git.
-The owner must review the final video and bundle before a manual public upload.
+The owner must review the final video and bundle before a public upload.
+
+## YouTube upload automation
+
+Install the optional official Google client libraries once:
+
+```bash
+caffeinate -i -m uv sync --frozen --dev --extra youtube
+```
+
+Always run a local validation first. Dry-run is the default and performs no OAuth login or remote
+mutation:
+
+```bash
+caffeinate -i -m uv run python scripts/upload_youtube.py \
+  output/youtube/batch-0001/0004-coffee-o-kudasai/v8 \
+  --client-secrets /path/to/oauth-client-directory
+```
+
+After reviewing the printed plan, explicitly choose the visibility to upload or resume the same
+bundle. This example reflects the owner-authorized public visibility and leaves subscriber
+notifications disabled:
+
+```bash
+caffeinate -i -m uv run --extra youtube python scripts/upload_youtube.py \
+  output/youtube/batch-0001/0004-coffee-o-kudasai/v8 \
+  --client-secrets /path/to/oauth-client-directory \
+  --execute \
+  --privacy-status public
+```
+
+The first execution opens Google's Desktop OAuth consent flow. Its refresh token is stored outside
+the repository with owner-only permissions. A bundle-specific, ignored receipt records the video,
+thumbnail, and caption IDs so an interrupted command resumes instead of routinely creating a
+second video. Every run checks the bundle checksums and authenticated channel before mutation; a
+completed run also reads back the title, description, visibility, channel, category, audience
+setting, thumbnail presence, and `ja` plus `zh-TW` caption tracks. Never commit the OAuth JSON,
+token, receipts, or generated upload bundles.
+
+The destination channel is fixed in code and cannot be overridden from the command line. A
+per-bundle owner-only lock serializes concurrent invocations. Before creating a video, the command
+writes a durable in-progress claim; if the process loses the remote response before it can record a
+video ID, later runs stop and require checking YouTube Studio before that claim is removed. This
+fail-closed case avoids silently creating a duplicate when the prior remote result is uncertain.
 
 ## Local setup and quality gates
 
@@ -97,13 +140,13 @@ uv run jgr schema check --json
 uv run jgr manifest show path/to/build-manifest.json --json
 ```
 
-With the pinned Nemo engine available, build book `0002` in its immutable v8 namespace from the
+With the pinned Nemo engine available, build book `0003` in its immutable v8 namespace from the
 repository root and emit stable JSON with the following command. Repeating it against the completed
 v8 artifact set performs a verified idempotent reuse and does not create a new revision.
 
 ```bash
 caffeinate -i -m uv run jgr media build \
-  books/level-0a/batch-0001/0002-aoi-kasa \
+  books/level-0a/batch-0001/0003-eki-de \
   --artifact-root /absolute/path/to/batch-0001-artifacts \
   --artifact-version v8 \
   --base-url http://127.0.0.1:50121 \
@@ -112,7 +155,7 @@ caffeinate -i -m uv run jgr media build \
 ```
 
 The media command accepts immutable `v4`, `v5`, `v6`, `v7`, and `v8` revisions. Book `0001` uses
-accepted v7 media and book `0002` uses accepted v8 media; books `0003`–`0010` remain unrendered. It
+accepted v7 media and books `0002`–`0010` use accepted v8 media. It
 writes versioned source and normalized audio with linked query provenance, frames, subtitles,
 thumbnail, preview, final video, QA report, and `manifest-<version>.json`; it never replaces
 `manifest.json` or an earlier revision. An identical completed build reuses its verified manifest
