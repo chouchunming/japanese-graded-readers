@@ -170,24 +170,39 @@ class VoiceCast(BaseModel):
         if self.engine.image_digest != PINNED_NEMO_IMAGE_DIGEST:
             raise ValueError("voice cast does not use the pinned Nemo image digest")
         required_roles = {"narrator", "mina", "yuki", "ken"}
-        if set(self.roles) != required_roles:
-            raise ValueError("voice cast must define exactly narrator, mina, yuki, and ken")
+        if not required_roles.issubset(self.roles):
+            raise ValueError("voice cast must define narrator, mina, yuki, and ken")
+        fallback_assignments = {
+            *self.fallback_voices.female,
+            *self.fallback_voices.male,
+        }
+        for role, assignment in self.roles.items():
+            if role not in required_roles and assignment not in fallback_assignments:
+                raise ValueError(
+                    f"additional voice role {role} must reuse an approved fallback voice"
+                )
         assignments = [
             *self.roles.values(),
             *self.fallback_voices.female,
             *self.fallback_voices.male,
         ]
-        cards = [assignment.audition_card for assignment in assignments]
-        if len(cards) != len(set(cards)):
-            raise ValueError("voice cast audition cards must be unique")
+        assignments_by_card: dict[int, VoiceAssignment] = {}
+        for assignment in assignments:
+            existing = assignments_by_card.setdefault(assignment.audition_card, assignment)
+            if existing != assignment:
+                raise ValueError("voice cast audition cards must not conflict")
         return self
 
     def all_assignments(self) -> tuple[VoiceAssignment, ...]:
-        return (
+        assignments = (
             *self.roles.values(),
             *self.fallback_voices.female,
             *self.fallback_voices.male,
         )
+        unique: dict[int, VoiceAssignment] = {}
+        for assignment in assignments:
+            unique.setdefault(assignment.audition_card, assignment)
+        return tuple(unique.values())
 
 
 def load_voice_cast(path: Path) -> VoiceCast:
