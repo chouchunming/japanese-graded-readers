@@ -13,7 +13,7 @@ vocabulary:
     romaji: "pan"
     lemma: "パン"
     translation_zh_tw: "麵包"
-    scene_id: "s01"
+    scene_id: "s06"
     spans:
       -
         text: "パン"
@@ -89,10 +89,6 @@ lexical_exceptions:
     reason: "烘烤設備與放入的兩份麵團清楚可見"
     supporting_scene_ids: ["s06"]
   -
-    lemma: "焼く"
-    reason: "麵團進入烤箱並變成麵包的順序直接支援"
-    supporting_scene_ids: ["s06"]
-  -
     lemma: "入れる"
     reason: "材料從桌面移入同一攪拌盆的動作清楚可見"
     supporting_scene_ids: ["s02", "s03"]
@@ -100,6 +96,10 @@ lexical_exceptions:
     lemma: "つ"
     reason: "畫面嚴格呈現兩份同樣大小的麵團"
     supporting_scene_ids: ["s04"]
+  -
+    lemma: "一度"
+    reason: "加入鹽後緊接著再次攪拌同一盆麵團，重複動作清楚可見"
+    supporting_scene_ids: ["s03"]
 scenes:
   -
     id: "s01"
@@ -342,11 +342,16 @@ scenes:
             romaji: "mō"
             space_after: true
           -
+            text: "一度"
+            reading: "いちど"
+            romaji: "ichido"
+            space_after: true
+          -
             text: "混ぜます。"
             reading: "まぜます"
             romaji: "mazemasu."
-        spoken: "ミナはこむぎことみずをもうまぜます。"
-        romaji: "Mina wa komugiko to mizu o mō mazemasu."
+        spoken: "ミナはこむぎことみずをもういちどまぜます。"
+        romaji: "Mina wa komugiko to mizu o mō ichido mazemasu."
         translation_zh_tw: "米娜再次攪拌麵粉和水。"
   -
     id: "s04"
@@ -399,25 +404,39 @@ scenes:
             romaji: "wa"
             space_after: true
           -
-            text: "手"
-            reading: "て"
-            romaji: "te"
+            text: "生地"
+            reading: "きじ"
+            romaji: "kiji"
             space_after: true
           -
             text: "で"
             romaji: "de"
             space_after: true
           -
-            text: "小さく"
-            reading: "ちいさく"
-            romaji: "chiisaku"
+            text: "小さい"
+            reading: "ちいさい"
+            romaji: "chiisai"
             space_after: true
           -
-            text: "します。"
-            romaji: "shimasu."
-        spoken: "ミナはてでちいさくします。"
-        romaji: "Mina wa te de chiisaku shimasu."
-        translation_zh_tw: "米娜用手把它們整成小麵團。"
+            text: "パン"
+            romaji: "pan"
+            space_after: true
+          -
+            text: "を"
+            romaji: "o"
+            space_after: true
+          -
+            text: "二つ"
+            reading: "ふたつ"
+            romaji: "futatsu"
+            space_after: true
+          -
+            text: "作ります。"
+            reading: "つくります"
+            romaji: "tsukurimasu."
+        spoken: "ミナはきじでちいさいパンをふたつつくります。"
+        romaji: "Mina wa kiji de chiisai pan o futatsu tsukurimasu."
+        translation_zh_tw: "米娜把麵團做成兩個小麵包。"
   -
     id: "s05"
     image: "images/0012/s05.webp"
@@ -535,12 +554,12 @@ scenes:
             romaji: "o"
             space_after: true
           -
-            text: "焼きます。"
-            reading: "やきます"
-            romaji: "yakimasu."
-        spoken: "オーブンでパンをやきます。"
-        romaji: "ōbun de pan o yakimasu."
-        translation_zh_tw: "在烤箱裡烤麵包。"
+            text: "作ります。"
+            reading: "つくります"
+            romaji: "tsukurimasu."
+        spoken: "オーブンでパンをつくります。"
+        romaji: "ōbun de pan o tsukurimasu."
+        translation_zh_tw: "用烤箱把麵包烤好。"
       -
         id: "s06-l02"
         speaker: "narrator"

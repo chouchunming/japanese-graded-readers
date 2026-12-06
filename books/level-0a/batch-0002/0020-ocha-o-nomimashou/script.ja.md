@@ -6,9 +6,9 @@
 
 *Mina wa daidokoro de ocha o tsukurimasu.*
 
-お茶（おちゃ）とお湯（おゆ）を一つ（ひとつ）の盆（ぼん）に置きます。（おきます）
+お茶（おちゃ）とお湯（おゆ）を机（つくえ）に置きます。（おきます）
 
-*ocha to oyu o hitotsu no bon ni okimasu.*
+*ocha to oyu o tsukue ni okimasu.*
 
 ## s02
 
@@ -32,9 +32,9 @@
 
 ## s04
 
-ミナはお湯（おゆ）をお茶（おちゃ）に注ぎます。（そそぎます）
+ミナはお湯（おゆ）を急須（きゅうす）に注ぎます。（そそぎます）
 
-*Mina wa oyu o ocha ni sosogimasu.*
+*Mina wa oyu o kyūsu ni sosogimasu.*
 
 三人（さんにん）は少し（すこし）待ちます。（まちます）
 

@@ -62,13 +62,13 @@
 
 ## s07
 
-ケンは公園（こうえん）の道（みち）を走ります。（はしります）
+ミナさん、一緒（いっしょ）に走りません（はしりません）か。
 
-*Ken wa kōen no michi o hashirimasu.*
+*Mina san, issho ni hashirimasen ka.*
 
-わたしは今日（きょう）は走りません。（はしりません）
+いいえ、今日（きょう）は走りません。（はしりません）
 
-*watashi wa kyō wa hashirimasen.*
+*iie, kyō wa hashirimasen.*
 
 ## s08
 

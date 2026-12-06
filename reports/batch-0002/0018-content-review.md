@@ -8,12 +8,14 @@
 
 ## Language and alignment review
 
-- Japanese naturalness self-review: 重鞄、檢查內容、取出兩本書、移動水瓶、再次提起與變輕具有直接可見的前後比較。
-- Span / reading / romaji: every line and vocabulary item composes exactly from non-empty schema-3 spans; kanji units carry readings, unit romaji is whitespace-free, and explicit word boundaries reproduce the canonical modified-Hepburn line romaji.
-- Traditional Chinese translation: each line has a complete Taiwan Traditional Chinese rendering that follows the visible action and preserves actor, object, direction, quantity, and completion state.
-- Visual support: every scene has a concrete Traditional Chinese visual brief, English generation prompt, registered character list, location, and time. The prompts preserve the required object/action sequence and subtitle-safe composition.
+- Japanese naturalness self-review: 作者逐句檢查包包變輕的前後比較：檢查內容、取出書、移動水瓶、再次提起。此結論仍待母語編輯審閱。
+- Span / reading / romaji: automated composition checks pass for every line and vocabulary item; they establish internal schema alignment, not linguistic naturalness or pronunciation quality.
+- Traditional Chinese translation: the author replaced learner-facing `鞄` with Taiwan usage `包包` and compared the repaired lines; automated validation does not certify idiomatic translation quality.
+- Visual support: source briefs and prompts show the same bag before and after repacking. No generated image was inspected, so actual weight cues and continuity remain unverified.
 
 ## Five vocabulary checks
+
+The rows below assess canonical anchors and source prompt text only; `pass` does not certify a generated image.
 
 | # | Anchor | Scene-backed check | Result |
 | --- | --- | --- | --- |

@@ -81,17 +81,13 @@ lexical_exceptions:
     reason: "熱水從壺中倒入茶壺的單一水流支援動作"
     supporting_scene_ids: ["s04"]
   -
+    lemma: "つ"
+    reason: "三個杯子有嚴格可見數量"
+    supporting_scene_ids: ["s05"]
+  -
     lemma: "お茶"
     reason: "茶葉、茶壺、三杯茶與共同飲用從準備到結尾持續可見"
     supporting_scene_ids: ["s01", "s02", "s04", "s05", "s06", "s08"]
-  -
-    lemma: "つ"
-    reason: "托盤一個與杯子三個都有嚴格可見數量"
-    supporting_scene_ids: ["s01", "s05"]
-  -
-    lemma: "盆"
-    reason: "同一托盤承載茶與熱水並移到客廳"
-    supporting_scene_ids: ["s01"]
   -
     lemma: "入れる"
     reason: "三杯茶的倒入結果以杯中液面與茶氣清楚呈現"
@@ -100,6 +96,10 @@ lexical_exceptions:
     lemma: "こと"
     reason: "桌上的書與購物袋作為當日話題的可視提示"
     supporting_scene_ids: ["s07"]
+  -
+    lemma: "急須"
+    reason: "同一茶壺從托盤準備、注入熱水到分茶保持清楚可見"
+    supporting_scene_ids: ["s01", "s04", "s05"]
 scenes:
   -
     id: "s01"
@@ -171,18 +171,9 @@ scenes:
             romaji: "o"
             space_after: true
           -
-            text: "一つ"
-            reading: "ひとつ"
-            romaji: "hitotsu"
-            space_after: true
-          -
-            text: "の"
-            romaji: "no"
-            space_after: true
-          -
-            text: "盆"
-            reading: "ぼん"
-            romaji: "bon"
+            text: "机"
+            reading: "つくえ"
+            romaji: "tsukue"
             space_after: true
           -
             text: "に"
@@ -192,9 +183,9 @@ scenes:
             text: "置きます。"
             reading: "おきます"
             romaji: "okimasu."
-        spoken: "おちゃとおゆをひとつのぼんにおきます。"
-        romaji: "ocha to oyu o hitotsu no bon ni okimasu."
-        translation_zh_tw: "她把茶和熱水放在同一個托盤上。"
+        spoken: "おちゃとおゆをつくえにおきます。"
+        romaji: "ocha to oyu o tsukue ni okimasu."
+        translation_zh_tw: "她把茶和熱水放在桌上。"
   -
     id: "s02"
     image: "images/0020/s02.webp"
@@ -399,9 +390,9 @@ scenes:
             romaji: "o"
             space_after: true
           -
-            text: "お茶"
-            reading: "おちゃ"
-            romaji: "ocha"
+            text: "急須"
+            reading: "きゅうす"
+            romaji: "kyūsu"
             space_after: true
           -
             text: "に"
@@ -411,9 +402,9 @@ scenes:
             text: "注ぎます。"
             reading: "そそぎます"
             romaji: "sosogimasu."
-        spoken: "ミナはおゆをおちゃにそそぎます。"
-        romaji: "Mina wa oyu o ocha ni sosogimasu."
-        translation_zh_tw: "米娜把熱水注入茶裡。"
+        spoken: "ミナはおゆをきゅうすにそそぎます。"
+        romaji: "Mina wa oyu o kyūsu ni sosogimasu."
+        translation_zh_tw: "米娜把熱水倒進茶壺。"
       -
         id: "s04-l02"
         speaker: "narrator"

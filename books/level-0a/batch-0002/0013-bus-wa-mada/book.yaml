@@ -13,7 +13,7 @@ vocabulary:
     romaji: "basu"
     lemma: "バス"
     translation_zh_tw: "公車"
-    scene_id: "s03"
+    scene_id: "s06"
     spans:
       -
         text: "バス"
@@ -84,6 +84,10 @@ lexical_exceptions:
     lemma: "時"
     reason: "站牌旁的大時鐘清楚顯示三點"
     supporting_scene_ids: ["s02"]
+  -
+    lemma: "一度"
+    reason: "兩人繼續等車時，優希再次查看同一座時鐘"
+    supporting_scene_ids: ["s05"]
 scenes:
   -
     id: "s01"
@@ -352,6 +356,10 @@ scenes:
             romaji: "mō"
             space_after: true
           -
+            text: "すぐ"
+            romaji: "sugu"
+            space_after: true
+          -
             text: "来ます"
             reading: "きます"
             romaji: "kimasu"
@@ -359,8 +367,8 @@ scenes:
           -
             text: "か。"
             romaji: "ka."
-        spoken: "ユキさん、バスはもうきますか。"
-        romaji: "Yuki san, basu wa mō kimasu ka."
+        spoken: "ユキさん、バスはもうすぐきますか。"
+        romaji: "Yuki san, basu wa mō sugu kimasu ka."
         translation_zh_tw: "優希，公車快來了嗎？"
       -
         id: "s04-l02"
@@ -453,6 +461,11 @@ scenes:
             romaji: "mō"
             space_after: true
           -
+            text: "一度"
+            reading: "いちど"
+            romaji: "ichido"
+            space_after: true
+          -
             text: "時計"
             reading: "とけい"
             romaji: "tokei"
@@ -465,14 +478,14 @@ scenes:
             text: "見ます。"
             reading: "みます"
             romaji: "mimasu."
-        spoken: "ユキはもうとけいをみます。"
-        romaji: "Yuki wa mō tokei o mimasu."
+        spoken: "ユキはもういちどとけいをみます。"
+        romaji: "Yuki wa mō ichido tokei o mimasu."
         translation_zh_tw: "優希再看時鐘。"
   -
     id: "s06"
     image: "images/0013/s06.webp"
-    visual_zh_tw: "道路上出現一輛藍色公車，米娜與優希從長椅旁站起來。"
-    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. One blue bus appears on the road; Mina and Yuki stand up beside the bench. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    visual_zh_tw: "道路上出現一輛藍色公車，米娜與優希轉身看向駛近的車。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. One blue bus appears on the road; Mina and Yuki stand beside the bench and turn toward the arriving bus. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
     continuity:
       characters: ["mina", "yuki"]
       location: "neighborhood_bus_stop"
@@ -542,21 +555,25 @@ scenes:
             romaji: "wa"
             space_after: true
           -
-            text: "椅子"
-            reading: "いす"
-            romaji: "isu"
+            text: "青い"
+            reading: "あおい"
+            romaji: "aoi"
             space_after: true
           -
-            text: "から"
-            romaji: "kara"
+            text: "バス"
+            romaji: "basu"
             space_after: true
           -
-            text: "立ちます。"
-            reading: "たちます"
-            romaji: "tachimasu."
-        spoken: "ミナとユキはいすからたちます。"
-        romaji: "Mina to Yuki wa isu kara tachimasu."
-        translation_zh_tw: "米娜和優希從長椅旁站起來。"
+            text: "を"
+            romaji: "o"
+            space_after: true
+          -
+            text: "見ます。"
+            reading: "みます"
+            romaji: "mimasu."
+        spoken: "ミナとユキはあおいバスをみます。"
+        romaji: "Mina to Yuki wa aoi basu o mimasu."
+        translation_zh_tw: "米娜和優希看著藍色公車。"
   -
     id: "s07"
     image: "images/0013/s07.webp"

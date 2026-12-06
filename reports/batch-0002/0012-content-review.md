@@ -3,17 +3,19 @@
 - Title: パンを つくります
 - Communicative purpose: Follow a short bread-making sequence
 - Level / schema: 0A / 3
-- Scenes / lines / Japanese characters: 8 / 16 / 200
+- Scenes / lines / Japanese characters: 8 / 16 / 209
 - Automated source validation: pass（0 errors, 0 warnings；human review notes: naturalness, image_semantics）
 
 ## Language and alignment review
 
-- Japanese naturalness self-review: 材料、混合、加鹽、整形、等待、烘烤與分享依序清楚；邀請語與溫度判斷出現在可見成品旁。
-- Span / reading / romaji: every line and vocabulary item composes exactly from non-empty schema-3 spans; kanji units carry readings, unit romaji is whitespace-free, and explicit word boundaries reproduce the canonical modified-Hepburn line romaji.
-- Traditional Chinese translation: each line has a complete Taiwan Traditional Chinese rendering that follows the visible action and preserves actor, object, direction, quantity, and completion state.
-- Visual support: every scene has a concrete Traditional Chinese visual brief, English generation prompt, registered character list, location, and time. The prompts preserve the required object/action sequence and subtitle-safe composition.
+- Japanese naturalness self-review: 作者逐句檢查加鹽後「もう一度」混合、麵團整形為兩個小麵包、烤箱成品與分享順序。此結論仍待母語編輯審閱。
+- Span / reading / romaji: automated composition checks pass for every line and vocabulary item; they establish internal schema alignment, not linguistic naturalness or pronunciation quality.
+- Traditional Chinese translation: the author compared source and translation line by line after the repeat-action and shaping repairs; automated validation checks presence and alignment, not idiomatic translation quality.
+- Visual support: the `パン` anchor now points to s06, whose source brief and prompt show two baked golden loaves. No generated image was inspected, so actual visibility and continuity remain unverified.
 
 ## Five vocabulary checks
+
+The rows below assess canonical anchors and source prompt text only; `pass` does not certify a generated image.
 
 | # | Anchor | Scene-backed check | Result |
 | --- | --- | --- | --- |

@@ -26,9 +26,9 @@
 
 *shio o sukoshi iremasu.*
 
-ミナは小麦粉（こむぎこ）と水（みず）をもう混ぜます。（まぜます）
+ミナは小麦粉（こむぎこ）と水（みず）をもう一度（いちど）混ぜます。（まぜます）
 
-*Mina wa komugiko to mizu o mō mazemasu.*
+*Mina wa komugiko to mizu o mō ichido mazemasu.*
 
 ## s04
 
@@ -36,9 +36,9 @@
 
 *kiji o futatsu ni shimasu.*
 
-ミナは手（て）で小さく（ちいさく）します。
+ミナは生地（きじ）で小さい（ちいさい）パンを二つ（ふたつ）作ります。（つくります）
 
-*Mina wa te de chiisaku shimasu.*
+*Mina wa kiji de chiisai pan o futatsu tsukurimasu.*
 
 ## s05
 
@@ -52,9 +52,9 @@
 
 ## s06
 
-オーブンでパンを焼きます。（やきます）
+オーブンでパンを作ります。（つくります）
 
-*ōbun de pan o yakimasu.*
+*ōbun de pan o tsukurimasu.*
 
 パンは大きく（おおきく）なります。
 

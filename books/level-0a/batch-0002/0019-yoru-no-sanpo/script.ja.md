@@ -46,9 +46,9 @@
 
 ## s05
 
-川（かわ）の水（みず）に明かり（あかり）があります。
+明かり（あかり）が川（かわ）の水（みず）に映ります。（うつります）
 
-*kawa no mizu ni akari ga arimasu.*
+*akari ga kawa no mizu ni utsurimasu.*
 
 月（つき）と明かり（あかり）はとても綺麗（きれい）です。
 
@@ -70,9 +70,9 @@
 
 ## s07
 
-ミナは家（いえ）の道（みち）へ曲がります。（まがります）
+ミナは家（いえ）へ帰る（かえる）道（みち）に曲がります。（まがります）
 
-*Mina wa ie no michi e magarimasu.*
+*Mina wa ie e kaeru michi ni magarimasu.*
 
 ムギもミナの後ろ（うしろ）を歩きます。（あるきます）
 

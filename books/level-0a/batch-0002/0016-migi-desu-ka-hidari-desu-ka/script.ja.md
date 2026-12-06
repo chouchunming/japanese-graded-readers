@@ -70,9 +70,9 @@
 
 *michi no mae ni ōkii toshokan ga arimasu.*
 
-あの本（ほん）の絵（え）は図書館（としょかん）です。
+ここが図書館（としょかん）です。本（ほん）の絵（え）があります。
 
-*ano hon no e wa toshokan desu.*
+*koko ga toshokan desu. hon no e ga arimasu.*
 
 ## s08
 

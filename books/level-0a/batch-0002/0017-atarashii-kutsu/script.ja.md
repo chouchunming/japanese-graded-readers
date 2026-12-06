@@ -60,9 +60,9 @@
 
 *Mina wa mise no naka o yukkuri arukimasu.*
 
-黒い（くろい）靴（くつ）で上手（じょうず）に歩きます。（あるきます）
+黒い（くろい）靴（くつ）で楽（らく）に歩きます。（あるきます）
 
-*kuroi kutsu de jōzu ni arukimasu.*
+*kuroi kutsu de raku ni arukimasu.*
 
 右（みぎ）の足（あし）も左（ひだり）の足（あし）も大丈夫（だいじょうぶ）です。
 

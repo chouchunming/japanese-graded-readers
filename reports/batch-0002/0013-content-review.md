@@ -3,17 +3,19 @@
 - Title: バスは まだ？
 - Communicative purpose: Wait for and ask about a bus
 - Level / schema: 0A / 3
-- Scenes / lines / Japanese characters: 8 / 17 / 201
+- Scenes / lines / Japanese characters: 8 / 17 / 205
 - Automated source validation: pass（0 errors, 0 warnings；human review notes: naturalness, image_semantics）
 
 ## Language and alignment review
 
-- Japanese naturalness self-review: 候車、看鐘、否定回答、車輛出現、確認目的地與上車順序自然，問答緊鄰可見道路與公車。
-- Span / reading / romaji: every line and vocabulary item composes exactly from non-empty schema-3 spans; kanji units carry readings, unit romaji is whitespace-free, and explicit word boundaries reproduce the canonical modified-Hepburn line romaji.
-- Traditional Chinese translation: each line has a complete Taiwan Traditional Chinese rendering that follows the visible action and preserves actor, object, direction, quantity, and completion state.
-- Visual support: every scene has a concrete Traditional Chinese visual brief, English generation prompt, registered character list, location, and time. The prompts preserve the required object/action sequence and subtitle-safe composition.
+- Japanese naturalness self-review: 作者逐句檢查「もうすぐ来ますか」的近未來語意與「もう一度」看鐘的重複語意，並移除結尾懸空站立動作。此結論仍待母語編輯審閱。
+- Span / reading / romaji: automated composition checks pass for every line and vocabulary item; they establish internal schema alignment, not linguistic naturalness or pronunciation quality.
+- Traditional Chinese translation: the author compared the repaired timing and repeated-action lines with their translations; automated validation checks presence and alignment, not idiomatic translation quality.
+- Visual support: the `バス` anchor now points to s06, where the source brief and prompt show the arriving blue bus. No generated image was inspected, so actual visibility and continuity remain unverified.
 
 ## Five vocabulary checks
+
+The rows below assess canonical anchors and source prompt text only; `pass` does not certify a generated image.
 
 | # | Anchor | Scene-backed check | Result |
 | --- | --- | --- | --- |

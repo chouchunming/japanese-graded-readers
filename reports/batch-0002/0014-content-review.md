@@ -8,12 +8,14 @@
 
 ## Language and alignment review
 
-- Japanese naturalness self-review: 找書架、比較兩本、選擇、試讀、安靜提醒、借閱與離開皆有明確物件連續。
-- Span / reading / romaji: every line and vocabulary item composes exactly from non-empty schema-3 spans; kanji units carry readings, unit romaji is whitespace-free, and explicit word boundaries reproduce the canonical modified-Hepburn line romaji.
-- Traditional Chinese translation: each line has a complete Taiwan Traditional Chinese rendering that follows the visible action and preserves actor, object, direction, quantity, and completion state.
-- Visual support: every scene has a concrete Traditional Chinese visual brief, English generation prompt, registered character list, location, and time. The prompts preserve the required object/action sequence and subtitle-safe composition.
+- Japanese naturalness self-review: 作者逐句檢查找書、比較、選擇、試讀、借閱與離開的物件連續。此結論仍待母語編輯審閱。
+- Span / reading / romaji: automated composition checks pass for every line and vocabulary item; they establish internal schema alignment, not linguistic naturalness or pronunciation quality.
+- Traditional Chinese translation: the author removed the unsupported “come again” meaning and compared the remaining source and translation lines; automated validation does not certify idiomatic translation quality.
+- Visual support: source briefs and prompts cover the shelves, two books, reading, borrowing, and exit sequence. No generated image was inspected, so actual visibility and continuity remain unverified.
 
 ## Five vocabulary checks
+
+The rows below assess canonical anchors and source prompt text only; `pass` does not certify a generated image.
 
 | # | Anchor | Scene-backed check | Result |
 | --- | --- | --- | --- |

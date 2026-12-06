@@ -36,9 +36,9 @@
 
 ## s04
 
-ユキさん、バスはもう来ます（きます）か。
+ユキさん、バスはもうすぐ来ます（きます）か。
 
-*Yuki san, basu wa mō kimasu ka.*
+*Yuki san, basu wa mō sugu kimasu ka.*
 
 いいえ、まだ来ません。（きません）
 
@@ -50,9 +50,9 @@
 
 *Mina to Yuki wa isu no mae de machimasu.*
 
-ユキはもう時計（とけい）を見ます。（みます）
+ユキはもう一度（いちど）時計（とけい）を見ます。（みます）
 
-*Yuki wa mō tokei o mimasu.*
+*Yuki wa mō ichido tokei o mimasu.*
 
 ## s06
 
@@ -60,9 +60,9 @@
 
 *nagai michi ni ōkii aoi basu ga kimasu.*
 
-ミナとユキは椅子（いす）から立ちます。（たちます）
+ミナとユキは青い（あおい）バスを見ます。（みます）
 
-*Mina to Yuki wa isu kara tachimasu.*
+*Mina to Yuki wa aoi basu o mimasu.*
 
 ## s07
 

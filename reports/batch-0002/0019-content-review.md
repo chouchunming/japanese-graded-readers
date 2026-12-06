@@ -3,17 +3,19 @@
 - Title: よるの さんぽ
 - Communicative purpose: Observe visible features on an evening walk
 - Level / schema: 0A / 3
-- Scenes / lines / Japanese characters: 8 / 18 / 202
+- Scenes / lines / Japanese characters: 8 / 18 / 204
 - Automated source validation: pass（0 errors, 0 warnings；human review notes: naturalness, image_semantics）
 
 ## Language and alignment review
 
-- Japanese naturalness self-review: 公寓出發、看月星、抵達河邊、觀察倒影、聽水聲、轉身回家與抵達形成完整夜間路線。
-- Span / reading / romaji: every line and vocabulary item composes exactly from non-empty schema-3 spans; kanji units carry readings, unit romaji is whitespace-free, and explicit word boundaries reproduce the canonical modified-Hepburn line romaji.
-- Traditional Chinese translation: each line has a complete Taiwan Traditional Chinese rendering that follows the visible action and preserves actor, object, direction, quantity, and completion state.
-- Visual support: every scene has a concrete Traditional Chinese visual brief, English generation prompt, registered character list, location, and time. The prompts preserve the required object/action sequence and subtitle-safe composition.
+- Japanese naturalness self-review: 作者逐句檢查從公寓到河邊再回家的路線；s05 明言燈光映在河水上，s07 明言轉向回家的路。此結論仍待母語編輯審閱。
+- Span / reading / romaji: automated composition checks pass for every line and vocabulary item; they establish internal schema alignment, not linguistic naturalness or pronunciation quality.
+- Traditional Chinese translation: the author compared the repaired reflection and homeward-turn lines with their translations; automated validation checks presence and alignment, not idiomatic translation quality.
+- Visual support: source briefs and prompts show the river reflection and the homeward junction. No generated image was inspected, so actual visibility and route continuity remain unverified.
 
 ## Five vocabulary checks
+
+The rows below assess canonical anchors and source prompt text only; `pass` does not certify a generated image.
 
 | # | Anchor | Scene-backed check | Result |
 | --- | --- | --- | --- |

@@ -4,7 +4,7 @@ batch: "batch-0002"
 level: "0A"
 slug: "migi-desu-ka-hidari-desu-ka"
 title: "みぎですか、ひだりですか"
-summary_zh_tw: "米娜離開車站後向優希問左右方向，依序右轉、經過小店、再左轉，最後抵達圖書館。"
+summary_zh_tw: "米娜離開車站後向優希問左右方向，優希陪她依序右轉、經過小店、再左轉，最後抵達圖書館。"
 speakers: ["narrator", "mina", "yuki"]
 vocabulary:
   -
@@ -240,10 +240,10 @@ scenes:
   -
     id: "s03"
     image: "images/0016/s03.webp"
-    visual_zh_tw: "米娜在第一個路口右轉，車站留在她身後。"
-    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina turns right at the first corner, leaving the station behind her. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    visual_zh_tw: "米娜和優希在第一個路口右轉，車站留在兩人身後。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina and Yuki turn right together at the first corner, leaving the station behind them. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
     continuity:
-      characters: ["mina"]
+      characters: ["mina", "yuki"]
       location: "station_junction"
       time: "daytime"
     lines:
@@ -337,10 +337,10 @@ scenes:
   -
     id: "s04"
     image: "images/0016/s04.webp"
-    visual_zh_tw: "道路旁，米娜沿路經過一間綠色遮棚的小店，店位於左側。"
-    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina passes a small shop with a green awning on the left side of the road. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    visual_zh_tw: "道路旁，米娜和優希沿路經過一間綠色遮棚的小店，店位於左側。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina and Yuki pass a small shop with a green awning on the left side of the road. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
     continuity:
-      characters: ["mina"]
+      characters: ["mina", "yuki"]
       location: "neighborhood_street"
       time: "daytime"
     lines:
@@ -526,10 +526,10 @@ scenes:
   -
     id: "s06"
     image: "images/0016/s06.webp"
-    visual_zh_tw: "米娜在第二個路口左轉，綠色小店留在遠處後方。"
-    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina turns left at the second junction, with the green-awning shop now behind her. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    visual_zh_tw: "米娜和優希在第二個路口左轉，綠色小店留在遠處後方。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina and Yuki turn left together at the second junction, with the green-awning shop now behind them. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
     continuity:
-      characters: ["mina"]
+      characters: ["mina", "yuki"]
       location: "library_junction"
       time: "daytime"
     lines:
@@ -624,10 +624,10 @@ scenes:
   -
     id: "s07"
     image: "images/0016/s07.webp"
-    visual_zh_tw: "道路前方出現有書本圖示的圖書館，米娜拿地圖比對後微笑。"
-    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. A library with a simple book icon appears ahead; Mina compares it with her picture map and smiles. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    visual_zh_tw: "道路前方出現有書本圖示的圖書館，米娜拿地圖比對，優希在旁微笑。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. A library with a simple book icon appears ahead; Mina compares it with her picture map while Yuki smiles beside her. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
     continuity:
-      characters: ["mina"]
+      characters: ["mina", "yuki"]
       location: "library_street"
       time: "daytime"
     lines:
@@ -678,8 +678,21 @@ scenes:
         speaker: "mina"
         spans:
           -
-            text: "あの"
-            romaji: "ano"
+            text: "ここ"
+            romaji: "koko"
+            space_after: true
+          -
+            text: "が"
+            romaji: "ga"
+            space_after: true
+          -
+            text: "図書館"
+            reading: "としょかん"
+            romaji: "toshokan"
+            space_after: true
+          -
+            text: "です。"
+            romaji: "desu."
             space_after: true
           -
             text: "本"
@@ -696,27 +709,22 @@ scenes:
             romaji: "e"
             space_after: true
           -
-            text: "は"
-            romaji: "wa"
+            text: "が"
+            romaji: "ga"
             space_after: true
           -
-            text: "図書館"
-            reading: "としょかん"
-            romaji: "toshokan"
-            space_after: true
-          -
-            text: "です。"
-            romaji: "desu."
-        spoken: "あのほんのえはとしょかんです。"
-        romaji: "ano hon no e wa toshokan desu."
-        translation_zh_tw: "那個書本圖示就是圖書館。"
+            text: "あります。"
+            romaji: "arimasu."
+        spoken: "ここがとしょかんです。ほんのえがあります。"
+        romaji: "koko ga toshokan desu. hon no e ga arimasu."
+        translation_zh_tw: "這裡就是圖書館，外面有書本圖示。"
   -
     id: "s08"
     image: "images/0016/s08.webp"
-    visual_zh_tw: "米娜抵達圖書館入口，收起地圖並回頭確認走過的道路。"
-    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina arrives at the library entrance, puts away the map, and looks back along the route. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    visual_zh_tw: "米娜和優希抵達圖書館入口，米娜收起地圖並回頭確認走過的道路。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina and Yuki arrive at the library entrance; Mina puts away the map and looks back along the route. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
     continuity:
-      characters: ["mina"]
+      characters: ["mina", "yuki"]
       location: "neighborhood_library_entrance"
       time: "daytime"
     lines:

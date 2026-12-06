@@ -69,10 +69,6 @@ vocabulary:
         romaji: "arukimasu"
 lexical_exceptions:
   -
-    lemma: "夜"
-    reason: "深藍天空與街燈建立全書夜晚時間"
-    supporting_scene_ids: ["s01", "s02", "s03", "s04", "s05", "s06", "s07", "s08"]
-  -
     lemma: "月"
     reason: "單一明月從街道到河邊保持在天空同一側"
     supporting_scene_ids: ["s02", "s04", "s05", "s07"]
@@ -100,6 +96,10 @@ lexical_exceptions:
     lemma: "散歩"
     reason: "從公寓出發、河邊觀察到返回公寓構成完整可視散步路線"
     supporting_scene_ids: ["s08"]
+  -
+    lemma: "映る"
+    reason: "沿河暖色燈光在深色水面形成清楚可見的倒影"
+    supporting_scene_ids: ["s05"]
 scenes:
   -
     id: "s01"
@@ -432,6 +432,15 @@ scenes:
         speaker: "narrator"
         spans:
           -
+            text: "明かり"
+            reading: "あかり"
+            romaji: "akari"
+            space_after: true
+          -
+            text: "が"
+            romaji: "ga"
+            space_after: true
+          -
             text: "川"
             reading: "かわ"
             romaji: "kawa"
@@ -450,20 +459,12 @@ scenes:
             romaji: "ni"
             space_after: true
           -
-            text: "明かり"
-            reading: "あかり"
-            romaji: "akari"
-            space_after: true
-          -
-            text: "が"
-            romaji: "ga"
-            space_after: true
-          -
-            text: "あります。"
-            romaji: "arimasu."
-        spoken: "かわのみずにあかりがあります。"
-        romaji: "kawa no mizu ni akari ga arimasu."
-        translation_zh_tw: "河水上有燈光。"
+            text: "映ります。"
+            reading: "うつります"
+            romaji: "utsurimasu."
+        spoken: "あかりがかわのみずにうつります。"
+        romaji: "akari ga kawa no mizu ni utsurimasu."
+        translation_zh_tw: "燈光映在河面上。"
       -
         id: "s05-l02"
         speaker: "mina"
@@ -600,8 +601,13 @@ scenes:
             romaji: "ie"
             space_after: true
           -
-            text: "の"
-            romaji: "no"
+            text: "へ"
+            romaji: "e"
+            space_after: true
+          -
+            text: "帰る"
+            reading: "かえる"
+            romaji: "kaeru"
             space_after: true
           -
             text: "道"
@@ -609,16 +615,16 @@ scenes:
             romaji: "michi"
             space_after: true
           -
-            text: "へ"
-            romaji: "e"
+            text: "に"
+            romaji: "ni"
             space_after: true
           -
             text: "曲がります。"
             reading: "まがります"
             romaji: "magarimasu."
-        spoken: "ミナはいえのみちへまがります。"
-        romaji: "Mina wa ie no michi e magarimasu."
-        translation_zh_tw: "米娜轉向回家的路。"
+        spoken: "ミナはいえへかえるみちにまがります。"
+        romaji: "Mina wa ie e kaeru michi ni magarimasu."
+        translation_zh_tw: "米娜轉進回家的路。"
       -
         id: "s07-l02"
         speaker: "narrator"

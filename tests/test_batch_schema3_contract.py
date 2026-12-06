@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import hashlib
+import re
 import unicodedata
 from pathlib import Path
 
@@ -118,16 +119,69 @@ BATCH_0002_DESIGN = {
 }
 
 BATCH_0002_CONTRACTS = {
-    "0011-akai-post": (16, "a3ae70c4a3d3b5a91bfa0d4d16aafc5bab02317096fc17477fde09ee15995af9"),
-    "0012-pan-o-tsukurimasu": (16, "dc4d82f045b352e4d0a5d0c226dfba51cf8598ff16da1903b49ed30c81151aaf"),
-    "0013-bus-wa-mada": (17, "dc730b74936c4390e3368ed92c1a60019e6937629e38bced151d70477e928d3e"),
-    "0014-shizukana-toshokan": (17, "fb5ee2fe4e0efe08d2a76919b60516fc19569f914789d7d13ed358ac96d1bd3e"),
-    "0015-atsui-hi": (16, "9b96acb50ad74d3cb270869d5c7c71e829a5f9375d99a68b8ebac6721c93eb8f"),
-    "0016-migi-desu-ka-hidari-desu-ka": (17, "ed7104cea6918f3c276fdc413567e495e8185a374338944830e6c86173b5d34f"),
-    "0017-atarashii-kutsu": (18, "ec26482f2c65eb6fcb2b14b06c611eff51d804e94a42bf109d5d392056224ad8"),
-    "0018-omoi-kaban": (16, "9437f9f0811b8400a6371adfd42e60338480f5a4912820b1ecec86eebb77b550"),
-    "0019-yoru-no-sanpo": (18, "a8cc46a8f19106532eb3c9e6f346e8bdabc1449e93d1dc6c857160c5acb4c52e"),
-    "0020-ocha-o-nomimashou": (16, "01500602ec25d3c74f3b3c91c9754eee7ca05b915352cda8cf1c15ea9ae447c2"),
+    "0011-akai-post": (16, "1a1bdf82b39ea3b504df58ff153034d42e006a85f254b4227f97d4cd8aa5e927"),
+    "0012-pan-o-tsukurimasu": (16, "f212fa6da0397e9c88384ef9f8ce09abe92e4849325fcbe79bea470d2a7539fd"),
+    "0013-bus-wa-mada": (17, "1018c17e1b6ac80b7f7656123061924dc763d7e8a9c8fb14bb2411c6fe3cc5bd"),
+    "0014-shizukana-toshokan": (17, "58481ea57720f20b145cf6f2df7d10a9b490947d089d025fec7bdbbc50859fab"),
+    "0015-atsui-hi": (16, "631cdd243da2d34e70b50ac579e8c168ada56a67529ca7f1155631ccfa97cbde"),
+    "0016-migi-desu-ka-hidari-desu-ka": (17, "51dab44e9f94a031e559f92288c771f28440a0b3761143b04daabd9d649a1ffb"),
+    "0017-atarashii-kutsu": (18, "17900af7669ba6846609e73fa2026514597bfa78c46c5ebb85a41dd9a34ba858"),
+    "0018-omoi-kaban": (16, "7ddaf2e66aefddf529e14a094534f2281450fd6e56aeb37a657a2e5ce6251b00"),
+    "0019-yoru-no-sanpo": (18, "f9de82189b305d536d7942f4c0ab6965f3a3a2ce4d39faaeffae40a24ca6db0f"),
+    "0020-ocha-o-nomimashou": (16, "ea1e2b609fa976fe3247b3f7eeaf2e2ea5fbb918120c2a9d0de334333ec7d212"),
+}
+
+BATCH_0002_GRAMMAR_WITNESSES = {
+    "0011-akai-post": (
+        ("location", "s08-l02", r"赤いポストは道の右にあります。"),
+        ("existence", "s04-l01", r"道の右に赤いポストがあります。"),
+        ("masu-present", "s06-l01", r"ミナは手紙をポストに入れます。"),
+    ),
+    "0012-pan-o-tsukurimasu": (
+        ("masu-present", "s01-l02", r"ミナは温かいパンを作ります。"),
+        ("invitation", "s07-l01", r"ユキさん、一緒に食べましょう。"),
+        ("polite-adjective-predicate", "s07-l02", r"パンは温かいです。"),
+    ),
+    "0013-bus-wa-mada": (
+        ("question", "s04-l01", r"ユキさん、バスはもうすぐ来ますか。"),
+        ("masu-negative", "s03-l02", r"でも、バスはまだ来ません。"),
+        ("masu-present", "s08-l02", r"ミナとユキは青いバスに乗ります。"),
+    ),
+    "0014-shizukana-toshokan": (
+        ("location", "s02-l01", r"本は窓の近くの棚にあります。"),
+        ("polite-adjective-predicate", "s06-l01", r"図書館は静かです。"),
+        ("masu-present", "s07-l01", r"ミナは青い本を借ります。"),
+    ),
+    "0015-atsui-hi": (
+        ("polite-adjective-predicate", "s04-l01", r"日陰は少し涼しいです。"),
+        ("desire", "s02-l01", r"暑いです。水を飲みたいです。"),
+        ("masu-negative", "s07-l02", r"いいえ、今日は走りません。"),
+    ),
+    "0016-migi-desu-ka-hidari-desu-ka": (
+        ("question", "s02-l01", r"すみません。右ですか、左ですか。"),
+        ("location", "s04-l01", r"小さい店は道の左にあります。"),
+        ("masu-present", "s03-l01", r"ミナは一つ目の道を右に曲がります。"),
+    ),
+    "0017-atarashii-kutsu": (
+        ("question", "s02-l02", r"どちらの靴がいいですか。"),
+        ("polite-adjective-predicate", "s04-l01", r"この靴は小さいです。"),
+        ("masu-present", "s08-l01", r"ミナは黒い靴を買います。"),
+    ),
+    "0018-omoi-kaban": (
+        ("polite-adjective-predicate", "s01-l02", r"この鞄はとても重いです。"),
+        ("question", "s03-l01", r"何が重いですか。"),
+        ("masu-present", "s04-l01", r"ミナは本を一冊出します。"),
+    ),
+    "0019-yoru-no-sanpo": (
+        ("existence", "s02-l01", r"空に大きい月があります。"),
+        ("polite-adjective-predicate", "s02-l02", r"今日の月は明るいです。"),
+        ("masu-present", "s04-l01", r"ミナとムギは川へ歩きます。"),
+    ),
+    "0020-ocha-o-nomimashou": (
+        ("invitation", "s02-l01", r"ユキさん、ケンさん、一緒にお茶を飲みましょう。"),
+        ("masu-present", "s06-l01", r"三人は一緒にお茶を飲みます。"),
+        ("masu-past", "s07-l01", r"三人は今日のことを話しました。"),
+    ),
 }
 
 
@@ -158,6 +212,28 @@ def test_batch_0002_pattern_map_matches_approved_design() -> None:
             f"{contract['purpose']} | {grammar} | {vocabulary} |"
         )
         assert expected_row in pattern_map
+
+
+@pytest.mark.parametrize(("directory_name", "design"), BATCH_0002_DESIGN.items())
+def test_batch_0002_required_grammar_has_canonical_line_witnesses(
+    directory_name: str,
+    design: dict[str, object],
+) -> None:
+    book = load_book(BATCH_0002_ROOT / directory_name / "book.yaml")
+    lines_by_id = {
+        line.id: line
+        for scene in book.scenes
+        for line in scene.lines
+    }
+    witnesses = BATCH_0002_GRAMMAR_WITNESSES[directory_name]
+
+    assert tuple(grammar_id for grammar_id, _, _ in witnesses) == design["grammar_ids"]
+    for grammar_id, line_id, japanese_pattern in witnesses:
+        line = lines_by_id[line_id]
+        assert re.fullmatch(japanese_pattern, line.display_text), (
+            f"{book.id} {grammar_id} witness {line_id} no longer matches "
+            f"{japanese_pattern!r}: {line.display_text!r}"
+        )
 
 
 @pytest.mark.parametrize(("directory_name", "design"), BATCH_0002_DESIGN.items())
