@@ -13,6 +13,13 @@ dependencies = [
   "typer>=0.15,<1",
 ]
 
+[project.optional-dependencies]
+youtube = [
+  "google-api-python-client>=2.160,<3",
+  "google-auth-httplib2>=0.2,<1",
+  "google-auth-oauthlib>=1.2,<2",
+]
+
 [project.scripts]
 jgr = "jgr.cli:app"
 

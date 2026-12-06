@@ -65,7 +65,44 @@ binaries, and large media must never be committed.
 
 Upload-ready copies are assembled under `output/youtube/` from accepted manifests and tracked
 `title.txt` and `description.txt` sources. These bundles are local deliverables ignored by Git.
-The owner must review the final video and bundle before a manual public upload.
+The owner must review the final video and bundle before a public upload.
+
+## YouTube upload automation
+
+Install the optional official Google client libraries once:
+
+```bash
+caffeinate -i -m uv sync --frozen --dev --extra youtube
+```
+
+Always run a local validation first. Dry-run is the default and performs no OAuth login or remote
+mutation:
+
+```bash
+caffeinate -i -m uv run python scripts/upload_youtube.py \
+  output/youtube/batch-0001/0004-coffee-o-kudasai/v8 \
+  --client-secrets /path/to/oauth-client-directory
+```
+
+After reviewing the printed plan, explicitly choose the visibility to upload or resume the same
+bundle. This example reflects the owner-authorized public visibility and leaves subscriber
+notifications disabled:
+
+```bash
+caffeinate -i -m uv run --extra youtube python scripts/upload_youtube.py \
+  output/youtube/batch-0001/0004-coffee-o-kudasai/v8 \
+  --client-secrets /path/to/oauth-client-directory \
+  --execute \
+  --privacy-status public
+```
+
+The first execution opens Google's Desktop OAuth consent flow. Its refresh token is stored outside
+the repository with owner-only permissions. A bundle-specific, ignored receipt records the video,
+thumbnail, and caption IDs so an interrupted command resumes instead of routinely creating a
+second video. Every run checks the bundle checksums and authenticated channel before mutation; a
+completed run also reads back the title, description, visibility, channel, category, audience
+setting, thumbnail presence, and `ja` plus `zh-TW` caption tracks. Never commit the OAuth JSON,
+token, receipts, or generated upload bundles.
 
 ## Local setup and quality gates
 
