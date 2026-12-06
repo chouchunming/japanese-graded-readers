@@ -146,6 +146,10 @@ BATCH_0002_MANIFEST_SHA256 = {
     "0020-ocha-o-nomimashou": "3647d3fd688beae5305551cc239a5bc45b7048a88cf1ad2730c8d7ddda2c0c8d",
 }
 
+BATCH_0002_PUBLISHED_MANIFEST_SHA256 = {
+    "0011-akai-post": "1af6946b301514af34a5696960b2a7f984030bb2bbc8e7f3a88d2d9bcdbcc0de",
+}
+
 BATCH_0002_GRAMMAR_WITNESSES = {
     "0011-akai-post": (
         ("location", "s08-l02", r"赤いポストは道の右にあります。"),
@@ -230,7 +234,20 @@ def test_batch_0002_assets_ready_manifest_hashes_are_locked(
     assert hashlib.sha256(manifest_path.read_bytes()).hexdigest() == manifest_sha256
 
 
-def test_batch_0002_catalog_tracks_locked_assets_ready_manifests() -> None:
+@pytest.mark.parametrize(
+    ("directory_name", "manifest_sha256"), BATCH_0002_PUBLISHED_MANIFEST_SHA256.items()
+)
+def test_batch_0002_published_manifest_hashes_are_locked(
+    directory_name: str,
+    manifest_sha256: str,
+) -> None:
+    manifest_path = BATCH_0002_ROOT / directory_name / "manifest-v8.json"
+
+    assert manifest_path.is_file()
+    assert hashlib.sha256(manifest_path.read_bytes()).hexdigest() == manifest_sha256
+
+
+def test_batch_0002_catalog_tracks_locked_current_manifests() -> None:
     catalog = yaml.safe_load((PROJECT_ROOT / "catalog/books.yaml").read_text())
     entries = {
         entry["id"]: entry
@@ -239,15 +256,23 @@ def test_batch_0002_catalog_tracks_locked_assets_ready_manifests() -> None:
     }
 
     assert set(entries) == {f"{book_id:04}" for book_id in range(11, 21)}
-    for directory_name, manifest_sha256 in BATCH_0002_MANIFEST_SHA256.items():
+    for directory_name, predecessor_sha256 in BATCH_0002_MANIFEST_SHA256.items():
         book_id = directory_name[:4]
         entry = entries[book_id]
         expected_book_dir = f"books/level-0a/batch-0002/{directory_name}"
 
-        assert entry["state"] == "assets_ready"
         assert entry["book_dir"] == expected_book_dir
-        assert entry["manifest"] == f"{expected_book_dir}/manifest.json"
-        assert entry["manifest_sha256"] == manifest_sha256
+        if directory_name in BATCH_0002_PUBLISHED_MANIFEST_SHA256:
+            assert entry["state"] == "youtube_public"
+            assert entry["manifest"] == f"{expected_book_dir}/manifest-v8.json"
+            assert (
+                entry["manifest_sha256"]
+                == BATCH_0002_PUBLISHED_MANIFEST_SHA256[directory_name]
+            )
+        else:
+            assert entry["state"] == "assets_ready"
+            assert entry["manifest"] == f"{expected_book_dir}/manifest.json"
+            assert entry["manifest_sha256"] == predecessor_sha256
 
 
 def test_batch_0002_pattern_map_matches_approved_design() -> None:

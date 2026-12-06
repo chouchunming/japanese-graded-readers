@@ -274,9 +274,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "akai-post",
         "あかい ポスト",
-        "assets_ready",
-        "books/level-0a/batch-0002/0011-akai-post/manifest.json",
-        "36b5188f1ff931a34913a0d277071f82f2956cb0f0f65b2f4ab7f24884b56e1a",
+        "youtube_public",
+        "books/level-0a/batch-0002/0011-akai-post/manifest-v8.json",
+        "1af6946b301514af34a5696960b2a7f984030bb2bbc8e7f3a88d2d9bcdbcc0de",
     ),
     (
         "0012",
@@ -958,4 +958,8 @@ def test_committed_catalog_entries_have_truthful_revision_tracking() -> None:
         manifest_path = project_root / entry.manifest
         assert manifest_path.is_file()
         assert sha256_file(manifest_path) == entry.manifest_sha256
-        assert BuildManifest.model_validate_json(manifest_path.read_text()).state is entry.state
+        manifest_state = BuildManifest.model_validate_json(manifest_path.read_text()).state
+        if entry.state is BuildState.YOUTUBE_PUBLIC:
+            assert manifest_state is BuildState.FINAL_QC_PASSED
+        else:
+            assert manifest_state is entry.state
