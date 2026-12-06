@@ -1,0 +1,700 @@
+schema_version: 3
+id: "0012"
+batch: "batch-0002"
+level: "0A"
+slug: "pan-o-tsukurimasu"
+title: "パンを つくります"
+summary_zh_tw: "米娜依序混合麵粉、水和鹽，整形並等待麵團，烤好麵包後邀優希一起品嘗。"
+speakers: ["narrator", "mina", "yuki"]
+vocabulary:
+  -
+    surface: "パン"
+    reading: "ぱん"
+    romaji: "pan"
+    lemma: "パン"
+    translation_zh_tw: "麵包"
+    scene_id: "s01"
+    spans:
+      -
+        text: "パン"
+        reading: "ぱん"
+        romaji: "pan"
+  -
+    surface: "作ります"
+    reading: "つくります"
+    romaji: "tsukurimasu"
+    lemma: "作る"
+    translation_zh_tw: "製作"
+    scene_id: "s01"
+    spans:
+      -
+        text: "作ります"
+        reading: "つくります"
+        romaji: "tsukurimasu"
+  -
+    surface: "塩"
+    reading: "しお"
+    romaji: "shio"
+    lemma: "塩"
+    translation_zh_tw: "鹽"
+    scene_id: "s03"
+    spans:
+      -
+        text: "塩"
+        reading: "しお"
+        romaji: "shio"
+  -
+    surface: "水"
+    reading: "みず"
+    romaji: "mizu"
+    lemma: "水"
+    translation_zh_tw: "水"
+    scene_id: "s01"
+    spans:
+      -
+        text: "水"
+        reading: "みず"
+        romaji: "mizu"
+  -
+    surface: "食べます"
+    reading: "たべます"
+    romaji: "tabemasu"
+    lemma: "食べる"
+    translation_zh_tw: "吃"
+    scene_id: "s08"
+    spans:
+      -
+        text: "食べます"
+        reading: "たべます"
+        romaji: "tabemasu"
+lexical_exceptions:
+  -
+    lemma: "小麦粉"
+    reason: "白色麵粉在桌面、攪拌盆與麵團形成過程中持續可見"
+    supporting_scene_ids: ["s01", "s02", "s03"]
+  -
+    lemma: "ボウル"
+    reason: "大攪拌盆是混合材料的固定容器"
+    supporting_scene_ids: ["s02"]
+  -
+    lemma: "混ぜる"
+    reason: "湯匙在盆中攪拌的動作有清楚視覺支援"
+    supporting_scene_ids: ["s02", "s03"]
+  -
+    lemma: "生地"
+    reason: "同一份麵團從攪拌、整形到等待保持連續"
+    supporting_scene_ids: ["s04", "s05"]
+  -
+    lemma: "オーブン"
+    reason: "烘烤設備與放入的兩份麵團清楚可見"
+    supporting_scene_ids: ["s06"]
+  -
+    lemma: "焼く"
+    reason: "麵團進入烤箱並變成麵包的順序直接支援"
+    supporting_scene_ids: ["s06"]
+  -
+    lemma: "入れる"
+    reason: "材料從桌面移入同一攪拌盆的動作清楚可見"
+    supporting_scene_ids: ["s02", "s03"]
+  -
+    lemma: "つ"
+    reason: "畫面嚴格呈現兩份同樣大小的麵團"
+    supporting_scene_ids: ["s04"]
+scenes:
+  -
+    id: "s01"
+    image: "images/0012/s01.webp"
+    visual_zh_tw: "桌上整齊放著麵粉、水和鹽，米娜站在材料後準備做麵包。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. On a kitchen table show flour, water and salt as three distinct ingredients while Mina prepares to make bread. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    continuity:
+      characters: ["mina"]
+      location: "mina_apartment_kitchen"
+      time: "morning"
+    lines:
+      -
+        id: "s01-l01"
+        speaker: "narrator"
+        spans:
+          -
+            text: "机"
+            reading: "つくえ"
+            romaji: "tsukue"
+            space_after: true
+          -
+            text: "に"
+            romaji: "ni"
+            space_after: true
+          -
+            text: "小麦粉"
+            reading: "こむぎこ"
+            romaji: "komugiko"
+            space_after: true
+          -
+            text: "と"
+            romaji: "to"
+            space_after: true
+          -
+            text: "水"
+            reading: "みず"
+            romaji: "mizu"
+            space_after: true
+          -
+            text: "と"
+            romaji: "to"
+            space_after: true
+          -
+            text: "塩"
+            reading: "しお"
+            romaji: "shio"
+            space_after: true
+          -
+            text: "が"
+            romaji: "ga"
+            space_after: true
+          -
+            text: "あります。"
+            romaji: "arimasu."
+        spoken: "つくえにこむぎことみずとしおがあります。"
+        romaji: "tsukue ni komugiko to mizu to shio ga arimasu."
+        translation_zh_tw: "桌上有麵粉、水和鹽。"
+      -
+        id: "s01-l02"
+        speaker: "narrator"
+        spans:
+          -
+            text: "ミナ"
+            romaji: "Mina"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "温かい"
+            reading: "あたたかい"
+            romaji: "atatakai"
+            space_after: true
+          -
+            text: "パン"
+            romaji: "pan"
+            space_after: true
+          -
+            text: "を"
+            romaji: "o"
+            space_after: true
+          -
+            text: "作ります。"
+            reading: "つくります"
+            romaji: "tsukurimasu."
+        spoken: "ミナはあたたかいパンをつくります。"
+        romaji: "Mina wa atatakai pan o tsukurimasu."
+        translation_zh_tw: "米娜要做溫暖的麵包。"
+  -
+    id: "s02"
+    image: "images/0012/s02.webp"
+    visual_zh_tw: "廚房桌旁，米娜把麵粉和水放入大盆，以湯匙慢慢攪拌。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina puts the flour and water into one large bowl and stirs slowly with a spoon. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    continuity:
+      characters: ["mina"]
+      location: "mina_apartment_kitchen"
+      time: "morning"
+    lines:
+      -
+        id: "s02-l01"
+        speaker: "narrator"
+        spans:
+          -
+            text: "大きい"
+            reading: "おおきい"
+            romaji: "ōkii"
+            space_after: true
+          -
+            text: "ボウル"
+            romaji: "bōru"
+            space_after: true
+          -
+            text: "に"
+            romaji: "ni"
+            space_after: true
+          -
+            text: "小麦粉"
+            reading: "こむぎこ"
+            romaji: "komugiko"
+            space_after: true
+          -
+            text: "と"
+            romaji: "to"
+            space_after: true
+          -
+            text: "水"
+            reading: "みず"
+            romaji: "mizu"
+            space_after: true
+          -
+            text: "を"
+            romaji: "o"
+            space_after: true
+          -
+            text: "入れます。"
+            reading: "いれます"
+            romaji: "iremasu."
+        spoken: "おおきいボウルにこむぎことみずをいれます。"
+        romaji: "ōkii bōru ni komugiko to mizu o iremasu."
+        translation_zh_tw: "把麵粉和水放進大盆裡。"
+      -
+        id: "s02-l02"
+        speaker: "narrator"
+        spans:
+          -
+            text: "ミナ"
+            romaji: "Mina"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "スプーン"
+            romaji: "supūn"
+            space_after: true
+          -
+            text: "で"
+            romaji: "de"
+            space_after: true
+          -
+            text: "ゆっくり"
+            romaji: "yukkuri"
+            space_after: true
+          -
+            text: "混ぜます。"
+            reading: "まぜます"
+            romaji: "mazemasu."
+        spoken: "ミナはスプーンでゆっくりまぜます。"
+        romaji: "Mina wa supūn de yukkuri mazemasu."
+        translation_zh_tw: "米娜用湯匙慢慢攪拌。"
+  -
+    id: "s03"
+    image: "images/0012/s03.webp"
+    visual_zh_tw: "盆裡的白色混合物旁有一小碟鹽，米娜加入少量鹽後再次攪拌。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina adds a small measured amount of salt to the same bowl, then stirs the white mixture again. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    continuity:
+      characters: ["mina"]
+      location: "mina_apartment_kitchen"
+      time: "morning"
+    lines:
+      -
+        id: "s03-l01"
+        speaker: "narrator"
+        spans:
+          -
+            text: "塩"
+            reading: "しお"
+            romaji: "shio"
+            space_after: true
+          -
+            text: "を"
+            romaji: "o"
+            space_after: true
+          -
+            text: "少し"
+            reading: "すこし"
+            romaji: "sukoshi"
+            space_after: true
+          -
+            text: "入れます。"
+            reading: "いれます"
+            romaji: "iremasu."
+        spoken: "しおをすこしいれます。"
+        romaji: "shio o sukoshi iremasu."
+        translation_zh_tw: "加入一點鹽。"
+      -
+        id: "s03-l02"
+        speaker: "narrator"
+        spans:
+          -
+            text: "ミナ"
+            romaji: "Mina"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "小麦粉"
+            reading: "こむぎこ"
+            romaji: "komugiko"
+            space_after: true
+          -
+            text: "と"
+            romaji: "to"
+            space_after: true
+          -
+            text: "水"
+            reading: "みず"
+            romaji: "mizu"
+            space_after: true
+          -
+            text: "を"
+            romaji: "o"
+            space_after: true
+          -
+            text: "もう"
+            romaji: "mō"
+            space_after: true
+          -
+            text: "混ぜます。"
+            reading: "まぜます"
+            romaji: "mazemasu."
+        spoken: "ミナはこむぎことみずをもうまぜます。"
+        romaji: "Mina wa komugiko to mizu o mō mazemasu."
+        translation_zh_tw: "米娜再次攪拌麵粉和水。"
+  -
+    id: "s04"
+    image: "images/0012/s04.webp"
+    visual_zh_tw: "廚房桌上，米娜把同一份麵團分成兩份，以雙手做成兩個圓形。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Show the same dough divided into exactly two pieces as Mina shapes both into round forms by hand. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    continuity:
+      characters: ["mina"]
+      location: "mina_apartment_kitchen"
+      time: "late_morning"
+    lines:
+      -
+        id: "s04-l01"
+        speaker: "narrator"
+        spans:
+          -
+            text: "生地"
+            reading: "きじ"
+            romaji: "kiji"
+            space_after: true
+          -
+            text: "を"
+            romaji: "o"
+            space_after: true
+          -
+            text: "二つ"
+            reading: "ふたつ"
+            romaji: "futatsu"
+            space_after: true
+          -
+            text: "に"
+            romaji: "ni"
+            space_after: true
+          -
+            text: "します。"
+            romaji: "shimasu."
+        spoken: "きじをふたつにします。"
+        romaji: "kiji o futatsu ni shimasu."
+        translation_zh_tw: "把麵團分成兩份。"
+      -
+        id: "s04-l02"
+        speaker: "narrator"
+        spans:
+          -
+            text: "ミナ"
+            romaji: "Mina"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "手"
+            reading: "て"
+            romaji: "te"
+            space_after: true
+          -
+            text: "で"
+            romaji: "de"
+            space_after: true
+          -
+            text: "小さく"
+            reading: "ちいさく"
+            romaji: "chiisaku"
+            space_after: true
+          -
+            text: "します。"
+            romaji: "shimasu."
+        spoken: "ミナはてでちいさくします。"
+        romaji: "Mina wa te de chiisaku shimasu."
+        translation_zh_tw: "米娜用手把它們整成小麵團。"
+  -
+    id: "s05"
+    image: "images/0012/s05.webp"
+    visual_zh_tw: "兩個圓麵團並排放在桌上，米娜坐在旁邊耐心等待。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Two round dough pieces rest side by side on the table while Mina waits patiently without touching them. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    continuity:
+      characters: ["mina"]
+      location: "mina_apartment_kitchen"
+      time: "late_morning"
+    lines:
+      -
+        id: "s05-l01"
+        speaker: "narrator"
+        spans:
+          -
+            text: "生地"
+            reading: "きじ"
+            romaji: "kiji"
+            space_after: true
+          -
+            text: "を"
+            romaji: "o"
+            space_after: true
+          -
+            text: "机"
+            reading: "つくえ"
+            romaji: "tsukue"
+            space_after: true
+          -
+            text: "の"
+            romaji: "no"
+            space_after: true
+          -
+            text: "上"
+            reading: "うえ"
+            romaji: "ue"
+            space_after: true
+          -
+            text: "に"
+            romaji: "ni"
+            space_after: true
+          -
+            text: "置きます。"
+            reading: "おきます"
+            romaji: "okimasu."
+        spoken: "きじをつくえのうえにおきます。"
+        romaji: "kiji o tsukue no ue ni okimasu."
+        translation_zh_tw: "把麵團放在桌上。"
+      -
+        id: "s05-l02"
+        speaker: "narrator"
+        spans:
+          -
+            text: "ミナ"
+            romaji: "Mina"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "椅子"
+            reading: "いす"
+            romaji: "isu"
+            space_after: true
+          -
+            text: "に"
+            romaji: "ni"
+            space_after: true
+          -
+            text: "座って、"
+            reading: "すわって"
+            romaji: "suwatte,"
+            space_after: true
+          -
+            text: "少し"
+            reading: "すこし"
+            romaji: "sukoshi"
+            space_after: true
+          -
+            text: "待ちます。"
+            reading: "まちます"
+            romaji: "machimasu."
+        spoken: "ミナはいすにすわって、すこしまちます。"
+        romaji: "Mina wa isu ni suwatte, sukoshi machimasu."
+        translation_zh_tw: "米娜坐在椅子上等一下。"
+  -
+    id: "s06"
+    image: "images/0012/s06.webp"
+    visual_zh_tw: "烤箱內，兩份麵團接著變成較大的金黃色麵包。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Show two dough pieces baking in a compact oven and becoming two larger golden loaves. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    continuity:
+      characters: ["mina"]
+      location: "mina_apartment_kitchen"
+      time: "noon"
+    lines:
+      -
+        id: "s06-l01"
+        speaker: "narrator"
+        spans:
+          -
+            text: "オーブン"
+            romaji: "ōbun"
+            space_after: true
+          -
+            text: "で"
+            romaji: "de"
+            space_after: true
+          -
+            text: "パン"
+            romaji: "pan"
+            space_after: true
+          -
+            text: "を"
+            romaji: "o"
+            space_after: true
+          -
+            text: "焼きます。"
+            reading: "やきます"
+            romaji: "yakimasu."
+        spoken: "オーブンでパンをやきます。"
+        romaji: "ōbun de pan o yakimasu."
+        translation_zh_tw: "在烤箱裡烤麵包。"
+      -
+        id: "s06-l02"
+        speaker: "narrator"
+        spans:
+          -
+            text: "パン"
+            romaji: "pan"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "大きく"
+            reading: "おおきく"
+            romaji: "ōkiku"
+            space_after: true
+          -
+            text: "なります。"
+            romaji: "narimasu."
+        spoken: "パンはおおきくなります。"
+        romaji: "pan wa ōkiku narimasu."
+        translation_zh_tw: "麵包變大了。"
+  -
+    id: "s07"
+    image: "images/0012/s07.webp"
+    visual_zh_tw: "米娜把兩個熱麵包端上桌，微笑邀優希一起吃。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina presents the two warm loaves and invites Yuki to share them at the kitchen table. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    continuity:
+      characters: ["mina", "yuki"]
+      location: "mina_apartment_kitchen"
+      time: "noon"
+    lines:
+      -
+        id: "s07-l01"
+        speaker: "mina"
+        spans:
+          -
+            text: "ユキ"
+            romaji: "Yuki"
+            space_after: true
+          -
+            text: "さん、"
+            romaji: "san,"
+            space_after: true
+          -
+            text: "一緒"
+            reading: "いっしょ"
+            romaji: "issho"
+            space_after: true
+          -
+            text: "に"
+            romaji: "ni"
+            space_after: true
+          -
+            text: "食べましょう。"
+            reading: "たべましょう"
+            romaji: "tabemashō."
+        spoken: "ユキさん、いっしょにたべましょう。"
+        romaji: "Yuki san, issho ni tabemashō."
+        translation_zh_tw: "優希，我們一起吃吧。"
+      -
+        id: "s07-l02"
+        speaker: "yuki"
+        spans:
+          -
+            text: "パン"
+            romaji: "pan"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "温かい"
+            reading: "あたたかい"
+            romaji: "atatakai"
+            space_after: true
+          -
+            text: "です。"
+            romaji: "desu."
+        spoken: "パンはあたたかいです。"
+        romaji: "pan wa atatakai desu."
+        translation_zh_tw: "麵包是溫熱的。"
+  -
+    id: "s08"
+    image: "images/0012/s08.webp"
+    visual_zh_tw: "米娜與優希各拿一份麵包坐在桌邊品嘗，兩人開心點頭。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina and Yuki each eat one portion of the fresh bread and smile across the table. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    continuity:
+      characters: ["mina", "yuki"]
+      location: "mina_apartment_kitchen"
+      time: "noon"
+    lines:
+      -
+        id: "s08-l01"
+        speaker: "narrator"
+        spans:
+          -
+            text: "ミナ"
+            romaji: "Mina"
+            space_after: true
+          -
+            text: "と"
+            romaji: "to"
+            space_after: true
+          -
+            text: "ユキ"
+            romaji: "Yuki"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "温かい"
+            reading: "あたたかい"
+            romaji: "atatakai"
+            space_after: true
+          -
+            text: "新しい"
+            reading: "あたらしい"
+            romaji: "atarashii"
+            space_after: true
+          -
+            text: "パン"
+            romaji: "pan"
+            space_after: true
+          -
+            text: "を"
+            romaji: "o"
+            space_after: true
+          -
+            text: "食べます。"
+            reading: "たべます"
+            romaji: "tabemasu."
+        spoken: "ミナとユキはあたたかいあたらしいパンをたべます。"
+        romaji: "Mina to Yuki wa atatakai atarashii pan o tabemasu."
+        translation_zh_tw: "米娜和優希吃溫熱的新鮮麵包。"
+      -
+        id: "s08-l02"
+        speaker: "yuki"
+        spans:
+          -
+            text: "とても"
+            romaji: "totemo"
+            space_after: true
+          -
+            text: "おいしい"
+            romaji: "oishii"
+            space_after: true
+          -
+            text: "です。"
+            romaji: "desu."
+        spoken: "とてもおいしいです。"
+        romaji: "totemo oishii desu."
+        translation_zh_tw: "非常好吃。"

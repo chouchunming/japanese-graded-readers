@@ -1,0 +1,28 @@
+# 0020《おちゃを のみましょう》內容審查
+
+- Title: おちゃを のみましょう
+- Communicative purpose: Invite friends to tea and close the batch warmly
+- Level / schema: 0A / 3
+- Scenes / lines / Japanese characters: 8 / 16 / 206
+- Automated source validation: pass（0 errors, 0 warnings；human review notes: naturalness, image_semantics）
+
+## Language and alignment review
+
+- Japanese naturalness self-review: 備茶、邀請、三杯配置、注水、上茶、共飲、談今日與道謝順序完整，社交收束溫暖。
+- Span / reading / romaji: every line and vocabulary item composes exactly from non-empty schema-3 spans; kanji units carry readings, unit romaji is whitespace-free, and explicit word boundaries reproduce the canonical modified-Hepburn line romaji.
+- Traditional Chinese translation: each line has a complete Taiwan Traditional Chinese rendering that follows the visible action and preserves actor, object, direction, quantity, and completion state.
+- Visual support: every scene has a concrete Traditional Chinese visual brief, English generation prompt, registered character list, location, and time. The prompts preserve the required object/action sequence and subtitle-safe composition.
+
+## Five vocabulary checks
+
+| # | Anchor | Scene-backed check | Result |
+| --- | --- | --- | --- |
+| 1 | お茶 | exact approved anchor; unique lemma; scene ID resolves; source prompt makes the referent/action visible | pass |
+| 2 | 飲みます | exact approved anchor; unique lemma; scene ID resolves; source prompt makes the referent/action visible | pass |
+| 3 | 一緒 | exact approved anchor; unique lemma; scene ID resolves; source prompt makes the referent/action visible | pass |
+| 4 | 温かい | exact approved anchor; unique lemma; scene ID resolves; source prompt makes the referent/action visible | pass |
+| 5 | 話しました | exact approved anchor; unique lemma; scene ID resolves; source prompt makes the referent/action visible | pass |
+
+## Limitation
+
+This is automated validation plus author self-review, not professional Japanese-language review. The Japanese, readings, romaji, and translations should receive native-speaker editorial review before publication. Visual-support review covers source briefs and prompts only: no illustration or media was created or inspected in this checkpoint, so actual image semantics, anatomy, text artifacts, and continuity remain pending the illustration task.

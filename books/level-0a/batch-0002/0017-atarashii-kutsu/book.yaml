@@ -1,0 +1,760 @@
+schema_version: 3
+id: "0017"
+batch: "batch-0002"
+level: "0A"
+slug: "atarashii-kutsu"
+title: "あたらしい くつ"
+summary_zh_tw: "米娜在鞋店看到藍黑兩雙鞋，試穿第一雙發現太小，再試穿第二雙、走動確認後買下。"
+speakers: ["narrator", "mina", "yuki"]
+vocabulary:
+  -
+    surface: "靴"
+    reading: "くつ"
+    romaji: "kutsu"
+    lemma: "靴"
+    translation_zh_tw: "鞋子"
+    scene_id: "s01"
+    spans:
+      -
+        text: "靴"
+        reading: "くつ"
+        romaji: "kutsu"
+  -
+    surface: "新しい"
+    reading: "あたらしい"
+    romaji: "atarashii"
+    lemma: "新しい"
+    translation_zh_tw: "新的"
+    scene_id: "s01"
+    spans:
+      -
+        text: "新しい"
+        reading: "あたらしい"
+        romaji: "atarashii"
+  -
+    surface: "履きます"
+    reading: "はきます"
+    romaji: "hakimasu"
+    lemma: "履く"
+    translation_zh_tw: "穿鞋"
+    scene_id: "s03"
+    spans:
+      -
+        text: "履きます"
+        reading: "はきます"
+        romaji: "hakimasu"
+  -
+    surface: "歩きます"
+    reading: "あるきます"
+    romaji: "arukimasu"
+    lemma: "歩く"
+    translation_zh_tw: "走路"
+    scene_id: "s06"
+    spans:
+      -
+        text: "歩きます"
+        reading: "あるきます"
+        romaji: "arukimasu"
+  -
+    surface: "買います"
+    reading: "かいます"
+    romaji: "kaimasu"
+    lemma: "買う"
+    translation_zh_tw: "購買"
+    scene_id: "s08"
+    spans:
+      -
+        text: "買います"
+        reading: "かいます"
+        romaji: "kaimasu"
+lexical_exceptions:
+  -
+    lemma: "靴"
+    reason: "鞋店中藍色與黑色兩雙鞋從展示、試穿到購買保持可辨識"
+    supporting_scene_ids: ["s01", "s02", "s03", "s04", "s05", "s06", "s07", "s08"]
+  -
+    lemma: "履く"
+    reason: "穿鞋與脫換鞋的腳部動作在試穿場景清楚可見"
+    supporting_scene_ids: ["s03", "s05"]
+  -
+    lemma: "どちら"
+    reason: "兩雙不同顏色的鞋並排呈現，選項清楚可指認"
+    supporting_scene_ids: ["s02"]
+  -
+    lemma: "次"
+    reason: "藍鞋放回後立即換穿黑鞋，試穿順序清楚"
+    supporting_scene_ids: ["s05"]
+scenes:
+  -
+    id: "s01"
+    image: "images/0017/s01.webp"
+    visual_zh_tw: "米娜走進鞋店，入口旁展示著整齊的新鞋。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina enters a small shoe shop with neatly displayed new shoes. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    continuity:
+      characters: ["mina"]
+      location: "neighborhood_shoe_shop"
+      time: "daytime"
+    lines:
+      -
+        id: "s01-l01"
+        speaker: "narrator"
+        spans:
+          -
+            text: "ミナ"
+            romaji: "Mina"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "靴"
+            reading: "くつ"
+            romaji: "kutsu"
+            space_after: true
+          -
+            text: "の"
+            romaji: "no"
+            space_after: true
+          -
+            text: "店"
+            reading: "みせ"
+            romaji: "mise"
+            space_after: true
+          -
+            text: "に"
+            romaji: "ni"
+            space_after: true
+          -
+            text: "入ります。"
+            reading: "はいります"
+            romaji: "hairimasu."
+        spoken: "ミナはくつのみせにはいります。"
+        romaji: "Mina wa kutsu no mise ni hairimasu."
+        translation_zh_tw: "米娜走進鞋店。"
+      -
+        id: "s01-l02"
+        speaker: "narrator"
+        spans:
+          -
+            text: "新しい"
+            reading: "あたらしい"
+            romaji: "atarashii"
+            space_after: true
+          -
+            text: "靴"
+            reading: "くつ"
+            romaji: "kutsu"
+            space_after: true
+          -
+            text: "が"
+            romaji: "ga"
+            space_after: true
+          -
+            text: "たくさん"
+            romaji: "takusan"
+            space_after: true
+          -
+            text: "あります。"
+            romaji: "arimasu."
+        spoken: "あたらしいくつがたくさんあります。"
+        romaji: "atarashii kutsu ga takusan arimasu."
+        translation_zh_tw: "店裡有很多新鞋。"
+  -
+    id: "s02"
+    image: "images/0017/s02.webp"
+    visual_zh_tw: "展示架上並排放著一雙藍鞋與一雙黑鞋，米娜在兩雙之間觀看。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Show exactly two pairs side by side, one blue and one black, as Mina compares them. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    continuity:
+      characters: ["mina"]
+      location: "neighborhood_shoe_shop"
+      time: "daytime"
+    lines:
+      -
+        id: "s02-l01"
+        speaker: "narrator"
+        spans:
+          -
+            text: "青い"
+            reading: "あおい"
+            romaji: "aoi"
+            space_after: true
+          -
+            text: "靴"
+            reading: "くつ"
+            romaji: "kutsu"
+            space_after: true
+          -
+            text: "と"
+            romaji: "to"
+            space_after: true
+          -
+            text: "黒い"
+            reading: "くろい"
+            romaji: "kuroi"
+            space_after: true
+          -
+            text: "靴"
+            reading: "くつ"
+            romaji: "kutsu"
+            space_after: true
+          -
+            text: "が"
+            romaji: "ga"
+            space_after: true
+          -
+            text: "あります。"
+            romaji: "arimasu."
+        spoken: "あおいくつとくろいくつがあります。"
+        romaji: "aoi kutsu to kuroi kutsu ga arimasu."
+        translation_zh_tw: "有藍色的鞋和黑色的鞋。"
+      -
+        id: "s02-l02"
+        speaker: "mina"
+        spans:
+          -
+            text: "どちら"
+            romaji: "dochira"
+            space_after: true
+          -
+            text: "の"
+            romaji: "no"
+            space_after: true
+          -
+            text: "靴"
+            reading: "くつ"
+            romaji: "kutsu"
+            space_after: true
+          -
+            text: "が"
+            romaji: "ga"
+            space_after: true
+          -
+            text: "いい"
+            romaji: "ii"
+            space_after: true
+          -
+            text: "です"
+            romaji: "desu"
+            space_after: true
+          -
+            text: "か。"
+            romaji: "ka."
+        spoken: "どちらのくつがいいですか。"
+        romaji: "dochira no kutsu ga ii desu ka."
+        translation_zh_tw: "哪一雙鞋比較好呢？"
+      -
+        id: "s02-l03"
+        speaker: "narrator"
+        spans:
+          - {text: "ミナ", romaji: "Mina", space_after: true}
+          - {text: "は", romaji: "wa", space_after: true}
+          - {text: "青い", reading: "あおい", romaji: "aoi", space_after: true}
+          - {text: "靴", reading: "くつ", romaji: "kutsu", space_after: true}
+          - {text: "と", romaji: "to", space_after: true}
+          - {text: "黒い", reading: "くろい", romaji: "kuroi", space_after: true}
+          - {text: "靴", reading: "くつ", romaji: "kutsu", space_after: true}
+          - {text: "を", romaji: "o", space_after: true}
+          - {text: "ゆっくり", romaji: "yukkuri", space_after: true}
+          - {text: "見ます。", reading: "みます", romaji: "mimasu."}
+        spoken: "ミナはあおいくつとくろいくつをゆっくりみます。"
+        romaji: "Mina wa aoi kutsu to kuroi kutsu o yukkuri mimasu."
+        translation_zh_tw: "米娜慢慢看著藍鞋和黑鞋。"
+  -
+    id: "s03"
+    image: "images/0017/s03.webp"
+    visual_zh_tw: "米娜坐下先穿上藍鞋，黑鞋仍完整放在展示架上。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina sits and tries on the blue pair first while the black pair remains on the shelf. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    continuity:
+      characters: ["mina"]
+      location: "neighborhood_shoe_shop"
+      time: "daytime"
+    lines:
+      -
+        id: "s03-l01"
+        speaker: "narrator"
+        spans:
+          -
+            text: "ミナ"
+            romaji: "Mina"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "青い"
+            reading: "あおい"
+            romaji: "aoi"
+            space_after: true
+          -
+            text: "靴"
+            reading: "くつ"
+            romaji: "kutsu"
+            space_after: true
+          -
+            text: "を"
+            romaji: "o"
+            space_after: true
+          -
+            text: "履きます。"
+            reading: "はきます"
+            romaji: "hakimasu."
+        spoken: "ミナはあおいくつをはきます。"
+        romaji: "Mina wa aoi kutsu o hakimasu."
+        translation_zh_tw: "米娜穿上藍鞋。"
+      -
+        id: "s03-l02"
+        speaker: "narrator"
+        spans:
+          -
+            text: "右"
+            reading: "みぎ"
+            romaji: "migi"
+            space_after: true
+          -
+            text: "の"
+            romaji: "no"
+            space_after: true
+          -
+            text: "足"
+            reading: "あし"
+            romaji: "ashi"
+            space_after: true
+          -
+            text: "と"
+            romaji: "to"
+            space_after: true
+          -
+            text: "左"
+            reading: "ひだり"
+            romaji: "hidari"
+            space_after: true
+          -
+            text: "の"
+            romaji: "no"
+            space_after: true
+          -
+            text: "足"
+            reading: "あし"
+            romaji: "ashi"
+            space_after: true
+          -
+            text: "を"
+            romaji: "o"
+            space_after: true
+          -
+            text: "見ます。"
+            reading: "みます"
+            romaji: "mimasu."
+        spoken: "みぎのあしとひだりのあしをみます。"
+        romaji: "migi no ashi to hidari no ashi o mimasu."
+        translation_zh_tw: "她看看左右腳。"
+  -
+    id: "s04"
+    image: "images/0017/s04.webp"
+    visual_zh_tw: "藍鞋明顯太小，米娜皺眉並指向被鞋擠住的腳趾位置。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. The blue shoes visibly fit too tightly; Mina points to the cramped toe area. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    continuity:
+      characters: ["mina", "yuki"]
+      location: "neighborhood_shoe_shop"
+      time: "daytime"
+    lines:
+      -
+        id: "s04-l01"
+        speaker: "mina"
+        spans:
+          -
+            text: "この"
+            romaji: "kono"
+            space_after: true
+          -
+            text: "靴"
+            reading: "くつ"
+            romaji: "kutsu"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "小さい"
+            reading: "ちいさい"
+            romaji: "chiisai"
+            space_after: true
+          -
+            text: "です。"
+            romaji: "desu."
+        spoken: "このくつはちいさいです。"
+        romaji: "kono kutsu wa chiisai desu."
+        translation_zh_tw: "這雙鞋太小了。"
+      -
+        id: "s04-l02"
+        speaker: "yuki"
+        spans:
+          -
+            text: "黒い"
+            reading: "くろい"
+            romaji: "kuroi"
+            space_after: true
+          -
+            text: "靴"
+            reading: "くつ"
+            romaji: "kutsu"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "どう"
+            romaji: "dō"
+            space_after: true
+          -
+            text: "です"
+            romaji: "desu"
+            space_after: true
+          -
+            text: "か。"
+            romaji: "ka."
+        spoken: "くろいくつはどうですか。"
+        romaji: "kuroi kutsu wa dō desu ka."
+        translation_zh_tw: "黑色的鞋怎麼樣呢？"
+  -
+    id: "s05"
+    image: "images/0017/s05.webp"
+    visual_zh_tw: "店內座位上，米娜換穿黑鞋，藍鞋整齊放回原來位置。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina changes into the black pair while the blue pair is returned neatly to its place. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    continuity:
+      characters: ["mina"]
+      location: "neighborhood_shoe_shop"
+      time: "daytime"
+    lines:
+      -
+        id: "s05-l01"
+        speaker: "narrator"
+        spans:
+          -
+            text: "ミナ"
+            romaji: "Mina"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "次"
+            reading: "つぎ"
+            romaji: "tsugi"
+            space_after: true
+          -
+            text: "に"
+            romaji: "ni"
+            space_after: true
+          -
+            text: "黒い"
+            reading: "くろい"
+            romaji: "kuroi"
+            space_after: true
+          -
+            text: "靴"
+            reading: "くつ"
+            romaji: "kutsu"
+            space_after: true
+          -
+            text: "を"
+            romaji: "o"
+            space_after: true
+          -
+            text: "履きます。"
+            reading: "はきます"
+            romaji: "hakimasu."
+        spoken: "ミナはつぎにくろいくつをはきます。"
+        romaji: "Mina wa tsugi ni kuroi kutsu o hakimasu."
+        translation_zh_tw: "米娜接著穿上黑鞋。"
+      -
+        id: "s05-l02"
+        speaker: "mina"
+        spans:
+          -
+            text: "この"
+            romaji: "kono"
+            space_after: true
+          -
+            text: "靴"
+            reading: "くつ"
+            romaji: "kutsu"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "大丈夫"
+            reading: "だいじょうぶ"
+            romaji: "daijōbu"
+            space_after: true
+          -
+            text: "です。"
+            romaji: "desu."
+        spoken: "このくつはだいじょうぶです。"
+        romaji: "kono kutsu wa daijōbu desu."
+        translation_zh_tw: "這雙鞋很合適。"
+  -
+    id: "s06"
+    image: "images/0017/s06.webp"
+    visual_zh_tw: "米娜穿著黑鞋在店內短走道來回走幾步，步伐自然。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina walks several natural steps along a short clear aisle wearing the black shoes. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    continuity:
+      characters: ["mina"]
+      location: "neighborhood_shoe_shop"
+      time: "daytime"
+    lines:
+      -
+        id: "s06-l01"
+        speaker: "narrator"
+        spans:
+          -
+            text: "ミナ"
+            romaji: "Mina"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "店"
+            reading: "みせ"
+            romaji: "mise"
+            space_after: true
+          -
+            text: "の"
+            romaji: "no"
+            space_after: true
+          -
+            text: "中"
+            reading: "なか"
+            romaji: "naka"
+            space_after: true
+          -
+            text: "を"
+            romaji: "o"
+            space_after: true
+          -
+            text: "ゆっくり"
+            romaji: "yukkuri"
+            space_after: true
+          -
+            text: "歩きます。"
+            reading: "あるきます"
+            romaji: "arukimasu."
+        spoken: "ミナはみせのなかをゆっくりあるきます。"
+        romaji: "Mina wa mise no naka o yukkuri arukimasu."
+        translation_zh_tw: "米娜在店裡慢慢走。"
+      -
+        id: "s06-l02"
+        speaker: "narrator"
+        spans:
+          -
+            text: "黒い"
+            reading: "くろい"
+            romaji: "kuroi"
+            space_after: true
+          -
+            text: "靴"
+            reading: "くつ"
+            romaji: "kutsu"
+            space_after: true
+          -
+            text: "で"
+            romaji: "de"
+            space_after: true
+          -
+            text: "上手"
+            reading: "じょうず"
+            romaji: "jōzu"
+            space_after: true
+          -
+            text: "に"
+            romaji: "ni"
+            space_after: true
+          -
+            text: "歩きます。"
+            reading: "あるきます"
+            romaji: "arukimasu."
+        spoken: "くろいくつでじょうずにあるきます。"
+        romaji: "kuroi kutsu de jōzu ni arukimasu."
+        translation_zh_tw: "她穿著黑鞋走得很穩。"
+      -
+        id: "s06-l03"
+        speaker: "mina"
+        spans:
+          - {text: "右", reading: "みぎ", romaji: "migi", space_after: true}
+          - {text: "の", romaji: "no", space_after: true}
+          - {text: "足", reading: "あし", romaji: "ashi", space_after: true}
+          - {text: "も", romaji: "mo", space_after: true}
+          - {text: "左", reading: "ひだり", romaji: "hidari", space_after: true}
+          - {text: "の", romaji: "no", space_after: true}
+          - {text: "足", reading: "あし", romaji: "ashi", space_after: true}
+          - {text: "も", romaji: "mo", space_after: true}
+          - {text: "大丈夫", reading: "だいじょうぶ", romaji: "daijōbu", space_after: true}
+          - {text: "です。", romaji: "desu."}
+        spoken: "みぎのあしもひだりのあしもだいじょうぶです。"
+        romaji: "migi no ashi mo hidari no ashi mo daijōbu desu."
+        translation_zh_tw: "左右腳都很合適。"
+  -
+    id: "s07"
+    image: "images/0017/s07.webp"
+    visual_zh_tw: "米娜把黑鞋放在自己面前，指向它向優希表示決定。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Mina points to the black pair in front of her and clearly makes her choice to Yuki. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    continuity:
+      characters: ["mina", "yuki"]
+      location: "neighborhood_shoe_shop"
+      time: "daytime"
+    lines:
+      -
+        id: "s07-l01"
+        speaker: "mina"
+        spans:
+          -
+            text: "この"
+            romaji: "kono"
+            space_after: true
+          -
+            text: "黒い"
+            reading: "くろい"
+            romaji: "kuroi"
+            space_after: true
+          -
+            text: "靴"
+            reading: "くつ"
+            romaji: "kutsu"
+            space_after: true
+          -
+            text: "に"
+            romaji: "ni"
+            space_after: true
+          -
+            text: "します。"
+            romaji: "shimasu."
+        spoken: "このくろいくつにします。"
+        romaji: "kono kuroi kutsu ni shimasu."
+        translation_zh_tw: "我要這雙黑鞋。"
+      -
+        id: "s07-l02"
+        speaker: "yuki"
+        spans:
+          -
+            text: "新しい"
+            reading: "あたらしい"
+            romaji: "atarashii"
+            space_after: true
+          -
+            text: "靴"
+            reading: "くつ"
+            romaji: "kutsu"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "いい"
+            romaji: "ii"
+            space_after: true
+          -
+            text: "です"
+            romaji: "desu"
+            space_after: true
+          -
+            text: "ね。"
+            romaji: "ne."
+        spoken: "あたらしいくつはいいですね。"
+        romaji: "atarashii kutsu wa ii desu ne."
+        translation_zh_tw: "新鞋很不錯呢。"
+  -
+    id: "s08"
+    image: "images/0017/s08.webp"
+    visual_zh_tw: "櫃檯前，米娜付款後提著裝有黑鞋的紙袋離開。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. At a plain counter Mina completes the purchase and leaves carrying the black shoes in a simple paper bag. Keep key actions and objects clear above the subtitle-safe area; no logo or watermark."
+    continuity:
+      characters: ["mina", "yuki"]
+      location: "neighborhood_shoe_shop"
+      time: "daytime"
+    lines:
+      -
+        id: "s08-l01"
+        speaker: "narrator"
+        spans:
+          -
+            text: "ミナ"
+            romaji: "Mina"
+            space_after: true
+          -
+            text: "は"
+            romaji: "wa"
+            space_after: true
+          -
+            text: "黒い"
+            reading: "くろい"
+            romaji: "kuroi"
+            space_after: true
+          -
+            text: "靴"
+            reading: "くつ"
+            romaji: "kutsu"
+            space_after: true
+          -
+            text: "を"
+            romaji: "o"
+            space_after: true
+          -
+            text: "買います。"
+            reading: "かいます"
+            romaji: "kaimasu."
+        spoken: "ミナはくろいくつをかいます。"
+        romaji: "Mina wa kuroi kutsu o kaimasu."
+        translation_zh_tw: "米娜買下黑鞋。"
+      -
+        id: "s08-l02"
+        speaker: "mina"
+        spans:
+          -
+            text: "新しい"
+            reading: "あたらしい"
+            romaji: "atarashii"
+            space_after: true
+          -
+            text: "靴"
+            reading: "くつ"
+            romaji: "kutsu"
+            space_after: true
+          -
+            text: "と"
+            romaji: "to"
+            space_after: true
+          -
+            text: "一緒"
+            reading: "いっしょ"
+            romaji: "issho"
+            space_after: true
+          -
+            text: "に"
+            romaji: "ni"
+            space_after: true
+          -
+            text: "家"
+            reading: "いえ"
+            romaji: "ie"
+            space_after: true
+          -
+            text: "へ"
+            romaji: "e"
+            space_after: true
+          -
+            text: "帰ります。"
+            reading: "かえります"
+            romaji: "kaerimasu."
+        spoken: "あたらしいくつといっしょにいえへかえります。"
+        romaji: "atarashii kutsu to issho ni ie e kaerimasu."
+        translation_zh_tw: "我要帶著新鞋回家。"

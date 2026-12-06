@@ -165,7 +165,7 @@ CATALOG_PROJECTION_FIELDS = (
     "manifest_sha256",
 )
 
-BATCH_0001_CATALOG_PROJECTION = (
+LIBRARY_CATALOG_PROJECTION = (
     (
         "0001",
         "batch-0001",
@@ -246,6 +246,23 @@ BATCH_0001_CATALOG_PROJECTION = (
         "books/level-0a/batch-0001/0010-aoi-shiori/manifest-v8.json",
         "043161cfefb1959b67965b11120834db36ad5ba26d22345b3400216b1cd2cf28",
     ),
+    ("0011", "batch-0002", "akai-post", "content_validated", None, None),
+    ("0012", "batch-0002", "pan-o-tsukurimasu", "content_validated", None, None),
+    ("0013", "batch-0002", "bus-wa-mada", "content_validated", None, None),
+    ("0014", "batch-0002", "shizukana-toshokan", "content_validated", None, None),
+    ("0015", "batch-0002", "atsui-hi", "content_validated", None, None),
+    (
+        "0016",
+        "batch-0002",
+        "migi-desu-ka-hidari-desu-ka",
+        "content_validated",
+        None,
+        None,
+    ),
+    ("0017", "batch-0002", "atarashii-kutsu", "content_validated", None, None),
+    ("0018", "batch-0002", "omoi-kaban", "content_validated", None, None),
+    ("0019", "batch-0002", "yoru-no-sanpo", "content_validated", None, None),
+    ("0020", "batch-0002", "ocha-o-nomimashou", "content_validated", None, None),
 )
 
 VALID_SCHEMA_TWO_CATALOG: dict[str, Any] = {
@@ -817,13 +834,13 @@ def test_youtube_public_catalog_entry_requires_complete_tracking_fields() -> Non
 def test_committed_catalog_entries_have_truthful_revision_tracking() -> None:
     project_root = Path(__file__).resolve().parents[1]
     raw_catalog = yaml.safe_load((project_root / "catalog/books.yaml").read_text())
-    _assert_catalog_projection(raw_catalog, BATCH_0001_CATALOG_PROJECTION)
+    _assert_catalog_projection(raw_catalog, LIBRARY_CATALOG_PROJECTION)
 
     catalog = Catalog.model_validate(raw_catalog)
-    assert [entry.id for entry in catalog.books] == [f"{index:04}" for index in range(1, 11)]
+    assert [entry.id for entry in catalog.books] == [f"{index:04}" for index in range(1, 21)]
     for entry in catalog.books:
         if entry.manifest is None:
-            assert entry.state is BuildState.DRAFT
+            assert entry.state is BuildState.CONTENT_VALIDATED
             assert entry.book_dir is None
             assert entry.manifest_sha256 is None
             continue
