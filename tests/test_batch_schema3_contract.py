@@ -6,6 +6,7 @@ import unicodedata
 from pathlib import Path
 
 import pytest
+import yaml
 
 from jgr.alignment import (
     compose_display_text,
@@ -132,6 +133,19 @@ BATCH_0002_CONTRACTS = {
     "0020-ocha-o-nomimashou": (16, "271aae4b0a84798d80e45a850cc1d04070d1114b59b16e1a468cfc09079c922a"),
 }
 
+BATCH_0002_MANIFEST_SHA256 = {
+    "0011-akai-post": "36b5188f1ff931a34913a0d277071f82f2956cb0f0f65b2f4ab7f24884b56e1a",
+    "0012-pan-o-tsukurimasu": "4deb335710f3b179bf607a6808c4210c5dd1cc48417fc607a5b5208af439f981",
+    "0013-bus-wa-mada": "25104bf6e22a49c937f234a07c2f57bf06dc2c9f2515b56a3fa685e113f40424",
+    "0014-shizukana-toshokan": "5e7518e2aec7180129fce4a42d9bd108bbb85f7b25c486406e894f3177ba18e1",
+    "0015-atsui-hi": "fdfe9e713d393de9c91693f285b0da28b2fc0a6b1434b509979bc9868c3a9f46",
+    "0016-migi-desu-ka-hidari-desu-ka": "9f9d0a7e070582b594084022f985a8393fedd21aa477ad8560192f9f5535512d",
+    "0017-atarashii-kutsu": "fa05fb3f6c0ad2f764e5d31364226ab96665016607a29cba85df7c5cbd22f674",
+    "0018-omoi-kaban": "eafecf6a079c9364c23640051ff19f3b23e1b0734e28193bd61fac843884fedc",
+    "0019-yoru-no-sanpo": "8c7f87f49cbe35b4d17b2be38ff76d11f0ff144571c53530f23456dd6f4c2554",
+    "0020-ocha-o-nomimashou": "3647d3fd688beae5305551cc239a5bc45b7048a88cf1ad2730c8d7ddda2c0c8d",
+}
+
 BATCH_0002_GRAMMAR_WITNESSES = {
     "0011-akai-post": (
         ("location", "s08-l02", r"赤いポストは道の右にあります。"),
@@ -201,6 +215,39 @@ def test_batch_0002_discovery_matches_approved_design() -> None:
     missing = sorted(expected - discovered)
     unexpected = sorted(discovered - expected)
     assert not missing and not unexpected, f"missing={missing}; unexpected={unexpected}"
+
+
+@pytest.mark.parametrize(
+    ("directory_name", "manifest_sha256"), BATCH_0002_MANIFEST_SHA256.items()
+)
+def test_batch_0002_assets_ready_manifest_hashes_are_locked(
+    directory_name: str,
+    manifest_sha256: str,
+) -> None:
+    manifest_path = BATCH_0002_ROOT / directory_name / "manifest.json"
+
+    assert manifest_path.is_file()
+    assert hashlib.sha256(manifest_path.read_bytes()).hexdigest() == manifest_sha256
+
+
+def test_batch_0002_catalog_tracks_locked_assets_ready_manifests() -> None:
+    catalog = yaml.safe_load((PROJECT_ROOT / "catalog/books.yaml").read_text())
+    entries = {
+        entry["id"]: entry
+        for entry in catalog["books"]
+        if entry["batch"] == "batch-0002"
+    }
+
+    assert set(entries) == {f"{book_id:04}" for book_id in range(11, 21)}
+    for directory_name, manifest_sha256 in BATCH_0002_MANIFEST_SHA256.items():
+        book_id = directory_name[:4]
+        entry = entries[book_id]
+        expected_book_dir = f"books/level-0a/batch-0002/{directory_name}"
+
+        assert entry["state"] == "assets_ready"
+        assert entry["book_dir"] == expected_book_dir
+        assert entry["manifest"] == f"{expected_book_dir}/manifest.json"
+        assert entry["manifest_sha256"] == manifest_sha256
 
 
 def test_batch_0002_pattern_map_matches_approved_design() -> None:

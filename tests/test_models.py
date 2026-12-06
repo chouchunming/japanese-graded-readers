@@ -274,9 +274,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "akai-post",
         "あかい ポスト",
-        "content_validated",
-        None,
-        None,
+        "assets_ready",
+        "books/level-0a/batch-0002/0011-akai-post/manifest.json",
+        "36b5188f1ff931a34913a0d277071f82f2956cb0f0f65b2f4ab7f24884b56e1a",
     ),
     (
         "0012",
@@ -284,9 +284,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "pan-o-tsukurimasu",
         "パンを つくります",
-        "content_validated",
-        None,
-        None,
+        "assets_ready",
+        "books/level-0a/batch-0002/0012-pan-o-tsukurimasu/manifest.json",
+        "4deb335710f3b179bf607a6808c4210c5dd1cc48417fc607a5b5208af439f981",
     ),
     (
         "0013",
@@ -294,9 +294,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "bus-wa-mada",
         "バスは まだ？",
-        "content_validated",
-        None,
-        None,
+        "assets_ready",
+        "books/level-0a/batch-0002/0013-bus-wa-mada/manifest.json",
+        "25104bf6e22a49c937f234a07c2f57bf06dc2c9f2515b56a3fa685e113f40424",
     ),
     (
         "0014",
@@ -304,9 +304,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "shizukana-toshokan",
         "しずかな としょかん",
-        "content_validated",
-        None,
-        None,
+        "assets_ready",
+        "books/level-0a/batch-0002/0014-shizukana-toshokan/manifest.json",
+        "5e7518e2aec7180129fce4a42d9bd108bbb85f7b25c486406e894f3177ba18e1",
     ),
     (
         "0015",
@@ -314,9 +314,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "atsui-hi",
         "あつい ひ",
-        "content_validated",
-        None,
-        None,
+        "assets_ready",
+        "books/level-0a/batch-0002/0015-atsui-hi/manifest.json",
+        "fdfe9e713d393de9c91693f285b0da28b2fc0a6b1434b509979bc9868c3a9f46",
     ),
     (
         "0016",
@@ -324,9 +324,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "migi-desu-ka-hidari-desu-ka",
         "みぎですか、ひだりですか",
-        "content_validated",
-        None,
-        None,
+        "assets_ready",
+        "books/level-0a/batch-0002/0016-migi-desu-ka-hidari-desu-ka/manifest.json",
+        "9f9d0a7e070582b594084022f985a8393fedd21aa477ad8560192f9f5535512d",
     ),
     (
         "0017",
@@ -334,9 +334,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "atarashii-kutsu",
         "あたらしい くつ",
-        "content_validated",
-        None,
-        None,
+        "assets_ready",
+        "books/level-0a/batch-0002/0017-atarashii-kutsu/manifest.json",
+        "fa05fb3f6c0ad2f764e5d31364226ab96665016607a29cba85df7c5cbd22f674",
     ),
     (
         "0018",
@@ -344,9 +344,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "omoi-kaban",
         "おもい かばん",
-        "content_validated",
-        None,
-        None,
+        "assets_ready",
+        "books/level-0a/batch-0002/0018-omoi-kaban/manifest.json",
+        "eafecf6a079c9364c23640051ff19f3b23e1b0734e28193bd61fac843884fedc",
     ),
     (
         "0019",
@@ -354,9 +354,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "yoru-no-sanpo",
         "よるの さんぽ",
-        "content_validated",
-        None,
-        None,
+        "assets_ready",
+        "books/level-0a/batch-0002/0019-yoru-no-sanpo/manifest.json",
+        "8c7f87f49cbe35b4d17b2be38ff76d11f0ff144571c53530f23456dd6f4c2554",
     ),
     (
         "0020",
@@ -364,9 +364,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "ocha-o-nomimashou",
         "おちゃを のみましょう",
-        "content_validated",
-        None,
-        None,
+        "assets_ready",
+        "books/level-0a/batch-0002/0020-ocha-o-nomimashou/manifest.json",
+        "3647d3fd688beae5305551cc239a5bc45b7048a88cf1ad2730c8d7ddda2c0c8d",
     ),
 )
 
@@ -834,7 +834,7 @@ def test_committed_schema_one_manifests_keep_legacy_revision_defaults() -> None:
     project_root = Path(__file__).resolve().parents[1]
     manifest_paths = sorted(project_root.glob("books/**/manifest.json"))
 
-    assert len(manifest_paths) == 10
+    assert len(manifest_paths) == 20
     for manifest_path in manifest_paths:
         manifest = BuildManifest.model_validate_json(manifest_path.read_text(encoding="utf-8"))
         assert manifest.schema_version == 1
