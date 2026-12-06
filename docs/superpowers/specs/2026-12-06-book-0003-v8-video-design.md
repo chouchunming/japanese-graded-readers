@@ -2,7 +2,7 @@
 
 Date: 2026-12-06
 
-Status: Approved in conversation; awaiting review of this written specification
+Status: Approved and implemented; owner review and publication pending
 
 ## 1. Goal and scope
 
