@@ -2,9 +2,9 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Produce independently verified, immutable local v9 editions of books `0001`, `0011`, and `0013` with four corrected illustrations and upload-ready bundles, without performing any YouTube mutation.
+**Goal:** Produce independently verified, immutable v9 editions of books `0001`, `0011`, and `0013` with four corrected illustrations, then publish the three corrected videos to the fixed YouTube channel with their thumbnails and `ja`/`zh-TW` captions.
 
-**Architecture:** First add test-driven v9 support to the media pipeline and bundle builder, with v9 selecting an accepted v8 predecessor when present and otherwise the accepted v7 predecessor. Then correct and build one book at a time so each image set, media namespace, bundle, and protected-inventory result receives a fresh review before the next book starts. Existing v7/v8 bytes and current catalog lineage remain immutable until a later owner-authorized publication workflow.
+**Architecture:** First add test-driven v9 support to the media pipeline and bundle builder, with v9 selecting an accepted v8 predecessor when present and otherwise the accepted v7 predecessor. Then correct and build one book at a time so each image set, media namespace, bundle, and protected-inventory result receives a fresh review before the next book starts. After all three local v9 editions pass whole-correction acceptance, publish each exact bundle sequentially through the resumable uploader, verify the fixed channel and complete remote state, and advance only that book's catalog lineage. Existing v7/v8 bytes and existing YouTube videos remain immutable.
 
 **Tech Stack:** Python 3.12, uv, Pydantic 2, PyYAML, Pillow/ImageMagick, Typer, pytest, Ruff, mypy, ffmpeg/ffprobe, Docker, VOICEVOX Nemo 0.26.0, built-in image generation/editing.
 
@@ -20,8 +20,11 @@
 - Keep narrator style `10003`, Mina style `10005`, Yuki style `10004`, guided/vocabulary speed `0.88`, and listening speed `0.96`; do not change story text, alignment, translations, voices, or pacing.
 - Use 1920×1080, 16:9, 30 fps H.264/AAC and the accepted cover → guided → transition → listening → vocabulary → credit sequence.
 - Book `0001` v9 must supersede its accepted `manifest-v7.json`; books `0011` and `0013` v9 must supersede their accepted `manifest-v8.json` files.
-- Local prepublication must not change catalog tracking: `0001` stays `final_qc_passed` on v7, while `0011` and `0013` stay `youtube_public` on v8.
-- Do not access `/Users/vincent/Developer/oathor`, the YouTube API, YouTube Studio, upload receipts, or remote video state. Uploader verification is limited to a credential-isolated dry run using a guaranteed-nonexistent sentinel and must report `remote_mutations: false`.
+- During Tasks 1-5 local prepublication must not change catalog tracking: `0001` stays `final_qc_passed` on v7, while `0011` and `0013` stay `youtube_public` on v8.
+- During Tasks 1-4 do not access `/Users/vincent/Developer/oathor`, the YouTube API, YouTube Studio, upload receipts, or remote video state. Uploader verification is limited to a credential-isolated dry run using a guaranteed-nonexistent sentinel and must report `remote_mutations: false`.
+- The owner's `上傳到 youtube` instruction authorizes Tasks 6-8 to use `/Users/vincent/Developer/oathor` and the existing resumable uploader only after Task 5 passes. Upload to channel `UCXFj9stQjZbQk-qlcUQBvUw` as `public`, disable subscriber notifications, attach the exact v9 thumbnail and both captions, and require a complete authenticated read-back before advancing catalog state.
+- YouTube cannot replace an existing video's media. Publish each v9 correction as a new video; never delete, unlist, rename, or otherwise mutate the existing `0001`, `0011`, or `0013` videos.
+- Upload sequentially. On quota exhaustion or any uncertain insertion, stop before starting the next book, preserve the owner-only receipt/claim, report the exact partial state, and resume through the same receipt rather than creating a duplicate video.
 - Finish each task with a checkpoint commit, private-remote equality, a clean tracked worktree, and a fresh reviewer verdict before starting the next task.
 
 ## File and Responsibility Map
@@ -45,6 +48,7 @@
 - External `images/<book-id>/v9/<scene-id>.webp`: accepted production illustrations.
 - External `.v9-book-<book-id>-evidence/`: full-resolution visual contact sheets and inventories.
 - Ignored `output/youtube/<batch>/<id>-<slug>/v9/`: exact eight-file upload bundle.
+- Ignored `output/youtube/receipts/<batch>/<id>-v9.json`: owner-only resumable upload receipt.
 
 ---
 
@@ -303,7 +307,7 @@ Inspect at original resolution. Require one coherent perspective/scale across bu
 
 - [ ] **Step 5: Checkpoint and review.** Rehash all protected inventories; run focused/full gates; require only the s08 URI, its deterministic storyboard image-URI projection, plus 0013 v9 metadata/manifest/subtitles/reports in tracked scope. Commit as `media: checkpoint book 0013 v9 correction`, push with private-remote equality, and obtain a fresh review.
 
-### Task 5: Run whole-correction acceptance and pause safely
+### Task 5: Run whole-correction local acceptance
 
 **Files:**
 - Modify: `docs/superpowers/specs/2026-12-06-post-batch-visual-correction-queue.md`
@@ -312,7 +316,7 @@ Inspect at original resolution. Require one coherent perspective/scale across bu
 
 **Interfaces:**
 - Consumes: Tasks 1-4 commits, three v9 manifests, four corrected source images, three evidence sets, three exact bundles, and all protected inventories.
-- Produces: a clean, privately pushed WIP branch with three locally accepted correction editions and no remote-video mutation.
+- Produces: a clean, privately pushed prepublication checkpoint with three locally accepted correction editions and no remote-video mutation.
 
 - [ ] **Step 1: Reconcile exact corrected scope.** Require canonical and deterministic-storyboard image URI changes only for `0001:s02`, `0011:s05/s06`, and `0013:s08`; require all story text, spans, translations, voice assignments, speed settings, four learning-text exports per book, and every unrelated scene URI to equal the pre-correction baseline.
 
@@ -320,8 +324,60 @@ Inspect at original resolution. Require one coherent perspective/scale across bu
 
 - [ ] **Step 3: Run the frozen final gate.** Run locked sync, full pytest with coverage, Ruff, mypy, schema, both batch validations and export checks, v9 focused tests, full decode/ffprobe/manifest checks for all three books, `git diff --check`, credential/large-file scan, clean status, and private remote equality. Every command must exit 0.
 
-- [ ] **Step 4: Record truthful acceptance.** Mark the three local v9 editions accepted for later owner-authorized upload; record exact paths, SHA-256/fingerprints, visual corrections, and language-review limitation. Update the correction queue to distinguish `local-corrected` from `not-uploaded`; do not claim YouTube replacement or remote verification.
+- [ ] **Step 4: Record truthful local acceptance.** Mark the three local v9 editions accepted for the already owner-authorized upload phase; record exact paths, SHA-256/fingerprints, visual corrections, and language-review limitation. Update the correction queue to distinguish `local-corrected` from `not-uploaded`; do not yet claim YouTube publication or remote verification.
 
 - [ ] **Step 5: Obtain final independent review.** Review the complete diff from Task 1's base through Task 4's head. Resolve every Critical, Important, or Minor finding and rerun affected gates.
 
-- [ ] **Step 6: Commit, push, and pause.** Commit as `docs: accept local v9 visual corrections`, push `work/batch-0002`, require private-remote SHA equality, keep the parent observation open for the later upload phase, release the orchestration caffeine assertion, and hand off the three local videos and bundles. Upload only after the owner explicitly reports that quota has reset.
+- [ ] **Step 6: Commit and push the prepublication checkpoint.** Commit as `docs: accept local v9 visual corrections`, push `work/batch-0002`, and require private-remote SHA equality plus a clean tracked worktree. Keep the parent observation and orchestration caffeine assertion active for Tasks 6-9.
+
+### Task 6: Publish and verify book 0001 v9
+
+**Files:**
+- Modify: `catalog/books.yaml`
+- Modify: `tests/test_models.py`
+- Create: `reports/batch-0001/0001-v9-public-readback.md`
+- External/ignored create: `output/youtube/receipts/batch-0001/0001-v9.json`
+
+**Interfaces:**
+- Consumes: locally accepted 0001 v9 bundle, `/Users/vincent/Developer/oathor`, fixed channel identity, and the resumable uploader.
+- Produces: one new public corrected video, a complete owner-only receipt, authenticated remote evidence, and catalog lineage advanced to `manifest-v9.json`.
+
+- [ ] **Step 1: Revalidate before mutation.** Require Task 5 accepted state, exact bundle fingerprint/checksums, no pre-existing 0001-v9 receipt or an exact matching resumable receipt, correct OAuth file safety, and authenticated channel `UCXFj9stQjZbQk-qlcUQBvUw`. Record the existing 0001 video identity and do not mutate it.
+- [ ] **Step 2: Execute exactly one resumable public upload.** Run `scripts/upload_youtube.py` on the exact 0001 v9 bundle with `--execute --privacy-status public`, the authorized client-secrets directory, the standard owner-only token path, and subscriber notifications disabled. Preserve a fail-closed claim on uncertain insertion; never issue a second insert for the same fingerprint.
+- [ ] **Step 3: Require complete remote read-back.** Verify the new video is on the fixed channel with exact title/description, category 27, public privacy, not made for kids, processed state, custom thumbnail, and receipt-bound `ja`/`zh-TW` captions in serving state. Record the new video ID/URL, receipt fingerprint, and check time without exposing credentials or tokens.
+- [ ] **Step 4: Advance only 0001 catalog lineage.** Expected-RED the frozen catalog projection, then set 0001 to `youtube_public` and point it to the exact v9 manifest hash. Update only the corresponding frozen model projection; keep 0011/0013 on v8 until their own verified uploads.
+- [ ] **Step 5: Verify, review, and checkpoint.** Run focused/full gates, both-batch validation/export checks, credential/large-file scans, exact protected-history checks, and a fresh review. Commit as `media: publish book 0001 v9 correction`, push with private-remote equality, and leave the complete receipt ignored and owner-only.
+
+### Task 7: Publish and verify book 0011 v9
+
+**Files:**
+- Modify: `catalog/books.yaml`
+- Modify: `tests/test_models.py`
+- Modify: `tests/test_batch_schema3_contract.py`
+- Create: `reports/batch-0002/0011-v9-public-readback.md`
+- External/ignored create: `output/youtube/receipts/batch-0002/0011-v9.json`
+
+- [ ] Repeat Task 6's preflight, exact one-upload, complete authenticated read-back, expected-RED catalog advance, full verification, fresh review, and private checkpoint for 0011. Require only 0011 to advance from its accepted v8 publication lineage to the exact v9 manifest hash. Commit as `media: publish book 0011 v9 correction`. Preserve the prior 0011 public video unchanged.
+
+### Task 8: Publish and verify book 0013 v9
+
+**Files:**
+- Modify: `catalog/books.yaml`
+- Modify: `tests/test_models.py`
+- Modify: `tests/test_batch_schema3_contract.py`
+- Create: `reports/batch-0002/0013-v9-public-readback.md`
+- External/ignored create: `output/youtube/receipts/batch-0002/0013-v9.json`
+
+- [ ] Repeat Task 6's preflight, exact one-upload, complete authenticated read-back, expected-RED catalog advance, full verification, fresh review, and private checkpoint for 0013. Require only 0013 to advance from its accepted v8 publication lineage to the exact v9 manifest hash. Commit as `media: publish book 0013 v9 correction`. Preserve the prior 0013 public video unchanged.
+
+### Task 9: Run final three-publication acceptance
+
+**Files:**
+- Modify: `docs/superpowers/specs/2026-12-06-post-batch-visual-correction-queue.md`
+- Modify: `reports/v9-visual-corrections-acceptance.md`
+- Create: `reports/v9-youtube-publication-acceptance.md`
+- Modify: `.superpowers/sdd/progress.md` (ignored workflow ledger only)
+
+- [ ] **Step 1: Reconcile publication truth.** Require three distinct complete receipts/fingerprints/video IDs; exact public remote identity for all corrected uploads; old video identities still present and unmodified; and catalog entries pointing to the exact accepted v9 manifests.
+- [ ] **Step 2: Run the final frozen gate and review.** Rehash all protected history and v9 artifacts, run locked sync, full pytest/coverage, Ruff, mypy, schema, both batch validations/exports, full decode/ffprobe/manifest/bundle checks, credential/large-file scans, `git diff --check`, and a fresh complete-range review. Resolve every finding and rerun affected gates.
+- [ ] **Step 3: Record and checkpoint the final outcome.** Record the three new URLs and verified thumbnail/caption state plus the learner-authored language disclaimer, without claiming professional Japanese review. Mark the correction queue `youtube-public`, commit as `docs: accept v9 correction publications`, push with private-remote equality, finish the parent observation, stop all scoped caffeine assertions, and require a clean tracked worktree.
