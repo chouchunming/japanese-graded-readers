@@ -125,8 +125,11 @@ reusing a prior namespace.
   Each corrected book receives v9 title and description files copied from its
   already accepted public metadata; disclosure text must remain unchanged.
   The current workflow performs only credential-isolated dry runs.
-- Catalog entries remain `assets_ready` and continue to point at their
-  `manifest.json` baselines until a later owner-authorized publication step.
+- This local prepublication workflow does not modify catalog tracking. Book
+  0001 remains `final_qc_passed` on `manifest-v7.json`; books 0011 and 0013
+  remain `youtube_public` on their accepted `manifest-v8.json` files. A later
+  owner-authorized publication and remote read-back step may advance each
+  entry to its accepted v9 manifest.
 
 The v9 implementation must include deletion-resistant tests for the schema,
 book, version, predecessor, and final-state predicates so removing any one of
