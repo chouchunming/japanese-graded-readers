@@ -174,9 +174,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "asa-desu",
         "あさです",
-        "final_qc_passed",
-        "books/level-0a/batch-0001/0001-asa-desu/manifest-v7.json",
-        "674a10c2745a73e86f4b8f0e819c124503c0ae86e931bd6d150ba12a22a49f99",
+        "youtube_public",
+        "books/level-0a/batch-0001/0001-asa-desu/manifest-v9.json",
+        "7c089b1669d7808355e73351ba96e2755e504c289bc89e3b898de75f9b78b6b9",
     ),
     (
         "0002",
