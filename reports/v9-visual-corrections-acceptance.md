@@ -1,21 +1,20 @@
-# V9 visual corrections — local acceptance
+# V9 visual corrections — publication acceptance
 
 ## Outcome
 
-Books `0001`, `0011`, and `0013` are accepted as immutable local v9 correction editions and are
-ready for the already owner-authorized sequential upload phase. This acceptance is strictly
-prepublication: no OAuth or YouTube operation was performed, no v9 execute receipt exists, no
-corrected remote-video identity is claimed, and `catalog/books.yaml` remains byte-identical to the
-pre-correction baseline.
+Books `0001`, `0011`, and `0013` are accepted as immutable v9 correction editions and as verified
+public YouTube publications. Each corrected publication has a distinct complete owner-only
+receipt, bundle fingerprint, and video ID. Authenticated remote identity and anonymous public
+playability passed for all three, while each predecessor video remained present and unmodified.
 
-Current catalog lineage remains intentionally unchanged:
+Current catalog lineage points to the exact accepted v9 manifests:
 
-- `0001`: `final_qc_passed` on `manifest-v7.json`
-  (`674a10c2745a73e86f4b8f0e819c124503c0ae86e931bd6d150ba12a22a49f99`)
-- `0011`: `youtube_public` on `manifest-v8.json`
-  (`1af6946b301514af34a5696960b2a7f984030bb2bbc8e7f3a88d2d9bcdbcc0de`)
-- `0013`: `youtube_public` on `manifest-v8.json`
-  (`84cc1314cb25afd10f9efad9a9125d414f4f479421f01b63c71a69c4182b3129`)
+- `0001`: `youtube_public` on `manifest-v9.json`
+  (`7c089b1669d7808355e73351ba96e2755e504c289bc89e3b898de75f9b78b6b9`)
+- `0011`: `youtube_public` on `manifest-v9.json`
+  (`77d597dc5644b03b0322ed861550a7ea68629bf403daf14c7f449dfc0f6e447b`)
+- `0013`: `youtube_public` on `manifest-v9.json`
+  (`afc6289fb76203022582cc19268dad030846afb86968f5e886498659f49842d5`)
 
 ## Exact correction scope
 
@@ -63,8 +62,8 @@ Every manifest input, output, and QA output was independently rehashed. Every cu
 and visual-evidence record retained the exact mode, inode, nanosecond mtime, size, and SHA-256 from
 its post-build immutable-reuse snapshot. Each bundle contains exactly eight regular nonsymlink
 files, seven checksum rows in canonical order, and byte-identical canonical video, thumbnail,
-captions, title, and description. The three fingerprints are distinct, and these receipts are
-absent:
+captions, title, and description. The three fingerprints are distinct. The matching complete
+receipts exist only at these ignored owner-only mode-`0600` paths:
 
 - `output/youtube/receipts/batch-0001/0001-v9.json`
 - `output/youtube/receipts/batch-0002/0011-v9.json`
@@ -95,16 +94,19 @@ All commands exited zero:
 
 - locked dependency sync
 - 303-test v9-focused media, bundle, uploader, QA, asset, and schema-contract suite
-- full test suite: 549 passed in 112.65 seconds with 87% total coverage
+- full test suite: 549 passed in 107.85 seconds with 87% total coverage
 - Ruff and strict mypy over 25 source files
 - generated-schema drift check
 - batch validation: 10/10 valid books in each batch, with no errors or warnings
 - batch export checks: both batches current, with no drifted books
 - complete manifest/hash/inventory/bundle acceptance and all six full MP4 decodes
-- `git diff --check`, credential/large-file scans, clean pre-acceptance tracked status, and private
-  remote equality at the Task 4 checkpoint
+- fresh authenticated and anonymous read-back for all three corrected videos, including exact
+  remote identity, custom thumbnails, and receipt-bound `ja`/`zh-TW` captions in serving state
+- unchanged fixed identity projections for all three predecessor videos
+- `git diff --check`, credential/large-file scans, clean tracked status, and private remote
+  equality at the Task 8 checkpoint
 
-## Language-review and publication boundary
+## Language-review limitation and publication state
 
 The frozen gates prove structural consistency, deterministic learning exports, configured voice
 roles and speeds, subtitle/media integrity, and the reviewed visual corrections. They do not
@@ -112,8 +114,7 @@ constitute professional native-speaker review of Japanese naturalness or pedagog
 identified the channel as a self-learning project; accepted descriptions disclose that status and
 invite viewers to report possible errors for correction.
 
-Publication must use each exact accepted bundle sequentially, preserve the existing videos, and
-advance only the corresponding catalog lineage after a complete owner-only receipt and
-authenticated remote read-back. This report must not be changed to `youtube-public` merely because
-an upload was attempted; success or partial failure belongs in the per-book public-readback report
-and the later final publication acceptance.
+Each exact accepted bundle was published sequentially as a new video. The existing videos were
+preserved, and each catalog lineage advanced only after a complete owner-only receipt and fresh
+authenticated remote read-back. Exact URLs and final remote evidence are recorded in
+`reports/v9-youtube-publication-acceptance.md` and the three book-specific public-readback reports.
