@@ -602,20 +602,22 @@ def test_cli_accepts_v7_and_passes_it_to_pipeline(
     assert payload["manifest_path"].endswith("/manifest-v7.json")
 
 
-def test_cli_accepts_v8_and_passes_it_to_pipeline(
+@pytest.mark.parametrize("artifact_version", ["v8", "v9"])
+def test_cli_accepts_v8_and_v9_and_passes_them_to_pipeline(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,
+    artifact_version: str,
 ) -> None:
     project_root = tmp_path / "project"
     book_dir = project_root / "books/level-0a/batch-0001/0002-aoi-kasa"
     book_dir.mkdir(parents=True)
     artifact_root = tmp_path / "artifacts"
-    preview_path = artifact_root / "video/0002/0002-preview-v8.mp4"
-    final_path = artifact_root / "video/0002/0002-final-v8.mp4"
-    thumbnail_path = artifact_root / "thumbnails/0002-v8.jpg"
-    ja_subtitle_path = book_dir / "subtitles/v8/ja.srt"
-    zh_tw_subtitle_path = book_dir / "subtitles/v8/zh-TW.srt"
-    manifest_path = book_dir / "manifest-v8.json"
+    preview_path = artifact_root / f"video/0002/0002-preview-{artifact_version}.mp4"
+    final_path = artifact_root / f"video/0002/0002-final-{artifact_version}.mp4"
+    thumbnail_path = artifact_root / f"thumbnails/0002-{artifact_version}.jpg"
+    ja_subtitle_path = book_dir / f"subtitles/{artifact_version}/ja.srt"
+    zh_tw_subtitle_path = book_dir / f"subtitles/{artifact_version}/zh-TW.srt"
+    manifest_path = book_dir / f"manifest-{artifact_version}.json"
     for path in (
         preview_path,
         final_path,
@@ -645,12 +647,12 @@ def test_cli_accepts_v8_and_passes_it_to_pipeline(
             "book_dir": book_dir,
             "project_root": project_root,
             "artifact_root": artifact_root,
-            "artifact_version": "v8",
+            "artifact_version": artifact_version,
             "nemo_client": client,
         }
         return SimpleNamespace(
             book_id="0002",
-            artifact_version="v8",
+            artifact_version=artifact_version,
             preview_path=preview_path,
             final_path=final_path,
             thumbnail_path=thumbnail_path,
@@ -673,7 +675,7 @@ def test_cli_accepts_v8_and_passes_it_to_pipeline(
             "--artifact-root",
             str(artifact_root),
             "--artifact-version",
-            "v8",
+            artifact_version,
             "--project-root",
             str(project_root),
             "--json",
@@ -682,26 +684,28 @@ def test_cli_accepts_v8_and_passes_it_to_pipeline(
 
     assert result.exit_code == 0, result.output
     payload = json.loads(result.stdout)
-    assert payload["artifact_version"] == "v8"
-    assert payload["manifest_path"].endswith("/manifest-v8.json")
+    assert payload["artifact_version"] == artifact_version
+    assert payload["manifest_path"].endswith(f"/manifest-{artifact_version}.json")
 
 
+@pytest.mark.parametrize("artifact_version", ["v8", "v9"])
 def test_youtube_bundle_emits_relative_file_hashes(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,
+    artifact_version: str,
 ) -> None:
     project_root = tmp_path / "project"
     book_dir = project_root / "books/level-0a/batch-0001/0002-aoi-kasa"
     artifact_root = tmp_path / "artifacts"
     output_root = tmp_path / "upload-output"
-    bundle_dir = output_root / "batch-0001/0002-aoi-kasa/v8"
+    bundle_dir = output_root / f"batch-0001/0002-aoi-kasa/{artifact_version}"
     for directory in (book_dir, artifact_root, bundle_dir):
         directory.mkdir(parents=True)
     filenames = (
-        "0002-final-v8.mp4",
-        "0002-ja-v8.srt",
-        "0002-thumbnail-v8.jpg",
-        "0002-zh-TW-v8.srt",
+        f"0002-final-{artifact_version}.mp4",
+        f"0002-ja-{artifact_version}.srt",
+        f"0002-thumbnail-{artifact_version}.jpg",
+        f"0002-zh-TW-{artifact_version}.srt",
         "checksums.sha256",
         "description.txt",
         "title.txt",
@@ -717,12 +721,12 @@ def test_youtube_bundle_emits_relative_file_hashes(
             "project_root": project_root,
             "artifact_root": artifact_root,
             "output_root": output_root,
-            "artifact_version": "v8",
+            "artifact_version": artifact_version,
             "visibility": "public",
         }
         return YouTubeBundleResult(
             book_id="0002",
-            artifact_version="v8",
+            artifact_version=artifact_version,
             visibility="public",
             bundle_dir=bundle_dir,
             files=files,
@@ -741,7 +745,7 @@ def test_youtube_bundle_emits_relative_file_hashes(
             "--output-root",
             str(output_root),
             "--artifact-version",
-            "v8",
+            artifact_version,
             "--visibility",
             "public",
             "--project-root",
@@ -752,7 +756,7 @@ def test_youtube_bundle_emits_relative_file_hashes(
 
     assert result.exit_code == 0, result.output
     assert json.loads(result.stdout) == {
-        "artifact_version": "v8",
+        "artifact_version": artifact_version,
         "book_id": "0002",
         "bundle_dir": str(bundle_dir),
         "files": [
@@ -765,7 +769,11 @@ def test_youtube_bundle_emits_relative_file_hashes(
 
 @pytest.mark.parametrize(
     ("option", "value"),
-    [("--artifact-version", "v6"), ("--visibility", "private")],
+    [
+        pytest.param("--artifact-version", "v6", id="bundle-v6"),
+        pytest.param("--artifact-version", "v10", id="bundle-v10"),
+        pytest.param("--visibility", "private", id="private-visibility"),
+    ],
 )
 def test_youtube_bundle_rejects_unsupported_options(
     tmp_path: Path,

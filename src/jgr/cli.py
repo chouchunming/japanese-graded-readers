@@ -84,7 +84,7 @@ ArtifactVersionOption = Annotated[
     str,
     typer.Option(
         "--artifact-version",
-        help="Immutable media artifact version (v4, v5, v6, v7, or v8).",
+        help="Immutable media artifact version (v4, v5, v6, v7, v8, or v9).",
     ),
 ]
 OutputRootOption = Annotated[
@@ -93,7 +93,7 @@ OutputRootOption = Annotated[
 ]
 YouTubeArtifactVersionOption = Annotated[
     str,
-    typer.Option("--artifact-version", help="Accepted artifact version (v7 or v8)."),
+    typer.Option("--artifact-version", help="Accepted artifact version (v7, v8, or v9)."),
 ]
 YouTubeVisibilityOption = Annotated[
     str,
@@ -133,9 +133,9 @@ def youtube_bundle_command(
     project_root: ProjectRootOption = DEFAULT_PROJECT_ROOT,
     json_output: JsonOption = False,
 ) -> None:
-    if artifact_version not in {"v7", "v8"}:
+    if artifact_version not in {"v7", "v8", "v9"}:
         raise typer.BadParameter(
-            "Only artifact versions v7 and v8 are supported",
+            "Only artifact versions v7, v8, and v9 are supported",
             param_hint="--artifact-version",
         )
     if visibility not in {"public", "unlisted"}:
@@ -183,9 +183,9 @@ def media_build_command(
     project_root: ProjectRootOption = DEFAULT_PROJECT_ROOT,
     json_output: JsonOption = False,
 ) -> None:
-    if artifact_version not in {"v4", "v5", "v6", "v7", "v8"}:
+    if artifact_version not in {"v4", "v5", "v6", "v7", "v8", "v9"}:
         raise typer.BadParameter(
-            "Only artifact versions v4, v5, v6, v7, and v8 are supported",
+            "Only artifact versions v4, v5, v6, v7, v8, and v9 are supported",
             param_hint="--artifact-version",
         )
     project_root = project_root.resolve(strict=True)

@@ -204,6 +204,22 @@ def _write_v6_predecessor(book_dir: Path) -> Path:
     return path
 
 
+def _write_v9_predecessor(book_dir: Path, artifact_version: str) -> Path:
+    path = book_dir / f"manifest-{artifact_version}.json"
+    path.write_text(
+        dump_stable_json(
+            BuildManifest(
+                schema_version=2,
+                book_id="0001",
+                artifact_version=artifact_version,
+                state=BuildState.FINAL_QC_PASSED,
+            )
+        ),
+        encoding="utf-8",
+    )
+    return path
+
+
 def _write_v8_baseline(
     book_dir: Path,
     *,
@@ -286,6 +302,72 @@ def _book_0001_v8_output_files(
             namespaced = f"/{relative}"
             if "0001" in relative and (
                 "/v8/" in namespaced or "-v8." in namespaced or "-v8-" in namespaced
+            ):
+                outputs.add(f"{label}:{relative}")
+    return outputs
+
+
+def _seed_book_0001_v9_historical_fixture_bytes(
+    project_root: Path,
+    book_dir: Path,
+    artifact_root: Path,
+    *,
+    selected_predecessor: Path,
+) -> None:
+    for artifact_version in ("v4", "v5", "v6", "v7", "v8"):
+        paths = [
+            book_dir / f"subtitles/{artifact_version}/ja.srt",
+            project_root / f"reports/batch-0001/0001-{artifact_version}-media-qa.json",
+            artifact_root / f"audio/0001/{artifact_version}/fixture.wav",
+            artifact_root / f"video/0001/{artifact_version}/frames/cover.png",
+            artifact_root / f"video/0001/0001-preview-{artifact_version}.mp4",
+            artifact_root / f"thumbnails/0001-{artifact_version}.jpg",
+        ]
+        manifest_path = book_dir / f"manifest-{artifact_version}.json"
+        if artifact_version != "v8" or selected_predecessor == manifest_path:
+            paths.append(manifest_path)
+        for path in paths:
+            if path == selected_predecessor:
+                continue
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(f"immutable-{artifact_version}:{path.name}\n".encode())
+
+
+def _book_0001_v9_history_fixture_bytes(
+    project_root: Path,
+    book_dir: Path,
+    artifact_root: Path,
+) -> dict[str, bytes]:
+    snapshot: dict[str, bytes] = {}
+    for label, root in (("project", project_root), ("artifact", artifact_root)):
+        for path in root.rglob("*"):
+            if not path.is_file():
+                continue
+            relative = path.relative_to(root).as_posix()
+            namespaced = f"/{relative}"
+            if "0001" in relative and any(
+                f"/{version}/" in namespaced
+                or f"-{version}." in namespaced
+                or f"-{version}-" in namespaced
+                for version in ("v4", "v5", "v6", "v7", "v8")
+            ):
+                snapshot[f"{label}:{relative}"] = path.read_bytes()
+    return snapshot
+
+
+def _book_0001_v9_output_files(
+    project_root: Path,
+    artifact_root: Path,
+) -> set[str]:
+    outputs: set[str] = set()
+    for label, root in (("project", project_root), ("artifact", artifact_root)):
+        for path in root.rglob("*"):
+            if not path.is_file():
+                continue
+            relative = path.relative_to(root).as_posix()
+            namespaced = f"/{relative}"
+            if "0001" in relative and (
+                "/v9/" in namespaced or "-v9." in namespaced or "-v9-" in namespaced
             ):
                 outputs.add(f"{label}:{relative}")
     return outputs
@@ -1666,6 +1748,18 @@ def test_v8_predecessor_is_assets_ready_baseline(tmp_path: Path) -> None:
     assert media_pipeline.predecessor_manifest(book_dir, "v8") == book_dir / "manifest.json"
 
 
+def test_v9_prefers_v8_predecessor_and_falls_back_to_v7(tmp_path: Path) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    book_dir = tmp_path / "book"
+    book_dir.mkdir()
+    v7 = book_dir / "manifest-v7.json"
+    v7.write_text("{}\n", encoding="utf-8")
+    assert media_pipeline.predecessor_manifest(book_dir, "v9") == v7
+    v8 = book_dir / "manifest-v8.json"
+    v8.write_text("{}\n", encoding="utf-8")
+    assert media_pipeline.predecessor_manifest(book_dir, "v9") == v8
+
+
 @pytest.mark.parametrize(
     ("failure_case", "expected_error"),
     [
@@ -1811,6 +1905,145 @@ def test_versioned_media_rejects_structurally_invalid_predecessor_before_nemo(
     assert not manifest_path.exists()
     assert not subtitle_dir.exists()
     assert not qa_report_path.exists()
+
+
+@pytest.mark.parametrize("predecessor_version", ["v7", "v8"])
+@pytest.mark.parametrize(
+    "invalid_field",
+    ["schema_version", "book_id", "artifact_version", "state"],
+)
+def test_v9_rejects_structurally_invalid_predecessor_before_nemo_or_output_install(
+    tmp_path: Path,
+    predecessor_version: str,
+    invalid_field: str,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    _promote_book_to_schema_three(book_dir)
+    predecessor_path = book_dir / f"manifest-{predecessor_version}.json"
+    predecessor_payload: dict[str, object] = {
+        "schema_version": 2,
+        "book_id": "0001",
+        "artifact_version": predecessor_version,
+        "state": BuildState.FINAL_QC_PASSED.value,
+    }
+    invalid_values: dict[str, object] = {
+        "schema_version": 1,
+        "book_id": "9999",
+        "artifact_version": "v9",
+        "state": BuildState.PREVIEW_RENDERED.value,
+    }
+    predecessor_payload[invalid_field] = invalid_values[invalid_field]
+    _write_json(predecessor_path, predecessor_payload)
+    predecessor_bytes = predecessor_path.read_bytes()
+
+    historical_before = _book_0001_v9_history_fixture_bytes(
+        project_root,
+        book_dir,
+        artifact_root,
+    )
+
+    with pytest.raises(ValueError, match="Invalid v9 predecessor manifest"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v9",
+            nemo_client=_ForbiddenNemoClient(),
+        )
+
+    assert predecessor_path.read_bytes() == predecessor_bytes
+    assert _book_0001_v9_history_fixture_bytes(
+        project_root,
+        book_dir,
+        artifact_root,
+    ) == historical_before
+    assert _book_0001_v9_output_files(project_root, artifact_root) == set()
+    assert not (book_dir / "manifest-v9.json").exists()
+    assert not (book_dir / "subtitles/v9").exists()
+    assert not (project_root / "reports/batch-0001/0001-v9-media-qa.json").exists()
+
+
+def test_v9_requires_v7_or_v8_predecessor_before_nemo_or_output_install(
+    tmp_path: Path,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    _promote_book_to_schema_three(book_dir)
+
+    with pytest.raises(FileNotFoundError, match="Missing v9 predecessor"):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v9",
+            nemo_client=_ForbiddenNemoClient(),
+        )
+
+    assert _book_0001_v9_output_files(project_root, artifact_root) == set()
+    assert not (book_dir / "manifest-v9.json").exists()
+    assert not (book_dir / "subtitles/v9").exists()
+    assert not (project_root / "reports/batch-0001/0001-v9-media-qa.json").exists()
+
+
+@pytest.mark.parametrize("predecessor_version", ["v7", "v8"])
+def test_v9_rejects_predecessor_change_after_structure_validation_without_mutation(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    predecessor_version: str,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    _promote_book_to_schema_three(book_dir)
+    predecessor = _write_v9_predecessor(book_dir, predecessor_version)
+    _seed_book_0001_v9_historical_fixture_bytes(
+        project_root,
+        book_dir,
+        artifact_root,
+        selected_predecessor=predecessor,
+    )
+    predecessor_bytes = predecessor.read_bytes()
+    historical_before = _book_0001_v9_history_fixture_bytes(
+        project_root,
+        book_dir,
+        artifact_root,
+    )
+    assert historical_before
+    original_sha256_file = media_pipeline.sha256_file
+
+    def mutate_predecessor_for_snapshot(path: Path) -> str:
+        if path == predecessor:
+            predecessor.write_bytes(predecessor_bytes + b"mutation-after-validation\n")
+            try:
+                return original_sha256_file(path)
+            finally:
+                predecessor.write_bytes(predecessor_bytes)
+        return original_sha256_file(path)
+
+    monkeypatch.setattr(media_pipeline, "sha256_file", mutate_predecessor_for_snapshot)
+
+    with pytest.raises(
+        ValueError,
+        match=rf"Input changed during media build: .*manifest-{predecessor_version}.json",
+    ):
+        media_pipeline.build_book_media(
+            book_dir=book_dir,
+            project_root=project_root,
+            artifact_root=artifact_root,
+            artifact_version="v9",
+            nemo_client=_ForbiddenNemoClient(),
+        )
+
+    assert predecessor.read_bytes() == predecessor_bytes
+    assert _book_0001_v9_history_fixture_bytes(
+        project_root,
+        book_dir,
+        artifact_root,
+    ) == historical_before
+    assert _book_0001_v9_output_files(project_root, artifact_root) == set()
+    assert not (book_dir / "manifest-v9.json").exists()
+    assert not (book_dir / "subtitles/v9").exists()
+    assert not (project_root / "reports/batch-0001/0001-v9-media-qa.json").exists()
 
 
 @pytest.mark.parametrize("artifact_version", ["v4", "v5"])
@@ -1963,6 +2196,56 @@ def test_v7_uses_only_v7_audio_video_thumbnail_subtitle_frame_and_qa_paths(
     assert "/subtitles/v7/" in outputs["subtitle-ja"]
     assert "/subtitles/v7/" in outputs["subtitle-zh-TW"]
     assert outputs["media-qa"] == "reports/batch-0001/0001-v7-media-qa.json"
+
+
+def test_v9_uses_only_v9_audio_video_thumbnail_subtitle_frame_and_qa_paths(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    media_pipeline = importlib.import_module("jgr.media_pipeline")
+    project_root, book_dir, artifact_root = _prepare_pipeline_project(tmp_path)
+    _write_v9_predecessor(book_dir, "v8")
+    _promote_book_to_schema_three(book_dir)
+    render_video, validate_video = _install_fast_pipeline_fakes(
+        media_pipeline,
+        monkeypatch,
+    )
+
+    result = media_pipeline.build_book_media(
+        book_dir=book_dir,
+        project_root=project_root,
+        artifact_root=artifact_root,
+        artifact_version="v9",
+        nemo_client=RecordingNemoClient([]),
+        render_video=render_video,
+        validate_rendered_video=validate_video,
+    )
+
+    outputs = {asset.logical_name: asset.uri for asset in result.manifest.outputs}
+    assert result.preview_path == artifact_root / "video/0001/0001-preview-v9.mp4"
+    assert result.final_path == artifact_root / "video/0001/0001-final-v9.mp4"
+    assert result.thumbnail_path == artifact_root / "thumbnails/0001-v9.jpg"
+    assert result.ja_subtitle_path == book_dir / "subtitles/v9/ja.srt"
+    assert result.zh_tw_subtitle_path == book_dir / "subtitles/v9/zh-TW.srt"
+    assert all(
+        uri.startswith("audio/0001/v9/")
+        for name, uri in outputs.items()
+        if name.startswith(
+            ("audio:", "audio-query:", "audio-source:", "audio-source-query:")
+        )
+    )
+    assert all(
+        uri.startswith("video/0001/v9/frames/")
+        for name, uri in outputs.items()
+        if name.startswith("frame:")
+    )
+    assert outputs["preview"] == "video/0001/0001-preview-v9.mp4"
+    assert outputs["final"] == "video/0001/0001-final-v9.mp4"
+    assert outputs["thumbnail"] == "thumbnails/0001-v9.jpg"
+    assert "/subtitles/v9/" in outputs["subtitle-ja"]
+    assert "/subtitles/v9/" in outputs["subtitle-zh-TW"]
+    assert outputs["media-qa"] == "reports/batch-0001/0001-v9-media-qa.json"
+    assert (book_dir / "manifest-v9.json").is_file()
 
 
 def test_v7_manifest_supersedes_exact_v6_manifest_hash(

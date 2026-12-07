@@ -90,6 +90,9 @@ def predecessor_manifest(
     book_dir: Path,
     artifact_version: MediaArtifactVersion,
 ) -> Path:
+    if artifact_version == "v9":
+        v8 = book_dir / "manifest-v8.json"
+        return v8 if v8.is_file() else book_dir / "manifest-v7.json"
     if artifact_version == "v7":
         return book_dir / "manifest-v6.json"
     if artifact_version == "v6":
@@ -103,11 +106,17 @@ def _validated_predecessor_sha256(
     book: BookSpec,
     artifact_version: MediaArtifactVersion,
 ) -> str:
-    expected = {
-        "v6": (2, "v5", BuildState.FINAL_QC_PASSED),
-        "v7": (2, "v6", BuildState.FINAL_QC_PASSED),
-        "v8": (1, "legacy", BuildState.ASSETS_READY),
-    }[artifact_version]
+    if artifact_version == "v9":
+        predecessor_version = path.stem.removeprefix("manifest-")
+        if predecessor_version not in {"v7", "v8"}:
+            raise ValueError(f"Invalid v9 predecessor manifest: {path}")
+        expected = (2, predecessor_version, BuildState.FINAL_QC_PASSED)
+    else:
+        expected = {
+            "v6": (2, "v5", BuildState.FINAL_QC_PASSED),
+            "v7": (2, "v6", BuildState.FINAL_QC_PASSED),
+            "v8": (1, "legacy", BuildState.ASSETS_READY),
+        }[artifact_version]
     try:
         predecessor_bytes = path.read_bytes()
         manifest = BuildManifest.model_validate_json(predecessor_bytes)
@@ -1210,7 +1219,7 @@ def build_book_media(
     diagnostic_book_id = _diagnostic_book_id(book_dir)
     diagnostic_artifact_version: MediaArtifactVersion = (
         artifact_version
-        if artifact_version in {"v4", "v5", "v6", "v7", "v8"}
+        if artifact_version in {"v4", "v5", "v6", "v7", "v8", "v9"}
         else "v4"
     )
     if diagnostic_book_id is not None:
@@ -1219,8 +1228,8 @@ def build_book_media(
             book_id=diagnostic_book_id,
             artifact_version=diagnostic_artifact_version,
         )
-    if artifact_version not in {"v4", "v5", "v6", "v7", "v8"}:
-        raise ValueError("Only artifact versions v4, v5, v6, v7, and v8 are supported")
+    if artifact_version not in {"v4", "v5", "v6", "v7", "v8", "v9"}:
+        raise ValueError("Only artifact versions v4, v5, v6, v7, v8, and v9 are supported")
     project_root = _require_resolved_directory(project_root, label="project root", exists=True)
     book_dir = _require_resolved_directory(book_dir, label="book directory", exists=True)
 
@@ -1262,11 +1271,11 @@ def build_book_media(
     if not predecessor_path.is_file():
         label = (
             f"{artifact_version} predecessor"
-            if artifact_version in {"v6", "v7", "v8"}
+            if artifact_version in {"v6", "v7", "v8", "v9"}
             else "legacy"
         )
         raise FileNotFoundError(f"Missing {label} manifest: {predecessor_path}")
-    if artifact_version in {"v6", "v7", "v8"}:
+    if artifact_version in {"v6", "v7", "v8", "v9"}:
         predecessor_sha256 = _validated_predecessor_sha256(
             predecessor_path,
             book=book,
@@ -1284,7 +1293,7 @@ def build_book_media(
     predecessor_input_name = predecessor_path.relative_to(project_root).as_posix()
     trusted_sha256 = (
         {predecessor_input_name: predecessor_sha256}
-        if artifact_version in {"v6", "v7", "v8"}
+        if artifact_version in {"v6", "v7", "v8", "v9"}
         else None
     )
     input_snapshot = _snapshot_inputs(
@@ -1574,7 +1583,9 @@ def build_book_media(
 
     if sha256_file(predecessor_path) != predecessor_sha256:
         label = (
-            "V6 predecessor"
+            f"{predecessor_path.stem.removeprefix('manifest-').upper()} predecessor"
+            if artifact_version == "v9"
+            else "V6 predecessor"
             if artifact_version == "v7"
             else "V5 predecessor"
             if artifact_version == "v6"

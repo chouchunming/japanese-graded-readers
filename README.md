@@ -154,13 +154,16 @@ caffeinate -i -m uv run jgr media build \
   --json
 ```
 
-The media command accepts immutable `v4`, `v5`, `v6`, `v7`, and `v8` revisions. Book `0001` uses
-accepted v7 media and books `0002`–`0010` use accepted v8 media. It
+The media command accepts immutable `v4` through `v9` revisions. Book `0001` uses accepted v7
+media and books `0002`–`0010` use accepted v8 media. A v9 correction supersedes an accepted v8
+manifest when present and otherwise falls back to an accepted v7 manifest. It
 writes versioned source and normalized audio with linked query provenance, frames, subtitles,
 thumbnail, preview, final video, QA report, and `manifest-<version>.json`; it never replaces
 `manifest.json` or an earlier revision. An identical completed build reuses its verified manifest
 and outputs without calling Nemo. Any different SHA-256 at an immutable destination is a hard
-collision and the new manifest is withheld.
+collision and the new manifest is withheld. YouTube bundle assembly accepts final-QC-passed v7
+through v9 media. Local correction builds and bundle assembly do not advance catalog or YouTube
+state.
 
 ## Build states
 

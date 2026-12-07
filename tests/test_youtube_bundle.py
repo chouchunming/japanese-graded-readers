@@ -35,13 +35,17 @@ class BundleFixture:
     artifact_root: Path
     output_root: Path
     manifest: BuildManifest
+    artifact_version: str = "v8"
 
     @property
     def bundle_dir(self) -> Path:
-        return self.output_root / "batch-0001/0002-aoi-kasa/v8"
+        return self.output_root / f"batch-0001/0002-aoi-kasa/{self.artifact_version}"
 
     def write_manifest(self, manifest: BuildManifest | None = None) -> None:
-        write_stable_json(self.book_dir / "manifest-v8.json", manifest or self.manifest)
+        write_stable_json(
+            self.book_dir / f"manifest-{self.artifact_version}.json",
+            manifest or self.manifest,
+        )
 
     def build(self) -> object:
         return build_youtube_bundle(
@@ -49,7 +53,7 @@ class BundleFixture:
             project_root=self.project_root,
             artifact_root=self.artifact_root,
             output_root=self.output_root,
-            artifact_version="v8",
+            artifact_version=self.artifact_version,
             visibility="public",
         )
 
@@ -63,7 +67,7 @@ def _asset(*, logical_name: str, uri: str, path: Path) -> AssetRef:
     )
 
 
-def _make_fixture(tmp_path: Path) -> BundleFixture:
+def _make_fixture(tmp_path: Path, *, artifact_version: str = "v8") -> BundleFixture:
     project_root = tmp_path / "project"
     book_dir = project_root / "books/level-0a/batch-0001/0002-aoi-kasa"
     book_dir.parent.mkdir(parents=True)
@@ -77,16 +81,25 @@ def _make_fixture(tmp_path: Path) -> BundleFixture:
 
     artifact_root = tmp_path / "artifacts"
     source_payloads = {
-        artifact_root / "video/0002/0002-final-v8.mp4": b"final-video-v8",
-        artifact_root / "thumbnails/0002-v8.jpg": b"thumbnail-v8",
-        book_dir / "subtitles/v8/ja.srt": b"japanese-subtitles-v8",
-        book_dir / "subtitles/v8/zh-TW.srt": b"traditional-chinese-subtitles-v8",
+        artifact_root
+        / f"video/0002/0002-final-{artifact_version}.mp4": (
+            f"final-video-{artifact_version}".encode()
+        ),
+        artifact_root / f"thumbnails/0002-{artifact_version}.jpg": (
+            f"thumbnail-{artifact_version}".encode()
+        ),
+        book_dir / f"subtitles/{artifact_version}/ja.srt": (
+            f"japanese-subtitles-{artifact_version}".encode()
+        ),
+        book_dir / f"subtitles/{artifact_version}/zh-TW.srt": (
+            f"traditional-chinese-subtitles-{artifact_version}".encode()
+        ),
     }
     for path, payload in source_payloads.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(payload)
 
-    metadata_dir = book_dir / "youtube/v8"
+    metadata_dir = book_dir / "youtube" / artifact_version
     metadata_dir.mkdir(parents=True)
     (metadata_dir / "title.txt").write_text("日文分級讀本 0A #0002｜あおい かさ\n", encoding="utf-8")
     (metadata_dir / "description.txt").write_text(
@@ -97,29 +110,35 @@ def _make_fixture(tmp_path: Path) -> BundleFixture:
     outputs = (
         _asset(
             logical_name="final",
-            uri="video/0002/0002-final-v8.mp4",
-            path=artifact_root / "video/0002/0002-final-v8.mp4",
+            uri=f"video/0002/0002-final-{artifact_version}.mp4",
+            path=artifact_root / f"video/0002/0002-final-{artifact_version}.mp4",
         ),
         _asset(
             logical_name="thumbnail",
-            uri="thumbnails/0002-v8.jpg",
-            path=artifact_root / "thumbnails/0002-v8.jpg",
+            uri=f"thumbnails/0002-{artifact_version}.jpg",
+            path=artifact_root / f"thumbnails/0002-{artifact_version}.jpg",
         ),
         _asset(
             logical_name="subtitle-ja",
-            uri="books/level-0a/batch-0001/0002-aoi-kasa/subtitles/v8/ja.srt",
-            path=book_dir / "subtitles/v8/ja.srt",
+            uri=(
+                "books/level-0a/batch-0001/0002-aoi-kasa/subtitles/"
+                f"{artifact_version}/ja.srt"
+            ),
+            path=book_dir / f"subtitles/{artifact_version}/ja.srt",
         ),
         _asset(
             logical_name="subtitle-zh-TW",
-            uri="books/level-0a/batch-0001/0002-aoi-kasa/subtitles/v8/zh-TW.srt",
-            path=book_dir / "subtitles/v8/zh-TW.srt",
+            uri=(
+                "books/level-0a/batch-0001/0002-aoi-kasa/subtitles/"
+                f"{artifact_version}/zh-TW.srt"
+            ),
+            path=book_dir / f"subtitles/{artifact_version}/zh-TW.srt",
         ),
     )
     manifest = BuildManifest(
         schema_version=2,
         book_id="0002",
-        artifact_version="v8",
+        artifact_version=artifact_version,
         state=BuildState.FINAL_QC_PASSED,
         outputs=outputs,
     )
@@ -129,6 +148,7 @@ def _make_fixture(tmp_path: Path) -> BundleFixture:
         artifact_root=artifact_root,
         output_root=project_root / "output/youtube",
         manifest=manifest,
+        artifact_version=artifact_version,
     )
     fixture.write_manifest()
     return fixture
@@ -162,6 +182,25 @@ def test_build_youtube_bundle_creates_complete_centralized_inventory(tmp_path: P
     assert "0002-zh-TW-v8.srt" in checklist
     for field in ("channel", "title", "description", "caption languages", "thumbnail", "visibility"):
         assert field in checklist
+
+
+def test_build_youtube_bundle_creates_v9_inventory(tmp_path: Path) -> None:
+    fixture = _make_fixture(tmp_path, artifact_version="v9")
+
+    result = fixture.build()
+
+    assert result.artifact_version == "v9"
+    assert result.bundle_dir == fixture.bundle_dir
+    assert {path.name for path in result.files} == {
+        "0002-final-v9.mp4",
+        "0002-thumbnail-v9.jpg",
+        "0002-ja-v9.srt",
+        "0002-zh-TW-v9.srt",
+        "title.txt",
+        "description.txt",
+        "upload-checklist.md",
+        "checksums.sha256",
+    }
 
 
 @pytest.mark.parametrize("logical_name", REQUIRED_LOGICAL_NAMES)

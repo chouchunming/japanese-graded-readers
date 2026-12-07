@@ -735,8 +735,8 @@ def build_youtube_bundle(
     artifact_version: str,
     visibility: YouTubeVisibility,
 ) -> YouTubeBundleResult:
-    if artifact_version not in {"v7", "v8"}:
-        raise ValueError("YouTube bundles support only artifact versions v7 and v8")
+    if artifact_version not in {"v7", "v8", "v9"}:
+        raise ValueError("YouTube bundles support only artifact versions v7, v8, and v9")
     if visibility not in {"public", "unlisted"}:
         raise ValueError("YouTube visibility must be public or unlisted")
     _require_safe_component(artifact_version, label="artifact version")
