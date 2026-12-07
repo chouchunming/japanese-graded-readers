@@ -275,8 +275,8 @@ LIBRARY_CATALOG_PROJECTION = (
         "akai-post",
         "あかい ポスト",
         "youtube_public",
-        "books/level-0a/batch-0002/0011-akai-post/manifest-v8.json",
-        "1af6946b301514af34a5696960b2a7f984030bb2bbc8e7f3a88d2d9bcdbcc0de",
+        "books/level-0a/batch-0002/0011-akai-post/manifest-v9.json",
+        "77d597dc5644b03b0322ed861550a7ea68629bf403daf14c7f449dfc0f6e447b",
     ),
     (
         "0012",

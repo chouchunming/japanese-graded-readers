@@ -147,9 +147,13 @@ BATCH_0002_MANIFEST_SHA256 = {
 }
 
 BATCH_0002_PUBLISHED_MANIFEST_SHA256 = {
-    "0011-akai-post": "1af6946b301514af34a5696960b2a7f984030bb2bbc8e7f3a88d2d9bcdbcc0de",
+    "0011-akai-post": "77d597dc5644b03b0322ed861550a7ea68629bf403daf14c7f449dfc0f6e447b",
     "0012-pan-o-tsukurimasu": "8df9456647f46e767924575f6939649a4d4632293c08b3c2e3f48609241f276d",
     "0013-bus-wa-mada": "84cc1314cb25afd10f9efad9a9125d414f4f479421f01b63c71a69c4182b3129",
+}
+
+BATCH_0002_PUBLISHED_MANIFEST_VERSION_OVERRIDES = {
+    "0011-akai-post": "v9",
 }
 
 BATCH_0002_GRAMMAR_WITNESSES = {
@@ -243,7 +247,10 @@ def test_batch_0002_published_manifest_hashes_are_locked(
     directory_name: str,
     manifest_sha256: str,
 ) -> None:
-    manifest_path = BATCH_0002_ROOT / directory_name / "manifest-v8.json"
+    artifact_version = BATCH_0002_PUBLISHED_MANIFEST_VERSION_OVERRIDES.get(
+        directory_name, "v8"
+    )
+    manifest_path = BATCH_0002_ROOT / directory_name / f"manifest-{artifact_version}.json"
 
     assert manifest_path.is_file()
     assert hashlib.sha256(manifest_path.read_bytes()).hexdigest() == manifest_sha256
@@ -265,8 +272,13 @@ def test_batch_0002_catalog_tracks_locked_current_manifests() -> None:
 
         assert entry["book_dir"] == expected_book_dir
         if directory_name in BATCH_0002_PUBLISHED_MANIFEST_SHA256:
+            artifact_version = BATCH_0002_PUBLISHED_MANIFEST_VERSION_OVERRIDES.get(
+                directory_name, "v8"
+            )
             assert entry["state"] == "youtube_public"
-            assert entry["manifest"] == f"{expected_book_dir}/manifest-v8.json"
+            assert entry["manifest"] == (
+                f"{expected_book_dir}/manifest-{artifact_version}.json"
+            )
             assert (
                 entry["manifest_sha256"]
                 == BATCH_0002_PUBLISHED_MANIFEST_SHA256[directory_name]
