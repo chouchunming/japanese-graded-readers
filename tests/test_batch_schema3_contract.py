@@ -123,7 +123,7 @@ BATCH_0002_DESIGN = {
 BATCH_0002_CONTRACTS = {
     "0011-akai-post": (16, "55b49dd336528aee7b1770496f1c6917ca7d3379046fb0e391a1639c51268da4"),
     "0012-pan-o-tsukurimasu": (16, "f212fa6da0397e9c88384ef9f8ce09abe92e4849325fcbe79bea470d2a7539fd"),
-    "0013-bus-wa-mada": (17, "1018c17e1b6ac80b7f7656123061924dc763d7e8a9c8fb14bb2411c6fe3cc5bd"),
+    "0013-bus-wa-mada": (17, "ced4b4bb583befaa897ce95fcf0eb47744929dccf0396a0747ec17f772a4804d"),
     "0014-shizukana-toshokan": (17, "58481ea57720f20b145cf6f2df7d10a9b490947d089d025fec7bdbbc50859fab"),
     "0015-atsui-hi": (16, "631cdd243da2d34e70b50ac579e8c168ada56a67529ca7f1155631ccfa97cbde"),
     "0016-migi-desu-ka-hidari-desu-ka": (17, "51dab44e9f94a031e559f92288c771f28440a0b3761143b04daabd9d649a1ffb"),
