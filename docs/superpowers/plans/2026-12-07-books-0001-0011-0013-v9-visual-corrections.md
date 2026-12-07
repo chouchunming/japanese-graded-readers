@@ -228,6 +228,7 @@ Require schema 3, predecessor `manifest-v7.json`, `qa_passed: true`, v9-only des
 - External create: `/Users/vincent/Dropbox/應用程式/japanese-graded-readers-assets/batch-0002/images/0011/v9/{s05,s06}.webp`
 - Modify: `books/level-0a/batch-0002/0011-akai-post/book.yaml`
 - Modify: `books/level-0a/batch-0002/0011-akai-post/storyboard.yaml` (deterministic image-URI projection only)
+- Modify: `tests/test_batch_schema3_contract.py` (0011 semantic digest only)
 - Create: `books/level-0a/batch-0002/0011-akai-post/youtube/v9/{title.txt,description.txt}`
 - Create: `books/level-0a/batch-0002/0011-akai-post/manifest-v9.json`
 - Create: `books/level-0a/batch-0002/0011-akai-post/subtitles/v9/{ja,zh-TW}.srt`
@@ -264,11 +265,11 @@ Avoid: cropped feet, extra letter, duplicated fingers or arms, second slot or po
 
 Inspect s05 and s06 side by side at original resolution; reject identity, prop, slot, or perspective drift. Save accepted original bytes and normalized 1920×1080 WebP files in their v9 paths.
 
-- [ ] **Step 4: Update exactly two scene URIs and copy metadata.** Point s05/s06 at their v9 images, regenerate deterministic exports, require exactly the two corresponding storyboard image-URI deltas while the four learning-text exports remain byte-identical, copy v8 title/description bytes to v9, require export drift zero, and leave catalog unchanged.
+- [ ] **Step 4: Update exactly two scene URIs and copy metadata.** Point s05/s06 at their v9 images, regenerate deterministic exports, require exactly the two corresponding storyboard image-URI deltas while the four learning-text exports remain byte-identical, copy v8 title/description bytes to v9, require export drift zero, and leave catalog unchanged. Expected-RED the frozen 0011 whole-book semantic digest, then update only that exact digest to the corrected book value; all other book contracts remain byte-identical.
 
 - [ ] **Step 5: Build and accept 0011 v9.** Run the exact Task 2 engine, build, manifest/hash, decode, audio, subtitle, visual-evidence, engine-off reuse, bundle-twice, and credential-isolated dry-run gates with book directory `0011-akai-post`, batch-0002 artifact root, v8 predecessor, and container `jgr-v9-0011-nemo`. Special visual acceptance requires complete shoes and lower pavement in both s05/s06, matching identity/props, and a natural one-letter action.
 
-- [ ] **Step 6: Checkpoint and review.** Rehash all protected inventories; run focused/full gates; require only the two book URIs, their deterministic storyboard image-URI projections, plus 0011 v9 metadata/manifest/subtitles/reports in tracked scope. Commit as `media: checkpoint book 0011 v9 correction`, push with private-remote equality, and obtain a fresh review before Task 4.
+- [ ] **Step 6: Checkpoint and review.** Rehash all protected inventories; run focused/full gates; require only the two book URIs, their deterministic storyboard image-URI projections, the one 0011 semantic-digest test value, plus 0011 v9 metadata/manifest/subtitles/reports in tracked scope. Commit as `media: checkpoint book 0011 v9 correction`, push with private-remote equality, and obtain a fresh review before Task 4.
 
 ### Task 4: Correct and build book 0013 v9
 
@@ -277,6 +278,7 @@ Inspect s05 and s06 side by side at original resolution; reject identity, prop, 
 - External create: `/Users/vincent/Dropbox/應用程式/japanese-graded-readers-assets/batch-0002/images/0013/v9/s08.webp`
 - Modify: `books/level-0a/batch-0002/0013-bus-wa-mada/book.yaml`
 - Modify: `books/level-0a/batch-0002/0013-bus-wa-mada/storyboard.yaml` (deterministic image-URI projection only)
+- Modify: `tests/test_batch_schema3_contract.py` (0013 semantic digest only)
 - Create: `books/level-0a/batch-0002/0013-bus-wa-mada/youtube/v9/{title.txt,description.txt}`
 - Create: `books/level-0a/batch-0002/0013-bus-wa-mada/manifest-v9.json`
 - Create: `books/level-0a/batch-0002/0013-bus-wa-mada/subtitles/v9/{ja,zh-TW}.srt`
@@ -301,11 +303,11 @@ Avoid: boarding from the road, bus crossing the curb, impossible step or door ge
 
 Inspect at original resolution. Require one coherent perspective/scale across bus, curb, door, steps, handrail, Mina, and Yuki. Save accepted original bytes and normalized 1920×1080 WebP to v9 paths.
 
-- [ ] **Step 3: Update only s08 and copy metadata.** Point s08 at the v9 image, regenerate deterministic exports, require exactly the corresponding storyboard image-URI delta while the four learning-text exports remain byte-identical, copy v8 title/description byte-for-byte into v9, require export drift zero, and leave catalog unchanged.
+- [ ] **Step 3: Update only s08 and copy metadata.** Point s08 at the v9 image, regenerate deterministic exports, require exactly the corresponding storyboard image-URI delta while the four learning-text exports remain byte-identical, copy v8 title/description byte-for-byte into v9, require export drift zero, and leave catalog unchanged. Expected-RED the frozen 0013 whole-book semantic digest, then update only that exact digest to the corrected book value; all other book contracts remain byte-identical.
 
 - [ ] **Step 4: Build and accept 0013 v9.** Run the exact Task 2 engine, build, manifest/hash, decode, audio, subtitle, visual-evidence, engine-off reuse, bundle-twice, and credential-isolated dry-run gates with book directory `0013-bus-wa-mada`, batch-0002 artifact root, v8 predecessor, and container `jgr-v9-0013-nemo`. Special visual acceptance requires curbside boarding, natural balance and handrail use, complete bodies, and matching bus-stop continuity.
 
-- [ ] **Step 5: Checkpoint and review.** Rehash all protected inventories; run focused/full gates; require only the s08 URI, its deterministic storyboard image-URI projection, plus 0013 v9 metadata/manifest/subtitles/reports in tracked scope. Commit as `media: checkpoint book 0013 v9 correction`, push with private-remote equality, and obtain a fresh review.
+- [ ] **Step 5: Checkpoint and review.** Rehash all protected inventories; run focused/full gates; require only the s08 URI, its deterministic storyboard image-URI projection, the one 0013 semantic-digest test value, plus 0013 v9 metadata/manifest/subtitles/reports in tracked scope. Commit as `media: checkpoint book 0013 v9 correction`, push with private-remote equality, and obtain a fresh review.
 
 ### Task 5: Run whole-correction local acceptance
 
