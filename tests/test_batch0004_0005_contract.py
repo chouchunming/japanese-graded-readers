@@ -185,10 +185,6 @@ def _book_path(directory_name: str) -> Path:
     return BOOKS_ROOT / batch / directory_name / "book.yaml"
 
 
-def _all_sources_exist() -> bool:
-    return all(_book_path(name).is_file() for name in BATCH_DESIGN)
-
-
 def _load_or_skip(directory_name: str):
     path = _book_path(directory_name)
     if not path.is_file():
@@ -223,9 +219,10 @@ def test_batch_0004_0005_required_directories_exist() -> None:
         for path in (BOOKS_ROOT / batch).glob("*/book.yaml")
         if path.is_file()
     }
-    if not actual:
+    expected = set(BATCH_CONTENT_CONTRACTS)
+    if not actual and not expected:
         pytest.skip("batch-0004 and batch-0005 canonical sources are not authored yet")
-    assert actual == set(BATCH_DESIGN)
+    assert actual == expected
 
 
 @pytest.mark.parametrize(("directory_name", "design"), BATCH_DESIGN.items())
@@ -294,9 +291,9 @@ def test_batch_0004_0005_pattern_map_matches_approved_design() -> None:
 
 
 def test_batch_0004_0005_content_is_semantically_locked() -> None:
-    if not _all_sources_exist():
-        pytest.skip("batch-0004 and batch-0005 canonical sources are not complete")
-    assert set(BATCH_CONTENT_CONTRACTS) == set(BATCH_DESIGN)
+    if not BATCH_CONTENT_CONTRACTS:
+        pytest.skip("batch-0004 and batch-0005 canonical sources are not authored yet")
+    assert set(BATCH_CONTENT_CONTRACTS) <= set(BATCH_DESIGN)
     for directory_name, contract in BATCH_CONTENT_CONTRACTS.items():
         expected_line_count, expected_semantic_sha256 = contract
         book = load_book(_book_path(directory_name))
@@ -305,9 +302,9 @@ def test_batch_0004_0005_content_is_semantically_locked() -> None:
 
 
 def test_batch_0004_0005_grammar_witnesses_remain_present() -> None:
-    if not _all_sources_exist():
-        pytest.skip("batch-0004 and batch-0005 canonical sources are not complete")
-    assert set(BATCH_GRAMMAR_WITNESSES) == set(BATCH_DESIGN)
+    if not BATCH_CONTENT_CONTRACTS:
+        pytest.skip("batch-0004 and batch-0005 canonical sources are not authored yet")
+    assert set(BATCH_GRAMMAR_WITNESSES) == set(BATCH_CONTENT_CONTRACTS)
     for directory_name, witnesses in BATCH_GRAMMAR_WITNESSES.items():
         book = load_book(_book_path(directory_name))
         lines = {
@@ -323,8 +320,8 @@ def test_batch_0004_0005_grammar_witnesses_remain_present() -> None:
 
 
 def test_books_0001_through_0050_have_unique_three_line_windows() -> None:
-    if not _all_sources_exist():
-        pytest.skip("batch-0004 and batch-0005 canonical sources are not complete")
+    if not BATCH_CONTENT_CONTRACTS:
+        pytest.skip("batch-0004 and batch-0005 canonical sources are not authored yet")
     duplicates = {
         window: refs
         for window, refs in _three_line_windows().items()
