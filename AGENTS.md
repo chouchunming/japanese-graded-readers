@@ -28,6 +28,12 @@
 - Preserve unrelated user changes. Never overwrite a different-hash artifact or use destructive
   Git commands to clear work that is not yours.
 
+## Book authoring
+
+- Delegate the first full draft of every new book to a subagent, including every book in a batch.
+- The coordinating agent assigns the book and reviews the subagent's draft against the curriculum
+  and book validator before promoting it to canonical content.
+
 ## Release gates
 
 - Canonical content lives in `book.yaml`; derived scripts, narration, subtitles, and manifests are
