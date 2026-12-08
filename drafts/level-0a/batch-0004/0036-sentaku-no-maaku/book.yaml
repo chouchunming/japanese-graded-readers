@@ -1,0 +1,922 @@
+schema_version: 3
+id: '0036'
+batch: batch-0004
+level: 0A
+slug: sentaku-no-maaku
+title: せんたくの マーク
+summary_zh_tw: 優希觀察衣服上的水、手和交叉圖示，依圖示分開可機洗與需手洗的衣物。
+speakers:
+- narrator
+- yuki
+vocabulary:
+- surface: 印
+  reading: しるし
+  romaji: shirushi
+  lemma: 印
+  translation_zh_tw: 記號
+  scene_id: s02
+  spans:
+  - text: 印
+    romaji: shirushi
+    reading: しるし
+- surface: 服
+  reading: ふく
+  romaji: fuku
+  lemma: 服
+  translation_zh_tw: 衣服
+  scene_id: s01
+  spans:
+  - text: 服
+    romaji: fuku
+    reading: ふく
+- surface: 水
+  reading: みず
+  romaji: mizu
+  lemma: 水
+  translation_zh_tw: 水
+  scene_id: s03
+  spans:
+  - text: 水
+    romaji: mizu
+    reading: みず
+- surface: 手
+  reading: て
+  romaji: te
+  lemma: 手
+  translation_zh_tw: 手
+  scene_id: s04
+  spans:
+  - text: 手
+    romaji: te
+    reading: て
+- surface: 選びました
+  reading: えらびました
+  romaji: erabimashita
+  lemma: 選ぶ
+  translation_zh_tw: 選擇了
+  scene_id: s06
+  spans:
+  - text: 選びました
+    romaji: erabimashita
+    reading: えらびました
+lexical_exceptions:
+- lemma: 印
+  reason: 優希畫在紙上的三種簡易分類記號自成一組，與這三件衣服一一對應。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s08
+- lemma: 服
+  reason: 白衣、藍衣和紅衣保持分開並可追蹤。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 洗濯機
+  reason: 白衣的分類提示與後續放入洗衣機的動作相連。
+  supporting_scene_ids:
+  - s03
+  - s06
+  - s07
+- lemma: 入れる
+  reason: 藍衣放入水盆、白衣放入洗衣機的動作清楚可見。
+  supporting_scene_ids:
+  - s06
+  - s07
+scenes:
+- visual_zh_tw: 洗衣桌全景，優希面前依序放著白、藍、紅三件衣服。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft
+    natural palette, adult proportions, 16:9. Laundry table wide shot. Yuki stands
+    behind exactly three separate garments: white on left, blue center, red on right;
+    three blank symbol cards lie face down. No text, logo, watermark, labels, letters,
+    or numbers.'
+  continuity:
+    characters:
+    - yuki
+    location: laundry_sorting_table
+    time: morning
+    character_details: &id001
+    - Yuki pale-blue blouse
+    - cream trousers
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ユキはつくえのまえにいます。
+    romaji: Yuki wa tsukue no mae ni imasu.
+    translation_zh_tw: 優希在洗衣桌前。
+    id: s01-l01
+  - speaker: narrator
+    spans:
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえにふくがあります。
+    romaji: tsukue ni fuku ga arimasu.
+    translation_zh_tw: 桌上有衣服。
+    id: s01-l02
+  - speaker: narrator
+    spans:
+    - text: 白
+      romaji: shiro
+      reading: しろ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 青
+      romaji: ao
+      reading: あお
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 赤
+      romaji: aka
+      reading: あか
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: しろとあおとあかです。
+    romaji: shiro to ao to aka desu.
+    translation_zh_tw: 白、藍、紅三色分開放著。
+    id: s01-l03
+  id: s01
+  image: images/0036/s01.webp
+- visual_zh_tw: 優希在桌上翻開她自己畫的三張分類紙卡：水滴、手掌、畫了斜線的水滴。紙卡旁擱著鉛筆。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft
+    natural palette, adult proportions, 16:9. Top-down table view. Beside a pencil,
+    Yuki turns over three handmade paper sorting cards with simple colored-pencil
+    drawings: a blue water drop, an open hand, and a water drop crossed with a slash.
+    The paper cards are loose on the table beside the garments. No text, logo, watermark,
+    labels, letters, or numbers.'
+  continuity:
+    characters:
+    - yuki
+    location: laundry_sorting_table
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 印
+      romaji: shirushi
+      reading: しるし
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ありました。
+      romaji: arimashita.
+    spoken: ふくのまえにしるしがありました。
+    romaji: fuku no mae ni shirushi ga arimashita.
+    translation_zh_tw: 衣服旁邊有記號。
+    id: s02-l01
+  - speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 紙
+      reading: かみ
+      romaji: kami
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 印
+      reading: しるし
+      romaji: shirushi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 書きました。
+      reading: かきました
+      romaji: kakimashita.
+    spoken: ユキはかみにしるしをかきました。
+    romaji: Yuki wa kami ni shirushi o kakimashita.
+    translation_zh_tw: 這些紙上的記號是優希自己畫的。
+    id: s02-l02
+  - speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 水
+      reading: みず
+      romaji: mizu
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 手
+      reading: て
+      romaji: te
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 印
+      reading: しるし
+      romaji: shirushi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ました。
+      reading: みました
+      romaji: mimashita.
+    spoken: ユキはみずとてのしるしをみました。
+    romaji: Yuki wa mizu to te no shirushi o mimashita.
+    translation_zh_tw: 優希看著水和手的記號。
+    id: s02-l03
+  id: s02
+  image: images/0036/s02.webp
+- visual_zh_tw: 白衣旁的卡片只有一滴藍水，優希指著水滴。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Close shot of white garment and its single blue
+    water-drop icon card; Yuki points to the drop with one finger, other garments
+    blurred behind. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - yuki
+    location: laundry_sorting_table
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 白い
+      reading: しろい
+      romaji: shiroi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      reading: まえ
+      romaji: mae
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 水
+      reading: みず
+      romaji: mizu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 印
+      reading: しるし
+      romaji: shirushi
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ありました。
+      romaji: arimashita.
+    spoken: しろいふくのまえにみずのしるしがありました。
+    romaji: shiroi fuku no mae ni mizu no shirushi ga arimashita.
+    translation_zh_tw: 白衣前面有水的記號。
+    id: s03-l01
+  - speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      reading: あおい
+      romaji: aoi
+      space_after: true
+    - text: 水
+      reading: みず
+      romaji: mizu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      reading: え
+      romaji: e
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ました。
+      reading: みました
+      romaji: mimashita.
+    spoken: ユキはあおいみずのえをみました。
+    romaji: Yuki wa aoi mizu no e o mimashita.
+    translation_zh_tw: 優希看著藍色水滴的圖案。
+    id: s03-l02
+  - speaker: yuki
+    spans:
+    - text: 白い
+      reading: しろい
+      romaji: shiroi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 洗濯機
+      reading: せんたくき
+      romaji: sentakuki
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 洗います。
+      reading: あらいます
+      romaji: araimasu.
+    spoken: しろいふくはせんたくきであらいます。
+    romaji: shiroi fuku wa sentakuki de araimasu.
+    translation_zh_tw: 白衣用洗衣機洗。
+    id: s03-l03
+  id: s03
+  image: images/0036/s03.webp
+- visual_zh_tw: 藍衣旁的卡片是張開的手掌，優希把手掌放在圖示右邊比較。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Close shot of blue garment with open-hand icon;
+    Yuki holds her real open hand just to the right of the card, all five fingers
+    natural and fully visible. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - yuki
+    location: laundry_sorting_table
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 青い
+      reading: あおい
+      romaji: aoi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      reading: まえ
+      romaji: mae
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 手
+      reading: て
+      romaji: te
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 印
+      reading: しるし
+      romaji: shirushi
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ありました。
+      romaji: arimashita.
+    spoken: あおいふくのまえにてのしるしがありました。
+    romaji: aoi fuku no mae ni te no shirushi ga arimashita.
+    translation_zh_tw: 藍衣前面有手的記號。
+    id: s04-l01
+  - speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 印
+      reading: しるし
+      romaji: shirushi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      reading: みぎ
+      romaji: migi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 手
+      reading: て
+      romaji: te
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 置きました。
+      reading: おきました
+      romaji: okimashita.
+    spoken: ユキはしるしのみぎにてをおきました。
+    romaji: Yuki wa shirushi no migi ni te o okimashita.
+    translation_zh_tw: 優希把手放在圖案右邊。
+    id: s04-l02
+  - speaker: yuki
+    spans:
+    - text: 青い
+      reading: あおい
+      romaji: aoi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 手
+      reading: て
+      romaji: te
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 洗います。
+      reading: あらいます
+      romaji: araimasu.
+    spoken: あおいふくはてであらいます。
+    romaji: aoi fuku wa te de araimasu.
+    translation_zh_tw: 藍衣用手洗。
+    id: s04-l03
+  id: s04
+  image: images/0036/s04.webp
+- visual_zh_tw: 紅衣旁是被交叉線劃過的水滴，優希搖頭。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Close shot of red garment with a blue water
+    drop crossed by one bold diagonal line; Yuki gently shakes her head, hands away
+    from card. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - yuki
+    location: laundry_sorting_table
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 赤い
+      reading: あかい
+      romaji: akai
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      reading: まえ
+      romaji: mae
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 水
+      reading: みず
+      romaji: mizu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 印
+      reading: しるし
+      romaji: shirushi
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ありました。
+      romaji: arimashita.
+    spoken: あかいふくのまえにもみずのしるしがありました。
+    romaji: akai fuku no mae ni mo mizu no shirushi ga arimashita.
+    translation_zh_tw: 紅衣前面也有水的記號。
+    id: s05-l01
+  - speaker: narrator
+    spans:
+    - text: でも、
+      romaji: demo,
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ありました。
+      romaji: arimashita.
+    spoken: でも、うえにせんがありました。
+    romaji: demo, ue ni sen ga arimashita.
+    translation_zh_tw: 但是上面有交叉線。
+    id: s05-l02
+  - speaker: yuki
+    spans:
+    - text: 赤い
+      reading: あかい
+      romaji: akai
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 今日
+      reading: きょう
+      romaji: kyō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 洗いません。
+      reading: あらいません
+      romaji: araimasen.
+    spoken: あかいふくはきょうはあらいません。
+    romaji: akai fuku wa kyō wa araimasen.
+    translation_zh_tw: 紅衣今天先不洗。
+    id: s05-l03
+  id: s05
+  image: images/0036/s05.webp
+- visual_zh_tw: 優希把白衣放到洗衣機前、藍衣放進水盆、紅衣留在桌上。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Clear sorting result. White garment lies before
+    washing machine, blue garment rests in a water basin for handwashing, red garment
+    remains on table; Yuki points across all three. No text, logo, watermark, labels,
+    letters, or numbers.
+  continuity:
+    characters:
+    - yuki
+    location: laundry_sorting_table
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 印
+      reading: しるし
+      romaji: shirushi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ました。
+      reading: みました
+      romaji: mimashita.
+    spoken: ユキはしるしをみました。
+    romaji: Yuki wa shirushi o mimashita.
+    translation_zh_tw: 優希看了看記號。
+    id: s06-l01
+  - speaker: narrator
+    spans:
+    - text: 白い
+      reading: しろい
+      romaji: shiroi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 洗濯機
+      reading: せんたくき
+      romaji: sentakuki
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選びました。
+      reading: えらびました
+      romaji: erabimashita.
+    spoken: しろいふくにはせんたくきをえらびました。
+    romaji: shiroi fuku ni wa sentakuki o erabimashita.
+    translation_zh_tw: 白衣她選擇用洗衣機洗。
+    id: s06-l02
+  - speaker: narrator
+    spans:
+    - text: 青い
+      reading: あおい
+      romaji: aoi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 水
+      reading: みず
+      romaji: mizu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      reading: なか
+      romaji: naka
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れました。
+      reading: いれました
+      romaji: iremashita.
+    spoken: あおいふくはみずのなかにいれました。
+    romaji: aoi fuku wa mizu no naka ni iremashita.
+    translation_zh_tw: 她把藍衣放進水裡。
+    id: s06-l03
+  id: s06
+  image: images/0036/s06.webp
+- visual_zh_tw: 優希將白衣放入洗衣機，藍衣仍在水盆裡，紅衣保持乾燥。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Yuki places white garment into open washing
+    machine. Blue garment remains in basin on floor; red garment remains dry on table,
+    no mixing. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - yuki
+    location: laundry_sorting_table
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 洗濯機
+      romaji: sentakuki
+      reading: せんたくき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れました。
+      romaji: iremashita.
+      reading: いれました
+    spoken: しろいふくをせんたくきにいれました。
+    romaji: shiroi fuku o sentakuki ni iremashita.
+    translation_zh_tw: 白色衣服進了洗衣機。
+    id: s07-l01
+  - speaker: narrator
+    spans:
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 洗いました。
+      romaji: araimashita.
+      reading: あらいました
+    spoken: あおいふくはてであらいました。
+    romaji: aoi fuku wa te de araimashita.
+    translation_zh_tw: 藍色衣服用手洗了。
+    id: s07-l02
+  - speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 洗いませんでした。
+      romaji: araimasendeshita.
+      reading: あらいませんでした
+    spoken: あかいふくはあらいませんでした。
+    romaji: akai fuku wa araimasendeshita.
+    translation_zh_tw: 紅色衣服沒有洗。
+    id: s07-l03
+  id: s07
+  image: images/0036/s07.webp
+- visual_zh_tw: 收尾全景，白衣在機內、藍衣掛乾、紅衣整齊留桌上，三張圖示卡排列在前。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Warm closing wide shot. White garment visible
+    through washer door, blue garment hangs to dry, red garment remains folded on
+    table; three icon cards aligned in foreground. No text, logo, watermark, labels,
+    letters, or numbers.
+  continuity:
+    characters:
+    - yuki
+    location: laundry_sorting_table
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 印
+      reading: しるし
+      romaji: shirushi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      reading: みて
+      romaji: mite,
+      space_after: true
+    - text: 洗いました。
+      reading: あらいました
+      romaji: araimashita.
+    spoken: ユキはしるしをみて、あらいました。
+    romaji: Yuki wa shirushi o mite, araimashita.
+    translation_zh_tw: 優希依照記號來洗衣服。
+    id: s08-l01
+  - speaker: narrator
+    spans:
+    - text: 赤い
+      reading: あかい
+      romaji: akai
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 机
+      reading: つくえ
+      romaji: tsukue
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      reading: うえ
+      romaji: ue
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あかいふくはまだつくえのうえです。
+    romaji: akai fuku wa mada tsukue no ue desu.
+    translation_zh_tw: 紅衣還在桌上。
+    id: s08-l02
+  - speaker: yuki
+    spans:
+    - text: 青い
+      reading: あおい
+      romaji: aoi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: きれい
+      romaji: kirei
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あおいふくはきれいです。
+    romaji: aoi fuku wa kirei desu.
+    translation_zh_tw: 藍衣乾乾淨淨。
+    id: s08-l03
+  id: s08
+  image: images/0036/s08.webp

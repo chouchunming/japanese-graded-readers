@@ -1,0 +1,876 @@
+schema_version: 3
+id: 0039
+batch: batch-0004
+level: 0A
+slug: kawaita-fuku-wa-tana-ni
+title: かわいた ふくは たなに
+summary_zh_tw: 米娜沿著衣架、層架和籃子的線索，找出已乾衣物並收到籃中。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 服
+  reading: ふく
+  romaji: fuku
+  lemma: 服
+  translation_zh_tw: 衣服
+  scene_id: s01
+  spans:
+  - text: 服
+    romaji: fuku
+    reading: ふく
+- surface: 棚
+  reading: たな
+  romaji: tana
+  lemma: 棚
+  translation_zh_tw: 層架
+  scene_id: s02
+  spans:
+  - text: 棚
+    romaji: tana
+    reading: たな
+- surface: かご
+  reading: かご
+  romaji: kago
+  lemma: かご
+  translation_zh_tw: 籃子
+  scene_id: s01
+  spans:
+  - text: かご
+    romaji: kago
+    reading: かご
+- surface: 乾いた
+  reading: かわいた
+  romaji: kawaita
+  lemma: 乾く
+  translation_zh_tw: 乾了的
+  scene_id: s04
+  spans:
+  - text: 乾いた
+    romaji: kawaita
+    reading: かわいた
+- surface: 取りました
+  reading: とりました
+  romaji: torimashita
+  lemma: 取る
+  translation_zh_tw: 拿取了
+  scene_id: s06
+  spans:
+  - text: 取りました
+    romaji: torimashita
+    reading: とりました
+lexical_exceptions:
+- lemma: 服
+  reason: 濕衣與乾衣以位置和水滴狀態清楚區分
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 棚
+  reason: 木層架由空到放入乾衣並保持可見
+  supporting_scene_ids:
+  - s02
+  - s05
+  - s06
+- lemma: かご
+  reason: 藍籃從空籃變成裝滿乾衣
+  supporting_scene_ids:
+  - s01
+  - s06
+  - s08
+- lemma: 乾く
+  reason: 乾衣在陽光下無水滴且觸感蓬鬆
+  supporting_scene_ids:
+  - s04
+  - s05
+  - s06
+  - s08
+- lemma: タオル
+  reason: 木層架最上層有一條摺好的白毛巾，下兩層一開始沒有衣物。
+  supporting_scene_ids:
+  - s02
+- lemma: 触る
+  reason: 米娜用手指摸窗邊的藍衣衣角，布料上有殘留水珠。
+  supporting_scene_ids:
+  - s03
+- lemma: 入れる
+  reason: 米娜從木層架拿下已摺好的乾白衣，把它放進藍籃。
+  supporting_scene_ids:
+  - s06
+scenes:
+- visual_zh_tw: 米娜提著空藍籃走進洗衣房，窗前掛著衣服，右側有木層架。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Laundry room wide shot. Mina carries empty blue
+    basket; several garments hang by sunny window and a three-level wooden shelf stands
+    on right. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: sunny_laundry_room
+    time: afternoon
+    character_details: &id001
+    - Mina mustard cardigan
+    - ivory top
+    - navy trousers
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ミナはへやにきました。
+    romaji: Mina wa heya ni kimashita.
+    translation_zh_tw: 米娜來到洗衣房。
+    id: s01-l01
+  - speaker: narrator
+    spans:
+    - text: 空
+      reading: から
+      romaji: kara
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持ちます。
+      reading: もちます
+      romaji: mochimasu.
+    spoken: からのかごをもちます。
+    romaji: kara no kago o mochimasu.
+    translation_zh_tw: 她提著空籃子。
+    id: s01-l02
+  - speaker: narrator
+    spans:
+    - text: 窓
+      reading: まど
+      romaji: mado
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      reading: まえ
+      romaji: mae
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まどのまえにふくがあります。
+    romaji: mado no mae ni fuku ga arimasu.
+    translation_zh_tw: 窗邊有衣服。
+    id: s01-l03
+  id: s01
+  image: images/0039/s01.webp
+- visual_zh_tw: 米娜先查看右側木層架，上層放著白毛巾，下兩層為空。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Mina inspects wooden shelf. One white towel
+    sits on top level; middle and bottom levels visibly empty, hanging clothes remain
+    by window. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: sunny_laundry_room
+    time: afternoon
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 部屋
+      reading: へや
+      romaji: heya
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      reading: みぎ
+      romaji: migi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 棚
+      reading: たな
+      romaji: tana
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: へやのみぎにたながあります。
+    romaji: heya no migi ni tana ga arimasu.
+    translation_zh_tw: 房間右邊有層架。
+    id: s02-l01
+  - speaker: narrator
+    spans:
+    - text: 上
+      reading: うえ
+      romaji: ue
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 白い
+      reading: しろい
+      romaji: shiroi
+      space_after: true
+    - text: タオル
+      reading: たおる
+      romaji: taoru
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: うえにしろいたおるがあります。
+    romaji: ue ni shiroi taoru ga arimasu.
+    translation_zh_tw: 上面有白毛巾。
+    id: s02-l02
+  - speaker: narrator
+    spans:
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 空
+      romaji: kara
+      reading: から
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: なかとしたはからです。
+    romaji: naka to shita wa kara desu.
+    translation_zh_tw: 中間和下面是空的。
+    id: s02-l03
+  id: s02
+  image: images/0039/s02.webp
+- visual_zh_tw: 米娜用手摸著窗戶左側的藍衣，衣角上仍有水珠。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Mina gently checks blue garment hanging on left
+    by window; visible water drops remain at hem, sunlight soft, basket on floor.
+    No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: sunny_laundry_room
+    time: afternoon
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 左
+      reading: ひだり
+      romaji: hidari
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 青い
+      reading: あおい
+      romaji: aoi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 水
+      reading: みず
+      romaji: mizu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ひだりのあおいふくにみずがあります。
+    romaji: hidari no aoi fuku ni mizu ga arimasu.
+    translation_zh_tw: 左邊的藍衣還有水。
+    id: s03-l01
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      reading: あおい
+      romaji: aoi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 触りました。
+      reading: さわりました
+      romaji: sawarimashita.
+    spoken: ミナはあおいふくにさわりました。
+    romaji: Mina wa aoi fuku ni sawarimashita.
+    translation_zh_tw: 米娜摸了摸藍色衣服。
+    id: s03-l02
+  - speaker: mina
+    spans:
+    - text: 青い
+      reading: あおい
+      romaji: aoi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 取りません。
+      reading: とりません
+      romaji: torimasen.
+    spoken: あおいふくはまだとりません。
+    romaji: aoi fuku wa mada torimasen.
+    translation_zh_tw: 藍色衣服先不收。
+    id: s03-l03
+  id: s03
+  image: images/0039/s03.webp
+- visual_zh_tw: 米娜查看右側日照處的白衣，衣料蓬鬆且沒有水滴。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Mina checks white garment hanging in direct
+    sun on right; fabric looks dry and light with no droplets, wooden shelf directly
+    behind. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: sunny_laundry_room
+    time: afternoon
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: みぎのしろいふくにみずはありません。
+    romaji: migi no shiroi fuku ni mizu wa arimasen.
+    translation_zh_tw: 右邊的白衣沒有水。
+    id: s04-l01
+  - speaker: narrator
+    spans:
+    - text: 窓
+      reading: まど
+      romaji: mado
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      reading: みぎ
+      romaji: migi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 明るい
+      reading: あかるい
+      romaji: akarui
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まどのみぎはあかるいです。
+    romaji: mado no migi wa akarui desu.
+    translation_zh_tw: 窗戶右側很明亮。
+    id: s04-l02
+  - speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 白い
+      reading: しろい
+      romaji: shiroi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 乾いた
+      reading: かわいた
+      romaji: kawaita
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このしろいふくはかわいたふくです。
+    romaji: kono shiroi fuku wa kawaita fuku desu.
+    translation_zh_tw: 這件白衣已經乾了。
+    id: s04-l03
+  id: s04
+  image: images/0039/s04.webp
+- visual_zh_tw: 米娜把乾的白衣從衣架取下，先整齊放到層架中層。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Mina removes dry white garment from hanger and
+    folds it onto middle wooden shelf; wet blue garment stays hanging left with droplets.
+    No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: sunny_laundry_room
+    time: afternoon
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取りました。
+      romaji: torimashita.
+      reading: とりました
+    spoken: ミナはしろいふくをとりました。
+    romaji: Mina wa shiroi fuku o torimashita.
+    translation_zh_tw: 米娜取下白衣。
+    id: s05-l01
+  - speaker: narrator
+    spans:
+    - text: 乾いた
+      romaji: kawaita
+      reading: かわいた
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: かわいたふくはたなにあります。
+    romaji: kawaita fuku wa tana ni arimasu.
+    translation_zh_tw: 乾衣放在層架上。
+    id: s05-l02
+  - speaker: narrator
+    spans:
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あおいふくはまだまどのまえです。
+    romaji: aoi fuku wa mada mado no mae desu.
+    translation_zh_tw: 藍衣仍在窗邊。
+    id: s05-l03
+  id: s05
+  image: images/0039/s05.webp
+- visual_zh_tw: 米娜把層架中層的乾白衣放進地上的藍籃，白毛巾仍在上層。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Mina transfers folded dry white garment from
+    middle shelf into blue basket on floor; top-shelf white towel remains untouched.
+    No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: sunny_laundry_room
+    time: afternoon
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ました。
+      romaji: mimashita.
+      reading: みました
+    spoken: ミナはたなのなかをみました。
+    romaji: Mina wa tana no naka o mimashita.
+    translation_zh_tw: 米娜看了層架中間。
+    id: s06-l01
+  - speaker: narrator
+    spans:
+    - text: 乾いた
+      romaji: kawaita
+      reading: かわいた
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取りました。
+      romaji: torimashita.
+      reading: とりました
+    spoken: かわいたふくをとりました。
+    romaji: kawaita fuku o torimashita.
+    translation_zh_tw: 她拿了乾衣。
+    id: s06-l02
+  - speaker: narrator
+    spans:
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      reading: なか
+      romaji: naka
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れました。
+      reading: いれました
+      romaji: iremashita.
+    spoken: ふくをかごのなかにいれました。
+    romaji: fuku o kago no naka ni iremashita.
+    translation_zh_tw: 她把衣服放進籃子裡。
+    id: s06-l03
+  id: s06
+  image: images/0039/s06.webp
+- visual_zh_tw: 米娜再次確認窗邊藍衣，水滴已少但仍未完全乾，便留在衣架上。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Mina rechecks blue garment; only a few drops
+    remain but cloth still visibly damp, so she leaves it hanging. Basket holds white
+    garment. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: sunny_laundry_room
+    time: afternoon
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 青い
+      reading: あおい
+      romaji: aoi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 少し
+      reading: すこし
+      romaji: sukoshi
+      space_after: true
+    - text: 水
+      reading: みず
+      romaji: mizu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あおいふくにまだすこしみずがあります。
+    romaji: aoi fuku ni mada sukoshi mizu ga arimasu.
+    translation_zh_tw: 藍衣還有一點水。
+    id: s07-l01
+  - speaker: narrator
+    spans:
+    - text: 青い
+      reading: あおい
+      romaji: aoi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      reading: まど
+      romaji: mado
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      reading: まえ
+      romaji: mae
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あおいふくはまどのまえにあります。
+    romaji: aoi fuku wa mado no mae ni arimasu.
+    translation_zh_tw: 藍衣還留在窗前。
+    id: s07-l02
+  - speaker: mina
+    spans:
+    - text: 白い
+      reading: しろい
+      romaji: shiroi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: だけ
+      romaji: dake
+      space_after: true
+    - text: 持ちます。
+      reading: もちます
+      romaji: mochimasu.
+    spoken: しろいふくだけもちます。
+    romaji: shiroi fuku dake mochimasu.
+    translation_zh_tw: 我只帶走白衣。
+    id: s07-l03
+  id: s07
+  image: images/0039/s07.webp
+- visual_zh_tw: 米娜提著裝有乾白衣的藍籃走向門口，濕藍衣仍掛在窗邊。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Warm closing wide shot. Mina carries blue basket
+    containing folded dry white garment toward door; damp blue garment remains hanging
+    by sunny window, shelf tidy. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: sunny_laundry_room
+    time: afternoon
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 乾いた
+      romaji: kawaita
+      reading: かわいた
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: かわいたふくはかごのなかです。
+    romaji: kawaita fuku wa kago no naka desu.
+    translation_zh_tw: 乾衣在籃子裡。
+    id: s08-l01
+  - speaker: narrator
+    spans:
+    - text: 青い
+      reading: あおい
+      romaji: aoi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      reading: まど
+      romaji: mado
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      reading: まえ
+      romaji: mae
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あおいふくはまどのまえです。
+    romaji: aoi fuku wa mado no mae desu.
+    translation_zh_tw: 藍衣還留在窗邊。
+    id: s08-l02
+  - speaker: mina
+    spans:
+    - text: 明日、
+      reading: あした
+      romaji: ashita,
+      space_after: true
+    - text: 青い
+      reading: あおい
+      romaji: aoi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見ます。
+      reading: みます
+      romaji: mimasu.
+    spoken: あした、あおいふくもみます。
+    romaji: ashita, aoi fuku mo mimasu.
+    translation_zh_tw: 明天再來看看藍衣。
+    id: s08-l03
+  id: s08
+  image: images/0039/s08.webp

@@ -1,0 +1,803 @@
+schema_version: 3
+id: '0031'
+batch: batch-0004
+level: 0A
+slug: shiroi-shatsu-desu-ka
+title: しろい シャツですか
+summary_zh_tw: 米娜從洗衣籃裡分辨白襯衫和米色上衣，用簡短問句確認正確衣物。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: シャツ
+  reading: しゃつ
+  romaji: shatsu
+  lemma: シャツ
+  translation_zh_tw: 襯衫
+  scene_id: s02
+  spans:
+  - text: シャツ
+    romaji: shatsu
+    reading: しゃつ
+- surface: 服
+  reading: ふく
+  romaji: fuku
+  lemma: 服
+  translation_zh_tw: 衣服
+  scene_id: s01
+  spans:
+  - text: 服
+    romaji: fuku
+    reading: ふく
+- surface: 白い
+  reading: しろい
+  romaji: shiroi
+  lemma: 白い
+  translation_zh_tw: 白色的
+  scene_id: s02
+  spans:
+  - text: 白い
+    romaji: shiroi
+    reading: しろい
+- surface: かご
+  reading: かご
+  romaji: kago
+  lemma: かご
+  translation_zh_tw: 籃子
+  scene_id: s01
+  spans:
+  - text: かご
+    romaji: kago
+    reading: かご
+- surface: 洗います
+  reading: あらいます
+  romaji: araimasu
+  lemma: 洗う
+  translation_zh_tw: 清洗
+  scene_id: s07
+  spans:
+  - text: 洗います
+    romaji: araimasu
+    reading: あらいます
+lexical_exceptions:
+- lemma: シャツ
+  reason: 白襯衫在畫面中與另一件上衣並列可辨
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 服
+  reason: 衣物始終位於洗衣籃或米娜手中
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: かご
+  reason: 藤編洗衣籃在多幕中清楚可見
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s08
+- lemma: ボタン
+  reason: 白色襯衫前排有鈕扣，米色圓領上衣沒有鈕扣。
+  supporting_scene_ids:
+  - s03
+  - s05
+  - s06
+- lemma: 洗濯機
+  reason: 白襯衫放進打開的洗衣機滾筒。
+  supporting_scene_ids:
+  - s07
+  - s08
+- lemma: 入れる
+  reason: 米娜將白襯衫放進打開的洗衣機滾筒。
+  supporting_scene_ids:
+  - s07
+scenes:
+- visual_zh_tw: 明亮房間全景，米娜蹲在藤編洗衣籃旁，籃中有白襯衫和米色上衣。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Bright laundry corner wide shot. Mina kneels
+    beside one wicker basket containing one white button-up shirt and one beige pullover;
+    both garments fully visible. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: mina_laundry_corner
+    time: morning
+    character_details: &id001
+    - Mina mustard cardigan
+    - ivory top
+    - navy trousers
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あさです。
+    romaji: asa desu.
+    translation_zh_tw: 早晨了。
+    id: s01-l01
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ミナはへやにいます。
+    romaji: Mina wa heya ni imasu.
+    translation_zh_tw: 米娜在房間裡。
+    id: s01-l02
+  - speaker: narrator
+    spans:
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: かごにふくがあります。
+    romaji: kago ni fuku ga arimasu.
+    translation_zh_tw: 籃子裡有衣服。
+    id: s01-l03
+  id: s01
+  image: images/0031/s01.webp
+- visual_zh_tw: 米娜看著籃中並排的白襯衫和米色上衣。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Same basket and Mina. Clear top-down view of
+    one crisp white button-up shirt beside one beige pullover, visibly different shapes
+    and colors. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: mina_laundry_corner
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナはかごをみます。
+    romaji: Mina wa kago o mimasu.
+    translation_zh_tw: 米娜看著籃子。
+    id: s02-l01
+  - speaker: narrator
+    spans:
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: シャツ
+      romaji: shatsu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しろいシャツがあります。
+    romaji: shiroi shatsu ga arimasu.
+    translation_zh_tw: 有一件白襯衫。
+    id: s02-l02
+  - speaker: narrator
+    spans:
+    - text: 白くない
+      romaji: shirokunai
+      reading: しろくない
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しろくないふくもあります。
+    romaji: shirokunai fuku mo arimasu.
+    translation_zh_tw: 也有一件白色以外的衣服。
+    id: s02-l03
+  id: s02
+  image: images/0031/s02.webp
+- visual_zh_tw: 米娜先拿起白襯衫，展開領口和鈕扣面向自己。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Same room. Mina lifts only the white button-up
+    shirt by its shoulders; collar, front buttons, and long sleeves are unobstructed,
+    beige garment remains in basket. No text, logo, watermark, labels, letters, or
+    numbers.
+  continuity:
+    characters:
+    - mina
+    location: mina_laundry_corner
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: ミナはしろいふくをもちます。
+    romaji: Mina wa shiroi fuku o mochimasu.
+    translation_zh_tw: 米娜拿著白色衣服。
+    id: s03-l01
+  - speaker: mina
+    spans:
+    - text: 白い
+      reading: しろい
+      romaji: shiroi
+      space_after: true
+    - text: シャツ
+      reading: しゃつ
+      romaji: shatsu
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: しろいしゃつですか。
+    romaji: shiroi shatsu desu ka.
+    translation_zh_tw: 是白襯衫嗎？
+    id: s03-l02
+  - speaker: narrator
+    spans:
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ボタン
+      romaji: botan
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まえにボタンがあります。
+    romaji: mae ni botan ga arimasu.
+    translation_zh_tw: 前面有鈕扣。
+    id: s03-l03
+  id: s03
+  image: images/0031/s03.webp
+- visual_zh_tw: 米娜把白襯衫放在左邊，把米色上衣放在右邊。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Same floor and basket. Mina arranges the white
+    button-up shirt flat on the left and beige pullover flat on the right; clean comparison
+    layout, natural hands. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: mina_laundry_corner
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: しろいふくはひだりです。
+    romaji: shiroi fuku wa hidari desu.
+    translation_zh_tw: 白色衣服在左邊。
+    id: s04-l01
+  - speaker: narrator
+    spans:
+    - text: 白くない
+      reading: しろくない
+      romaji: shirokunai
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      reading: みぎ
+      romaji: migi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: しろくないふくはみぎです。
+    romaji: shirokunai fuku wa migi desu.
+    translation_zh_tw: 不是白色的那件衣服在右邊。
+    id: s04-l02
+  - speaker: narrator
+    spans:
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 今
+      romaji: ima
+      reading: いま
+      space_after: true
+    - text: 空
+      romaji: kara
+      reading: から
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: かごはいまからです。
+    romaji: kago wa ima kara desu.
+    translation_zh_tw: 籃子現在空了。
+    id: s04-l03
+  id: s04
+  image: images/0031/s04.webp
+- visual_zh_tw: 米娜摸著右邊米色上衣的無鈕扣圓領，表情思考。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Mina examines the beige pullover on the right;
+    its plain round neck and no-button front are clearly visible while the white shirt
+    stays left. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: mina_laundry_corner
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ボタン
+      romaji: botan
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: みぎのふくにボタンはありません。
+    romaji: migi no fuku ni botan wa arimasen.
+    translation_zh_tw: 右邊的衣服沒有鈕扣。
+    id: s05-l01
+  - speaker: mina
+    spans:
+    - text: 右
+      reading: みぎ
+      romaji: migi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: シャツ
+      reading: しゃつ
+      romaji: shatsu
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: みぎのふくもしゃつですか。
+    romaji: migi no fuku mo shatsu desu ka.
+    translation_zh_tw: 右邊那件也是襯衫嗎？
+    id: s05-l02
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      reading: ひだり
+      romaji: hidari
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見ます。
+      reading: みます
+      romaji: mimasu.
+    spoken: ミナはひだりのふくもみます。
+    romaji: Mina wa hidari no fuku mo mimasu.
+    translation_zh_tw: 米娜也看看左邊的衣服。
+    id: s05-l03
+  id: s05
+  image: images/0031/s05.webp
+- visual_zh_tw: 米娜指向左邊白襯衫的領口和前排鈕扣，答案清楚。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Close medium comparison. Mina points to the
+    collar and buttons of the left white shirt; beige pullover remains on the right,
+    both complete and separated. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: mina_laundry_corner
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 左
+      reading: ひだり
+      romaji: hidari
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ボタン
+      romaji: botan
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ひだりのふくにボタンがあります。
+    romaji: hidari no fuku ni botan ga arimasu.
+    translation_zh_tw: 左邊的衣服有鈕扣。
+    id: s06-l01
+  - speaker: mina
+    spans:
+    - text: いいえ、
+      romaji: iie,
+      space_after: true
+    - text: 左
+      reading: ひだり
+      romaji: hidari
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 白い
+      reading: しろい
+      romaji: shiroi
+      space_after: true
+    - text: シャツ
+      reading: しゃつ
+      romaji: shatsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いいえ、ひだりがしろいしゃつです。
+    romaji: iie, hidari ga shiroi shatsu desu.
+    translation_zh_tw: 不是，左邊那件才是白襯衫。
+    id: s06-l02
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      reading: しろい
+      romaji: shiroi
+      space_after: true
+    - text: シャツ
+      reading: しゃつ
+      romaji: shatsu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選びます。
+      reading: えらびます
+      romaji: erabimasu.
+    spoken: ミナはしろいしゃつをえらびます。
+    romaji: Mina wa shiroi shatsu o erabimasu.
+    translation_zh_tw: 米娜選了白襯衫。
+    id: s06-l03
+  id: s06
+  image: images/0031/s06.webp
+- visual_zh_tw: 米娜把白襯衫放進洗衣機，米色上衣留在地板右側。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Same laundry corner with a front-loading washing
+    machine. Mina places only the white shirt into the open drum; beige pullover remains
+    clearly outside on the right. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: mina_laundry_corner
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: シャツ
+      romaji: shatsu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 洗います。
+      romaji: araimasu.
+      reading: あらいます
+    spoken: ミナはしろいシャツをあらいます。
+    romaji: Mina wa shiroi shatsu o araimasu.
+    translation_zh_tw: 米娜洗白襯衫。
+    id: s07-l01
+  - speaker: narrator
+    spans:
+    - text: 洗濯機
+      reading: せんたくき
+      romaji: sentakuki
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      reading: なか
+      romaji: naka
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 白い
+      reading: しろい
+      romaji: shiroi
+      space_after: true
+    - text: シャツ
+      reading: しゃつ
+      romaji: shatsu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 入れます。
+      reading: いれます
+      romaji: iremasu.
+    spoken: せんたくきのなかにしろいしゃつをいれます。
+    romaji: sentakuki no naka ni shiroi shatsu o iremasu.
+    translation_zh_tw: 她把白襯衫放進洗衣機裡。
+    id: s07-l02
+  - speaker: narrator
+    spans:
+    - text: 右
+      reading: みぎ
+      romaji: migi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 洗いません。
+      reading: あらいません
+      romaji: araimasen.
+    spoken: みぎのふくはあらいません。
+    romaji: migi no fuku wa araimasen.
+    translation_zh_tw: 右邊的那件衣服先不洗。
+    id: s07-l03
+  id: s07
+  image: images/0031/s07.webp
+- visual_zh_tw: 收尾全景，洗衣機運轉，米娜把米色上衣放回空籃並微笑。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Warm closing wide shot. Washing machine runs
+    with the white shirt visible through the door; Mina smiles and returns the beige
+    pullover to the wicker basket. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: mina_laundry_corner
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 白い
+      reading: しろい
+      romaji: shiroi
+      space_after: true
+    - text: シャツ
+      reading: しゃつ
+      romaji: shatsu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 洗濯機
+      reading: せんたくき
+      romaji: sentakuki
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      reading: なか
+      romaji: naka
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: しろいしゃつはせんたくきのなかです。
+    romaji: shiroi shatsu wa sentakuki no naka desu.
+    translation_zh_tw: 白襯衫在洗衣機裡。
+    id: s08-l01
+  - speaker: narrator
+    spans:
+    - text: 右
+      reading: みぎ
+      romaji: migi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      reading: なか
+      romaji: naka
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みぎのふくはかごのなかです。
+    romaji: migi no fuku wa kago no naka desu.
+    translation_zh_tw: 原本在右邊的衣服放回籃子裡了。
+    id: s08-l02
+  - speaker: mina
+    spans:
+    - text: 明日
+      reading: あした
+      romaji: ashita
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 洗います。
+      reading: あらいます
+      romaji: araimasu.
+    spoken: あしたはこのふくをあらいます。
+    romaji: ashita wa kono fuku o araimasu.
+    translation_zh_tw: 明天再洗這件衣服。
+    id: s08-l03
+  id: s08
+  image: images/0031/s08.webp

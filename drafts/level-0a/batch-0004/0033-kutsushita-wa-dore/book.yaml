@@ -1,0 +1,880 @@
+schema_version: 3
+id: '0033'
+batch: batch-0004
+level: 0A
+slug: kutsushita-wa-dore
+title: くつしたは どれ？
+summary_zh_tw: 健從洗衣籃裡比對星星與線條圖案，把混在一起的襪子正確配成一雙。
+speakers:
+- narrator
+- ken
+vocabulary:
+- surface: 靴下
+  reading: くつした
+  romaji: kutsushita
+  lemma: 靴下
+  translation_zh_tw: 襪子
+  scene_id: s01
+  spans:
+  - text: 靴下
+    romaji: kutsushita
+    reading: くつした
+- surface: 星
+  reading: ほし
+  romaji: hoshi
+  lemma: 星
+  translation_zh_tw: 星星
+  scene_id: s02
+  spans:
+  - text: 星
+    romaji: hoshi
+    reading: ほし
+- surface: 線
+  reading: せん
+  romaji: sen
+  lemma: 線
+  translation_zh_tw: 線條
+  scene_id: s03
+  spans:
+  - text: 線
+    romaji: sen
+    reading: せん
+- surface: かご
+  reading: かご
+  romaji: kago
+  lemma: かご
+  translation_zh_tw: 籃子
+  scene_id: s01
+  spans:
+  - text: かご
+    romaji: kago
+    reading: かご
+- surface: 同じ
+  reading: おなじ
+  romaji: onaji
+  lemma: 同じ
+  translation_zh_tw: 相同
+  scene_id: s06
+  spans:
+  - text: 同じ
+    romaji: onaji
+    reading: おなじ
+lexical_exceptions:
+- lemma: 靴下
+  reason: 四隻襪子以星星與線條圖案清楚區分
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 線
+  reason: 襪子上的平行線圖案可直接看見
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s04
+  - s05
+  - s07
+  - s08
+- lemma: かご
+  reason: 洗衣籃作為襪子來源全程可見
+  supporting_scene_ids:
+  - s01
+  - s04
+  - s05
+  - s08
+- lemma: 黄色い
+  reason: 藍色襪面上有清楚的黃色星星。
+  supporting_scene_ids:
+  - s02
+- lemma: 片方
+  reason: 健手持一隻星星襪，尋找同樣圖案的另一隻。
+  supporting_scene_ids:
+  - s02
+- lemma: 入れる
+  reason: 健把摺好的兩雙襪子分開放進藤編洗衣籃裡。
+  supporting_scene_ids:
+  - s08
+scenes:
+- visual_zh_tw: 健坐在洗衣籃旁，籃子裡混放著四隻藍襪，最上面露出一隻星星襪和一隻線條襪。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Wide shot of Ken seated on the laundry-room
+    floor beside one wicker basket. Inside the basket are exactly four blue socks,
+    two with yellow stars and two with white stripes. One star sock and one stripe
+    sock are clearly visible on top with the other two beneath; no socks on the floor.
+    No text, logos, or watermark.
+  continuity:
+    characters:
+    - ken
+    location: shared_laundry_floor
+    time: afternoon
+    character_details: &id001
+    - Ken moss-green overshirt
+    - beige T-shirt
+    - charcoal trousers
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ケンはへやにいます。
+    romaji: Ken wa heya ni imasu.
+    translation_zh_tw: 健在房間裡。
+    id: s01-l01
+  - speaker: narrator
+    spans:
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 靴下
+      romaji: kutsushita
+      reading: くつした
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: かごにくつしたがあります。
+    romaji: kago ni kutsushita ga arimasu.
+    translation_zh_tw: 籃子裡有襪子。
+    id: s01-l02
+  - speaker: narrator
+    spans:
+    - text: 星
+      reading: ほし
+      romaji: hoshi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 靴下
+      reading: くつした
+      romaji: kutsushita
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 線
+      reading: せん
+      romaji: sen
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 靴下
+      reading: くつした
+      romaji: kutsushita
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ほしのくつしたとせんのくつしたがあります。
+    romaji: hoshi no kutsushita to sen no kutsushita ga arimasu.
+    translation_zh_tw: 有星星圖案的襪子，也有線條圖案的襪子。
+    id: s01-l03
+  id: s01
+  image: images/0033/s01.webp
+- visual_zh_tw: 健從籃中拿起第一隻黃色星星襪，線條襪在籃口邊，其餘兩隻在籃底。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Ken lifts one blue sock with a large yellow
+    star above the same wicker basket. One blue sock with white stripes is draped
+    over the near rim, with the remaining two socks inside the basket. No text, logos,
+    or watermark.
+  continuity:
+    characters:
+    - ken
+    location: shared_laundry_floor
+    time: afternoon
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      reading: あおい
+      romaji: aoi
+      space_after: true
+    - text: 靴下
+      reading: くつした
+      romaji: kutsushita
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持ちます。
+      reading: もちます
+      romaji: mochimasu.
+    spoken: ケンはあおいくつしたをもちます。
+    romaji: Ken wa aoi kutsushita o mochimasu.
+    translation_zh_tw: 健拿起一隻藍襪。
+    id: s02-l01
+  - speaker: narrator
+    spans:
+    - text: 黄色い
+      romaji: kiiroi
+      reading: きいろい
+      space_after: true
+    - text: 星
+      romaji: hoshi
+      reading: ほし
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: きいろいほしがあります。
+    romaji: kiiroi hoshi ga arimasu.
+    translation_zh_tw: 上面有黃色星星。
+    id: s02-l02
+  - speaker: ken
+    spans:
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: 片方
+      reading: かたほう
+      romaji: katahō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どれ
+      romaji: dore
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: もうかたほうはどれですか。
+    romaji: mō katahō wa dore desu ka.
+    translation_zh_tw: 另一隻是哪一隻？
+    id: s02-l03
+  id: s02
+  image: images/0033/s02.webp
+- visual_zh_tw: 健右手拿著有白色線條的襪子，和左手的星星襪比對。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Ken compares a blue sock with three white horizontal
+    stripes in his right hand against the star sock in his left; patterns unmistakably
+    different. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - ken
+    location: shared_laundry_floor
+    time: afternoon
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 右
+      reading: みぎ
+      romaji: migi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 靴下
+      reading: くつした
+      romaji: kutsushita
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 白い
+      reading: しろい
+      romaji: shiroi
+      space_after: true
+    - text: 線
+      reading: せん
+      romaji: sen
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みぎのくつしたにしろいせんがあります。
+    romaji: migi no kutsushita ni shiroi sen ga arimasu.
+    translation_zh_tw: 右邊的襪子有白色線條。
+    id: s03-l01
+  - speaker: ken
+    spans:
+    - text: 星
+      reading: ほし
+      romaji: hoshi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 靴下
+      reading: くつした
+      romaji: kutsushita
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 同じ
+      reading: おなじ
+      romaji: onaji
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ほしのくつしたとおなじですか。
+    romaji: hoshi no kutsushita to onaji desu ka.
+    translation_zh_tw: 跟星星襪是同一雙嗎？
+    id: s03-l02
+  - speaker: narrator
+    spans:
+    - text: 星
+      romaji: hoshi
+      reading: ほし
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: では
+      romaji: dewa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ほしとせんはおなじではありません。
+    romaji: hoshi to sen wa onaji dewa arimasen.
+    translation_zh_tw: 星星和線條不一樣。
+    id: s03-l03
+  id: s03
+  image: images/0033/s03.webp
+- visual_zh_tw: 健把線條襪放在籃子右側，手伸進籃子裡繼續找。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Ken places the stripe sock to the basket's right
+    and searches inside basket with one hand; star sock remains clearly on the left.
+    No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - ken
+    location: shared_laundry_floor
+    time: afternoon
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 靴下
+      romaji: kutsushita
+      reading: くつした
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: ケンはせんのくつしたをみぎにおきます。
+    romaji: Ken wa sen no kutsushita o migi ni okimasu.
+    translation_zh_tw: 健把線條襪放到右邊。
+    id: s04-l01
+  - speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      reading: なか
+      romaji: naka
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      reading: みます
+      romaji: mimasu.
+    spoken: ケンはかごのなかをみます。
+    romaji: Ken wa kago no naka o mimasu.
+    translation_zh_tw: 健往籃子裡看。
+    id: s04-l02
+  - speaker: ken
+    spans:
+    - text: 星
+      romaji: hoshi
+      reading: ほし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 靴下
+      romaji: kutsushita
+      reading: くつした
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ほしのくつしたはどこですか。
+    romaji: hoshi no kutsushita wa doko desu ka.
+    translation_zh_tw: 星星襪在哪裡？
+    id: s04-l03
+  id: s04
+  image: images/0033/s04.webp
+- visual_zh_tw: 籃子裡露出第二隻星星襪，右邊是第二隻線條襪，健伸手拿起星星襪。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft
+    natural palette, adult proportions, 16:9. Close view inside the same wicker basket:
+    Ken''s hand picks up the second blue sock with a yellow star. The second blue
+    sock with white stripes stays to its right, visible in the basket, and the first
+    star and stripe socks remain on the floor outside the frame. No text, logos, or
+    watermark.'
+  continuity:
+    characters:
+    - ken
+    location: shared_laundry_floor
+    time: afternoon
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      reading: なか
+      romaji: naka
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 星
+      reading: ほし
+      romaji: hoshi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 靴下
+      reading: くつした
+      romaji: kutsushita
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: かごのなかにほしのくつしたがあります。
+    romaji: kago no naka ni hoshi no kutsushita ga arimasu.
+    translation_zh_tw: 籃子裡有星星襪。
+    id: s05-l01
+  - speaker: narrator
+    spans:
+    - text: 右
+      reading: みぎ
+      romaji: migi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 線
+      reading: せん
+      romaji: sen
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 靴下
+      reading: くつした
+      romaji: kutsushita
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みぎにせんのくつしたもあります。
+    romaji: migi ni sen no kutsushita mo arimasu.
+    translation_zh_tw: 右邊也有線條襪。
+    id: s05-l02
+  - speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 星
+      reading: ほし
+      romaji: hoshi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 靴下
+      reading: くつした
+      romaji: kutsushita
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取ります。
+      reading: とります
+      romaji: torimasu.
+    spoken: ケンはほしのくつしたをとります。
+    romaji: Ken wa hoshi no kutsushita o torimasu.
+    translation_zh_tw: 健拿起那隻星星襪。
+    id: s05-l03
+  id: s05
+  image: images/0033/s05.webp
+- visual_zh_tw: 健把兩隻星星襪放在籃子前，並排成相同方向。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Ken places the two star-pattern socks side by
+    side with toes aligned; identical yellow stars face upward. Stripe socks stay
+    separate on right. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - ken
+    location: shared_laundry_floor
+    time: afternoon
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 右
+      reading: みぎ
+      romaji: migi
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 左
+      reading: ひだり
+      romaji: hidari
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 星
+      reading: ほし
+      romaji: hoshi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 靴下
+      reading: くつした
+      romaji: kutsushita
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みぎもひだりもほしのくつしたです。
+    romaji: migi mo hidari mo hoshi no kutsushita desu.
+    translation_zh_tw: 右邊和左邊都是星星襪。
+    id: s06-l01
+  - speaker: ken
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 靴下
+      reading: くつした
+      romaji: kutsushita
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 同じ
+      reading: おなじ
+      romaji: onaji
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このくつしたはおなじですか。
+    romaji: kono kutsushita wa onaji desu ka.
+    translation_zh_tw: 這兩隻襪子一樣嗎？
+    id: s06-l02
+  - speaker: narrator
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、おなじです。
+    romaji: hai, onaji desu.
+    translation_zh_tw: 對，圖案相同。
+    id: s06-l03
+  id: s06
+  image: images/0033/s06.webp
+- visual_zh_tw: 健指向地上排好的兩雙襪子，左邊是星星襪，右邊是線條襪。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Top-down clear result. One matched star pair
+    lies on left and one matched stripe pair on right, four socks total; Ken points
+    to each pair. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - ken
+    location: shared_laundry_floor
+    time: afternoon
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 星
+      romaji: hoshi
+      reading: ほし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 靴下
+      romaji: kutsushita
+      reading: くつした
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ほしのくつしたはひだりです。
+    romaji: hoshi no kutsushita wa hidari desu.
+    translation_zh_tw: 星星襪在左邊。
+    id: s07-l01
+  - speaker: narrator
+    spans:
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 靴下
+      romaji: kutsushita
+      reading: くつした
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: せんのくつしたはみぎです。
+    romaji: sen no kutsushita wa migi desu.
+    translation_zh_tw: 線條襪在右邊。
+    id: s07-l02
+  - speaker: ken
+    spans:
+    - text: 星
+      reading: ほし
+      romaji: hoshi
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 線
+      reading: せん
+      romaji: sen
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 靴下
+      reading: くつした
+      romaji: kutsushita
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見つけました。
+      reading: みつけました
+      romaji: mitsukemashita.
+    spoken: ほしとせんのくつしたをみつけました。
+    romaji: hoshi to sen no kutsushita o mitsukemashita.
+    translation_zh_tw: 星星襪和線條襪都找到了。
+    id: s07-l03
+  id: s07
+  image: images/0033/s07.webp
+- visual_zh_tw: 全景中兩雙襪子摺好放回籃子裡，健坐在一旁微笑。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Warm closing wide shot. Two neatly folded sock
+    pairs rest separately inside wicker basket, star pair left and stripe pair right;
+    Ken smiles beside it. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - ken
+    location: shared_laundry_floor
+    time: afternoon
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 靴下
+      reading: くつした
+      romaji: kutsushita
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      reading: いれます
+      romaji: iremasu.
+    spoken: ケンはくつしたをかごにいれます。
+    romaji: Ken wa kutsushita o kago ni iremasu.
+    translation_zh_tw: 健把襪子放回籃子。
+    id: s08-l01
+  - speaker: narrator
+    spans:
+    - text: 左
+      reading: ひだり
+      romaji: hidari
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 星、
+      reading: ほし
+      romaji: hoshi,
+      space_after: true
+    - text: 右
+      reading: みぎ
+      romaji: migi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 線
+      reading: せん
+      romaji: sen
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ひだりにほし、みぎにせんがあります。
+    romaji: hidari ni hoshi, migi ni sen ga arimasu.
+    translation_zh_tw: 左邊是星星圖案，右邊是線條圖案。
+    id: s08-l02
+  - speaker: ken
+    spans:
+    - text: 今
+      romaji: ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 大丈夫
+      romaji: daijōbu
+      reading: だいじょうぶ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いまはだいじょうぶです。
+    romaji: ima wa daijōbu desu.
+    translation_zh_tw: 現在不會弄錯了。
+    id: s08-l03
+  id: s08
+  image: images/0033/s08.webp

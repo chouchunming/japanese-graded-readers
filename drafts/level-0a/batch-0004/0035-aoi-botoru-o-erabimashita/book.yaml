@@ -1,0 +1,491 @@
+schema_version: 3
+id: '0035'
+batch: batch-0004
+level: 0A
+slug: aoi-botoru-o-erabimashita
+title: あおい ボトルを えらびました
+summary_zh_tw: 米娜在商店比較藍、白兩個洗衣用品瓶，確認容量後選了藍瓶。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: ボトル
+  reading: ぼとる
+  romaji: botoru
+  lemma: ボトル
+  translation_zh_tw: 瓶子
+  scene_id: s01
+  spans:
+  - text: ボトル
+    romaji: botoru
+    reading: ぼとる
+- surface: 青い
+  reading: あおい
+  romaji: aoi
+  lemma: 青い
+  translation_zh_tw: 藍色的
+  scene_id: s02
+  spans:
+  - text: 青い
+    romaji: aoi
+    reading: あおい
+- surface: 白い
+  reading: しろい
+  romaji: shiroi
+  lemma: 白い
+  translation_zh_tw: 白色的
+  scene_id: s02
+  spans:
+  - text: 白い
+    romaji: shiroi
+    reading: しろい
+- surface: 洗濯機
+  reading: せんたくき
+  romaji: sentakuki
+  lemma: 洗濯機
+  translation_zh_tw: 洗衣機
+  scene_id: s04
+  spans:
+  - text: 洗濯機
+    romaji: sentakuki
+    reading: せんたくき
+- surface: 選びました
+  reading: えらびました
+  romaji: erabimashita
+  lemma: 選ぶ
+  translation_zh_tw: 選擇了
+  scene_id: s06
+  spans:
+  - text: 選びました
+    romaji: erabimashita
+    reading: えらびました
+lexical_exceptions:
+- {lemma: "ボトル", reason: "藍瓶與白瓶的大小、顏色和位置可清楚區分。", supporting_scene_ids: ["s01", "s02", "s03", "s04", "s05", "s06", "s07", "s08"]}
+- {lemma: "洗濯機", reason: "藍瓶上的洗衣機圖案與旁邊實物的外形一致。", supporting_scene_ids: ["s04"]}
+- {lemma: "かご", reason: "購物籃內可看見米娜選的藍瓶。", supporting_scene_ids: ["s06"]}
+- {lemma: "レジ", reason: "米娜把藍瓶放在收銀台上準備結帳。", supporting_scene_ids: ["s07"]}
+- {lemma: "袋", reason: "離店時米娜的袋子裡露出藍瓶上端。", supporting_scene_ids: ["s08"]}
+scenes:
+- visual_zh_tw: 生活用品店全景，低架上只有一個藍瓶和一個白瓶，米娜站在架前。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions,
+    16:9. Household goods shop wide shot. Low shelf displays exactly one blue bottle and one white bottle with blank
+    packaging; Mina stands in front, shopping basket at feet. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: household_goods_shop
+    time: day
+    character_details: &id001
+    - Mina mustard cardigan
+    - ivory top
+    - navy trousers
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きました。
+      romaji: ikimashita.
+      reading: いきました
+    spoken: ミナはみせにいきました。
+    romaji: Mina wa mise ni ikimashita.
+    translation_zh_tw: 米娜去了商店。
+    id: s01-l01
+  - speaker: narrator
+    spans: [{text: "青い", reading: "あおい", romaji: "aoi", space_after: true}, {text: "ボトル", romaji: "botoru", space_after: true}, {text: "と", romaji: "to", space_after: true}, {text: "白い", reading: "しろい", romaji: "shiroi", space_after: true}, {text: "ボトル", romaji: "botoru", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "ありました。", romaji: "arimashita."}]
+    spoken: "あおいボトルとしろいボトルがありました。"
+    romaji: "aoi botoru to shiroi botoru ga arimashita."
+    translation_zh_tw: "有一個藍瓶和一個白瓶。"
+    id: s01-l02
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 止まりました。
+      romaji: tomarimashita.
+      reading: とまりました
+    spoken: ミナはとまりました。
+    romaji: Mina wa tomarimashita.
+    translation_zh_tw: 米娜停下來看。
+    id: s01-l03
+  id: s01
+  image: images/0035/s01.webp
+- visual_zh_tw: 貨架近景，米娜指向架上左邊的大藍瓶和右邊較小的白瓶，包裝完全無字。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions,
+    16:9. Shelf close view. Large blue bottle sits left, smaller white bottle right, both blank and cap shapes distinct;
+    Mina's hand points between them. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: household_goods_shop
+    time: day
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: ボトル
+      romaji: botoru
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: でした。
+      romaji: deshita.
+    spoken: あおいボトルはひだりでした。
+    romaji: aoi botoru wa hidari deshita.
+    translation_zh_tw: 藍瓶在左邊。
+    id: s02-l01
+  - speaker: narrator
+    spans:
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: ボトル
+      romaji: botoru
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: でした。
+      romaji: deshita.
+    spoken: しろいボトルはみぎでした。
+    romaji: shiroi botoru wa migi deshita.
+    translation_zh_tw: 白瓶在右邊。
+    id: s02-l02
+  - speaker: narrator
+    spans: [{text: "青い", reading: "あおい", romaji: "aoi", space_after: true}, {text: "ボトル", romaji: "botoru", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "大きい", reading: "おおきい", romaji: "ōkii", space_after: true}, {text: "です。", romaji: "desu."}]
+    spoken: "あおいボトルはおおきいです。"
+    romaji: "aoi botoru wa ōkii desu."
+    translation_zh_tw: "藍瓶比較大。"
+    id: s02-l03
+  id: s02
+  image: images/0035/s02.webp
+- visual_zh_tw: 米娜先拿起白瓶，比較重量，藍瓶留在貨架左側。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions,
+    16:9. Mina lifts only the small white bottle with both hands to feel its weight; large blue bottle remains upright
+    on left shelf. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: household_goods_shop
+    time: day
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "右", reading: "みぎ", romaji: "migi", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "白い", reading: "しろい", romaji: "shiroi", space_after: true}, {text: "ボトル", romaji: "botoru", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "持ちました。", reading: "もちました", romaji: "mochimashita."}]
+    spoken: "ミナはみぎのしろいボトルをもちました。"
+    romaji: "Mina wa migi no shiroi botoru o mochimashita."
+    translation_zh_tw: "米娜拿起右邊的白瓶。"
+    id: s03-l01
+  - speaker: narrator
+    spans: [{text: "白い", reading: "しろい", romaji: "shiroi", space_after: true}, {text: "ボトル", romaji: "botoru", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "軽い", reading: "かるい", romaji: "karui", space_after: true}, {text: "です。", romaji: "desu."}]
+    spoken: "しろいボトルはかるいです。"
+    romaji: "shiroi botoru wa karui desu."
+    translation_zh_tw: "白瓶很輕。"
+    id: s03-l02
+  - speaker: narrator
+    spans: [{text: "白い", reading: "しろい", romaji: "shiroi", space_after: true}, {text: "ボトル", romaji: "botoru", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "小さい", reading: "ちいさい", romaji: "chiisai", space_after: true}, {text: "です。", romaji: "desu."}]
+    spoken: "しろいボトルはちいさいです。"
+    romaji: "shiroi botoru wa chiisai desu."
+    translation_zh_tw: "白瓶比較小。"
+    id: s03-l03
+  id: s03
+  image: images/0035/s03.webp
+- visual_zh_tw: 米娜轉看藍瓶上的無字洗衣機圖示，圖示只由簡單外形構成。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions,
+    16:9. Close shot of blue bottle front showing only a simple icon shaped like a front-loading washing machine,
+    no letters; Mina compares it with a real display machine nearby. No text, logo, watermark, labels, letters,
+    or numbers.
+  continuity:
+    characters:
+    - mina
+    location: household_goods_shop
+    time: day
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans: [{text: "青い", reading: "あおい", romaji: "aoi", space_after: true}, {text: "ボトル", romaji: "botoru", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "絵", reading: "え", romaji: "e", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "ありました。", romaji: "arimashita."}]
+    spoken: "あおいボトルにえがありました。"
+    romaji: "aoi botoru ni e ga arimashita."
+    translation_zh_tw: "藍瓶上有個圖案。"
+    id: s04-l01
+  - speaker: narrator
+    spans:
+    - text: 洗濯機
+      romaji: sentakuki
+      reading: せんたくき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: でした。
+      romaji: deshita.
+    spoken: せんたくきのえでした。
+    romaji: sentakuki no e deshita.
+    translation_zh_tw: 那是洗衣機的圖。
+    id: s04-l02
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 分かりました。
+      romaji: wakarimashita.
+      reading: わかりました
+    spoken: ミナはわかりました。
+    romaji: Mina wa wakarimashita.
+    translation_zh_tw: 米娜看懂了。
+    id: s04-l03
+  id: s04
+  image: images/0035/s04.webp
+- visual_zh_tw: 米娜把白瓶放回右側，再拿起左側藍瓶，兩瓶位置關係仍清楚。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions,
+    16:9. Mina returns white bottle to right shelf and lifts the large blue bottle from left with both hands; shopping
+    basket open below. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: household_goods_shop
+    time: day
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "白い", reading: "しろい", romaji: "shiroi", space_after: true}, {text: "ボトル", romaji: "botoru", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "右", reading: "みぎ", romaji: "migi", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "置きました。", reading: "おきました", romaji: "okimashita."}]
+    spoken: "ミナはしろいボトルをみぎにおきました。"
+    romaji: "Mina wa shiroi botoru o migi ni okimashita."
+    translation_zh_tw: "米娜把白瓶放回右邊。"
+    id: s05-l01
+  - speaker: narrator
+    spans: [{text: "左", reading: "ひだり", romaji: "hidari", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "青い", reading: "あおい", romaji: "aoi", space_after: true}, {text: "ボトル", romaji: "botoru", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "持ちました。", reading: "もちました", romaji: "mochimashita."}]
+    spoken: "ひだりのあおいボトルをもちました。"
+    romaji: "hidari no aoi botoru o mochimashita."
+    translation_zh_tw: "她拿起左邊的藍瓶。"
+    id: s05-l02
+  - speaker: narrator
+    spans: [{text: "青い", reading: "あおい", romaji: "aoi", space_after: true}, {text: "ボトル", romaji: "botoru", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "重い", reading: "おもい", romaji: "omoi", space_after: true}, {text: "です。", romaji: "desu."}]
+    spoken: "あおいボトルはおもいです。"
+    romaji: "aoi botoru wa omoi desu."
+    translation_zh_tw: "藍瓶比較重。"
+    id: s05-l03
+  id: s05
+  image: images/0035/s05.webp
+- visual_zh_tw: 米娜把藍瓶放進購物籃裡，白瓶留在右側貨架上。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions,
+    16:9. Clear choice moment. Mina places the large blue bottle upright into her floor basket; small white bottle
+    remains alone on right shelf. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: household_goods_shop
+    time: day
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "青い", reading: "あおい", romaji: "aoi", space_after: true}, {text: "ボトル", romaji: "botoru", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "絵", reading: "え", romaji: "e", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "見ました。", reading: "みました", romaji: "mimashita."}]
+    spoken: "ミナはあおいボトルのえをみました。"
+    romaji: "Mina wa aoi botoru no e o mimashita."
+    translation_zh_tw: "米娜看了藍瓶上的圖。"
+    id: s06-l01
+  - speaker: narrator
+    spans:
+    - text: そして、
+      romaji: soshite,
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: ボトル
+      romaji: botoru
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選びました。
+      romaji: erabimashita.
+      reading: えらびました
+    spoken: そして、あおいボトルをえらびました。
+    romaji: soshite, aoi botoru o erabimashita.
+    translation_zh_tw: 然後選了藍瓶。
+    id: s06-l02
+  - speaker: narrator
+    spans: [{text: "青い", reading: "あおい", romaji: "aoi", space_after: true}, {text: "ボトル", romaji: "botoru", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "かご", romaji: "kago", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "置きました。", reading: "おきました", romaji: "okimashita."}]
+    spoken: "あおいボトルをかごにおきました。"
+    romaji: "aoi botoru o kago ni okimashita."
+    translation_zh_tw: "她把藍瓶放進籃子裡。"
+    id: s06-l03
+  id: s06
+  image: images/0035/s06.webp
+- visual_zh_tw: 自助收銀台旁，米娜把藍瓶放上檯面結帳。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions,
+    16:9. Self-checkout counter. Mina places the blue bottle by a small scanner, with a plain reusable bag next to it. Only Mina appears. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: shop_checkout
+    time: day
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: レジ
+      romaji: reji
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きました。
+      romaji: ikimashita.
+      reading: いきました
+    spoken: ミナはレジにいきました。
+    romaji: Mina wa reji ni ikimashita.
+    translation_zh_tw: 米娜走到收銀台。
+    id: s07-l01
+  - speaker: narrator
+    spans:
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: ボトル
+      romaji: botoru
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きました。
+      romaji: okimashita.
+      reading: おきました
+    spoken: あおいボトルをつくえにおきました。
+    romaji: aoi botoru o tsukue ni okimashita.
+    translation_zh_tw: 她把藍瓶放在桌上。
+    id: s07-l02
+  - speaker: narrator
+    spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "レジ", romaji: "reji", space_after: true}, {text: "で", romaji: "de", space_after: true}, {text: "青い", reading: "あおい", romaji: "aoi", space_after: true}, {text: "ボトル", romaji: "botoru", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "買いました。", reading: "かいました", romaji: "kaimashita."}]
+    spoken: "ミナはレジであおいボトルをかいました。"
+    romaji: "Mina wa reji de aoi botoru o kaimashita."
+    translation_zh_tw: "米娜在收銀台買下了藍瓶。"
+    id: s07-l03
+  id: s07
+  image: images/0035/s07.webp
+- visual_zh_tw: 收尾全景，米娜提著裝有藍瓶的環保袋走出店門。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions,
+    16:9. Warm closing wide shot outside shop. Mina carries one reusable bag with the top of blue bottle visibly
+    protruding; she smiles, full body and feet shown. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: shop_entrance
+    time: day
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 出ました。
+      romaji: demashita.
+      reading: でました
+    spoken: ミナはみせのそとにでました。
+    romaji: Mina wa mise no soto ni demashita.
+    translation_zh_tw: 米娜走出商店。
+    id: s08-l01
+  - speaker: narrator
+    spans:
+    - text: 袋
+      romaji: fukuro
+      reading: ふくろ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: ボトル
+      romaji: botoru
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふくろにあおいボトルがあります。
+    romaji: fukuro ni aoi botoru ga arimasu.
+    translation_zh_tw: 袋子裡有藍瓶。
+    id: s08-l02
+  - speaker: mina
+    spans: [{text: "大きい", reading: "おおきい", romaji: "ōkii", space_after: true}, {text: "ボトル", romaji: "botoru", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "選びました。", reading: "えらびました", romaji: "erabimashita."}]
+    spoken: "おおきいボトルをえらびました。"
+    romaji: "ōkii botoru o erabimashita."
+    translation_zh_tw: "我選了大瓶。"
+    id: s08-l03
+  id: s08
+  image: images/0035/s08.webp

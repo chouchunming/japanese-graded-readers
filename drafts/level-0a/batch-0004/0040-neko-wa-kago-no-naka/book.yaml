@@ -1,0 +1,801 @@
+schema_version: 3
+id: '0040'
+batch: batch-0004
+level: 0A
+slug: neko-wa-kago-no-naka
+title: ねこは かごの なか
+summary_zh_tw: 米娜發現洗衣籃異常沉重，循著動靜在衣服下找到躲在籃中的貓咪麥吉。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 猫
+  reading: ねこ
+  romaji: neko
+  lemma: 猫
+  translation_zh_tw: 貓
+  scene_id: s05
+  spans:
+  - text: 猫
+    romaji: neko
+    reading: ねこ
+- surface: かご
+  reading: かご
+  romaji: kago
+  lemma: かご
+  translation_zh_tw: 籃子
+  scene_id: s01
+  spans:
+  - text: かご
+    romaji: kago
+    reading: かご
+- surface: 服
+  reading: ふく
+  romaji: fuku
+  lemma: 服
+  translation_zh_tw: 衣服
+  scene_id: s02
+  spans:
+  - text: 服
+    romaji: fuku
+    reading: ふく
+- surface: 中
+  reading: なか
+  romaji: naka
+  lemma: 中
+  translation_zh_tw: 裡面
+  scene_id: s03
+  spans:
+  - text: 中
+    romaji: naka
+    reading: なか
+- surface: 重い
+  reading: おもい
+  romaji: omoi
+  lemma: 重い
+  translation_zh_tw: 沉重的
+  scene_id: s02
+  spans:
+  - text: 重い
+    romaji: omoi
+    reading: おもい
+lexical_exceptions:
+- lemma: かご
+  reason: 同一藤編籃從安靜到晃動並揭示貓咪
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 服
+  reason: 籃中衣物被逐件移開並形成貓咪藏身處
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s05
+  - s06
+  - s08
+- lemma: 動く
+  reason: 米娜把籃子放回地上，籃身因衣物下的貓咪動了一下。
+  supporting_scene_ids:
+  - s03
+- lemma: しっぽ
+  reason: 橘色尾巴從衣服下方露出，和旁邊的小耳朵都是揭曉前可辨認的線索。
+  supporting_scene_ids:
+  - s04
+scenes:
+- visual_zh_tw: 洗衣房全景，米娜走向地上的大藤籃，籃上堆著幾件衣服。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Laundry room wide shot. Mina approaches one
+    large wicker basket on floor, topped with folded clothes; basket appears slightly
+    tilted, no cat visible. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: mina_laundry_room
+    time: morning
+    character_details: &id001
+    - Mina mustard cardigan
+    - ivory top
+    - navy trousers
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ミナはへやにきました。
+    romaji: Mina wa heya ni kimashita.
+    translation_zh_tw: 米娜來到洗衣房。
+    id: s01-l01
+  - speaker: narrator
+    spans:
+    - text: 下
+      reading: した
+      romaji: shita
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 大きい
+      reading: おおきい
+      romaji: ōkii
+      space_after: true
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: したにおおきいかごがあります。
+    romaji: shita ni ōkii kago ga arimasu.
+    translation_zh_tw: 地上有大籃子。
+    id: s01-l02
+  - speaker: narrator
+    spans:
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      reading: うえ
+      romaji: ue
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: かごのうえにふくがあります。
+    romaji: kago no ue ni fuku ga arimasu.
+    translation_zh_tw: 籃子上面有衣服。
+    id: s01-l03
+  id: s01
+  image: images/0040/s01.webp
+- visual_zh_tw: 米娜用雙手把籃子提離地面一點，看起來很吃力，也很驚訝。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Mina grips basket with both hands and lifts
+    it only slightly; body posture shows unexpected weight, clothes remain on top,
+    natural anatomy. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: mina_laundry_room
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持ちました。
+      romaji: mochimashita.
+      reading: もちました
+    spoken: ミナはかごをもちました。
+    romaji: Mina wa kago o mochimashita.
+    translation_zh_tw: 米娜提起籃子。
+    id: s02-l01
+  - speaker: narrator
+    spans:
+    - text: でも、
+      romaji: demo,
+      space_after: true
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 重い
+      romaji: omoi
+      reading: おもい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: でも、かごはおもいです。
+    romaji: demo, kago wa omoi desu.
+    translation_zh_tw: 但是籃子很重。
+    id: s02-l02
+  - speaker: mina
+    spans:
+    - text: 中
+      reading: なか
+      romaji: naka
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: だけ
+      romaji: dake
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なかはふくだけですか。
+    romaji: naka wa fuku dake desu ka.
+    translation_zh_tw: 裡面只有衣服嗎？
+    id: s02-l03
+  id: s02
+  image: images/0040/s02.webp
+- visual_zh_tw: 籃子放回地面後輕輕晃動，衣服下方露出一小截橘色尾巴。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Basket back on floor gently wiggles; a small
+    orange cat tail tip peeks from beneath clothes inside, Mina notices movement.
+    No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: mina_laundry_room
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 動きました。
+      romaji: ugokimashita.
+      reading: うごきました
+    spoken: かごがすこしうごきました。
+    romaji: kago ga sukoshi ugokimashita.
+    translation_zh_tw: 籃子動了一下。
+    id: s03-l01
+  - speaker: narrator
+    spans:
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      reading: なか
+      romaji: naka
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 何か
+      reading: なにか
+      romaji: nanika
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: かごのなかになにかいます。
+    romaji: kago no naka ni nanika imasu.
+    translation_zh_tw: 籃子裡好像有什麼。
+    id: s03-l02
+  - speaker: mina
+    spans:
+    - text: 中
+      reading: なか
+      romaji: naka
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 誰
+      reading: だれ
+      romaji: dare
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なかにだれがいますか。
+    romaji: naka ni dare ga imasu ka.
+    translation_zh_tw: 誰在裡面呢？
+    id: s03-l03
+  id: s03
+  image: images/0040/s03.webp
+- visual_zh_tw: 米娜拿起最上方白衣，橘色尾巴和一隻耳朵變得更清楚。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Mina removes only top white garment. Orange
+    tail and one cat ear become clearly visible under remaining blue garment; basket
+    stays stationary. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    location: mina_laundry_room
+    time: morning
+    character_details: *id001
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取りました。
+      romaji: torimashita.
+      reading: とりました
+    spoken: ミナはしろいふくをとりました。
+    romaji: Mina wa shiroi fuku o torimashita.
+    translation_zh_tw: 米娜拿起白衣。
+    id: s04-l01
+  - speaker: narrator
+    spans:
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      reading: した
+      romaji: shita
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: しっぽ
+      romaji: shippo
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふくのしたにしっぽがあります。
+    romaji: fuku no shita ni shippo ga arimasu.
+    translation_zh_tw: 衣服底下有一條尾巴。
+    id: s04-l02
+  - speaker: narrator
+    spans:
+    - text: 小さい
+      reading: ちいさい
+      romaji: chiisai
+      space_after: true
+    - text: 耳
+      reading: みみ
+      romaji: mimi
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ちいさいみみもあります。
+    romaji: chiisai mimi mo arimasu.
+    translation_zh_tw: 還有一隻小耳朵。
+    id: s04-l03
+  id: s04
+  image: images/0040/s04.webp
+- visual_zh_tw: 米娜移開藍衣，橘貓麥吉完整坐在籃中抬頭看她。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Reveal close medium shot. Mina lifts blue garment
+    away; orange cat Mugi sits fully visible inside wicker basket, looking up calmly,
+    all paws natural. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    - mugi
+    location: mina_laundry_room
+    time: morning
+    character_details:
+    - Mina mustard cardigan
+    - ivory top
+    - navy trousers
+    - Mugi orange tabby cat
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      reading: あおい
+      romaji: aoi
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 取りました。
+      reading: とりました
+      romaji: torimashita.
+    spoken: ミナはあおいふくもとりました。
+    romaji: Mina wa aoi fuku mo torimashita.
+    translation_zh_tw: 米娜也拿開了藍色衣服。
+    id: s05-l01
+  - speaker: narrator
+    spans:
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 猫
+      romaji: neko
+      reading: ねこ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: かごのなかにねこがいます。
+    romaji: kago no naka ni neko ga imasu.
+    translation_zh_tw: 籃子裡有一隻貓。
+    id: s05-l02
+  - speaker: mina
+    spans:
+    - text: ムギ
+      romaji: Mugi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ムギですか。
+    romaji: Mugi desu ka.
+    translation_zh_tw: 是麥吉嗎？
+    id: s05-l03
+  id: s05
+  image: images/0040/s05.webp
+- visual_zh_tw: 麥吉仍坐在空出一半的籃中，米娜把拿出的衣服整齊放到旁邊。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Mugi remains seated in half-empty basket. Mina
+    places removed white and blue garments neatly beside basket; cat and clothes separated.
+    No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    - mugi
+    location: mina_laundry_room
+    time: morning
+    character_details:
+    - Mina mustard cardigan
+    - ivory top
+    - navy trousers
+    - Mugi orange tabby cat
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ムギ
+      romaji: Mugi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ムギはかごのなかにいます。
+    romaji: Mugi wa kago no naka ni imasu.
+    translation_zh_tw: 麥吉在籃子裡。
+    id: s06-l01
+  - speaker: narrator
+    spans:
+    - text: 猫
+      reading: ねこ
+      romaji: neko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 服
+      reading: ふく
+      romaji: fuku
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      reading: うえ
+      romaji: ue
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ねこはふくのうえです。
+    romaji: neko wa fuku no ue desu.
+    translation_zh_tw: 貓就坐在衣服上。
+    id: s06-l02
+  - speaker: mina
+    spans:
+    - text: だから
+      romaji: dakara
+      space_after: true
+    - text: 重い
+      romaji: omoi
+      reading: おもい
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: だからおもいですね。
+    romaji: dakara omoi desu ne.
+    translation_zh_tw: 所以才這麼重啊。
+    id: s06-l03
+  id: s06
+  image: images/0040/s06.webp
+- visual_zh_tw: 麥吉自己跳出籃子坐到地墊上，籃子裡只剩衣服。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Mugi steps safely out of basket onto floor mat
+    and sits. Basket now contains clothes only; Mina holds basket handles with relaxed
+    posture. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    - mugi
+    location: mina_laundry_room
+    time: morning
+    character_details:
+    - Mina mustard cardigan
+    - ivory top
+    - navy trousers
+    - Mugi orange tabby cat
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ムギ
+      romaji: Mugi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 出ました。
+      romaji: demashita.
+      reading: でました
+    spoken: ムギはかごからでました。
+    romaji: Mugi wa kago kara demashita.
+    translation_zh_tw: 麥吉從籃子出來了。
+    id: s07-l01
+  - speaker: narrator
+    spans:
+    - text: 猫
+      romaji: neko
+      reading: ねこ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座りました。
+      romaji: suwarimashita.
+      reading: すわりました
+    spoken: ねこはしたにすわりました。
+    romaji: neko wa shita ni suwarimashita.
+    translation_zh_tw: 貓坐在地上。
+    id: s07-l02
+  - speaker: narrator
+    spans:
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 今
+      romaji: ima
+      reading: いま
+      space_after: true
+    - text: 軽い
+      romaji: karui
+      reading: かるい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: かごはいまかるいです。
+    romaji: kago wa ima karui desu.
+    translation_zh_tw: 籃子現在變輕了。
+    id: s07-l03
+  id: s07
+  image: images/0040/s07.webp
+- visual_zh_tw: 收尾全景，米娜輕鬆提著衣物籃，麥吉走在她身旁。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural
+    palette, adult proportions, 16:9. Warm closing wide shot. Mina easily carries
+    wicker basket filled only with clothes; orange cat Mugi walks beside her, full
+    body and paws visible. No text, logo, watermark, labels, letters, or numbers.
+  continuity:
+    characters:
+    - mina
+    - mugi
+    location: mina_laundry_room
+    time: morning
+    character_details:
+    - Mina mustard cardigan
+    - ivory top
+    - navy trousers
+    - Mugi orange tabby cat
+  lines:
+  - speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 服
+      romaji: fuku
+      reading: ふく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: ミナはふくのかごをもちます。
+    romaji: Mina wa fuku no kago o mochimasu.
+    translation_zh_tw: 米娜拿著裝衣服的籃子。
+    id: s08-l01
+  - speaker: narrator
+    spans:
+    - text: ムギ
+      romaji: Mugi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 一緒
+      reading: いっしょ
+      romaji: issho
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 歩きます。
+      reading: あるきます
+      romaji: arukimasu.
+    spoken: ムギはミナといっしょにあるきます。
+    romaji: Mugi wa Mina to issho ni arukimasu.
+    translation_zh_tw: 麥吉跟米娜一起走。
+    id: s08-l02
+  - speaker: mina
+    spans:
+    - text: 猫
+      romaji: neko
+      reading: ねこ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いません。
+      romaji: imasen.
+    spoken: ねこはもうかごのなかにいません。
+    romaji: neko wa mō kago no naka ni imasen.
+    translation_zh_tw: 貓不在籃子裡了。
+    id: s08-l03
+  id: s08
+  image: images/0040/s08.webp
