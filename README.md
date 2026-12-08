@@ -20,6 +20,13 @@ YouTube metadata identifies the work as a Japanese self-study project that may c
 invites viewers to report specific issues for correction; it does not imply professional language
 review.
 
+## Curriculum plans
+
+- [Level 0 long-term plan: 1,200 books](docs/superpowers/plans/2026-12-08-level-0-1200-book-curriculum.md)
+- [Level 0 master catalog: books 0001–1200](curriculum/level-0/generated/level-0-master.md)
+- [Level 0 detailed batches: books 0021–0120](curriculum/level-0/batches/)
+- [Level 1 long-term plan: 2,000 books](docs/content/level-1-2000-book-plan.md)
+
 ## Beginner learning flow
 
 The active Level 0A–1D learning contract uses reviewed Modified Hepburn romaji in the guided story
