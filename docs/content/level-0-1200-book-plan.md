@@ -1,26 +1,131 @@
-# Level 0: 1,200-book plan
+# 日文 Level 0：1,200 本分級讀本計畫
 
-Level 0 is the complete-beginner foundation of the Japanese Graded Readers program. It contains
-1,200 original short readers, divided into four 300-book bands:
+## 定位與現況
 
-| Band | Book IDs | Main progression |
+Level 0 是完整初學者的入口，也是[五級課程框架](level-0-to-4-curriculum-framework.md)的第一級。它是**規劃中的 1,200 本館藏**，不是已經完成的 1,200 本成書；已發布、已有詳細規劃及只有主表骨架的項目必須分開統計。
+
+Level 0 參考 Tadoku Level 0：共用控制詞彙約 350 個，每本正文 200–400 字，主要使用可直接由圖片理解的具體事件。現有已發布內容與不可變媒體版本繼續保留；課程重新校準不得改寫既有書號或歷史證據。
+
+## 數量與閱讀量
+
+- 館藏：`0001`–`1200`，共 1,200 本；批次 `0001`–`0120`，共 120 個十本批次。
+- 課程與製作單位：10 本；每本仍需個別通過內容及媒體閘門。
+- 建議實際閱讀：600–900 本；依興趣與理解舒適度選讀，不是全部必讀。
+- 控制語言：累積約 350 個共用核心詞；專有名詞、擬聲詞及可由圖片直接理解的內容詞另行標記。
+- 畢業方向：能在不逐句翻譯的情況下閱讀 320–400 字的陌生圖像讀本，再進入 Level 1。
+
+## 四個內部分級
+
+| 分級 | 書籍編號 | 本數 | 每本正文目標 | 累積控制詞彙 | 主要進展 |
+| --- | --- | ---: | ---: | ---: | --- |
+| `0A` | `0001`–`0300` | 300 | 200–340 字 | 約 200 | 可見物件、單一步驟、固定表達及高圖片支援 |
+| `0B` | `0301`–`0600` | 300 | 240–360 字 | 約 250 | 問答、位置、數量、請求及兩到三個連續動作 |
+| `0C` | `0601`–`0900` | 300 | 280–380 字 | 約 300 | 短事件鏈、簡單原因結果、描述及受控資訊文 |
+| `0D` | `0901`–`1200` | 300 | 320–400 字 | 約 350 | 完整小故事、跨頁指涉及 Level 1 段落閱讀準備 |
+
+每一級的字數是新規劃的目標帶，不是追溯否決既有已接受作品的條件；全 Level 0 仍以 200–400 字為硬邊界。字數不包含封面、版權、詞彙卡及字幕翻譯，且不能靠重複同一句湊足；同一本通常只加入 3–5 個核心詞表外內容詞，而且每個都要有圖片、上下文或例外證據。
+
+## 每十本的內容配置
+
+十本仍是課程規劃、製作與驗收單位，但類型比例隨級別改變：
+
+| 分級 | 每十本內容配置 | 語言角色配置 |
 | --- | --- | --- |
-| 0A | 0001–0300 | Concrete objects, daily actions, fixed expressions, and highly supported scenes |
-| 0B | 0301–0600 | Wider everyday situations, questions, locations, requests, and short event sequences |
-| 0C | 0601–0900 | Connected scenes, simple causes and results, descriptions, and controlled information texts |
-| 0D | 0901–1200 | Longer continuity, broader grammar review, and preparation for Level 1 narratives |
+| `0A` | 4 日常實用、2 人際互動、2 故事、1 步驟文、1 資訊文 | 6 重組、3 新功能、1 累積故事 |
+| `0B` | 3 日常實用、2 人際互動、3 故事、1 步驟文、1 資訊文 | 6 重組、3 新功能、1 累積故事 |
+| `0C` | 2 日常實用、2 人際互動、4 故事、1 步驟文、1 資訊文 | 7 重組、2 新功能、1 累積故事 |
+| `0D` | 1 日常實用、1 人際互動、5 故事、1 步驟文、2 資訊文 | 7 重組、2 新功能、1 累積故事 |
 
-The canonical machine-validated catalog is the source of truth:
+`0D` 最後三批的語言角色改採 `9/0/1`，詳見下方回收規則。每批第十本是可獨立閱讀的累積故事。相鄰書不能只替換名詞，也不能共用相同事件骨架。
 
-- [Readable master catalog for books 0001–1200](../../curriculum/level-0/generated/level-0-master.md)
-- [Detailed ten-book plans for books 0021–0120](../../curriculum/level-0/batches/)
-- [Coverage report](../../curriculum/level-0/generated/level-0-coverage-report.md)
-- [Canonical YAML master segments](../../curriculum/level-0/master/)
+這張表是重新校準後的目標，尚未由現有資料實作。目前 validator 對全部 120 批固定要求 `4/2/2/1/1` 類型配額及 `6/3/1` 語言角色配額，既有 YAML 也依舊規則產生。下一個模型必須把資料與驗證器遷移視為同一個可回復變更，先寫失敗測試，再逐段改主表並重新產生報告；不能只改常數讓舊資料失效。
 
-The current catalog contains all 1,200 master records and detailed learning plans for the first 100
-books after the initial twenty. Detailed batches are expanded before production so each book has a
-defined situation, learning focus, grammar review, vocabulary review, and continuity role.
+## 語言與回收規則
 
-The technical implementation and validation history is retained separately in the
-[Level 0 curriculum implementation plan](../superpowers/plans/2026-12-08-level-0-1200-book-curriculum.md).
-After Level 0, the program continues with the [Level 1 2,000-book plan](level-1-2000-book-plan.md).
+Level 0 以現在／過去的禮貌體、名詞與形容詞述語、基本問句、存在與位置、數量、意願及簡單請求為主。文法名稱只供作者控制內容，不直接顯示成課本式講解。
+
+每個新詞或新語言功能應：
+
+1. 首次出現時有直接圖片或上下文支援；
+2. 在後續 10 本內自然再現至少兩次；
+3. 在後續 30 本內換情境再現至少一次；
+4. 每 100 本重新檢查不足、過度集中及不自然重複。
+
+回收一律使用明示的穩定 lemma ID，不比較表面字串。例如 `行きます` 與 `行きました` 都計入 `行く|いく`，而 `箸|はし` 與 `橋|はし` 必須保持不同。主表的詞彙焦點、詳細批次的 `vocabulary_review`／`known_words` 及實際 `book.yaml` 詞彙都要能解析到同一套 ID；無法唯一解析時必須人工指定，不能猜測。
+
+目前[覆蓋報告](../../curriculum/level-0/generated/level-0-coverage-report.md)仍列有大量詞彙與文法回收缺口。報告摘要的 warning 數必須反映實際回收缺口；缺口未處理前，相關主表項目不得因結構有效就被視為製作就緒。
+
+目前的活動窗為 `0001`–`0120`。只要完整的 10 本或 30 本回收視窗在活動窗內結束，該視窗的回收缺口就阻擋整體 `production_ready`。個別成書另須取得製作許可。
+
+在 Level 1 尚未納入跨級回收驗證前，`1171`–`1200` 不得新增核心 lemma ID 或文法 ID。最後三批 `0118`–`0120` 的語言角色採 `9/0/1`，每批九本重組既有語言，另一本為累積故事。類型配額仍依 `0D`。有直接支援的一次性內容詞須把 lemma ID 列入主表的 `content_exception_lemma_ids`，並在 `content_exception_rationale` 留下該列專屬理由。例外不計入核心詞彙上限，也不滿足核心引入或回收。如此 Level 0 的每個核心引入都能在本級內取得完整 30 本視窗。Level 1 跨級驗證完成後，可用明示的跨級回收取代這項暫行規則。
+
+## 編輯狀態與製作閘門
+
+現有 `planning_state` 及影片建置狀態維持不變。下一個模型應把大綱證據與實際成書證據分開，而不是把專業語言審查硬塞進既有線性狀態。主表只新增：
+
+```text
+outline_editorial_state: generated-outline | editorially-reviewed | legacy-released-pending-audit
+```
+
+- `generated-outline`：只有機器產生或初步骨架，可能包含不自然書名、搭配或情節；不得進入製作。
+- `editorially-reviewed`：情境成立、與鄰書不同、句型能自然使用，且回收安排已檢查。
+- `legacy-released-pending-audit`：既有作品或媒體已存在，但尚未留下本量表的稽核證據；不得因 catalog 或 final-QC 狀態自動升級。
+
+實際 `book.yaml` 的內容審查紀錄另以 append-only 檔案保存，綁定 `book_id`、`book_schema_version`、`book_source_sha256`、主表 `source_version` 及該列 SHA-256、審查時間與揭露證據，並記錄以下內容。
+
+```text
+language_review: unreviewed | self-reviewed | professional-reviewed
+production_decision: blocked | production-approved-with-disclosure | production-approved
+```
+
+- `professional-reviewed` 只能在具名專業日文審查證據存在時使用；自學者版本維持 `self-reviewed` 或 `unreviewed`。
+- 沒有專業審查時，只有通過編輯與自動檢查、保留自學者／可能有誤／歡迎更正聲明後，才能使用 `production-approved-with-disclosure`。
+- `production-approved` 保留給符合專案另行定義之完整審查證據的內容。
+- 審查後只要 `book.yaml` 或對應主表版本改變，原核准就失效；不能用通過的大綱核准另一份成書。
+
+插圖、VOICEVOX、影片或上傳流程需要已提交的最新核准紀錄，成書與主表雜湊均須相符。撤銷後即停止後續製作或上傳。像「波をください」「色はいくら？」這類模板產物必須在編輯時修正。
+
+## 有聲書與畫面支援
+
+Level 0 保留完整初級支援：
+
+1. 第一輪顯示日文、振假名及逐單位對齊的修正式赫本羅馬字，使用既定慢速導讀。
+2. 第二輪隱藏內嵌文字，以圖片純聽同一故事。
+3. 最後教學 4–6 個關鍵詞，先提示再顯示繁中意思。
+4. 日文與繁中維持外掛字幕；影片正文不燒錄繁中翻譯。
+5. 圖片必須承擔理解功能，而不是只做裝飾。
+
+## 畢業門檻
+
+讀者不因讀到 `1200` 自動畢業。建議以三本未讀過的 `0D` 樣本確認：
+
+- 第一次閱讀不查字典，仍能排出主要事件；
+- 能指出人物、地點、目標、問題及結果；
+- 能理解基本主語省略、問答與跨頁指涉；
+- 能以繁中或簡單日文重述大意；
+- 面對 320–400 字新文本時，不需要逐句翻譯才能繼續。
+
+若尚不舒適，優先再讀 30–50 本相同興趣的 `0C`／`0D`，而不是背完整詞表。
+
+## 規劃與資料真實性
+
+Level 0 維持三層資料：
+
+- 1,200 本主表只代表館藏方向與編號占位；
+- 前方 100 本詳細窗包含場景、回收與風險，但不自動等於製作核准；
+- 一次製作 10 本，完成內容及媒體驗收後才啟動下一批。
+
+權威分工如下：政策文件定義預期的級別與閘門；主表 YAML 是館藏規劃來源；每本 `book.yaml` 是已創作日文、對齊、翻譯及場景的 canonical source；Markdown、CSV 與 coverage report 都是衍生輸出，不能反向覆寫來源。
+
+已發布書號與 canonical path 另寫入 append-only 發布基線；驗證器必須從該基線反查 catalog、`book.yaml` 與 final-state manifest，而不是只遍歷當下仍存在的 catalog。這樣即使 catalog、書檔與一般測試預期同時被誤刪，歷史比較仍會失敗。Git 歷史保留可復原性，但不能取代 CI 檢查。
+
+現有機器來源位於：
+
+- [0001–1200 可讀主表](../../curriculum/level-0/generated/level-0-master.md)
+- [0021–0120 詳細批次](../../curriculum/level-0/batches/)
+- [覆蓋與回收報告](../../curriculum/level-0/generated/level-0-coverage-report.md)
+- [主表 YAML](../../curriculum/level-0/master/)
+
+下一級為 [Level 1：2,000 本計畫](level-1-2000-book-plan.md)。
+
+目前 `0031`–`0040` 的成書草稿仍是暫停中的 checkpoint；在主表校準完成、草稿套用並與新主表重新對齊、逐本內容稽核、以及 hash-bound 核准完成前，不得恢復任何圖片、音訊或影片製作。

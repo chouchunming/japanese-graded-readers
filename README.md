@@ -5,33 +5,34 @@ The first production unit is `batch-0001`: ten adult-friendly Level 0A books des
 beginners. The longer program is designed to grow toward thousands of original graded readers and
 eventually bridge books and short novels.
 
-Current status: books `0001`–`0010` use canonical schema 3 content with per-unit Japanese,
-furigana, and romaji alignment. Book `0001` has accepted immutable v7 media that passed automated
-and original-resolution visual QA, including an engine-off immutable-reuse check. The immutable v6
-candidate is historical because its source snapshot omitted the alignment implementation modules;
-v4 and v5 also remain historical revisions. Book `0001` is publicly accessible with the approved
-title, owner-confirmed v7 thumbnail, and `ja` plus `zh-TW` caption tracks. Its remote description
-retains two leading spaces on each non-empty line after the first paragraph, so it is not recorded
-as a byte-exact match to the tracked public copy. Books `0002`–`0010` have accepted immutable v8
-media that passed automated and original-resolution visual QA, including engine-off immutable-reuse
-checks. Their verified local YouTube bundles are assembled under the common `output/youtube/` root;
-owner review and remote publication verification remain separate gates. The disclosure policy in the per-book
-YouTube metadata identifies the work as a Japanese self-study project that may contain errors and
-invites viewers to report specific issues for correction; it does not imply professional language
-review.
+Current catalog status: books `0001`–`0030` use canonical schema 3 content with per-unit Japanese,
+furigana, and romaji alignment. Sixteen entries are recorded as `youtube_public`; fourteen are at
+`final_qc_passed`. Their accepted immutable manifests remain the source of media-state truth, and
+verified local YouTube bundles use the common `output/youtube/` root. Owner review, remote
+publication verification, and professional language review remain separate gates. The disclosure
+policy identifies the work as a Japanese self-study project that may contain errors and invites
+viewers to report specific issues for correction; it does not imply professional language review.
 
 ## Curriculum plans
 
+Only the Level 0A production profile is currently implemented. Levels 1–4 remain curriculum designs;
+their plan documents do not imply that matching schemas, validators, catalogs, books, or media exist.
+
+- [Level 0–4 curriculum framework: 6,400 core books](docs/content/level-0-to-4-curriculum-framework.md)
 - [Level 0 long-term plan: 1,200 books](docs/content/level-0-1200-book-plan.md)
 - [Level 0 master catalog: books 0001–1200](curriculum/level-0/generated/level-0-master.md)
 - [Level 0 detailed batches: books 0021–0120](curriculum/level-0/batches/)
 - [Level 1 long-term plan: 2,000 books](docs/content/level-1-2000-book-plan.md)
+- [Level 2 long-term plan: 1,600 books](docs/content/level-2-1600-book-plan.md)
+- [Level 3 long-term plan: 1,000 books](docs/content/level-3-1000-book-plan.md)
+- [Level 4 long-term plan: 600 books](docs/content/level-4-600-book-plan.md)
+- [Curriculum recalibration implementation plan](docs/superpowers/plans/2026-12-08-level-0-to-4-curriculum-recalibration.md)
 
 ## Beginner learning flow
 
-The active Level 0A–1D learning contract uses reviewed Modified Hepburn romaji in the guided story
-and vocabulary cards. Level 2 and above omit romaji by default. Every current video follows this
-order:
+The planned Level 0–1 beginner contract uses reviewed Modified Hepburn romaji in the guided story
+and vocabulary cards; the currently implemented videos are Level 0A only. Level 2 and above omit
+romaji by default. Every current video follows this order:
 
 1. 3-second cover with level, book number, Japanese title, and the main illustration.
 2. Guided full story at `speedScale: 0.88`, with illustration and aligned units whose Japanese,
