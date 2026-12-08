@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import hashlib
+import os
 import re
 import unicodedata
 from pathlib import Path
@@ -19,7 +20,12 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 BATCH_ROOT = PROJECT_ROOT / "books/level-0a/batch-0003"
 PATTERN_MAP = PROJECT_ROOT / "docs/content/batch-0003-pattern-map.md"
 REGISTERED_SPEAKERS = {"narrator", "mina", "yuki", "ken"}
-ASSET_ROOT = Path("/Users/vincent/Dropbox/應用程式/japanese-graded-readers-assets/batch-0003")
+ASSET_ROOT = Path(
+    os.environ.get(
+        "JGR_BATCH0003_ASSET_ROOT",
+        "/Users/vincent/Dropbox/應用程式/japanese-graded-readers-assets/batch-0003",
+    )
+)
 
 BATCH_0003_MANIFEST_SHA256 = {
     "0021-koppu-ga-arimasu": "6c1e9dde47607d7989a96296c6761ac3b3085dfac459fb7936b22cda3813f39f",
@@ -320,8 +326,9 @@ def test_batch_0003_assets_ready_manifests_are_complete_and_locked(
         image_path = ASSET_ROOT / relative_uri
         assert output.uri == relative_uri
         assert output.media_type == "image/webp"
-        assert output.sha256 == sha256_file(image_path)
         assert manifest.input_sha256[relative_uri] == output.sha256
+        if ASSET_ROOT.is_dir():
+            assert output.sha256 == sha256_file(image_path)
 
 
 @pytest.mark.parametrize(
