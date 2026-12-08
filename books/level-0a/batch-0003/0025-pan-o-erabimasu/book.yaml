@@ -1,0 +1,93 @@
+schema_version: 3
+id: "0025"
+batch: "batch-0003"
+level: "0A"
+slug: "pan-o-erabimasu"
+title: "パンを えらびます"
+summary_zh_tw: "米娜在麵包店拿托盤，比較圓麵包和長麵包，最後選擇圓麵包。"
+speakers: ["narrator", "mina"]
+vocabulary:
+  - {surface: "パン", reading: "ぱん", romaji: "pan", lemma: "パン", translation_zh_tw: "麵包", scene_id: "s01", spans: [{text: "パン", reading: "ぱん", romaji: "pan"}]}
+  - {surface: "トレー", reading: "とれー", romaji: "torē", lemma: "トレー", translation_zh_tw: "托盤", scene_id: "s02", spans: [{text: "トレー", reading: "とれー", romaji: "torē"}]}
+  - {surface: "丸い", reading: "まるい", romaji: "marui", lemma: "丸い", translation_zh_tw: "圓的", scene_id: "s03", spans: [{text: "丸い", reading: "まるい", romaji: "marui"}]}
+  - {surface: "長い", reading: "ながい", romaji: "nagai", lemma: "長い", translation_zh_tw: "長的", scene_id: "s03", spans: [{text: "長い", reading: "ながい", romaji: "nagai"}]}
+  - {surface: "選びます", reading: "えらびます", romaji: "erabimasu", lemma: "選ぶ", translation_zh_tw: "選擇", scene_id: "s06", spans: [{text: "選びます", reading: "えらびます", romaji: "erabimasu"}]}
+lexical_exceptions:
+  - {lemma: "トレー", reason: "米娜從入口拿起灰色托盤，托盤在後續場景持續可見", supporting_scene_ids: ["s02", "s03", "s04", "s05", "s06", "s07"]}
+  - {lemma: "丸い", reason: "左側圓麵包與右側長麵包並排，選定的圓麵包一路保留到離店", supporting_scene_ids: ["s03", "s04", "s05", "s06", "s08"]}
+  - {lemma: "入口", reason: "米娜剛進店，入口旁的托盤架在畫面中清楚可見", supporting_scene_ids: ["s02"]}
+  - {lemma: "近く", reason: "入口與托盤架在同一近景中，空間關係可直接判讀", supporting_scene_ids: ["s02"]}
+  - {lemma: "つ", reason: "圓麵包與長麵包各一個並排，兩個實物可直接計數", supporting_scene_ids: ["s04"]}
+  - {lemma: "楽しみ", reason: "米娜提著選好的早餐麵包離店，期待表情清楚", supporting_scene_ids: ["s08"]}
+scenes:
+  - id: "s01"
+    image: "images/0025/s01.webp"
+    visual_zh_tw: "白天麵包店內，米娜從入口走向展示架，無文字標誌的店員站在櫃台後。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, 16:9, adult proportions. Daytime neighborhood bakery interior; Mina in mustard cardigan, ivory top, and navy trousers enters and approaches bread shelves, a female clerk stands silently behind the counter. No readable signs, text, logos, or watermark."
+    continuity: {characters: ["mina"], location: "neighborhood_bakery", time: "morning", character_details: ["Mina mustard cardigan and navy trousers", "silent clerk in brown apron"], location_details: ["wood shelves", "tray stand", "checkout counter"]}
+    lines:
+      - {id: "s01-l01", speaker: "narrator", spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "パン", reading: "ぱん", romaji: "pan", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "店", reading: "みせ", romaji: "mise", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "入ります。", reading: "はいります", romaji: "hairimasu."}], spoken: "ミナはぱんのみせにはいります。", romaji: "Mina wa pan no mise ni hairimasu.", translation_zh_tw: "米娜走進麵包店。"}
+      - {id: "s01-l02", speaker: "narrator", spans: [{text: "店", reading: "みせ", romaji: "mise", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "パン", reading: "ぱん", romaji: "pan", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "たくさん", romaji: "takusan", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "みせにぱんがたくさんあります。", romaji: "mise ni pan ga takusan arimasu.", translation_zh_tw: "店裡有很多麵包。"}
+      - {id: "s01-l03", speaker: "narrator", spans: [{text: "店員", reading: "てんいん", romaji: "ten'in", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "います。", romaji: "imasu."}], spoken: "てんいんもいます。", romaji: "ten'in mo imasu.", translation_zh_tw: "店員也在。"}
+  - id: "s02"
+    image: "images/0025/s02.webp"
+    visual_zh_tw: "米娜站在入口旁的托盤架前，雙手拿起一個灰色托盤。"
+    image_prompt_en: "Same bakery and Mina. At the entrance tray stand, Mina lifts exactly one gray serving tray with both hands. Clerk remains distant and silent; no text, logos, or watermark."
+    continuity: {characters: ["mina"], location: "neighborhood_bakery_tray_stand", time: "morning", carry_over: ["same wardrobe", "gray tray"]}
+    lines:
+      - {id: "s02-l01", speaker: "narrator", spans: [{text: "入口", reading: "いりぐち", romaji: "iriguchi", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "近く", reading: "ちかく", romaji: "chikaku", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "トレー", reading: "とれー", romaji: "torē", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "いりぐちのちかくにとれーがあります。", romaji: "iriguchi no chikaku ni torē ga arimasu.", translation_zh_tw: "入口附近有托盤。"}
+      - {id: "s02-l02", speaker: "narrator", spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "トレー", reading: "とれー", romaji: "torē", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "持ちます。", reading: "もちます", romaji: "mochimasu."}], spoken: "ミナはとれーをもちます。", romaji: "Mina wa torē o mochimasu.", translation_zh_tw: "米娜拿著托盤。"}
+      - {id: "s02-l03", speaker: "mina", spans: [{text: "パン", reading: "ぱん", romaji: "pan", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "見ましょう。", reading: "みましょう", romaji: "mimashō."}], spoken: "ぱんをみましょう。", romaji: "pan o mimashō.", translation_zh_tw: "來看看麵包吧。"}
+  - id: "s03"
+    image: "images/0025/s03.webp"
+    visual_zh_tw: "展示架前，左邊是一個圓麵包，右邊是一個長麵包，米娜拿著空托盤比較。"
+    image_prompt_en: "Same bakery shelf. Exactly one round bread is on the left and one long bread on the right; Mina holds the empty gray tray and compares them. Clear shapes, no text, logos, or watermark."
+    continuity: {characters: ["mina"], location: "neighborhood_bakery_shelf", time: "morning", carry_over: ["empty gray tray", "round bread left", "long bread right"]}
+    lines:
+      - {id: "s03-l01", speaker: "narrator", spans: [{text: "左", reading: "ひだり", romaji: "hidari", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "丸い", reading: "まるい", romaji: "marui", space_after: true}, {text: "パン", reading: "ぱん", romaji: "pan", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "ひだりにまるいぱんがあります。", romaji: "hidari ni marui pan ga arimasu.", translation_zh_tw: "左邊有圓麵包。"}
+      - {id: "s03-l02", speaker: "narrator", spans: [{text: "右", reading: "みぎ", romaji: "migi", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "長い", reading: "ながい", romaji: "nagai", space_after: true}, {text: "パン", reading: "ぱん", romaji: "pan", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "みぎにながいぱんがあります。", romaji: "migi ni nagai pan ga arimasu.", translation_zh_tw: "右邊有長麵包。"}
+      - {id: "s03-l03", speaker: "mina", spans: [{text: "どれ", romaji: "dore", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "いい", romaji: "ii", space_after: true}, {text: "です", romaji: "desu", space_after: true}, {text: "か。", romaji: "ka."}], spoken: "どれがいいですか。", romaji: "dore ga ii desu ka.", translation_zh_tw: "哪一個好呢？"}
+  - id: "s04"
+    image: "images/0025/s04.webp"
+    visual_zh_tw: "米娜站在展示架前，先指圓麵包，再看長麵包，托盤仍是空的。"
+    image_prompt_en: "Same shelf and exact breads. Mina points first toward the round bread and looks toward the long bread, while her gray tray remains empty. No text, logos, or watermark."
+    continuity: {characters: ["mina"], location: "neighborhood_bakery_shelf", time: "morning", carry_over: ["empty gray tray", "round bread left", "long bread right"]}
+    lines:
+      - {id: "s04-l01", speaker: "narrator", spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "丸い", reading: "まるい", romaji: "marui", space_after: true}, {text: "パン", reading: "ぱん", romaji: "pan", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "見ます。", reading: "みます", romaji: "mimasu."}], spoken: "ミナはまるいぱんをみます。", romaji: "Mina wa marui pan o mimasu.", translation_zh_tw: "米娜看著圓麵包。"}
+      - {id: "s04-l02", speaker: "narrator", spans: [{text: "長い", reading: "ながい", romaji: "nagai", space_after: true}, {text: "パン", reading: "ぱん", romaji: "pan", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "見ます。", reading: "みます", romaji: "mimasu."}], spoken: "ながいぱんもみます。", romaji: "nagai pan mo mimasu.", translation_zh_tw: "也看看長麵包。"}
+      - {id: "s04-l03", speaker: "narrator", spans: [{text: "二つ", reading: "ふたつ", romaji: "futatsu", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "パン", reading: "ぱん", romaji: "pan", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "同じ", reading: "おなじ", romaji: "onaji", space_after: true}, {text: "では", romaji: "dewa", space_after: true}, {text: "ありません。", romaji: "arimasen."}], spoken: "ふたつのぱんはおなじではありません。", romaji: "futatsu no pan wa onaji dewa arimasen.", translation_zh_tw: "兩個麵包不一樣。"}
+  - id: "s05"
+    image: "images/0025/s05.webp"
+    visual_zh_tw: "展示架近景，米娜用雙手在圓麵包與長麵包之間比出大小，仍未拿取。"
+    image_prompt_en: "Same breads remain on shelf. Mina uses open hands to compare the small round bread and the larger long bread without touching them; empty tray visible. No text, logos, or watermark."
+    continuity: {characters: ["mina"], location: "neighborhood_bakery_shelf", time: "morning", carry_over: ["empty gray tray", "both breads still on shelf"]}
+    lines:
+      - {id: "s05-l01", speaker: "mina", spans: [{text: "丸い", reading: "まるい", romaji: "marui", space_after: true}, {text: "パン", reading: "ぱん", romaji: "pan", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "小さい", reading: "ちいさい", romaji: "chiisai", space_after: true}, {text: "です。", romaji: "desu."}], spoken: "まるいぱんはちいさいです。", romaji: "marui pan wa chiisai desu.", translation_zh_tw: "圓麵包比較小。"}
+      - {id: "s05-l02", speaker: "mina", spans: [{text: "長い", reading: "ながい", romaji: "nagai", space_after: true}, {text: "パン", reading: "ぱん", romaji: "pan", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "大きい", reading: "おおきい", romaji: "ōkii", space_after: true}, {text: "です。", romaji: "desu."}], spoken: "ながいぱんはおおきいです。", romaji: "nagai pan wa ōkii desu.", translation_zh_tw: "長麵包比較大。"}
+      - {id: "s05-l03", speaker: "narrator", spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "少し", reading: "すこし", romaji: "sukoshi", space_after: true}, {text: "待ちます。", reading: "まちます", romaji: "machimasu."}], spoken: "ミナはすこしまちます。", romaji: "Mina wa sukoshi machimasu.", translation_zh_tw: "米娜想了一下。"}
+  - id: "s06"
+    image: "images/0025/s06.webp"
+    visual_zh_tw: "米娜從展示架拿起圓麵包放上灰色托盤，長麵包留在原位。"
+    image_prompt_en: "Same shelf. Mina uses tongs safely to place the round bread on her gray tray; the long bread remains on the right shelf. Clear choice and natural hands, no text, logos, or watermark."
+    continuity: {characters: ["mina"], location: "neighborhood_bakery_shelf", time: "morning", carry_over: ["round bread now on tray", "long bread remains on shelf"]}
+    lines:
+      - {id: "s06-l01", speaker: "mina", spans: [{text: "丸い", reading: "まるい", romaji: "marui", space_after: true}, {text: "パン", reading: "ぱん", romaji: "pan", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "選びます。", reading: "えらびます", romaji: "erabimasu."}], spoken: "まるいぱんをえらびます。", romaji: "marui pan o erabimasu.", translation_zh_tw: "我要選圓麵包。"}
+      - {id: "s06-l02", speaker: "narrator", spans: [{text: "パン", reading: "ぱん", romaji: "pan", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "トレー", reading: "とれー", romaji: "torē", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "置きます。", reading: "おきます", romaji: "okimasu."}], spoken: "ぱんをとれーにおきます。", romaji: "pan o torē ni okimasu.", translation_zh_tw: "她把麵包放上托盤。"}
+      - {id: "s06-l03", speaker: "narrator", spans: [{text: "長い", reading: "ながい", romaji: "nagai", space_after: true}, {text: "パン", reading: "ぱん", romaji: "pan", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "店", reading: "みせ", romaji: "mise", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "ながいぱんはみせにあります。", romaji: "nagai pan wa mise ni arimasu.", translation_zh_tw: "長麵包留在店裡。"}
+  - id: "s07"
+    image: "images/0025/s07.webp"
+    visual_zh_tw: "米娜站在櫃台前，灰色托盤上只有一個圓麵包，店員安靜微笑。"
+    image_prompt_en: "Same bakery checkout. Mina stands at counter with exactly one round bread on the gray tray; silent clerk smiles behind counter. No money text, readable signs, logos, or watermark."
+    continuity: {characters: ["mina"], location: "neighborhood_bakery_checkout", time: "morning", carry_over: ["one round bread on gray tray", "silent clerk"]}
+    lines:
+      - {id: "s07-l01", speaker: "narrator", spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "店員", reading: "てんいん", romaji: "ten'in", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "前", reading: "まえ", romaji: "mae", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "立ちます。", reading: "たちます", romaji: "tachimasu."}], spoken: "ミナはてんいんのまえにたちます。", romaji: "Mina wa ten'in no mae ni tachimasu.", translation_zh_tw: "米娜站在店員前面。"}
+      - {id: "s07-l02", speaker: "mina", spans: [{text: "この", romaji: "kono", space_after: true}, {text: "パン", reading: "ぱん", romaji: "pan", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "ください。", romaji: "kudasai."}], spoken: "このぱんをください。", romaji: "kono pan o kudasai.", translation_zh_tw: "請給我這個麵包。"}
+  - id: "s08"
+    image: "images/0025/s08.webp"
+    visual_zh_tw: "麵包店外收尾全景，米娜拿著裝有圓麵包的紙袋離開，表情開心。"
+    image_prompt_en: "Warm closing wide shot outside the bakery. Mina leaves happily carrying a small plain paper bag with the round bread shape visible; no printed marks, text, logos, or watermark."
+    continuity: {characters: ["mina"], location: "neighborhood_bakery_exterior", time: "late_morning", carry_over: ["round bread in plain paper bag", "same wardrobe"]}
+    lines:
+      - {id: "s08-l01", speaker: "narrator", spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "丸い", reading: "まるい", romaji: "marui", space_after: true}, {text: "パン", reading: "ぱん", romaji: "pan", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "持ちます。", reading: "もちます", romaji: "mochimasu."}], spoken: "ミナはまるいぱんをもちます。", romaji: "Mina wa marui pan o mochimasu.", translation_zh_tw: "米娜拿著圓麵包。"}
+      - {id: "s08-l02", speaker: "narrator", spans: [{text: "店", reading: "みせ", romaji: "mise", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "外", reading: "そと", romaji: "soto", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "歩きます。", reading: "あるきます", romaji: "arukimasu."}], spoken: "みせのそとをあるきます。", romaji: "mise no soto o arukimasu.", translation_zh_tw: "她走在店外。"}
+      - {id: "s08-l03", speaker: "mina", spans: [{text: "朝ご飯", reading: "あさごはん", romaji: "asagohan", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "楽しみ", reading: "たのしみ", romaji: "tanoshimi", space_after: true}, {text: "です。", romaji: "desu."}], spoken: "あさごはんがたのしみです。", romaji: "asagohan ga tanoshimi desu.", translation_zh_tw: "我很期待早餐。"}

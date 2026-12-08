@@ -1,0 +1,88 @@
+schema_version: 3
+id: "0023"
+batch: "batch-0003"
+level: "0A"
+slug: "supuun-wa-doko"
+title: "スプーンは どこ？"
+summary_zh_tw: "早餐前找不到湯匙，米娜查看桌面、抽屜和餐巾，最後在盤子下找到它。"
+speakers: ["narrator", "mina"]
+vocabulary:
+  - {surface: "スプーン", reading: "すぷーん", romaji: "supūn", lemma: "スプーン", translation_zh_tw: "湯匙", scene_id: "s01", spans: [{text: "スプーン", reading: "すぷーん", romaji: "supūn"}]}
+  - {surface: "引き出し", reading: "ひきだし", romaji: "hikidashi", lemma: "引き出し", translation_zh_tw: "抽屜", scene_id: "s03", spans: [{text: "引き出し", reading: "ひきだし", romaji: "hikidashi"}]}
+  - {surface: "布", reading: "ぬの", romaji: "nuno", lemma: "布", translation_zh_tw: "布、餐巾", scene_id: "s04", spans: [{text: "布", reading: "ぬの", romaji: "nuno"}]}
+  - {surface: "皿", reading: "さら", romaji: "sara", lemma: "皿", translation_zh_tw: "盤子", scene_id: "s01", spans: [{text: "皿", reading: "さら", romaji: "sara"}]}
+  - {surface: "探します", reading: "さがします", romaji: "sagashimasu", lemma: "探す", translation_zh_tw: "尋找", scene_id: "s02", spans: [{text: "探します", reading: "さがします", romaji: "sagashimasu"}]}
+lexical_exceptions:
+  - {lemma: "引き出し", reason: "米娜打開木桌抽屜，抽屜內外位置清楚", supporting_scene_ids: ["s03"]}
+  - {lemma: "布", reason: "藍色餐巾布在盤子旁並被米娜拿起", supporting_scene_ids: ["s04"]}
+scenes:
+  - id: "s01"
+    image: "images/0023/s01.webp"
+    visual_zh_tw: "早晨廚房裡，米娜站在早餐桌前，桌上有盤子和杯子，但湯匙的位置空著。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, adult Mina, 16:9. Morning kitchen breakfast table with one plate, one cup, and a clearly empty spoon place; Mina in mustard cardigan, ivory top, and navy trousers looks at the gap. No text, logo, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_kitchen", time: "morning", character_details: ["mustard cardigan", "ivory top", "navy trousers"], location_details: ["wooden table with one drawer", "white plate", "blue cloth napkin"]}
+    lines:
+      - {id: "s01-l01", speaker: "narrator", spans: [{text: "朝ご飯", reading: "あさごはん", romaji: "asagohan", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "時間", reading: "じかん", romaji: "jikan", space_after: true}, {text: "です。", romaji: "desu."}], spoken: "あさごはんのじかんです。", romaji: "asagohan no jikan desu.", translation_zh_tw: "早餐時間到了。"}
+      - {id: "s01-l02", speaker: "narrator", spans: [{text: "机", reading: "つくえ", romaji: "tsukue", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "上", reading: "うえ", romaji: "ue", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "つくえのうえにさらがあります。", romaji: "tsukue no ue ni sara ga arimasu.", translation_zh_tw: "桌上有盤子。"}
+      - {id: "s01-l03", speaker: "narrator", spans: [{text: "でも、", romaji: "demo,", space_after: true}, {text: "スプーン", reading: "すぷーん", romaji: "supūn", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "ありません。", romaji: "arimasen."}], spoken: "でも、すぷーんがありません。", romaji: "demo, supūn ga arimasen.", translation_zh_tw: "可是沒有湯匙。"}
+  - id: "s02"
+    image: "images/0023/s02.webp"
+    visual_zh_tw: "米娜走到桌子四周查看，指著盤子旁的空位並開始尋找。"
+    image_prompt_en: "Same kitchen and Mina. Mina walks around the wooden table, points to the empty place beside the plate, and begins searching. Keep cup and blue cloth fixed; no text, logo, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["plate", "cup", "blue cloth", "empty spoon place"]}
+    lines:
+      - {id: "s02-l01", speaker: "mina", spans: [{text: "スプーン", reading: "すぷーん", romaji: "supūn", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "どこ", romaji: "doko", space_after: true}, {text: "です", romaji: "desu", space_after: true}, {text: "か。", romaji: "ka."}], spoken: "すぷーんはどこですか。", romaji: "supūn wa doko desu ka.", translation_zh_tw: "湯匙在哪裡呢？"}
+      - {id: "s02-l02", speaker: "narrator", spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "スプーン", reading: "すぷーん", romaji: "supūn", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "探します。", reading: "さがします", romaji: "sagashimasu."}], spoken: "ミナはすぷーんをさがします。", romaji: "Mina wa supūn o sagashimasu.", translation_zh_tw: "米娜尋找湯匙。"}
+      - {id: "s02-l03", speaker: "narrator", spans: [{text: "机", reading: "つくえ", romaji: "tsukue", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "下", reading: "した", romaji: "shita", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "見ます。", reading: "みます", romaji: "mimasu."}], spoken: "つくえのしたをみます。", romaji: "tsukue no shita o mimasu.", translation_zh_tw: "她查看桌子下面。"}
+  - id: "s03"
+    image: "images/0023/s03.webp"
+    visual_zh_tw: "米娜站在桌旁打開木抽屜，裡面只有叉子和餐刀，沒有湯匙。"
+    image_prompt_en: "Same table. Mina opens the single wooden drawer; inside are exactly one fork and one table knife, no spoon. Natural hands and clear drawer interior, no text, logo, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["plate and cup on table", "drawer open"]}
+    lines:
+      - {id: "s03-l01", speaker: "narrator", spans: [{text: "引き出し", reading: "ひきだし", romaji: "hikidashi", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "開けます。", reading: "あけます", romaji: "akemasu."}], spoken: "ひきだしをあけます。", romaji: "hikidashi o akemasu.", translation_zh_tw: "她打開抽屜。"}
+      - {id: "s03-l02", speaker: "narrator", spans: [{text: "フォーク", reading: "ふぉーく", romaji: "fōku", space_after: true}, {text: "と", romaji: "to", space_after: true}, {text: "ナイフ", reading: "ないふ", romaji: "naifu", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "ふぉーくとないふがあります。", romaji: "fōku to naifu ga arimasu.", translation_zh_tw: "裡面有叉子和餐刀。"}
+      - {id: "s03-l03", speaker: "mina", spans: [{text: "ここ", romaji: "koko", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "スプーン", reading: "すぷーん", romaji: "supūn", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "ありません。", romaji: "arimasen."}], spoken: "ここにすぷーんはありません。", romaji: "koko ni supūn wa arimasen.", translation_zh_tw: "湯匙不在這裡。"}
+  - id: "s04"
+    image: "images/0023/s04.webp"
+    visual_zh_tw: "米娜回到桌前拿起盤子旁的藍色餐巾布，布下面是空的。"
+    image_prompt_en: "Same table. Mina lifts the blue cloth napkin from beside the plate; the space beneath the cloth is visibly empty. Spoon still not visible, no text, logo, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["drawer closed", "plate and cup unchanged", "blue cloth lifted"]}
+    lines:
+      - {id: "s04-l01", speaker: "narrator", spans: [{text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "左", reading: "ひだり", romaji: "hidari", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "青い", reading: "あおい", romaji: "aoi", space_after: true}, {text: "布", reading: "ぬの", romaji: "nuno", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "さらのひだりにあおいぬのがあります。", romaji: "sara no hidari ni aoi nuno ga arimasu.", translation_zh_tw: "盤子左邊有一塊藍布。"}
+      - {id: "s04-l02", speaker: "narrator", spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "布", reading: "ぬの", romaji: "nuno", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "取ります。", reading: "とります", romaji: "torimasu."}], spoken: "ミナはぬのをとります。", romaji: "Mina wa nuno o torimasu.", translation_zh_tw: "米娜拿起那塊布。"}
+      - {id: "s04-l03", speaker: "mina", spans: [{text: "布", reading: "ぬの", romaji: "nuno", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "下", reading: "した", romaji: "shita", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "ありません。", romaji: "arimasen."}], spoken: "ぬののしたにもありません。", romaji: "nuno no shita ni mo arimasen.", translation_zh_tw: "布下面也沒有。"}
+  - id: "s05"
+    image: "images/0023/s05.webp"
+    visual_zh_tw: "米娜站在桌前仔細看白盤子，盤子下方露出一小段銀色湯匙柄。"
+    image_prompt_en: "Same table. Mina closely examines the white plate; only a small silver spoon handle peeks from under the plate as a visual clue. Keep the clue visible but not fully revealed, no text, logo, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["blue cloth now beside table", "spoon handle under plate"]}
+    lines:
+      - {id: "s05-l01", speaker: "narrator", spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "白い", reading: "しろい", romaji: "shiroi", space_after: true}, {text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "見ます。", reading: "みます", romaji: "mimasu."}], spoken: "ミナはしろいさらをみます。", romaji: "Mina wa shiroi sara o mimasu.", translation_zh_tw: "米娜看著白盤子。"}
+      - {id: "s05-l02", speaker: "mina", spans: [{text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "下", reading: "した", romaji: "shita", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "何", reading: "なに", romaji: "nani", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります", romaji: "arimasu", space_after: true}, {text: "か。", romaji: "ka."}], spoken: "さらのしたになにがありますか。", romaji: "sara no shita ni nani ga arimasu ka.", translation_zh_tw: "盤子下面有什麼呢？"}
+  - id: "s06"
+    image: "images/0023/s06.webp"
+    visual_zh_tw: "米娜從桌前拿起白盤子，完整的銀色湯匙出現在盤子下面。"
+    image_prompt_en: "Same table. Mina lifts the white plate with both hands, revealing the complete silver spoon directly underneath. Clear reveal, natural hands, no text, logo, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["plate lifted", "silver spoon revealed"]}
+    lines:
+      - {id: "s06-l01", speaker: "narrator", spans: [{text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "持ちます。", reading: "もちます", romaji: "mochimasu."}], spoken: "さらをもちます。", romaji: "sara o mochimasu.", translation_zh_tw: "她拿起盤子。"}
+      - {id: "s06-l02", speaker: "mina", spans: [{text: "スプーン", reading: "すぷーん", romaji: "supūn", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "すぷーんがあります。", romaji: "supūn ga arimasu.", translation_zh_tw: "有湯匙。"}
+      - {id: "s06-l03", speaker: "narrator", spans: [{text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "下", reading: "した", romaji: "shita", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "ありました。", romaji: "arimashita."}], spoken: "さらのしたにありました。", romaji: "sara no shita ni arimashita.", translation_zh_tw: "原來它在盤子下面。"}
+  - id: "s07"
+    image: "images/0023/s07.webp"
+    visual_zh_tw: "米娜站在桌旁，把銀色湯匙放在白盤子右邊，藍布留在左邊。"
+    image_prompt_en: "Same breakfast table, clear top-down angle. Mina places the silver spoon on the right of the white plate; blue cloth is on the left and cup above. No text, logo, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["spoon right of plate", "blue cloth left of plate"]}
+    lines:
+      - {id: "s07-l01", speaker: "narrator", spans: [{text: "スプーン", reading: "すぷーん", romaji: "supūn", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "右", reading: "みぎ", romaji: "migi", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "置きます。", reading: "おきます", romaji: "okimasu."}], spoken: "すぷーんをさらのみぎにおきます。", romaji: "supūn o sara no migi ni okimasu.", translation_zh_tw: "她把湯匙放在盤子右邊。"}
+      - {id: "s07-l02", speaker: "mina", spans: [{text: "もう", romaji: "mō", space_after: true}, {text: "大丈夫", reading: "だいじょうぶ", romaji: "daijōbu", space_after: true}, {text: "です。", romaji: "desu."}], spoken: "もうだいじょうぶです。", romaji: "mō daijōbu desu.", translation_zh_tw: "已經沒問題了。"}
+  - id: "s08"
+    image: "images/0023/s08.webp"
+    visual_zh_tw: "廚房收尾全景，米娜坐在桌前用找到的湯匙吃早餐，盤子和布仍在原位。"
+    image_prompt_en: "Warm closing wide shot of the same kitchen. Mina sits at the table and uses the found silver spoon for breakfast; plate, cup, and blue cloth remain neatly arranged. No text, logo, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["found spoon in use", "organized breakfast setting"]}
+    lines:
+      - {id: "s08-l01", speaker: "narrator", spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "スプーン", reading: "すぷーん", romaji: "supūn", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "使います。", reading: "つかいます", romaji: "tsukaimasu."}], spoken: "ミナはすぷーんをつかいます。", romaji: "Mina wa supūn o tsukaimasu.", translation_zh_tw: "米娜使用湯匙。"}
+      - {id: "s08-l02", speaker: "narrator", spans: [{text: "朝ご飯", reading: "あさごはん", romaji: "asagohan", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "食べます。", reading: "たべます", romaji: "tabemasu."}], spoken: "あさごはんをたべます。", romaji: "asagohan o tabemasu.", translation_zh_tw: "她開始吃早餐。"}
+      - {id: "s08-l03", speaker: "mina", spans: [{text: "スプーン", reading: "すぷーん", romaji: "supūn", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "見つけました。", reading: "みつけました", romaji: "mitsukemashita."}], spoken: "すぷーんをみつけました。", romaji: "supūn o mitsukemashita.", translation_zh_tw: "我找到湯匙了。"}

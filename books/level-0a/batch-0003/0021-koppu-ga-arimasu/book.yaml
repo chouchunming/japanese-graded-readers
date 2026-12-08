@@ -1,0 +1,223 @@
+schema_version: 3
+id: "0021"
+batch: "batch-0003"
+level: "0A"
+slug: "koppu-ga-arimasu"
+title: "コップが あります"
+summary_zh_tw: "早晨，米娜在廚房準備水與早餐，確認桌上的杯子、盤子和食物。"
+speakers: ["narrator", "mina"]
+vocabulary:
+  - surface: "コップ"
+    reading: "こっぷ"
+    romaji: "koppu"
+    lemma: "コップ"
+    translation_zh_tw: "杯子"
+    scene_id: "s02"
+    spans: [{text: "コップ", reading: "こっぷ", romaji: "koppu"}]
+  - surface: "水"
+    reading: "みず"
+    romaji: "mizu"
+    lemma: "水"
+    translation_zh_tw: "水"
+    scene_id: "s03"
+    spans: [{text: "水", reading: "みず", romaji: "mizu"}]
+  - surface: "机"
+    reading: "つくえ"
+    romaji: "tsukue"
+    lemma: "机"
+    translation_zh_tw: "桌子"
+    scene_id: "s01"
+    spans: [{text: "机", reading: "つくえ", romaji: "tsukue"}]
+  - surface: "朝"
+    reading: "あさ"
+    romaji: "asa"
+    lemma: "朝"
+    translation_zh_tw: "早晨"
+    scene_id: "s01"
+    spans: [{text: "朝", reading: "あさ", romaji: "asa"}]
+  - surface: "置きます"
+    reading: "おきます"
+    romaji: "okimasu"
+    lemma: "置く"
+    translation_zh_tw: "放置"
+    scene_id: "s04"
+    spans: [{text: "置きます", reading: "おきます", romaji: "okimasu"}]
+lexical_exceptions:
+  - lemma: "入れる"
+    reason: "水從透明水瓶進入杯子的動作在近景中清楚可見"
+    supporting_scene_ids: ["s03"]
+scenes:
+  - id: "s01"
+    image: "images/0021/s01.webp"
+    visual_zh_tw: "早晨的廚房全景，米娜站在窗邊，木桌和椅子清楚可見。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, soft natural palette, adult proportions, 16:9. Morning kitchen wide shot; Mina stands by a bright window, with one wooden table and one chair clearly visible. Stable mustard cardigan, ivory top, and navy trousers, clean text-safe upper left and subtitle-safe bottom, no text, logo, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_kitchen", time: "morning", character_details: ["mustard cardigan", "ivory top", "navy trousers"], location_details: ["wooden table", "bright window"]}
+    lines:
+      - id: "s01-l01"
+        speaker: "narrator"
+        spans: [{text: "朝", reading: "あさ", romaji: "asa", space_after: true}, {text: "です。", romaji: "desu."}]
+        spoken: "あさです。"
+        romaji: "asa desu."
+        translation_zh_tw: "早晨了。"
+      - id: "s01-l02"
+        speaker: "narrator"
+        spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "台所", reading: "だいどころ", romaji: "daidokoro", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "います。", romaji: "imasu."}]
+        spoken: "ミナはだいどころにいます。"
+        romaji: "Mina wa daidokoro ni imasu."
+        translation_zh_tw: "米娜在廚房裡。"
+      - id: "s01-l03"
+        speaker: "narrator"
+        spans: [{text: "窓", reading: "まど", romaji: "mado", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "前", reading: "まえ", romaji: "mae", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "机", reading: "つくえ", romaji: "tsukue", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu."}]
+        spoken: "まどのまえにつくえがあります。"
+        romaji: "mado no mae ni tsukue ga arimasu."
+        translation_zh_tw: "窗前有一張桌子。"
+  - id: "s02"
+    image: "images/0021/s02.webp"
+    visual_zh_tw: "米娜走到桌前，看著桌上唯一的白色杯子。"
+    image_prompt_en: "Same Mina and kitchen. Medium shot: Mina walks to the same wooden table and looks at exactly one plain white cup on it. Cup fully visible, consistent window and wardrobe, no text, logo, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["wooden table", "bright window", "mustard cardigan", "navy trousers"]}
+    lines:
+      - id: "s02-l01"
+        speaker: "narrator"
+        spans: [{text: "机", reading: "つくえ", romaji: "tsukue", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "上", reading: "うえ", romaji: "ue", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "白い", reading: "しろい", romaji: "shiroi", space_after: true}, {text: "コップ", romaji: "koppu", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu."}]
+        spoken: "つくえのうえにしろいコップがあります。"
+        romaji: "tsukue no ue ni shiroi koppu ga arimasu."
+        translation_zh_tw: "桌上有一個白色杯子。"
+      - id: "s02-l02"
+        speaker: "narrator"
+        spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "コップ", romaji: "koppu", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "見ます。", reading: "みます", romaji: "mimasu."}]
+        spoken: "ミナはコップをみます。"
+        romaji: "Mina wa koppu o mimasu."
+        translation_zh_tw: "米娜看著杯子。"
+      - id: "s02-l03"
+        speaker: "narrator"
+        spans: [{text: "コップ", romaji: "koppu", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "小さくて、", reading: "ちいさくて", romaji: "chiisakute,", space_after: true}, {text: "きれい", romaji: "kirei", space_after: true}, {text: "です。", romaji: "desu."}]
+        spoken: "コップはちいさくて、きれいです。"
+        romaji: "koppu wa chiisakute, kirei desu."
+        translation_zh_tw: "杯子小巧又乾淨。"
+  - id: "s03"
+    image: "images/0021/s03.webp"
+    visual_zh_tw: "桌邊近景，米娜拿透明水瓶，把水倒進同一個白色杯子裡。"
+    image_prompt_en: "Same Mina, table, and white cup. Close medium shot: Mina holds a clear water bottle and pours visible water into the same cup; natural hands and believable pour, no spill. No text, logo, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["white cup on wooden table", "mustard cardigan", "navy trousers"]}
+    lines:
+      - id: "s03-l01"
+        speaker: "narrator"
+        spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "水", reading: "みず", romaji: "mizu", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "持ちます。", reading: "もちます", romaji: "mochimasu."}]
+        spoken: "ミナはみずをもちます。"
+        romaji: "Mina wa mizu o mochimasu."
+        translation_zh_tw: "米娜拿著水。"
+      - id: "s03-l02"
+        speaker: "narrator"
+        spans: [{text: "コップ", romaji: "koppu", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "水", reading: "みず", romaji: "mizu", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "入れます。", reading: "いれます", romaji: "iremasu."}]
+        spoken: "コップにみずをいれます。"
+        romaji: "koppu ni mizu o iremasu."
+        translation_zh_tw: "她把水倒進杯子裡。"
+      - id: "s03-l03"
+        speaker: "narrator"
+        spans: [{text: "水", reading: "みず", romaji: "mizu", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "たくさん", romaji: "takusan", space_after: true}, {text: "あります。", romaji: "arimasu."}]
+        spoken: "みずはたくさんあります。"
+        romaji: "mizu wa takusan arimasu."
+        translation_zh_tw: "有很多水。"
+  - id: "s04"
+    image: "images/0021/s04.webp"
+    visual_zh_tw: "米娜站在桌旁；桌面俯視可見盤子在左、裝水的白杯在右。"
+    image_prompt_en: "Same breakfast table, top-down angled view. Exactly one empty plate is on the left and the same white cup filled with water is on the right; Mina's natural hand has just placed the cup. No text, logo, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["white cup now contains water", "wooden table"]}
+    lines:
+      - id: "s04-l01"
+        speaker: "narrator"
+        spans: [{text: "机", reading: "つくえ", romaji: "tsukue", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "上", reading: "うえ", romaji: "ue", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "あります。", romaji: "arimasu."}]
+        spoken: "つくえのうえにさらもあります。"
+        romaji: "tsukue no ue ni sara mo arimasu."
+        translation_zh_tw: "桌上也有盤子。"
+      - id: "s04-l02"
+        speaker: "narrator"
+        spans: [{text: "コップ", romaji: "koppu", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "右", reading: "みぎ", romaji: "migi", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "置きます。", reading: "おきます", romaji: "okimasu."}]
+        spoken: "コップをさらのみぎにおきます。"
+        romaji: "koppu o sara no migi ni okimasu."
+        translation_zh_tw: "她把杯子放在盤子右邊。"
+  - id: "s05"
+    image: "images/0021/s05.webp"
+    visual_zh_tw: "米娜把一片麵包和一顆蘋果放到盤子旁，早餐物品全在桌上。"
+    image_prompt_en: "Same table and placement. Mina sets one slice of bread and one red apple beside the plate; white water cup stays to the plate's right. Morning light, natural hands, no text, logo, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["plate left", "white water cup right"]}
+    lines:
+      - id: "s05-l01"
+        speaker: "narrator"
+        spans: [{text: "パン", romaji: "pan", space_after: true}, {text: "と", romaji: "to", space_after: true}, {text: "りんご", romaji: "ringo", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "あります。", romaji: "arimasu."}]
+        spoken: "パンとりんごもあります。"
+        romaji: "pan to ringo mo arimasu."
+        translation_zh_tw: "也有麵包和蘋果。"
+      - id: "s05-l02"
+        speaker: "narrator"
+        spans: [{text: "朝ご飯", reading: "あさごはん", romaji: "asagohan", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "できました。", romaji: "dekimashita."}]
+        spoken: "あさごはんができました。"
+        romaji: "asagohan ga dekimashita."
+        translation_zh_tw: "早餐準備好了。"
+      - id: "s05-l03"
+        speaker: "narrator"
+        spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "嬉しい", reading: "うれしい", romaji: "ureshii", space_after: true}, {text: "です。", romaji: "desu."}]
+        spoken: "ミナはうれしいです。"
+        romaji: "Mina wa ureshii desu."
+        translation_zh_tw: "米娜很開心。"
+  - id: "s06"
+    image: "images/0021/s06.webp"
+    visual_zh_tw: "米娜站在桌前檢查早餐，視線依序看向盤子、杯子和水。"
+    image_prompt_en: "Same Mina stands before the completed breakfast table, visibly checking the plate, white water cup, bread, and apple. Keep all objects and their positions clear; no text, logo, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["completed breakfast table"]}
+    lines:
+      - id: "s06-l01"
+        speaker: "narrator"
+        spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "机", reading: "つくえ", romaji: "tsukue", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "上", reading: "うえ", romaji: "ue", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "見ます。", reading: "みます", romaji: "mimasu."}]
+        spoken: "ミナはつくえのうえをみます。"
+        romaji: "Mina wa tsukue no ue o mimasu."
+        translation_zh_tw: "米娜看著桌上。"
+      - id: "s06-l02"
+        speaker: "mina"
+        spans: [{text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu.", space_after: true}, {text: "コップ", romaji: "koppu", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "あります。", romaji: "arimasu."}]
+        spoken: "さらがあります。コップもあります。"
+        romaji: "sara ga arimasu. koppu mo arimasu."
+        translation_zh_tw: "有盤子，也有杯子。"
+  - id: "s07"
+    image: "images/0021/s07.webp"
+    visual_zh_tw: "早餐桌近景，米娜指向盤子右邊裝水的白色杯子。"
+    image_prompt_en: "Close medium shot of the same completed table. Mina points naturally to the same white cup on the right of the plate; water is visible inside. No text, logo, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["white cup right of plate", "water inside cup"]}
+    lines:
+      - id: "s07-l01"
+        speaker: "narrator"
+        spans: [{text: "コップ", romaji: "koppu", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "右", reading: "みぎ", romaji: "migi", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "あります。", romaji: "arimasu."}]
+        spoken: "コップはさらのみぎにあります。"
+        romaji: "koppu wa sara no migi ni arimasu."
+        translation_zh_tw: "杯子在盤子右邊。"
+      - id: "s07-l02"
+        speaker: "narrator"
+        spans: [{text: "水", reading: "みず", romaji: "mizu", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "コップ", romaji: "koppu", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "中", reading: "なか", romaji: "naka", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "あります。", romaji: "arimasu."}]
+        spoken: "みずはコップのなかにあります。"
+        romaji: "mizu wa koppu no naka ni arimasu."
+        translation_zh_tw: "水在杯子裡。"
+  - id: "s08"
+    image: "images/0021/s08.webp"
+    visual_zh_tw: "廚房收尾全景，米娜坐在椅子上吃早餐，杯子仍在盤子右邊。"
+    image_prompt_en: "Warm closing wide shot of the same kitchen. Mina sits on the same chair and begins breakfast; the white water cup remains to the right of the plate, bread and apple visible. No text, logo, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["completed breakfast table", "white cup right of plate"]}
+    lines:
+      - id: "s08-l01"
+        speaker: "narrator"
+        spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "椅子", reading: "いす", romaji: "isu", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "座ります。", reading: "すわります", romaji: "suwarimasu."}]
+        spoken: "ミナはいすにすわります。"
+        romaji: "Mina wa isu ni suwarimasu."
+        translation_zh_tw: "米娜坐在椅子上。"
+      - id: "s08-l02"
+        speaker: "narrator"
+        spans: [{text: "朝ご飯", reading: "あさごはん", romaji: "asagohan", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "食べます。", reading: "たべます", romaji: "tabemasu.", space_after: true}, {text: "いい", romaji: "ii", space_after: true}, {text: "朝", reading: "あさ", romaji: "asa", space_after: true}, {text: "です。", romaji: "desu."}]
+        spoken: "あさごはんをたべます。いいあさです。"
+        romaji: "asagohan o tabemasu. ii asa desu."
+        translation_zh_tw: "她吃早餐。這是一個美好的早晨。"
+      - id: "s08-l03"
+        speaker: "narrator"
+        spans: [{text: "白い", reading: "しろい", romaji: "shiroi", space_after: true}, {text: "コップ", romaji: "koppu", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "水", reading: "みず", romaji: "mizu", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "飲みます。", reading: "のみます", romaji: "nomimasu."}]
+        spoken: "しろいコップのみずをのみます。"
+        romaji: "shiroi koppu no mizu o nomimasu."
+        translation_zh_tw: "她喝白色杯子裡的水。"

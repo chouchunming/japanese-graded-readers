@@ -10,11 +10,14 @@ from typing import Any
 import yaml
 from pydantic import BaseModel
 
+from jgr.curriculum_models import DetailedBatch, MasterSegment
 from jgr.models import BookSpec, BuildManifest, Catalog
 
 SCHEMA_MODELS: tuple[tuple[str, type[BaseModel]], ...] = (
     ("book.schema.json", BookSpec),
     ("catalog.schema.json", Catalog),
+    ("curriculum-batch.schema.json", DetailedBatch),
+    ("curriculum-master.schema.json", MasterSegment),
     ("manifest.schema.json", BuildManifest),
 )
 

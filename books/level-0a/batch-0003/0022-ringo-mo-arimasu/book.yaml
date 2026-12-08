@@ -1,0 +1,232 @@
+schema_version: 3
+id: "0022"
+batch: "batch-0003"
+level: "0A"
+slug: "ringo-mo-arimasu"
+title: "りんごも あります"
+summary_zh_tw: "米娜和優希準備早餐，把一顆蘋果切成兩半，兩人的盤子上都有蘋果。"
+speakers: ["narrator", "mina", "yuki"]
+vocabulary:
+  - surface: "りんご"
+    reading: "りんご"
+    romaji: "ringo"
+    lemma: "りんご"
+    translation_zh_tw: "蘋果"
+    scene_id: "s02"
+    spans: [{text: "りんご", romaji: "ringo"}]
+  - surface: "皿"
+    reading: "さら"
+    romaji: "sara"
+    lemma: "皿"
+    translation_zh_tw: "盤子"
+    scene_id: "s03"
+    spans: [{text: "皿", reading: "さら", romaji: "sara"}]
+  - surface: "朝ごはん"
+    reading: "あさごはん"
+    romaji: "asagohan"
+    lemma: "朝ご飯"
+    translation_zh_tw: "早餐"
+    scene_id: "s01"
+    spans: [{text: "朝ごはん", reading: "あさごはん", romaji: "asagohan"}]
+  - surface: "半分"
+    reading: "はんぶん"
+    romaji: "hanbun"
+    lemma: "半分"
+    translation_zh_tw: "一半"
+    scene_id: "s05"
+    spans: [{text: "半分", reading: "はんぶん", romaji: "hanbun"}]
+  - surface: "渡します"
+    reading: "わたします"
+    romaji: "watashimasu"
+    lemma: "渡す"
+    translation_zh_tw: "遞給"
+    scene_id: "s05"
+    spans: [{text: "渡します", reading: "わたします", romaji: "watashimasu"}]
+lexical_exceptions:
+  - lemma: "半分"
+    reason: "同一顆蘋果切開後的兩個相等切面並排可見"
+    supporting_scene_ids: ["s05", "s06", "s07"]
+  - lemma: "枚"
+    reason: "畫面中兩個白盤子並排呈現，數量與平面物品量詞可直接核對"
+    supporting_scene_ids: ["s04"]
+scenes:
+  - id: "s01"
+    image: "images/0022/s01.webp"
+    visual_zh_tw: "早晨廚房裡，米娜和優希站在木桌旁準備早餐。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, 16:9, adult proportions. Morning kitchen; Mina in mustard cardigan, ivory top, and navy trousers and Yuki in a pale-blue blouse and cream trousers stand beside a wooden breakfast table. No text, logo, or watermark; clear text and subtitle safe areas."
+    continuity: {characters: ["mina", "yuki"], location: "mina_apartment_kitchen", time: "morning", character_details: ["Mina mustard cardigan and navy trousers", "Yuki pale-blue blouse and cream trousers"], location_details: ["wooden table", "bright window"]}
+    lines:
+      - id: "s01-l01"
+        speaker: "narrator"
+        spans: [{text: "朝", reading: "あさ", romaji: "asa", space_after: true}, {text: "です。", romaji: "desu.", space_after: true}, {text: "ミナ", romaji: "Mina", space_after: true}, {text: "と", romaji: "to", space_after: true}, {text: "ユキ", romaji: "Yuki", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "います。", romaji: "imasu."}]
+        spoken: "あさです。ミナとユキがいます。"
+        romaji: "asa desu. Mina to Yuki ga imasu."
+        translation_zh_tw: "早晨了。米娜和優希都在。"
+      - id: "s01-l02"
+        speaker: "narrator"
+        spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "と", romaji: "to", space_after: true}, {text: "ユキ", romaji: "Yuki", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "朝ご飯", reading: "あさごはん", romaji: "asagohan", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "作ります。", reading: "つくります", romaji: "tsukurimasu."}]
+        spoken: "ミナとユキはあさごはんをつくります。"
+        romaji: "Mina to Yuki wa asagohan o tsukurimasu."
+        translation_zh_tw: "兩人一起準備早餐。"
+  - id: "s02"
+    image: "images/0022/s02.webp"
+    visual_zh_tw: "米娜站在桌前，桌中央有一顆完整的紅蘋果，優希在旁看著。"
+    image_prompt_en: "Same kitchen and wardrobe. Mina and Yuki look at exactly one whole red apple centered on the wooden table. The apple is unobstructed and both faces are visible; no text, logo, or watermark."
+    continuity: {characters: ["mina", "yuki"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["same wooden table", "same wardrobes"]}
+    lines:
+      - id: "s02-l01"
+        speaker: "narrator"
+        spans: [{text: "机", reading: "つくえ", romaji: "tsukue", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "上", reading: "うえ", romaji: "ue", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "赤い", reading: "あかい", romaji: "akai", space_after: true}, {text: "りんご", romaji: "ringo", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu."}]
+        spoken: "つくえのうえにあかいりんごがあります。"
+        romaji: "tsukue no ue ni akai ringo ga arimasu."
+        translation_zh_tw: "桌上有一顆紅蘋果。"
+      - id: "s02-l02"
+        speaker: "mina"
+        spans: [{text: "りんご", romaji: "ringo", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "あります。", romaji: "arimasu."}]
+        spoken: "りんごもあります。"
+        romaji: "ringo mo arimasu."
+        translation_zh_tw: "也有蘋果。"
+      - id: "s02-l03"
+        speaker: "yuki"
+        spans: [{text: "赤い", reading: "あかい", romaji: "akai", space_after: true}, {text: "りんご", romaji: "ringo", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "きれい", romaji: "kirei", space_after: true}, {text: "です。", romaji: "desu."}]
+        spoken: "あかいりんごはきれいです。"
+        romaji: "akai ringo wa kirei desu."
+        translation_zh_tw: "紅蘋果很好看。"
+  - id: "s03"
+    image: "images/0022/s03.webp"
+    visual_zh_tw: "優希拿著兩個白盤子走到桌旁，米娜指向蘋果。"
+    image_prompt_en: "Same kitchen. Yuki carries exactly two plain white plates with natural hands to the table while Mina points to the whole red apple. No text, logo, or watermark."
+    continuity: {characters: ["mina", "yuki"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["whole red apple", "same wardrobes"]}
+    lines:
+      - id: "s03-l01"
+        speaker: "narrator"
+        spans: [{text: "ユキ", romaji: "Yuki", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "白い", reading: "しろい", romaji: "shiroi", space_after: true}, {text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "持ちます。", reading: "もちます", romaji: "mochimasu."}]
+        spoken: "ユキはしろいさらをもちます。"
+        romaji: "Yuki wa shiroi sara o mochimasu."
+        translation_zh_tw: "優希拿著白盤子。"
+      - id: "s03-l02"
+        speaker: "narrator"
+        spans: [{text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "机", reading: "つくえ", romaji: "tsukue", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "上", reading: "うえ", romaji: "ue", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "置きます。", reading: "おきます", romaji: "okimasu."}]
+        spoken: "さらをつくえのうえにおきます。"
+        romaji: "sara o tsukue no ue ni okimasu."
+        translation_zh_tw: "她把盤子放在桌上。"
+      - id: "s03-l03"
+        speaker: "narrator"
+        spans: [{text: "白い", reading: "しろい", romaji: "shiroi", space_after: true}, {text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "同じ", reading: "おなじ", romaji: "onaji", space_after: true}, {text: "です。", romaji: "desu."}]
+        spoken: "しろいさらはおなじです。"
+        romaji: "shiroi sara wa onaji desu."
+        translation_zh_tw: "白盤子是一樣的。"
+  - id: "s04"
+    image: "images/0022/s04.webp"
+    visual_zh_tw: "兩個盤子並排在桌上，旁邊有麵包和兩杯水，紅蘋果仍是完整的。"
+    image_prompt_en: "Top-down angled view of the same table: two white plates side by side, bread and two water cups nearby, and the same whole red apple still uncut. Mina and Yuki stand at the table; no text, logo, or watermark."
+    continuity: {characters: ["mina", "yuki"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["whole red apple", "two white plates"]}
+    lines:
+      - id: "s04-l01"
+        speaker: "narrator"
+        spans: [{text: "パン", romaji: "pan", space_after: true}, {text: "と", romaji: "to", space_after: true}, {text: "水", reading: "みず", romaji: "mizu", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu."}]
+        spoken: "パンとみずがあります。"
+        romaji: "pan to mizu ga arimasu."
+        translation_zh_tw: "有麵包和水。"
+      - id: "s04-l02"
+        speaker: "narrator"
+        spans: [{text: "二枚", reading: "にまい", romaji: "nimai", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "あります。", romaji: "arimasu."}]
+        spoken: "にまいのさらもあります。"
+        romaji: "nimai no sara mo arimasu."
+        translation_zh_tw: "也有兩個盤子。"
+      - id: "s04-l03"
+        speaker: "narrator"
+        spans: [{text: "りんご", romaji: "ringo", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "前", reading: "まえ", romaji: "mae", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "あります。", romaji: "arimasu."}]
+        spoken: "りんごはさらのまえにあります。"
+        romaji: "ringo wa sara no mae ni arimasu."
+        translation_zh_tw: "蘋果在盤子前面。"
+  - id: "s05"
+    image: "images/0022/s05.webp"
+    visual_zh_tw: "米娜在桌上把紅蘋果切成相等兩半，將其中一半遞給優希。"
+    image_prompt_en: "Same table. Mina has safely cut the red apple into exactly two equal halves on a small board and hands one half to Yuki; natural hands, knife resting safely on board. No text, logo, or watermark."
+    continuity: {characters: ["mina", "yuki"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["two plates", "red apple now in two equal halves"]}
+    lines:
+      - id: "s05-l01"
+        speaker: "narrator"
+        spans: [{text: "りんご", romaji: "ringo", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "半分", reading: "はんぶん", romaji: "hanbun", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "切ります。", reading: "きります", romaji: "kirimasu."}]
+        spoken: "りんごをはんぶんにきります。"
+        romaji: "ringo o hanbun ni kirimasu."
+        translation_zh_tw: "米娜把蘋果切成兩半。"
+      - id: "s05-l02"
+        speaker: "narrator"
+        spans: [{text: "半分", reading: "はんぶん", romaji: "hanbun", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "ユキ", romaji: "Yuki", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "渡します。", reading: "わたします", romaji: "watashimasu."}]
+        spoken: "はんぶんをユキにわたします。"
+        romaji: "hanbun o Yuki ni watashimasu."
+        translation_zh_tw: "她把一半遞給優希。"
+      - id: "s05-l03"
+        speaker: "narrator"
+        spans: [{text: "りんご", romaji: "ringo", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "半分", reading: "はんぶん", romaji: "hanbun", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "赤くて、", reading: "あかくて", romaji: "akakute,", space_after: true}, {text: "きれい", romaji: "kirei", space_after: true}, {text: "です。", romaji: "desu."}]
+        spoken: "りんごのはんぶんはあかくて、きれいです。"
+        romaji: "ringo no hanbun wa akakute, kirei desu."
+        translation_zh_tw: "半顆蘋果紅紅的，很好看。"
+  - id: "s06"
+    image: "images/0022/s06.webp"
+    visual_zh_tw: "優希接過半顆蘋果微笑，米娜手上保留另一半，兩人站在桌旁。"
+    image_prompt_en: "Same kitchen. Yuki smiles while holding one apple half; Mina holds the matching other half. Both cut faces are visible and equal, natural hands, no text, logo, or watermark."
+    continuity: {characters: ["mina", "yuki"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["two equal apple halves", "two white plates"]}
+    lines:
+      - id: "s06-l01"
+        speaker: "yuki"
+        spans: [{text: "ありがとう。", romaji: "arigatō."}]
+        spoken: "ありがとう。"
+        romaji: "arigatō."
+        translation_zh_tw: "謝謝。"
+      - id: "s06-l02"
+        speaker: "mina"
+        spans: [{text: "一緒", reading: "いっしょ", romaji: "issho", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "食べましょう。", reading: "たべましょう", romaji: "tabemashō."}]
+        spoken: "いっしょにたべましょう。"
+        romaji: "issho ni tabemashō."
+        translation_zh_tw: "一起吃吧。"
+      - id: "s06-l03"
+        speaker: "narrator"
+        spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "と", romaji: "to", space_after: true}, {text: "ユキ", romaji: "Yuki", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "笑います。", reading: "わらいます", romaji: "waraimasu."}]
+        spoken: "ミナとユキはわらいます。"
+        romaji: "Mina to Yuki wa waraimasu."
+        translation_zh_tw: "兩人都笑了。"
+  - id: "s07"
+    image: "images/0022/s07.webp"
+    visual_zh_tw: "桌上兩個白盤子各放半顆紅蘋果，米娜和優希分坐桌子兩旁。"
+    image_prompt_en: "Same table. Each of the two white plates holds exactly one apple half. Mina and Yuki sit on opposite sides and point to their own plates; no text, logo, or watermark."
+    continuity: {characters: ["mina", "yuki"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["one apple half on each plate", "bread and water"]}
+    lines:
+      - id: "s07-l01"
+        speaker: "yuki"
+        spans: [{text: "私", reading: "わたし", romaji: "watashi", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "りんご", romaji: "ringo", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu."}]
+        spoken: "わたしのさらにりんごがあります。"
+        romaji: "watashi no sara ni ringo ga arimasu."
+        translation_zh_tw: "我的盤子裡有蘋果。"
+      - id: "s07-l02"
+        speaker: "mina"
+        spans: [{text: "私", reading: "わたし", romaji: "watashi", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "皿", reading: "さら", romaji: "sara", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "あります。", romaji: "arimasu."}]
+        spoken: "わたしのさらにもあります。"
+        romaji: "watashi no sara ni mo arimasu."
+        translation_zh_tw: "我的盤子裡也有。"
+      - id: "s07-l03"
+        speaker: "narrator"
+        spans: [{text: "パン", romaji: "pan", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "水", reading: "みず", romaji: "mizu", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "机", reading: "つくえ", romaji: "tsukue", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "上", reading: "うえ", romaji: "ue", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "あります。", romaji: "arimasu."}]
+        spoken: "パンもみずもつくえのうえにあります。"
+        romaji: "pan mo mizu mo tsukue no ue ni arimasu."
+        translation_zh_tw: "麵包和水也都在桌上。"
+  - id: "s08"
+    image: "images/0022/s08.webp"
+    visual_zh_tw: "廚房收尾全景，米娜與優希坐在桌旁吃蘋果、麵包並喝水。"
+    image_prompt_en: "Warm closing wide shot of the same kitchen. Mina and Yuki sit at the table, each eating an apple half, with bread and water visible. Keep the two plates distinct; no text, logo, or watermark."
+    continuity: {characters: ["mina", "yuki"], location: "mina_apartment_kitchen", time: "morning", carry_over: ["one apple half per plate", "bread and water"]}
+    lines:
+      - id: "s08-l01"
+        speaker: "narrator"
+        spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "と", romaji: "to", space_after: true}, {text: "ユキ", romaji: "Yuki", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "りんご", romaji: "ringo", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "食べます。", reading: "たべます", romaji: "tabemasu."}]
+        spoken: "ミナとユキはりんごをたべます。"
+        romaji: "Mina to Yuki wa ringo o tabemasu."
+        translation_zh_tw: "兩人吃著蘋果。"
+      - id: "s08-l02"
+        speaker: "narrator"
+        spans: [{text: "楽しい", reading: "たのしい", romaji: "tanoshii", space_after: true}, {text: "朝ご飯", reading: "あさごはん", romaji: "asagohan", space_after: true}, {text: "です。", romaji: "desu."}]
+        spoken: "たのしいあさごはんです。"
+        romaji: "tanoshii asagohan desu."
+        translation_zh_tw: "這是一頓愉快的早餐。"

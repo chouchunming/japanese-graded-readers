@@ -15,13 +15,7 @@ from jgr.manifest import sha256_file
 from jgr.models import BookSpec, BuildManifest, BuildState, Catalog, CatalogEntry, RubySpan
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-BOOK_0001_DIR = (
-    PROJECT_ROOT
-    / "books"
-    / "level-0a"
-    / "batch-0001"
-    / "0001-asa-desu"
-)
+BOOK_0001_DIR = PROJECT_ROOT / "books" / "level-0a" / "batch-0001" / "0001-asa-desu"
 
 BOOK_0001_LINE_ROMAJI = {
     "s01-l01": "asa desu. ima wa shichiji desu. tokei o mite, Mina wa me o akemasu.",
@@ -43,21 +37,80 @@ BOOK_0001_LINE_ROMAJI = {
 }
 
 BOOK_0001_WORDS = {
-    "s01-l01": ("朝", "です。", "今", "は", "七時", "です。", "時計", "を", "見て、", "ミナ", "は", "目", "を", "開けます。"),
+    "s01-l01": (
+        "朝",
+        "です。",
+        "今",
+        "は",
+        "七時",
+        "です。",
+        "時計",
+        "を",
+        "見て、",
+        "ミナ",
+        "は",
+        "目",
+        "を",
+        "開けます。",
+    ),
     "s01-l02": ("おはよう。", "今日", "も", "いい", "朝", "です。"),
-    "s02-l01": ("ミナ", "は", "ベッド", "から", "起きます。", "今日", "も", "仕事", "が", "あります。"),
+    "s02-l01": (
+        "ミナ",
+        "は",
+        "ベッド",
+        "から",
+        "起きます。",
+        "今日",
+        "も",
+        "仕事",
+        "が",
+        "あります。",
+    ),
     "s02-l02": ("水", "も", "飲みます。", "今日", "も", "早く", "起きました。"),
-    "s03-l01": ("カーテン", "と", "窓", "を", "開けます。", "空", "は", "青い", "です。", "いい", "天気", "です。"),
+    "s03-l01": (
+        "カーテン",
+        "と",
+        "窓",
+        "を",
+        "開けます。",
+        "空",
+        "は",
+        "青い",
+        "です。",
+        "いい",
+        "天気",
+        "です。",
+    ),
     "s03-l02": ("青い", "空", "が", "好き", "です。"),
     "s04-l01": ("顔", "を", "洗います。", "白い", "シャツ", "を", "着ます。"),
     "s04-l02": ("ミナ", "は", "元気", "です。"),
-    "s05-l01": ("台所", "で", "パン", "を", "食べます。", "あたたかい", "コーヒー", "も", "飲みます。"),
+    "s05-l01": (
+        "台所",
+        "で",
+        "パン",
+        "を",
+        "食べます。",
+        "あたたかい",
+        "コーヒー",
+        "も",
+        "飲みます。",
+    ),
     "s05-l02": ("おいしい", "です。"),
     "s06-l01": ("お金", "と", "電話", "と", "鍵", "を", "持ちます。"),
     "s06-l02": ("あります。", "大丈夫", "です。", "鞄", "を", "持ちます。"),
     "s07-l01": ("ミナ", "は", "玄関", "で", "靴", "を", "履きます。", "ドア", "を", "閉めます。"),
     "s07-l02": ("いってきます。", "今日", "も", "行きます。"),
-    "s08-l01": ("明るい", "道", "を", "ゆっくり", "歩きます。", "新しい", "日", "が", "始まります。"),
+    "s08-l01": (
+        "明るい",
+        "道",
+        "を",
+        "ゆっくり",
+        "歩きます。",
+        "新しい",
+        "日",
+        "が",
+        "始まります。",
+    ),
     "s08-l02": ("今日", "も", "元気", "に", "行きます。"),
 }
 
@@ -304,9 +357,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "shizukana-toshokan",
         "しずかな としょかん",
-        "assets_ready",
-        "books/level-0a/batch-0002/0014-shizukana-toshokan/manifest.json",
-        "5e7518e2aec7180129fce4a42d9bd108bbb85f7b25c486406e894f3177ba18e1",
+        "youtube_public",
+        "books/level-0a/batch-0002/0014-shizukana-toshokan/manifest-v8.json",
+        "1d0ec9b9b70d4f88fa00b4749b38856df7a6d08e8f72579ac54e6991abcb5c1d",
     ),
     (
         "0015",
@@ -314,9 +367,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "atsui-hi",
         "あつい ひ",
-        "assets_ready",
-        "books/level-0a/batch-0002/0015-atsui-hi/manifest.json",
-        "fdfe9e713d393de9c91693f285b0da28b2fc0a6b1434b509979bc9868c3a9f46",
+        "youtube_public",
+        "books/level-0a/batch-0002/0015-atsui-hi/manifest-v8.json",
+        "b1f9b493b6410ccb0b6e46aa849c6e452c4e0b4d34390a4faea5a4561f36bf20",
     ),
     (
         "0016",
@@ -324,9 +377,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "migi-desu-ka-hidari-desu-ka",
         "みぎですか、ひだりですか",
-        "assets_ready",
-        "books/level-0a/batch-0002/0016-migi-desu-ka-hidari-desu-ka/manifest.json",
-        "9f9d0a7e070582b594084022f985a8393fedd21aa477ad8560192f9f5535512d",
+        "youtube_public",
+        "books/level-0a/batch-0002/0016-migi-desu-ka-hidari-desu-ka/manifest-v8.json",
+        "698aa3657784a6332547a1935fed3c4c657894e0cac73d0543b9f569ee170ae7",
     ),
     (
         "0017",
@@ -334,9 +387,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "atarashii-kutsu",
         "あたらしい くつ",
-        "assets_ready",
-        "books/level-0a/batch-0002/0017-atarashii-kutsu/manifest.json",
-        "fa05fb3f6c0ad2f764e5d31364226ab96665016607a29cba85df7c5cbd22f674",
+        "youtube_public",
+        "books/level-0a/batch-0002/0017-atarashii-kutsu/manifest-v8.json",
+        "2bdb63fe8869033bb378a32d51c8e46e8b60ac97f6baf76e11d9aaa2ca09eb53",
     ),
     (
         "0018",
@@ -344,9 +397,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "omoi-kaban",
         "おもい かばん",
-        "assets_ready",
-        "books/level-0a/batch-0002/0018-omoi-kaban/manifest.json",
-        "eafecf6a079c9364c23640051ff19f3b23e1b0734e28193bd61fac843884fedc",
+        "youtube_public",
+        "books/level-0a/batch-0002/0018-omoi-kaban/manifest-v8.json",
+        "0e4ba887272c5e514fee4bf728f7db72b6dc5387dc7545b55616fc7142d28c50",
     ),
     (
         "0019",
@@ -354,9 +407,9 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "yoru-no-sanpo",
         "よるの さんぽ",
-        "assets_ready",
-        "books/level-0a/batch-0002/0019-yoru-no-sanpo/manifest.json",
-        "8c7f87f49cbe35b4d17b2be38ff76d11f0ff144571c53530f23456dd6f4c2554",
+        "youtube_public",
+        "books/level-0a/batch-0002/0019-yoru-no-sanpo/manifest-v8.json",
+        "94363570990765a733eccffaae95b5b81d15c88e9bd966b3e40f358d4728a3bb",
     ),
     (
         "0020",
@@ -364,9 +417,109 @@ LIBRARY_CATALOG_PROJECTION = (
         "0A",
         "ocha-o-nomimashou",
         "おちゃを のみましょう",
-        "assets_ready",
-        "books/level-0a/batch-0002/0020-ocha-o-nomimashou/manifest.json",
-        "3647d3fd688beae5305551cc239a5bc45b7048a88cf1ad2730c8d7ddda2c0c8d",
+        "youtube_public",
+        "books/level-0a/batch-0002/0020-ocha-o-nomimashou/manifest-v8.json",
+        "c488e4a141a2b7913bdb15c5ac238859a259cbb75e702329949c1a5ca2e3769d",
+    ),
+    (
+        "0021",
+        "batch-0003",
+        "0A",
+        "koppu-ga-arimasu",
+        "コップが あります",
+        "youtube_public",
+        "books/level-0a/batch-0003/0021-koppu-ga-arimasu/manifest-v8.json",
+        "de54454c48ebb2469602800bf6752065c463ec3a8b397e65de77cea998b48283",
+    ),
+    (
+        "0022",
+        "batch-0003",
+        "0A",
+        "ringo-mo-arimasu",
+        "りんごも あります",
+        "youtube_public",
+        "books/level-0a/batch-0003/0022-ringo-mo-arimasu/manifest-v8.json",
+        "9d54c7e11331e0c1bc6142d5cf2fea9ab9562b3fc7a2782bd99ad986b1c62858",
+    ),
+    (
+        "0023",
+        "batch-0003",
+        "0A",
+        "supuun-wa-doko",
+        "スプーンは どこ？",
+        "youtube_public",
+        "books/level-0a/batch-0003/0023-supuun-wa-doko/manifest-v8.json",
+        "da60ebbf2555823667bda410cca3431acc04ebb0b554e33ace035949818b6e93",
+    ),
+    (
+        "0024",
+        "batch-0003",
+        "0A",
+        "yasai-o-araimasu",
+        "やさいを あらいます",
+        "youtube_public",
+        "books/level-0a/batch-0003/0024-yasai-o-araimasu/manifest-v8.json",
+        "5dac6920309fe8ac45662023158de52ee54b8a44a9898bc79bf86a74d313635c",
+    ),
+    (
+        "0025",
+        "batch-0003",
+        "0A",
+        "pan-o-erabimasu",
+        "パンを えらびます",
+        "youtube_public",
+        "books/level-0a/batch-0003/0025-pan-o-erabimasu/manifest-v8.json",
+        "2a80c596302da189571315d7fc31d405852ca6f9efac5ebc5a7a55e8dfcc2ea1",
+    ),
+    (
+        "0026",
+        "batch-0003",
+        "0A",
+        "kotori-no-asa",
+        "ことりの あさ",
+        "final_qc_passed",
+        "books/level-0a/batch-0003/0026-kotori-no-asa/manifest-v8.json",
+        "910f1fdd1d26cae084d806d04bbfbf6548edb979edc781b3b6d871292ad4cd0c",
+    ),
+    (
+        "0027",
+        "batch-0003",
+        "0A",
+        "kouen-e-ikimashou",
+        "こうえんへ いきましょう",
+        "final_qc_passed",
+        "books/level-0a/batch-0003/0027-kouen-e-ikimashou/manifest-v8.json",
+        "3873b9006c441145d3a292f6b834ce8066ec0c4b6da142caf5290bdbb1550419",
+    ),
+    (
+        "0028",
+        "batch-0003",
+        "0A",
+        "basutei-e-ikimashou",
+        "バスていへ いきましょう",
+        "final_qc_passed",
+        "books/level-0a/batch-0003/0028-basutei-e-ikimashou/manifest-v8.json",
+        "bff811704e1d698d420de159451e52ccc24393f541790e73540f37fa9e68e4e6",
+    ),
+    (
+        "0029",
+        "batch-0003",
+        "0A",
+        "kaban-o-mochimashou",
+        "かばんを もちましょう",
+        "final_qc_passed",
+        "books/level-0a/batch-0003/0029-kaban-o-mochimashou/manifest-v8.json",
+        "8fd93b6123e4645d16fc54e0a1eb175e61cab99b467f7fc5ff6a17243fcdcb23",
+    ),
+    (
+        "0030",
+        "batch-0003",
+        "0A",
+        "ame-no-okurimono",
+        "あめの おくりもの",
+        "final_qc_passed",
+        "books/level-0a/batch-0003/0030-ame-no-okurimono/manifest-v8.json",
+        "a72de0c383c2ac7d9834f6ef8a55bd6b69760cc2cb0cc23584c8d4518b65febb",
     ),
 )
 
@@ -381,9 +534,7 @@ VALID_SCHEMA_TWO_CATALOG: dict[str, Any] = {
             "title": "スキーマ2",
             "state": "youtube_public",
             "book_dir": "books/level-0a/batch-0099/0099-schema-two-fixture",
-            "manifest": (
-                "books/level-0a/batch-0099/0099-schema-two-fixture/manifest-v1.json"
-            ),
+            "manifest": ("books/level-0a/batch-0099/0099-schema-two-fixture/manifest-v1.json"),
             "manifest_sha256": "a" * 64,
         }
     ],
@@ -405,8 +556,7 @@ VALID_SCHEMA_TWO_CATALOG_PROJECTION = (
 
 def _catalog_projection(value: dict[str, Any]) -> tuple[tuple[Any, ...], ...]:
     return tuple(
-        tuple(entry.get(field) for field in CATALOG_PROJECTION_FIELDS)
-        for entry in value["books"]
+        tuple(entry.get(field) for field in CATALOG_PROJECTION_FIELDS) for entry in value["books"]
     )
 
 
@@ -459,25 +609,19 @@ def test_book_0001_uses_reviewed_schema_three_alignment() -> None:
         for line_id, line in lines.items()
     } == BOOK_0001_WORDS
 
-    today_units = [
-        span
-        for line in lines.values()
-        for span in line.spans
-        if "今日" in span.text
-    ]
+    today_units = [span for line in lines.values() for span in line.spans if "今日" in span.text]
     assert len(today_units) == 5
     assert all(
-        (span.text, span.reading, span.romaji) == ("今日", "きょう", "kyō")
-        for span in today_units
+        (span.text, span.reading, span.romaji) == ("今日", "きょう", "kyō") for span in today_units
     )
 
     vocabulary = {item.surface: item for item in book.vocabulary}
     assert set(vocabulary) == set(BOOK_0001_VOCABULARY_UNITS)
     for surface, expected_units in BOOK_0001_VOCABULARY_UNITS.items():
         item = vocabulary[surface]
-        assert tuple(
-            (span.text, span.reading, span.romaji) for span in item.spans
-        ) == expected_units
+        assert (
+            tuple((span.text, span.reading, span.romaji) for span in item.spans) == expected_units
+        )
         assert "".join(span.text for span in item.spans) == item.surface
         assert compose_spoken_text(item.spans) == item.reading
         assert compose_romaji(item.spans) == item.romaji
@@ -485,21 +629,16 @@ def test_book_0001_uses_reviewed_schema_three_alignment() -> None:
 
 
 def test_book_0002_uses_reviewed_schema_three_alignment() -> None:
-    book = load_book(
-        PROJECT_ROOT / "books/level-0a/batch-0001/0002-aoi-kasa/book.yaml"
-    )
+    book = load_book(PROJECT_ROOT / "books/level-0a/batch-0001/0002-aoi-kasa/book.yaml")
     assert book.schema_version == 3
     assert "白色記號" in book.summary_zh_tw
     assert "黃色記號" not in book.summary_zh_tw
     assert all(
-        compose_spoken_text(line.spans) == line.spoken
-        and compose_romaji(line.spans) == line.romaji
+        compose_spoken_text(line.spans) == line.spoken and compose_romaji(line.spans) == line.romaji
         for scene in book.scenes
         for line in scene.lines
     )
-    s04_l01 = next(
-        line for scene in book.scenes for line in scene.lines if line.id == "s04-l01"
-    )
+    s04_l01 = next(line for scene in book.scenes for line in scene.lines if line.id == "s04-l01")
     assert s04_l01.display_text == "ケンは入口で雨を見ています。かさはありません。"
     assert s04_l01.spoken == "ケンはいりぐちであめをみています。かさはありません。"
     assert s04_l01.romaji == "Ken wa iriguchi de ame o mite imasu. kasa wa arimasen."
@@ -543,7 +682,9 @@ def test_schema_three_requires_reading_on_every_kanji_story_and_vocabulary_unit(
         value["vocabulary"][0]["spans"][0].pop("reading")
         value["vocabulary"][0]["reading"] = "時けい"
 
-    with pytest.raises(ValidationError, match="schema 3 requires readings on kanji alignment units"):
+    with pytest.raises(
+        ValidationError, match="schema 3 requires readings on kanji alignment units"
+    ):
         BookSpec.model_validate(value)
 
 
@@ -564,7 +705,9 @@ def test_schema_three_alignment_validator_rejects_constructed_blank_kanji_readin
     else:
         item = book.vocabulary[0]
         span = item.spans[0].model_copy(update={"reading": " "})
-        invalid_item = item.model_copy(update={"reading": " けい", "spans": (span, *item.spans[1:])})
+        invalid_item = item.model_copy(
+            update={"reading": " けい", "spans": (span, *item.spans[1:])}
+        )
         invalid = book.model_copy(update={"vocabulary": (invalid_item, *book.vocabulary[1:])})
 
     with pytest.raises(ValueError, match="schema 3 requires readings on kanji alignment units"):
@@ -817,6 +960,8 @@ def test_schema_export_is_stable_and_detects_drift(tmp_path: Path) -> None:
     assert [path.name for path in written] == [
         "book.schema.json",
         "catalog.schema.json",
+        "curriculum-batch.schema.json",
+        "curriculum-master.schema.json",
         "manifest.schema.json",
     ]
     assert check_schemas(tmp_path) is True
@@ -834,7 +979,7 @@ def test_committed_schema_one_manifests_keep_legacy_revision_defaults() -> None:
     project_root = Path(__file__).resolve().parents[1]
     manifest_paths = sorted(project_root.glob("books/**/manifest.json"))
 
-    assert len(manifest_paths) == 20
+    assert len(manifest_paths) == 30
     for manifest_path in manifest_paths:
         manifest = BuildManifest.model_validate_json(manifest_path.read_text(encoding="utf-8"))
         assert manifest.schema_version == 1
@@ -948,7 +1093,7 @@ def test_committed_catalog_entries_have_truthful_revision_tracking() -> None:
     _assert_catalog_projection(raw_catalog, LIBRARY_CATALOG_PROJECTION)
 
     catalog = Catalog.model_validate(raw_catalog)
-    assert [entry.id for entry in catalog.books] == [f"{index:04}" for index in range(1, 21)]
+    assert [entry.id for entry in catalog.books] == [f"{index:04}" for index in range(1, 31)]
     for entry in catalog.books:
         if entry.manifest is None:
             assert entry.state is BuildState.CONTENT_VALIDATED

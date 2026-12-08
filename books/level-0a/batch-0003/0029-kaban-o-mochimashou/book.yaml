@@ -1,0 +1,94 @@
+schema_version: 3
+id: "0029"
+batch: "batch-0003"
+level: "0A"
+slug: "kaban-o-mochimashou"
+title: "かばんを もちましょう"
+summary_zh_tw: "米娜準備去公園，把水、本和毛巾逐一放進包包，檢查後帶著出門。"
+speakers: ["narrator", "mina", "ken"]
+vocabulary:
+  - {surface: "鞄", reading: "かばん", romaji: "kaban", lemma: "鞄", translation_zh_tw: "包包", scene_id: "s01", spans: [{text: "鞄", reading: "かばん", romaji: "kaban"}]}
+  - {surface: "水", reading: "みず", romaji: "mizu", lemma: "水", translation_zh_tw: "水", scene_id: "s02", spans: [{text: "水", reading: "みず", romaji: "mizu"}]}
+  - {surface: "本", reading: "ほん", romaji: "hon", lemma: "本", translation_zh_tw: "書", scene_id: "s03", spans: [{text: "本", reading: "ほん", romaji: "hon"}]}
+  - {surface: "タオル", reading: "たおる", romaji: "taoru", lemma: "タオル", translation_zh_tw: "毛巾", scene_id: "s04", spans: [{text: "タオル", reading: "たおる", romaji: "taoru"}]}
+  - {surface: "入れます", reading: "いれます", romaji: "iremasu", lemma: "入れる", translation_zh_tw: "放入", scene_id: "s02", spans: [{text: "入れます", reading: "いれます", romaji: "iremasu"}]}
+lexical_exceptions:
+  - {lemma: "鞄", reason: "藍色肩背包從空包近景到裝好出門一路持續可見", supporting_scene_ids: ["s01", "s02", "s03", "s04", "s05", "s06", "s07", "s08"]}
+  - {lemma: "タオル", reason: "白色毛巾先攤在桌上，再折好放入藍色包包", supporting_scene_ids: ["s01", "s04", "s05"]}
+  - {lemma: "入れる", reason: "桌上物品先完整呈現，接著水瓶、書與毛巾逐幕移入敞開的包包", supporting_scene_ids: ["s01", "s02", "s03", "s04"]}
+  - {lemma: "物", reason: "包包旁的水瓶、書與毛巾三件物品在桌上清楚可見", supporting_scene_ids: ["s01"]}
+  - {lemma: "となり", reason: "水瓶與綠色書在敞開包包內並排，位置關係清楚", supporting_scene_ids: ["s03"]}
+  - {lemma: "つ", reason: "包包俯視近景清楚顯示水瓶、書與毛巾三件物品", supporting_scene_ids: ["s06"]}
+scenes:
+  - id: "s01"
+    image: "images/0029/s01.webp"
+    visual_zh_tw: "米娜家中桌面整理場景，敞開的藍色包包旁整齊放著水瓶、一本書和白毛巾。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, 16:9. In Mina's apartment, an open blue shoulder bag sits on a low table beside exactly one clear water bottle, one plain book, and one folded white towel. Adult Mina in mustard cardigan, ivory top, and navy trousers stands beside it. No readable text, logos, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_table", time: "morning", character_details: ["mustard cardigan", "ivory top", "navy trousers"], location_details: ["open blue shoulder bag", "clear water bottle", "plain book", "white towel"]}
+    lines:
+      - {id: "s01-l01", speaker: "narrator", spans: [{text: "机", reading: "つくえ", romaji: "tsukue", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "青い", reading: "あおい", romaji: "aoi", space_after: true}, {text: "鞄", reading: "かばん", romaji: "kaban", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "つくえにあおいかばんがあります。", romaji: "tsukue ni aoi kaban ga arimasu.", translation_zh_tw: "桌上有一個藍色包包。"}
+      - {id: "s01-l02", speaker: "narrator", spans: [{text: "鞄", reading: "かばん", romaji: "kaban", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "まだ", romaji: "mada", space_after: true}, {text: "空", reading: "から", romaji: "kara", space_after: true}, {text: "です。", romaji: "desu."}], spoken: "かばんはまだからです。", romaji: "kaban wa mada kara desu.", translation_zh_tw: "包包還是空的。"}
+      - {id: "s01-l03", speaker: "mina", spans: [{text: "公園", reading: "こうえん", romaji: "kōen", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "物", reading: "もの", romaji: "mono", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "入れましょう。", reading: "いれましょう", romaji: "iremashō."}], spoken: "こうえんのものをいれましょう。", romaji: "kōen no mono o iremashō.", translation_zh_tw: "把去公園要用的東西放進去吧。"}
+  - id: "s02"
+    image: "images/0029/s02.webp"
+    visual_zh_tw: "桌上近景，米娜雙手把透明水瓶直立放入敞開的藍色包包。"
+    image_prompt_en: "Same table and bag. Mina uses both hands to place the single clear water bottle upright inside the open blue shoulder bag; book and towel remain on table. Natural hands, no text, logos, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_table", time: "morning", carry_over: ["open blue bag", "book and towel on table", "water bottle moves into bag"]}
+    lines:
+      - {id: "s02-l01", speaker: "narrator", spans: [{text: "水", reading: "みず", romaji: "mizu", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "机", reading: "つくえ", romaji: "tsukue", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "上", reading: "うえ", romaji: "ue", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "みずはつくえのうえにあります。", romaji: "mizu wa tsukue no ue ni arimasu.", translation_zh_tw: "水在桌上。"}
+      - {id: "s02-l02", speaker: "mina", spans: [{text: "水", reading: "みず", romaji: "mizu", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "鞄", reading: "かばん", romaji: "kaban", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "入れます。", reading: "いれます", romaji: "iremasu."}], spoken: "みずをかばんにいれます。", romaji: "mizu o kaban ni iremasu.", translation_zh_tw: "把水放進包包。"}
+      - {id: "s02-l03", speaker: "narrator", spans: [{text: "水", reading: "みず", romaji: "mizu", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "鞄", reading: "かばん", romaji: "kaban", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "中", reading: "なか", romaji: "naka", space_after: true}, {text: "です。", romaji: "desu."}], spoken: "みずはかばんのなかです。", romaji: "mizu wa kaban no naka desu.", translation_zh_tw: "水在包包裡了。"}
+  - id: "s03"
+    image: "images/0029/s03.webp"
+    visual_zh_tw: "米娜把一本沒有文字封面的綠色書放入藍色包包，水瓶仍直立在包內。"
+    image_prompt_en: "Same table. Mina places one plain green book with no cover text into the open blue bag beside the upright water bottle; white towel remains on table. No logos or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_table", time: "morning", carry_over: ["water bottle inside bag", "white towel on table", "green book moves into bag"]}
+    lines:
+      - {id: "s03-l01", speaker: "narrator", spans: [{text: "緑", reading: "みどり", romaji: "midori", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "本", reading: "ほん", romaji: "hon", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "みどりのほんもあります。", romaji: "midori no hon mo arimasu.", translation_zh_tw: "還有一本綠色的書。"}
+      - {id: "s03-l02", speaker: "mina", spans: [{text: "本", reading: "ほん", romaji: "hon", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "鞄", reading: "かばん", romaji: "kaban", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "入れます。", reading: "いれます", romaji: "iremasu."}], spoken: "ほんもかばんにいれます。", romaji: "hon mo kaban ni iremasu.", translation_zh_tw: "書也放進包包。"}
+      - {id: "s03-l03", speaker: "narrator", spans: [{text: "水", reading: "みず", romaji: "mizu", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "となり", romaji: "tonari", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "本", reading: "ほん", romaji: "hon", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "みずのとなりにほんがあります。", romaji: "mizu no tonari ni hon ga arimasu.", translation_zh_tw: "書在水的旁邊。"}
+  - id: "s04"
+    image: "images/0029/s04.webp"
+    visual_zh_tw: "米娜折好白色毛巾並放進藍色包包最上方，包內可見水瓶和綠色書。"
+    image_prompt_en: "Same bag. Mina folds the white towel and places it on top of the visible water bottle and green book inside the blue bag. Clear layered object positions, no text, logos, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_table", time: "morning", carry_over: ["water and green book in bag", "white towel moves onto top layer"]}
+    lines:
+      - {id: "s04-l01", speaker: "narrator", spans: [{text: "白い", reading: "しろい", romaji: "shiroi", space_after: true}, {text: "タオル", reading: "たおる", romaji: "taoru", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "しろいたおるがあります。", romaji: "shiroi taoru ga arimasu.", translation_zh_tw: "有一條白色毛巾。"}
+      - {id: "s04-l02", speaker: "mina", spans: [{text: "タオル", reading: "たおる", romaji: "taoru", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "鞄", reading: "かばん", romaji: "kaban", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "入れます。", reading: "いれます", romaji: "iremasu."}], spoken: "たおるもかばんにいれます。", romaji: "taoru mo kaban ni iremasu.", translation_zh_tw: "毛巾也放進包包。"}
+      - {id: "s04-l03", speaker: "narrator", spans: [{text: "タオル", reading: "たおる", romaji: "taoru", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "本", reading: "ほん", romaji: "hon", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "上", reading: "うえ", romaji: "ue", space_after: true}, {text: "です。", romaji: "desu."}], spoken: "たおるはほんのうえです。", romaji: "taoru wa hon no ue desu.", translation_zh_tw: "毛巾在書上面。"}
+  - id: "s05"
+    image: "images/0029/s05.webp"
+    visual_zh_tw: "敞開包包內的俯視近景，水瓶、綠色書與白毛巾排列清楚，米娜逐一確認。"
+    image_prompt_en: "Top-down close view into the open blue bag: exactly one water bottle, one green book, and one folded white towel are neatly visible while Mina points to each item. No text, logos, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_table", time: "morning", carry_over: ["water bottle", "green book", "white towel inside bag"]}
+    lines:
+      - {id: "s05-l01", speaker: "mina", spans: [{text: "鞄", reading: "かばん", romaji: "kaban", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "中", reading: "なか", romaji: "naka", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "水", reading: "みず", romaji: "mizu", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "かばんのなかにみずがあります。", romaji: "kaban no naka ni mizu ga arimasu.", translation_zh_tw: "包包裡有水。"}
+      - {id: "s05-l02", speaker: "mina", spans: [{text: "鞄", reading: "かばん", romaji: "kaban", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "中", reading: "なか", romaji: "naka", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "本", reading: "ほん", romaji: "hon", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "かばんのなかにほんもあります。", romaji: "kaban no naka ni hon mo arimasu.", translation_zh_tw: "包包裡也有書。"}
+      - {id: "s05-l03", speaker: "mina", spans: [{text: "鞄", reading: "かばん", romaji: "kaban", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "中", reading: "なか", romaji: "naka", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "タオル", reading: "たおる", romaji: "taoru", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "かばんのなかにたおるもあります。", romaji: "kaban no naka ni taoru mo arimasu.", translation_zh_tw: "包包裡也有毛巾。"}
+  - id: "s06"
+    image: "images/0029/s06.webp"
+    visual_zh_tw: "米娜拉上藍色包包拉鍊，再把肩帶背到右肩，桌面已淨空。"
+    image_prompt_en: "Mina closes the blue shoulder bag and puts its strap over her right shoulder; the table is now clear. Natural adult hands and full upper body, no text, logos, or watermark."
+    continuity: {characters: ["mina"], location: "mina_apartment_table", time: "morning", carry_over: ["all three items inside closed blue bag"]}
+    lines:
+      - {id: "s06-l01", speaker: "narrator", spans: [{text: "鞄", reading: "かばん", romaji: "kaban", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "三つ", reading: "みっつ", romaji: "mittsu", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "かばんにみっつあります。", romaji: "kaban ni mittsu arimasu.", translation_zh_tw: "包包裡有三樣東西。"}
+      - {id: "s06-l02", speaker: "narrator", spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "鞄", reading: "かばん", romaji: "kaban", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "閉めます。", reading: "しめます", romaji: "shimemasu."}], spoken: "ミナはかばんをしめます。", romaji: "Mina wa kaban o shimemasu.", translation_zh_tw: "米娜把包包關好。"}
+      - {id: "s06-l03", speaker: "mina", spans: [{text: "鞄", reading: "かばん", romaji: "kaban", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "持ちましょう。", reading: "もちましょう", romaji: "mochimashō."}], spoken: "かばんをもちましょう。", romaji: "kaban o mochimashō.", translation_zh_tw: "帶著包包吧。"}
+  - id: "s07"
+    image: "images/0029/s07.webp"
+    visual_zh_tw: "玄關全身畫面，米娜背著關好的藍色包包穿鞋，健在門外等候。"
+    image_prompt_en: "Full-body entryway scene. Mina wears the closed blue bag over her shoulder and puts on shoes; adult Ken in a moss-green overshirt, beige T-shirt, and charcoal trousers waits outside the open door. Feet fully visible, no text, logos, or watermark."
+    continuity: {characters: ["mina", "ken"], location: "mina_entryway", time: "morning", carry_over: ["closed blue bag on Mina's shoulder"], character_details: ["Ken moss-green overshirt and charcoal trousers"]}
+    lines:
+      - {id: "s07-l01", speaker: "narrator", spans: [{text: "ドア", romaji: "doa", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "外", reading: "そと", romaji: "soto", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "ケン", romaji: "Ken", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "います。", romaji: "imasu."}], spoken: "ドアのそとにケンがいます。", romaji: "doa no soto ni Ken ga imasu.", translation_zh_tw: "健在門外。"}
+      - {id: "s07-l02", speaker: "ken", spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "さん、", romaji: "san,", space_after: true}, {text: "行きましょう。", reading: "いきましょう", romaji: "ikimashō."}], spoken: "ミナさん、いきましょう。", romaji: "Mina san, ikimashō.", translation_zh_tw: "米娜，走吧。"}
+      - {id: "s07-l03", speaker: "mina", spans: [{text: "はい、", romaji: "hai,", space_after: true}, {text: "鞄", reading: "かばん", romaji: "kaban", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "はい、かばんもあります。", romaji: "hai, kaban mo arimasu.", translation_zh_tw: "好，包包也帶了。"}
+  - id: "s08"
+    image: "images/0029/s08.webp"
+    visual_zh_tw: "米娜與健沿住宅道路走向遠方公園，米娜背著藍色包包，兩人雙腳完整可見。"
+    image_prompt_en: "Warm closing wide shot. Mina and Ken walk along a residential path toward distant green park trees; Mina carries the closed blue shoulder bag. Full bodies and feet visible, no text, logos, or watermark."
+    continuity: {characters: ["mina", "ken"], location: "residential_path_to_park", time: "morning", carry_over: ["blue bag with water book towel", "same wardrobes"]}
+    lines:
+      - {id: "s08-l01", speaker: "narrator", spans: [{text: "ミナ", romaji: "Mina", space_after: true}, {text: "と", romaji: "to", space_after: true}, {text: "ケン", romaji: "Ken", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "歩きます。", reading: "あるきます", romaji: "arukimasu."}], spoken: "ミナとケンはあるきます。", romaji: "Mina to Ken wa arukimasu.", translation_zh_tw: "米娜和健往前走。"}
+      - {id: "s08-l02", speaker: "narrator", spans: [{text: "青い", reading: "あおい", romaji: "aoi", space_after: true}, {text: "鞄", reading: "かばん", romaji: "kaban", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "持ちます。", reading: "もちます", romaji: "mochimasu."}], spoken: "あおいかばんをもちます。", romaji: "aoi kaban o mochimasu.", translation_zh_tw: "米娜帶著藍色包包。"}
+      - {id: "s08-l03", speaker: "mina", spans: [{text: "公園", reading: "こうえん", romaji: "kōen", space_after: true}, {text: "へ", romaji: "e", space_after: true}, {text: "行きましょう。", reading: "いきましょう", romaji: "ikimashō."}], spoken: "こうえんへいきましょう。", romaji: "kōen e ikimashō.", translation_zh_tw: "去公園吧。"}

@@ -1,0 +1,254 @@
+{
+  "$defs": {
+    "DetailedBookPlan": {
+      "additionalProperties": false,
+      "properties": {
+        "expected_character_max": {
+          "maximum": 400,
+          "minimum": 200,
+          "title": "Expected Character Max",
+          "type": "integer"
+        },
+        "expected_character_min": {
+          "maximum": 400,
+          "minimum": 200,
+          "title": "Expected Character Min",
+          "type": "integer"
+        },
+        "id": {
+          "pattern": "^\\d{4}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "known_words": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Known Words",
+          "type": "array"
+        },
+        "lexical_exceptions": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/PlannedLexicalException"
+          },
+          "title": "Lexical Exceptions",
+          "type": "array"
+        },
+        "nearby_book_relation": {
+          "title": "Nearby Book Relation",
+          "type": "string"
+        },
+        "new_grammar_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 1,
+          "title": "New Grammar Ids",
+          "type": "array"
+        },
+        "originality_note": {
+          "title": "Originality Note",
+          "type": "string"
+        },
+        "planned_characters": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Planned Characters",
+          "type": "array"
+        },
+        "planned_locations": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Planned Locations",
+          "type": "array"
+        },
+        "primary_communicative_function": {
+          "title": "Primary Communicative Function",
+          "type": "string"
+        },
+        "reviewed_grammar_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3,
+          "minItems": 1,
+          "title": "Reviewed Grammar Ids",
+          "type": "array"
+        },
+        "risks": {
+          "$ref": "#/$defs/PlanningRisks"
+        },
+        "scene_beats": {
+          "items": {
+            "$ref": "#/$defs/SceneBeat"
+          },
+          "maxItems": 12,
+          "minItems": 8,
+          "title": "Scene Beats",
+          "type": "array"
+        },
+        "summary_zh_tw": {
+          "title": "Summary Zh Tw",
+          "type": "string"
+        },
+        "vocabulary_review": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 6,
+          "minItems": 4,
+          "title": "Vocabulary Review",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "summary_zh_tw",
+        "scene_beats",
+        "primary_communicative_function",
+        "vocabulary_review",
+        "known_words",
+        "new_grammar_ids",
+        "reviewed_grammar_ids",
+        "planned_characters",
+        "planned_locations",
+        "expected_character_min",
+        "expected_character_max",
+        "nearby_book_relation",
+        "risks",
+        "originality_note"
+      ],
+      "title": "DetailedBookPlan",
+      "type": "object"
+    },
+    "PlannedLexicalException": {
+      "additionalProperties": false,
+      "properties": {
+        "lemma": {
+          "title": "Lemma",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "supporting_scene_ids": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Supporting Scene Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "lemma",
+        "reason",
+        "supporting_scene_ids"
+      ],
+      "title": "PlannedLexicalException",
+      "type": "object"
+    },
+    "PlanningRisks": {
+      "additionalProperties": false,
+      "properties": {
+        "culture": {
+          "title": "Culture",
+          "type": "string"
+        },
+        "image": {
+          "title": "Image",
+          "type": "string"
+        },
+        "language": {
+          "title": "Language",
+          "type": "string"
+        },
+        "pronunciation": {
+          "title": "Pronunciation",
+          "type": "string"
+        }
+      },
+      "required": [
+        "language",
+        "pronunciation",
+        "image",
+        "culture"
+      ],
+      "title": "PlanningRisks",
+      "type": "object"
+    },
+    "SceneBeat": {
+      "additionalProperties": false,
+      "properties": {
+        "beat_zh_tw": {
+          "title": "Beat Zh Tw",
+          "type": "string"
+        },
+        "scene_id": {
+          "pattern": "^s(?:0[1-9]|1[0-2])$",
+          "title": "Scene Id",
+          "type": "string"
+        },
+        "visual_anchor": {
+          "title": "Visual Anchor",
+          "type": "string"
+        }
+      },
+      "required": [
+        "scene_id",
+        "beat_zh_tw",
+        "visual_anchor"
+      ],
+      "title": "SceneBeat",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "batch": {
+      "pattern": "^\\d{4}$",
+      "title": "Batch",
+      "type": "string"
+    },
+    "books": {
+      "items": {
+        "$ref": "#/$defs/DetailedBookPlan"
+      },
+      "maxItems": 10,
+      "minItems": 10,
+      "title": "Books",
+      "type": "array"
+    },
+    "range_end": {
+      "pattern": "^\\d{4}$",
+      "title": "Range End",
+      "type": "string"
+    },
+    "range_start": {
+      "pattern": "^\\d{4}$",
+      "title": "Range Start",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "batch",
+    "range_start",
+    "range_end",
+    "books"
+  ],
+  "title": "DetailedBatch",
+  "type": "object"
+}

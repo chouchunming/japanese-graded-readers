@@ -17,6 +17,17 @@ from jgr.audition import (
     render_audition_video,
     write_card_sequence,
 )
+from jgr.curriculum import (
+    CurriculumIssue,
+    CurriculumReport,
+    load_level_zero_curriculum,
+    validate_level_zero_curriculum,
+)
+from jgr.curriculum_render import (
+    CurriculumValidationError,
+    build_curriculum_outputs,
+    check_curriculum_outputs,
+)
 from jgr.export import export_book
 from jgr.io import check_schemas, dump_stable_json, load_book, write_stable_json
 from jgr.levels import load_level_profile
@@ -49,6 +60,7 @@ audio_app = typer.Typer(help="Build and inspect deterministic audiobook audio.")
 render_app = typer.Typer(help="Render deterministic audiobook frames.")
 media_app = typer.Typer(help="Build reproducible versioned book media.")
 youtube_app = typer.Typer(help="Assemble verified YouTube upload bundles.")
+curriculum_app = typer.Typer(help="Validate and generate the Level 0 curriculum.")
 app.add_typer(schema_app, name="schema")
 app.add_typer(manifest_app, name="manifest")
 app.add_typer(batch_app, name="batch")
@@ -57,6 +69,7 @@ app.add_typer(audio_app, name="audio")
 app.add_typer(render_app, name="render")
 app.add_typer(media_app, name="media")
 app.add_typer(youtube_app, name="youtube")
+app.add_typer(curriculum_app, name="curriculum")
 
 
 ProjectRootOption = Annotated[
@@ -116,6 +129,25 @@ def _report_payload(book_id: str, report: ValidationReport) -> dict[str, Any]:
         "warnings": [issue.model_dump(mode="json") for issue in report.warnings],
         "human_review_required": report.human_review_required,
         "review_notes": list(report.review_notes),
+    }
+
+
+def _curriculum_issue_payload(issue: CurriculumIssue) -> dict[str, Any]:
+    return {
+        "code": issue.code,
+        "message": issue.message,
+        "book_ids": list(issue.book_ids),
+        "source": issue.source,
+    }
+
+
+def _curriculum_report_payload(report: CurriculumReport) -> dict[str, Any]:
+    return {
+        "valid": report.valid,
+        "master_books": report.master_book_count,
+        "detailed_books": report.detailed_book_count,
+        "errors": [_curriculum_issue_payload(issue) for issue in report.errors],
+        "warnings": [_curriculum_issue_payload(issue) for issue in report.warnings],
     }
 
 
@@ -345,6 +377,71 @@ def export_command(
         json_output=json_output,
         human="\n".join(relative),
     )
+
+
+@curriculum_app.command("validate")
+def curriculum_validate_command(
+    project_root: ProjectRootOption = DEFAULT_PROJECT_ROOT,
+    json_output: JsonOption = False,
+) -> None:
+    project_root = project_root.resolve(strict=True)
+    corpus = load_level_zero_curriculum(project_root / "curriculum/level-0")
+    report = validate_level_zero_curriculum(corpus, project_root=project_root)
+    _emit(
+        _curriculum_report_payload(report),
+        json_output=json_output,
+        human=(
+            f"{'VALID' if report.valid else 'INVALID'}: "
+            f"{report.master_book_count} master books, "
+            f"{report.detailed_book_count} detailed books"
+        ),
+    )
+    if not report.valid:
+        raise typer.Exit(code=1)
+
+
+@curriculum_app.command("generate")
+def curriculum_generate_command(
+    project_root: ProjectRootOption = DEFAULT_PROJECT_ROOT,
+    check: Annotated[
+        bool,
+        typer.Option("--check", help="Check generated curriculum drift without writing."),
+    ] = False,
+    json_output: JsonOption = False,
+) -> None:
+    project_root = project_root.resolve(strict=True)
+    try:
+        result = (
+            check_curriculum_outputs(project_root)
+            if check
+            else build_curriculum_outputs(project_root)
+        )
+    except CurriculumValidationError as error:
+        payload = _curriculum_report_payload(error.report)
+        payload["current"] = False
+        payload["paths"] = []
+        _emit(
+            payload,
+            json_output=json_output,
+            human="Curriculum is invalid; generated outputs were not changed",
+        )
+        raise typer.Exit(code=1) from None
+    paths = [path.relative_to(project_root).as_posix() for path in result.paths]
+    payload = {
+        **_curriculum_report_payload(result.report),
+        "current": result.current,
+        "paths": paths,
+    }
+    _emit(
+        payload,
+        json_output=json_output,
+        human=(
+            f"Curriculum outputs are {'current' if result.current else 'drifted'}: "
+            + ", ".join(paths)
+        ),
+    )
+    if not result.current:
+        raise typer.Exit(code=1)
 
 
 @schema_app.command("check")

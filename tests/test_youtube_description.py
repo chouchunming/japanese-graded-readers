@@ -31,6 +31,16 @@ BOOK_METADATA = {
     "0018": ("batch-0002", "0018-omoi-kaban", "v8", "おもい かばん"),
     "0019": ("batch-0002", "0019-yoru-no-sanpo", "v8", "よるの さんぽ"),
     "0020": ("batch-0002", "0020-ocha-o-nomimashou", "v8", "おちゃを のみましょう"),
+    "0021": ("batch-0003", "0021-koppu-ga-arimasu", "v8", "コップが あります"),
+    "0022": ("batch-0003", "0022-ringo-mo-arimasu", "v8", "りんごも あります"),
+    "0023": ("batch-0003", "0023-supuun-wa-doko", "v8", "スプーンは どこ？"),
+    "0024": ("batch-0003", "0024-yasai-o-araimasu", "v8", "やさいを あらいます"),
+    "0025": ("batch-0003", "0025-pan-o-erabimasu", "v8", "パンを えらびます"),
+    "0026": ("batch-0003", "0026-kotori-no-asa", "v8", "ことりの あさ"),
+    "0027": ("batch-0003", "0027-kouen-e-ikimashou", "v8", "こうえんへ いきましょう"),
+    "0028": ("batch-0003", "0028-basutei-e-ikimashou", "v8", "バスていへ いきましょう"),
+    "0029": ("batch-0003", "0029-kaban-o-mochimashou", "v8", "かばんを もちましょう"),
+    "0030": ("batch-0003", "0030-ame-no-okurimono", "v8", "あめの おくりもの"),
 }
 
 FORBIDDEN_PUBLIC_MARKERS = (

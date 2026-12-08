@@ -1,0 +1,91 @@
+schema_version: 3
+id: "0026"
+batch: "batch-0003"
+level: "0A"
+slug: "kotori-no-asa"
+title: "ことりの あさ"
+summary_zh_tw: "優希在公園觀察一隻小鳥醒來、喝水、吃種子，再飛上樹唱歌。"
+speakers: ["narrator", "yuki"]
+vocabulary:
+  - {surface: "鳥", reading: "とり", romaji: "tori", lemma: "鳥", translation_zh_tw: "鳥", scene_id: "s01", spans: [{text: "鳥", reading: "とり", romaji: "tori"}]}
+  - {surface: "水", reading: "みず", romaji: "mizu", lemma: "水", translation_zh_tw: "水", scene_id: "s03", spans: [{text: "水", reading: "みず", romaji: "mizu"}]}
+  - {surface: "種", reading: "たね", romaji: "tane", lemma: "種", translation_zh_tw: "種子", scene_id: "s04", spans: [{text: "種", reading: "たね", romaji: "tane"}]}
+  - {surface: "木", reading: "き", romaji: "ki", lemma: "木", translation_zh_tw: "樹", scene_id: "s01", spans: [{text: "木", reading: "き", romaji: "ki"}]}
+  - {surface: "飛びます", reading: "とびます", romaji: "tobimasu", lemma: "飛ぶ", translation_zh_tw: "飛", scene_id: "s05", spans: [{text: "飛びます", reading: "とびます", romaji: "tobimasu"}]}
+lexical_exceptions:
+  - {lemma: "種", reason: "淺色地面上的種子近景清楚，鳥啄食後數量減少", supporting_scene_ids: ["s04", "s07"]}
+  - {lemma: "飛ぶ", reason: "鳥從地面到低樹枝、再到天空的移動連續可見", supporting_scene_ids: ["s05", "s08"]}
+  - {lemma: "近く", reason: "小鳥與淺水盤同框，距離關係可直接判讀", supporting_scene_ids: ["s03"]}
+scenes:
+  - id: "s01"
+    image: "images/0026/s01.webp"
+    visual_zh_tw: "清晨公園全景，優希站在小樹旁，一隻棕色小鳥停在低樹枝上。"
+    image_prompt_en: "Original warm Japanese lifestyle editorial illustration, 16:9. Early morning park; adult Yuki in a blue-gray coat, pale-blue blouse, and cream trousers stands beside one small tree, one brown sparrow rests on a low branch. No text, logos, or watermark."
+    continuity: {characters: ["yuki"], location: "riverside_park", time: "early_morning", character_details: ["blue-gray coat", "pale-blue blouse", "cream trousers"], location_details: ["small tree", "shallow water dish", "pale path"]}
+    lines:
+      - {id: "s01-l01", speaker: "narrator", spans: [{text: "静かな", reading: "しずかな", romaji: "shizukana", space_after: true}, {text: "朝", reading: "あさ", romaji: "asa", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "公園", reading: "こうえん", romaji: "kōen", space_after: true}, {text: "です。", romaji: "desu."}], spoken: "しずかなあさのこうえんです。", romaji: "shizukana asa no kōen desu.", translation_zh_tw: "這是安靜的晨間公園。"}
+      - {id: "s01-l02", speaker: "narrator", spans: [{text: "小さい", reading: "ちいさい", romaji: "chiisai", space_after: true}, {text: "木", reading: "き", romaji: "ki", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "小さい", reading: "ちいさい", romaji: "chiisai", space_after: true}, {text: "鳥", reading: "とり", romaji: "tori", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "います。", romaji: "imasu."}], spoken: "ちいさいきにちいさいとりがいます。", romaji: "chiisai ki ni chiisai tori ga imasu.", translation_zh_tw: "小樹上有一隻小鳥。"}
+      - {id: "s01-l03", speaker: "narrator", spans: [{text: "ユキ", romaji: "Yuki", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "公園", reading: "こうえん", romaji: "kōen", space_after: true}, {text: "で", romaji: "de", space_after: true}, {text: "鳥", reading: "とり", romaji: "tori", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "見ます。", reading: "みます", romaji: "mimasu."}], spoken: "ユキはこうえんでとりをみます。", romaji: "Yuki wa kōen de tori o mimasu.", translation_zh_tw: "優希在公園看著小鳥。"}
+  - id: "s02"
+    image: "images/0026/s02.webp"
+    visual_zh_tw: "低樹枝近景，小鳥睜開眼睛並站起來，優希在樹下安靜看著。"
+    image_prompt_en: "Same park, tree, bird, and Yuki. Close medium shot: the sparrow opens its eyes and stands upright on the low branch while Yuki watches below. No text, logos, or watermark."
+    continuity: {characters: ["yuki"], location: "riverside_park_small_tree", time: "early_morning", carry_over: ["same sparrow", "same low branch", "same wardrobe"]}
+    lines:
+      - {id: "s02-l01", speaker: "narrator", spans: [{text: "鳥", reading: "とり", romaji: "tori", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "ゆっくり", romaji: "yukkuri", space_after: true}, {text: "起きます。", reading: "おきます", romaji: "okimasu."}], spoken: "とりがゆっくりおきます。", romaji: "tori ga yukkuri okimasu.", translation_zh_tw: "小鳥慢慢醒來。"}
+      - {id: "s02-l02", speaker: "narrator", spans: [{text: "鳥", reading: "とり", romaji: "tori", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "明るい", reading: "あかるい", romaji: "akarui", space_after: true}, {text: "朝", reading: "あさ", romaji: "asa", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "空", reading: "そら", romaji: "sora", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "見ます。", reading: "みます", romaji: "mimasu."}], spoken: "とりはあかるいあさのそらをみます。", romaji: "tori wa akarui asa no sora o mimasu.", translation_zh_tw: "小鳥看著晨間明亮的天空。"}
+      - {id: "s02-l03", speaker: "yuki", spans: [{text: "小さい", reading: "ちいさい", romaji: "chiisai", space_after: true}, {text: "鳥、", reading: "とり", romaji: "tori,", space_after: true}, {text: "おはよう。", romaji: "ohayō."}], spoken: "ちいさいとり、おはよう。", romaji: "chiisai tori, ohayō.", translation_zh_tw: "小鳥，早安。"}
+  - id: "s03"
+    image: "images/0026/s03.webp"
+    visual_zh_tw: "小鳥從樹枝走到地上的淺水盤旁低頭喝水，優希站在後方。"
+    image_prompt_en: "Same sparrow now beside a shallow water dish on the pale path, dipping its beak to drink; Yuki watches from a respectful distance. No text, logos, or watermark."
+    continuity: {characters: ["yuki"], location: "riverside_park_path", time: "early_morning", carry_over: ["same sparrow", "shallow water dish"]}
+    lines:
+      - {id: "s03-l01", speaker: "narrator", spans: [{text: "鳥", reading: "とり", romaji: "tori", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "木", reading: "き", romaji: "ki", space_after: true}, {text: "から", romaji: "kara", space_after: true}, {text: "水", reading: "みず", romaji: "mizu", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "近く", reading: "ちかく", romaji: "chikaku", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "行きます。", reading: "いきます", romaji: "ikimasu."}], spoken: "とりはきからみずのちかくにいきます。", romaji: "tori wa ki kara mizu no chikaku ni ikimasu.", translation_zh_tw: "小鳥從樹上走到水邊。"}
+      - {id: "s03-l02", speaker: "narrator", spans: [{text: "きれいな", romaji: "kireina", space_after: true}, {text: "水", reading: "みず", romaji: "mizu", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "飲みます。", reading: "のみます", romaji: "nomimasu."}], spoken: "きれいなみずをのみます。", romaji: "kireina mizu o nomimasu.", translation_zh_tw: "牠喝著乾淨的水。"}
+      - {id: "s03-l03", speaker: "yuki", spans: [{text: "朝", reading: "あさ", romaji: "asa", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "水", reading: "みず", romaji: "mizu", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "きれい", romaji: "kirei", space_after: true}, {text: "です。", romaji: "desu."}], spoken: "あさのみずはきれいです。", romaji: "asa no mizu wa kirei desu.", translation_zh_tw: "早晨的水很乾淨。"}
+  - id: "s04"
+    image: "images/0026/s04.webp"
+    visual_zh_tw: "小鳥站在淺色步道上啄食一小堆種子，水盤留在後方。"
+    image_prompt_en: "Same sparrow on the pale path pecks at a small visible pile of seeds; the water dish remains behind. Yuki watches quietly, no text, logos, or watermark."
+    continuity: {characters: ["yuki"], location: "riverside_park_path", time: "early_morning", carry_over: ["same sparrow", "water dish behind", "small seed pile"]}
+    lines:
+      - {id: "s04-l01", speaker: "narrator", spans: [{text: "公園", reading: "こうえん", romaji: "kōen", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "道", reading: "みち", romaji: "michi", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "小さい", reading: "ちいさい", romaji: "chiisai", space_after: true}, {text: "種", reading: "たね", romaji: "tane", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "たくさん", romaji: "takusan", space_after: true}, {text: "あります。", romaji: "arimasu."}], spoken: "こうえんのみちにちいさいたねがたくさんあります。", romaji: "kōen no michi ni chiisai tane ga takusan arimasu.", translation_zh_tw: "公園的路上有很多小種子。"}
+      - {id: "s04-l02", speaker: "narrator", spans: [{text: "鳥", reading: "とり", romaji: "tori", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "種", reading: "たね", romaji: "tane", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "食べます。", reading: "たべます", romaji: "tabemasu."}], spoken: "とりはたねをたべます。", romaji: "tori wa tane o tabemasu.", translation_zh_tw: "小鳥吃種子。"}
+      - {id: "s04-l03", speaker: "narrator", spans: [{text: "種", reading: "たね", romaji: "tane", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "少し", reading: "すこし", romaji: "sukoshi", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "なりました。", romaji: "narimashita."}], spoken: "たねはすこしになりました。", romaji: "tane wa sukoshi ni narimashita.", translation_zh_tw: "種子變少了。"}
+  - id: "s05"
+    image: "images/0026/s05.webp"
+    visual_zh_tw: "小鳥從步道飛向同一棵小樹的低樹枝，優希抬頭看著。"
+    image_prompt_en: "Same park. The sparrow flies from the pale path toward the same small tree's low branch; Yuki looks upward. Show one clear flight path and natural bird anatomy, no text, logos, or watermark."
+    continuity: {characters: ["yuki"], location: "riverside_park_small_tree", time: "morning", carry_over: ["same sparrow in flight", "same small tree"]}
+    lines:
+      - {id: "s05-l01", speaker: "narrator", spans: [{text: "鳥", reading: "とり", romaji: "tori", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "飛びます。", reading: "とびます", romaji: "tobimasu."}], spoken: "とりがとびます。", romaji: "tori ga tobimasu.", translation_zh_tw: "小鳥飛起來。"}
+      - {id: "s05-l02", speaker: "narrator", spans: [{text: "小さい", reading: "ちいさい", romaji: "chiisai", space_after: true}, {text: "木", reading: "き", romaji: "ki", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "行きます。", reading: "いきます", romaji: "ikimasu."}], spoken: "ちいさいきにいきます。", romaji: "chiisai ki ni ikimasu.", translation_zh_tw: "牠飛到小樹上。"}
+      - {id: "s05-l03", speaker: "yuki", spans: [{text: "速い", reading: "はやい", romaji: "hayai", space_after: true}, {text: "です。", romaji: "desu."}], spoken: "はやいです。", romaji: "hayai desu.", translation_zh_tw: "飛得好快。"}
+  - id: "s06"
+    image: "images/0026/s06.webp"
+    visual_zh_tw: "小鳥停在樹枝上張嘴唱歌，優希站在樹下側耳聽。"
+    image_prompt_en: "Same sparrow perched on the low branch with beak open as if singing; Yuki stands below listening with a gentle expression. No text, logos, or watermark."
+    continuity: {characters: ["yuki"], location: "riverside_park_small_tree", time: "morning", carry_over: ["same sparrow on low branch", "same small tree"]}
+    lines:
+      - {id: "s06-l01", speaker: "narrator", spans: [{text: "鳥", reading: "とり", romaji: "tori", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "木", reading: "き", romaji: "ki", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "います。", romaji: "imasu."}], spoken: "とりはきにいます。", romaji: "tori wa ki ni imasu.", translation_zh_tw: "小鳥在樹上。"}
+      - {id: "s06-l02", speaker: "narrator", spans: [{text: "鳥", reading: "とり", romaji: "tori", space_after: true}, {text: "が", romaji: "ga", space_after: true}, {text: "歌います。", reading: "うたいます", romaji: "utaimasu."}], spoken: "とりがうたいます。", romaji: "tori ga utaimasu.", translation_zh_tw: "小鳥唱著歌。"}
+      - {id: "s06-l03", speaker: "narrator", spans: [{text: "ユキ", romaji: "Yuki", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "静か", reading: "しずか", romaji: "shizuka", space_after: true}, {text: "に", romaji: "ni", space_after: true}, {text: "聞きます。", reading: "ききます", romaji: "kikimasu."}], spoken: "ユキはしずかにききます。", romaji: "Yuki wa shizuka ni kikimasu.", translation_zh_tw: "優希安靜地聽。"}
+  - id: "s07"
+    image: "images/0026/s07.webp"
+    visual_zh_tw: "優希站在樹旁微笑，小鳥留在低樹枝上，水盤和種子在遠處可見。"
+    image_prompt_en: "Same park. Yuki smiles beside the tree; sparrow remains on low branch, with water dish and remaining seeds visible in the background. No text, logos, or watermark."
+    continuity: {characters: ["yuki"], location: "riverside_park_small_tree", time: "morning", carry_over: ["sparrow on branch", "water dish", "few seeds"]}
+    lines:
+      - {id: "s07-l01", speaker: "yuki", spans: [{text: "鳥", reading: "とり", romaji: "tori", space_after: true}, {text: "の", romaji: "no", space_after: true}, {text: "朝", reading: "あさ", romaji: "asa", space_after: true}, {text: "です。", romaji: "desu."}], spoken: "とりのあさです。", romaji: "tori no asa desu.", translation_zh_tw: "這是小鳥的早晨。"}
+      - {id: "s07-l02", speaker: "narrator", spans: [{text: "水", reading: "みず", romaji: "mizu", space_after: true}, {text: "を", romaji: "o", space_after: true}, {text: "飲みました。", reading: "のみました", romaji: "nomimashita."}], spoken: "みずをのみました。", romaji: "mizu o nomimashita.", translation_zh_tw: "牠喝過水了。"}
+      - {id: "s07-l03", speaker: "narrator", spans: [{text: "種", reading: "たね", romaji: "tane", space_after: true}, {text: "も", romaji: "mo", space_after: true}, {text: "食べました。", reading: "たべました", romaji: "tabemashita."}], spoken: "たねもたべました。", romaji: "tane mo tabemashita.", translation_zh_tw: "也吃過種子了。"}
+  - id: "s08"
+    image: "images/0026/s08.webp"
+    visual_zh_tw: "公園收尾全景，小鳥從樹上飛向明亮天空，優希站在步道上揮手。"
+    image_prompt_en: "Warm closing wide shot of the same park. The sparrow flies from the small tree into the bright morning sky while Yuki waves from the path. One bird only, no text, logos, or watermark."
+    continuity: {characters: ["yuki"], location: "riverside_park", time: "morning", carry_over: ["same sparrow flying", "same small tree", "same wardrobe"]}
+    lines:
+      - {id: "s08-l01", speaker: "narrator", spans: [{text: "鳥", reading: "とり", romaji: "tori", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "空", reading: "そら", romaji: "sora", space_after: true}, {text: "へ", romaji: "e", space_after: true}, {text: "飛びます。", reading: "とびます", romaji: "tobimasu."}], spoken: "とりはそらへとびます。", romaji: "tori wa sora e tobimasu.", translation_zh_tw: "小鳥飛向天空。"}
+      - {id: "s08-l02", speaker: "yuki", spans: [{text: "また", romaji: "mata", space_after: true}, {text: "明日", reading: "あした", romaji: "ashita", space_after: true}, {text: "会いましょう。", reading: "あいましょう", romaji: "aimashō."}], spoken: "またあしたあいましょう。", romaji: "mata ashita aimashō.", translation_zh_tw: "明天再見吧。"}
+      - {id: "s08-l03", speaker: "narrator", spans: [{text: "ユキ", romaji: "Yuki", space_after: true}, {text: "は", romaji: "wa", space_after: true}, {text: "家", reading: "いえ", romaji: "ie", space_after: true}, {text: "へ", romaji: "e", space_after: true}, {text: "帰ります。", reading: "かえります", romaji: "kaerimasu."}], spoken: "ユキはいえへかえります。", romaji: "Yuki wa ie e kaerimasu.", translation_zh_tw: "優希回家了。"}

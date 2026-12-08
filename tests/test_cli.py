@@ -12,6 +12,7 @@ import pytest
 import yaml
 from PIL import Image
 from rich.text import Text
+from test_curriculum_render import write_valid_project
 from typer.testing import CliRunner
 
 from jgr.cli import app
@@ -35,6 +36,70 @@ def make_semantically_invalid(book_dir: Path) -> None:
     data = yaml.safe_load(path.read_text(encoding="utf-8"))
     data["scenes"] = data["scenes"][:7]
     path.write_text(yaml.safe_dump(data, allow_unicode=True, sort_keys=False), encoding="utf-8")
+
+
+def test_curriculum_validate_emits_complete_success_payload(tmp_path: Path) -> None:
+    project_root = write_valid_project(tmp_path)
+
+    result = runner.invoke(
+        app,
+        ["curriculum", "validate", "--project-root", str(project_root), "--json"],
+    )
+
+    assert result.exit_code == 0, result.output
+    payload = json.loads(result.stdout)
+    assert payload["valid"] is True
+    assert payload["master_books"] == 1200
+    assert payload["detailed_books"] == 100
+    assert payload["errors"] == []
+
+
+def test_curriculum_validate_returns_one_for_missing_batch(tmp_path: Path) -> None:
+    project_root = write_valid_project(tmp_path)
+    (project_root / "curriculum/level-0/batches/batch-0003-0021-0030.yaml").unlink()
+
+    result = runner.invoke(
+        app,
+        ["curriculum", "validate", "--project-root", str(project_root), "--json"],
+    )
+
+    assert result.exit_code == 1
+    payload = json.loads(result.stdout)
+    assert payload["valid"] is False
+    assert "detail_file_missing" in {issue["code"] for issue in payload["errors"]}
+
+
+def test_curriculum_generate_and_check_report_drift(tmp_path: Path) -> None:
+    project_root = write_valid_project(tmp_path)
+    generated = runner.invoke(
+        app,
+        ["curriculum", "generate", "--project-root", str(project_root), "--json"],
+    )
+    assert generated.exit_code == 0, generated.output
+    assert json.loads(generated.stdout)["current"] is True
+
+    master_path = project_root / "curriculum/level-0/generated/level-0-master.md"
+    master_path.write_text("drift\n", encoding="utf-8")
+    checked = runner.invoke(
+        app,
+        [
+            "curriculum",
+            "generate",
+            "--project-root",
+            str(project_root),
+            "--check",
+            "--json",
+        ],
+    )
+
+    assert checked.exit_code == 1
+    payload = json.loads(checked.stdout)
+    assert payload["current"] is False
+    assert payload["paths"] == [
+        "curriculum/level-0/generated/level-0-master.md",
+        "curriculum/level-0/generated/level-0-master.csv",
+        "curriculum/level-0/generated/level-0-coverage-report.md",
+    ]
 
 
 def test_validate_emits_machine_readable_success(tmp_path: Path) -> None:

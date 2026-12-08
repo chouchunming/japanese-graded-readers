@@ -1,0 +1,227 @@
+{
+  "$defs": {
+    "ContentType": {
+      "enum": [
+        "practical-daily",
+        "interpersonal",
+        "story",
+        "procedural",
+        "informational"
+      ],
+      "title": "ContentType",
+      "type": "string"
+    },
+    "InternalLevel": {
+      "enum": [
+        "0A",
+        "0B",
+        "0C",
+        "0D"
+      ],
+      "title": "InternalLevel",
+      "type": "string"
+    },
+    "MasterBookPlan": {
+      "additionalProperties": false,
+      "properties": {
+        "batch": {
+          "pattern": "^\\d{4}$",
+          "title": "Batch",
+          "type": "string"
+        },
+        "content_type": {
+          "$ref": "#/$defs/ContentType"
+        },
+        "grammar_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3,
+          "minItems": 1,
+          "title": "Grammar Ids",
+          "type": "array"
+        },
+        "id": {
+          "pattern": "^\\d{4}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "internal_level": {
+          "$ref": "#/$defs/InternalLevel"
+        },
+        "new_grammar_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 1,
+          "title": "New Grammar Ids",
+          "type": "array"
+        },
+        "pattern_role": {
+          "$ref": "#/$defs/PatternRole"
+        },
+        "planned_characters": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Planned Characters",
+          "type": "array"
+        },
+        "planned_locations": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Planned Locations",
+          "type": "array"
+        },
+        "planning_state": {
+          "$ref": "#/$defs/PlanningState"
+        },
+        "primary_sentence_pattern": {
+          "title": "Primary Sentence Pattern",
+          "type": "string"
+        },
+        "revision_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Revision Reason"
+        },
+        "series_relation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Series Relation"
+        },
+        "situation_learning_focus": {
+          "title": "Situation Learning Focus",
+          "type": "string"
+        },
+        "source_version": {
+          "minimum": 1,
+          "title": "Source Version",
+          "type": "integer"
+        },
+        "title_ja_provisional": {
+          "title": "Title Ja Provisional",
+          "type": "string"
+        },
+        "title_zh_gloss": {
+          "title": "Title Zh Gloss",
+          "type": "string"
+        },
+        "topic_tags": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Topic Tags",
+          "type": "array"
+        },
+        "vocabulary_focus": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 6,
+          "minItems": 4,
+          "title": "Vocabulary Focus",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "internal_level",
+        "batch",
+        "title_ja_provisional",
+        "title_zh_gloss",
+        "situation_learning_focus",
+        "primary_sentence_pattern",
+        "grammar_ids",
+        "new_grammar_ids",
+        "pattern_role",
+        "vocabulary_focus",
+        "content_type",
+        "topic_tags",
+        "planned_characters",
+        "planned_locations",
+        "planning_state",
+        "source_version"
+      ],
+      "title": "MasterBookPlan",
+      "type": "object"
+    },
+    "PatternRole": {
+      "enum": [
+        "reinforcement",
+        "new-pattern",
+        "cumulative"
+      ],
+      "title": "PatternRole",
+      "type": "string"
+    },
+    "PlanningState": {
+      "enum": [
+        "planned",
+        "expanded",
+        "curriculum-validated",
+        "approved-for-writing",
+        "content-validated",
+        "assets-ready",
+        "media-qc-passed",
+        "publication-ready",
+        "published"
+      ],
+      "title": "PlanningState",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "books": {
+      "items": {
+        "$ref": "#/$defs/MasterBookPlan"
+      },
+      "maxItems": 100,
+      "minItems": 100,
+      "title": "Books",
+      "type": "array"
+    },
+    "range_end": {
+      "pattern": "^\\d{4}$",
+      "title": "Range End",
+      "type": "string"
+    },
+    "range_start": {
+      "pattern": "^\\d{4}$",
+      "title": "Range Start",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "range_start",
+    "range_end",
+    "books"
+  ],
+  "title": "MasterSegment",
+  "type": "object"
+}
