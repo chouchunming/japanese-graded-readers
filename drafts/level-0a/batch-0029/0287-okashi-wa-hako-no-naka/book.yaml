@@ -1,0 +1,859 @@
+schema_version: 3
+id: 0287
+batch: batch-0029
+level: 0A
+slug: okashi-wa-hako-no-naka
+title: お菓子は 箱の 中に
+summary_zh_tw: 鄰居到朋友家幫忙準備招待用的點心。她打電話問朋友點心盒和盤子放在哪裡，依照指示找到桌下的盒子，拿出點心放到桌上的盤子。
+speakers:
+- narrator
+vocabulary:
+- surface: 玄関
+  reading: げんかん
+  romaji: genkan
+  lemma: 玄関
+  translation_zh_tw: 玄關
+  scene_id: s01
+  spans:
+  - text: 玄関
+    romaji: genkan
+    reading: げんかん
+- surface: お菓子
+  reading: おかし
+  romaji: okashi
+  lemma: 菓子
+  translation_zh_tw: 點心
+  scene_id: s02
+  spans:
+  - text: お菓子
+    romaji: okashi
+    reading: おかし
+- surface: 箱
+  reading: はこ
+  romaji: hako
+  lemma: 箱
+  translation_zh_tw: 盒子
+  scene_id: s04
+  spans:
+  - text: 箱
+    romaji: hako
+    reading: はこ
+- surface: 皿
+  reading: さら
+  romaji: sara
+  lemma: 皿
+  translation_zh_tw: 盤子
+  scene_id: s02
+  spans:
+  - text: 皿
+    romaji: sara
+    reading: さら
+- surface: 下
+  reading: した
+  romaji: shita
+  lemma: 下
+  translation_zh_tw: 下面
+  scene_id: s04
+  spans:
+  - text: 下
+    romaji: shita
+    reading: した
+lexical_exceptions:
+- lemma: 玄関
+  reason: 只有一個玄關，低桌在玄關相連的室內。
+  supporting_scene_ids:
+  - s01
+- lemma: 女
+  reason: 只有穿橄欖外套的鄰居受託幫忙。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: お
+  reason: 一個點心在桌下盒中，之後放上桌。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: 菓子
+  reason: 原盒裡唯一一個淺棕色餅乾。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: 箱
+  reason: 黃色盒子在低桌左下方。
+  supporting_scene_ids:
+  - s04
+  - s05
+  - s06
+  - s07
+- lemma: 皿
+  reason: 白盤從頭到尾在低桌右方。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s07
+  - s08
+- lemma: かける
+  reason: 在室內先打電話問朋友點心位置。
+  supporting_scene_ids:
+  - s03
+- lemma: 出す
+  reason: 從同一個淺黃盒內拿出一個餅乾。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/0287/s01.webp
+  visual_zh_tw: 鄰居走進朋友家玄關，從低門可見裡頭的小木桌。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. One exact low oak table in friend’s home, one tiny white plate toward right
+    edge of tabletop, one pale yellow lidded box under the same table left. One round amber cookie inside. Neighbor
+    brings or holds one simple smartphone, one cream tote. No friend shown; heard only from phone. No other cookies
+    or box. The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket,
+    gray trousers and cream canvas tote. Only neighbor entering genkan. Main low table with small white plate
+    visible in adjacent room beyond, box not yet introduced physically due to doorway perspective. Show the listed
+    cast only. Keep faces, story objects and decisive actions in the upper 53% of the frame above the lesson panel.
+    Use natural anatomy, a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: &id001
+    - neighbor
+    location: a friend’s small wooden living room by the entry
+    time: afternoon
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - One exact low oak table in friend’s home, one tiny white plate toward right edge of tabletop, one pale yellow
+      lidded box under the same table left. One round amber cookie inside. Neighbor brings or holds one simple
+      smartphone, one cream tote. No friend shown; heard only from phone. No other cookies or box.
+    carry_over:
+    - 鄰居走進朋友家玄關，從低門可見裡頭的小木桌。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 友達
+      romaji: tomodachi
+      reading: ともだち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: おんなのひとはともだちのいえへきました。
+    romaji: Onnanohito wa tomodachi no ie e kimashita.
+    translation_zh_tw: 女士來到朋友家。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 玄関
+      romaji: Genkan
+      reading: げんかん
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: げんかんからへやにはいります。
+    romaji: Genkan kara heya ni hairimasu.
+    translation_zh_tw: 她從玄關走進房間。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 部屋
+      romaji: Heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: へやにちいさいつくえがあります。
+    romaji: Heya ni chiisai tsukue ga arimasu.
+    translation_zh_tw: 房間裡有張小桌子。
+- id: s02
+  image: images/0287/s02.webp
+  visual_zh_tw: 鄰居站在客廳矮桌前，看見桌上的空白盤。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. One exact low oak table in friend’s home, one tiny white plate toward right
+    edge of tabletop, one pale yellow lidded box under the same table left. One round amber cookie inside. Neighbor
+    brings or holds one simple smartphone, one cream tote. No friend shown; heard only from phone. No other cookies
+    or box. The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket,
+    gray trousers and cream canvas tote. Close view of empty small ivory plate at right end of table, neighbor
+    pauses looking. Yellow box under left unrecognized. Park no, only quiet flat home interior. Show the listed
+    cast only. Keep faces, story objects and decisive actions in the upper 53% of the frame above the lesson panel.
+    Use natural anatomy, a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: a friend’s small wooden living room by the entry
+    time: afternoon
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - One exact low oak table in friend’s home, one tiny white plate toward right edge of tabletop, one pale yellow
+      lidded box under the same table left. One round amber cookie inside. Neighbor brings or holds one simple
+      smartphone, one cream tote. No friend shown; heard only from phone. No other cookies or box.
+    carry_over:
+    - 鄰居站在客廳矮桌前，看見桌上的空白盤。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 皿
+      romaji: Sara
+      reading: さら
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: さらはつくえのうえにあります。
+    romaji: Sara wa tsukue no ue ni arimasu.
+    translation_zh_tw: 盤子在桌上。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 皿
+      romaji: Sara
+      reading: さら
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: お菓子
+      romaji: okashi
+      reading: おかし
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: さらにおかしはありません。
+    romaji: Sara ni okashi wa arimasen.
+    translation_zh_tw: 盤裡沒有點心。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 止まります。
+      romaji: tomarimasu.
+      reading: とまります
+    spoken: おんなのひとはつくえのまえでとまります。
+    romaji: Onnanohito wa tsukue no mae de tomarimasu.
+    translation_zh_tw: 女士在桌前停下。
+- id: s03
+  image: images/0287/s03.webp
+  visual_zh_tw: 她在矮桌旁用手機打給朋友，詢問點心放哪裡。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. One exact low oak table in friend’s home, one tiny white plate toward right
+    edge of tabletop, one pale yellow lidded box under the same table left. One round amber cookie inside. Neighbor
+    brings or holds one simple smartphone, one cream tote. No friend shown; heard only from phone. No other cookies
+    or box. The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket,
+    gray trousers and cream canvas tote. One sole neighbor with one held dark phone by ear, other hand normally
+    relaxed. Right tabletop white plate empty, no friend in shot. Show the listed cast only. Keep faces, story
+    objects and decisive actions in the upper 53% of the frame above the lesson panel. Use natural anatomy, a
+    maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: a friend’s small wooden living room by the entry
+    time: afternoon
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - One exact low oak table in friend’s home, one tiny white plate toward right edge of tabletop, one pale yellow
+      lidded box under the same table left. One round amber cookie inside. Neighbor brings or holds one simple
+      smartphone, one cream tote. No friend shown; heard only from phone. No other cookies or box.
+    carry_over:
+    - 她在矮桌旁用手機打給朋友，詢問點心放哪裡。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 友達
+      romaji: tomodachi
+      reading: ともだち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 電話
+      romaji: denwa
+      reading: でんわ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かけます。
+      romaji: kakemasu.
+    spoken: おんなのひとはともだちにでんわをかけます。
+    romaji: Onnanohito wa tomodachi ni denwa o kakemasu.
+    translation_zh_tw: 女士打電話給朋友。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: お菓子
+      romaji: Okashi
+      reading: おかし
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: おかしはどこにありますか。
+    romaji: Okashi wa doko ni arimasu ka.
+    translation_zh_tw: 點心在哪裡？
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 友達
+      romaji: Tomodachi
+      reading: ともだち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: ともだちにききます。
+    romaji: Tomodachi ni kikimasu.
+    translation_zh_tw: 她詢問朋友。
+- id: s04
+  image: images/0287/s04.webp
+  visual_zh_tw: 低角度看，同一張桌的左下有黃盒，右桌面還是空白盤。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. One exact low oak table in friend’s home, one tiny white plate toward right
+    edge of tabletop, one pale yellow lidded box under the same table left. One round amber cookie inside. Neighbor
+    brings or holds one simple smartphone, one cream tote. No friend shown; heard only from phone. No other cookies
+    or box. The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket,
+    gray trousers and cream canvas tote. Coherent low profile view with both table top and space below in sight,
+    pale yellow box under left and same white plate upper right. Neighbor listening on phone in side background.
+    Show the listed cast only. Keep faces, story objects and decisive actions in the upper 53% of the frame above
+    the lesson panel. Use natural anatomy, a maximum of two attached hands per person, no readable lettering or
+    logos.
+  continuity:
+    characters: *id001
+    location: a friend’s small wooden living room by the entry
+    time: afternoon
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - One exact low oak table in friend’s home, one tiny white plate toward right edge of tabletop, one pale yellow
+      lidded box under the same table left. One round amber cookie inside. Neighbor brings or holds one simple
+      smartphone, one cream tote. No friend shown; heard only from phone. No other cookies or box.
+    carry_over:
+    - 低角度看，同一張桌的左下有黃盒，右桌面還是空白盤。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 友達
+      romaji: Tomodachi
+      reading: ともだち
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 電話
+      romaji: denwa
+      reading: でんわ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 言います。
+      romaji: iimasu.
+      reading: いいます
+    spoken: ともだちはでんわでいいます。
+    romaji: Tomodachi wa denwa de iimasu.
+    translation_zh_tw: 朋友在電話裡說。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 箱
+      romaji: Hako
+      reading: はこ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: はこはつくえのしたにあります。
+    romaji: Hako wa tsukue no shita ni arimasu.
+    translation_zh_tw: 盒子在桌子下面。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: お菓子
+      romaji: Okashi
+      reading: おかし
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 箱
+      romaji: hako
+      reading: はこ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: おかしははこのなかにあります。
+    romaji: Okashi wa hako no naka ni arimasu.
+    translation_zh_tw: 點心在盒子裡。
+- id: s05
+  image: images/0287/s05.webp
+  visual_zh_tw: 鄰居彎身從桌左側看見桌下黃色盒子。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. One exact low oak table in friend’s home, one tiny white plate toward right
+    edge of tabletop, one pale yellow lidded box under the same table left. One round amber cookie inside. Neighbor
+    brings or holds one simple smartphone, one cream tote. No friend shown; heard only from phone. No other cookies
+    or box. The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket,
+    gray trousers and cream canvas tote. Natural low angle over neighbor shoulder where pale yellow box appears
+    under left of table, no duplicated box and empty plate still right. She looks first, not lifting. Show the
+    listed cast only. Keep faces, story objects and decisive actions in the upper 53% of the frame above the lesson
+    panel. Use natural anatomy, a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: a friend’s small wooden living room by the entry
+    time: afternoon
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - One exact low oak table in friend’s home, one tiny white plate toward right edge of tabletop, one pale yellow
+      lidded box under the same table left. One round amber cookie inside. Neighbor brings or holds one simple
+      smartphone, one cream tote. No friend shown; heard only from phone. No other cookies or box.
+    carry_over:
+    - 鄰居彎身從桌左側看見桌下黃色盒子。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: おんなのひとはつくえのしたをみます。
+    romaji: Onnanohito wa tsukue no shita o mimasu.
+    translation_zh_tw: 女士往桌下看。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 箱
+      romaji: Hako
+      reading: はこ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: はこがあります。
+    romaji: Hako ga arimasu.
+    translation_zh_tw: 裡面有個盒子。
+- id: s06
+  image: images/0287/s06.webp
+  visual_zh_tw: 鄰居把淺黃盒從桌下拿到桌面，打開看見一個餅乾。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. One exact low oak table in friend’s home, one tiny white plate toward right
+    edge of tabletop, one pale yellow lidded box under the same table left. One round amber cookie inside. Neighbor
+    brings or holds one simple smartphone, one cream tote. No friend shown; heard only from phone. No other cookies
+    or box. The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket,
+    gray trousers and cream canvas tote. One pale yellow box now on tabletop left, open with exactly one golden
+    round cookie. Cream tote beside on floor, phone set near table edge. No supersized cookie or second box. Show
+    the listed cast only. Keep faces, story objects and decisive actions in the upper 53% of the frame above the
+    lesson panel. Use natural anatomy, a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: a friend’s small wooden living room by the entry
+    time: afternoon
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - One exact low oak table in friend’s home, one tiny white plate toward right edge of tabletop, one pale yellow
+      lidded box under the same table left. One round amber cookie inside. Neighbor brings or holds one simple
+      smartphone, one cream tote. No friend shown; heard only from phone. No other cookies or box.
+    carry_over:
+    - 鄰居把淺黃盒從桌下拿到桌面，打開看見一個餅乾。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 箱
+      romaji: hako
+      reading: はこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けます。
+      romaji: akemasu.
+      reading: あけます
+    spoken: おんなのひとははこをあけます。
+    romaji: Onnanohito wa hako o akemasu.
+    translation_zh_tw: 女士打開盒子。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: お菓子
+      romaji: Okashi
+      reading: おかし
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 箱
+      romaji: hako
+      reading: はこ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: おかしははこのなかにあります。
+    romaji: Okashi wa hako no naka ni arimasu.
+    translation_zh_tw: 點心就在盒子裡。
+- id: s07
+  image: images/0287/s07.webp
+  visual_zh_tw: 她拿出餅乾，把它放到桌右邊的白盤內。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. One exact low oak table in friend’s home, one tiny white plate toward right
+    edge of tabletop, one pale yellow lidded box under the same table left. One round amber cookie inside. Neighbor
+    brings or holds one simple smartphone, one cream tote. No friend shown; heard only from phone. No other cookies
+    or box. The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket,
+    gray trousers and cream canvas tote. Correct single hand reaching from open yellow box to right white plate,
+    one cookie only and now moving to plate. No friend or mismatched props. Show the listed cast only. Keep faces,
+    story objects and decisive actions in the upper 53% of the frame above the lesson panel. Use natural anatomy,
+    a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: a friend’s small wooden living room by the entry
+    time: afternoon
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - One exact low oak table in friend’s home, one tiny white plate toward right edge of tabletop, one pale yellow
+      lidded box under the same table left. One round amber cookie inside. Neighbor brings or holds one simple
+      smartphone, one cream tote. No friend shown; heard only from phone. No other cookies or box.
+    carry_over:
+    - 她拿出餅乾，把它放到桌右邊的白盤內。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: お菓子
+      romaji: okashi
+      reading: おかし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: おんなのひとはおかしをだします。
+    romaji: Onnanohito wa okashi o dashimasu.
+    translation_zh_tw: 女士拿出點心。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: お菓子
+      romaji: Okashi
+      reading: おかし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 皿
+      romaji: sara
+      reading: さら
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: おかしをさらにおきます。
+    romaji: Okashi o sara ni okimasu.
+    translation_zh_tw: 她把點心放到盤子裡。
+- id: s08
+  image: images/0287/s08.webp
+  visual_zh_tw: 準備好的餅乾現在放在桌右側白盤，鄰居停下確認。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. One exact low oak table in friend’s home, one tiny white plate toward right
+    edge of tabletop, one pale yellow lidded box under the same table left. One round amber cookie inside. Neighbor
+    brings or holds one simple smartphone, one cream tote. No friend shown; heard only from phone. No other cookies
+    or box. The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket,
+    gray trousers and cream canvas tote. Closing view at same window warmth, one golden cookie now solely on white
+    plate to right. Open empty box to left. Sole neighbor smiles near small table. Show the listed cast only.
+    Keep faces, story objects and decisive actions in the upper 53% of the frame above the lesson panel. Use natural
+    anatomy, a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: a friend’s small wooden living room by the entry
+    time: afternoon
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - One exact low oak table in friend’s home, one tiny white plate toward right edge of tabletop, one pale yellow
+      lidded box under the same table left. One round amber cookie inside. Neighbor brings or holds one simple
+      smartphone, one cream tote. No friend shown; heard only from phone. No other cookies or box.
+    carry_over:
+    - 準備好的餅乾現在放在桌右側白盤，鄰居停下確認。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: お菓子
+      romaji: Okashi
+      reading: おかし
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 皿
+      romaji: sara
+      reading: さら
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: おかしはさらのうえにあります。
+    romaji: Okashi wa sara no ue ni arimasu.
+    translation_zh_tw: 點心在盤子上。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 皿
+      romaji: Sara
+      reading: さら
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: さらはつくえのうえにあります。
+    romaji: Sara wa tsukue no ue ni arimasu.
+    translation_zh_tw: 盤子在桌上。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 言います。
+      romaji: iimasu.
+      reading: いいます
+    spoken: おんなのひとはありがとうといいます。
+    romaji: Onnanohito wa arigatō to iimasu.
+    translation_zh_tw: 女士說了聲謝謝。
