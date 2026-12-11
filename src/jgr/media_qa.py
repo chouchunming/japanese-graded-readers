@@ -308,6 +308,7 @@ def measure_loudness(path: Path) -> LoudnessReport:
             "-nostats",
             "-i",
             str(path),
+            "-vn",
             "-af",
             "loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json",
             "-f",
