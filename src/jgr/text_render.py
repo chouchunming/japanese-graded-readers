@@ -361,13 +361,21 @@ def render_cover(
     canvas = Image.alpha_composite(canvas, overlay)
     draw = ImageDraw.Draw(canvas)
     card = (profile.text_safe_margin, 145, 1180, 805)
+    title_origin = (190, 365)
     draw.rounded_rectangle(card, radius=42, fill=(250, 246, 235, 238))
     label_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=42)
-    title_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=112)
+    title_size = 112
+    title_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=title_size)
+    side_padding = title_origin[0] - card[0]
+    available_width = card[2] - title_origin[0] - side_padding
+    title_width = _text_width(title_font, book.title)
+    if title_width > available_width:
+        fitted_size = max(1, math.floor(title_size * available_width / title_width))
+        title_font = title_font.font_variant(size=fitted_size)
     series_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=36)
     label = f"LEVEL {book.level}  •  BOOK {book.id}"
     draw.text((190, 230), label, font=label_font, fill="#5B6468", anchor="lt")
-    draw.text((190, 365), book.title, font=title_font, fill="#2D3336", anchor="lt")
+    draw.text(title_origin, book.title, font=title_font, fill="#2D3336", anchor="lt")
     draw.text(
         (190, 670),
         "Japanese Graded Readers",
@@ -377,7 +385,7 @@ def render_cover(
     )
     bounds = _merged_bounds(
         draw.textbbox((190, 230), label, font=label_font, anchor="lt"),
-        draw.textbbox((190, 365), book.title, font=title_font, anchor="lt"),
+        draw.textbbox(title_origin, book.title, font=title_font, anchor="lt"),
     )
     bounds = _merged_bounds(
         bounds,

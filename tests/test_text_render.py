@@ -712,3 +712,19 @@ def test_cover_transition_credit_and_thumbnail_use_exact_canonical_copy(tmp_path
     assert credit.credit_text == (
         "企画・制作：Vincent Chou／Japanese Graded Readers\n音声：VOICEVOX Nemo"
     )
+
+
+def test_cover_contains_a_long_japanese_title_inside_the_card(tmp_path: Path) -> None:
+    text_render = importlib.import_module("jgr.text_render")
+    book = load_book(PROJECT_ROOT / "books/level-0a/batch-0001/0001-asa-desu/book.yaml")
+    book = book.model_copy(update={"title": "小さな 橋を 出します"})
+    source = tmp_path / "source.png"
+    Image.new("RGB", (1920, 1080), "#7395AD").save(source)
+    cover = text_render.render_cover(
+        book,
+        illustration_path=source,
+        output_path=tmp_path / "cover.png",
+        font_bundle=FontBundle.from_project_root(PROJECT_ROOT),
+        profile=load_video_profile(PROJECT_ROOT / "config/video.yaml"),
+    )
+    assert cover.text_bounds[2] <= 1110
