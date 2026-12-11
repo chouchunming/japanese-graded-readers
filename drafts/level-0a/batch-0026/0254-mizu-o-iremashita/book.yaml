@@ -1,0 +1,816 @@
+schema_version: 3
+id: '0254'
+batch: batch-0026
+level: 0A
+slug: mizu-o-iremashita
+title: 水を 入れました
+summary_zh_tw: 健要去公園。他先把水壺放進背包側袋，再戴好帽子，出門走到樹蔭下。坐下後從同一個袋子取出水壺喝水。
+speakers:
+- narrator
+- ken
+vocabulary:
+- surface: 水
+  reading: みず
+  romaji: mizu
+  lemma: 水
+  translation_zh_tw: 水
+  scene_id: s02
+  spans:
+  - text: 水
+    romaji: mizu
+    reading: みず
+- surface: 帽子
+  reading: ぼうし
+  romaji: bōshi
+  lemma: 帽子
+  translation_zh_tw: 帽子
+  scene_id: s02
+  spans:
+  - text: 帽子
+    romaji: bōshi
+    reading: ぼうし
+- surface: 日陰
+  reading: ひかげ
+  romaji: hikage
+  lemma: 日陰
+  translation_zh_tw: 陰涼處
+  scene_id: s06
+  spans:
+  - text: 日陰
+    romaji: hikage
+    reading: ひかげ
+- surface: 行きます
+  reading: いきます
+  romaji: ikimasu
+  lemma: 行く
+  translation_zh_tw: 去
+  scene_id: s01
+  spans:
+  - text: 行きます
+    romaji: ikimasu
+    reading: いきます
+- surface: 入れました
+  reading: いれました
+  romaji: iremashita
+  lemma: 入れる
+  translation_zh_tw: 放進去了
+  scene_id: s03
+  spans:
+  - text: 入れました
+    romaji: iremashita
+    reading: いれました
+lexical_exceptions:
+- lemma: 帽子
+  reason: 只有玄關米色帽一頂，後戴在頭上。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s08
+- lemma: 日陰
+  reason: 公園木椅在大樹的陰影中。
+  supporting_scene_ids:
+  - s06
+  - s07
+  - s08
+- lemma: 入れる
+  reason: 健把唯一水壺放入背包側袋。
+  supporting_scene_ids:
+  - s03
+- lemma: かぶる
+  reason: 健戴上原來放玄關的帽子。
+  supporting_scene_ids:
+  - s04
+  - s08
+- lemma: ベンチ
+  reason: 公園樹蔭下的同一張木椅。
+  supporting_scene_ids:
+  - s07
+- lemma: ポケット
+  reason: 水壺進出同一背包外側袋。
+  supporting_scene_ids:
+  - s03
+  - s07
+- lemma: 出す
+  reason: 健把水壺拿出來喝水。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/0254/s01.webp
+  visual_zh_tw: 健站在玄關木桌前，帽子、水壺和橘背包已擺好。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. A quiet park-side house entrance with one chest-high pale wood console and
+    blue-gray front door on left. The pale green water bottle has silver lid. Exactly one burnt-orange backpack
+    with external side pocket and one light beige cap. At park one wooden bench in full shade under broad tree
+    and a single sunny pale trail. Ken is a Japanese man in his early thirties, short black hair, light olive
+    overshirt, dark trousers and a burnt-orange backpack. Ken bareheaded by front door; water bottle and empty
+    cream cap rest separately near orange bag, three items clearly visible near upper centre. Show the listed
+    cast only. Keep faces, story objects and decisive actions in the upper 53% of the frame above the lesson panel.
+    Use natural anatomy, a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: &id001
+    - ken
+    location: a doorway and shaded bench in a Japanese neighborhood park
+    time: hot summer noon
+    character_details:
+    - Ken is a Japanese man in his early thirties, short black hair, light olive overshirt, dark trousers and
+      a burnt-orange backpack.
+    location_details:
+    - A quiet park-side house entrance with one chest-high pale wood console and blue-gray front door on left.
+      The pale green water bottle has silver lid. Exactly one burnt-orange backpack with external side pocket
+      and one light beige cap. At park one wooden bench in full shade under broad tree and a single sunny pale
+      trail.
+    carry_over:
+    - 健站在玄關木桌前，帽子、水壺和橘背包已擺好。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 暑い
+      romaji: atsui
+      reading: あつい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きょうはあついです。
+    romaji: Kyō wa atsui desu.
+    translation_zh_tw: 今天天氣很熱。
+  - id: s01-l02
+    speaker: ken
+    spans:
+    - text: 公園
+      romaji: Kōen
+      reading: こうえん
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: こうえんへいきます。
+    romaji: Kōen e ikimasu.
+    translation_zh_tw: 我要去公園。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 立ちました。
+      romaji: tachimashita.
+      reading: たちました
+    spoken: ケンはつくえのまえにたちました。
+    romaji: Ken wa tsukue no mae ni tachimashita.
+    translation_zh_tw: 健站到桌前。
+- id: s02
+  image: images/0254/s02.webp
+  visual_zh_tw: 健伸手拿起木桌上的淺綠水壺，帽子留在桌面。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. A quiet park-side house entrance with one chest-high pale wood console and
+    blue-gray front door on left. The pale green water bottle has silver lid. Exactly one burnt-orange backpack
+    with external side pocket and one light beige cap. At park one wooden bench in full shade under broad tree
+    and a single sunny pale trail. Ken is a Japanese man in his early thirties, short black hair, light olive
+    overshirt, dark trousers and a burnt-orange backpack. One connected hand grasps pale green water bottle near
+    chest, beige hat stays on wooden surface by orange backpack. Ken still bareheaded. Show the listed cast only.
+    Keep faces, story objects and decisive actions in the upper 53% of the frame above the lesson panel. Use natural
+    anatomy, a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: a doorway and shaded bench in a Japanese neighborhood park
+    time: hot summer noon
+    character_details:
+    - Ken is a Japanese man in his early thirties, short black hair, light olive overshirt, dark trousers and
+      a burnt-orange backpack.
+    location_details:
+    - A quiet park-side house entrance with one chest-high pale wood console and blue-gray front door on left.
+      The pale green water bottle has silver lid. Exactly one burnt-orange backpack with external side pocket
+      and one light beige cap. At park one wooden bench in full shade under broad tree and a single sunny pale
+      trail.
+    carry_over:
+    - 健伸手拿起木桌上的淺綠水壺，帽子留在桌面。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえのうえにみずがあります。
+    romaji: Tsukue no ue ni mizu ga arimasu.
+    translation_zh_tw: 桌上放著裝好的水。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 帽子
+      romaji: bōshi
+      reading: ぼうし
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みずのみぎにぼうしがあります。
+    romaji: Mizu no migi ni bōshi ga arimasu.
+    translation_zh_tw: 水壺右邊有一頂帽子。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持ちました。
+      romaji: mochimashita.
+      reading: もちました
+    spoken: ケンはみずをもちました。
+    romaji: Ken wa mizu o mochimashita.
+    translation_zh_tw: 健拿起水壺。
+- id: s03
+  image: images/0254/s03.webp
+  visual_zh_tw: 健把淺綠水壺插進橘背包外側袋，銀色瓶蓋露在外面。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. A quiet park-side house entrance with one chest-high pale wood console and
+    blue-gray front door on left. The pale green water bottle has silver lid. Exactly one burnt-orange backpack
+    with external side pocket and one light beige cap. At park one wooden bench in full shade under broad tree
+    and a single sunny pale trail. Ken is a Japanese man in his early thirties, short black hair, light olive
+    overshirt, dark trousers and a burnt-orange backpack. Natural one-hand insertion of pale green bottle into
+    same outer side pocket of the only orange pack, silver lid visible after insertion, hat untouched. Ken bareheaded.
+    Show the listed cast only. Keep faces, story objects and decisive actions in the upper 53% of the frame above
+    the lesson panel. Use natural anatomy, a maximum of two attached hands per person, no readable lettering or
+    logos.
+  continuity:
+    characters: *id001
+    location: a doorway and shaded bench in a Japanese neighborhood park
+    time: hot summer noon
+    character_details:
+    - Ken is a Japanese man in his early thirties, short black hair, light olive overshirt, dark trousers and
+      a burnt-orange backpack.
+    location_details:
+    - A quiet park-side house entrance with one chest-high pale wood console and blue-gray front door on left.
+      The pale green water bottle has silver lid. Exactly one burnt-orange backpack with external side pocket
+      and one light beige cap. At park one wooden bench in full shade under broad tree and a single sunny pale
+      trail.
+    carry_over:
+    - 健把淺綠水壺插進橘背包外側袋，銀色瓶蓋露在外面。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れました。
+      romaji: iremashita.
+      reading: いれました
+    spoken: ケンはみずをかばんにいれました。
+    romaji: Ken wa mizu o kaban ni iremashita.
+    translation_zh_tw: 健把水壺放進背包。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ポケット
+      romaji: poketto
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みずはかばんのポケットにあります。
+    romaji: Mizu wa kaban no poketto ni arimasu.
+    translation_zh_tw: 水壺在背包的外側袋裡。
+  - id: s03-l03
+    speaker: ken
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みずはここです。
+    romaji: Mizu wa koko desu.
+    translation_zh_tw: 水放在這裡。
+- id: s04
+  image: images/0254/s04.webp
+  visual_zh_tw: 健從桌面拿起米色帽戴上，水壺還在背包側袋。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. A quiet park-side house entrance with one chest-high pale wood console and
+    blue-gray front door on left. The pale green water bottle has silver lid. Exactly one burnt-orange backpack
+    with external side pocket and one light beige cap. At park one wooden bench in full shade under broad tree
+    and a single sunny pale trail. Ken is a Japanese man in his early thirties, short black hair, light olive
+    overshirt, dark trousers and a burnt-orange backpack. One beige hat being put on with one natural hand, same
+    bottle cap visible in external bag pocket on table. No other cap. Show the listed cast only. Keep faces, story
+    objects and decisive actions in the upper 53% of the frame above the lesson panel. Use natural anatomy, a
+    maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: a doorway and shaded bench in a Japanese neighborhood park
+    time: hot summer noon
+    character_details:
+    - Ken is a Japanese man in his early thirties, short black hair, light olive overshirt, dark trousers and
+      a burnt-orange backpack.
+    location_details:
+    - A quiet park-side house entrance with one chest-high pale wood console and blue-gray front door on left.
+      The pale green water bottle has silver lid. Exactly one burnt-orange backpack with external side pocket
+      and one light beige cap. At park one wooden bench in full shade under broad tree and a single sunny pale
+      trail.
+    carry_over:
+    - 健從桌面拿起米色帽戴上，水壺還在背包側袋。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 帽子
+      romaji: bōshi
+      reading: ぼうし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取りました。
+      romaji: torimashita.
+      reading: とりました
+    spoken: ケンはぼうしをとりました。
+    romaji: Ken wa bōshi o torimashita.
+    translation_zh_tw: 健拿起帽子。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 帽子
+      romaji: bōshi
+      reading: ぼうし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かぶりました。
+      romaji: kaburimashita.
+    spoken: しろいぼうしをかぶりました。
+    romaji: Shiroi bōshi o kaburimashita.
+    translation_zh_tw: 他戴上白帽子。
+- id: s05
+  image: images/0254/s05.webp
+  visual_zh_tw: 健背著橘背包，戴帽走過玄關門，桌面留空。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. A quiet park-side house entrance with one chest-high pale wood console and
+    blue-gray front door on left. The pale green water bottle has silver lid. Exactly one burnt-orange backpack
+    with external side pocket and one light beige cap. At park one wooden bench in full shade under broad tree
+    and a single sunny pale trail. Ken is a Japanese man in his early thirties, short black hair, light olive
+    overshirt, dark trousers and a burnt-orange backpack. Natural full-bleed doorway shot; Ken wears pack and
+    beige cap, green cap of single bottle shows in side pocket. Table cleared, whole scene naturally painted to
+    edges. Show the listed cast only. Keep faces, story objects and decisive actions in the upper 53% of the frame
+    above the lesson panel. Use natural anatomy, a maximum of two attached hands per person, no readable lettering
+    or logos.
+  continuity:
+    characters: *id001
+    location: a doorway and shaded bench in a Japanese neighborhood park
+    time: hot summer noon
+    character_details:
+    - Ken is a Japanese man in his early thirties, short black hair, light olive overshirt, dark trousers and
+      a burnt-orange backpack.
+    location_details:
+    - A quiet park-side house entrance with one chest-high pale wood console and blue-gray front door on left.
+      The pale green water bottle has silver lid. Exactly one burnt-orange backpack with external side pocket
+      and one light beige cap. At park one wooden bench in full shade under broad tree and a single sunny pale
+      trail.
+    carry_over:
+    - 健背著橘背包，戴帽走過玄關門，桌面留空。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持ちました。
+      romaji: mochimashita.
+      reading: もちました
+    spoken: ケンはかばんをもちました。
+    romaji: Ken wa kaban o mochimashita.
+    translation_zh_tw: 健帶上背包。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ドア
+      romaji: Doa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けました。
+      romaji: akemashita.
+      reading: あけました
+    spoken: ドアをあけました。
+    romaji: Doa o akemashita.
+    translation_zh_tw: 他打開門。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きました。
+      romaji: ikimashita.
+      reading: いきました
+    spoken: ケンはそとへいきました。
+    romaji: Ken wa soto e ikimashita.
+    translation_zh_tw: 健出了門。
+- id: s06
+  image: images/0254/s06.webp
+  visual_zh_tw: 健走進公園，從曝曬的小路走到大樹下。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. A quiet park-side house entrance with one chest-high pale wood console and
+    blue-gray front door on left. The pale green water bottle has silver lid. Exactly one burnt-orange backpack
+    with external side pocket and one light beige cap. At park one wooden bench in full shade under broad tree
+    and a single sunny pale trail. Ken is a Japanese man in his early thirties, short black hair, light olive
+    overshirt, dark trousers and a burnt-orange backpack. Ken in cap and same backpack crosses bright park trail
+    into cool lifelike shadow under a single tree, shade bench visible. Show the listed cast only. Keep faces,
+    story objects and decisive actions in the upper 53% of the frame above the lesson panel. Use natural anatomy,
+    a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: a doorway and shaded bench in a Japanese neighborhood park
+    time: hot summer noon
+    character_details:
+    - Ken is a Japanese man in his early thirties, short black hair, light olive overshirt, dark trousers and
+      a burnt-orange backpack.
+    location_details:
+    - A quiet park-side house entrance with one chest-high pale wood console and blue-gray front door on left.
+      The pale green water bottle has silver lid. Exactly one burnt-orange backpack with external side pocket
+      and one light beige cap. At park one wooden bench in full shade under broad tree and a single sunny pale
+      trail.
+    carry_over:
+    - 健走進公園，從曝曬的小路走到大樹下。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ケンはこうえんにきました。
+    romaji: Ken wa kōen ni kimashita.
+    translation_zh_tw: 健來到公園了。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 公園
+      romaji: Kōen
+      reading: こうえん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: こうえんにおおきいきがあります。
+    romaji: Kōen ni ōkii ki ga arimasu.
+    translation_zh_tw: 公園裡有一棵大樹。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 日陰
+      romaji: hikage
+      reading: ひかげ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きました。
+      romaji: ikimashita.
+      reading: いきました
+    spoken: ケンはひかげへいきました。
+    romaji: Ken wa hikage e ikimashita.
+    translation_zh_tw: 健走到樹蔭下。
+- id: s07
+  image: images/0254/s07.webp
+  visual_zh_tw: 健坐在木椅上，從旁邊背包的側袋取出原來的水壺。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. A quiet park-side house entrance with one chest-high pale wood console and
+    blue-gray front door on left. The pale green water bottle has silver lid. Exactly one burnt-orange backpack
+    with external side pocket and one light beige cap. At park one wooden bench in full shade under broad tree
+    and a single sunny pale trail. Ken is a Japanese man in his early thirties, short black hair, light olive
+    overshirt, dark trousers and a burnt-orange backpack. Ken seated on bench in shade, retrieves one pale green
+    bottle from same burnt-orange side pocket, continuous anatomy and decisive prop above center. Show the listed
+    cast only. Keep faces, story objects and decisive actions in the upper 53% of the frame above the lesson panel.
+    Use natural anatomy, a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: a doorway and shaded bench in a Japanese neighborhood park
+    time: hot summer noon
+    character_details:
+    - Ken is a Japanese man in his early thirties, short black hair, light olive overshirt, dark trousers and
+      a burnt-orange backpack.
+    location_details:
+    - A quiet park-side house entrance with one chest-high pale wood console and blue-gray front door on left.
+      The pale green water bottle has silver lid. Exactly one burnt-orange backpack with external side pocket
+      and one light beige cap. At park one wooden bench in full shade under broad tree and a single sunny pale
+      trail.
+    carry_over:
+    - 健坐在木椅上，從旁邊背包的側袋取出原來的水壺。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座りました。
+      romaji: suwarimashita.
+      reading: すわりました
+    spoken: ケンはベンチにすわりました。
+    romaji: Ken wa benchi ni suwarimashita.
+    translation_zh_tw: 健坐在長椅上。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: かばん
+      romaji: Kaban
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ポケット
+      romaji: poketto
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出しました。
+      romaji: dashimashita.
+      reading: だしました
+    spoken: かばんのポケットからみずをだしました。
+    romaji: Kaban no poketto kara mizu o dashimashita.
+    translation_zh_tw: 他從側袋把水壺拿出來。
+- id: s08
+  image: images/0254/s08.webp
+  visual_zh_tw: 健保持戴帽，在樹蔭裡喝水，背包留在長椅上。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. A quiet park-side house entrance with one chest-high pale wood console and
+    blue-gray front door on left. The pale green water bottle has silver lid. Exactly one burnt-orange backpack
+    with external side pocket and one light beige cap. At park one wooden bench in full shade under broad tree
+    and a single sunny pale trail. Ken is a Japanese man in his early thirties, short black hair, light olive
+    overshirt, dark trousers and a burnt-orange backpack. Warm closing in cool sun-dappled shade on same park
+    bench. Ken drinking from only pale green bottle and retains hat. Natural hand and cap. Show the listed cast
+    only. Keep faces, story objects and decisive actions in the upper 53% of the frame above the lesson panel.
+    Use natural anatomy, a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: a doorway and shaded bench in a Japanese neighborhood park
+    time: hot summer noon
+    character_details:
+    - Ken is a Japanese man in his early thirties, short black hair, light olive overshirt, dark trousers and
+      a burnt-orange backpack.
+    location_details:
+    - A quiet park-side house entrance with one chest-high pale wood console and blue-gray front door on left.
+      The pale green water bottle has silver lid. Exactly one burnt-orange backpack with external side pocket
+      and one light beige cap. At park one wooden bench in full shade under broad tree and a single sunny pale
+      trail.
+    carry_over:
+    - 健保持戴帽，在樹蔭裡喝水，背包留在長椅上。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 帽子
+      romaji: bōshi
+      reading: ぼうし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かぶって
+      romaji: kabutte
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ケンはぼうしをかぶっています。
+    romaji: Ken wa bōshi o kabutte imasu.
+    translation_zh_tw: 健仍然戴著帽子。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 日陰
+      romaji: Hikage
+      reading: ひかげ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みました。
+      romaji: nomimashita.
+      reading: のみました
+    spoken: ひかげでみずをのみました。
+    romaji: Hikage de mizu o nomimashita.
+    translation_zh_tw: 他在樹蔭下喝了水。
+  - id: s08-l03
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 涼しい
+      romaji: suzushii
+      reading: すずしい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここはすずしいです。
+    romaji: Koko wa suzushii desu.
+    translation_zh_tw: 這裡很涼快。

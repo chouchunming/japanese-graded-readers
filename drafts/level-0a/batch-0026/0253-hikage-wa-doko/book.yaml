@@ -1,0 +1,831 @@
+schema_version: 3
+id: '0253'
+batch: batch-0026
+level: 0A
+slug: hikage-wa-doko
+title: 日陰は どこ？
+summary_zh_tw: 鄰居在公園長椅喝水。陽光慢慢照到她原來坐的左邊，右邊仍有樹蔭。她辨認兩邊的光線，挪到同一張椅子較陰涼的位置。
+speakers:
+- narrator
+vocabulary:
+- surface: 水
+  reading: みず
+  romaji: mizu
+  lemma: 水
+  translation_zh_tw: 水
+  scene_id: s02
+  spans:
+  - text: 水
+    romaji: mizu
+    reading: みず
+- surface: 帽子
+  reading: ぼうし
+  romaji: bōshi
+  lemma: 帽子
+  translation_zh_tw: 帽子
+  scene_id: s01
+  spans:
+  - text: 帽子
+    romaji: bōshi
+    reading: ぼうし
+- surface: 日陰
+  reading: ひかげ
+  romaji: hikage
+  lemma: 日陰
+  translation_zh_tw: 樹蔭
+  scene_id: s02
+  spans:
+  - text: 日陰
+    romaji: hikage
+    reading: ひかげ
+- surface: 行きます
+  reading: いきます
+  romaji: ikimasu
+  lemma: 行く
+  translation_zh_tw: 走向
+  scene_id: s07
+  spans:
+  - text: 行きます
+    romaji: ikimasu
+    reading: いきます
+- surface: 右
+  reading: みぎ
+  romaji: migi
+  lemma: 右
+  translation_zh_tw: 右邊
+  scene_id: s06
+  spans:
+  - text: 右
+    romaji: migi
+    reading: みぎ
+lexical_exceptions:
+- lemma: 帽子
+  reason: 鄰居整段一直戴同一頂白帽。
+  supporting_scene_ids:
+  - s01
+  - s08
+- lemma: 日陰
+  reason: 對比樹蔭與陽光的位置，在同一張木椅上。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s08
+- lemma: ベンチ
+  reason: 同一張長椅始終不移動，從正面看到左右。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 光
+  reason: 日照光塊右側逐漸接近原來的左半。
+  supporting_scene_ids:
+  - s04
+  - s05
+  - s06
+- lemma: 動く
+  reason: 樹蔭位置改變，長椅位置不變。
+  supporting_scene_ids:
+  - s04
+- lemma: 女
+  reason: 八幕只有戴白帽、拿水瓶的鄰居。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: ほう
+  reason: 同一長椅的左半有陽光，右半在樹蔭中。
+  supporting_scene_ids:
+  - s03
+  - s07
+  - s08
+scenes:
+- id: s01
+  image: images/0253/s01.webp
+  visual_zh_tw: 戴著白帽的鄰居拿著水瓶，走在曝曬的公園小路上。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Exactly one long wood bench under a mature broad-leaf maple, observed from
+    consistently frontal direction. The woman begins on left half. At first both halves lightly shaded; later
+    a clear warm patch reaches the left half while the right stays cool under the tree. One white hat on the woman,
+    one blue water bottle. The sole person is a Japanese woman in her early sixties, silver-streaked bob, light
+    olive jacket, gray trousers and cream canvas tote. One older adult wearing a cream-white hat and holding one
+    blue water bottle, approaching distant tree and one bench along sunny park footpath. Show the listed cast
+    only. Keep faces, story objects and decisive actions in the upper 53% of the frame above the lesson panel.
+    Use natural anatomy, a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: &id001
+    - neighbor
+    location: one long bench under a maple in a Japanese neighborhood park
+    time: early afternoon over a short interval
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - Exactly one long wood bench under a mature broad-leaf maple, observed from consistently frontal direction.
+      The woman begins on left half. At first both halves lightly shaded; later a clear warm patch reaches the
+      left half while the right stays cool under the tree. One white hat on the woman, one blue water bottle.
+    carry_over:
+    - 戴著白帽的鄰居拿著水瓶，走在曝曬的公園小路上。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: おんなのひとはこうえんへきました。
+    romaji: Onnanohito wa kōen e kimashita.
+    translation_zh_tw: 女士來到公園。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 帽子
+      romaji: Bōshi
+      reading: ぼうし
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ぼうしはしろいです。
+    romaji: Bōshi wa shiroi desu.
+    translation_zh_tw: 她戴的帽子是白色的。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 暑い
+      romaji: atsui
+      reading: あつい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きょうはあついです。
+    romaji: Kyō wa atsui desu.
+    translation_zh_tw: 今天天氣很熱。
+- id: s02
+  image: images/0253/s02.webp
+  visual_zh_tw: 鄰居走到樹蔭長椅前，一手拿著原來的水瓶。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Exactly one long wood bench under a mature broad-leaf maple, observed from
+    consistently frontal direction. The woman begins on left half. At first both halves lightly shaded; later
+    a clear warm patch reaches the left half while the right stays cool under the tree. One white hat on the woman,
+    one blue water bottle. The sole person is a Japanese woman in her early sixties, silver-streaked bob, light
+    olive jacket, gray trousers and cream canvas tote. Frontal view of one long bench below tree, both seat halves
+    presently cool shade. She observes from left and holds one blue bottle. Show the listed cast only. Keep faces,
+    story objects and decisive actions in the upper 53% of the frame above the lesson panel. Use natural anatomy,
+    a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: one long bench under a maple in a Japanese neighborhood park
+    time: early afternoon over a short interval
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - Exactly one long wood bench under a mature broad-leaf maple, observed from consistently frontal direction.
+      The woman begins on left half. At first both halves lightly shaded; later a clear warm patch reaches the
+      left half while the right stays cool under the tree. One white hat on the woman, one blue water bottle.
+    carry_over:
+    - 鄰居走到樹蔭長椅前，一手拿著原來的水瓶。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 木
+      romaji: Ki
+      reading: き
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: きのしたにベンチがあります。
+    romaji: Ki no shita ni benchi ga arimasu.
+    translation_zh_tw: 樹下有一張長椅。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 日陰
+      romaji: hikage
+      reading: ひかげ
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ここはひかげですか。
+    romaji: Koko wa hikage desu ka.
+    translation_zh_tw: 這裡是陰涼處嗎？
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持っています。
+      romaji: motteimasu.
+      reading: もっています
+    spoken: おんなのひとはみずをもっています。
+    romaji: Onnanohito wa mizu o motteimasu.
+    translation_zh_tw: 女士拿著水。
+- id: s03
+  image: images/0253/s03.webp
+  visual_zh_tw: 鄰居坐在長椅左半，在樹蔭裡喝水。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Exactly one long wood bench under a mature broad-leaf maple, observed from
+    consistently frontal direction. The woman begins on left half. At first both halves lightly shaded; later
+    a clear warm patch reaches the left half while the right stays cool under the tree. One white hat on the woman,
+    one blue water bottle. The sole person is a Japanese woman in her early sixties, silver-streaked bob, light
+    olive jacket, gray trousers and cream canvas tote. Same frontal park view, neighbor clearly seated on left
+    half of single bench in cool green shadow. She takes a drink with one natural hand. Show the listed cast only.
+    Keep faces, story objects and decisive actions in the upper 53% of the frame above the lesson panel. Use natural
+    anatomy, a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: one long bench under a maple in a Japanese neighborhood park
+    time: early afternoon over a short interval
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - Exactly one long wood bench under a mature broad-leaf maple, observed from consistently frontal direction.
+      The woman begins on left half. At first both halves lightly shaded; later a clear warm patch reaches the
+      left half while the right stays cool under the tree. One white hat on the woman, one blue water bottle.
+    carry_over:
+    - 鄰居坐在長椅左半，在樹蔭裡喝水。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ほう
+      romaji: hō
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: おんなのひとはベンチのひだりのほうにすわります。
+    romaji: Onnanohito wa benchi no hidari no hō ni suwarimasu.
+    translation_zh_tw: 女士坐在長椅左邊。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 日陰
+      romaji: Hikage
+      reading: ひかげ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みます。
+      romaji: nomimasu.
+      reading: のみます
+    spoken: ひかげでみずをのみます。
+    romaji: Hikage de mizu o nomimasu.
+    translation_zh_tw: 她在樹蔭下喝水。
+- id: s04
+  image: images/0253/s04.webp
+  visual_zh_tw: 過了一會兒，陽光照到鄰居身旁的左半椅面。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Exactly one long wood bench under a mature broad-leaf maple, observed from
+    consistently frontal direction. The woman begins on left half. At first both halves lightly shaded; later
+    a clear warm patch reaches the left half while the right stays cool under the tree. One white hat on the woman,
+    one blue water bottle. The sole person is a Japanese woman in her early sixties, silver-streaked bob, light
+    olive jacket, gray trousers and cream canvas tote. Same fixed bench from same axis, first new distinct bright
+    warm patch is on the outer left side of seat, right still noticeably cool. Show the listed cast only. Keep
+    faces, story objects and decisive actions in the upper 53% of the frame above the lesson panel. Use natural
+    anatomy, a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: one long bench under a maple in a Japanese neighborhood park
+    time: early afternoon over a short interval
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - Exactly one long wood bench under a mature broad-leaf maple, observed from consistently frontal direction.
+      The woman begins on left half. At first both halves lightly shaded; later a clear warm patch reaches the
+      left half while the right stays cool under the tree. One white hat on the woman, one blue water bottle.
+    carry_over:
+    - 過了一會兒，陽光照到鄰居身旁的左半椅面。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ベンチ
+      romaji: Benchi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 光
+      romaji: hikari
+      reading: ひかり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ベンチのうえにひかりがあります。
+    romaji: Benchi no ue ni hikari ga arimasu.
+    translation_zh_tw: 有陽光照到了椅面。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 日陰
+      romaji: Hikage
+      reading: ひかげ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 動きました。
+      romaji: ugokimashita.
+      reading: うごきました
+    spoken: ひかげがすこしうごきました。
+    romaji: Hikage ga sukoshi ugokimashita.
+    translation_zh_tw: 樹蔭的位置稍微移動了。
+- id: s05
+  image: images/0253/s05.webp
+  visual_zh_tw: 鄰居抬頭，發現自己左邊坐的位置已經明亮。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Exactly one long wood bench under a mature broad-leaf maple, observed from
+    consistently frontal direction. The woman begins on left half. At first both halves lightly shaded; later
+    a clear warm patch reaches the left half while the right stays cool under the tree. One white hat on the woman,
+    one blue water bottle. The sole person is a Japanese woman in her early sixties, silver-streaked bob, light
+    olive jacket, gray trousers and cream canvas tote. Neighbor still on left half, now lit by a believable sunny
+    patch, looking at its warm edge on bench. Blue bottle down in one hand. Show the listed cast only. Keep faces,
+    story objects and decisive actions in the upper 53% of the frame above the lesson panel. Use natural anatomy,
+    a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: one long bench under a maple in a Japanese neighborhood park
+    time: early afternoon over a short interval
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - Exactly one long wood bench under a mature broad-leaf maple, observed from consistently frontal direction.
+      The woman begins on left half. At first both halves lightly shaded; later a clear warm patch reaches the
+      left half while the right stays cool under the tree. One white hat on the woman, one blue water bottle.
+    carry_over:
+    - 鄰居抬頭，發現自己左邊坐的位置已經明亮。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: おんなのひとはひだりをみます。
+    romaji: Onnanohito wa hidari o mimasu.
+    translation_zh_tw: 女士看向左邊。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 日陰
+      romaji: hikage
+      reading: ひかげ
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ここはまだひかげですか。
+    romaji: Koko wa mada hikage desu ka.
+    translation_zh_tw: 這裡還是陰涼處嗎？
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 明るい
+      romaji: akarui
+      reading: あかるい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ひだりはあかるいです。
+    romaji: Hidari wa akarui desu.
+    translation_zh_tw: 左邊已經很亮了。
+- id: s06
+  image: images/0253/s06.webp
+  visual_zh_tw: 鄰居坐在長椅左側，朝仍在陰影裡的右半邊看。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Exactly one long wood bench under a mature broad-leaf maple, observed from
+    consistently frontal direction. The woman begins on left half. At first both halves lightly shaded; later
+    a clear warm patch reaches the left half while the right stays cool under the tree. One white hat on the woman,
+    one blue water bottle. The sole person is a Japanese woman in her early sixties, silver-streaked bob, light
+    olive jacket, gray trousers and cream canvas tote. Side glance from woman in left sunny area toward empty
+    right half definitely cool shade. Single uninterrupted bench, natural distinct patch. Show the listed cast
+    only. Keep faces, story objects and decisive actions in the upper 53% of the frame above the lesson panel.
+    Use natural anatomy, a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: one long bench under a maple in a Japanese neighborhood park
+    time: early afternoon over a short interval
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - Exactly one long wood bench under a mature broad-leaf maple, observed from consistently frontal direction.
+      The woman begins on left half. At first both halves lightly shaded; later a clear warm patch reaches the
+      left half while the right stays cool under the tree. One white hat on the woman, one blue water bottle.
+    carry_over:
+    - 鄰居坐在長椅左側，朝仍在陰影裡的右半邊看。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: おんなのひとはベンチのみぎをみます。
+    romaji: Onnanohito wa benchi no migi o mimasu.
+    translation_zh_tw: 女士看向長椅右邊。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 日陰
+      romaji: hikage
+      reading: ひかげ
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: みぎはひかげですか。
+    romaji: Migi wa hikage desu ka.
+    translation_zh_tw: 右邊是陰涼處嗎？
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 日陰
+      romaji: hikage
+      reading: ひかげ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みぎはまだひかげです。
+    romaji: Migi wa mada hikage desu.
+    translation_zh_tw: 右邊仍在樹蔭下。
+- id: s07
+  image: images/0253/s07.webp
+  visual_zh_tw: 鄰居站起來，拿著水往同一張椅子的右半移動。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Exactly one long wood bench under a mature broad-leaf maple, observed from
+    consistently frontal direction. The woman begins on left half. At first both halves lightly shaded; later
+    a clear warm patch reaches the left half while the right stays cool under the tree. One white hat on the woman,
+    one blue water bottle. The sole person is a Japanese woman in her early sixties, silver-streaked bob, light
+    olive jacket, gray trousers and cream canvas tote. One natural mid-step beside the same bench moving from
+    the sunlit left side toward cool right shade, one water bottle held normally. Show the listed cast only. Keep
+    faces, story objects and decisive actions in the upper 53% of the frame above the lesson panel. Use natural
+    anatomy, a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: one long bench under a maple in a Japanese neighborhood park
+    time: early afternoon over a short interval
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - Exactly one long wood bench under a mature broad-leaf maple, observed from consistently frontal direction.
+      The woman begins on left half. At first both halves lightly shaded; later a clear warm patch reaches the
+      left half while the right stays cool under the tree. One white hat on the woman, one blue water bottle.
+    carry_over:
+    - 鄰居站起來，拿著水往同一張椅子的右半移動。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: おんなのひとはみずをもちます。
+    romaji: Onnanohito wa mizu o mochimasu.
+    translation_zh_tw: 女士拿起水。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ベンチ
+      romaji: Benchi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ほう
+      romaji: hō
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ベンチのみぎのほうへいきます。
+    romaji: Benchi no migi no hō e ikimasu.
+    translation_zh_tw: 她挪到同一張長椅右半。
+- id: s08
+  image: images/0253/s08.webp
+  visual_zh_tw: 白帽女士坐在長椅右半的樹蔭中，明亮的左半空著。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Exactly one long wood bench under a mature broad-leaf maple, observed from
+    consistently frontal direction. The woman begins on left half. At first both halves lightly shaded; later
+    a clear warm patch reaches the left half while the right stays cool under the tree. One white hat on the woman,
+    one blue water bottle. The sole person is a Japanese woman in her early sixties, silver-streaked bob, light
+    olive jacket, gray trousers and cream canvas tote. Frontal closing matching opening, neighbor seated only
+    on right in cool shade, left entire half unoccupied bright sun; water bottle and white hat persist. Show the
+    listed cast only. Keep faces, story objects and decisive actions in the upper 53% of the frame above the lesson
+    panel. Use natural anatomy, a maximum of two attached hands per person, no readable lettering or logos.
+  continuity:
+    characters: *id001
+    location: one long bench under a maple in a Japanese neighborhood park
+    time: early afternoon over a short interval
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - Exactly one long wood bench under a mature broad-leaf maple, observed from consistently frontal direction.
+      The woman begins on left half. At first both halves lightly shaded; later a clear warm patch reaches the
+      left half while the right stays cool under the tree. One white hat on the woman, one blue water bottle.
+    carry_over:
+    - 白帽女士坐在長椅右半的樹蔭中，明亮的左半空著。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ほう
+      romaji: hō
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座りました。
+      romaji: suwarimashita.
+      reading: すわりました
+    spoken: おんなのひとはみぎのほうにすわりました。
+    romaji: Onnanohito wa migi no hō ni suwarimashita.
+    translation_zh_tw: 女士坐到了右邊。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 日陰
+      romaji: hikage
+      reading: ひかげ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここはひかげです。
+    romaji: Koko wa hikage desu.
+    translation_zh_tw: 這裡是陰涼處。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 帽子
+      romaji: bōshi
+      reading: ぼうし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 女の人
+      romaji: onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みました。
+      romaji: nomimashita.
+      reading: のみました
+    spoken: しろいぼうしのおんなのひとはみずをのみました。
+    romaji: Shiroi bōshi no onnanohito wa mizu o nomimashita.
+    translation_zh_tw: 戴白帽的女士喝了口水。
