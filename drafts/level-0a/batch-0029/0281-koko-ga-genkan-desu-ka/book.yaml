@@ -1,0 +1,902 @@
+schema_version: 3
+id: 0281
+batch: batch-0029
+level: 0A
+slug: koko-ga-genkan-desu-ka
+title: ここが 玄関ですか
+summary_zh_tw: 米娜帶著點心拜訪朋友。她拿出手機上的照片，先確認左邊的門沒有藍花盆，再找到與照片相符的右邊玄關，按鈴告知自己到了。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 玄関
+  reading: げんかん
+  romaji: genkan
+  lemma: 玄関
+  translation_zh_tw: 玄關
+  scene_id: s03
+  spans:
+  - text: 玄関
+    romaji: genkan
+    reading: げんかん
+- surface: お菓子
+  reading: おかし
+  romaji: okashi
+  lemma: 菓子
+  translation_zh_tw: 點心
+  scene_id: s01
+  spans:
+  - text: お菓子
+    romaji: okashi
+    reading: おかし
+- surface: 写真
+  reading: しゃしん
+  romaji: shashin
+  lemma: 写真
+  translation_zh_tw: 照片
+  scene_id: s02
+  spans:
+  - text: 写真
+    romaji: shashin
+    reading: しゃしん
+- surface: 選びました
+  reading: えらびました
+  romaji: erabimashita
+  lemma: 選ぶ
+  translation_zh_tw: 選了
+  scene_id: s07
+  spans:
+  - text: 選びました
+    romaji: erabimashita
+    reading: えらびました
+- surface: ドア
+  reading: ドア
+  romaji: doa
+  lemma: ドア
+  translation_zh_tw: 門
+  scene_id: s03
+  spans:
+  - text: ドア
+    romaji: doa
+lexical_exceptions:
+- lemma: 玄関
+  reason: 照片中的木門及藍花盆在右邊，是唯一玄關。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: お
+  reason: 米娜帶小袋點心踏進朋友家。
+  supporting_scene_ids:
+  - s01
+  - s07
+  - s08
+- lemma: 菓子
+  reason: 同一個淡綠小袋裝點心。
+  supporting_scene_ids:
+  - s01
+  - s07
+  - s08
+- lemma: 写真
+  reason: 手機照片從頭到尾只顯示同一扇木門與藍花盆。
+  supporting_scene_ids:
+  - s02
+  - s05
+  - s06
+- lemma: 選ぶ
+  reason: 她選擇照片相符的右側木門。
+  supporting_scene_ids:
+  - s07
+- lemma: 呼ぶ
+  reason: 米娜按玄關的門鈴，讓朋友知道她到了。
+  supporting_scene_ids:
+  - s08
+- lemma: スマホ
+  reason: 手機畫面顯示朋友家的木門和藍花盆。
+  supporting_scene_ids:
+  - s02
+- lemma: 鉢
+  reason: 右門旁的藍花盆與手機照片都顯示同一個形狀。
+  supporting_scene_ids:
+  - s02
+  - s05
+  - s06
+scenes:
+- id: s01
+  image: images/0281/s01.webp
+  visual_zh_tw: 米娜提著淡綠點心袋，走到朋友家外面的巷子。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Single small Japanese residence with inner shared lane. Facing it from approach,
+    in recessed porch two doors: left plain gray utility door under no light and no plant; right light wood main
+    entry with ONE bright blue ceramic pot with white flowers and ONE simple low black bell button. Mina carries
+    small pale green sweets bag and one phone with reference photo of this exact blue pot beside light wood door,
+    no text on phone. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark-brown hair,
+    mustard cardigan over an ivory shirt, navy trousers and brown crossbody bag. Approach from residential lane
+    with Mina alone and exact small sweets bag; two porch doors distant, clear grounded natural space. Show the
+    listed cast only. Keep faces, story objects and decisive actions in the upper 53% of the frame above the lesson
+    panel. Use natural anatomy, a maximum of two attached hands per person, no readable lettering or logos.'
+  continuity:
+    characters: &id001
+    - mina
+    location: the covered entry to a friend’s Japanese house
+    time: late spring afternoon
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark-brown hair, mustard cardigan
+      over an ivory shirt, navy trousers and brown crossbody bag.
+    location_details:
+    - 'Single small Japanese residence with inner shared lane. Facing it from approach, in recessed porch two
+      doors: left plain gray utility door under no light and no plant; right light wood main entry with ONE bright
+      blue ceramic pot with white flowers and ONE simple low black bell button. Mina carries small pale green
+      sweets bag and one phone with reference photo of this exact blue pot beside light wood door, no text on
+      phone.'
+    carry_over:
+    - 米娜提著淡綠點心袋，走到朋友家外面的巷子。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 友達
+      romaji: tomodachi
+      reading: ともだち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ミナはともだちのいえへきました。
+    romaji: Mina wa tomodachi no ie e kimashita.
+    translation_zh_tw: 米娜來到朋友家。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: お菓子
+      romaji: Okashi
+      reading: おかし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: おかしをもっています。
+    romaji: Okashi o motte imasu.
+    translation_zh_tw: 她帶著點心。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 家
+      romaji: Ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 止まります。
+      romaji: tomarimasu.
+      reading: とまります
+    spoken: いえのまえでとまります。
+    romaji: Ie no mae de tomarimasu.
+    translation_zh_tw: 她在屋前停下。
+- id: s02
+  image: images/0281/s02.webp
+  visual_zh_tw: 米娜拿出手機，在螢幕看到朋友傳來的木門和藍花盆照片。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Single small Japanese residence with inner shared lane. Facing it from approach,
+    in recessed porch two doors: left plain gray utility door under no light and no plant; right light wood main
+    entry with ONE bright blue ceramic pot with white flowers and ONE simple low black bell button. Mina carries
+    small pale green sweets bag and one phone with reference photo of this exact blue pot beside light wood door,
+    no text on phone. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark-brown hair,
+    mustard cardigan over an ivory shirt, navy trousers and brown crossbody bag. Tight coherent over-shoulder
+    view, one naturally attached hand holding phone chest high, screen shows one light wood door and small bright
+    blue pot with white flowers. No letters. Show the listed cast only. Keep faces, story objects and decisive
+    actions in the upper 53% of the frame above the lesson panel. Use natural anatomy, a maximum of two attached
+    hands per person, no readable lettering or logos.'
+  continuity:
+    characters: *id001
+    location: the covered entry to a friend’s Japanese house
+    time: late spring afternoon
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark-brown hair, mustard cardigan
+      over an ivory shirt, navy trousers and brown crossbody bag.
+    location_details:
+    - 'Single small Japanese residence with inner shared lane. Facing it from approach, in recessed porch two
+      doors: left plain gray utility door under no light and no plant; right light wood main entry with ONE bright
+      blue ceramic pot with white flowers and ONE simple low black bell button. Mina carries small pale green
+      sweets bag and one phone with reference photo of this exact blue pot beside light wood door, no text on
+      phone.'
+    carry_over:
+    - 米娜拿出手機，在螢幕看到朋友傳來的木門和藍花盆照片。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: スマホ
+      romaji: sumaho
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナはスマホをみます。
+    romaji: Mina wa sumaho o mimasu.
+    translation_zh_tw: 米娜看了看手機。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: スマホ
+      romaji: Sumaho
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: スマホにしゃしんがあります。
+    romaji: Sumaho ni shashin ga arimasu.
+    translation_zh_tw: 手機裡有一張照片。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 写真
+      romaji: Shashin
+      reading: しゃしん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 鉢
+      romaji: hachi
+      reading: はち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しゃしんにあおいはちがあります。
+    romaji: Shashin ni aoi hachi ga arimasu.
+    translation_zh_tw: 照片裡有個藍色花盆。
+- id: s03
+  image: images/0281/s03.webp
+  visual_zh_tw: 米娜站在屋簷下，前面有灰門和木門兩扇。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Single small Japanese residence with inner shared lane. Facing it from approach,
+    in recessed porch two doors: left plain gray utility door under no light and no plant; right light wood main
+    entry with ONE bright blue ceramic pot with white flowers and ONE simple low black bell button. Mina carries
+    small pale green sweets bag and one phone with reference photo of this exact blue pot beside light wood door,
+    no text on phone. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark-brown hair,
+    mustard cardigan over an ivory shirt, navy trousers and brown crossbody bag. From directly behind Mina, two
+    visibly different doors. Left gray no plant; right wood blue pot with white flowers. Locks and bell stay consistent,
+    no unrelated door. Show the listed cast only. Keep faces, story objects and decisive actions in the upper
+    53% of the frame above the lesson panel. Use natural anatomy, a maximum of two attached hands per person,
+    no readable lettering or logos.'
+  continuity:
+    characters: *id001
+    location: the covered entry to a friend’s Japanese house
+    time: late spring afternoon
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark-brown hair, mustard cardigan
+      over an ivory shirt, navy trousers and brown crossbody bag.
+    location_details:
+    - 'Single small Japanese residence with inner shared lane. Facing it from approach, in recessed porch two
+      doors: left plain gray utility door under no light and no plant; right light wood main entry with ONE bright
+      blue ceramic pot with white flowers and ONE simple low black bell button. Mina carries small pale green
+      sweets bag and one phone with reference photo of this exact blue pot beside light wood door, no text on
+      phone.'
+    carry_over:
+    - 米娜站在屋簷下，前面有灰門和木門兩扇。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 家
+      romaji: Ie
+      reading: いえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いえにドアがあります。
+    romaji: Ie ni doa ga arimasu.
+    translation_zh_tw: 這棟房子有門。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ひだりとみぎにあります。
+    romaji: Hidari to migi ni arimasu.
+    translation_zh_tw: 左邊和右邊各有一扇。
+  - id: s03-l03
+    speaker: mina
+    spans:
+    - text: 玄関
+      romaji: Genkan
+      reading: げんかん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: げんかんはどこですか。
+    romaji: Genkan wa doko desu ka.
+    translation_zh_tw: 玄關在哪裡呢？
+- id: s04
+  image: images/0281/s04.webp
+  visual_zh_tw: 米娜先向左看，灰門旁沒有花，也沒有藍花盆。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Single small Japanese residence with inner shared lane. Facing it from approach,
+    in recessed porch two doors: left plain gray utility door under no light and no plant; right light wood main
+    entry with ONE bright blue ceramic pot with white flowers and ONE simple low black bell button. Mina carries
+    small pale green sweets bag and one phone with reference photo of this exact blue pot beside light wood door,
+    no text on phone. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark-brown hair,
+    mustard cardigan over an ivory shirt, navy trousers and brown crossbody bag. Mina looks carefully left toward
+    plain gray utility door in simple quiet shade, undecorated and with no plant. Right porch stay out of view
+    or separate at edge. Show the listed cast only. Keep faces, story objects and decisive actions in the upper
+    53% of the frame above the lesson panel. Use natural anatomy, a maximum of two attached hands per person,
+    no readable lettering or logos.'
+  continuity:
+    characters: *id001
+    location: the covered entry to a friend’s Japanese house
+    time: late spring afternoon
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark-brown hair, mustard cardigan
+      over an ivory shirt, navy trousers and brown crossbody bag.
+    location_details:
+    - 'Single small Japanese residence with inner shared lane. Facing it from approach, in recessed porch two
+      doors: left plain gray utility door under no light and no plant; right light wood main entry with ONE bright
+      blue ceramic pot with white flowers and ONE simple low black bell button. Mina carries small pale green
+      sweets bag and one phone with reference photo of this exact blue pot beside light wood door, no text on
+      phone.'
+    carry_over:
+    - 米娜先向左看，灰門旁沒有花，也沒有藍花盆。
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 玄関
+      romaji: genkan
+      reading: げんかん
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ひだりはげんかんですか。
+    romaji: Hidari wa genkan desu ka.
+    translation_zh_tw: 左邊是玄關嗎？
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナはひだりのドアをみます。
+    romaji: Mina wa hidari no doa o mimasu.
+    translation_zh_tw: 米娜看向左邊的門。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: ドア
+      romaji: Doa
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 花
+      romaji: hana
+      reading: はな
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ドアのまえにはなはありません。
+    romaji: Doa no mae ni hana wa arimasen.
+    translation_zh_tw: 門前沒有花。
+- id: s05
+  image: images/0281/s05.webp
+  visual_zh_tw: 米娜再抬起手機，轉頭看見右門前有藍花盆。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Single small Japanese residence with inner shared lane. Facing it from approach,
+    in recessed porch two doors: left plain gray utility door under no light and no plant; right light wood main
+    entry with ONE bright blue ceramic pot with white flowers and ONE simple low black bell button. Mina carries
+    small pale green sweets bag and one phone with reference photo of this exact blue pot beside light wood door,
+    no text on phone. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark-brown hair,
+    mustard cardigan over an ivory shirt, navy trousers and brown crossbody bag. Chest-height composition looking
+    right, one exact blue pot with white flowers clearly visible by light wood door. Phone partly visible without
+    duplicated icon. Show the listed cast only. Keep faces, story objects and decisive actions in the upper 53%
+    of the frame above the lesson panel. Use natural anatomy, a maximum of two attached hands per person, no readable
+    lettering or logos.'
+  continuity:
+    characters: *id001
+    location: the covered entry to a friend’s Japanese house
+    time: late spring afternoon
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark-brown hair, mustard cardigan
+      over an ivory shirt, navy trousers and brown crossbody bag.
+    location_details:
+    - 'Single small Japanese residence with inner shared lane. Facing it from approach, in recessed porch two
+      doors: left plain gray utility door under no light and no plant; right light wood main entry with ONE bright
+      blue ceramic pot with white flowers and ONE simple low black bell button. Mina carries small pale green
+      sweets bag and one phone with reference photo of this exact blue pot beside light wood door, no text on
+      phone.'
+    carry_over:
+    - 米娜再抬起手機，轉頭看見右門前有藍花盆。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナはみぎをみます。
+    romaji: Mina wa migi o mimasu.
+    translation_zh_tw: 米娜朝右看。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 鉢
+      romaji: hachi
+      reading: はち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みぎのドアのまえにあおいはちがあります。
+    romaji: Migi no doa no mae ni aoi hachi ga arimasu.
+    translation_zh_tw: 右門前有個藍色花盆。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 写真
+      romaji: Shashin
+      reading: しゃしん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 鉢
+      romaji: hachi
+      reading: はち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しゃしんにもあおいはちがあります。
+    romaji: Shashin ni mo aoi hachi ga arimasu.
+    translation_zh_tw: 照片裡也有個藍色花盆。
+- id: s06
+  image: images/0281/s06.webp
+  visual_zh_tw: 米娜將手機照片和右門前的花盆並排比對。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Single small Japanese residence with inner shared lane. Facing it from approach,
+    in recessed porch two doors: left plain gray utility door under no light and no plant; right light wood main
+    entry with ONE bright blue ceramic pot with white flowers and ONE simple low black bell button. Mina carries
+    small pale green sweets bag and one phone with reference photo of this exact blue pot beside light wood door,
+    no text on phone. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark-brown hair,
+    mustard cardigan over an ivory shirt, navy trousers and brown crossbody bag. Close composition with real blue
+    ceramic pot and the matching reference image on phone depicted separately in the same frame. Cream flower
+    petals consistent; only one physical pot. Show the listed cast only. Keep faces, story objects and decisive
+    actions in the upper 53% of the frame above the lesson panel. Use natural anatomy, a maximum of two attached
+    hands per person, no readable lettering or logos.'
+  continuity:
+    characters: *id001
+    location: the covered entry to a friend’s Japanese house
+    time: late spring afternoon
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark-brown hair, mustard cardigan
+      over an ivory shirt, navy trousers and brown crossbody bag.
+    location_details:
+    - 'Single small Japanese residence with inner shared lane. Facing it from approach, in recessed porch two
+      doors: left plain gray utility door under no light and no plant; right light wood main entry with ONE bright
+      blue ceramic pot with white flowers and ONE simple low black bell button. Mina carries small pale green
+      sweets bag and one phone with reference photo of this exact blue pot beside light wood door, no text on
+      phone.'
+    carry_over:
+    - 米娜將手機照片和右門前的花盆並排比對。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 鉢
+      romaji: hachi
+      reading: はち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ました。
+      romaji: mimashita.
+      reading: みました
+    spoken: ミナはしゃしんとあおいはちをみました。
+    romaji: Mina wa shashin to aoi hachi o mimashita.
+    translation_zh_tw: 米娜看看照片和眼前的花盆。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: 写真
+      romaji: Shashin
+      reading: しゃしん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: しゃしんとおなじです。
+    romaji: Shashin to onaji desu.
+    translation_zh_tw: 和照片上一樣。
+  - id: s06-l03
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 玄関
+      romaji: genkan
+      reading: げんかん
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: ここがげんかんですね。
+    romaji: Koko ga genkan desu ne.
+    translation_zh_tw: 這裡就是玄關吧。
+- id: s07
+  image: images/0281/s07.webp
+  visual_zh_tw: 米娜收起手機，拿著淡綠點心袋走到右側木門前。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Single small Japanese residence with inner shared lane. Facing it from approach,
+    in recessed porch two doors: left plain gray utility door under no light and no plant; right light wood main
+    entry with ONE bright blue ceramic pot with white flowers and ONE simple low black bell button. Mina carries
+    small pale green sweets bag and one phone with reference photo of this exact blue pot beside light wood door,
+    no text on phone. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark-brown hair,
+    mustard cardigan over an ivory shirt, navy trousers and brown crossbody bag. Natural medium shot stepping
+    toward the one wood front door, blue pot stays at right of frame, pale green sweets bag gripped naturally,
+    phone put away. Show the listed cast only. Keep faces, story objects and decisive actions in the upper 53%
+    of the frame above the lesson panel. Use natural anatomy, a maximum of two attached hands per person, no readable
+    lettering or logos.'
+  continuity:
+    characters: *id001
+    location: the covered entry to a friend’s Japanese house
+    time: late spring afternoon
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark-brown hair, mustard cardigan
+      over an ivory shirt, navy trousers and brown crossbody bag.
+    location_details:
+    - 'Single small Japanese residence with inner shared lane. Facing it from approach, in recessed porch two
+      doors: left plain gray utility door under no light and no plant; right light wood main entry with ONE bright
+      blue ceramic pot with white flowers and ONE simple low black bell button. Mina carries small pale green
+      sweets bag and one phone with reference photo of this exact blue pot beside light wood door, no text on
+      phone.'
+    carry_over:
+    - 米娜收起手機，拿著淡綠點心袋走到右側木門前。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選びました。
+      romaji: erabimashita.
+      reading: えらびました
+    spoken: ミナはみぎのドアをえらびました。
+    romaji: Mina wa migi no doa o erabimashita.
+    translation_zh_tw: 米娜選了右邊的門。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: お菓子
+      romaji: Okashi
+      reading: おかし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 玄関
+      romaji: genkan
+      reading: げんかん
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: おかしをもってげんかんへいきます。
+    romaji: Okashi o motte genkan e ikimasu.
+    translation_zh_tw: 她拿著點心走到玄關。
+- id: s08
+  image: images/0281/s08.webp
+  visual_zh_tw: 米娜在木門和藍花盆旁按鈴，點心袋仍在另一手上。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Single small Japanese residence with inner shared lane. Facing it from approach,
+    in recessed porch two doors: left plain gray utility door under no light and no plant; right light wood main
+    entry with ONE bright blue ceramic pot with white flowers and ONE simple low black bell button. Mina carries
+    small pale green sweets bag and one phone with reference photo of this exact blue pot beside light wood door,
+    no text on phone. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark-brown hair,
+    mustard cardigan over an ivory shirt, navy trousers and brown crossbody bag. Closing medium of one attached
+    finger pressing the single black bell button on light wood entry frame, other hand carrying one pale green
+    packet. No friend yet visible and no extra arms. Show the listed cast only. Keep faces, story objects and
+    decisive actions in the upper 53% of the frame above the lesson panel. Use natural anatomy, a maximum of two
+    attached hands per person, no readable lettering or logos.'
+  continuity:
+    characters: *id001
+    location: the covered entry to a friend’s Japanese house
+    time: late spring afternoon
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark-brown hair, mustard cardigan
+      over an ivory shirt, navy trousers and brown crossbody bag.
+    location_details:
+    - 'Single small Japanese residence with inner shared lane. Facing it from approach, in recessed porch two
+      doors: left plain gray utility door under no light and no plant; right light wood main entry with ONE bright
+      blue ceramic pot with white flowers and ONE simple low black bell button. Mina carries small pale green
+      sweets bag and one phone with reference photo of this exact blue pot beside light wood door, no text on
+      phone.'
+    carry_over:
+    - 米娜在木門和藍花盆旁按鈴，點心袋仍在另一手上。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 玄関
+      romaji: genkan
+      reading: げんかん
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 友達
+      romaji: tomodachi
+      reading: ともだち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 呼びました。
+      romaji: yobimashita.
+      reading: よびました
+    spoken: ミナはげんかんでともだちをよびました。
+    romaji: Mina wa genkan de tomodachi o yobimashita.
+    translation_zh_tw: 米娜在玄關叫了朋友。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: こんにちは。
+      romaji: Konnichiwa.
+    spoken: こんにちは。
+    romaji: Konnichiwa.
+    translation_zh_tw: 您好。
+  - id: s08-l03
+    speaker: mina
+    spans:
+    - text: お菓子
+      romaji: Okashi
+      reading: おかし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: おかしをもってきました。
+    romaji: Okashi o motte kimashita.
+    translation_zh_tw: 我帶了點心來。
