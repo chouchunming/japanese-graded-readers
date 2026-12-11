@@ -1,0 +1,835 @@
+schema_version: 3
+id: '0256'
+batch: batch-0026
+level: 0A
+slug: hikage-ga-ugokimashita
+title: 日陰が 動きました
+summary_zh_tw: 鄰居戴帽到公園散步，先看到一棵大樹的影子落在石橋前。過了一會兒，她從原處看見影子移到小水池旁，便到新的陰涼位置喝水。
+speakers:
+- narrator
+vocabulary:
+- surface: 水
+  reading: みず
+  romaji: mizu
+  lemma: 水
+  translation_zh_tw: 水
+  scene_id: s05
+  spans:
+  - text: 水
+    romaji: mizu
+    reading: みず
+- surface: 帽子
+  reading: ぼうし
+  romaji: bōshi
+  lemma: 帽子
+  translation_zh_tw: 帽子
+  scene_id: s01
+  spans:
+  - text: 帽子
+    romaji: bōshi
+    reading: ぼうし
+- surface: 日陰
+  reading: ひかげ
+  romaji: hikage
+  lemma: 日陰
+  translation_zh_tw: 樹蔭
+  scene_id: s02
+  spans:
+  - text: 日陰
+    romaji: hikage
+    reading: ひかげ
+- surface: 行きました
+  reading: いきました
+  romaji: ikimashita
+  lemma: 行く
+  translation_zh_tw: 去了
+  scene_id: s07
+  spans:
+  - text: 行きました
+    romaji: ikimashita
+    reading: いきました
+- surface: 池
+  reading: いけ
+  romaji: ike
+  lemma: 池
+  translation_zh_tw: 水池
+  scene_id: s03
+  spans:
+  - text: 池
+    romaji: ike
+    reading: いけ
+lexical_exceptions:
+- lemma: 帽子
+  reason: 鄰居一直戴同一頂米白色帽。
+  supporting_scene_ids:
+  - s01
+- lemma: 日陰
+  reason: 同樹影前半在橋旁、後半在水池旁。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: 動く
+  reason: 同一棵固定樹的影子隨時間移動。
+  supporting_scene_ids:
+  - s06
+- lemma: 橋
+  reason: 灰色低石橋固定在左邊。
+  supporting_scene_ids:
+  - s02
+  - s04
+- lemma: 池
+  reason: 圓形水池固定在右側，沒有搬動。
+  supporting_scene_ids:
+  - s03
+  - s05
+  - s06
+  - s07
+- lemma: 女
+  reason: 整本只有拿水瓶的鄰居。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s04
+  - s05
+  - s07
+- lemma: 光
+  reason: 後半完全照亮先前有樹蔭的左側石橋。
+  supporting_scene_ids:
+  - s05
+scenes:
+- id: s01
+  image: images/0256/s01.webp
+  visual_zh_tw: 白帽鄰居走進炎熱的公園，沿圓形步道走向大樹。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Stable geography in every wide shot: one mature broad tree near rear center,
+    a small low gray stone pedestrian bridge left, one small round still pool right, path circling between them.
+    At first broad shade falls toward the bridge, later the same tree shadow falls toward the pool. No bench.
+    Neighbor wears beige sun hat and holds single clear water bottle with teal lid. The sole person is a Japanese
+    woman in her early sixties, silver-streaked bob, light olive jacket, gray trousers and cream canvas tote.
+    Wide view from park approach; single neighbor in cream hat, two fixed landmarks left stone bridge and right
+    pool. Clear coherent path. Show the listed cast only. Keep faces, story objects and decisive actions in the
+    upper 53% of the frame above the lesson panel. Use natural anatomy, a maximum of two attached hands per person,
+    no readable lettering or logos.'
+  continuity:
+    characters: &id001
+    - neighbor
+    location: a loop trail around a small pool in a Japanese neighborhood park
+    time: a clear hot morning passing toward midday
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - 'Stable geography in every wide shot: one mature broad tree near rear center, a small low gray stone pedestrian
+      bridge left, one small round still pool right, path circling between them. At first broad shade falls toward
+      the bridge, later the same tree shadow falls toward the pool. No bench. Neighbor wears beige sun hat and
+      holds single clear water bottle with teal lid.'
+    carry_over:
+    - 白帽鄰居走進炎熱的公園，沿圓形步道走向大樹。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 暑い
+      romaji: Atsui
+      reading: あつい
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あついあさです。
+    romaji: Atsui asa desu.
+    translation_zh_tw: 這是個炎熱的早晨。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: おんなのひとはこうえんへきました。
+    romaji: Onnanohito wa kōen e kimashita.
+    translation_zh_tw: 女士來到公園。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 帽子
+      romaji: Bōshi
+      reading: ぼうし
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ぼうしはしろいです。
+    romaji: Bōshi wa shiroi desu.
+    translation_zh_tw: 她戴著白帽。
+- id: s02
+  image: images/0256/s02.webp
+  visual_zh_tw: 在橋前看，大樹的陰影蓋住左邊石橋前的步道。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Stable geography in every wide shot: one mature broad tree near rear center,
+    a small low gray stone pedestrian bridge left, one small round still pool right, path circling between them.
+    At first broad shade falls toward the bridge, later the same tree shadow falls toward the pool. No bench.
+    Neighbor wears beige sun hat and holds single clear water bottle with teal lid. The sole person is a Japanese
+    woman in her early sixties, silver-streaked bob, light olive jacket, gray trousers and cream canvas tote.
+    A natural soft shadow of the tree falls distinctly leftwards toward foreground stone bridge; full figure not
+    needed, neighbor in upper frame looks at shadow. Show the listed cast only. Keep faces, story objects and
+    decisive actions in the upper 53% of the frame above the lesson panel. Use natural anatomy, a maximum of two
+    attached hands per person, no readable lettering or logos.'
+  continuity:
+    characters: *id001
+    location: a loop trail around a small pool in a Japanese neighborhood park
+    time: a clear hot morning passing toward midday
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - 'Stable geography in every wide shot: one mature broad tree near rear center, a small low gray stone pedestrian
+      bridge left, one small round still pool right, path circling between them. At first broad shade falls toward
+      the bridge, later the same tree shadow falls toward the pool. No bench. Neighbor wears beige sun hat and
+      holds single clear water bottle with teal lid.'
+    carry_over:
+    - 在橋前看，大樹的陰影蓋住左邊石橋前的步道。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ひだりにはしがあります。
+    romaji: Hidari ni hashi ga arimasu.
+    translation_zh_tw: 左邊有一座橋。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 日陰
+      romaji: hikage
+      reading: ひかげ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ありました。
+      romaji: arimashita.
+    spoken: あさははしのまえにひかげがありました。
+    romaji: Asa wa hashi no mae ni hikage ga arimashita.
+    translation_zh_tw: 早上橋前有樹蔭。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 大きい
+      romaji: Ōkii
+      reading: おおきい
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: おおきいきははしのみぎにあります。
+    romaji: Ōkii ki wa hashi no migi ni arimasu.
+    translation_zh_tw: 大樹在橋的右邊。
+- id: s03
+  image: images/0256/s03.webp
+  visual_zh_tw: 鄰居站在圓形水池前，右邊水池旁還曬著太陽。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Stable geography in every wide shot: one mature broad tree near rear center,
+    a small low gray stone pedestrian bridge left, one small round still pool right, path circling between them.
+    At first broad shade falls toward the bridge, later the same tree shadow falls toward the pool. No bench.
+    Neighbor wears beige sun hat and holds single clear water bottle with teal lid. The sole person is a Japanese
+    woman in her early sixties, silver-streaked bob, light olive jacket, gray trousers and cream canvas tote.
+    View across path toward bright right pool with clear sunlit rim. Older neighbor looks with bottle at her side,
+    fixed tree trunk to left of pool, left bridge partly visible. Show the listed cast only. Keep faces, story
+    objects and decisive actions in the upper 53% of the frame above the lesson panel. Use natural anatomy, a
+    maximum of two attached hands per person, no readable lettering or logos.'
+  continuity:
+    characters: *id001
+    location: a loop trail around a small pool in a Japanese neighborhood park
+    time: a clear hot morning passing toward midday
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - 'Stable geography in every wide shot: one mature broad tree near rear center, a small low gray stone pedestrian
+      bridge left, one small round still pool right, path circling between them. At first broad shade falls toward
+      the bridge, later the same tree shadow falls toward the pool. No bench. Neighbor wears beige sun hat and
+      holds single clear water bottle with teal lid.'
+    carry_over:
+    - 鄰居站在圓形水池前，右邊水池旁還曬著太陽。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 池
+      romaji: ike
+      reading: いけ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みぎにいけがあります。
+    romaji: Migi ni ike ga arimasu.
+    translation_zh_tw: 右邊有個水池。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 池
+      romaji: Ike
+      reading: いけ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 明るい
+      romaji: akarui
+      reading: あかるい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いけのまえはあかるいです。
+    romaji: Ike no mae wa akarui desu.
+    translation_zh_tw: 水池前方很明亮。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 池
+      romaji: ike
+      reading: いけ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ました。
+      romaji: mimashita.
+      reading: みました
+    spoken: おんなのひとはいけをみました。
+    romaji: Onnanohito wa ike o mimashita.
+    translation_zh_tw: 女士看了看水池。
+- id: s04
+  image: images/0256/s04.webp
+  visual_zh_tw: 鄰居沿著小路散步，先從石橋前的陰影走過。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Stable geography in every wide shot: one mature broad tree near rear center,
+    a small low gray stone pedestrian bridge left, one small round still pool right, path circling between them.
+    At first broad shade falls toward the bridge, later the same tree shadow falls toward the pool. No bench.
+    Neighbor wears beige sun hat and holds single clear water bottle with teal lid. The sole person is a Japanese
+    woman in her early sixties, silver-streaked bob, light olive jacket, gray trousers and cream canvas tote.
+    Warm real shadow on gray stone path left, neighbor walking from bridge around loop, one bottle held naturally,
+    no other person. Show the listed cast only. Keep faces, story objects and decisive actions in the upper 53%
+    of the frame above the lesson panel. Use natural anatomy, a maximum of two attached hands per person, no readable
+    lettering or logos.'
+  continuity:
+    characters: *id001
+    location: a loop trail around a small pool in a Japanese neighborhood park
+    time: a clear hot morning passing toward midday
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - 'Stable geography in every wide shot: one mature broad tree near rear center, a small low gray stone pedestrian
+      bridge left, one small round still pool right, path circling between them. At first broad shade falls toward
+      the bridge, later the same tree shadow falls toward the pool. No bench. Neighbor wears beige sun hat and
+      holds single clear water bottle with teal lid.'
+    carry_over:
+    - 鄰居沿著小路散步，先從石橋前的陰影走過。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 日陰
+      romaji: hikage
+      reading: ひかげ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩きました。
+      romaji: arukimashita.
+      reading: あるきました
+    spoken: おんなのひとはひかげをあるきました。
+    romaji: Onnanohito wa hikage o arukimashita.
+    translation_zh_tw: 女士沿陰涼處走了一段。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 橋
+      romaji: Hashi
+      reading: はし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ました。
+      romaji: mimashita.
+      reading: みました
+    spoken: はしのまえからおおきいきをみました。
+    romaji: Hashi no mae kara ōkii ki o mimashita.
+    translation_zh_tw: 她從橋前看看那棵大樹。
+- id: s05
+  image: images/0256/s05.webp
+  visual_zh_tw: 回到原來能看見兩處的步道時，鄰居手拿水瓶，左邊石橋已在陽光裡。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Stable geography in every wide shot: one mature broad tree near rear center,
+    a small low gray stone pedestrian bridge left, one small round still pool right, path circling between them.
+    At first broad shade falls toward the bridge, later the same tree shadow falls toward the pool. No bench.
+    Neighbor wears beige sun hat and holds single clear water bottle with teal lid. The sole person is a Japanese
+    woman in her early sixties, silver-streaked bob, light olive jacket, gray trousers and cream canvas tote.
+    Same basic camera angle as first scene to show time passing. Warm midday sun directly on left bridge; right
+    pool edge becoming shade. Neighbor holding bottle. Show the listed cast only. Keep faces, story objects and
+    decisive actions in the upper 53% of the frame above the lesson panel. Use natural anatomy, a maximum of two
+    attached hands per person, no readable lettering or logos.'
+  continuity:
+    characters: *id001
+    location: a loop trail around a small pool in a Japanese neighborhood park
+    time: a clear hot morning passing toward midday
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - 'Stable geography in every wide shot: one mature broad tree near rear center, a small low gray stone pedestrian
+      bridge left, one small round still pool right, path circling between them. At first broad shade falls toward
+      the bridge, later the same tree shadow falls toward the pool. No bench. Neighbor wears beige sun hat and
+      holds single clear water bottle with teal lid.'
+    carry_over:
+    - 回到原來能看見兩處的步道時，鄰居手拿水瓶，左邊石橋已在陽光裡。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: おんなのひとはみずをもっています。
+    romaji: Onnanohito wa mizu o motte imasu.
+    translation_zh_tw: 女士手裡拿著水。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 光
+      romaji: hikari
+      reading: ひかり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ひだりにひかりがあります。
+    romaji: Hidari ni hikari ga arimasu.
+    translation_zh_tw: 陽光照進了左邊。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 池
+      romaji: Ike
+      reading: いけ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いけはみぎにあります。
+    romaji: Ike wa migi ni arimasu.
+    translation_zh_tw: 水池在右邊。
+- id: s06
+  image: images/0256/s06.webp
+  visual_zh_tw: 從相同方向看，大樹的影子現在延伸到右邊水池前。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Stable geography in every wide shot: one mature broad tree near rear center,
+    a small low gray stone pedestrian bridge left, one small round still pool right, path circling between them.
+    At first broad shade falls toward the bridge, later the same tree shadow falls toward the pool. No bench.
+    Neighbor wears beige sun hat and holds single clear water bottle with teal lid. The sole person is a Japanese
+    woman in her early sixties, silver-streaked bob, light olive jacket, gray trousers and cream canvas tote.
+    Wide comparison from reference axis. Left bridge in sun, right pool rim in a connected real leaf-shaped shadow
+    cast by the same tree; only one shadow source. Show the listed cast only. Keep faces, story objects and decisive
+    actions in the upper 53% of the frame above the lesson panel. Use natural anatomy, a maximum of two attached
+    hands per person, no readable lettering or logos.'
+  continuity:
+    characters: *id001
+    location: a loop trail around a small pool in a Japanese neighborhood park
+    time: a clear hot morning passing toward midday
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - 'Stable geography in every wide shot: one mature broad tree near rear center, a small low gray stone pedestrian
+      bridge left, one small round still pool right, path circling between them. At first broad shade falls toward
+      the bridge, later the same tree shadow falls toward the pool. No bench. Neighbor wears beige sun hat and
+      holds single clear water bottle with teal lid.'
+    carry_over:
+    - 從相同方向看，大樹的影子現在延伸到右邊水池前。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 日陰
+      romaji: Hikage
+      reading: ひかげ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 動きました。
+      romaji: ugokimashita.
+      reading: うごきました
+    spoken: ひかげがうごきました。
+    romaji: Hikage ga ugokimashita.
+    translation_zh_tw: 樹蔭移動了。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 池
+      romaji: ike
+      reading: いけ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 日陰
+      romaji: hikage
+      reading: ひかげ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いまはいけのまえにひかげがあります。
+    romaji: Ima wa ike no mae ni hikage ga arimasu.
+    translation_zh_tw: 現在水池前方有樹蔭。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: 明るい
+      romaji: akarui
+      reading: あかるい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ひだりはもうあかるいです。
+    romaji: Hidari wa mō akarui desu.
+    translation_zh_tw: 左邊已經明亮了。
+- id: s07
+  image: images/0256/s07.webp
+  visual_zh_tw: 鄰居帶水走到右邊水池旁新出現的樹蔭。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Stable geography in every wide shot: one mature broad tree near rear center,
+    a small low gray stone pedestrian bridge left, one small round still pool right, path circling between them.
+    At first broad shade falls toward the bridge, later the same tree shadow falls toward the pool. No bench.
+    Neighbor wears beige sun hat and holds single clear water bottle with teal lid. The sole person is a Japanese
+    woman in her early sixties, silver-streaked bob, light olive jacket, gray trousers and cream canvas tote.
+    Neighbor follows right side of trail toward shaded water and stops in cool shadow, bottle and white hat unchanged.
+    Show the listed cast only. Keep faces, story objects and decisive actions in the upper 53% of the frame above
+    the lesson panel. Use natural anatomy, a maximum of two attached hands per person, no readable lettering or
+    logos.'
+  continuity:
+    characters: *id001
+    location: a loop trail around a small pool in a Japanese neighborhood park
+    time: a clear hot morning passing toward midday
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - 'Stable geography in every wide shot: one mature broad tree near rear center, a small low gray stone pedestrian
+      bridge left, one small round still pool right, path circling between them. At first broad shade falls toward
+      the bridge, later the same tree shadow falls toward the pool. No bench. Neighbor wears beige sun hat and
+      holds single clear water bottle with teal lid.'
+    carry_over:
+    - 鄰居帶水走到右邊水池旁新出現的樹蔭。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 池
+      romaji: ike
+      reading: いけ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きました。
+      romaji: ikimashita.
+      reading: いきました
+    spoken: おんなのひとはいけのまえへいきました。
+    romaji: Onnanohito wa ike no mae e ikimashita.
+    translation_zh_tw: 女士走到水池前。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 日陰
+      romaji: Hikage
+      reading: ひかげ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 止まりました。
+      romaji: tomarimashita.
+      reading: とまりました
+    spoken: ひかげでとまりました。
+    romaji: Hikage de tomarimashita.
+    translation_zh_tw: 她在陰涼處停下腳步。
+- id: s08
+  image: images/0256/s08.webp
+  visual_zh_tw: 她站在水池前的樹蔭喝水，左邊小橋仍在陽光裡。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, realistic adult proportions, softly
+    textured color and 16:9 framing. Stable geography in every wide shot: one mature broad tree near rear center,
+    a small low gray stone pedestrian bridge left, one small round still pool right, path circling between them.
+    At first broad shade falls toward the bridge, later the same tree shadow falls toward the pool. No bench.
+    Neighbor wears beige sun hat and holds single clear water bottle with teal lid. The sole person is a Japanese
+    woman in her early sixties, silver-streaked bob, light olive jacket, gray trousers and cream canvas tote.
+    Closing in authentic cool shadow near pool edge, sole neighbor drinks from own teal-cap bottle, maintain same
+    bridge in sun behind left, safe distance from pool. Show the listed cast only. Keep faces, story objects and
+    decisive actions in the upper 53% of the frame above the lesson panel. Use natural anatomy, a maximum of two
+    attached hands per person, no readable lettering or logos.'
+  continuity:
+    characters: *id001
+    location: a loop trail around a small pool in a Japanese neighborhood park
+    time: a clear hot morning passing toward midday
+    character_details:
+    - The sole person is a Japanese woman in her early sixties, silver-streaked bob, light olive jacket, gray
+      trousers and cream canvas tote.
+    location_details:
+    - 'Stable geography in every wide shot: one mature broad tree near rear center, a small low gray stone pedestrian
+      bridge left, one small round still pool right, path circling between them. At first broad shade falls toward
+      the bridge, later the same tree shadow falls toward the pool. No bench. Neighbor wears beige sun hat and
+      holds single clear water bottle with teal lid.'
+    carry_over:
+    - 她站在水池前的樹蔭喝水，左邊小橋仍在陽光裡。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 日陰
+      romaji: Hikage
+      reading: ひかげ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みました。
+      romaji: nomimashita.
+      reading: のみました
+    spoken: ひかげでみずをのみました。
+    romaji: Hikage de mizu o nomimashita.
+    translation_zh_tw: 她在樹蔭下喝水。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 涼しい
+      romaji: suzushii
+      reading: すずしい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここはすずしいです。
+    romaji: Koko wa suzushii desu.
+    translation_zh_tw: 這裡很涼快。
