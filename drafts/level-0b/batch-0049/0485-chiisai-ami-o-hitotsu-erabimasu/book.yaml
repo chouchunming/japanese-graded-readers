@@ -1,0 +1,1066 @@
+schema_version: 3
+id: 0485
+batch: batch-0049
+level: 0B
+slug: chiisai-ami-o-hitotsu-erabimasu
+title: 小さい 網を 一つ 選びます
+summary_zh_tw: 店員要在漁港的小桌上展示一張網。她把兩張網放在一起比大小，選出能平放在桌上的藍色小網，把大綠網放回架上。
+speakers:
+- narrator
+vocabulary:
+- surface: 船
+  lemma: 船
+  reading: ふね
+  romaji: fune
+  translation_zh_tw: 船
+  scene_id: s01
+  spans:
+  - text: 船
+    romaji: fune
+    reading: ふね
+- surface: 網
+  lemma: 網
+  reading: あみ
+  romaji: ami
+  translation_zh_tw: 網子
+  scene_id: s02
+  spans:
+  - text: 網
+    romaji: ami
+    reading: あみ
+- surface: 魚
+  lemma: 魚
+  reading: さかな
+  romaji: sakana
+  translation_zh_tw: 魚
+  scene_id: s03
+  spans:
+  - text: 魚
+    romaji: sakana
+    reading: さかな
+- surface: 見ます
+  lemma: 見る
+  reading: みます
+  romaji: mimasu
+  translation_zh_tw: 看
+  scene_id: s04
+  spans:
+  - text: 見ます
+    romaji: mimasu
+    reading: みます
+- surface: 選びます
+  lemma: 選ぶ
+  reading: えらびます
+  romaji: erabimasu
+  translation_zh_tw: 選擇
+  scene_id: s06
+  spans:
+  - text: 選びます
+    romaji: erabimasu
+    reading: えらびます
+- surface: 棚
+  lemma: 棚
+  reading: たな
+  romaji: tana
+  translation_zh_tw: 架子
+  scene_id: s07
+  spans:
+  - text: 棚
+    romaji: tana
+    reading: たな
+lexical_exceptions:
+- lemma: 棚
+  reason: 大綠網最後只放回原來的木架。
+  supporting_scene_ids:
+  - s02
+  - s07
+  - s08
+- lemma: カード
+  reason: 同一張白卡畫了一條銀魚，與藍小網並列在桌上。
+  supporting_scene_ids:
+  - s03
+  - s05
+  - s07
+  - s08
+- lemma: 端
+  reason: 大網的兩端伸出小桌桌緣，無法平放。
+  supporting_scene_ids:
+  - s04
+- lemma: 場所
+  reason: 桌上有放魚圖卡的那一側空位。
+  supporting_scene_ids:
+  - s05
+  - s07
+- lemma: 横
+  reason: 店員先把綠網摺好，放到木桌旁另有的矮凳。
+  supporting_scene_ids:
+  - s05
+scenes:
+- id: s01
+  image: images/0485/s01.webp
+  visual_zh_tw: 港邊小木桌仍空，白船停在後方，店員走到桌旁。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One clerk in russet apron, one white moored boat with blue trim,
+    one small dry oak table whose upper surface narrower than the large green net. Exactly two different clearly
+    countable nets: wide dark-green and much smaller pale blue, both flat rectangular mesh and not fishing live.
+    There is also one small silver fish illustration on a single cream card. No text, fish remains an illustration
+    only. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Clerk approaches
+    one small shallow oak display table on dry harbor shore. Tied boat white with blue stripe behind rail. Clear
+    empty tabletop high in shot. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.'
+  continuity:
+    characters: &id001
+    - clerk
+    location: a fishing-port exhibit table with two dry nets
+    time: late morning
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - 'One clerk in russet apron, one white moored boat with blue trim, one small dry oak table whose upper surface
+      narrower than the large green net. Exactly two different clearly countable nets: wide dark-green and much
+      smaller pale blue, both flat rectangular mesh and not fishing live. There is also one small silver fish
+      illustration on a single cream card. No text, fish remains an illustration only.'
+    carry_over:
+    - 港邊小木桌仍空，白船停在後方，店員走到桌旁。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 港
+      romaji: minato
+      reading: みなと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: てんいんはみなとにきました。
+    romaji: Ten'in wa minato ni kimashita.
+    translation_zh_tw: 店員來到港邊。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しろいふねのそばにちいさいつくえがあります。
+    romaji: Shiroi fune no soba ni chiisai tsukue ga arimasu.
+    translation_zh_tw: 白船旁有一張小桌。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: てんいんはつくえのうえをみます。
+    romaji: Ten'in wa tsukue no ue o mimasu.
+    translation_zh_tw: 店員看看桌面。
+- id: s02
+  image: images/0485/s02.webp
+  visual_zh_tw: 店員從架上拿出大小、顏色不同的兩張網。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One clerk in russet apron, one white moored boat with blue trim,
+    one small dry oak table whose upper surface narrower than the large green net. Exactly two different clearly
+    countable nets: wide dark-green and much smaller pale blue, both flat rectangular mesh and not fishing live.
+    There is also one small silver fish illustration on a single cream card. No text, fish remains an illustration
+    only. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Two different
+    net bundles visibly separate. On shelf large deep green bundle left and small pale blue bundle right, clerk
+    lifting the blue only, bare quiet floor below. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.'
+  continuity:
+    characters: *id001
+    location: a fishing-port exhibit table with two dry nets
+    time: late morning
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - 'One clerk in russet apron, one white moored boat with blue trim, one small dry oak table whose upper surface
+      narrower than the large green net. Exactly two different clearly countable nets: wide dark-green and much
+      smaller pale blue, both flat rectangular mesh and not fishing live. There is also one small silver fish
+      illustration on a single cream card. No text, fish remains an illustration only.'
+    carry_over:
+    - 店員從架上拿出大小、顏色不同的兩張網。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 棚
+      romaji: Tana
+      reading: たな
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 網
+      romaji: ami
+      reading: あみ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: たなにあみがふたつあります。
+    romaji: Tana ni ami ga futatsu arimasu.
+    translation_zh_tw: 架上有兩張網。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 一つ
+      romaji: Hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 網
+      romaji: ami
+      reading: あみ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ひとつはみどりのあみです。
+    romaji: Hitotsu wa midori no ami desu.
+    translation_zh_tw: 一張是綠網。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 網
+      romaji: ami
+      reading: あみ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: もうひとつはあおいあみです。
+    romaji: Mō hitotsu wa aoi ami desu.
+    translation_zh_tw: 另一張是藍網。
+- id: s03
+  image: images/0485/s03.webp
+  visual_zh_tw: 小桌旁看得到魚圖卡，桌面只留一張網的位置。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One clerk in russet apron, one white moored boat with blue trim,
+    one small dry oak table whose upper surface narrower than the large green net. Exactly two different clearly
+    countable nets: wide dark-green and much smaller pale blue, both flat rectangular mesh and not fishing live.
+    There is also one small silver fish illustration on a single cream card. No text, fish remains an illustration
+    only. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. High oak tabletop
+    with one tiny cream fish picture card at right, bare area at left reserved for net, the clerk looks down.
+    No real fish, no letters. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.'
+  continuity:
+    characters: *id001
+    location: a fishing-port exhibit table with two dry nets
+    time: late morning
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - 'One clerk in russet apron, one white moored boat with blue trim, one small dry oak table whose upper surface
+      narrower than the large green net. Exactly two different clearly countable nets: wide dark-green and much
+      smaller pale blue, both flat rectangular mesh and not fishing live. There is also one small silver fish
+      illustration on a single cream card. No text, fish remains an illustration only.'
+    carry_over:
+    - 小桌旁看得到魚圖卡，桌面只留一張網的位置。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえのみぎにちいさいカードがあります。
+    romaji: Tsukue no migi ni chiisai kādo ga arimasu.
+    translation_zh_tw: 桌子右側有一張小卡。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: カード
+      romaji: Kādo
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: カードにさかなのえがあります。
+    romaji: Kādo ni sakana no e ga arimasu.
+    translation_zh_tw: 卡上畫了一條魚。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 魚
+      romaji: Sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 網
+      romaji: ami
+      reading: あみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: さかなのえのそばにあみをおきます。
+    romaji: Sakana no e no soba ni ami o okimasu.
+    translation_zh_tw: 要在魚圖旁放一張網。
+- id: s04
+  image: images/0485/s04.webp
+  visual_zh_tw: 展開的大綠網比小木桌寬，兩端伸出桌緣。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One clerk in russet apron, one white moored boat with blue trim,
+    one small dry oak table whose upper surface narrower than the large green net. Exactly two different clearly
+    countable nets: wide dark-green and much smaller pale blue, both flat rectangular mesh and not fishing live.
+    There is also one small silver fish illustration on a single cream card. No text, fish remains an illustration
+    only. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. One large green
+    net lies across the desk with ends palpably overhanging high left and right. Clerk stands behind, palms naturally
+    connected hold mesh. Smaller blue bundle stays as separate object on shelf. Only the figures named in this
+    shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters: *id001
+    location: a fishing-port exhibit table with two dry nets
+    time: late morning
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - 'One clerk in russet apron, one white moored boat with blue trim, one small dry oak table whose upper surface
+      narrower than the large green net. Exactly two different clearly countable nets: wide dark-green and much
+      smaller pale blue, both flat rectangular mesh and not fishing live. There is also one small silver fish
+      illustration on a single cream card. No text, fish remains an illustration only.'
+    carry_over:
+    - 展開的大綠網比小木桌寬，兩端伸出桌緣。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 網
+      romaji: ami
+      reading: あみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 広げます。
+      romaji: hirogemasu.
+      reading: ひろげます
+    spoken: てんいんはみどりのあみをひろげます。
+    romaji: Ten'in wa midori no ami o hirogemasu.
+    translation_zh_tw: 店員把大綠網攤開。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 網
+      romaji: Ami
+      reading: あみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 端
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: あみのはしはつくえのそとにでます。
+    romaji: Ami no hashi wa tsukue no soto ni demasu.
+    translation_zh_tw: 網的邊緣伸出了桌面。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 緑
+      romaji: Midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 網
+      romaji: ami
+      reading: あみ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: より
+      romaji: yori
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みどりのあみはつくえよりおおきいです。
+    romaji: Midori no ami wa tsukue yori ōkii desu.
+    translation_zh_tw: 綠網比桌子大。
+- id: s05
+  image: images/0485/s05.webp
+  visual_zh_tw: 綠大網摺好先放在桌外矮凳，藍小網放到木桌左邊。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One clerk in russet apron, one white moored boat with blue trim,
+    one small dry oak table whose upper surface narrower than the large green net. Exactly two different clearly
+    countable nets: wide dark-green and much smaller pale blue, both flat rectangular mesh and not fishing live.
+    There is also one small silver fish illustration on a single cream card. No text, fish remains an illustration
+    only. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. The large dark
+    green net is already folded and set aside on a short stool that is separate from the display table and not
+    the storage shelf. The clerk unfolds the much smaller pale blue net on the left half of the display table,
+    leaving cream fish card visible on its right. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.'
+  continuity:
+    characters: *id001
+    location: a fishing-port exhibit table with two dry nets
+    time: late morning
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - 'One clerk in russet apron, one white moored boat with blue trim, one small dry oak table whose upper surface
+      narrower than the large green net. Exactly two different clearly countable nets: wide dark-green and much
+      smaller pale blue, both flat rectangular mesh and not fishing live. There is also one small silver fish
+      illustration on a single cream card. No text, fish remains an illustration only.'
+    carry_over:
+    - 綠大網摺好先放在桌外矮凳，藍小網放到木桌左邊。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 緑
+      romaji: Midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 網
+      romaji: ami
+      reading: あみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 畳んで、
+      romaji: tatande,
+      reading: たたんで
+      space_after: true
+    - text: 横
+      romaji: yoko
+      reading: よこ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: みどりのあみをたたんで、よこにおきます。
+    romaji: Midori no ami o tatande, yoko ni okimasu.
+    translation_zh_tw: 把綠網摺好，先放到一旁。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 網
+      romaji: ami
+      reading: あみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 広げて、
+      romaji: hirogete,
+      reading: ひろげて
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: あおいあみをつくえにひろげて、みます。
+    romaji: Aoi ami o tsukue ni hirogete, mimasu.
+    translation_zh_tw: 把藍網在桌上攤開來看。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 場所
+      romaji: basho
+      reading: ばしょ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みぎにカードのばしょがあります。
+    romaji: Migi ni kādo no basho ga arimasu.
+    translation_zh_tw: 右邊還有放卡片的位置。
+- id: s06
+  image: images/0485/s06.webp
+  visual_zh_tw: 店員指向能放在桌面的藍小網，決定選這一張。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One clerk in russet apron, one white moored boat with blue trim,
+    one small dry oak table whose upper surface narrower than the large green net. Exactly two different clearly
+    countable nets: wide dark-green and much smaller pale blue, both flat rectangular mesh and not fishing live.
+    There is also one small silver fish illustration on a single cream card. No text, fish remains an illustration
+    only. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. High profile
+    of clerk looking at the same compact blue mesh, one natural hand indicates left blue mesh. Large green bundle
+    distinct near rear shelf, no other nets. Only the figures named in this shot appear. Keep action, hands and
+    essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No
+    blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.'
+  continuity:
+    characters: *id001
+    location: a fishing-port exhibit table with two dry nets
+    time: late morning
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - 'One clerk in russet apron, one white moored boat with blue trim, one small dry oak table whose upper surface
+      narrower than the large green net. Exactly two different clearly countable nets: wide dark-green and much
+      smaller pale blue, both flat rectangular mesh and not fishing live. There is also one small silver fish
+      illustration on a single cream card. No text, fish remains an illustration only.'
+    carry_over:
+    - 店員指向能放在桌面的藍小網，決定選這一張。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 網
+      romaji: ami
+      reading: あみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: 選びます。
+      romaji: erabimasu.
+      reading: えらびます
+    spoken: てんいんはあみをひとつえらびます。
+    romaji: Ten'in wa ami o hitotsu erabimasu.
+    translation_zh_tw: 店員選一張網。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 選んだ
+      romaji: Eranda
+      reading: えらんだ
+      space_after: true
+    - text: 網
+      romaji: ami
+      reading: あみ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: えらんだあみはあおいです。
+    romaji: Eranda ami wa aoi desu.
+    translation_zh_tw: 選的是藍網。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: その
+      romaji: sono
+      space_after: true
+    - text: 網
+      romaji: ami
+      reading: あみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: てんいんはそのあみをつくえのひだりにおきます。
+    romaji: Ten'in wa sono ami o tsukue no hidari ni okimasu.
+    translation_zh_tw: 她把那張網放在桌子的左邊。
+- id: s07
+  image: images/0485/s07.webp
+  visual_zh_tw: 店員把綠大網收回架上，魚圖卡留在藍網右邊。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One clerk in russet apron, one white moored boat with blue trim,
+    one small dry oak table whose upper surface narrower than the large green net. Exactly two different clearly
+    countable nets: wide dark-green and much smaller pale blue, both flat rectangular mesh and not fishing live.
+    There is also one small silver fish illustration on a single cream card. No text, fish remains an illustration
+    only. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Side eye-level
+    of clerk shelving one large dark green folded net above waist. In same frame small blue mesh left, illustrated
+    fish card right upon tabletop; no duplicate tools. Only the figures named in this shot appear. Keep action,
+    hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the
+    bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs,
+    two attached arms and two hands per person.'
+  continuity:
+    characters: *id001
+    location: a fishing-port exhibit table with two dry nets
+    time: late morning
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - 'One clerk in russet apron, one white moored boat with blue trim, one small dry oak table whose upper surface
+      narrower than the large green net. Exactly two different clearly countable nets: wide dark-green and much
+      smaller pale blue, both flat rectangular mesh and not fishing live. There is also one small silver fish
+      illustration on a single cream card. No text, fish remains an illustration only.'
+    carry_over:
+    - 店員把綠大網收回架上，魚圖卡留在藍網右邊。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 緑
+      romaji: Midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 網
+      romaji: ami
+      reading: あみ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 戻します。
+      romaji: modoshimasu.
+      reading: もどします
+    spoken: みどりのあみはたなにもどします。
+    romaji: Midori no ami wa tana ni modoshimasu.
+    translation_zh_tw: 把綠網放回架上。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 網
+      romaji: ami
+      reading: あみ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえのひだりにはあおいあみがあります。
+    romaji: Tsukue no hidari ni wa aoi ami ga arimasu.
+    translation_zh_tw: 桌左邊放著藍網。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みぎにはさかなのカードがあります。
+    romaji: Migi ni wa sakana no kādo ga arimasu.
+    translation_zh_tw: 右邊放著魚圖卡。
+- id: s08
+  image: images/0485/s08.webp
+  visual_zh_tw: 從港邊步道可看清桌上的藍網和魚圖卡，綠網已收回架上。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One clerk in russet apron, one white moored boat with blue trim,
+    one small dry oak table whose upper surface narrower than the large green net. Exactly two different clearly
+    countable nets: wide dark-green and much smaller pale blue, both flat rectangular mesh and not fishing live.
+    There is also one small silver fish illustration on a single cream card. No text, fish remains an illustration
+    only. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Warm closing
+    from visitor eye-level, exactly one small light-blue net and one fish card on wooden exhibit table, green
+    larger net stored on rear shelf. White boat still visible. Only the figures named in this shot appear. Keep
+    action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected
+    limbs, two attached arms and two hands per person.'
+  continuity:
+    characters: *id001
+    location: a fishing-port exhibit table with two dry nets
+    time: late morning
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - 'One clerk in russet apron, one white moored boat with blue trim, one small dry oak table whose upper surface
+      narrower than the large green net. Exactly two different clearly countable nets: wide dark-green and much
+      smaller pale blue, both flat rectangular mesh and not fishing live. There is also one small silver fish
+      illustration on a single cream card. No text, fish remains an illustration only.'
+    carry_over:
+    - 從港邊步道可看清桌上的藍網和魚圖卡，綠網已收回架上。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: てんいんはつくえのまえへいきます。
+    romaji: Ten'in wa tsukue no mae e ikimasu.
+    translation_zh_tw: 店員走到桌前。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 網
+      romaji: ami
+      reading: あみ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: ここからあみとさかなのえがみえます。
+    romaji: Koko kara ami to sakana no e ga miemasu.
+    translation_zh_tw: 從這裡看得到網和魚的圖。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 網
+      romaji: ami
+      reading: あみ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: つくえのうえのあみはひとつです。
+    romaji: Tsukue no ue no ami wa hitotsu desu.
+    translation_zh_tw: 桌上只有一張網。
