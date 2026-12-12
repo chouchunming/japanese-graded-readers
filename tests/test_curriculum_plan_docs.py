@@ -422,5 +422,6 @@ def test_readme_links_the_framework_and_all_five_plans() -> None:
     assert "docs/content/level-0-to-4-curriculum-framework.md" in text
     for path in PLAN_PATHS.values():
         assert path.relative_to(PROJECT_ROOT).as_posix() in text
-    assert "Only the Level 0A production profile is currently implemented" in text
-    assert "Levels 1–4 remain curriculum designs" in text
+    assert "The current library contains Level 0A and 0B books" in text
+    assert "The Level 1–4 documents describe planned content" in text
+    assert "docs/content/library-layout.md" in text

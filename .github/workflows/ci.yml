@@ -41,3 +41,7 @@ jobs:
         run: uv run pytest --cov=jgr --cov-report=term-missing
       - name: Check schemas
         run: uv run jgr schema check
+      - name: Check book library
+        run: |
+          uv run jgr batch export books --check
+          uv run python scripts/update_book_index.py --check

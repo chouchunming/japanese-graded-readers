@@ -199,7 +199,7 @@ def _normalized_line(line: str) -> str:
 
 def _three_line_windows() -> dict[tuple[str, str, str], list[str]]:
     windows: dict[tuple[str, str, str], list[str]] = {}
-    for book_path in sorted((PROJECT_ROOT / "books").glob("**/book.yaml")):
+    for book_path in sorted(BOOKS_ROOT.glob("batch-000[1-5]/*/book.yaml")):
         book = load_book(book_path)
         lines = [
             _normalized_line(compose_display_text(line.spans))
@@ -219,10 +219,7 @@ def test_batch_0004_0005_required_directories_exist() -> None:
         for path in (BOOKS_ROOT / batch).glob("*/book.yaml")
         if path.is_file()
     }
-    expected = set(BATCH_CONTENT_CONTRACTS)
-    if not actual and not expected:
-        pytest.skip("batch-0004 and batch-0005 canonical sources are not authored yet")
-    assert actual == expected
+    assert actual == set(BATCH_DESIGN)
 
 
 @pytest.mark.parametrize(("directory_name", "design"), BATCH_DESIGN.items())

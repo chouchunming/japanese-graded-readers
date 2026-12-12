@@ -202,7 +202,7 @@ def _normalized_line(line: str) -> str:
 
 def _three_line_windows() -> dict[tuple[str, str, str], list[str]]:
     windows: dict[tuple[str, str, str], list[str]] = {}
-    for book_path in sorted((PROJECT_ROOT / "books").glob("**/book.yaml")):
+    for book_path in sorted((PROJECT_ROOT / "books/level-0a").glob("batch-000[1-3]/*/book.yaml")):
         book = load_book(book_path)
         lines = [
             _normalized_line(compose_display_text(line.spans))

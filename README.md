@@ -5,21 +5,20 @@ The first production unit is `batch-0001`: ten adult-friendly Level 0A books des
 beginners. The longer program is designed to grow toward thousands of original graded readers and
 eventually bridge books and short novels.
 
-The [0401–0500 backup index](reports/compilations-0401-0500/README.md) links to all 100 book
-manuscripts, plus the Japanese and Traditional Chinese subtitles and chapters for all 20 compilations.
+## Library
 
-Current catalog status: books `0001`–`0030` use canonical schema 3 content with per-unit Japanese,
-furigana, and romaji alignment. Sixteen entries are recorded as `youtube_public`; fourteen are at
-`final_qc_passed`. Their accepted immutable manifests remain the source of media-state truth, and
-verified local YouTube bundles use the common `output/youtube/` root. Owner review, remote
-publication verification, and professional language review remain separate gates. The disclosure
-policy identifies the work as a Japanese self-study project that may contain errors and invites
-viewers to report specific issues for correction; it does not imply professional language review.
+- [讀本總目錄](books/README.md) links to the Japanese text, Traditional Chinese translation,
+  vocabulary, and original YAML for every book.
+- [合輯總目錄](compilations/README.md) links to subtitles, chapter times, and verification records.
+- [各級資料路徑](docs/content/library-layout.md) describes the layout and planned book ranges for Levels 0–4.
+
+The production catalog records the accepted media states for books `0001`–`0030`. Accepted
+manifests record media provenance, and local YouTube bundles use `output/youtube/`. The disclosure
+policy identifies the work as a Japanese self-study project and invites viewers to report errors.
 
 ## Curriculum plans
 
-Only the Level 0A production profile is currently implemented. Levels 1–4 remain curriculum designs;
-their plan documents do not imply that matching schemas, validators, catalogs, books, or media exist.
+The current library contains Level 0A and 0B books. The Level 1–4 documents describe planned content.
 
 - [Level 0–4 curriculum framework: 6,400 core books](docs/content/level-0-to-4-curriculum-framework.md)
 - [Level 0 long-term plan: 1,200 books](docs/content/level-0-1200-book-plan.md)
@@ -34,8 +33,7 @@ their plan documents do not imply that matching schemas, validators, catalogs, b
 ## Beginner learning flow
 
 The planned Level 0–1 beginner contract uses reviewed Modified Hepburn romaji in the guided story
-and vocabulary cards; the currently implemented videos are Level 0A only. Level 2 and above omit
-romaji by default. Every current video follows this order:
+and vocabulary cards. Level 2 and above omit romaji by default. Each book segment follows this order:
 
 1. 3-second cover with level, book number, Japanese title, and the main illustration.
 2. Guided full story at `speedScale: 0.88`, with illustration and aligned units whose Japanese,
@@ -133,7 +131,8 @@ caffeinate -i -m uv run mypy src
 caffeinate -i -m uv run pytest --cov=jgr --cov-report=term-missing
 caffeinate -i -m uv run jgr schema check --json
 caffeinate -i -m uv run jgr batch validate books/level-0a/batch-0001 --json
-caffeinate -i -m uv run jgr batch export books/level-0a/batch-0001 --check --json
+caffeinate -i -m uv run jgr batch export books --check
+caffeinate -i -m uv run python scripts/update_book_index.py --check
 caffeinate -i -m git diff --check
 ```
 

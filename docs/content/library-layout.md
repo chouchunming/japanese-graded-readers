@@ -1,0 +1,41 @@
+# 日文分級讀本資料路徑
+
+[讀本總目錄](../../books/README.md)可依書號查閱日文、繁中翻譯、單字和 YAML 原稿。[合輯目錄](../../compilations/README.md)可依書號查閱字幕、章節和校驗紀錄。
+
+## 各級讀本
+
+全系列共用四位數書號。每十個書號為一個目錄批次，批次號也延續全系列編號。例如 `1201` 是 `batch-0121` 的第一本。規劃範圍沿用 [Level 0–4 課程框架](level-0-to-4-curriculum-framework.md)及 [Level 0 子級規劃](level-0-1200-book-plan.md)。
+
+| 級別 | 規劃書號 | 批次 | 路徑 |
+| --- | --- | --- | --- |
+| 0A | 0001–0300 | 0001–0030 | `books/level-0a/` |
+| 0B | 0301–0600 | 0031–0060 | `books/level-0b/` |
+| 0C | 0601–0900 | 0061–0090 | `books/level-0c/` |
+| 0D | 0901–1200 | 0091–0120 | `books/level-0d/` |
+| 1 | 1201–3200 | 0121–0320 | `books/level-1/` |
+| 2 | 3201–4800 | 0321–0480 | `books/level-2/` |
+| 3 | 4801–5800 | 0481–0580 | `books/level-3/` |
+| 4 | 5801–6400 | 0581–0640 | `books/level-4/` |
+
+每冊使用 `books/level-*/batch-####/####-<slug>/`。例如 [第 0031 本](../../books/level-0a/batch-0004/0031-shiroi-shatsu-desu-ka)在 `books/level-0a/batch-0004/0031-shiroi-shatsu-desu-ka/`，第 1201 本則使用 `books/level-1/batch-0121/1201-<slug>/`。Level 3 可分五本製作，Level 4 可分兩到三本製作，仍沿用表中的批次資料夾。
+
+| 單冊檔案 | 用途 |
+| --- | --- |
+| `book.yaml` | 讀本唯一原稿。原文、讀音、翻譯、詞彙和分鏡資料在此維護。 |
+| `script.ja.md` | 日文閱讀版，顯示該級別使用的假名及羅馬字。 |
+| `translation.zh-TW.md`、`vocabulary.md` | 繁中閱讀版和單字表。 |
+| `narration.ja.txt`、`storyboard.yaml` | 配音文字和分鏡匯出。 |
+| `manifest*.json` | 已取得核准的單冊媒體紀錄與檔案校驗值。 |
+
+## 合輯、課程與媒體
+
+| 路徑 | 內容 |
+| --- | --- |
+| `compilations/<集合起號>-<集合迄號>/<合輯起號>-<合輯迄號>/` | 每部合輯的日文 SRT、繁中 SRT、章節及校驗紀錄。合輯收錄幾冊依實測片長決定。 |
+| `curriculum/level-N/` | 各級課程計畫、書號安排和文法詞彙規劃。 |
+| `catalog/books.yaml` | 有正式狀態紀錄的單冊媒體資料。全館查書入口為 `books/README.md`。 |
+| `reports/` | 製作與審查證據。 |
+| `output/authoring/`、`output/` | 待審原稿與本機製作過程檔案。 |
+| 外部素材庫 `batch-####/`、`compilations/` | 圖片、WAV 和 MP4，按原有批次與合輯路徑管理。 |
+
+原稿審核通過後移入其單冊目錄。用 `jgr batch export` 產生同目錄的閱讀與製作檔，再用 `uv run python scripts/update_book_index.py` 更新查書入口。
