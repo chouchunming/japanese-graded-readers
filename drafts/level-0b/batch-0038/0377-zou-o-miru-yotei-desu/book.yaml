@@ -1,0 +1,995 @@
+schema_version: 3
+id: '0377'
+batch: batch-0038
+level: 0B
+slug: zou-o-miru-yotei-desu
+title: 象を 見る 予定です
+summary_zh_tw: 鄰居打算看大象，卻只在入口的大地圖上找到猿。她請健幫忙。兩人先從猿的圖示找出自己所在的位置，再找到要往右走的象區。
+speakers:
+- narrator
+- ken
+vocabulary:
+- surface: 象
+  lemma: 象
+  reading: ぞう
+  romaji: zō
+  translation_zh_tw: 象
+  scene_id: s02
+  spans:
+  - text: 象
+    romaji: zō
+    reading: ぞう
+- surface: 猿
+  lemma: 猿
+  reading: さる
+  romaji: saru
+  translation_zh_tw: 猴子
+  scene_id: s02
+  spans:
+  - text: 猿
+    romaji: saru
+    reading: さる
+- surface: 地図
+  lemma: 地図
+  reading: ちず
+  romaji: chizu
+  translation_zh_tw: 地圖
+  scene_id: s01
+  spans:
+  - text: 地図
+    romaji: chizu
+    reading: ちず
+- surface: 行きます
+  lemma: 行く
+  reading: いきます
+  romaji: ikimasu
+  translation_zh_tw: 去
+  scene_id: s06
+  spans:
+  - text: 行きます
+    romaji: ikimasu
+    reading: いきます
+- surface: 予定
+  lemma: 予定
+  reading: よてい
+  romaji: yotei
+  translation_zh_tw: 計畫、預定
+  scene_id: s02
+  spans:
+  - text: 予定
+    romaji: yotei
+    reading: よてい
+lexical_exceptions:
+- lemma: 動物園
+  reason: 兩人站在動物園入口的固定大地圖前。
+  supporting_scene_ids:
+  - s01
+- lemma: 入り口
+  reason: 地圖藍點對應兩人所站的園區入口。
+  supporting_scene_ids:
+  - s01
+  - s04
+  - s05
+- lemma: 手伝う
+  reason: 路線看不清楚時，女士請健一起幫忙。
+  supporting_scene_ids:
+  - s03
+- lemma: 丸
+  reason: 地圖用一個藍圓點標示兩人所在位置。
+  supporting_scene_ids:
+  - s04
+  - s05
+- lemma: 指す
+  reason: 健用一手指向象圖案旁的一條路。
+  supporting_scene_ids:
+  - s06
+- lemma: 柵
+  reason: 沿右側路可走到藍色園區欄杆外。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/0377/s01.webp
+  visual_zh_tw: 女士和健在動物園的入口大地圖前停下。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One zoo entrance trailhead and a large waist-to-head height illustrated
+    board on natural oak posts, cream background, red monkey symbol to its left, gray elephant symbol farther
+    right, blue dot at entrance. Pale gravel footpath and muted teal visitor railing. Only the two named adult
+    visitors. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket,
+    an olive scarf and charcoal trousers. Ken is a Japanese man in his early thirties with short black hair, a
+    light olive overshirt, dark trousers and a burnt-orange backpack. Two visitors stop at the fixed cream picture-map
+    board right after the zoo entrance. Older woman studies the left half, Ken stands slightly behind. Only the
+    figures named in this shot appear. Keep story-defining faces and objects in the upper half or center. Natural
+    connected limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: &id001
+    - neighbor
+    - ken
+    location: a Japanese zoo entrance direction board and public paths
+    time: midmorning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - One zoo entrance trailhead and a large waist-to-head height illustrated board on natural oak posts, cream
+      background, red monkey symbol to its left, gray elephant symbol farther right, blue dot at entrance. Pale
+      gravel footpath and muted teal visitor railing. Only the two named adult visitors.
+    carry_over:
+    - 女士和健在動物園的入口大地圖前停下。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 動物園
+      romaji: Dōbutsuen
+      reading: どうぶつえん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 入り口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: どうぶつえんのいりぐちにおおきいちずがあります。
+    romaji: Dōbutsuen no iriguchi ni ōkii chizu ga arimasu.
+    translation_zh_tw: 動物園入口有張大地圖。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 止まります。
+      romaji: tomarimasu.
+      reading: とまります
+    spoken: ふたりはちずのまえでとまります。
+    romaji: Futari wa chizu no mae de tomarimasu.
+    translation_zh_tw: 兩人在地圖前停下。
+  - id: s01-l03
+    speaker: ken
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 何
+      romaji: nani
+      reading: なに
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます
+      romaji: mimasu
+      reading: みます
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: きょうはなにをみますか。
+    romaji: Kyō wa nani o mimasu ka.
+    translation_zh_tw: 今天要看什麼呢？
+- id: s02
+  image: images/0377/s02.webp
+  visual_zh_tw: 女士想看象，但她先在左邊看到猿的圖示。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One zoo entrance trailhead and a large waist-to-head height illustrated
+    board on natural oak posts, cream background, red monkey symbol to its left, gray elephant symbol farther
+    right, blue dot at entrance. Pale gravel footpath and muted teal visitor railing. Only the two named adult
+    visitors. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket,
+    an olive scarf and charcoal trousers. Ken is a Japanese man in his early thirties with short black hair, a
+    light olive overshirt, dark trousers and a burnt-orange backpack. Neighbor turns her gaze to the map’s red
+    monkey icon on left. The farther right elephant icon remains small but unobscured; Ken looks over attentively.
+    Only the figures named in this shot appear. Keep story-defining faces and objects in the upper half or center.
+    Natural connected limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo entrance direction board and public paths
+    time: midmorning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - One zoo entrance trailhead and a large waist-to-head height illustrated board on natural oak posts, cream
+      background, red monkey symbol to its left, gray elephant symbol farther right, blue dot at entrance. Pale
+      gravel footpath and muted teal visitor railing. Only the two named adult visitors.
+    carry_over:
+    - 女士想看象，但她先在左邊看到猿的圖示。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 象
+      romaji: Zō
+      reading: ぞう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見る
+      romaji: miru
+      reading: みる
+      space_after: true
+    - text: 予定
+      romaji: yotei
+      reading: よてい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ぞうをみるよていです。
+    romaji: Zō o miru yotei desu.
+    translation_zh_tw: 我打算去看大象。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: でも、
+      romaji: Demo,
+      space_after: true
+    - text: 猿
+      romaji: saru
+      reading: さる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: しか
+      romaji: shika
+      space_after: true
+    - text: 見えません。
+      romaji: miemasen.
+      reading: みえません
+    spoken: でも、さるのえしかみえません。
+    romaji: Demo, saru no e shika miemasen.
+    translation_zh_tw: 可是我只看到猴子的圖案。
+  - id: s02-l03
+    speaker: ken
+    spans:
+    - text: 象
+      romaji: Zō
+      reading: ぞう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ぞうのえはどこですか。
+    romaji: Zō no e wa doko desu ka.
+    translation_zh_tw: 大象圖案在哪裡呢？
+- id: s03
+  image: images/0377/s03.webp
+  visual_zh_tw: 女士請站在身旁的健一起找象，健往大地圖靠近。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One zoo entrance trailhead and a large waist-to-head height illustrated
+    board on natural oak posts, cream background, red monkey symbol to its left, gray elephant symbol farther
+    right, blue dot at entrance. Pale gravel footpath and muted teal visitor railing. Only the two named adult
+    visitors. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket,
+    an olive scarf and charcoal trousers. Ken is a Japanese man in his early thirties with short black hair, a
+    light olive overshirt, dark trousers and a burnt-orange backpack. Two people exchange one relaxed concerned
+    look. Ken steps closer to map without blocking the planned indicators, both naturally standing hands mostly
+    at sides. Only the figures named in this shot appear. Keep story-defining faces and objects in the upper half
+    or center. Natural connected limbs, two arms and two hands per person. No visible letters, captions, watermarks
+    or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo entrance direction board and public paths
+    time: midmorning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - One zoo entrance trailhead and a large waist-to-head height illustrated board on natural oak posts, cream
+      background, red monkey symbol to its left, gray elephant symbol farther right, blue dot at entrance. Pale
+      gravel footpath and muted teal visitor railing. Only the two named adult visitors.
+    carry_over:
+    - 女士請站在身旁的健一起找象，健往大地圖靠近。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ケンさん、
+      romaji: Ken-san,
+      space_after: true
+    - text: 手伝って
+      romaji: tetsudatte
+      reading: てつだって
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ケンさん、てつだってください。
+    romaji: Ken-san, tetsudatte kudasai.
+    translation_zh_tw: 健，可以幫我一下嗎？
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: いっしょ
+      romaji: Issho
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: はい。いっしょにちずをみます。
+    romaji: Hai. Issho ni chizu o mimasu.
+    translation_zh_tw: 好，一起看地圖吧。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: ふたりはちずのちかくにきます。
+    romaji: Futari wa chizu no chikaku ni kimasu.
+    translation_zh_tw: 兩人走近地圖。
+- id: s04
+  image: images/0377/s04.webp
+  visual_zh_tw: 健先注意大地圖下方代表入口的藍色圓點。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One zoo entrance trailhead and a large waist-to-head height illustrated
+    board on natural oak posts, cream background, red monkey symbol to its left, gray elephant symbol farther
+    right, blue dot at entrance. Pale gravel footpath and muted teal visitor railing. Only the two named adult
+    visitors. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket,
+    an olive scarf and charcoal trousers. Ken is a Japanese man in his early thirties with short black hair, a
+    light olive overshirt, dark trousers and a burnt-orange backpack. Camera over both shoulders onto the board.
+    One plain blue dot at bottom where the route forks right and left; fixed red monkey icon left and gray elephant
+    right. Only the figures named in this shot appear. Keep story-defining faces and objects in the upper half
+    or center. Natural connected limbs, two arms and two hands per person. No visible letters, captions, watermarks
+    or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo entrance direction board and public paths
+    time: midmorning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - One zoo entrance trailhead and a large waist-to-head height illustrated board on natural oak posts, cream
+      background, red monkey symbol to its left, gray elephant symbol farther right, blue dot at entrance. Pale
+      gravel footpath and muted teal visitor railing. Only the two named adult visitors.
+    carry_over:
+    - 健先注意大地圖下方代表入口的藍色圓點。
+  lines:
+  - id: s04-l01
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 丸
+      romaji: maru
+      reading: まる
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ここにあおいまるがあります。
+    romaji: Koko ni aoi maru ga arimasu.
+    translation_zh_tw: 這裡有個藍色圓點。
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 入り口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: これがいりぐちです。
+    romaji: Kore ga iriguchi desu.
+    translation_zh_tw: 這就代表入口。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: いまはここにいますね。
+    romaji: Ima wa koko ni imasu ne.
+    translation_zh_tw: 我們現在在這裡對吧。
+- id: s05
+  image: images/0377/s05.webp
+  visual_zh_tw: 她沿著入口藍圓點往左看，確認左路通往猿區。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One zoo entrance trailhead and a large waist-to-head height illustrated
+    board on natural oak posts, cream background, red monkey symbol to its left, gray elephant symbol farther
+    right, blue dot at entrance. Pale gravel footpath and muted teal visitor railing. Only the two named adult
+    visitors. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket,
+    an olive scarf and charcoal trousers. Ken is a Japanese man in his early thirties with short black hair, a
+    light olive overshirt, dark trousers and a burnt-orange backpack. The older visitor follows the route from
+    blue entrance dot to the left red monkey symbol, using only her gaze. Ken stands to the right waiting. Only
+    the figures named in this shot appear. Keep story-defining faces and objects in the upper half or center.
+    Natural connected limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo entrance direction board and public paths
+    time: midmorning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - One zoo entrance trailhead and a large waist-to-head height illustrated board on natural oak posts, cream
+      background, red monkey symbol to its left, gray elephant symbol farther right, blue dot at entrance. Pale
+      gravel footpath and muted teal visitor railing. Only the two named adult visitors.
+    carry_over:
+    - 她沿著入口藍圓點往左看，確認左路通往猿區。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 丸
+      romaji: Maru
+      reading: まる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 猿
+      romaji: saru
+      reading: さる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まるのひだりにさるのえがあります。
+    romaji: Maru no hidari ni saru no e ga arimasu.
+    translation_zh_tw: 圓點左邊有猴子的圖案。
+  - id: s05-l02
+    speaker: ken
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 行く
+      romaji: iku
+      reading: いく
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 猿
+      romaji: saru
+      reading: さる
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ひだりのみちをいくと、さるがいます。
+    romaji: Hidari no michi o iku to, saru ga imasu.
+    translation_zh_tw: 沿左邊這條路走，就能看到猴子。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: みぎのみちはどこまでですか。
+    romaji: Migi no michi wa doko made desu ka.
+    translation_zh_tw: 右邊的路通到哪裡呢？
+- id: s06
+  image: images/0377/s06.webp
+  visual_zh_tw: 健用一隻手指著大地圖右方象的圖案。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One zoo entrance trailhead and a large waist-to-head height illustrated
+    board on natural oak posts, cream background, red monkey symbol to its left, gray elephant symbol farther
+    right, blue dot at entrance. Pale gravel footpath and muted teal visitor railing. Only the two named adult
+    visitors. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket,
+    an olive scarf and charcoal trousers. Ken is a Japanese man in his early thirties with short black hair, a
+    light olive overshirt, dark trousers and a burnt-orange backpack. Ken’s one clear attached hand points toward
+    the gray elephant at the end of the right path, with both heads visible near the upper middle. Other hands
+    remain down. Only the figures named in this shot appear. Keep story-defining faces and objects in the upper
+    half or center. Natural connected limbs, two arms and two hands per person. No visible letters, captions,
+    watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo entrance direction board and public paths
+    time: midmorning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - One zoo entrance trailhead and a large waist-to-head height illustrated board on natural oak posts, cream
+      background, red monkey symbol to its left, gray elephant symbol farther right, blue dot at entrance. Pale
+      gravel footpath and muted teal visitor railing. Only the two named adult visitors.
+    carry_over:
+    - 健用一隻手指著大地圖右方象的圖案。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 指します。
+      romaji: sashimasu.
+      reading: さします
+    spoken: ケンはちずのみぎをさします。
+    romaji: Ken wa chizu no migi o sashimasu.
+    translation_zh_tw: 健指向地圖右邊。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 象
+      romaji: zō
+      reading: ぞう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みぎにぞうのえがあります。
+    romaji: Migi ni zō no e ga arimasu.
+    translation_zh_tw: 大象圖案在右邊。
+  - id: s06-l03
+    speaker: ken
+    spans:
+    - text: 象
+      romaji: Zō
+      reading: ぞう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見る
+      romaji: miru
+      reading: みる
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ぞうをみるひとはみぎのみちをいきます。
+    romaji: Zō o miru hito wa migi no michi o ikimasu.
+    translation_zh_tw: 想看大象的人走右邊的路。
+- id: s07
+  image: images/0377/s07.webp
+  visual_zh_tw: 女士看向右側步道，轉身向健道謝。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One zoo entrance trailhead and a large waist-to-head height illustrated
+    board on natural oak posts, cream background, red monkey symbol to its left, gray elephant symbol farther
+    right, blue dot at entrance. Pale gravel footpath and muted teal visitor railing. Only the two named adult
+    visitors. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket,
+    an olive scarf and charcoal trousers. Ken is a Japanese man in his early thirties with short black hair, a
+    light olive overshirt, dark trousers and a burnt-orange backpack. Older woman turns toward the open right
+    trail and smiles in thanks to Ken. Large board behind still shows same icons on same sides. Only the figures
+    named in this shot appear. Keep story-defining faces and objects in the upper half or center. Natural connected
+    limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo entrance direction board and public paths
+    time: midmorning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - One zoo entrance trailhead and a large waist-to-head height illustrated board on natural oak posts, cream
+      background, red monkey symbol to its left, gray elephant symbol farther right, blue dot at entrance. Pale
+      gravel footpath and muted teal visitor railing. Only the two named adult visitors.
+    carry_over:
+    - 女士看向右側步道，轉身向健道謝。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: はい。みぎのみちをいきます。
+    romaji: Hai. Migi no michi o ikimasu.
+    translation_zh_tw: 好，那就走右邊這條路。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ケンさん、
+      romaji: Ken-san,
+      space_after: true
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ケンさん、ありがとうございます。
+    romaji: Ken-san, arigatō gozaimasu.
+    translation_zh_tw: 健，謝謝你。
+  - id: s07-l03
+    speaker: ken
+    spans:
+    - text: 私
+      romaji: Watakushi
+      reading: わたくし
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 象
+      romaji: zō
+      reading: ぞう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見る
+      romaji: miru
+      reading: みる
+      space_after: true
+    - text: 予定
+      romaji: yotei
+      reading: よてい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: わたくしもぞうをみるよていです。
+    romaji: Watakushi mo zō o miru yotei desu.
+    translation_zh_tw: 我也打算去看大象。
+- id: s08
+  image: images/0377/s08.webp
+  visual_zh_tw: 兩人一道往象區走，停在安全欄杆外。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One zoo entrance trailhead and a large waist-to-head height illustrated
+    board on natural oak posts, cream background, red monkey symbol to its left, gray elephant symbol farther
+    right, blue dot at entrance. Pale gravel footpath and muted teal visitor railing. Only the two named adult
+    visitors. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket,
+    an olive scarf and charcoal trousers. Ken is a Japanese man in his early thirties with short black hair, a
+    light olive overshirt, dark trousers and a burnt-orange backpack. Warm closing wide scene from behind at teal
+    visitor railing, figures with prior looks. A single distant gray elephant in separate open habitat, visitor
+    rail in middle distance. Only the figures named in this shot appear. Keep story-defining faces and objects
+    in the upper half or center. Natural connected limbs, two arms and two hands per person. No visible letters,
+    captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo entrance direction board and public paths
+    time: midmorning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - One zoo entrance trailhead and a large waist-to-head height illustrated board on natural oak posts, cream
+      background, red monkey symbol to its left, gray elephant symbol farther right, blue dot at entrance. Pale
+      gravel footpath and muted teal visitor railing. Only the two named adult visitors.
+    carry_over:
+    - 兩人一道往象區走，停在安全欄杆外。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: では、
+      romaji: Deha,
+      space_after: true
+    - text: いっしょ
+      romaji: issho
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きます
+      romaji: ikimasu
+      reading: いきます
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: では、いっしょにいきますか。
+    romaji: Deha, issho ni ikimasu ka.
+    translation_zh_tw: 那我們一起去嗎？
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 象
+      romaji: Zō
+      reading: ぞう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見に
+      romaji: mini
+      reading: みに
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: はい。ぞうをみにいきます。
+    romaji: Hai. Zō o mini ikimasu.
+    translation_zh_tw: 好，我們去看大象。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩いて
+      romaji: aruite
+      reading: あるいて
+      space_after: true
+    - text: 柵
+      romaji: saku
+      reading: さく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ふたりはみぎのみちをあるいてさくのまえにきました。
+    romaji: Futari wa migi no michi o aruite saku no mae ni kimashita.
+    translation_zh_tw: 兩人沿右路走到欄杆前。
