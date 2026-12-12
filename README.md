@@ -5,6 +5,9 @@ The first production unit is `batch-0001`: ten adult-friendly Level 0A books des
 beginners. The longer program is designed to grow toward thousands of original graded readers and
 eventually bridge books and short novels.
 
+The [0401–0500 backup index](reports/compilations-0401-0500/README.md) links to all 100 book
+manuscripts, plus the Japanese and Traditional Chinese subtitles and chapters for all 20 compilations.
+
 Current catalog status: books `0001`–`0030` use canonical schema 3 content with per-unit Japanese,
 furigana, and romaji alignment. Sixteen entries are recorded as `youtube_public`; fourteen are at
 `final_qc_passed`. Their accepted immutable manifests remain the source of media-state truth, and

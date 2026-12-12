@@ -1,6 +1,15 @@
 # 日文分級讀本 Lv0B 合輯 0401–0500
 
-本備份收錄每部合輯的日文字幕、繁體中文字幕、章節和檔案校驗值。讀本原稿位於 drafts/level-0b 的 batch-0041 至 batch-0050。影片位於專案素材資料夾的 compilations/0401-0500。
+本備份收錄每部合輯的日文字幕、繁體中文字幕、章節和檔案校驗值。影片位於專案素材資料夾的 `compilations/0401-0500`。
+
+## 讀本原稿
+
+每冊資料夾內的 `book.yaml` 收錄日文原文、假名、羅馬字、繁體中文翻譯和單字。
+
+- [0401–0410](../../drafts/level-0b/batch-0041) · [0411–0420](../../drafts/level-0b/batch-0042) · [0421–0430](../../drafts/level-0b/batch-0043) · [0431–0440](../../drafts/level-0b/batch-0044) · [0441–0450](../../drafts/level-0b/batch-0045)
+- [0451–0460](../../drafts/level-0b/batch-0046) · [0461–0470](../../drafts/level-0b/batch-0047) · [0471–0480](../../drafts/level-0b/batch-0048) · [0481–0490](../../drafts/level-0b/batch-0049) · [0491–0500](../../drafts/level-0b/batch-0050)
+
+## 合輯字幕與章節
 
 [插畫的 SHA-256 校驗值](illustrations.sha256) 使用相對於專案素材資料夾的路徑。
 
