@@ -1,0 +1,959 @@
+schema_version: 3
+id: 0384
+batch: batch-0039
+level: 0B
+slug: enpitsu-de-namae-o-kakimasu
+title: 鉛筆で 名前を 書きます
+summary_zh_tw: 健依照社區中心的課表到櫃檯報名。他先拿表格，用鉛筆寫名字，再從櫃檯拿到一張藍色座位卡，帶去與卡片相同顏色的教室。
+speakers:
+- narrator
+- ken
+vocabulary:
+- surface: 教室
+  lemma: 教室
+  reading: きょうしつ
+  romaji: kyōshitsu
+  translation_zh_tw: 教室
+  scene_id: s01
+  spans:
+  - text: 教室
+    romaji: kyōshitsu
+    reading: きょうしつ
+- surface: 予定表
+  lemma: 予定表
+  reading: よていひょう
+  romaji: yoteihyō
+  translation_zh_tw: 課程表
+  scene_id: s01
+  spans:
+  - text: 予定表
+    romaji: yoteihyō
+    reading: よていひょう
+- surface: 受付
+  lemma: 受付
+  reading: うけつけ
+  romaji: uketsuke
+  translation_zh_tw: 接待處
+  scene_id: s01
+  spans:
+  - text: 受付
+    romaji: uketsuke
+    reading: うけつけ
+- surface: 聞きます
+  lemma: 聞く
+  reading: ききます
+  romaji: kikimasu
+  translation_zh_tw: 詢問
+  scene_id: s02
+  spans:
+  - text: 聞きます
+    romaji: kikimasu
+    reading: ききます
+- surface: 鉛筆
+  lemma: 鉛筆
+  reading: えんぴつ
+  romaji: enpitsu
+  translation_zh_tw: 鉛筆
+  scene_id: s04
+  spans:
+  - text: 鉛筆
+    romaji: enpitsu
+    reading: えんぴつ
+- surface: 名前
+  lemma: 名前
+  reading: なまえ
+  romaji: namae
+  translation_zh_tw: 名字
+  scene_id: s04
+  spans:
+  - text: 名前
+    romaji: namae
+    reading: なまえ
+lexical_exceptions:
+- lemma: 公民館
+  reason: 課表、櫃檯和藍教室都在同一個社區中心。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 鉛筆
+  reason: 同一支木鉛筆從桌上拿起寫名字再放回。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+- lemma: カード
+  reason: 接待人員把小藍卡交給健，健拿卡進同色教室。
+  supporting_scene_ids:
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 記入
+  reason: 櫃檯提供空紙，健在指定區寫下名字。
+  supporting_scene_ids:
+  - s03
+  - s04
+- lemma: 渡す
+  reason: 填好的紙給接待人員，藍卡交給健。
+  supporting_scene_ids:
+  - s05
+  - s06
+- lemma: 次
+  reason: 看過課表後，下一個步驟是到接待處詢問。
+  supporting_scene_ids:
+  - s02
+- lemma: 最後
+  reason: 登記和確認教室後的收尾是坐到教室中。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/0384/s01.webp
+  visual_zh_tw: 健到社區中心，先在接待處旁看課表上的藍色教室。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Community center lobby, a cream counter, program panel with blue
+    tile and cream forms, one natural wood graphite pencil, a single rectangular blue seat card. One classroom
+    has a blue door and oak table. In images, blank or abstract markings on forms only. Main character Ken with
+    one receptionist. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt,
+    dark trousers and a burnt-orange backpack. Wide lobby establishing; Ken beside cream sign-up counter, blank
+    schedule panel with one blue tile and simple classroom pictogram. Only the figures named in this shot appear.
+    Keep story-defining faces and objects in the upper half or center. Natural connected limbs, two arms and two
+    hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - ken
+    location: a Japanese community center sign-up desk and small classroom
+    time: a clear morning
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Community center lobby, a cream counter, program panel with blue tile and cream forms, one natural wood
+      graphite pencil, a single rectangular blue seat card. One classroom has a blue door and oak table. In images,
+      blank or abstract markings on forms only. Main character Ken with one receptionist.
+    carry_over:
+    - 健到社區中心，先在接待處旁看課表上的藍色教室。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: まず、
+      romaji: Mazu,
+      space_after: true
+    - text: 公民館
+      romaji: kōminkan
+      reading: こうみんかん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 予定表
+      romaji: yoteihyō
+      reading: よていひょう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: まず、こうみんかんのよていひょうをみます。
+    romaji: Mazu, kōminkan no yoteihyō o mimasu.
+    translation_zh_tw: 先看社區中心的課表。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 受付
+      romaji: Uketsuke
+      reading: うけつけ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 予定表
+      romaji: yoteihyō
+      reading: よていひょう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: うけつけのそばによていひょうがあります。
+    romaji: Uketsuke no soba ni yoteihyō ga arimasu.
+    translation_zh_tw: 課表放在接待處旁。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 教室
+      romaji: kyōshitsu
+      reading: きょうしつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あおいきょうしつのえがあります。
+    romaji: Aoi kyōshitsu no e ga arimasu.
+    translation_zh_tw: 上面有藍色教室的圖案。
+- id: s02
+  image: images/0384/s02.webp
+  visual_zh_tw: 健在櫃檯詢問，工作人員把白色表格推到他面前。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Community center lobby, a cream counter, program panel with blue
+    tile and cream forms, one natural wood graphite pencil, a single rectangular blue seat card. One classroom
+    has a blue door and oak table. In images, blank or abstract markings on forms only. Main character Ken with
+    one receptionist. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt,
+    dark trousers and a burnt-orange backpack. The clerk is a Japanese woman with a dark low ponytail, an ivory
+    top and a russet apron. At screen center, one receptionist and Ken exchange a look. Counter between them;
+    clerk moves a single cream form forward. One wood pencil sits right of form. Only the figures named in this
+    shot appear. Keep story-defining faces and objects in the upper half or center. Natural connected limbs, two
+    arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: &id001
+    - ken
+    - clerk
+    location: a Japanese community center sign-up desk and small classroom
+    time: a clear morning
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Community center lobby, a cream counter, program panel with blue tile and cream forms, one natural wood
+      graphite pencil, a single rectangular blue seat card. One classroom has a blue door and oak table. In images,
+      blank or abstract markings on forms only. Main character Ken with one receptionist.
+    carry_over:
+    - 健在櫃檯詢問，工作人員把白色表格推到他面前。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 次
+      romaji: Tsugi
+      reading: つぎ
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 受付
+      romaji: uketsuke
+      reading: うけつけ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: つぎに、うけつけでききます。
+    romaji: Tsugi ni, uketsuke de kikimasu.
+    translation_zh_tw: 接著在接待處詢問。
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 教室
+      romaji: kyōshitsu
+      reading: きょうしつ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きたい
+      romaji: ikitai
+      reading: いきたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あおいきょうしつへいきたいです。
+    romaji: Aoi kyōshitsu e ikitai desu.
+    translation_zh_tw: 我想去藍色教室。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: では、
+      romaji: Deha,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使って
+      romaji: tsukatte
+      reading: つかって
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: では、このかみをつかってください。
+    romaji: Deha, kono kami o tsukatte kudasai.
+    translation_zh_tw: 那請你用這張紙。
+- id: s03
+  image: images/0384/s03.webp
+  visual_zh_tw: 健把表格放在正前方，旁邊有一支木鉛筆。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Community center lobby, a cream counter, program panel with blue
+    tile and cream forms, one natural wood graphite pencil, a single rectangular blue seat card. One classroom
+    has a blue door and oak table. In images, blank or abstract markings on forms only. Main character Ken with
+    one receptionist. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt,
+    dark trousers and a burnt-orange backpack. Counter angled detail with Ken’s one blank registration paper,
+    one wooden pencil by its upper right, forms tray behind. No legible marks on the paper. Only the figures named
+    in this shot appear. Keep story-defining faces and objects in the upper half or center. Natural connected
+    limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - ken
+    location: a Japanese community center sign-up desk and small classroom
+    time: a clear morning
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Community center lobby, a cream counter, program panel with blue tile and cream forms, one natural wood
+      graphite pencil, a single rectangular blue seat card. One classroom has a blue door and oak table. In images,
+      blank or abstract markings on forms only. Main character Ken with one receptionist.
+    carry_over:
+    - 健把表格放在正前方，旁邊有一支木鉛筆。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: ケンはしろいかみをつくえにおきます。
+    romaji: Ken wa shiroi kami o tsukue ni okimasu.
+    translation_zh_tw: 健把白紙放到桌上。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 紙
+      romaji: Kami
+      reading: かみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 鉛筆
+      romaji: enpitsu
+      reading: えんぴつ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: かみのそばにえんぴつがあります。
+    romaji: Kami no soba ni enpitsu ga arimasu.
+    translation_zh_tw: 紙的旁邊有一支鉛筆。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 鉛筆
+      romaji: enpitsu
+      reading: えんぴつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+    spoken: このえんぴつをつかいます。
+    romaji: Kono enpitsu o tsukaimasu.
+    translation_zh_tw: 使用這支鉛筆。
+- id: s04
+  image: images/0384/s04.webp
+  visual_zh_tw: 健用木鉛筆在表格最上方的空格寫名字。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Community center lobby, a cream counter, program panel with blue
+    tile and cream forms, one natural wood graphite pencil, a single rectangular blue seat card. One classroom
+    has a blue door and oak table. In images, blank or abstract markings on forms only. Main character Ken with
+    one receptionist. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt,
+    dark trousers and a burnt-orange backpack. Tight oblique view of Ken only, his attached right hand naturally
+    writes on top of one pale form, left hand can rest flat on far paper edge. Name represented by abstract pencil
+    strokes, not legible. Only the figures named in this shot appear. Keep story-defining faces and objects in
+    the upper half or center. Natural connected limbs, two arms and two hands per person. No visible letters,
+    captions, watermarks or logos.
+  continuity:
+    characters:
+    - ken
+    location: a Japanese community center sign-up desk and small classroom
+    time: a clear morning
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Community center lobby, a cream counter, program panel with blue tile and cream forms, one natural wood
+      graphite pencil, a single rectangular blue seat card. One classroom has a blue door and oak table. In images,
+      blank or abstract markings on forms only. Main character Ken with one receptionist.
+    carry_over:
+    - 健用木鉛筆在表格最上方的空格寫名字。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 紙
+      romaji: Kami
+      reading: かみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 名前
+      romaji: namae
+      reading: なまえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 書く
+      romaji: kaku
+      reading: かく
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: かみのうえになまえをかくところがあります。
+    romaji: Kami no ue ni namae o kaku tokoro ga arimasu.
+    translation_zh_tw: 表格上方有寫名字的地方。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 鉛筆
+      romaji: Enpitsu
+      reading: えんぴつ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 名前
+      romaji: namae
+      reading: なまえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 書きます。
+      romaji: kakimasu.
+      reading: かきます
+    spoken: えんぴつでなまえをかきます。
+    romaji: Enpitsu de namae o kakimasu.
+    translation_zh_tw: 用鉛筆寫名字。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ケンはかみをみます。
+    romaji: Ken wa kami o mimasu.
+    translation_zh_tw: 健看了一下填好的表格。
+- id: s05
+  image: images/0384/s05.webp
+  visual_zh_tw: 健把鉛筆放回桌上，把填好的表格交給接待人員。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Community center lobby, a cream counter, program panel with blue
+    tile and cream forms, one natural wood graphite pencil, a single rectangular blue seat card. One classroom
+    has a blue door and oak table. In images, blank or abstract markings on forms only. Main character Ken with
+    one receptionist. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt,
+    dark trousers and a burnt-orange backpack. The clerk is a Japanese woman with a dark low ponytail, an ivory
+    top and a russet apron. Pencil returned to same counter on right of old position. Ken passes one form to receptionist,
+    hands at natural counter-level; single blue seat card waiting by her left. Only the figures named in this
+    shot appear. Keep story-defining faces and objects in the upper half or center. Natural connected limbs, two
+    arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese community center sign-up desk and small classroom
+    time: a clear morning
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Community center lobby, a cream counter, program panel with blue tile and cream forms, one natural wood
+      graphite pencil, a single rectangular blue seat card. One classroom has a blue door and oak table. In images,
+      blank or abstract markings on forms only. Main character Ken with one receptionist.
+    carry_over:
+    - 健把鉛筆放回桌上，把填好的表格交給接待人員。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 鉛筆
+      romaji: Enpitsu
+      reading: えんぴつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: えんぴつをつくえにおきます。
+    romaji: Enpitsu o tsukue ni okimasu.
+    translation_zh_tw: 把鉛筆放回桌上。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 受付
+      romaji: Uketsuke
+      reading: うけつけ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 渡します。
+      romaji: watashimasu.
+      reading: わたします
+    spoken: うけつけのひとにかみをわたします。
+    romaji: Uketsuke no hito ni kami o watashimasu.
+    translation_zh_tw: 把表格交給接待人員。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 受付
+      romaji: Uketsuke
+      reading: うけつけ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: うけつけのひとはかみをみます。
+    romaji: Uketsuke no hito wa kami o mimasu.
+    translation_zh_tw: 接待人員看了表格。
+- id: s06
+  image: images/0384/s06.webp
+  visual_zh_tw: 接待人員從櫃檯旁拿起小藍卡遞給健。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Community center lobby, a cream counter, program panel with blue
+    tile and cream forms, one natural wood graphite pencil, a single rectangular blue seat card. One classroom
+    has a blue door and oak table. In images, blank or abstract markings on forms only. Main character Ken with
+    one receptionist. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt,
+    dark trousers and a burnt-orange backpack. The clerk is a Japanese woman with a dark low ponytail, an ivory
+    top and a russet apron. Single small blue rectangle card laid toward Ken’s side by receptionist. Form remains
+    on other side, Ken looking at card. No readable marks or door in focus. Only the figures named in this shot
+    appear. Keep story-defining faces and objects in the upper half or center. Natural connected limbs, two arms
+    and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese community center sign-up desk and small classroom
+    time: a clear morning
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Community center lobby, a cream counter, program panel with blue tile and cream forms, one natural wood
+      graphite pencil, a single rectangular blue seat card. One classroom has a blue door and oak table. In images,
+      blank or abstract markings on forms only. Main character Ken with one receptionist.
+    carry_over:
+    - 接待人員從櫃檯旁拿起小藍卡遞給健。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 受付
+      romaji: Uketsuke
+      reading: うけつけ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 渡します。
+      romaji: watashimasu.
+      reading: わたします
+    spoken: うけつけのひとはあおいカードをわたします。
+    romaji: Uketsuke no hito wa aoi kādo o watashimasu.
+    translation_zh_tw: 接待人員交給他一張藍卡。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 教室
+      romaji: kyōshitsu
+      reading: きょうしつ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 行って
+      romaji: itte
+      reading: いって
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: このカードをあおいきょうしつへもっていってください。
+    romaji: Kono kādo o aoi kyōshitsu e motte itte kudasai.
+    translation_zh_tw: 請把這張卡片帶到藍色教室。
+  - id: s06-l03
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: ありがとうございます。
+      romaji: Arigatōgozaimasu.
+    spoken: はい。ありがとうございます。
+    romaji: Hai. Arigatōgozaimasu.
+    translation_zh_tw: 好，謝謝。
+- id: s07
+  image: images/0384/s07.webp
+  visual_zh_tw: 健帶藍卡往右走到藍色教室門前。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Community center lobby, a cream counter, program panel with blue
+    tile and cream forms, one natural wood graphite pencil, a single rectangular blue seat card. One classroom
+    has a blue door and oak table. In images, blank or abstract markings on forms only. Main character Ken with
+    one receptionist. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt,
+    dark trousers and a burnt-orange backpack. A wider corridor view, Ken holding blue card near his chest with
+    one hand and looking toward same-color blue door. No sign text, no one else visible. Only the figures named
+    in this shot appear. Keep story-defining faces and objects in the upper half or center. Natural connected
+    limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - ken
+    location: a Japanese community center sign-up desk and small classroom
+    time: a clear morning
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Community center lobby, a cream counter, program panel with blue tile and cream forms, one natural wood
+      graphite pencil, a single rectangular blue seat card. One classroom has a blue door and oak table. In images,
+      blank or abstract markings on forms only. Main character Ken with one receptionist.
+    carry_over:
+    - 健帶藍卡往右走到藍色教室門前。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: カード
+      romaji: Kādo
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 教室
+      romaji: kyōshitsu
+      reading: きょうしつ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: カードをもって、きょうしつへいきます。
+    romaji: Kādo o motte, kyōshitsu e ikimasu.
+    translation_zh_tw: 拿著卡片走到教室。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ドア
+      romaji: Doa
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: 青
+      romaji: ao
+      reading: あお
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ドアはカードとおなじあおです。
+    romaji: Doa wa kādo to onaji ao desu.
+    translation_zh_tw: 門和卡片是同樣的藍色。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けます。
+      romaji: akemasu.
+      reading: あけます
+    spoken: あおいドアをあけます。
+    romaji: Aoi doa o akemasu.
+    translation_zh_tw: 打開藍色的門。
+- id: s08
+  image: images/0384/s08.webp
+  visual_zh_tw: 健坐到教室前排，把同一張藍卡放到桌面。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Community center lobby, a cream counter, program panel with blue
+    tile and cream forms, one natural wood graphite pencil, a single rectangular blue seat card. One classroom
+    has a blue door and oak table. In images, blank or abstract markings on forms only. Main character Ken with
+    one receptionist. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt,
+    dark trousers and a burnt-orange backpack. Warm finishing view, Ken sits at first unoccupied desk inside classroom
+    by blue door, one same-size blue card resting on light oak tabletop. No other people. Only the figures named
+    in this shot appear. Keep story-defining faces and objects in the upper half or center. Natural connected
+    limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - ken
+    location: a Japanese community center sign-up desk and small classroom
+    time: a clear morning
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Community center lobby, a cream counter, program panel with blue tile and cream forms, one natural wood
+      graphite pencil, a single rectangular blue seat card. One classroom has a blue door and oak table. In images,
+      blank or abstract markings on forms only. Main character Ken with one receptionist.
+    carry_over:
+    - 健坐到教室前排，把同一張藍卡放到桌面。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 最後
+      romaji: Saigo
+      reading: さいご
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 教室
+      romaji: kyōshitsu
+      reading: きょうしつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: さいごに、きょうしつのいすにすわります。
+    romaji: Saigo ni, kyōshitsu no isu ni suwarimasu.
+    translation_zh_tw: 最後在教室的椅子上坐下。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: あおいカードをつくえにおきます。
+    romaji: Aoi kādo o tsukue ni okimasu.
+    translation_zh_tw: 把藍卡放在桌上。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: ここでまちます。
+    romaji: Koko de machimasu.
+    translation_zh_tw: 就在這裡等。
