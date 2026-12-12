@@ -1,0 +1,1024 @@
+schema_version: 3
+id: 0390
+batch: batch-0039
+level: 0B
+slug: tsukue-no-shita-no-enpitsu
+title: 机の 下の 鉛筆
+summary_zh_tw: 米娜和優希從接待處走到教室，準備用鉛筆畫畫，卻有一支從桌邊掉下去。桌下太暗，優希用手機的光照一照，米娜才找到鉛筆，兩人接著畫畫。
+speakers:
+- narrator
+- yuki
+- mina
+vocabulary:
+- surface: 教室
+  lemma: 教室
+  reading: きょうしつ
+  romaji: kyōshitsu
+  translation_zh_tw: 教室
+  scene_id: s02
+  spans:
+  - text: 教室
+    romaji: kyōshitsu
+    reading: きょうしつ
+- surface: 予定表
+  lemma: 予定表
+  reading: よていひょう
+  romaji: yoteihyō
+  translation_zh_tw: 課表
+  scene_id: s01
+  spans:
+  - text: 予定表
+    romaji: yoteihyō
+    reading: よていひょう
+- surface: 受付
+  lemma: 受付
+  reading: うけつけ
+  romaji: uketsuke
+  translation_zh_tw: 接待處
+  scene_id: s01
+  spans:
+  - text: 受付
+    romaji: uketsuke
+    reading: うけつけ
+- surface: 聞きます
+  lemma: 聞く
+  reading: ききます
+  romaji: kikimasu
+  translation_zh_tw: 詢問
+  scene_id: s02
+  spans:
+  - text: 聞きます
+    romaji: kikimasu
+    reading: ききます
+- surface: 鉛筆
+  lemma: 鉛筆
+  reading: えんぴつ
+  romaji: enpitsu
+  translation_zh_tw: 鉛筆
+  scene_id: s03
+  spans:
+  - text: 鉛筆
+    romaji: enpitsu
+    reading: えんぴつ
+- surface: 光
+  lemma: 光
+  reading: ひかり
+  romaji: hikari
+  translation_zh_tw: 光
+  scene_id: s06
+  spans:
+  - text: 光
+    romaji: hikari
+    reading: ひかり
+lexical_exceptions:
+- lemma: 公民館
+  reason: 米娜和優希在社區中心接待處看課表。
+  supporting_scene_ids:
+  - s01
+- lemma: 鉛筆
+  reason: 兩支木鉛筆一支留在桌上，另一支在桌下被找回。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 落ちる
+  reason: 一支鉛筆掉到桌腳旁。
+  supporting_scene_ids:
+  - s04
+- lemma: スマホ
+  reason: 優希用唯一一支手機照亮桌下。
+  supporting_scene_ids:
+  - s05
+  - s06
+  - s07
+- lemma: 光
+  reason: 手機暖色光束照過桌腳，讓鉛筆變得清楚。
+  supporting_scene_ids:
+  - s06
+  - s07
+- lemma: 見つける
+  reason: 米娜在照到的桌腳旁發現失落的鉛筆。
+  supporting_scene_ids:
+  - s07
+- lemma: 描く
+  reason: 課表圖示與擺好的紙、鉛筆準備畫圖，最後兩人畫圖。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s08
+scenes:
+- id: s01
+  image: images/0390/s01.webp
+  visual_zh_tw: 社區中心接待處前，米娜優希在課表上看到畫畫的教室。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One Japanese community center with cream desk and schedule, one short
+    white corridor toward art classroom. Art room has long birch table with two white sheets, exactly two plain
+    wood pencils initially laid separately, one rolls beneath table. Same dark small phone from Yuki cream tote,
+    one visible soft torch beam under table. Only two adult women. Mina is a Japanese woman in her late twenties,
+    shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt, navy trousers and a brown
+    crossbody bag. Yuki is a Japanese woman in her late twenties with a dark bob, pale blue-gray jacket, dark
+    trousers and a cream canvas tote. Two women with recurring coats stand beside cream reception desk, looking
+    at upright schedule with muted classroom pictogram showing table and sketch page. No third person. Only the
+    figures named in this shot appear. Keep story-defining faces and objects in the upper half or center. Natural
+    connected limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: &id001
+    - mina
+    - yuki
+    location: a Japanese community center lobby and art classroom
+    time: late afternoon
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    - Yuki is a Japanese woman in her late twenties with a dark bob, pale blue-gray jacket, dark trousers and
+      a cream canvas tote.
+    location_details:
+    - One Japanese community center with cream desk and schedule, one short white corridor toward art classroom.
+      Art room has long birch table with two white sheets, exactly two plain wood pencils initially laid separately,
+      one rolls beneath table. Same dark small phone from Yuki cream tote, one visible soft torch beam under table.
+      Only two adult women.
+    carry_over:
+    - 社區中心接待處前，米娜優希在課表上看到畫畫的教室。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 公民館
+      romaji: kōminkan
+      reading: こうみんかん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ミナとユキはこうみんかんにきました。
+    romaji: Mina to Yuki wa kōminkan ni kimashita.
+    translation_zh_tw: 米娜與優希來到社區中心。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 受付
+      romaji: Uketsuke
+      reading: うけつけ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 予定表
+      romaji: yoteihyō
+      reading: よていひょう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: うけつけのそばによていひょうがあります。
+    romaji: Uketsuke no soba ni yoteihyō ga arimasu.
+    translation_zh_tw: 接待處旁有課表。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 描きます。
+      romaji: kakimasu.
+      reading: かきます
+    spoken: きょうはえをかきます。
+    romaji: Kyō wa e o kakimasu.
+    translation_zh_tw: 今天要畫畫。
+- id: s02
+  image: images/0390/s02.webp
+  visual_zh_tw: 優希在接待處問米娜教室位置，兩人沿白色走道走到門邊。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One Japanese community center with cream desk and schedule, one short
+    white corridor toward art classroom. Art room has long birch table with two white sheets, exactly two plain
+    wood pencils initially laid separately, one rolls beneath table. Same dark small phone from Yuki cream tote,
+    one visible soft torch beam under table. Only two adult women. Mina is a Japanese woman in her late twenties,
+    shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt, navy trousers and a brown
+    crossbody bag. Yuki is a Japanese woman in her late twenties with a dark bob, pale blue-gray jacket, dark
+    trousers and a cream canvas tote. Rear side shot as they leave reception behind and approach art room down
+    short white corridor. Both identifiable by color and hairstyle. No clerk needed. Only the figures named in
+    this shot appear. Keep story-defining faces and objects in the upper half or center. Natural connected limbs,
+    two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese community center lobby and art classroom
+    time: late afternoon
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    - Yuki is a Japanese woman in her late twenties with a dark bob, pale blue-gray jacket, dark trousers and
+      a cream canvas tote.
+    location_details:
+    - One Japanese community center with cream desk and schedule, one short white corridor toward art classroom.
+      Art room has long birch table with two white sheets, exactly two plain wood pencils initially laid separately,
+      one rolls beneath table. Same dark small phone from Yuki cream tote, one visible soft torch beam under table.
+      Only two adult women.
+    carry_over:
+    - 優希在接待處問米娜教室位置，兩人沿白色走道走到門邊。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: ユキはミナにききます。
+    romaji: Yuki wa Mina ni kikimasu.
+    translation_zh_tw: 優希問米娜。
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: 教室
+      romaji: Kyōshitsu
+      reading: きょうしつ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: きょうしつはどこですか。
+    romaji: Kyōshitsu wa doko desu ka.
+    translation_zh_tw: 教室在哪裡呢？
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 受付
+      romaji: uketsuke
+      reading: うけつけ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 教室
+      romaji: kyōshitsu
+      reading: きょうしつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ふたりはうけつけからきょうしつのまえまであるきます。
+    romaji: Futari wa uketsuke kara kyōshitsu no mae made arukimasu.
+    translation_zh_tw: 兩人從接待處走到教室前。
+- id: s03
+  image: images/0390/s03.webp
+  visual_zh_tw: 教室的桌上放著兩張白紙與兩支木鉛筆。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One Japanese community center with cream desk and schedule, one short
+    white corridor toward art classroom. Art room has long birch table with two white sheets, exactly two plain
+    wood pencils initially laid separately, one rolls beneath table. Same dark small phone from Yuki cream tote,
+    one visible soft torch beam under table. Only two adult women. Mina is a Japanese woman in her late twenties,
+    shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt, navy trousers and a brown
+    crossbody bag. Yuki is a Japanese woman in her late twenties with a dark bob, pale blue-gray jacket, dark
+    trousers and a cream canvas tote. Camera view across room showing exactly two pencils, one near right table
+    edge, one safely beside left blank page. Two plain white papers and both adult women taking a seat. Only the
+    figures named in this shot appear. Keep story-defining faces and objects in the upper half or center. Natural
+    connected limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese community center lobby and art classroom
+    time: late afternoon
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    - Yuki is a Japanese woman in her late twenties with a dark bob, pale blue-gray jacket, dark trousers and
+      a cream canvas tote.
+    location_details:
+    - One Japanese community center with cream desk and schedule, one short white corridor toward art classroom.
+      Art room has long birch table with two white sheets, exactly two plain wood pencils initially laid separately,
+      one rolls beneath table. Same dark small phone from Yuki cream tote, one visible soft torch beam under table.
+      Only two adult women.
+    carry_over:
+    - 教室的桌上放著兩張白紙與兩支木鉛筆。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 教室
+      romaji: Kyōshitsu
+      reading: きょうしつ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: きょうしつにおおきいつくえがあります。
+    romaji: Kyōshitsu ni ōkii tsukue ga arimasu.
+    translation_zh_tw: 教室有一張大桌子。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: その
+      romaji: Sono
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 鉛筆
+      romaji: enpitsu
+      reading: えんぴつ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: そのうえにかみとえんぴつがあります。
+    romaji: Sono ue ni kami to enpitsu ga arimasu.
+    translation_zh_tw: 桌上有紙和鉛筆。
+  - id: s03-l03
+    speaker: mina
+    spans:
+    - text: 鉛筆
+      romaji: Enpitsu
+      reading: えんぴつ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 描きます。
+      romaji: kakimasu.
+      reading: かきます
+    spoken: えんぴつでえをかきます。
+    romaji: Enpitsu de e o kakimasu.
+    translation_zh_tw: 我們用鉛筆畫畫。
+- id: s04
+  image: images/0390/s04.webp
+  visual_zh_tw: 右邊的一支鉛筆滑過桌緣，另一支還在左側的白紙旁。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One Japanese community center with cream desk and schedule, one short
+    white corridor toward art classroom. Art room has long birch table with two white sheets, exactly two plain
+    wood pencils initially laid separately, one rolls beneath table. Same dark small phone from Yuki cream tote,
+    one visible soft torch beam under table. Only two adult women. Mina is a Japanese woman in her late twenties,
+    shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt, navy trousers and a brown
+    crossbody bag. Yuki is a Japanese woman in her late twenties with a dark bob, pale blue-gray jacket, dark
+    trousers and a cream canvas tote. Tight view of exactly one pencil in mid-fall from right edge, second pencil
+    stays on top next to left blank sheet. Mina notices from right with visible eyes and relaxed hands. Only the
+    figures named in this shot appear. Keep story-defining faces and objects in the upper half or center. Natural
+    connected limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese community center lobby and art classroom
+    time: late afternoon
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    - Yuki is a Japanese woman in her late twenties with a dark bob, pale blue-gray jacket, dark trousers and
+      a cream canvas tote.
+    location_details:
+    - One Japanese community center with cream desk and schedule, one short white corridor toward art classroom.
+      Art room has long birch table with two white sheets, exactly two plain wood pencils initially laid separately,
+      one rolls beneath table. Same dark small phone from Yuki cream tote, one visible soft torch beam under table.
+      Only two adult women.
+    carry_over:
+    - 右邊的一支鉛筆滑過桌緣，另一支還在左側的白紙旁。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 鉛筆
+      romaji: enpitsu
+      reading: えんぴつ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 落ちます。
+      romaji: ochimasu.
+      reading: おちます
+    spoken: みぎのえんぴつがつくえからおちます。
+    romaji: Migi no enpitsu ga tsukue kara ochimasu.
+    translation_zh_tw: 右邊的鉛筆從桌上掉下去了。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 鉛筆
+      romaji: enpitsu
+      reading: えんぴつ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ひだりのえんぴつはつくえのうえにあります。
+    romaji: Hidari no enpitsu wa tsukue no ue ni arimasu.
+    translation_zh_tw: 左邊的鉛筆還在桌上。
+  - id: s04-l03
+    speaker: mina
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 鉛筆
+      romaji: enpitsu
+      reading: えんぴつ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: みぎのえんぴつはどこですか。
+    romaji: Migi no enpitsu wa doko desu ka.
+    translation_zh_tw: 右邊那支鉛筆在哪裡呢？
+- id: s05
+  image: images/0390/s05.webp
+  visual_zh_tw: 米娜彎下身看昏暗的桌底，優希在身旁取出手機。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One Japanese community center with cream desk and schedule, one short
+    white corridor toward art classroom. Art room has long birch table with two white sheets, exactly two plain
+    wood pencils initially laid separately, one rolls beneath table. Same dark small phone from Yuki cream tote,
+    one visible soft torch beam under table. Only two adult women. Mina is a Japanese woman in her late twenties,
+    shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt, navy trousers and a brown
+    crossbody bag. Yuki is a Japanese woman in her late twenties with a dark bob, pale blue-gray jacket, dark
+    trousers and a cream canvas tote. Mina crouches by a table leg, dark area under desk not yet illuminated,
+    Yuki at her side takes out dark smartphone with one natural grip. Same two women only. Only the figures named
+    in this shot appear. Keep story-defining faces and objects in the upper half or center. Natural connected
+    limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese community center lobby and art classroom
+    time: late afternoon
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    - Yuki is a Japanese woman in her late twenties with a dark bob, pale blue-gray jacket, dark trousers and
+      a cream canvas tote.
+    location_details:
+    - One Japanese community center with cream desk and schedule, one short white corridor toward art classroom.
+      Art room has long birch table with two white sheets, exactly two plain wood pencils initially laid separately,
+      one rolls beneath table. Same dark small phone from Yuki cream tote, one visible soft torch beam under table.
+      Only two adult women.
+    carry_over:
+    - 米娜彎下身看昏暗的桌底，優希在身旁取出手機。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 暗い
+      romaji: kurai
+      reading: くらい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: つくえのしたはくらいです。
+    romaji: Tsukue no shita wa kurai desu.
+    translation_zh_tw: 桌底很暗。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 鉛筆
+      romaji: enpitsu
+      reading: えんぴつ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えません。
+      romaji: miemasen.
+      reading: みえません
+    spoken: ミナはえんぴつがみえません。
+    romaji: Mina wa enpitsu ga miemasen.
+    translation_zh_tw: 米娜看不到鉛筆。
+  - id: s05-l03
+    speaker: yuki
+    spans:
+    - text: 私
+      romaji: Watakushi
+      reading: わたくし
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: スマホ
+      romaji: sumaho
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: わたくしはスマホをもっています。
+    romaji: Watakushi wa sumaho o motte imasu.
+    translation_zh_tw: 我有帶手機。
+- id: s06
+  image: images/0390/s06.webp
+  visual_zh_tw: 優希拿手機照桌腳旁，能看到陰影裡的木鉛筆。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One Japanese community center with cream desk and schedule, one short
+    white corridor toward art classroom. Art room has long birch table with two white sheets, exactly two plain
+    wood pencils initially laid separately, one rolls beneath table. Same dark small phone from Yuki cream tote,
+    one visible soft torch beam under table. Only two adult women. Mina is a Japanese woman in her late twenties,
+    shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt, navy trousers and a brown
+    crossbody bag. Yuki is a Japanese woman in her late twenties with a dark bob, pale blue-gray jacket, dark
+    trousers and a cream canvas tote. At near tabletop height to keep action above frame center, an attached hand
+    from Yuki holds one smartphone pointing its light under the table. A natural small pool of white light reveals
+    a single fallen pencil. Only the figures named in this shot appear. Keep story-defining faces and objects
+    in the upper half or center. Natural connected limbs, two arms and two hands per person. No visible letters,
+    captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese community center lobby and art classroom
+    time: late afternoon
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    - Yuki is a Japanese woman in her late twenties with a dark bob, pale blue-gray jacket, dark trousers and
+      a cream canvas tote.
+    location_details:
+    - One Japanese community center with cream desk and schedule, one short white corridor toward art classroom.
+      Art room has long birch table with two white sheets, exactly two plain wood pencils initially laid separately,
+      one rolls beneath table. Same dark small phone from Yuki cream tote, one visible soft torch beam under table.
+      Only two adult women.
+    carry_over:
+    - 優希拿手機照桌腳旁，能看到陰影裡的木鉛筆。
+  lines:
+  - id: s06-l01
+    speaker: yuki
+    spans:
+    - text: 暗い
+      romaji: Kurai
+      reading: くらい
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: スマホ
+      romaji: sumaho
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 光
+      romaji: hikari
+      reading: ひかり
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: くらいですから、スマホのひかりでみます。
+    romaji: Kurai desu kara, sumaho no hikari de mimasu.
+    translation_zh_tw: 因為很暗，我用手機的光看一下。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 光
+      romaji: Hikari
+      reading: ひかり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: ひかりがつくえのしたにはいります。
+    romaji: Hikari ga tsukue no shita ni hairimasu.
+    translation_zh_tw: 光照到桌子下面。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 鉛筆
+      romaji: Enpitsu
+      reading: えんぴつ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 一本
+      romaji: ippon
+      reading: いっぽん
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: えんぴつがいっぽんみえます。
+    romaji: Enpitsu ga ippon miemasu.
+    translation_zh_tw: 看得見有一支鉛筆。
+- id: s07
+  image: images/0390/s07.webp
+  visual_zh_tw: 米娜在手機光照到的桌腳旁，用一隻手拿回鉛筆。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One Japanese community center with cream desk and schedule, one short
+    white corridor toward art classroom. Art room has long birch table with two white sheets, exactly two plain
+    wood pencils initially laid separately, one rolls beneath table. Same dark small phone from Yuki cream tote,
+    one visible soft torch beam under table. Only two adult women. Mina is a Japanese woman in her late twenties,
+    shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt, navy trousers and a brown
+    crossbody bag. Yuki is a Japanese woman in her late twenties with a dark bob, pale blue-gray jacket, dark
+    trousers and a cream canvas tote. Mina crouched beside desk leg with one clearly attached hand retrieving
+    the exact wooden pencil. Yuki in blue jacket and one attached hand holds her phone a little apart. No duplicated
+    pencil. Only the figures named in this shot appear. Keep story-defining faces and objects in the upper half
+    or center. Natural connected limbs, two arms and two hands per person. No visible letters, captions, watermarks
+    or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese community center lobby and art classroom
+    time: late afternoon
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    - Yuki is a Japanese woman in her late twenties with a dark bob, pale blue-gray jacket, dark trousers and
+      a cream canvas tote.
+    location_details:
+    - One Japanese community center with cream desk and schedule, one short white corridor toward art classroom.
+      Art room has long birch table with two white sheets, exactly two plain wood pencils initially laid separately,
+      one rolls beneath table. Same dark small phone from Yuki cream tote, one visible soft torch beam under table.
+      Only two adult women.
+    carry_over:
+    - 米娜在手機光照到的桌腳旁，用一隻手拿回鉛筆。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 鉛筆
+      romaji: enpitsu
+      reading: えんぴつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見つけます。
+      romaji: mitsukemasu.
+      reading: みつけます
+    spoken: ミナはつくえのしたでえんぴつをみつけます。
+    romaji: Mina wa tsukue no shita de enpitsu o mitsukemasu.
+    translation_zh_tw: 米娜在桌底找到鉛筆。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 鉛筆
+      romaji: enpitsu
+      reading: えんぴつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: みぎのてでえんぴつをとります。
+    romaji: Migi no te de enpitsu o torimasu.
+    translation_zh_tw: 她用右手拿起鉛筆。
+  - id: s07-l03
+    speaker: mina
+    spans:
+    - text: ユキさん、
+      romaji: Yuki-san,
+      space_after: true
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ユキさん、ありがとうございます。
+    romaji: Yuki-san, arigatō gozaimasu.
+    translation_zh_tw: 優希，謝謝你。
+- id: s08
+  image: images/0390/s08.webp
+  visual_zh_tw: 教室桌上恢復兩支鉛筆，米娜與優希各畫自己的圖。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One Japanese community center with cream desk and schedule, one short
+    white corridor toward art classroom. Art room has long birch table with two white sheets, exactly two plain
+    wood pencils initially laid separately, one rolls beneath table. Same dark small phone from Yuki cream tote,
+    one visible soft torch beam under table. Only two adult women. Mina is a Japanese woman in her late twenties,
+    shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt, navy trousers and a brown
+    crossbody bag. Yuki is a Japanese woman in her late twenties with a dark bob, pale blue-gray jacket, dark
+    trousers and a cream canvas tote. Warm return to desk, exactly two women and two illustrated papers, each
+    using one matching natural wood pencil. Phone is tucked away, clear tablescape. Only the figures named in
+    this shot appear. Keep story-defining faces and objects in the upper half or center. Natural connected limbs,
+    two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese community center lobby and art classroom
+    time: late afternoon
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    - Yuki is a Japanese woman in her late twenties with a dark bob, pale blue-gray jacket, dark trousers and
+      a cream canvas tote.
+    location_details:
+    - One Japanese community center with cream desk and schedule, one short white corridor toward art classroom.
+      Art room has long birch table with two white sheets, exactly two plain wood pencils initially laid separately,
+      one rolls beneath table. Same dark small phone from Yuki cream tote, one visible soft torch beam under table.
+      Only two adult women.
+    carry_over:
+    - 教室桌上恢復兩支鉛筆，米娜與優希各畫自己的圖。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 鉛筆
+      romaji: enpitsu
+      reading: えんぴつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: ミナはえんぴつをつくえにおきます。
+    romaji: Mina wa enpitsu o tsukue ni okimasu.
+    translation_zh_tw: 米娜把鉛筆放回桌上。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 鉛筆
+      romaji: enpitsu
+      reading: えんぴつ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二本
+      romaji: nihon
+      reading: にほん
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえのうえにえんぴつがにほんあります。
+    romaji: Tsukue no ue ni enpitsu ga nihon arimasu.
+    translation_zh_tw: 桌上又有兩支鉛筆了。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 鉛筆
+      romaji: enpitsu
+      reading: えんぴつ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 描きます。
+      romaji: kakimasu.
+      reading: かきます
+    spoken: ふたりはえんぴつでえをかきます。
+    romaji: Futari wa enpitsu de e o kakimasu.
+    translation_zh_tw: 兩人用鉛筆畫畫。
