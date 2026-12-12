@@ -491,3 +491,13 @@ def test_minimal_fixture_is_valid() -> None:
     report = validate_book(load_book(fixture), load_level_profile("0A"))
 
     assert report.errors == ()
+def test_level_0b_retains_level_0a_support_and_adds_sequencing() -> None:
+    previous = load_level_profile("0A")
+    profile = load_level_profile("0B")
+
+    assert profile.id == "0B"
+    assert set(previous.lexicon) <= set(profile.lexicon)
+    assert set(previous.grammar_ids) <= set(profile.grammar_ids)
+    assert {"te-sequence", "counter", "permission"} <= set(profile.grammar_ids)
+    assert {"箱", "路線", "窓口"} <= {entry.lemma for entry in profile.lexicon}
+    assert profile.require_romaji and profile.require_kanji_readings

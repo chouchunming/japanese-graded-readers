@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from pathlib import Path
 from typing import Literal, Self
 
@@ -63,26 +64,33 @@ def _load_mapping(path: Path) -> dict[str, object]:
     return value
 
 
+def _load_level_items(path: Path, key: str) -> list[object]:
+    data = _load_mapping(path)
+    items = data.get(key)
+    if not isinstance(items, list):
+        raise ValueError(f"{path} requires a {key} list")  # noqa: TRY004
+    base = data.get("extends")
+    if base is None:
+        return items
+    if not isinstance(base, str) or not re.fullmatch(r"[0-4][a-d]", base) or base >= path.stem:
+        raise ValueError(f"{path} must extend an earlier level")
+    return [*_load_level_items(path.with_name(f"{base}.yaml"), key), *items]
+
+
 def load_level_profile(level: str, project_root: Path | None = None) -> LevelProfile:
     if project_root is None:
         project_root = Path(__file__).resolve().parents[2]
     filename = level.lower()
     level_data = _load_mapping(project_root / "config" / "levels" / f"{filename}.yaml")
-    lexicon_data = _load_mapping(project_root / "config" / "lexicon" / f"{filename}.yaml")
-    grammar_data = _load_mapping(project_root / "config" / "grammar" / f"{filename}.yaml")
+    config = project_root / "config"
+    entries = _load_level_items(config / "lexicon" / f"{filename}.yaml", "entries")
+    structures = _load_level_items(config / "grammar" / f"{filename}.yaml", "structures")
 
-    structures = grammar_data.get("structures")
-    if not isinstance(structures, list):
-        raise ValueError("Grammar configuration requires a structures list")  # noqa: TRY004
     grammar_ids = []
     for structure in structures:
         if not isinstance(structure, dict) or not isinstance(structure.get("id"), str):
             raise ValueError("Every grammar structure requires an id")  # noqa: TRY004
         grammar_ids.append(structure["id"])
-
-    entries = lexicon_data.get("entries")
-    if not isinstance(entries, list):
-        raise ValueError("Lexicon configuration requires an entries list")  # noqa: TRY004
 
     return LevelProfile.model_validate(
         {**level_data, "lexicon": entries, "grammar_ids": grammar_ids}
