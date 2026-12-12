@@ -1,0 +1,955 @@
+schema_version: 3
+id: '0474'
+batch: batch-0048
+level: 0B
+slug: burashi-de-taiya-o-araimasu
+title: ブラシで タイヤを 洗います
+summary_zh_tw: 健從田邊回到農場小屋，發現拖拉機輪胎沾著泥。他用水和刷子把泥刷掉，最後把刷子和水桶放回門邊。
+speakers:
+- narrator
+- ken
+vocabulary:
+- surface: 畑
+  lemma: 畑
+  reading: はたけ
+  romaji: hatake
+  translation_zh_tw: 田地
+  scene_id: s01
+  spans:
+  - text: 畑
+    romaji: hatake
+    reading: はたけ
+- surface: 牛
+  lemma: 牛
+  reading: うし
+  romaji: ushi
+  translation_zh_tw: 牛
+  scene_id: s02
+  spans:
+  - text: 牛
+    romaji: ushi
+    reading: うし
+- surface: トラクター
+  lemma: トラクター
+  reading: トラクター
+  romaji: torakutā
+  translation_zh_tw: 拖拉機
+  scene_id: s01
+  spans:
+  - text: トラクター
+    romaji: torakutā
+- surface: 使います
+  lemma: 使う
+  reading: つかいます
+  romaji: tsukaimasu
+  translation_zh_tw: 使用
+  scene_id: s04
+  spans:
+  - text: 使います
+    romaji: tsukaimasu
+    reading: つかいます
+- surface: ブラシ
+  lemma: ブラシ
+  reading: ブラシ
+  romaji: burashi
+  translation_zh_tw: 刷子
+  scene_id: s03
+  spans:
+  - text: ブラシ
+    romaji: burashi
+- surface: 洗います
+  lemma: 洗う
+  reading: あらいます
+  romaji: araimasu
+  translation_zh_tw: 清洗
+  scene_id: s05
+  spans:
+  - text: 洗います
+    romaji: araimasu
+    reading: あらいます
+lexical_exceptions:
+- lemma: 小屋
+  reason: 拖拉機停在木小屋外面的清洗區。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s08
+- lemma: タイヤ
+  reason: 開始沾泥、最後清潔的同一個橡膠輪胎。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s05
+  - s06
+  - s07
+- lemma: ブラシ
+  reason: 同一把短刷子放在藍桶旁並用於清洗。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+  - s08
+- lemma: バケツ
+  reason: 藍色水桶放在車輪旁並於最後歸位。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+  - s06
+  - s08
+- lemma: 泥
+  reason: 後輪胎上的棕色泥土清洗前後形成對照。
+  supporting_scene_ids:
+  - s02
+  - s05
+  - s06
+- lemma: つく
+  reason: 棕土黏在輪胎上。
+  supporting_scene_ids:
+  - s02
+- lemma: 落ちる
+  reason: 泥從輪胎上掉到濕地。
+  supporting_scene_ids:
+  - s05
+- lemma: かける
+  reason: 兩手傾斜藍桶，把清水淋在輪胎上。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/0474/s01.webp
+  visual_zh_tw: 健走出田畦，停好的紅拖拉機在小屋旁。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Parked red compact tractor powered off on the wooden farm shed wash
+    apron, rubber rear wheel starts with brown mud and becomes clean. Only Ken, one blue bucket and one short
+    wooden brush with mustard bristles. One brown cow stays behind fence in distant green pasture. Camera angled
+    to show bucket, brush and wheel high, natural wet apron in foreground. Ken is a Japanese man in his early
+    thirties with short black hair, a light olive overshirt, dark trousers and a burnt-orange backpack. Ken returns
+    along high row path, red parked tractor with muddy rubber rear wheel by cream shed, one cow distant behind
+    rails. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters: &id001
+    - ken
+    location: a Japanese farm wash pad next to a tractor shed
+    time: late morning
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Parked red compact tractor powered off on the wooden farm shed wash apron, rubber rear wheel starts with
+      brown mud and becomes clean. Only Ken, one blue bucket and one short wooden brush with mustard bristles.
+      One brown cow stays behind fence in distant green pasture. Camera angled to show bucket, brush and wheel
+      high, natural wet apron in foreground.
+    carry_over:
+    - 健走出田畦，停好的紅拖拉機在小屋旁。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 畑
+      romaji: hatake
+      reading: はたけ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 戻ります。
+      romaji: modorimasu.
+      reading: もどります
+    spoken: ケンははたけからもどります。
+    romaji: Ken wa hatake kara modorimasu.
+    translation_zh_tw: 健從田裡回來。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 小屋
+      romaji: Koya
+      reading: こや
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: トラクター
+      romaji: torakutā
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: こやのそばにトラクターがあります。
+    romaji: Koya no soba ni torakutā ga arimasu.
+    translation_zh_tw: 小屋旁停著拖拉機。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: トラクター
+      romaji: torakutā
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 止まります。
+      romaji: tomarimasu.
+      reading: とまります
+    spoken: ケンはトラクターのまえでとまります。
+    romaji: Ken wa torakutā no mae de tomarimasu.
+    translation_zh_tw: 健在拖拉機前停下。
+- id: s02
+  image: images/0474/s02.webp
+  visual_zh_tw: 健低頭看沾泥後輪，遠處圍欄裡有牛。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Parked red compact tractor powered off on the wooden farm shed wash
+    apron, rubber rear wheel starts with brown mud and becomes clean. Only Ken, one blue bucket and one short
+    wooden brush with mustard bristles. One brown cow stays behind fence in distant green pasture. Camera angled
+    to show bucket, brush and wheel high, natural wet apron in foreground. Ken is a Japanese man in his early
+    thirties with short black hair, a light olive overshirt, dark trousers and a burnt-orange backpack. Oblique
+    profile of Ken looking at brown mud stuck to one rear rubber tire, park brake static. Cow beyond outer fence
+    at upper edge, no other worker. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.
+  continuity:
+    characters: *id001
+    location: a Japanese farm wash pad next to a tractor shed
+    time: late morning
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Parked red compact tractor powered off on the wooden farm shed wash apron, rubber rear wheel starts with
+      brown mud and becomes clean. Only Ken, one blue bucket and one short wooden brush with mustard bristles.
+      One brown cow stays behind fence in distant green pasture. Camera angled to show bucket, brush and wheel
+      high, natural wet apron in foreground.
+    carry_over:
+    - 健低頭看沾泥後輪，遠處圍欄裡有牛。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 畑
+      romaji: Hatake
+      reading: はたけ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 土
+      romaji: tsuchi
+      reading: つち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: タイヤ
+      romaji: taiya
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ついて
+      romaji: tsuite
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: はたけのつちがタイヤについています。
+    romaji: Hatake no tsuchi ga taiya ni tsuite imasu.
+    translation_zh_tw: 田裡的土沾在輪胎上。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 畑
+      romaji: Hatake
+      reading: はたけ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 奥
+      romaji: oku
+      reading: おく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 牛
+      romaji: ushi
+      reading: うし
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: はたけのおくにうしがいます。
+    romaji: Hatake no oku ni ushi ga imasu.
+    translation_zh_tw: 田地後方有一頭牛。
+  - id: s02-l03
+    speaker: ken
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: タイヤ
+      romaji: taiya
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 洗います。
+      romaji: araimasu.
+      reading: あらいます
+    spoken: このタイヤをあらいます。
+    romaji: Kono taiya o araimasu.
+    translation_zh_tw: 我要清洗這個輪胎。
+- id: s03
+  image: images/0474/s03.webp
+  visual_zh_tw: 健在門邊看到一把短刷與一個藍色水桶。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Parked red compact tractor powered off on the wooden farm shed wash
+    apron, rubber rear wheel starts with brown mud and becomes clean. Only Ken, one blue bucket and one short
+    wooden brush with mustard bristles. One brown cow stays behind fence in distant green pasture. Camera angled
+    to show bucket, brush and wheel high, natural wet apron in foreground. Ken is a Japanese man in his early
+    thirties with short black hair, a light olive overshirt, dark trousers and a burnt-orange backpack. Low oak
+    shelf and foreground hands kept high with one blue bucket and one short wooden brush. Ken walks toward them.
+    No second bucket or brush. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters: *id001
+    location: a Japanese farm wash pad next to a tractor shed
+    time: late morning
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Parked red compact tractor powered off on the wooden farm shed wash apron, rubber rear wheel starts with
+      brown mud and becomes clean. Only Ken, one blue bucket and one short wooden brush with mustard bristles.
+      One brown cow stays behind fence in distant green pasture. Camera angled to show bucket, brush and wheel
+      high, natural wet apron in foreground.
+    carry_over:
+    - 健在門邊看到一把短刷與一個藍色水桶。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 小屋
+      romaji: Koya
+      reading: こや
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: バケツ
+      romaji: baketsu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: こやのまえにバケツがあります。
+    romaji: Koya no mae ni baketsu ga arimasu.
+    translation_zh_tw: 小屋前有個水桶。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: バケツ
+      romaji: Baketsu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ブラシ
+      romaji: burashi
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: バケツのそばにブラシもあります。
+    romaji: Baketsu no soba ni burashi mo arimasu.
+    translation_zh_tw: 桶子旁也有一把刷子。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: トラクター
+      romaji: torakutā
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはふたつをもって、トラクターのそばへいきます。
+    romaji: Ken wa futatsu o motte, torakutā no soba e ikimasu.
+    translation_zh_tw: 健拿著兩樣工具走到拖拉機旁。
+- id: s04
+  image: images/0474/s04.webp
+  visual_zh_tw: 健把裝水的藍桶放在車輪旁，拿起短刷。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Parked red compact tractor powered off on the wooden farm shed wash
+    apron, rubber rear wheel starts with brown mud and becomes clean. Only Ken, one blue bucket and one short
+    wooden brush with mustard bristles. One brown cow stays behind fence in distant green pasture. Camera angled
+    to show bucket, brush and wheel high, natural wet apron in foreground. Ken is a Japanese man in his early
+    thirties with short black hair, a light olive overshirt, dark trousers and a burnt-orange backpack. Place
+    both items at midheight in a clean close view angled from tractor side. Single bucket half full, one brush
+    now held in connected hand. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters: *id001
+    location: a Japanese farm wash pad next to a tractor shed
+    time: late morning
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Parked red compact tractor powered off on the wooden farm shed wash apron, rubber rear wheel starts with
+      brown mud and becomes clean. Only Ken, one blue bucket and one short wooden brush with mustard bristles.
+      One brown cow stays behind fence in distant green pasture. Camera angled to show bucket, brush and wheel
+      high, natural wet apron in foreground.
+    carry_over:
+    - 健把裝水的藍桶放在車輪旁，拿起短刷。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: バケツ
+      romaji: baketsu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: ケンはバケツにみずをいれます。
+    romaji: Ken wa baketsu ni mizu o iremasu.
+    translation_zh_tw: 健把水裝進桶子裡。
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: ブラシ
+      romaji: burashi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+    spoken: みずとブラシをつかいます。
+    romaji: Mizu to burashi o tsukaimasu.
+    translation_zh_tw: 我會用水和刷子。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: バケツ
+      romaji: Baketsu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: タイヤ
+      romaji: taiya
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: バケツをタイヤのそばにおきます。
+    romaji: Baketsu o taiya no soba ni okimasu.
+    translation_zh_tw: 把桶子放在輪胎旁。
+- id: s05
+  image: images/0474/s05.webp
+  visual_zh_tw: 健用短刷清刷後輪，棕色泥土從輪胎上流下來。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Parked red compact tractor powered off on the wooden farm shed wash
+    apron, rubber rear wheel starts with brown mud and becomes clean. Only Ken, one blue bucket and one short
+    wooden brush with mustard bristles. One brown cow stays behind fence in distant green pasture. Camera angled
+    to show bucket, brush and wheel high, natural wet apron in foreground. Ken is a Japanese man in his early
+    thirties with short black hair, a light olive overshirt, dark trousers and a burnt-orange backpack. Attached
+    hands holding one wooden brush horizontally against still muddy rubber tire. Muddy droplets visible, one bucket
+    below right, kneeling Ken. Device off, no movement. Only the figures named in this shot appear. Keep action,
+    hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the
+    bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs,
+    two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a Japanese farm wash pad next to a tractor shed
+    time: late morning
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Parked red compact tractor powered off on the wooden farm shed wash apron, rubber rear wheel starts with
+      brown mud and becomes clean. Only Ken, one blue bucket and one short wooden brush with mustard bristles.
+      One brown cow stays behind fence in distant green pasture. Camera angled to show bucket, brush and wheel
+      high, natural wet apron in foreground.
+    carry_over:
+    - 健用短刷清刷後輪，棕色泥土從輪胎上流下來。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ブラシ
+      romaji: burashi
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: タイヤ
+      romaji: taiya
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 洗います。
+      romaji: araimasu.
+      reading: あらいます
+    spoken: ケンはブラシでタイヤをあらいます。
+    romaji: Ken wa burashi de taiya o araimasu.
+    translation_zh_tw: 健用刷子清洗輪胎。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: タイヤ
+      romaji: Taiya
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 泥
+      romaji: doro
+      reading: どろ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 落ちます。
+      romaji: ochimasu.
+      reading: おちます
+    spoken: タイヤからどろがおちます。
+    romaji: Taiya kara doro ga ochimasu.
+    translation_zh_tw: 泥從輪胎上掉下來。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: タイヤ
+      romaji: taiya
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 洗います。
+      romaji: araimasu.
+      reading: あらいます
+    spoken: みずでタイヤをあらいます。
+    romaji: Mizu de taiya o araimasu.
+    translation_zh_tw: 再用水清洗輪胎。
+- id: s06
+  image: images/0474/s06.webp
+  visual_zh_tw: 健用水淋過輪胎，深色橡膠已露出。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Parked red compact tractor powered off on the wooden farm shed wash
+    apron, rubber rear wheel starts with brown mud and becomes clean. Only Ken, one blue bucket and one short
+    wooden brush with mustard bristles. One brown cow stays behind fence in distant green pasture. Camera angled
+    to show bucket, brush and wheel high, natural wet apron in foreground. Ken is a Japanese man in his early
+    thirties with short black hair, a light olive overshirt, dark trousers and a burnt-orange backpack. Single
+    blue bucket tilted by Ken with both connected hands, small clear controlled stream rinsing black wheel. No
+    brown mud left on the visible upper tire. The lone brush rests on the side rack. Only the figures named in
+    this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a Japanese farm wash pad next to a tractor shed
+    time: late morning
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Parked red compact tractor powered off on the wooden farm shed wash apron, rubber rear wheel starts with
+      brown mud and becomes clean. Only Ken, one blue bucket and one short wooden brush with mustard bristles.
+      One brown cow stays behind fence in distant green pasture. Camera angled to show bucket, brush and wheel
+      high, natural wet apron in foreground.
+    carry_over:
+    - 健用水淋過輪胎，深色橡膠已露出。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かけます。
+      romaji: kakemasu.
+    spoken: ケンはうえからみずをかけます。
+    romaji: Ken wa ue kara mizu o kakemasu.
+    translation_zh_tw: 健從上方把水淋下來。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 泥
+      romaji: Doro
+      reading: どろ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: どろはもうありません。
+    romaji: Doro wa mō arimasen.
+    translation_zh_tw: 已經沒有泥了。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 黒い
+      romaji: Kuroi
+      reading: くろい
+      space_after: true
+    - text: タイヤ
+      romaji: taiya
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: くろいタイヤがみえます。
+    romaji: Kuroi taiya ga miemasu.
+    translation_zh_tw: 能看到黑色輪胎了。
+- id: s07
+  image: images/0474/s07.webp
+  visual_zh_tw: 健把刷子放到藍桶上，檢查清乾淨的輪胎。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Parked red compact tractor powered off on the wooden farm shed wash
+    apron, rubber rear wheel starts with brown mud and becomes clean. Only Ken, one blue bucket and one short
+    wooden brush with mustard bristles. One brown cow stays behind fence in distant green pasture. Camera angled
+    to show bucket, brush and wheel high, natural wet apron in foreground. Ken is a Japanese man in his early
+    thirties with short black hair, a light olive overshirt, dark trousers and a burnt-orange backpack. Ken stands
+    next to the washed wheel checking it from one step away. One bucket with one brush lying across its rim. No
+    tools duplicate. Wet floor with clean highlights extends down. Only the figures named in this shot appear.
+    Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected
+    limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a Japanese farm wash pad next to a tractor shed
+    time: late morning
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Parked red compact tractor powered off on the wooden farm shed wash apron, rubber rear wheel starts with
+      brown mud and becomes clean. Only Ken, one blue bucket and one short wooden brush with mustard bristles.
+      One brown cow stays behind fence in distant green pasture. Camera angled to show bucket, brush and wheel
+      high, natural wet apron in foreground.
+    carry_over:
+    - 健把刷子放到藍桶上，檢查清乾淨的輪胎。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: きれい
+      romaji: kirei
+      space_after: true
+    - text: な
+      romaji: na
+      space_after: true
+    - text: タイヤ
+      romaji: taiya
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ケンはきれいなタイヤをみます。
+    romaji: Ken wa kirei na taiya o mimasu.
+    translation_zh_tw: 健看著洗乾淨的輪胎。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: きれい
+      romaji: Kirei
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なりました。
+      romaji: narimashita.
+    spoken: きれいになりました。
+    romaji: Kirei ni narimashita.
+    translation_zh_tw: 變乾淨了。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: トラクター
+      romaji: Torakutā
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: トラクターはここにおきます。
+    romaji: Torakutā wa koko ni okimasu.
+    translation_zh_tw: 拖拉機留在這裡。
+- id: s08
+  image: images/0474/s08.webp
+  visual_zh_tw: 健把刷子和桶放回原位，紅拖拉機和乾淨輪胎仍在小屋旁。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Parked red compact tractor powered off on the wooden farm shed wash
+    apron, rubber rear wheel starts with brown mud and becomes clean. Only Ken, one blue bucket and one short
+    wooden brush with mustard bristles. One brown cow stays behind fence in distant green pasture. Camera angled
+    to show bucket, brush and wheel high, natural wet apron in foreground. Ken is a Japanese man in his early
+    thirties with short black hair, a light olive overshirt, dark trousers and a burnt-orange backpack. Wide closure
+    echo opening. Ken returns the blue bucket and brush to the exact low shelf, with clean red tractor at right
+    and distant brown cow in pasture. Quiet wet earth to bottom. Only the figures named in this shot appear. Keep
+    action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected
+    limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a Japanese farm wash pad next to a tractor shed
+    time: late morning
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Parked red compact tractor powered off on the wooden farm shed wash apron, rubber rear wheel starts with
+      brown mud and becomes clean. Only Ken, one blue bucket and one short wooden brush with mustard bristles.
+      One brown cow stays behind fence in distant green pasture. Camera angled to show bucket, brush and wheel
+      high, natural wet apron in foreground.
+    carry_over:
+    - 健把刷子和桶放回原位，紅拖拉機和乾淨輪胎仍在小屋旁。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ブラシ
+      romaji: burashi
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: バケツ
+      romaji: baketsu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 戻します。
+      romaji: modoshimasu.
+      reading: もどします
+    spoken: ケンはブラシとバケツをもどします。
+    romaji: Ken wa burashi to baketsu o modoshimasu.
+    translation_zh_tw: 健把刷子和桶子放回原位。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 小屋
+      romaji: koya
+      reading: こや
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふたつはこやのまえにあります。
+    romaji: Futatsu wa koya no mae ni arimasu.
+    translation_zh_tw: 兩樣東西都在小屋前。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: ブラシ
+      romaji: Burashi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: バケツ
+      romaji: baketsu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ブラシはバケツのそばにあります。
+    romaji: Burashi wa baketsu no soba ni arimasu.
+    translation_zh_tw: 刷子就在桶子旁。
