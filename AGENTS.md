@@ -13,10 +13,12 @@
 
 - Keep the canonical clone and Git object database on durable, non-temporary storage.
 - Commit independently reviewable units only after their scoped verification.
-- At interruption boundaries, push the authorized WIP branch. If that is impossible, create and
-  verify a Git bundle on durable storage before abandoning a worktree.
+- Work directly on `main` and push authorized updates directly to `origin/main`. Do not create
+  task branches or backup branches for this repository.
+- At interruption boundaries, push verified commits to `origin/main` when authorized. If a push is
+  unavailable or unauthorized, create and verify a Git bundle on durable storage before handing off.
 - Before removing a worktree, confirm its commit is reachable from the durable clone and either
-  the authorized remote branch or a verified durable bundle.
+  `origin/main` or a verified durable bundle.
 
 ## Privacy and artifacts
 
