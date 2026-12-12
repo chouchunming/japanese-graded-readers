@@ -1,0 +1,959 @@
+schema_version: 3
+id: 0498
+batch: batch-0050
+level: 0B
+slug: naga-gutsu-de-kado-made
+title: 街角の ベンチで 待つ 予定です
+summary_zh_tw: 下雪後，健和朋友約好在街角有雨棚的長椅見面。他穿好黑長靴、把雪鏟留在家門邊，照地圖走到長椅，再用手機告訴朋友已經到了。
+speakers:
+- narrator
+- ken
+vocabulary:
+- surface: 雪
+  lemma: 雪
+  reading: ゆき
+  romaji: yuki
+  translation_zh_tw: 雪
+  scene_id: s01
+  spans:
+  - text: 雪
+    romaji: yuki
+    reading: ゆき
+- surface: 長靴
+  lemma: 長靴
+  reading: ながぐつ
+  romaji: nagagutsu
+  translation_zh_tw: 長筒靴
+  scene_id: s02
+  spans:
+  - text: 長靴
+    romaji: nagagutsu
+    reading: ながぐつ
+- surface: スコップ
+  lemma: スコップ
+  reading: スコップ
+  romaji: sukoppu
+  translation_zh_tw: 鏟子
+  scene_id: s03
+  spans:
+  - text: スコップ
+    romaji: sukoppu
+- surface: 行きます
+  lemma: 行く
+  reading: いきます
+  romaji: ikimasu
+  translation_zh_tw: 去
+  scene_id: s03
+  spans:
+  - text: 行きます
+    romaji: ikimasu
+    reading: いきます
+- surface: 待ちます
+  lemma: 待つ
+  reading: まちます
+  romaji: machimasu
+  translation_zh_tw: 等待
+  scene_id: s07
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+- surface: 予定
+  lemma: 予定
+  reading: よてい
+  romaji: yotei
+  translation_zh_tw: 預定
+  scene_id: s01
+  spans:
+  - text: 予定
+    romaji: yotei
+    reading: よてい
+lexical_exceptions:
+- lemma: はく
+  reason: 健在家換穿黑色長靴，後續每幕都穿同一雙。
+  supporting_scene_ids:
+  - s02
+  - s04
+- lemma: 角
+  reason: 地圖把住宅到街口長椅的轉彎畫清楚。
+  supporting_scene_ids:
+  - s01
+  - s05
+- lemma: 携帯電話
+  reason: 健坐在街角長椅拿出手機給朋友消息。
+  supporting_scene_ids:
+  - s07
+  - s08
+- lemma: 屋根
+  reason: 綠色屋頂蓋住這個街角等候座位。
+  supporting_scene_ids:
+  - s01
+  - s05
+  - s06
+  - s07
+  - s08
+scenes:
+- id: s01
+  image: images/0498/s01.webp
+  visual_zh_tw: 健從玄關看雪，再看畫著街角長椅的簡單地圖。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken with dark olive quilted winter coat, orange backpack and black
+    long boots worn after home scene 2. Exactly one red shovel leans at home doorway and never travels. One simple
+    cream map with house pictogram at left and green canopy bench at right, no writing. A green roof shelters
+    one pale wooden bench at street corner. One phone after he sits, no extra travelers. Ken is a Japanese man
+    in his early thirties with short black hair, a light olive overshirt, dark trousers and a burnt-orange backpack.
+    Indoor opening Ken in ordinary shoes, one cream pictogram map with house and green canopy bench high in frame,
+    window shows recent snowy street. No phone yet. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.
+  continuity:
+    characters: &id001
+    - ken
+    location: a snowy Japanese neighborhood lane and covered public bench
+    time: a quiet late morning after snow
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Ken with dark olive quilted winter coat, orange backpack and black long boots worn after home scene 2. Exactly
+      one red shovel leans at home doorway and never travels. One simple cream map with house pictogram at left
+      and green canopy bench at right, no writing. A green roof shelters one pale wooden bench at street corner.
+      One phone after he sits, no extra travelers.
+    carry_over:
+    - 健從玄關看雪，再看畫著街角長椅的簡單地圖。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 朝、
+      romaji: Asa,
+      reading: あさ
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 雪
+      romaji: yuki
+      reading: ゆき
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: あさ、ケンはゆきをみます。
+    romaji: Asa, Ken wa yuki o mimasu.
+    translation_zh_tw: 早上，健看看外面的雪。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 角
+      romaji: kado
+      reading: かど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ちずにまちのかどのベンチがあります。
+    romaji: Chizu ni machi no kado no benchi ga arimasu.
+    translation_zh_tw: 地圖上畫著街角的長椅。
+  - id: s01-l03
+    speaker: ken
+    spans:
+    - text: あの
+      romaji: Ano
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待つ
+      romaji: matsu
+      reading: まつ
+      space_after: true
+    - text: 予定
+      romaji: yotei
+      reading: よてい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あのベンチでまつよていです。
+    romaji: Ano benchi de matsu yotei desu.
+    translation_zh_tw: 我預計在那張長椅等。
+- id: s02
+  image: images/0498/s02.webp
+  visual_zh_tw: 健在門旁木階換上黑長靴，把摺好的地圖放進背包。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken with dark olive quilted winter coat, orange backpack and black
+    long boots worn after home scene 2. Exactly one red shovel leans at home doorway and never travels. One simple
+    cream map with house pictogram at left and green canopy bench at right, no writing. A green roof shelters
+    one pale wooden bench at street corner. One phone after he sits, no extra travelers. Ken is a Japanese man
+    in his early thirties with short black hair, a light olive overshirt, dark trousers and a burnt-orange backpack.
+    High natural entryway view of Ken wearing one black boot and putting on its mate. Folded cream map near orange
+    backpack, no duplicate shoes. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.
+  continuity:
+    characters: *id001
+    location: a snowy Japanese neighborhood lane and covered public bench
+    time: a quiet late morning after snow
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Ken with dark olive quilted winter coat, orange backpack and black long boots worn after home scene 2. Exactly
+      one red shovel leans at home doorway and never travels. One simple cream map with house pictogram at left
+      and green canopy bench at right, no writing. A green roof shelters one pale wooden bench at street corner.
+      One phone after he sits, no extra travelers.
+    carry_over:
+    - 健在門旁木階換上黑長靴，把摺好的地圖放進背包。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 雪
+      romaji: Yuki
+      reading: ゆき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ゆきのみちをあるきます。
+    romaji: Yuki no michi o arukimasu.
+    translation_zh_tw: 要走過雪地。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 黒い
+      romaji: kuroi
+      reading: くろい
+      space_after: true
+    - text: 長靴
+      romaji: nagagutsu
+      reading: ながぐつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: はきます。
+      romaji: hakimasu.
+    spoken: ケンはくろいながぐつをはきます。
+    romaji: Ken wa kuroi nagagutsu o hakimasu.
+    translation_zh_tw: 健穿上黑色長靴。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: ちずをかばんにいれます。
+    romaji: Chizu o kaban ni iremasu.
+    translation_zh_tw: 把地圖放進背包。
+- id: s03
+  image: images/0498/s03.webp
+  visual_zh_tw: 健離開家門，紅色雪鏟直靠家門內側。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken with dark olive quilted winter coat, orange backpack and black
+    long boots worn after home scene 2. Exactly one red shovel leans at home doorway and never travels. One simple
+    cream map with house pictogram at left and green canopy bench at right, no writing. A green roof shelters
+    one pale wooden bench at street corner. One phone after he sits, no extra travelers. Ken is a Japanese man
+    in his early thirties with short black hair, a light olive overshirt, dark trousers and a burnt-orange backpack.
+    Ken opens door and begins to step outside wearing correct boots. Exact red shovel parked against interior
+    oak wall. No hand on shovel. First footprints in thin snow. Only the figures named in this shot appear. Keep
+    action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected
+    limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a snowy Japanese neighborhood lane and covered public bench
+    time: a quiet late morning after snow
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Ken with dark olive quilted winter coat, orange backpack and black long boots worn after home scene 2. Exactly
+      one red shovel leans at home doorway and never travels. One simple cream map with house pictogram at left
+      and green canopy bench at right, no writing. A green roof shelters one pale wooden bench at street corner.
+      One phone after he sits, no extra travelers.
+    carry_over:
+    - 健離開家門，紅色雪鏟直靠家門內側。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ドア
+      romaji: Doa
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: スコップ
+      romaji: sukoppu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ドアのそばにスコップがあります。
+    romaji: Doa no soba ni sukoppu ga arimasu.
+    translation_zh_tw: 門邊有鏟子。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: スコップ
+      romaji: Sukoppu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: スコップはここにおきます。
+    romaji: Sukoppu wa koko ni okimasu.
+    translation_zh_tw: 鏟子放在這裡。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはまちのほうへいきます。
+    romaji: Ken wa machi no hō e ikimasu.
+    translation_zh_tw: 健朝街上走。
+- id: s04
+  image: images/0498/s04.webp
+  visual_zh_tw: 健沿乾淨人行道走，黑長靴留下一排足跡。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken with dark olive quilted winter coat, orange backpack and black
+    long boots worn after home scene 2. Exactly one red shovel leans at home doorway and never travels. One simple
+    cream map with house pictogram at left and green canopy bench at right, no writing. A green roof shelters
+    one pale wooden bench at street corner. One phone after he sits, no extra travelers. Ken is a Japanese man
+    in his early thirties with short black hair, a light olive overshirt, dark trousers and a burnt-orange backpack.
+    Private lane outside home transitioning to cleared public sidewalk, Ken walks calmly wearing black long boots
+    and orange backpack. No vehicle or shovel. Snow on low shrubs. Only the figures named in this shot appear.
+    Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected
+    limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a snowy Japanese neighborhood lane and covered public bench
+    time: a quiet late morning after snow
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Ken with dark olive quilted winter coat, orange backpack and black long boots worn after home scene 2. Exactly
+      one red shovel leans at home doorway and never travels. One simple cream map with house pictogram at left
+      and green canopy bench at right, no writing. A green roof shelters one pale wooden bench at street corner.
+      One phone after he sits, no extra travelers.
+    carry_over:
+    - 健沿乾淨人行道走，黑長靴留下一排足跡。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 道
+      romaji: Michi
+      reading: みち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みちのみぎにきがあります。
+    romaji: Michi no migi ni ki ga arimasu.
+    translation_zh_tw: 人行道右邊有棵樹。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 雪
+      romaji: Yuki
+      reading: ゆき
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ゆきはきのしたにあります。
+    romaji: Yuki wa ki no shita ni arimasu.
+    translation_zh_tw: 雪積在樹下。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 長靴
+      romaji: nagagutsu
+      reading: ながぐつ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ケンはながぐつであるきます。
+    romaji: Ken wa nagagutsu de arukimasu.
+    translation_zh_tw: 健穿長靴走路。
+- id: s05
+  image: images/0498/s05.webp
+  visual_zh_tw: 健在街角看到綠頂雨棚和木長椅，取出地圖確認。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken with dark olive quilted winter coat, orange backpack and black
+    long boots worn after home scene 2. Exactly one red shovel leans at home doorway and never travels. One simple
+    cream map with house pictogram at left and green canopy bench at right, no writing. A green roof shelters
+    one pale wooden bench at street corner. One phone after he sits, no extra travelers. Ken is a Japanese man
+    in his early thirties with short black hair, a light olive overshirt, dark trousers and a burnt-orange backpack.
+    Ken checks cream pictogram map at chest height while one green covered bench at quiet street corner fully
+    visible; same roof silhouette echoes paper. No other bench or waiting people. Only the figures named in this
+    shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a snowy Japanese neighborhood lane and covered public bench
+    time: a quiet late morning after snow
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Ken with dark olive quilted winter coat, orange backpack and black long boots worn after home scene 2. Exactly
+      one red shovel leans at home doorway and never travels. One simple cream map with house pictogram at left
+      and green canopy bench at right, no writing. A green roof shelters one pale wooden bench at street corner.
+      One phone after he sits, no extra travelers.
+    carry_over:
+    - 健在街角看到綠頂雨棚和木長椅，取出地圖確認。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 町
+      romaji: Machi
+      reading: まち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 角
+      romaji: kado
+      reading: かど
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 屋根
+      romaji: yane
+      reading: やね
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: まちのかどにみどりのやねがみえます。
+    romaji: Machi no kado ni midori no yane ga miemasu.
+    translation_zh_tw: 街角看得到綠色屋頂。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 屋根
+      romaji: Yane
+      reading: やね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: やねのしたにベンチがあります。
+    romaji: Yane no shita ni benchi ga arimasu.
+    translation_zh_tw: 屋頂下有一張長椅。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取って、
+      romaji: totte,
+      reading: とって
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ケンはちずをとって、えをみます。
+    romaji: Ken wa chizu o totte, e o mimasu.
+    translation_zh_tw: 健拿出地圖看圖案。
+- id: s06
+  image: images/0498/s06.webp
+  visual_zh_tw: 健確認地圖和眼前雨棚相同，走到長椅旁。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken with dark olive quilted winter coat, orange backpack and black
+    long boots worn after home scene 2. Exactly one red shovel leans at home doorway and never travels. One simple
+    cream map with house pictogram at left and green canopy bench at right, no writing. A green roof shelters
+    one pale wooden bench at street corner. One phone after he sits, no extra travelers. Ken is a Japanese man
+    in his early thirties with short black hair, a light olive overshirt, dark trousers and a burnt-orange backpack.
+    Both actual bench and single open map at upper level, map pictogram without text, Ken walks across snow-free
+    paving under canopy. No separate red shovel. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a snowy Japanese neighborhood lane and covered public bench
+    time: a quiet late morning after snow
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Ken with dark olive quilted winter coat, orange backpack and black long boots worn after home scene 2. Exactly
+      one red shovel leans at home doorway and never travels. One simple cream map with house pictogram at left
+      and green canopy bench at right, no writing. A green roof shelters one pale wooden bench at street corner.
+      One phone after he sits, no extra travelers.
+    carry_over:
+    - 健確認地圖和眼前雨棚相同，走到長椅旁。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ちずのえとベンチはおなじです。
+    romaji: Chizu no e to benchi wa onaji desu.
+    translation_zh_tw: 地圖圖案與長椅一樣。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 屋根
+      romaji: yane
+      reading: やね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはみどりのやねのしたへいきます。
+    romaji: Ken wa midori no yane no shita e ikimasu.
+    translation_zh_tw: 健走到綠屋頂下。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: ベンチ
+      romaji: Benchi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 立ちます。
+      romaji: tachimasu.
+      reading: たちます
+    spoken: ベンチのまえにたちます。
+    romaji: Benchi no mae ni tachimasu.
+    translation_zh_tw: 他站在長椅前。
+- id: s07
+  image: images/0498/s07.webp
+  visual_zh_tw: 健在長椅坐下，取出手機告訴朋友他到了。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken with dark olive quilted winter coat, orange backpack and black
+    long boots worn after home scene 2. Exactly one red shovel leans at home doorway and never travels. One simple
+    cream map with house pictogram at left and green canopy bench at right, no writing. A green roof shelters
+    one pale wooden bench at street corner. One phone after he sits, no extra travelers. Ken is a Japanese man
+    in his early thirties with short black hair, a light olive overshirt, dark trousers and a burnt-orange backpack.
+    Ken seated under same green roof, holds one phone toward himself in attached hands. Screen turned away. Black
+    boots and placed backpack visible, no extra person. Only the figures named in this shot appear. Keep action,
+    hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the
+    bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs,
+    two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a snowy Japanese neighborhood lane and covered public bench
+    time: a quiet late morning after snow
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Ken with dark olive quilted winter coat, orange backpack and black long boots worn after home scene 2. Exactly
+      one red shovel leans at home doorway and never travels. One simple cream map with house pictogram at left
+      and green canopy bench at right, no writing. A green roof shelters one pale wooden bench at street corner.
+      One phone after he sits, no extra travelers.
+    carry_over:
+    - 健在長椅坐下，取出手機告訴朋友他到了。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: ケンはベンチにすわります。
+    romaji: Ken wa benchi ni suwarimasu.
+    translation_zh_tw: 健在長椅坐下。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 携帯電話
+      romaji: Keitaidenwa
+      reading: けいたいでんわ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: けいたいでんわをとります。
+    romaji: Keitaidenwa o torimasu.
+    translation_zh_tw: 他拿出手機。
+  - id: s07-l03
+    speaker: ken
+    spans:
+    - text: わたし
+      romaji: Watashi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: わたしはベンチにきました。
+    romaji: Watashi wa benchi ni kimashita.
+    translation_zh_tw: 我到長椅這裡了。
+- id: s08
+  image: images/0498/s08.webp
+  visual_zh_tw: 健收起手機，坐定等朋友，綠屋頂擋住外頭殘雪。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken with dark olive quilted winter coat, orange backpack and black
+    long boots worn after home scene 2. Exactly one red shovel leans at home doorway and never travels. One simple
+    cream map with house pictogram at left and green canopy bench at right, no writing. A green roof shelters
+    one pale wooden bench at street corner. One phone after he sits, no extra travelers. Ken is a Japanese man
+    in his early thirties with short black hair, a light olive overshirt, dark trousers and a burnt-orange backpack.
+    Quiet no-depth-break natural closure, Ken alone on wood bench, phone being returned to coat pocket. Green
+    canopy above, snow on tree edges behind, one orange backpack to his side. Only the figures named in this shot
+    appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural
+    foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a snowy Japanese neighborhood lane and covered public bench
+    time: a quiet late morning after snow
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Ken with dark olive quilted winter coat, orange backpack and black long boots worn after home scene 2. Exactly
+      one red shovel leans at home doorway and never travels. One simple cream map with house pictogram at left
+      and green canopy bench at right, no writing. A green roof shelters one pale wooden bench at street corner.
+      One phone after he sits, no extra travelers.
+    carry_over:
+    - 健收起手機，坐定等朋友，綠屋頂擋住外頭殘雪。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 携帯電話
+      romaji: Keitaidenwa
+      reading: けいたいでんわ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 戻します。
+      romaji: modoshimasu.
+      reading: もどします
+    spoken: けいたいでんわをもどします。
+    romaji: Keitaidenwa o modoshimasu.
+    translation_zh_tw: 把手機收好。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 友だち
+      romaji: tomodachi
+      reading: ともだち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: ケンはベンチでともだちをまちます。
+    romaji: Ken wa benchi de tomodachi o machimasu.
+    translation_zh_tw: 健在長椅等朋友。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 屋根
+      romaji: Yane
+      reading: やね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 雪
+      romaji: yuki
+      reading: ゆき
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: やねのそとにゆきがあります。
+    romaji: Yane no soto ni yuki ga arimasu.
+    translation_zh_tw: 屋頂外還有雪。
