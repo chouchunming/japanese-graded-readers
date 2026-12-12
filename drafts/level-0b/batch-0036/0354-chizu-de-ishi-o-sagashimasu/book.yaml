@@ -1,0 +1,970 @@
+schema_version: 3
+id: '0354'
+batch: batch-0036
+level: 0B
+slug: chizu-de-ishi-o-sagashimasu
+title: 地図で 石を 探します
+summary_zh_tw: 健用票進博物館，拿館內的摺頁圖找石頭展間。他循圖走到有窗的大櫃前，看到石頭後把摺頁收回包包。
+speakers:
+- narrator
+- ken
+vocabulary:
+- surface: 券
+  reading: けん
+  romaji: ken
+  lemma: 券
+  translation_zh_tw: 票券
+  scene_id: s01
+  spans:
+  - text: 券
+    romaji: ken
+    reading: けん
+- surface: 展示
+  reading: てんじ
+  romaji: tenji
+  lemma: 展示
+  translation_zh_tw: 展覽
+  scene_id: s02
+  spans:
+  - text: 展示
+    romaji: tenji
+    reading: てんじ
+- surface: 石
+  reading: いし
+  romaji: ishi
+  lemma: 石
+  translation_zh_tw: 石頭
+  scene_id: s05
+  spans:
+  - text: 石
+    romaji: ishi
+    reading: いし
+- surface: 使います
+  reading: つかいます
+  romaji: tsukaimasu
+  lemma: 使う
+  translation_zh_tw: 使用
+  scene_id: s01
+  spans:
+  - text: 使います
+    romaji: tsukaimasu
+    reading: つかいます
+- surface: 地図
+  reading: ちず
+  romaji: chizu
+  lemma: 地図
+  translation_zh_tw: 地圖
+  scene_id: s02
+  spans:
+  - text: 地図
+    romaji: chizu
+    reading: ちず
+lexical_exceptions:
+- lemma: 地図
+  reason: 健用有灰菱形和轉彎路線的摺頁找到展櫃。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 博物館
+  reason: 健拿著票站在博物館入口前。
+  supporting_scene_ids:
+  - s01
+- lemma: 入口
+  reason: 明確區分博物館大門、石頭展間入口與回程。
+  supporting_scene_ids:
+  - s01
+  - s05
+  - s08
+- lemma: 開く
+  reason: 健在館內把三折摺頁展開。
+  supporting_scene_ids:
+  - s03
+- lemma: 閉じる
+  reason: 健看完石頭，把同一張摺頁摺回原狀。
+  supporting_scene_ids:
+  - s07
+- lemma: ガラス
+  reason: 大石頭置於窗前有透明隔板的展櫃中。
+  supporting_scene_ids:
+  - s06
+- lemma: 枚
+  reason: 健從桌上拿一張摺頁地圖。
+  supporting_scene_ids:
+  - s02
+scenes:
+- id: s01
+  image: images/0354/s01.webp
+  visual_zh_tw: 健在博物館的小桌旁從包包拿出米白票，準備進館。
+  image_prompt_en: Original warm Japanese adult lifestyle editorial illustration. Soft paper grain, restrained
+    natural colors, clear shapes, mild daylight, 16:9. Small contemporary Japanese natural-history museum, pale
+    oak railings, ivory walls, subdued mint benches, glass display cases and clear warm daylight. Ken, Japanese
+    man age 31, short black hair, moss-green overshirt over beige T-shirt and charcoal trousers. One ivory ticket
+    with pale orange edge; distinct cream three-panel floor map with gray diamond and simple path. Entrance
+    counter then corridor bends right to oak base glass case beside tall gallery window, exact mottled dark
+    large angular stone. Medium entrance shot, Ken takes one ivory ticket from shoulder bag, glass museum door
+    behind and empty oak desk ahead. Keep faces and the decisive object or action in the upper 54% for a lesson
+    panel below. No text, logos or watermarks. Anatomical arms and fingers, no extra people or hands.
+  continuity:
+    characters:
+    - ken
+    location: Small contemporary Japanese natural-history museum, pale oak railings, ivory walls, subdued mint
+      benches, glass display cases and clear warm daylight.
+    time: daytime
+    character_details:
+    - Ken, Japanese man age 31, short black hair, moss-green overshirt over beige T-shirt and charcoal trousers.
+    location_details:
+    - One ivory ticket with pale orange edge; distinct cream three-panel floor map with gray diamond and simple
+      path. Entrance counter then corridor bends right to oak base glass case beside tall gallery window, exact
+      mottled dark large angular stone.
+    carry_over:
+    - 健在博物館的小桌旁從包包拿出米白票，準備進館。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 博物館
+      romaji: hakubutsukan
+      reading: はくぶつかん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ケンははくぶつかんにきました。
+    romaji: Ken wa hakubutsukan ni kimashita.
+    translation_zh_tw: 健來到博物館。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: かばん
+      romaji: Kaban
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けて、
+      romaji: akete,
+      reading: あけて
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: かばんをあけて、けんをだします。
+    romaji: Kaban o akete, ken o dashimasu.
+    translation_zh_tw: 他打開包包拿出票券。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 入口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+    spoken: いりぐちでこのけんをつかいます。
+    romaji: Iriguchi de kono ken o tsukaimasu.
+    translation_zh_tw: 他在入口使用這張票。
+- id: s02
+  image: images/0354/s02.webp
+  visual_zh_tw: 健進館後站在木桌前，桌上放著幾張米白摺頁圖。
+  image_prompt_en: Original warm Japanese adult lifestyle editorial illustration. Soft paper grain, restrained
+    natural colors, clear shapes, mild daylight, 16:9. Small contemporary Japanese natural-history museum, pale
+    oak railings, ivory walls, subdued mint benches, glass display cases and clear warm daylight. Ken, Japanese
+    man age 31, short black hair, moss-green overshirt over beige T-shirt and charcoal trousers. One ivory ticket
+    with pale orange edge; distinct cream three-panel floor map with gray diamond and simple path. Entrance
+    counter then corridor bends right to oak base glass case beside tall gallery window, exact mottled dark
+    large angular stone. No additional people. Ken near low oak map table after entry, lifts one exact folded
+    cream guide. Keep faces and the decisive object or action in the upper 54% for a lesson panel below. No
+    text, logos or watermarks. Anatomical arms and fingers, no extra people or hands.
+  continuity:
+    characters:
+    - ken
+    location: Small contemporary Japanese natural-history museum, pale oak railings, ivory walls, subdued mint
+      benches, glass display cases and clear warm daylight.
+    time: daytime
+    character_details:
+    - Ken, Japanese man age 31, short black hair, moss-green overshirt over beige T-shirt and charcoal trousers.
+    location_details:
+    - One ivory ticket with pale orange edge; distinct cream three-panel floor map with gray diamond and simple
+      path. Entrance counter then corridor bends right to oak base glass case beside tall gallery window, exact
+      mottled dark large angular stone.
+    carry_over:
+    - 健進館後站在木桌前，桌上放著幾張米白摺頁圖。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: ケンはなかにはいります。
+    romaji: Ken wa naka ni hairimasu.
+    translation_zh_tw: 健走進館裡。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 展示
+      romaji: tenji
+      reading: てんじ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえのうえにてんじのちずがあります。
+    romaji: Tsukue no ue ni tenji no chizu ga arimasu.
+    translation_zh_tw: 桌上有展覽地圖。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一枚
+      romaji: ichimai
+      reading: いちまい
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: ちずをいちまいとります。
+    romaji: Chizu o ichimai torimasu.
+    translation_zh_tw: 他拿一張地圖。
+- id: s03
+  image: images/0354/s03.webp
+  visual_zh_tw: 健攤開地圖，看見路線在灰色菱形前有一個右彎。
+  image_prompt_en: Original warm Japanese adult lifestyle editorial illustration. Soft paper grain, restrained
+    natural colors, clear shapes, mild daylight, 16:9. Small contemporary Japanese natural-history museum, pale
+    oak railings, ivory walls, subdued mint benches, glass display cases and clear warm daylight. Ken, Japanese
+    man age 31, short black hair, moss-green overshirt over beige T-shirt and charcoal trousers. One ivory ticket
+    with pale orange edge; distinct cream three-panel floor map with gray diamond and simple path. Entrance
+    counter then corridor bends right to oak base glass case beside tall gallery window, exact mottled dark
+    large angular stone. Close view of one cream guide with abstract grey diamond and route line turning right,
+    safe high framing. No labelled text. Keep faces and the decisive object or action in the upper 54% for a
+    lesson panel below. No text, logos or watermarks. Anatomical arms and fingers, no extra people or hands.
+  continuity:
+    characters:
+    - ken
+    location: Small contemporary Japanese natural-history museum, pale oak railings, ivory walls, subdued mint
+      benches, glass display cases and clear warm daylight.
+    time: daytime
+    character_details:
+    - Ken, Japanese man age 31, short black hair, moss-green overshirt over beige T-shirt and charcoal trousers.
+    location_details:
+    - One ivory ticket with pale orange edge; distinct cream three-panel floor map with gray diamond and simple
+      path. Entrance counter then corridor bends right to oak base glass case beside tall gallery window, exact
+      mottled dark large angular stone.
+    carry_over:
+    - 健攤開地圖，看見路線在灰色菱形前有一個右彎。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開きます。
+      romaji: hirakimasu.
+      reading: ひらきます
+    spoken: ケンはちずをひらきます。
+    romaji: Ken wa chizu o hirakimasu.
+    translation_zh_tw: 健攤開地圖。
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 石
+      romaji: ishi
+      reading: いし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 展示
+      romaji: tenji
+      reading: てんじ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 探します。
+      romaji: sagashimasu.
+      reading: さがします
+    spoken: このちずでいしのてんじをさがします。
+    romaji: Kono chizu de ishi no tenji o sagashimasu.
+    translation_zh_tw: 我要用這張地圖找石頭展。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 石
+      romaji: ishi
+      reading: いし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みぎにいしのえがあります。
+    romaji: Migi ni ishi no e ga arimasu.
+    translation_zh_tw: 右邊有石頭圖示。
+- id: s04
+  image: images/0354/s04.webp
+  visual_zh_tw: 健拿著展覽地圖走到走道轉彎處，朝右邊展間看。
+  image_prompt_en: Original warm Japanese adult lifestyle editorial illustration. Soft paper grain, restrained
+    natural colors, clear shapes, mild daylight, 16:9. Small contemporary Japanese natural-history museum, pale
+    oak railings, ivory walls, subdued mint benches, glass display cases and clear warm daylight. Ken, Japanese
+    man age 31, short black hair, moss-green overshirt over beige T-shirt and charcoal trousers. One ivory ticket
+    with pale orange edge; distinct cream three-panel floor map with gray diamond and simple path. Entrance
+    counter then corridor bends right to oak base glass case beside tall gallery window, exact mottled dark
+    large angular stone. Medium wide at turn, one oak railing continues to right corridor and window-lit room,
+    Ken cross-checks unfolded guide. Keep faces and the decisive object or action in the upper 54% for a lesson
+    panel below. No text, logos or watermarks. Anatomical arms and fingers, no extra people or hands.
+  continuity:
+    characters:
+    - ken
+    location: Small contemporary Japanese natural-history museum, pale oak railings, ivory walls, subdued mint
+      benches, glass display cases and clear warm daylight.
+    time: daytime
+    character_details:
+    - Ken, Japanese man age 31, short black hair, moss-green overshirt over beige T-shirt and charcoal trousers.
+    location_details:
+    - One ivory ticket with pale orange edge; distinct cream three-panel floor map with gray diamond and simple
+      path. Entrance counter then corridor bends right to oak base glass case beside tall gallery window, exact
+      mottled dark large angular stone.
+    carry_over:
+    - 健拿著展覽地圖走到走道轉彎處，朝右邊展間看。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはちずをみて、まえへいきます。
+    romaji: Ken wa chizu o mite, mae e ikimasu.
+    translation_zh_tw: 健看著地圖往前走。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見つけます。
+      romaji: mitsukemasu.
+      reading: みつけます
+    spoken: ちずでみぎのへやをみつけます。
+    romaji: Chizu de migi no heya o mitsukemasu.
+    translation_zh_tw: 他用地圖找到右邊的展示間。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: みぎのへやにはいります。
+    romaji: Migi no heya ni hairimasu.
+    translation_zh_tw: 他走進右邊的展示間。
+- id: s05
+  image: images/0354/s05.webp
+  visual_zh_tw: 健走進玻璃展櫃旁，地圖上的灰菱形與入口圖示相符。
+  image_prompt_en: Original warm Japanese adult lifestyle editorial illustration. Soft paper grain, restrained
+    natural colors, clear shapes, mild daylight, 16:9. Small contemporary Japanese natural-history museum, pale
+    oak railings, ivory walls, subdued mint benches, glass display cases and clear warm daylight. Ken, Japanese
+    man age 31, short black hair, moss-green overshirt over beige T-shirt and charcoal trousers. One ivory ticket
+    with pale orange edge; distinct cream three-panel floor map with gray diamond and simple path. Entrance
+    counter then corridor bends right to oak base glass case beside tall gallery window, exact mottled dark
+    large angular stone. Inside gallery, Ken holds map outline up to match large dark gray diamond icon near
+    glass, actual rock in case behind. Keep faces and the decisive object or action in the upper 54% for a lesson
+    panel below. No text, logos or watermarks. Anatomical arms and fingers, no extra people or hands.
+  continuity:
+    characters:
+    - ken
+    location: Small contemporary Japanese natural-history museum, pale oak railings, ivory walls, subdued mint
+      benches, glass display cases and clear warm daylight.
+    time: daytime
+    character_details:
+    - Ken, Japanese man age 31, short black hair, moss-green overshirt over beige T-shirt and charcoal trousers.
+    location_details:
+    - One ivory ticket with pale orange edge; distinct cream three-panel floor map with gray diamond and simple
+      path. Entrance counter then corridor bends right to oak base glass case beside tall gallery window, exact
+      mottled dark large angular stone.
+    carry_over:
+    - 健走進玻璃展櫃旁，地圖上的灰菱形與入口圖示相符。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 部屋
+      romaji: Heya
+      reading: へや
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 石
+      romaji: ishi
+      reading: いし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: へやのいりぐちにいしのえがあります。
+    romaji: Heya no iriguchi ni ishi no e ga arimasu.
+    translation_zh_tw: 展示間入口有石頭圖示。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ケンはちずのえをみます。
+    romaji: Ken wa chizu no e o mimasu.
+    translation_zh_tw: 健看看地圖上的圖。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 入口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いりぐちのえとおなじです。
+    romaji: Iriguchi no e to onaji desu.
+    translation_zh_tw: 和入口的圖示一樣。
+- id: s06
+  image: images/0354/s06.webp
+  visual_zh_tw: 健站在窗前玻璃櫃外，看著櫃裡的灰色大石頭。
+  image_prompt_en: Original warm Japanese adult lifestyle editorial illustration. Soft paper grain, restrained
+    natural colors, clear shapes, mild daylight, 16:9. Small contemporary Japanese natural-history museum, pale
+    oak railings, ivory walls, subdued mint benches, glass display cases and clear warm daylight. Ken, Japanese
+    man age 31, short black hair, moss-green overshirt over beige T-shirt and charcoal trousers. One ivory ticket
+    with pale orange edge; distinct cream three-panel floor map with gray diamond and simple path. Entrance
+    counter then corridor bends right to oak base glass case beside tall gallery window, exact mottled dark
+    large angular stone. Rock reveal, single large mottled angular rock in tall case on oak base, Ken stands
+    to left and admires it. No phone. Keep faces and the decisive object or action in the upper 54% for a lesson
+    panel below. No text, logos or watermarks. Anatomical arms and fingers, no extra people or hands.
+  continuity:
+    characters:
+    - ken
+    location: Small contemporary Japanese natural-history museum, pale oak railings, ivory walls, subdued mint
+      benches, glass display cases and clear warm daylight.
+    time: daytime
+    character_details:
+    - Ken, Japanese man age 31, short black hair, moss-green overshirt over beige T-shirt and charcoal trousers.
+    location_details:
+    - One ivory ticket with pale orange edge; distinct cream three-panel floor map with gray diamond and simple
+      path. Entrance counter then corridor bends right to oak base glass case beside tall gallery window, exact
+      mottled dark large angular stone.
+    carry_over:
+    - 健站在窗前玻璃櫃外，看著櫃裡的灰色大石頭。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ガラス
+      romaji: garasu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 箱
+      romaji: hako
+      reading: はこ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まどのまえにガラスのはこがあります。
+    romaji: Mado no mae ni garasu no hako ga arimasu.
+    translation_zh_tw: 窗前有個玻璃櫃。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 箱
+      romaji: Hako
+      reading: はこ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 石
+      romaji: ishi
+      reading: いし
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: はこのなかにおおきいいしがあります。
+    romaji: Hako no naka ni ōkii ishi ga arimasu.
+    translation_zh_tw: 櫃子裡有一顆大石頭。
+  - id: s06-l03
+    speaker: ken
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 石
+      romaji: ishi
+      reading: いし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見
+      romaji: mi
+      reading: み
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: このいしをみにきました。
+    romaji: Kono ishi o mi ni kimashita.
+    translation_zh_tw: 我就是來看這顆石頭的。
+- id: s07
+  image: images/0354/s07.webp
+  visual_zh_tw: 健站在玻璃櫃前，把地圖收合成原來的三折摺頁。
+  image_prompt_en: Original warm Japanese adult lifestyle editorial illustration. Soft paper grain, restrained
+    natural colors, clear shapes, mild daylight, 16:9. Small contemporary Japanese natural-history museum, pale
+    oak railings, ivory walls, subdued mint benches, glass display cases and clear warm daylight. Ken, Japanese
+    man age 31, short black hair, moss-green overshirt over beige T-shirt and charcoal trousers. One ivory ticket
+    with pale orange edge; distinct cream three-panel floor map with gray diamond and simple path. Entrance
+    counter then corridor bends right to oak base glass case beside tall gallery window, exact mottled dark
+    large angular stone. Medium meaningful fold near torso, exact gray stone in case remains behind, Ken checks
+    one last glance. Keep faces and the decisive object or action in the upper 54% for a lesson panel below.
+    No text, logos or watermarks. Anatomical arms and fingers, no extra people or hands.
+  continuity:
+    characters:
+    - ken
+    location: Small contemporary Japanese natural-history museum, pale oak railings, ivory walls, subdued mint
+      benches, glass display cases and clear warm daylight.
+    time: daytime
+    character_details:
+    - Ken, Japanese man age 31, short black hair, moss-green overshirt over beige T-shirt and charcoal trousers.
+    location_details:
+    - One ivory ticket with pale orange edge; distinct cream three-panel floor map with gray diamond and simple
+      path. Entrance counter then corridor bends right to oak base glass case beside tall gallery window, exact
+      mottled dark large angular stone.
+    carry_over:
+    - 健站在玻璃櫃前，把地圖收合成原來的三折摺頁。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 石
+      romaji: ishi
+      reading: いし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ました。
+      romaji: mimashita.
+      reading: みました
+    spoken: ケンはいしをみました。
+    romaji: Ken wa ishi o mimashita.
+    translation_zh_tw: 健看完石頭了。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 閉じます。
+      romaji: tojimasu.
+      reading: とじます
+    spoken: ちずをとじます。
+    romaji: Chizu o tojimasu.
+    translation_zh_tw: 他把地圖摺起來。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: かばん
+      romaji: Kaban
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けて、
+      romaji: akete,
+      reading: あけて
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: かばんをあけて、ちずをいれます。
+    romaji: Kaban o akete, chizu o iremasu.
+    translation_zh_tw: 他打開包包，把地圖放進去。
+- id: s08
+  image: images/0354/s08.webp
+  visual_zh_tw: 健走到展間出口，身後玻璃櫃中仍只有一顆石頭。
+  image_prompt_en: Original warm Japanese adult lifestyle editorial illustration. Soft paper grain, restrained
+    natural colors, clear shapes, mild daylight, 16:9. Small contemporary Japanese natural-history museum, pale
+    oak railings, ivory walls, subdued mint benches, glass display cases and clear warm daylight. Ken, Japanese
+    man age 31, short black hair, moss-green overshirt over beige T-shirt and charcoal trousers. One ivory ticket
+    with pale orange edge; distinct cream three-panel floor map with gray diamond and simple path. Entrance
+    counter then corridor bends right to oak base glass case beside tall gallery window, exact mottled dark
+    large angular stone. Closing rear three-quarter at gallery door with Ken leaving, dark rock remains alone
+    behind glass beside window. Keep faces and the decisive object or action in the upper 54% for a lesson panel
+    below. No text, logos or watermarks. Anatomical arms and fingers, no extra people or hands.
+  continuity:
+    characters:
+    - ken
+    location: Small contemporary Japanese natural-history museum, pale oak railings, ivory walls, subdued mint
+      benches, glass display cases and clear warm daylight.
+    time: daytime
+    character_details:
+    - Ken, Japanese man age 31, short black hair, moss-green overshirt over beige T-shirt and charcoal trousers.
+    location_details:
+    - One ivory ticket with pale orange edge; distinct cream three-panel floor map with gray diamond and simple
+      path. Entrance counter then corridor bends right to oak base glass case beside tall gallery window, exact
+      mottled dark large angular stone.
+    carry_over:
+    - 健走到展間出口，身後玻璃櫃中仍只有一顆石頭。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 戻ります。
+      romaji: modorimasu.
+      reading: もどります
+    spoken: ケンはいりぐちのほうへもどります。
+    romaji: Ken wa iriguchi no hō e modorimasu.
+    translation_zh_tw: 健往入口的方向走回去。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ちずはかばんのなかです。
+    romaji: Chizu wa kaban no naka desu.
+    translation_zh_tw: 地圖在包包裡。
+  - id: s08-l03
+    speaker: ken
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 石
+      romaji: ishi
+      reading: いし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 展示
+      romaji: tenji
+      reading: てんじ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見つけました。
+      romaji: mitsukemashita.
+      reading: みつけました
+    spoken: ちずでいしのてんじをみつけました。
+    romaji: Chizu de ishi no tenji o mitsukemashita.
+    translation_zh_tw: 我用地圖找到了石頭展。
