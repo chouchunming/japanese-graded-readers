@@ -1,0 +1,1083 @@
+schema_version: 3
+id: 0486
+batch: batch-0049
+level: 0B
+slug: futatsu-no-hako-no-sakana
+title: 二つの 箱の 魚を 見ます
+summary_zh_tw: 女士在港邊魚攤把裝魚的藍箱和白箱並排，比對兩尾魚的大小。藍箱裡的銀魚較長，白箱裡的銀魚較短，兩尾都看得見頭和尾。
+speakers:
+- narrator
+vocabulary:
+- surface: 船
+  lemma: 船
+  reading: ふね
+  romaji: fune
+  translation_zh_tw: 船
+  scene_id: s01
+  spans:
+  - text: 船
+    romaji: fune
+    reading: ふね
+- surface: 網
+  lemma: 網
+  reading: あみ
+  romaji: ami
+  translation_zh_tw: 網子
+  scene_id: s02
+  spans:
+  - text: 網
+    romaji: ami
+    reading: あみ
+- surface: 魚
+  lemma: 魚
+  reading: さかな
+  romaji: sakana
+  translation_zh_tw: 魚
+  scene_id: s03
+  spans:
+  - text: 魚
+    romaji: sakana
+    reading: さかな
+- surface: 見ます
+  lemma: 見る
+  reading: みます
+  romaji: mimasu
+  translation_zh_tw: 看
+  scene_id: s04
+  spans:
+  - text: 見ます
+    romaji: mimasu
+    reading: みます
+- surface: 長い
+  lemma: 長い
+  reading: ながい
+  romaji: nagai
+  translation_zh_tw: 長的
+  scene_id: s05
+  spans:
+  - text: 長い
+    romaji: nagai
+    reading: ながい
+- surface: 尾
+  lemma: 尾
+  reading: お
+  romaji: o
+  translation_zh_tw: 尾巴
+  scene_id: s06
+  spans:
+  - text: 尾
+    romaji: o
+    reading: お
+lexical_exceptions:
+- lemma: 女
+  reason: 只由繫橄欖色圍巾的女士比對兩尾魚。
+  supporting_scene_ids:
+  - s01
+  - s04
+  - s07
+- lemma: 銀色
+  reason: 兩尾魚都有反光的銀色魚鱗。
+  supporting_scene_ids:
+  - s03
+  - s05
+  - s06
+- lemma: 短い
+  reason: 白箱的魚比藍箱的魚短，可並排比較。
+  supporting_scene_ids:
+  - s05
+  - s06
+- lemma: 尾
+  reason: 魚的尾巴方向一致、都朝右，可以直接比較。
+  supporting_scene_ids:
+  - s06
+- lemma: 頭
+  reason: 兩尾魚的頭朝同一個方向以供比較。
+  supporting_scene_ids:
+  - s06
+- lemma: 向き
+  reason: 兩尾魚並排時頭都在左邊，尾都在右邊。
+  supporting_scene_ids:
+  - s04
+  - s06
+scenes:
+- id: s01
+  image: images/0486/s01.webp
+  visual_zh_tw: 女士步行到乾燥的港邊魚攤，後方白船停靠。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One older lady in oat jacket at harbor stall under a cream canopy,
+    with one singular white-blue moored boat in distant background and one green coiled net on a remote shelf.
+    Exactly two shallow food-safe rectangular boxes, blue left and white right. Exactly one longer narrow chilled
+    silver fish in blue and one visibly shorter similar silver fish in white, opaque plain chilled trays with
+    no blood or gore. No duplicate fish, signs or paper labels. The neighbor is a Japanese woman in her early
+    sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Establishing
+    with older woman approaching cream awning along dry quay, one white blue-trim boat moored well beyond fence,
+    no visible fish yet. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters: &id001
+    - neighbor
+    location: a dry fishing harbor fish counter
+    time: a sunny early morning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - One older lady in oat jacket at harbor stall under a cream canopy, with one singular white-blue moored boat
+      in distant background and one green coiled net on a remote shelf. Exactly two shallow food-safe rectangular
+      boxes, blue left and white right. Exactly one longer narrow chilled silver fish in blue and one visibly
+      shorter similar silver fish in white, opaque plain chilled trays with no blood or gore. No duplicate fish,
+      signs or paper labels.
+    carry_over:
+    - 女士步行到乾燥的港邊魚攤，後方白船停靠。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 朝、
+      romaji: Asa,
+      reading: あさ
+      space_after: true
+    - text: 女
+      romaji: onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 港
+      romaji: minato
+      reading: みなと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: あさ、おんなのひとがみなとにきました。
+    romaji: Asa, onna no hito ga minato ni kimashita.
+    translation_zh_tw: 早上，一位女士來到漁港。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しろいふねがあります。
+    romaji: Shiroi fune ga arimasu.
+    translation_zh_tw: 有一艘白船。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 船
+      romaji: Fune
+      reading: ふね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふねのそばにちいさいみせがあります。
+    romaji: Fune no soba ni chiisai mise ga arimasu.
+    translation_zh_tw: 船旁有一間小店。
+- id: s02
+  image: images/0486/s02.webp
+  visual_zh_tw: 魚攤門邊架上有摺著的綠網，桌上可見藍白兩個箱子。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One older lady in oat jacket at harbor stall under a cream canopy,
+    with one singular white-blue moored boat in distant background and one green coiled net on a remote shelf.
+    Exactly two shallow food-safe rectangular boxes, blue left and white right. Exactly one longer narrow chilled
+    silver fish in blue and one visibly shorter similar silver fish in white, opaque plain chilled trays with
+    no blood or gore. No duplicate fish, signs or paper labels. The neighbor is a Japanese woman in her early
+    sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. One folded net
+    on high shelf aside, two closed or partly shadowed box trays one blue one white on wooden stall tabletop.
+    No visible fish yet. Woman arrives. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.
+  continuity:
+    characters: *id001
+    location: a dry fishing harbor fish counter
+    time: a sunny early morning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - One older lady in oat jacket at harbor stall under a cream canopy, with one singular white-blue moored boat
+      in distant background and one green coiled net on a remote shelf. Exactly two shallow food-safe rectangular
+      boxes, blue left and white right. Exactly one longer narrow chilled silver fish in blue and one visibly
+      shorter similar silver fish in white, opaque plain chilled trays with no blood or gore. No duplicate fish,
+      signs or paper labels.
+    carry_over:
+    - 魚攤門邊架上有摺著的綠網，桌上可見藍白兩個箱子。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 網
+      romaji: ami
+      reading: あみ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みせのたなにあみがあります。
+    romaji: Mise no tana ni ami ga arimasu.
+    translation_zh_tw: 店裡的架上有一張網。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえのうえにばこがふたつあります。
+    romaji: Tsukue no ue ni bako ga futatsu arimasu.
+    translation_zh_tw: 桌上有兩個箱子。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青、
+      romaji: ao,
+      reading: あお
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白
+      romaji: shiro
+      reading: しろ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ひだりのばこはあお、みぎのばこはしろです。
+    romaji: Hidari no bako wa ao, migi no bako wa shiro desu.
+    translation_zh_tw: 左箱是藍色，右箱是白色。
+- id: s03
+  image: images/0486/s03.webp
+  visual_zh_tw: 藍箱和白箱打開，各只有一尾銀魚，沒有其他魚。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One older lady in oat jacket at harbor stall under a cream canopy,
+    with one singular white-blue moored boat in distant background and one green coiled net on a remote shelf.
+    Exactly two shallow food-safe rectangular boxes, blue left and white right. Exactly one longer narrow chilled
+    silver fish in blue and one visibly shorter similar silver fish in white, opaque plain chilled trays with
+    no blood or gore. No duplicate fish, signs or paper labels. The neighbor is a Japanese woman in her early
+    sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. High oblique
+    presentation of exactly two open shallow boxes side by side, one long slender silver fish in blue tray and
+    one noticeably shorter silver fish in white tray. Cool moist highlights and no loose fish. Only the figures
+    named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with
+    full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic
+    anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a dry fishing harbor fish counter
+    time: a sunny early morning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - One older lady in oat jacket at harbor stall under a cream canopy, with one singular white-blue moored boat
+      in distant background and one green coiled net on a remote shelf. Exactly two shallow food-safe rectangular
+      boxes, blue left and white right. Exactly one longer narrow chilled silver fish in blue and one visibly
+      shorter similar silver fish in white, opaque plain chilled trays with no blood or gore. No duplicate fish,
+      signs or paper labels.
+    carry_over:
+    - 藍箱和白箱打開，各只有一尾銀魚，沒有其他魚。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 銀色
+      romaji: gin'iro
+      reading: ぎんいろ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あおいばこにぎんいろのさかながあります。
+    romaji: Aoi bako ni gin'iro no sakana ga arimasu.
+    translation_zh_tw: 藍箱裡有一尾銀魚。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しろいばこにもさかながあります。
+    romaji: Shiroi bako ni mo sakana ga arimasu.
+    translation_zh_tw: 白箱裡也有一尾魚。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 箱
+      romaji: Bako
+      reading: ばこ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ばこのなかをみます。
+    romaji: Bako no naka o mimasu.
+    translation_zh_tw: 看看箱子裡面。
+- id: s04
+  image: images/0486/s04.webp
+  visual_zh_tw: 女士將藍白箱子擺在同一平面，方便看出魚的長度。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One older lady in oat jacket at harbor stall under a cream canopy,
+    with one singular white-blue moored boat in distant background and one green coiled net on a remote shelf.
+    Exactly two shallow food-safe rectangular boxes, blue left and white right. Exactly one longer narrow chilled
+    silver fish in blue and one visibly shorter similar silver fish in white, opaque plain chilled trays with
+    no blood or gore. No duplicate fish, signs or paper labels. The neighbor is a Japanese woman in her early
+    sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Same older woman
+    naturally slides the blue box to line up beside the white on a raised counter. Both open with same fish, no
+    other hands or boxes. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters: *id001
+    location: a dry fishing harbor fish counter
+    time: a sunny early morning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - One older lady in oat jacket at harbor stall under a cream canopy, with one singular white-blue moored boat
+      in distant background and one green coiled net on a remote shelf. Exactly two shallow food-safe rectangular
+      boxes, blue left and white right. Exactly one longer narrow chilled silver fish in blue and one visibly
+      shorter similar silver fish in white, opaque plain chilled trays with no blood or gore. No duplicate fish,
+      signs or paper labels.
+    carry_over:
+    - 女士將藍白箱子擺在同一平面，方便看出魚的長度。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: 並べます。
+      romaji: narabemasu.
+      reading: ならべます
+    spoken: おんなのひとはばこをふたつならべます。
+    romaji: Onna no hito wa bako o futatsu narabemasu.
+    translation_zh_tw: 女士把兩個箱子排在一起。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ひだりとみぎのばこをみます。
+    romaji: Hidari to migi no bako o mimasu.
+    translation_zh_tw: 看看左邊和右邊的箱子。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 魚
+      romaji: Sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 向き
+      romaji: muki
+      reading: むき
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: さかなのむきはおなじです。
+    romaji: Sakana no muki wa onaji desu.
+    translation_zh_tw: 魚面向同一邊。
+- id: s05
+  image: images/0486/s05.webp
+  visual_zh_tw: 兩尾銀魚的長短差很明顯，藍箱裡的比較長。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One older lady in oat jacket at harbor stall under a cream canopy,
+    with one singular white-blue moored boat in distant background and one green coiled net on a remote shelf.
+    Exactly two shallow food-safe rectangular boxes, blue left and white right. Exactly one longer narrow chilled
+    silver fish in blue and one visibly shorter similar silver fish in white, opaque plain chilled trays with
+    no blood or gore. No duplicate fish, signs or paper labels. The neighbor is a Japanese woman in her early
+    sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. True two-fish
+    scale comparison high atop counter, blue tray left contains longer fish, white tray right contains shorter
+    one, heads both left. They are same silvery grey coloring. Only the figures named in this shot appear. Keep
+    action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected
+    limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a dry fishing harbor fish counter
+    time: a sunny early morning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - One older lady in oat jacket at harbor stall under a cream canopy, with one singular white-blue moored boat
+      in distant background and one green coiled net on a remote shelf. Exactly two shallow food-safe rectangular
+      boxes, blue left and white right. Exactly one longer narrow chilled silver fish in blue and one visibly
+      shorter similar silver fish in white, opaque plain chilled trays with no blood or gore. No duplicate fish,
+      signs or paper labels.
+    carry_over:
+    - 兩尾銀魚的長短差很明顯，藍箱裡的比較長。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あおいばこのさかなはながいです。
+    romaji: Aoi bako no sakana wa nagai desu.
+    translation_zh_tw: 藍箱裡的魚比較長。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 短い
+      romaji: mijikai
+      reading: みじかい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: しろいばこのさかなはみじかいです。
+    romaji: Shiroi bako no sakana wa mijikai desu.
+    translation_zh_tw: 白箱裡的魚比較短。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 銀色
+      romaji: gin'iro
+      reading: ぎんいろ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふたつのばこにぎんいろのさかながあります。
+    romaji: Futatsu no bako ni gin'iro no sakana ga arimasu.
+    translation_zh_tw: 兩個箱子裡都有銀魚。
+- id: s06
+  image: images/0486/s06.webp
+  visual_zh_tw: 從近處看，兩尾魚的頭朝畫面左邊，尾朝右邊。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One older lady in oat jacket at harbor stall under a cream canopy,
+    with one singular white-blue moored boat in distant background and one green coiled net on a remote shelf.
+    Exactly two shallow food-safe rectangular boxes, blue left and white right. Exactly one longer narrow chilled
+    silver fish in blue and one visibly shorter similar silver fish in white, opaque plain chilled trays with
+    no blood or gore. No duplicate fish, signs or paper labels. Textured watercolor high close crop of two fish
+    with head each facing image left, naturally tapered tail on right. One long one short. No scene labels or
+    additional fish. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per
+    person.
+  continuity:
+    characters:
+    - animal-only
+    location: a dry fishing harbor fish counter
+    time: a sunny early morning
+    character_details:
+    - No human figure in this shot.
+    location_details:
+    - One older lady in oat jacket at harbor stall under a cream canopy, with one singular white-blue moored boat
+      in distant background and one green coiled net on a remote shelf. Exactly two shallow food-safe rectangular
+      boxes, blue left and white right. Exactly one longer narrow chilled silver fish in blue and one visibly
+      shorter similar silver fish in white, opaque plain chilled trays with no blood or gore. No duplicate fish,
+      signs or paper labels.
+    carry_over:
+    - 從近處看，兩尾魚的頭朝畫面左邊，尾朝右邊。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 魚
+      romaji: Sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 頭
+      romaji: atama
+      reading: あたま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: さかなのあたまはひだりにあります。
+    romaji: Sakana no atama wa hidari ni arimasu.
+    translation_zh_tw: 魚頭都在左側。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 尾
+      romaji: O
+      reading: お
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: おはみぎにあります。
+    romaji: O wa migi ni arimasu.
+    translation_zh_tw: 魚尾在右側。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 長い
+      romaji: Nagai
+      reading: ながい
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 短い
+      romaji: mijikai
+      reading: みじかい
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: 向き
+      romaji: muki
+      reading: むき
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ながいさかなもみじかいさかなもおなじむきです。
+    romaji: Nagai sakana mo mijikai sakana mo onaji muki desu.
+    translation_zh_tw: 長魚和短魚面向同一邊。
+- id: s07
+  image: images/0486/s07.webp
+  visual_zh_tw: 女士站在攤前再次確認藍箱長魚與白箱短魚。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One older lady in oat jacket at harbor stall under a cream canopy,
+    with one singular white-blue moored boat in distant background and one green coiled net on a remote shelf.
+    Exactly two shallow food-safe rectangular boxes, blue left and white right. Exactly one longer narrow chilled
+    silver fish in blue and one visibly shorter similar silver fish in white, opaque plain chilled trays with
+    no blood or gore. No duplicate fish, signs or paper labels. The neighbor is a Japanese woman in her early
+    sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Woman standing
+    at front of cream-canopied stall, two open boxes left blue right white at chest height. One each, long and
+    short still evident, moored hull in background. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a dry fishing harbor fish counter
+    time: a sunny early morning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - One older lady in oat jacket at harbor stall under a cream canopy, with one singular white-blue moored boat
+      in distant background and one green coiled net on a remote shelf. Exactly two shallow food-safe rectangular
+      boxes, blue left and white right. Exactly one longer narrow chilled silver fish in blue and one visibly
+      shorter similar silver fish in white, opaque plain chilled trays with no blood or gore. No duplicate fish,
+      signs or paper labels.
+    carry_over:
+    - 女士站在攤前再次確認藍箱長魚與白箱短魚。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 立ちます。
+      romaji: tachimasu.
+      reading: たちます
+    spoken: おんなのひとはつくえのまえにたちます。
+    romaji: Onna no hito wa tsukue no mae ni tachimasu.
+    translation_zh_tw: 女士站在桌前。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: あおいばことしろいばこをみます。
+    romaji: Aoi bako to shiroi bako o mimasu.
+    translation_zh_tw: 看看藍箱和白箱。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ほう
+      romaji: hō
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あおいばこのさかなのほうがながいです。
+    romaji: Aoi bako no sakana no hō ga nagai desu.
+    translation_zh_tw: 藍箱裡的魚比較長。
+- id: s08
+  image: images/0486/s08.webp
+  visual_zh_tw: 女士離開魚攤，兩箱仍在桌面，後方可見白船。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One older lady in oat jacket at harbor stall under a cream canopy,
+    with one singular white-blue moored boat in distant background and one green coiled net on a remote shelf.
+    Exactly two shallow food-safe rectangular boxes, blue left and white right. Exactly one longer narrow chilled
+    silver fish in blue and one visibly shorter similar silver fish in white, opaque plain chilled trays with
+    no blood or gore. No duplicate fish, signs or paper labels. The neighbor is a Japanese woman in her early
+    sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Quiet closing
+    from walkway, she walks back along dry path, two distinct occupied trays remain in upper foreground with parked
+    vessel beyond. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per
+    person.
+  continuity:
+    characters: *id001
+    location: a dry fishing harbor fish counter
+    time: a sunny early morning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - One older lady in oat jacket at harbor stall under a cream canopy, with one singular white-blue moored boat
+      in distant background and one green coiled net on a remote shelf. Exactly two shallow food-safe rectangular
+      boxes, blue left and white right. Exactly one longer narrow chilled silver fish in blue and one visibly
+      shorter similar silver fish in white, opaque plain chilled trays with no blood or gore. No duplicate fish,
+      signs or paper labels.
+    carry_over:
+    - 女士離開魚攤，兩箱仍在桌面，後方可見白船。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふたつのばこはつくえにあります。
+    romaji: Futatsu no bako wa tsukue ni arimasu.
+    translation_zh_tw: 兩個箱子都在桌上。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 網
+      romaji: Ami
+      reading: あみ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あみはたなにあります。
+    romaji: Ami wa tana ni arimasu.
+    translation_zh_tw: 網留在木架上。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 船
+      romaji: Fune
+      reading: ふね
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ふねをみて、みちをあるきます。
+    romaji: Fune o mite, michi o arukimasu.
+    translation_zh_tw: 她看一眼白船後沿步道走。
