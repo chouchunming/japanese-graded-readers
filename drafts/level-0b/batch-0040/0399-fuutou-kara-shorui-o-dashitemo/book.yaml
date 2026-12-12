@@ -1,0 +1,987 @@
+schema_version: 3
+id: 0399
+batch: batch-0040
+level: 0B
+slug: fuutou-kara-shorui-o-dashitemo
+title: 書類を 出しても いいですか
+summary_zh_tw: 市公所窗口收下一個封套。工作人員向健確認能不能取出裡面的文件，健答應後，她拿出兩張白紙放在桌上核對。健拿著號碼牌回到椅上等候。
+speakers:
+- narrator
+- ken
+vocabulary:
+- surface: 書類
+  lemma: 書類
+  reading: しょるい
+  romaji: shorui
+  translation_zh_tw: 文件
+  scene_id: s01
+  spans:
+  - text: 書類
+    romaji: shorui
+    reading: しょるい
+- surface: 番号
+  lemma: 番号
+  reading: ばんごう
+  romaji: bangō
+  translation_zh_tw: 號碼
+  scene_id: s02
+  spans:
+  - text: 番号
+    romaji: bangō
+    reading: ばんごう
+- surface: 窓口
+  lemma: 窓口
+  reading: まどぐち
+  romaji: madoguchi
+  translation_zh_tw: 窗口
+  scene_id: s01
+  spans:
+  - text: 窓口
+    romaji: madoguchi
+    reading: まどぐち
+- surface: 待ちます
+  lemma: 待つ
+  reading: まちます
+  romaji: machimasu
+  translation_zh_tw: 等候
+  scene_id: s07
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+- surface: 封筒
+  lemma: 封筒
+  reading: ふうとう
+  romaji: fūtō
+  translation_zh_tw: 信封、封套
+  scene_id: s01
+  spans:
+  - text: 封筒
+    romaji: fūtō
+    reading: ふうとう
+- surface: 出します
+  lemma: 出す
+  reading: だします
+  romaji: dashimasu
+  translation_zh_tw: 取出、拿出
+  scene_id: s03
+  spans:
+  - text: 出します
+    romaji: dashimasu
+    reading: だします
+lexical_exceptions:
+- lemma: 市役所
+  reason: 同一座市公所內有玻璃窗口和旁邊的座椅。
+  supporting_scene_ids:
+  - s01
+- lemma: 封筒
+  reason: 健帶著同一個米色封套進門，工作人員取出兩張紙後留在托盤。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: 番号札
+  reason: 健手上只有一張小白號碼牌，最後帶回等候椅。
+  supporting_scene_ids:
+  - s02
+  - s07
+  - s08
+- lemma: トレー
+  reason: 米色封套留在窗口人員前的綠色托盤裡。
+  supporting_scene_ids:
+  - s06
+  - s08
+- lemma: 書類
+  reason: 只有兩張白色文件從同一個封套裡取出，之後在桌上核對。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+scenes:
+- id: s01
+  image: images/0399/s01.webp
+  visual_zh_tw: 健帶著米色文件封套，來到市公所玻璃窗口前。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Pale timber service ledge through one glass partition, single shallow
+    green tray on worker side, one light tan unfolded flap envelope with two recognizable white forms inside,
+    one white number ticket held by Ken. Public bench sits opposite. Use no identifying information or visible
+    exact numbers in this story. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet
+    apron. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+    and a burnt-orange backpack. Ken approaches calm glass service counter with one tan envelope and orange backpack.
+    One clerk in original russet apron sits at work side. Clear opening. Only the figures named in this shot appear.
+    Keep story-defining faces and objects in the upper half or center. Natural connected limbs, two arms and two
+    hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: &id001
+    - clerk
+    - ken
+    location: a Japanese municipal hall with document counter
+    time: a quiet weekday afternoon
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Pale timber service ledge through one glass partition, single shallow green tray on worker side, one light
+      tan unfolded flap envelope with two recognizable white forms inside, one white number ticket held by Ken.
+      Public bench sits opposite. Use no identifying information or visible exact numbers in this story.
+    carry_over:
+    - 健帶著米色文件封套，來到市公所玻璃窗口前。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 市役所
+      romaji: Shiyakusho
+      reading: しやくしょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 窓口
+      romaji: madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: しやくしょのまどぐちにケンがきます。
+    romaji: Shiyakusho no madoguchi ni Ken ga kimasu.
+    translation_zh_tw: 健來到市公所窗口。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 封筒
+      romaji: fūtō
+      reading: ふうとう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ケンはふうとうをもっています。
+    romaji: Ken wa fūtō o motte imasu.
+    translation_zh_tw: 健拿著一個封套。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 封筒
+      romaji: Fūtō
+      reading: ふうとう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 書類
+      romaji: shorui
+      reading: しょるい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふうとうのなかにしょるいがあります。
+    romaji: Fūtō no naka ni shorui ga arimasu.
+    translation_zh_tw: 封套裡面有文件。
+- id: s02
+  image: images/0399/s02.webp
+  visual_zh_tw: 窗口人員看一下健手中的小白號碼牌。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Pale timber service ledge through one glass partition, single shallow
+    green tray on worker side, one light tan unfolded flap envelope with two recognizable white forms inside,
+    one white number ticket held by Ken. Public bench sits opposite. Use no identifying information or visible
+    exact numbers in this story. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet
+    apron. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+    and a burnt-orange backpack. Tight side view of simple small ticket in Ken’s hand, clerk behind glass checking
+    it across ledge. Tan envelope remains near his left. No exact text on anonymous small ticket. Only the figures
+    named in this shot appear. Keep story-defining faces and objects in the upper half or center. Natural connected
+    limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese municipal hall with document counter
+    time: a quiet weekday afternoon
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Pale timber service ledge through one glass partition, single shallow green tray on worker side, one light
+      tan unfolded flap envelope with two recognizable white forms inside, one white number ticket held by Ken.
+      Public bench sits opposite. Use no identifying information or visible exact numbers in this story.
+    carry_over:
+    - 窗口人員看一下健手中的小白號碼牌。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 窓口
+      romaji: Madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 番号
+      romaji: bangō
+      reading: ばんごう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: まどぐちのひとがばんごうをみます。
+    romaji: Madoguchi no hito ga bangō o mimasu.
+    translation_zh_tw: 窗口人員看看號碼。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 番号札
+      romaji: Bangōsatsu
+      reading: ばんごうさつ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ばんごうさつはケンのてにあります。
+    romaji: Bangōsatsu wa Ken no te ni arimasu.
+    translation_zh_tw: 號碼牌在健手上。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 窓口
+      romaji: Madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 封筒
+      romaji: fūtō
+      reading: ふうとう
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: まどぐちのひとはふうとうもみます。
+    romaji: Madoguchi no hito wa fūtō mo mimasu.
+    translation_zh_tw: 窗口人員也看看封套。
+- id: s03
+  image: images/0399/s03.webp
+  visual_zh_tw: 健把米色封套放到窗口，工作人員問能否取出裡面的文件。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Pale timber service ledge through one glass partition, single shallow
+    green tray on worker side, one light tan unfolded flap envelope with two recognizable white forms inside,
+    one white number ticket held by Ken. Public bench sits opposite. Use no identifying information or visible
+    exact numbers in this story. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet
+    apron. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+    and a burnt-orange backpack. One tan envelope rests on counter between the two adults. Worker pauses with
+    hands resting near it, no papers exposed yet; Ken looks toward her while holding the small ticket. Only the
+    figures named in this shot appear. Keep story-defining faces and objects in the upper half or center. Natural
+    connected limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese municipal hall with document counter
+    time: a quiet weekday afternoon
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Pale timber service ledge through one glass partition, single shallow green tray on worker side, one light
+      tan unfolded flap envelope with two recognizable white forms inside, one white number ticket held by Ken.
+      Public bench sits opposite. Use no identifying information or visible exact numbers in this story.
+    carry_over:
+    - 健把米色封套放到窗口，工作人員問能否取出裡面的文件。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 封筒
+      romaji: fūtō
+      reading: ふうとう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: ケンはふうとうをつくえにおきます。
+    romaji: Ken wa fūtō o tsukue ni okimasu.
+    translation_zh_tw: 健把封套放到桌上。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 中
+      romaji: Naka
+      reading: なか
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 書類
+      romaji: shorui
+      reading: しょるい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出しても
+      romaji: dashitemo
+      reading: だしても
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なかのしょるいをだしてもいいですか。
+    romaji: Naka no shorui o dashitemo ii desu ka.
+    translation_zh_tw: 可以把裡面的文件拿出來嗎？
+  - id: s03-l03
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 出して
+      romaji: Dashite
+      reading: だして
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: はい。だしてください。
+    romaji: Hai. Dashite kudasai.
+    translation_zh_tw: 可以，請拿出來。
+- id: s04
+  image: images/0399/s04.webp
+  visual_zh_tw: 健同意後，工作人員打開封套，把兩張白紙拉出。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Pale timber service ledge through one glass partition, single shallow
+    green tray on worker side, one light tan unfolded flap envelope with two recognizable white forms inside,
+    one white number ticket held by Ken. Public bench sits opposite. Use no identifying information or visible
+    exact numbers in this story. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet
+    apron. Opening of tan envelope already unsealed, clerk draws two visibly distinct white forms from it with
+    a precise one-hand grip, one stays partly inside in this shot. Only the figures named in this shot appear.
+    Keep story-defining faces and objects in the upper half or center. Natural connected limbs, two arms and two
+    hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - clerk
+    location: a Japanese municipal hall with document counter
+    time: a quiet weekday afternoon
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Pale timber service ledge through one glass partition, single shallow green tray on worker side, one light
+      tan unfolded flap envelope with two recognizable white forms inside, one white number ticket held by Ken.
+      Public bench sits opposite. Use no identifying information or visible exact numbers in this story.
+    carry_over:
+    - 健同意後，工作人員打開封套，把兩張白紙拉出。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 窓口
+      romaji: Madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 封筒
+      romaji: fūtō
+      reading: ふうとう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けます。
+      romaji: akemasu.
+      reading: あけます
+    spoken: まどぐちのひとはふうとうをあけます。
+    romaji: Madoguchi no hito wa fūtō o akemasu.
+    translation_zh_tw: 窗口人員打開封套。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 書類
+      romaji: shorui
+      reading: しょるい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: しろいしょるいをだします。
+    romaji: Shiroi shorui o dashimasu.
+    translation_zh_tw: 拿出白色文件。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 書類
+      romaji: Shorui
+      reading: しょるい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 二枚
+      romaji: nimai
+      reading: にまい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: しょるいはにまいです。
+    romaji: Shorui wa nimai desu.
+    translation_zh_tw: 文件有兩張。
+- id: s05
+  image: images/0399/s05.webp
+  visual_zh_tw: 兩張白文件分開放在窗口桌面，工作人員查看。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Pale timber service ledge through one glass partition, single shallow
+    green tray on worker side, one light tan unfolded flap envelope with two recognizable white forms inside,
+    one white number ticket held by Ken. Public bench sits opposite. Use no identifying information or visible
+    exact numbers in this story. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet
+    apron. Two blank anonymous forms placed side by side on warm timber service counter. The employee reads at
+    desk with calm natural posture. Envelope lies apart, empty. Only the figures named in this shot appear. Keep
+    story-defining faces and objects in the upper half or center. Natural connected limbs, two arms and two hands
+    per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - clerk
+    location: a Japanese municipal hall with document counter
+    time: a quiet weekday afternoon
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Pale timber service ledge through one glass partition, single shallow green tray on worker side, one light
+      tan unfolded flap envelope with two recognizable white forms inside, one white number ticket held by Ken.
+      Public bench sits opposite. Use no identifying information or visible exact numbers in this story.
+    carry_over:
+    - 兩張白文件分開放在窗口桌面，工作人員查看。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 書類
+      romaji: Shorui
+      reading: しょるい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二枚
+      romaji: nimai
+      reading: にまい
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: しょるいをにまいつくえにおきます。
+    romaji: Shorui o nimai tsukue ni okimasu.
+    translation_zh_tw: 把兩張文件放到桌上。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 窓口
+      romaji: Madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 書類
+      romaji: shorui
+      reading: しょるい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: まどぐちのひとはひだりのしょるいをみます。
+    romaji: Madoguchi no hito wa hidari no shorui o mimasu.
+    translation_zh_tw: 窗口人員先查看左邊的文件。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 書類
+      romaji: shorui
+      reading: しょるい
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: みぎのしょるいもみます。
+    romaji: Migi no shorui mo mimasu.
+    translation_zh_tw: 再看右邊的文件。
+- id: s06
+  image: images/0399/s06.webp
+  visual_zh_tw: 工作人員把空封套放在旁邊的綠托盤，兩張文件保持攤開。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Pale timber service ledge through one glass partition, single shallow
+    green tray on worker side, one light tan unfolded flap envelope with two recognizable white forms inside,
+    one white number ticket held by Ken. Public bench sits opposite. Use no identifying information or visible
+    exact numbers in this story. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet
+    apron. Separate single green tray beside papers, tan envelope visibly empty and on tray. Two forms remain
+    flat and apart on desktop. No second tray. Only the figures named in this shot appear. Keep story-defining
+    faces and objects in the upper half or center. Natural connected limbs, two arms and two hands per person.
+    No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - clerk
+    location: a Japanese municipal hall with document counter
+    time: a quiet weekday afternoon
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Pale timber service ledge through one glass partition, single shallow green tray on worker side, one light
+      tan unfolded flap envelope with two recognizable white forms inside, one white number ticket held by Ken.
+      Public bench sits opposite. Use no identifying information or visible exact numbers in this story.
+    carry_over:
+    - 工作人員把空封套放在旁邊的綠托盤，兩張文件保持攤開。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 封筒
+      romaji: Fūtō
+      reading: ふうとう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 書類
+      romaji: shorui
+      reading: しょるい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ふうとうのなかにしょるいはありません。
+    romaji: Fūtō no naka ni shorui wa arimasen.
+    translation_zh_tw: 封套裡沒有文件了。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 封筒
+      romaji: Fūtō
+      reading: ふうとう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: トレー
+      romaji: torē
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: ふうとうはみどりのトレーにおきます。
+    romaji: Fūtō wa midori no torē ni okimasu.
+    translation_zh_tw: 把封套放到綠色托盤。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 書類
+      romaji: Shorui
+      reading: しょるい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しょるいはつくえにあります。
+    romaji: Shorui wa tsukue ni arimasu.
+    translation_zh_tw: 文件留在桌上。
+- id: s07
+  image: images/0399/s07.webp
+  visual_zh_tw: 工作人員請健稍等，健拿著號碼牌走向座位。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Pale timber service ledge through one glass partition, single shallow
+    green tray on worker side, one light tan unfolded flap envelope with two recognizable white forms inside,
+    one white number ticket held by Ken. Public bench sits opposite. Use no identifying information or visible
+    exact numbers in this story. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet
+    apron. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+    and a burnt-orange backpack. Worker gently points toward empty public cream chair, Ken holding his one small
+    ticket. Documents stay on service counter at worker side. Only the figures named in this shot appear. Keep
+    story-defining faces and objects in the upper half or center. Natural connected limbs, two arms and two hands
+    per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese municipal hall with document counter
+    time: a quiet weekday afternoon
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Pale timber service ledge through one glass partition, single shallow green tray on worker side, one light
+      tan unfolded flap envelope with two recognizable white forms inside, one white number ticket held by Ken.
+      Public bench sits opposite. Use no identifying information or visible exact numbers in this story.
+    carry_over:
+    - 工作人員請健稍等，健拿著號碼牌走向座位。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 書類
+      romaji: Shorui
+      reading: しょるい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます
+      romaji: mimasu
+      reading: みます
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 待って
+      romaji: matte
+      reading: まって
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: しょるいをみますから、すこしまってください。
+    romaji: Shorui o mimasu kara, sukoshi matte kudasai.
+    translation_zh_tw: 我要核對一下文件，請稍等。
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 椅子
+      romaji: Isu
+      reading: いす
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: はい。いすでまちます。
+    romaji: Hai. Isu de machimasu.
+    translation_zh_tw: 好，我坐在椅上等。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 番号札
+      romaji: bangōsatsu
+      reading: ばんごうさつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ほう
+      romaji: hō
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはばんごうさつをもって、いすのほうへいきます。
+    romaji: Ken wa bangōsatsu o motte, isu no hō e ikimasu.
+    translation_zh_tw: 健拿著號碼牌走向等候椅。
+- id: s08
+  image: images/0399/s08.webp
+  visual_zh_tw: 健坐在候位椅等，兩張文件和空封套留在窗口內側。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Pale timber service ledge through one glass partition, single shallow
+    green tray on worker side, one light tan unfolded flap envelope with two recognizable white forms inside,
+    one white number ticket held by Ken. Public bench sits opposite. Use no identifying information or visible
+    exact numbers in this story. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet
+    apron. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+    and a burnt-orange backpack. Quiet closing view toward service bay from public seating, Ken seated with ticket,
+    clerk seen behind window with two forms on desk and empty envelope on green tray. Natural positioning no extra
+    people. Only the figures named in this shot appear. Keep story-defining faces and objects in the upper half
+    or center. Natural connected limbs, two arms and two hands per person. No visible letters, captions, watermarks
+    or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese municipal hall with document counter
+    time: a quiet weekday afternoon
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Pale timber service ledge through one glass partition, single shallow green tray on worker side, one light
+      tan unfolded flap envelope with two recognizable white forms inside, one white number ticket held by Ken.
+      Public bench sits opposite. Use no identifying information or visible exact numbers in this story.
+    carry_over:
+    - 健坐在候位椅等，兩張文件和空封套留在窗口內側。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: ケンはいすにすわります。
+    romaji: Ken wa isu ni suwarimasu.
+    translation_zh_tw: 健坐到椅子上。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 窓口
+      romaji: Madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 書類
+      romaji: shorui
+      reading: しょるい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: まどぐちのひとはつくえでしょるいをみます。
+    romaji: Madoguchi no hito wa tsukue de shorui o mimasu.
+    translation_zh_tw: 窗口人員在桌前核對文件。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 番号
+      romaji: bangō
+      reading: ばんごう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 出る
+      romaji: deru
+      reading: でる
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: ケンはばんごうがでるまでまちます。
+    romaji: Ken wa bangō ga deru made machimasu.
+    translation_zh_tw: 健等候再次叫號。
