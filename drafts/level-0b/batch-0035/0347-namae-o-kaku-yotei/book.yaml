@@ -1,0 +1,965 @@
+schema_version: 3
+id: '0347'
+batch: batch-0035
+level: 0B
+slug: namae-o-kaku-yotei
+title: 名前を 書く 予定です
+summary_zh_tw: 鄰居準備在藥局寫下名字，再把處方箋交給窗口。她挑了筆卻發現寫不出來，請店員借她一支。寫好後，她把紙交到窗口並還回筆。
+speakers:
+- narrator
+vocabulary:
+- surface: 処方箋
+  reading: しょほうせん
+  romaji: shohōsen
+  lemma: 処方箋
+  translation_zh_tw: 處方箋
+  scene_id: s01
+  spans:
+  - text: 処方箋
+    romaji: shohōsen
+    reading: しょほうせん
+- surface: 薬
+  reading: くすり
+  romaji: kusuri
+  lemma: 薬
+  translation_zh_tw: 藥
+  scene_id: s01
+  spans:
+  - text: 薬
+    romaji: kusuri
+    reading: くすり
+- surface: 袋
+  reading: ふくろ
+  romaji: fukuro
+  lemma: 袋
+  translation_zh_tw: 袋子
+  scene_id: s01
+  spans:
+  - text: 袋
+    romaji: fukuro
+    reading: ふくろ
+- surface: 選びます
+  reading: えらびます
+  romaji: erabimasu
+  lemma: 選ぶ
+  translation_zh_tw: 選擇
+  scene_id: s03
+  spans:
+  - text: 選びます
+    romaji: erabimasu
+    reading: えらびます
+- surface: 予定
+  reading: よてい
+  romaji: yotei
+  lemma: 予定
+  translation_zh_tw: 預定、打算
+  scene_id: s02
+  spans:
+  - text: 予定
+    romaji: yotei
+    reading: よてい
+- surface: 借ります
+  reading: かります
+  romaji: karimasu
+  lemma: 借りる
+  translation_zh_tw: 借用
+  scene_id: s05
+  spans:
+  - text: 借ります
+    romaji: karimasu
+    reading: かります
+lexical_exceptions:
+- lemma: 予定
+  reason: 動作按鄰居口述的順序安排並在畫面中完成。
+  supporting_scene_ids:
+  - s02
+  - s05
+  - s07
+- lemma: 女の人
+  reason: 同一位鄰居從書寫桌走到窗口借筆及交件。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: ペン
+  reason: 桌上藍筆寫不出字，向藥局人員借的綠筆則能寫。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 返す
+  reason: 女士用完綠筆後，放回藥局人員面前的檯面。
+  supporting_scene_ids:
+  - s08
+- lemma: 枚
+  reason: 一張小卡和一張處方箋疊在一起交出去。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/0347/s01.webp
+  visual_zh_tw: 鄰居在藥局的木櫃檯旁，從米色提袋拿出白紙。
+  image_prompt_en: Original warm Japanese adult lifestyle editorial illustration. Soft paper grain, restrained
+    natural colors, clear shapes, mild daylight, 16:9. Small Japanese community pharmacy, light oak counter,
+    pale mint privacy screen, muted blue chairs, discreet unlabeled white cabinets. An older Japanese neighbor,
+    a woman with a silver-streaked bob, muted olive coat, cream cloth handbag. Pharmacy worker wears ivory coat
+    in indicated scenes. One beige cloth bag, one white blank prescription, one small cream name information
+    card, blue pen that leaves no trace, dark green working pen. Show abstract small marks on completed card
+    only. Solo neighbor opens beige bag and lifts one prescription, entry seats behind, no other people. Keep
+    faces and the decisive object or action in the upper 54% for a lesson panel below. No text, logos or watermarks.
+    Anatomical arms and fingers, no extra people or hands.
+  continuity:
+    characters:
+    - neighbor
+    location: Small Japanese community pharmacy, light oak counter, pale mint privacy screen, muted blue chairs,
+      discreet unlabeled white cabinets.
+    time: daytime
+    character_details:
+    - An older Japanese neighbor, a woman with a silver-streaked bob, muted olive coat, cream cloth handbag.
+      Pharmacy worker wears ivory coat in indicated scenes.
+    location_details:
+    - One beige cloth bag, one white blank prescription, one small cream name information card, blue pen that
+      leaves no trace, dark green working pen. Show abstract small marks on completed card only.
+    carry_over:
+    - 鄰居在藥局的木櫃檯旁，從米色提袋拿出白紙。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 薬局
+      romaji: yakkyoku
+      reading: やっきょく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: おんなのひとはやっきょくにきました。
+    romaji: Onnanohito wa yakkyoku ni kimashita.
+    translation_zh_tw: 女士來到藥局。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 薬
+      romaji: Kusuri
+      reading: くすり
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: もらい
+      romaji: morai
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: くすりをもらいにきました。
+    romaji: Kusuri o morai ni kimashita.
+    translation_zh_tw: 她來領藥。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 袋
+      romaji: Fukuro
+      reading: ふくろ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 処方箋
+      romaji: shohōsen
+      reading: しょほうせん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: ふくろからしょほうせんをだします。
+    romaji: Fukuro kara shohōsen o dashimasu.
+    translation_zh_tw: 她從袋子裡拿出處方箋。
+- id: s02
+  image: images/0347/s02.webp
+  visual_zh_tw: 鄰居看著書寫桌上的小卡，手上仍拿著處方箋。
+  image_prompt_en: Original warm Japanese adult lifestyle editorial illustration. Soft paper grain, restrained
+    natural colors, clear shapes, mild daylight, 16:9. Small Japanese community pharmacy, light oak counter,
+    pale mint privacy screen, muted blue chairs, discreet unlabeled white cabinets. An older Japanese neighbor,
+    a woman with a silver-streaked bob, muted olive coat, cream cloth handbag. Pharmacy worker wears ivory coat
+    in indicated scenes. One beige cloth bag, one white blank prescription, one small cream name information
+    card, blue pen that leaves no trace, dark green working pen. Show abstract small marks on completed card
+    only. Medium at small oak writing ledge near service counter, cream info card on surface and larger blank
+    prescription separate. Keep faces and the decisive object or action in the upper 54% for a lesson panel
+    below. No text, logos or watermarks. Anatomical arms and fingers, no extra people or hands.
+  continuity:
+    characters:
+    - neighbor
+    location: Small Japanese community pharmacy, light oak counter, pale mint privacy screen, muted blue chairs,
+      discreet unlabeled white cabinets.
+    time: daytime
+    character_details:
+    - An older Japanese neighbor, a woman with a silver-streaked bob, muted olive coat, cream cloth handbag.
+      Pharmacy worker wears ivory coat in indicated scenes.
+    location_details:
+    - One beige cloth bag, one white blank prescription, one small cream name information card, blue pen that
+      leaves no trace, dark green working pen. Show abstract small marks on completed card only.
+    carry_over:
+    - 鄰居看著書寫桌上的小卡，手上仍拿著處方箋。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえのうえにちいさいかみがあります。
+    romaji: Tsukue no ue ni chiisai kami ga arimasu.
+    translation_zh_tw: 桌上有張小紙卡。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 名前
+      romaji: namae
+      reading: なまえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 書く
+      romaji: kaku
+      reading: かく
+      space_after: true
+    - text: 予定
+      romaji: yotei
+      reading: よてい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おんなのひとはなまえをかくよていです。
+    romaji: Onnanohito wa namae o kaku yotei desu.
+    translation_zh_tw: 女士打算寫下名字。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: それから、
+      romaji: Sorekara,
+      space_after: true
+    - text: 処方箋
+      romaji: shohōsen
+      reading: しょほうせん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: それから、しょほうせんをだします。
+    romaji: Sorekara, shohōsen o dashimasu.
+    translation_zh_tw: 接著她要交處方箋。
+- id: s03
+  image: images/0347/s03.webp
+  visual_zh_tw: 鄰居從書寫桌上的兩支筆中挑藍筆，灰筆留在筆盒。
+  image_prompt_en: Original warm Japanese adult lifestyle editorial illustration. Soft paper grain, restrained
+    natural colors, clear shapes, mild daylight, 16:9. Small Japanese community pharmacy, light oak counter,
+    pale mint privacy screen, muted blue chairs, discreet unlabeled white cabinets. An older Japanese neighbor,
+    a woman with a silver-streaked bob, muted olive coat, cream cloth handbag. Pharmacy worker wears ivory coat
+    in indicated scenes. One beige cloth bag, one white blank prescription, one small cream name information
+    card, blue pen that leaves no trace, dark green working pen. Show abstract small marks on completed card
+    only. One blue pen selected in her hand, unused gray pen fixed in shallow tray, cream name card and prescription
+    separate. Keep faces and the decisive object or action in the upper 54% for a lesson panel below. No text,
+    logos or watermarks. Anatomical arms and fingers, no extra people or hands.
+  continuity:
+    characters:
+    - neighbor
+    location: Small Japanese community pharmacy, light oak counter, pale mint privacy screen, muted blue chairs,
+      discreet unlabeled white cabinets.
+    time: daytime
+    character_details:
+    - An older Japanese neighbor, a woman with a silver-streaked bob, muted olive coat, cream cloth handbag.
+      Pharmacy worker wears ivory coat in indicated scenes.
+    location_details:
+    - One beige cloth bag, one white blank prescription, one small cream name information card, blue pen that
+      leaves no trace, dark green working pen. Show abstract small marks on completed card only.
+    carry_over:
+    - 鄰居從書寫桌上的兩支筆中挑藍筆，灰筆留在筆盒。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえにペンがふたつあります。
+    romaji: Tsukue ni pen ga futatsu arimasu.
+    translation_zh_tw: 桌上有兩支筆。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選びます。
+      romaji: erabimasu.
+      reading: えらびます
+    spoken: おんなのひとはあおいペンをえらびます。
+    romaji: Onnanohito wa aoi pen o erabimasu.
+    translation_zh_tw: 女士選擇藍筆。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 紙
+      romaji: Kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: かみをつくえのうえにおきます。
+    romaji: Kami o tsukue no ue ni okimasu.
+    translation_zh_tw: 她把紙卡放在桌上。
+- id: s04
+  image: images/0347/s04.webp
+  visual_zh_tw: 鄰居試著在小卡上寫字，筆尖下沒有任何筆跡。
+  image_prompt_en: Original warm Japanese adult lifestyle editorial illustration. Soft paper grain, restrained
+    natural colors, clear shapes, mild daylight, 16:9. Small Japanese community pharmacy, light oak counter,
+    pale mint privacy screen, muted blue chairs, discreet unlabeled white cabinets. An older Japanese neighbor,
+    a woman with a silver-streaked bob, muted olive coat, cream cloth handbag. Pharmacy worker wears ivory coat
+    in indicated scenes. One beige cloth bag, one white blank prescription, one small cream name information
+    card, blue pen that leaves no trace, dark green working pen. Show abstract small marks on completed card
+    only. Close medium, blue pen tip on blank cream card without any marks, woman puzzled but calm, normal fingers.
+    Keep faces and the decisive object or action in the upper 54% for a lesson panel below. No text, logos or
+    watermarks. Anatomical arms and fingers, no extra people or hands.
+  continuity:
+    characters:
+    - neighbor
+    location: Small Japanese community pharmacy, light oak counter, pale mint privacy screen, muted blue chairs,
+      discreet unlabeled white cabinets.
+    time: daytime
+    character_details:
+    - An older Japanese neighbor, a woman with a silver-streaked bob, muted olive coat, cream cloth handbag.
+      Pharmacy worker wears ivory coat in indicated scenes.
+    location_details:
+    - One beige cloth bag, one white blank prescription, one small cream name information card, blue pen that
+      leaves no trace, dark green working pen. Show abstract small marks on completed card only.
+    carry_over:
+    - 鄰居試著在小卡上寫字，筆尖下沒有任何筆跡。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 名前
+      romaji: namae
+      reading: なまえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 書こう
+      romaji: kakō
+      reading: かこう
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: あおいペンでなまえをかこうとします。
+    romaji: Aoi pen de namae o kakō to shimasu.
+    translation_zh_tw: 她試著用藍筆寫名字。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: でも、
+      romaji: Demo,
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 何
+      romaji: nan
+      reading: なん
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見えません。
+      romaji: miemasen.
+      reading: みえません
+    spoken: でも、かみになんもみえません。
+    romaji: Demo, kami ni nan mo miemasen.
+    translation_zh_tw: 可是紙上什麼痕跡都看不到。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓口
+      romaji: madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: おんなのひとはまどぐちのほうをみます。
+    romaji: Onnanohito wa madoguchi no hō o mimasu.
+    translation_zh_tw: 女士看向窗口。
+- id: s05
+  image: images/0347/s05.webp
+  visual_zh_tw: 鄰居站到窗口前，拿著沒寫出字的藍筆詢問店員。
+  image_prompt_en: Original warm Japanese adult lifestyle editorial illustration. Soft paper grain, restrained
+    natural colors, clear shapes, mild daylight, 16:9. Small Japanese community pharmacy, light oak counter,
+    pale mint privacy screen, muted blue chairs, discreet unlabeled white cabinets. An older Japanese neighbor,
+    a woman with a silver-streaked bob, muted olive coat, cream cloth handbag. Pharmacy worker wears ivory coat
+    in indicated scenes. One beige cloth bag, one white blank prescription, one small cream name information
+    card, blue pen that leaves no trace, dark green working pen. Show abstract small marks on completed card
+    only. Side view of neighbor and ivory-coated worker, neighbor holds blue pen vertically over counter, working
+    green pen resting on counter separately. Keep faces and the decisive object or action in the upper 54% for
+    a lesson panel below. No text, logos or watermarks. Anatomical arms and fingers, no extra people or hands.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: Small Japanese community pharmacy, light oak counter, pale mint privacy screen, muted blue chairs,
+      discreet unlabeled white cabinets.
+    time: daytime
+    character_details:
+    - An older Japanese neighbor, a woman with a silver-streaked bob, muted olive coat, cream cloth handbag.
+      Pharmacy worker wears ivory coat in indicated scenes.
+    location_details:
+    - One beige cloth bag, one white blank prescription, one small cream name information card, blue pen that
+      leaves no trace, dark green working pen. Show abstract small marks on completed card only.
+    carry_over:
+    - 鄰居站到窗口前，拿著沒寫出字的藍筆詢問店員。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 借りる
+      romaji: kariru
+      reading: かりる
+      space_after: true
+    - text: 予定
+      romaji: yotei
+      reading: よてい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おんなのひとはペンをかりるよていです。
+    romaji: Onnanohito wa pen o kariru yotei desu.
+    translation_zh_tw: 女士打算借一支筆。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 窓口
+      romaji: Madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店員
+      romaji: ten'in
+      reading: てんいん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: まどぐちのてんいんにききます。
+    romaji: Madoguchi no ten'in ni kikimasu.
+    translation_zh_tw: 她問窗口的藥局人員。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: ペン
+      romaji: Pen
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 貸して
+      romaji: kashite
+      reading: かして
+      space_after: true
+    - text: ください
+      romaji: kudasai
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 言います。
+      romaji: iimasu.
+      reading: いいます
+    spoken: ペンをかしてくださいといいます。
+    romaji: Pen o kashite kudasai to iimasu.
+    translation_zh_tw: 她說：「請借我一支筆。」
+- id: s06
+  image: images/0347/s06.webp
+  visual_zh_tw: 店員在檯面上放一支綠筆，鄰居伸手拿起。
+  image_prompt_en: Original warm Japanese adult lifestyle editorial illustration. Soft paper grain, restrained
+    natural colors, clear shapes, mild daylight, 16:9. Small Japanese community pharmacy, light oak counter,
+    pale mint privacy screen, muted blue chairs, discreet unlabeled white cabinets. An older Japanese neighbor,
+    a woman with a silver-streaked bob, muted olive coat, cream cloth handbag. Pharmacy worker wears ivory coat
+    in indicated scenes. One beige cloth bag, one white blank prescription, one small cream name information
+    card, blue pen that leaves no trace, dark green working pen. Show abstract small marks on completed card
+    only. Green pen rests flat on counter before one clear pickup by neighbor, worker's hands away. Blue pen
+    left on writing ledge in midground. Keep faces and the decisive object or action in the upper 54% for a
+    lesson panel below. No text, logos or watermarks. Anatomical arms and fingers, no extra people or hands.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: Small Japanese community pharmacy, light oak counter, pale mint privacy screen, muted blue chairs,
+      discreet unlabeled white cabinets.
+    time: daytime
+    character_details:
+    - An older Japanese neighbor, a woman with a silver-streaked bob, muted olive coat, cream cloth handbag.
+      Pharmacy worker wears ivory coat in indicated scenes.
+    location_details:
+    - One beige cloth bag, one white blank prescription, one small cream name information card, blue pen that
+      leaves no trace, dark green working pen. Show abstract small marks on completed card only.
+    carry_over:
+    - 店員在檯面上放一支綠筆，鄰居伸手拿起。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: てんいんがみどりのペンをだします。
+    romaji: Ten'in ga midori no pen o dashimasu.
+    translation_zh_tw: 藥局人員拿出一支綠筆。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 借ります。
+      romaji: karimasu.
+      reading: かります
+    spoken: おんなのひとはみどりのペンをかります。
+    romaji: Onnanohito wa midori no pen o karimasu.
+    translation_zh_tw: 女士借用綠色的筆。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 緑
+      romaji: Midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 名前
+      romaji: namae
+      reading: なまえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 書きます。
+      romaji: kakimasu.
+      reading: かきます
+    spoken: みどりのペンでなまえをかきます。
+    romaji: Midori no pen de namae o kakimasu.
+    translation_zh_tw: 她用綠筆寫下名字。
+- id: s07
+  image: images/0347/s07.webp
+  visual_zh_tw: 鄰居把有筆跡的小卡和處方箋疊好，再拿起綠筆。
+  image_prompt_en: Original warm Japanese adult lifestyle editorial illustration. Soft paper grain, restrained
+    natural colors, clear shapes, mild daylight, 16:9. Small Japanese community pharmacy, light oak counter,
+    pale mint privacy screen, muted blue chairs, discreet unlabeled white cabinets. An older Japanese neighbor,
+    a woman with a silver-streaked bob, muted olive coat, cream cloth handbag. Pharmacy worker wears ivory coat
+    in indicated scenes. One beige cloth bag, one white blank prescription, one small cream name information
+    card, blue pen that leaves no trace, dark green working pen. Show abstract small marks on completed card
+    only. At writing ledge neighbor stacks small card with discreet abstract ink onto larger prescription, preparing
+    to return green pen. Keep faces and the decisive object or action in the upper 54% for a lesson panel below.
+    No text, logos or watermarks. Anatomical arms and fingers, no extra people or hands.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: Small Japanese community pharmacy, light oak counter, pale mint privacy screen, muted blue chairs,
+      discreet unlabeled white cabinets.
+    time: daytime
+    character_details:
+    - An older Japanese neighbor, a woman with a silver-streaked bob, muted olive coat, cream cloth handbag.
+      Pharmacy worker wears ivory coat in indicated scenes.
+    location_details:
+    - One beige cloth bag, one white blank prescription, one small cream name information card, blue pen that
+      leaves no trace, dark green working pen. Show abstract small marks on completed card only.
+    carry_over:
+    - 鄰居把有筆跡的小卡和處方箋疊好，再拿起綠筆。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 紙
+      romaji: Kami
+      reading: かみ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 名前
+      romaji: namae
+      reading: なまえ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: かみになまえがあります。
+    romaji: Kami ni namae ga arimasu.
+    translation_zh_tw: 紙卡上有名字了。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 処方箋
+      romaji: shohōsen
+      reading: しょほうせん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: おんなのひとはかみとしょほうせんをもちます。
+    romaji: Onnanohito wa kami to shohōsen o mochimasu.
+    translation_zh_tw: 女士拿著紙卡和處方箋。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 窓口
+      romaji: Madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: とも
+      romaji: tomo
+      space_after: true
+    - text: 出す
+      romaji: dasu
+      reading: だす
+      space_after: true
+    - text: 予定
+      romaji: yotei
+      reading: よてい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まどぐちでふたつともだすよていです。
+    romaji: Madoguchi de futatsu tomo dasu yotei desu.
+    translation_zh_tw: 她打算在窗口把兩張都交出去。
+- id: s08
+  image: images/0347/s08.webp
+  visual_zh_tw: 窗口檯面上的紙張已交給店員，鄰居也把綠筆放回。
+  image_prompt_en: 'Original warm Japanese adult lifestyle editorial illustration. Soft paper grain, restrained
+    natural colors, clear shapes, mild daylight, 16:9. Small Japanese community pharmacy, light oak counter,
+    pale mint privacy screen, muted blue chairs, discreet unlabeled white cabinets. An older Japanese neighbor,
+    a woman with a silver-streaked bob, muted olive coat, cream cloth handbag. Pharmacy worker wears ivory coat
+    in indicated scenes. One beige cloth bag, one white blank prescription, one small cream name information
+    card, blue pen that leaves no trace, dark green working pen. Show abstract small marks on completed card
+    only. Closing view: prescription with smaller cream card on top, green pen flat to right, separate people
+    both relaxed and greeting. Keep faces and the decisive object or action in the upper 54% for a lesson panel
+    below. No text, logos or watermarks. Anatomical arms and fingers, no extra people or hands.'
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: Small Japanese community pharmacy, light oak counter, pale mint privacy screen, muted blue chairs,
+      discreet unlabeled white cabinets.
+    time: daytime
+    character_details:
+    - An older Japanese neighbor, a woman with a silver-streaked bob, muted olive coat, cream cloth handbag.
+      Pharmacy worker wears ivory coat in indicated scenes.
+    location_details:
+    - One beige cloth bag, one white blank prescription, one small cream name information card, blue pen that
+      leaves no trace, dark green working pen. Show abstract small marks on completed card only.
+    carry_over:
+    - 窗口檯面上的紙張已交給店員，鄰居也把綠筆放回。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 二枚
+      romaji: nimai
+      reading: にまい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: おんなのひとはにまいのかみをだします。
+    romaji: Onnanohito wa nimai no kami o dashimasu.
+    translation_zh_tw: 女士交出兩張紙。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 緑
+      romaji: Midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 店員
+      romaji: ten'in
+      reading: てんいん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 返します。
+      romaji: kaeshimasu.
+      reading: かえします
+    spoken: みどりのペンをてんいんにかえします。
+    romaji: Midori no pen o ten'in ni kaeshimasu.
+    translation_zh_tw: 她把綠筆還給藥局人員。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: ありがとう
+      romaji: Arigatō
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 言います。
+      romaji: iimasu.
+      reading: いいます
+    spoken: ありがとうといいます。
+    romaji: Arigatō to iimasu.
+    translation_zh_tw: 她說：「謝謝。」
