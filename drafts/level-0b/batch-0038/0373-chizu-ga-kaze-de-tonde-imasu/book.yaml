@@ -1,0 +1,963 @@
+schema_version: 3
+id: '0373'
+batch: batch-0038
+level: 0B
+slug: chizu-ga-kaze-de-tonde-imasu
+title: 地図が 風で 飛んでいます
+summary_zh_tw: 鄰居把動物園地圖放在長椅上，風一吹，地圖飛到附近的矮樹枝。她沿著紙張找回地圖，把它摺好放進口袋，再往象區走。
+speakers:
+- narrator
+vocabulary:
+- surface: 地図
+  lemma: 地図
+  reading: ちず
+  romaji: chizu
+  translation_zh_tw: 地圖
+  scene_id: s01
+  spans:
+  - text: 地図
+    romaji: chizu
+    reading: ちず
+- surface: 猿
+  lemma: 猿
+  reading: さる
+  romaji: saru
+  translation_zh_tw: 猴子
+  scene_id: s02
+  spans:
+  - text: 猿
+    romaji: saru
+    reading: さる
+- surface: 象
+  lemma: 象
+  reading: ぞう
+  romaji: zō
+  translation_zh_tw: 象
+  scene_id: s02
+  spans:
+  - text: 象
+    romaji: zō
+    reading: ぞう
+- surface: 風
+  lemma: 風
+  reading: かぜ
+  romaji: kaze
+  translation_zh_tw: 風
+  scene_id: s03
+  spans:
+  - text: 風
+    romaji: kaze
+    reading: かぜ
+- surface: 行きます
+  lemma: 行く
+  reading: いきます
+  romaji: ikimasu
+  translation_zh_tw: 去
+  scene_id: s08
+  spans:
+  - text: 行きます
+    romaji: ikimasu
+    reading: いきます
+lexical_exceptions:
+- lemma: 動物園
+  reason: 有象、猿圖案的園區地圖與園內步道交代場景。
+  supporting_scene_ids:
+  - s01
+- lemma: ベンチ
+  reason: 同一張淺木椅的椅面由有地圖變成留空。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: 飛ぶ
+  reason: 風吹開地圖後，紙張明確離開椅面。
+  supporting_scene_ids:
+  - s04
+- lemma: 枝
+  reason: 低枝托住地圖一角，人物能從人行道安全取回。
+  supporting_scene_ids:
+  - s05
+  - s06
+  - s07
+- lemma: ポケット
+  reason: 地圖摺好後放進外套口袋。
+  supporting_scene_ids:
+  - s08
+- lemma: 吹く
+  reason: 風吹動紙角、同方向的樹葉和圍巾。
+  supporting_scene_ids:
+  - s03
+- lemma: たたむ
+  reason: 把原先攤開的地圖折成一小張。
+  supporting_scene_ids:
+  - s08
+- lemma: 女
+  reason: 畫面從頭到尾只有同一位繫橄欖色圍巾的女士。
+  supporting_scene_ids:
+  - s01
+scenes:
+- id: s01
+  image: images/0373/s01.webp
+  visual_zh_tw: 鄰居在動物園找長椅，手上帶著一張綠邊地圖。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Japanese zoo walkway with an original cream paper map distinguished
+    by a narrow green rim, two fold creases, one elephant and one monkey pictogram. Pale wooden bench and short
+    green shrub entirely outside the teal animal fence, about three steps apart. No litter and only this paper
+    map moves. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket,
+    an olive scarf and charcoal trousers. Wide opening shot. The sole older woman approaches the pale bench along
+    a landscaped zoo path with her folded cream green-rimmed map. Her scarf stays around neck. Only the figures
+    named in this shot appear. Keep story-defining faces and objects in the upper half or center. Natural connected
+    limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: &id001
+    - neighbor
+    location: a Japanese zoo path between a pale bench and a low bush
+    time: a breezy spring afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Japanese zoo walkway with an original cream paper map distinguished by a narrow green rim, two fold creases,
+      one elephant and one monkey pictogram. Pale wooden bench and short green shrub entirely outside the teal
+      animal fence, about three steps apart. No litter and only this paper map moves.
+    carry_over:
+    - 鄰居在動物園找長椅，手上帶著一張綠邊地圖。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 動物園
+      romaji: dōbutsuen
+      reading: どうぶつえん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: おんなのひとがどうぶつえんにきました。
+    romaji: Onna no hito ga dōbutsuen ni kimashita.
+    translation_zh_tw: 一位女士來到動物園。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: みぎにきのベンチがみえます。
+    romaji: Migi ni ki no benchi ga miemasu.
+    translation_zh_tw: 右邊可以看到一張木長椅。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ちずをもって、ベンチへいきます。
+    romaji: Chizu o motte, benchi e ikimasu.
+    translation_zh_tw: 她帶著地圖走向長椅。
+- id: s02
+  image: images/0373/s02.webp
+  visual_zh_tw: 她在長椅坐下，把地圖攤在身邊。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Japanese zoo walkway with an original cream paper map distinguished
+    by a narrow green rim, two fold creases, one elephant and one monkey pictogram. Pale wooden bench and short
+    green shrub entirely outside the teal animal fence, about three steps apart. No litter and only this paper
+    map moves. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket,
+    an olive scarf and charcoal trousers. Seated on left end of bench, looking at unfolded map laid beside her
+    on right, showing small red monkey and gray elephant icons. Only the figures named in this shot appear. Keep
+    story-defining faces and objects in the upper half or center. Natural connected limbs, two arms and two hands
+    per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo path between a pale bench and a low bush
+    time: a breezy spring afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Japanese zoo walkway with an original cream paper map distinguished by a narrow green rim, two fold creases,
+      one elephant and one monkey pictogram. Pale wooden bench and short green shrub entirely outside the teal
+      animal fence, about three steps apart. No litter and only this paper map moves.
+    carry_over:
+    - 她在長椅坐下，把地圖攤在身邊。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: ベンチ
+      romaji: Benchi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: ベンチにすわります。
+    romaji: Benchi ni suwarimasu.
+    translation_zh_tw: 她在長椅上坐下。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: みぎにちずをおきます。
+    romaji: Migi ni chizu o okimasu.
+    translation_zh_tw: 她把地圖放在右邊。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 猿、
+      romaji: saru,
+      reading: さる
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 象
+      romaji: zō
+      reading: ぞう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ひだりにさる、みぎにぞうのえがあります。
+    romaji: Hidari ni saru, migi ni zō no e ga arimasu.
+    translation_zh_tw: 左邊畫著猴子，右邊畫著大象。
+- id: s03
+  image: images/0373/s03.webp
+  visual_zh_tw: 她伸手去拿身旁的水，風吹得地圖翹起一角。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Japanese zoo walkway with an original cream paper map distinguished
+    by a narrow green rim, two fold creases, one elephant and one monkey pictogram. Pale wooden bench and short
+    green shrub entirely outside the teal animal fence, about three steps apart. No litter and only this paper
+    map moves. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket,
+    an olive scarf and charcoal trousers. Neighbor naturally bends toward her water bottle by her left foot, paper
+    map corner noticeably lifts on bench seat; nearby leaves and the ends of her scarf move in the same wind direction.
+    Only the figures named in this shot appear. Keep story-defining faces and objects in the upper half or center.
+    Natural connected limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo path between a pale bench and a low bush
+    time: a breezy spring afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Japanese zoo walkway with an original cream paper map distinguished by a narrow green rim, two fold creases,
+      one elephant and one monkey pictogram. Pale wooden bench and short green shrub entirely outside the teal
+      animal fence, about three steps apart. No litter and only this paper map moves.
+    carry_over:
+    - 她伸手去拿身旁的水，風吹得地圖翹起一角。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: かばん
+      romaji: Kaban
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: かばんからみずをだします。
+    romaji: Kaban kara mizu o dashimasu.
+    translation_zh_tw: 她從袋裡拿出水。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 風
+      romaji: Kaze
+      reading: かぜ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 吹いて
+      romaji: fuite
+      reading: ふいて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: かぜがふいています。
+    romaji: Kaze ga fuite imasu.
+    translation_zh_tw: 正吹著風。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ちずはまだベンチのうえにあります。
+    romaji: Chizu wa mada benchi no ue ni arimasu.
+    translation_zh_tw: 地圖還在長椅上。
+- id: s04
+  image: images/0373/s04.webp
+  visual_zh_tw: 地圖飛離長椅，在矮樹前的半空中飄。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Japanese zoo walkway with an original cream paper map distinguished
+    by a narrow green rim, two fold creases, one elephant and one monkey pictogram. Pale wooden bench and short
+    green shrub entirely outside the teal animal fence, about three steps apart. No litter and only this paper
+    map moves. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket,
+    an olive scarf and charcoal trousers. A single green-rimmed cream map clearly suspended and curling midway
+    between now-empty bench and small shrub, neighbor suddenly turning her head toward it. One map only. Only
+    the figures named in this shot appear. Keep story-defining faces and objects in the upper half or center.
+    Natural connected limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo path between a pale bench and a low bush
+    time: a breezy spring afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Japanese zoo walkway with an original cream paper map distinguished by a narrow green rim, two fold creases,
+      one elephant and one monkey pictogram. Pale wooden bench and short green shrub entirely outside the teal
+      animal fence, about three steps apart. No litter and only this paper map moves.
+    carry_over:
+    - 地圖飛離長椅，在矮樹前的半空中飄。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 風
+      romaji: kaze
+      reading: かぜ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 飛んで
+      romaji: tonde
+      reading: とんで
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ちずがかぜでとんでいます。
+    romaji: Chizu ga kaze de tonde imasu.
+    translation_zh_tw: 地圖正被風吹著飛。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: もうベンチのうえにはありません。
+    romaji: Mō benchi no ue ni wa arimasen.
+    translation_zh_tw: 已經不在長椅上了。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: すぐ
+      romaji: Sugu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 立って、
+      romaji: tatte,
+      reading: たって
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: すぐにたって、ちずをみます。
+    romaji: Sugu ni tatte, chizu o mimasu.
+    translation_zh_tw: 她立刻站起來，看著地圖。
+- id: s05
+  image: images/0373/s05.webp
+  visual_zh_tw: 女士走到小樹旁，從矮處的枝葉裡看到一點綠邊。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Japanese zoo walkway with an original cream paper map distinguished
+    by a narrow green rim, two fold creases, one elephant and one monkey pictogram. Pale wooden bench and short
+    green shrub entirely outside the teal animal fence, about three steps apart. No litter and only this paper
+    map moves. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket,
+    an olive scarf and charcoal trousers. From eye level on the paved walkway, woman sees a recognizable cream
+    paper corner with green rim protruding behind a leaf of the short shrub; bench visible behind her. Only the
+    figures named in this shot appear. Keep story-defining faces and objects in the upper half or center. Natural
+    connected limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo path between a pale bench and a low bush
+    time: a breezy spring afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Japanese zoo walkway with an original cream paper map distinguished by a narrow green rim, two fold creases,
+      one elephant and one monkey pictogram. Pale wooden bench and short green shrub entirely outside the teal
+      animal fence, about three steps apart. No litter and only this paper map moves.
+    carry_over:
+    - 女士走到小樹旁，從矮處的枝葉裡看到一點綠邊。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 小さい
+      romaji: Chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ちいさいきのまえまであるきます。
+    romaji: Chiisai ki no mae made arukimasu.
+    translation_zh_tw: 她走到一棵小樹前。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 枝
+      romaji: Eda
+      reading: えだ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 白
+      romaji: shiro
+      reading: しろ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: えだのうえにみどりとしろのかみがみえます。
+    romaji: Eda no ue ni midori to shiro no kami ga miemasu.
+    translation_zh_tw: 在樹枝上看得到一張綠白色的紙。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: あれ
+      romaji: Are
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: あれはちずですか。
+    romaji: Are wa chizu desu ka.
+    translation_zh_tw: 那是地圖嗎？
+- id: s06
+  image: images/0373/s06.webp
+  visual_zh_tw: 枝上紙張露出原來的猴子圖案和綠色邊線。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Japanese zoo walkway with an original cream paper map distinguished
+    by a narrow green rim, two fold creases, one elephant and one monkey pictogram. Pale wooden bench and short
+    green shrub entirely outside the teal animal fence, about three steps apart. No litter and only this paper
+    map moves. Close-up of same green-edged cream folded map lightly caught on an accessible low twig away from
+    the fence. Red monkey pictogram clearly visible, no person in crop. Only the figures named in this shot appear.
+    Keep story-defining faces and objects in the upper half or center. Natural connected limbs, two arms and two
+    hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - animal-only
+    location: a Japanese zoo path between a pale bench and a low bush
+    time: a breezy spring afternoon
+    character_details:
+    - No human figure in this shot.
+    location_details:
+    - Japanese zoo walkway with an original cream paper map distinguished by a narrow green rim, two fold creases,
+      one elephant and one monkey pictogram. Pale wooden bench and short green shrub entirely outside the teal
+      animal fence, about three steps apart. No litter and only this paper map moves.
+    carry_over:
+    - 枝上紙張露出原來的猴子圖案和綠色邊線。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 枝
+      romaji: eda
+      reading: えだ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しろいかみはえだのうえにあります。
+    romaji: Shiroi kami wa eda no ue ni arimasu.
+    translation_zh_tw: 白紙就在樹枝上。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 紙
+      romaji: Kami
+      reading: かみ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 猿
+      romaji: saru
+      reading: さる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: かみにさるのえがみえます。
+    romaji: Kami ni saru no e ga miemasu.
+    translation_zh_tw: 看得到紙上有猴子圖案。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: ベンチ
+      romaji: Benchi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置いた
+      romaji: oita
+      reading: おいた
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい。ベンチにおいたちずです。
+    romaji: Hai. Benchi ni oita chizu desu.
+    translation_zh_tw: 對，是她放在長椅上的地圖。
+- id: s07
+  image: images/0373/s07.webp
+  visual_zh_tw: 女士從矮枝拿回綠邊地圖，展開向下看大象圖案。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Japanese zoo walkway with an original cream paper map distinguished
+    by a narrow green rim, two fold creases, one elephant and one monkey pictogram. Pale wooden bench and short
+    green shrub entirely outside the teal animal fence, about three steps apart. No litter and only this paper
+    map moves. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket,
+    an olive scarf and charcoal trousers. Older woman retrieves the exact paper map from the reachable twig in
+    one connected hand, then looks down toward its exposed elephant pictogram. Feet remain on safe paved path.
+    Only the figures named in this shot appear. Keep story-defining faces and objects in the upper half or center.
+    Natural connected limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo path between a pale bench and a low bush
+    time: a breezy spring afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Japanese zoo walkway with an original cream paper map distinguished by a narrow green rim, two fold creases,
+      one elephant and one monkey pictogram. Pale wooden bench and short green shrub entirely outside the teal
+      animal fence, about three steps apart. No litter and only this paper map moves.
+    carry_over:
+    - 女士從矮枝拿回綠邊地圖，展開向下看大象圖案。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 手
+      romaji: Te
+      reading: て
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 枝
+      romaji: eda
+      reading: えだ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: てでえだのうえのちずをとります。
+    romaji: Te de eda no ue no chizu o torimasu.
+    translation_zh_tw: 她伸手取下樹枝上的地圖。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 紙
+      romaji: Kami
+      reading: かみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: かみのみぎをみます。
+    romaji: Kami no migi o mimasu.
+    translation_zh_tw: 她看看紙張右邊。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 象
+      romaji: Zō
+      reading: ぞう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: ぞうのえもみえます。
+    romaji: Zō no e mo miemasu.
+    translation_zh_tw: 也看得到大象的圖案。
+- id: s08
+  image: images/0373/s08.webp
+  visual_zh_tw: 地圖摺好突出外套口袋一小角，女士往象區走。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Japanese zoo walkway with an original cream paper map distinguished
+    by a narrow green rim, two fold creases, one elephant and one monkey pictogram. Pale wooden bench and short
+    green shrub entirely outside the teal animal fence, about three steps apart. No litter and only this paper
+    map moves. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket,
+    an olive scarf and charcoal trousers. Closing side view, map firmly folded into coat pocket with only a small
+    green-edged corner visible, woman walks toward a far elephant habitat without approaching animals. Only the
+    figures named in this shot appear. Keep story-defining faces and objects in the upper half or center. Natural
+    connected limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo path between a pale bench and a low bush
+    time: a breezy spring afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Japanese zoo walkway with an original cream paper map distinguished by a narrow green rim, two fold creases,
+      one elephant and one monkey pictogram. Pale wooden bench and short green shrub entirely outside the teal
+      animal fence, about three steps apart. No litter and only this paper map moves.
+    carry_over:
+    - 地圖摺好突出外套口袋一小角，女士往象區走。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 小さく
+      romaji: chiisaku
+      reading: ちいさく
+      space_after: true
+    - text: たたみます。
+      romaji: tatamimasu.
+    spoken: ちずをちいさくたたみます。
+    romaji: Chizu o chiisaku tatamimasu.
+    translation_zh_tw: 她把地圖摺小。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ポケット
+      romaji: poketto
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: ちずはポケットにいれます。
+    romaji: Chizu wa poketto ni iremasu.
+    translation_zh_tw: 地圖就放進口袋。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 入れて
+      romaji: irete
+      reading: いれて
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 象
+      romaji: zō
+      reading: ぞう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ちずをいれてから、ぞうのところへいきます。
+    romaji: Chizu o irete kara, zō no tokoro e ikimasu.
+    translation_zh_tw: 收好地圖後，她往象區走。

@@ -1,0 +1,1039 @@
+schema_version: 3
+id: '0371'
+batch: batch-0038
+level: 0B
+slug: zou-ga-mizu-o-nonde-imasu
+title: 象が 水を 飲んでいます
+summary_zh_tw: 米娜在動物園先看地圖，沿著水池找到象區。她看到大象把長鼻子伸進水裡，再用鼻子把水送到嘴裡。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 象
+  lemma: 象
+  reading: ぞう
+  romaji: zō
+  translation_zh_tw: 象
+  scene_id: s02
+  spans:
+  - text: 象
+    romaji: zō
+    reading: ぞう
+- surface: 猿
+  lemma: 猿
+  reading: さる
+  romaji: saru
+  translation_zh_tw: 猴子
+  scene_id: s02
+  spans:
+  - text: 猿
+    romaji: saru
+    reading: さる
+- surface: 地図
+  lemma: 地図
+  reading: ちず
+  romaji: chizu
+  translation_zh_tw: 地圖
+  scene_id: s01
+  spans:
+  - text: 地図
+    romaji: chizu
+    reading: ちず
+- surface: 行きます
+  lemma: 行く
+  reading: いきます
+  romaji: ikimasu
+  translation_zh_tw: 去
+  scene_id: s03
+  spans:
+  - text: 行きます
+    romaji: ikimasu
+    reading: いきます
+- surface: 飲んで
+  lemma: 飲む
+  reading: のんで
+  romaji: nonde
+  translation_zh_tw: 喝（接續形）
+  scene_id: s06
+  spans:
+  - text: 飲んで
+    romaji: nonde
+    reading: のんで
+lexical_exceptions:
+- lemma: 動物園
+  reason: 入口與象池都位於同一座動物園。
+  supporting_scene_ids:
+  - s01
+- lemma: 入り口
+  reason: 米娜在動物園的入口打開地圖。
+  supporting_scene_ids:
+  - s01
+- lemma: 開く
+  reason: 米娜在入口攤開地圖。
+  supporting_scene_ids:
+  - s01
+- lemma: 鼻
+  reason: 大象將長鼻子末端伸入水面並彎向嘴邊。
+  supporting_scene_ids:
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 池
+  reason: 動線沿著清楚可見的水池與同一片青綠欄杆。
+  supporting_scene_ids:
+  - s04
+  - s05
+  - s06
+  - s08
+- lemma: 閉じる
+  reason: 米娜看完兩個圖案，沿步道前把地圖收起來。
+  supporting_scene_ids:
+  - s03
+- lemma: 向こう
+  reason: 大象在水池另一側，隔著水可以看見。
+  supporting_scene_ids:
+  - s04
+- lemma: 上げる
+  reason: 象把長鼻子抬到嘴邊。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/0371/s01.webp
+  visual_zh_tw: 米娜在動物園入口前攤開地圖。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One naturalistic zoo with cream stone footpath, teal railings and
+    a large Asian elephant habitat beyond a low moat. One gray elephant with small rounded ears and its single
+    trunk. Mina carries a folded cream picture map with one gray elephant and one reddish monkey icon on different
+    sides; no text. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair,
+    a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Medium wide zoo entrance
+    with green rail, Mina unfolding her cream picture map above waist. Soft morning sun. Only the figures named
+    in this shot appear. Keep story-defining faces and objects in the upper half or center. Natural connected
+    limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: &id001
+    - mina
+    location: a Japanese zoo entrance, footpath and elephant pool
+    time: a bright spring morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - One naturalistic zoo with cream stone footpath, teal railings and a large Asian elephant habitat beyond
+      a low moat. One gray elephant with small rounded ears and its single trunk. Mina carries a folded cream
+      picture map with one gray elephant and one reddish monkey icon on different sides; no text.
+    carry_over:
+    - 米娜在動物園入口前攤開地圖。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: 動物園
+      romaji: dōbutsuen
+      reading: どうぶつえん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ミナはあさどうぶつえんにきました。
+    romaji: Mina wa asa dōbutsuen ni kimashita.
+    translation_zh_tw: 米娜早上來到動物園。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 入り口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開きます。
+      romaji: hirakimasu.
+      reading: ひらきます
+    spoken: いりぐちでちずをひらきます。
+    romaji: Iriguchi de chizu o hirakimasu.
+    translation_zh_tw: 她在入口把地圖打開。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 何
+      romaji: nani
+      reading: なに
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます
+      romaji: mimasu
+      reading: みます
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: きょうはなにをみますか。
+    romaji: Kyō wa nani o mimasu ka.
+    translation_zh_tw: 今天要看什麼呢？
+- id: s02
+  image: images/0371/s02.webp
+  visual_zh_tw: 攤開的地圖上，左邊是猿，右邊是象。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One naturalistic zoo with cream stone footpath, teal railings and
+    a large Asian elephant habitat beyond a low moat. One gray elephant with small rounded ears and its single
+    trunk. Mina carries a folded cream picture map with one gray elephant and one reddish monkey icon on different
+    sides; no text. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair,
+    a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Over Mina’s shoulder, open
+    flat cream map shows a reddish monkey icon at left and gray elephant icon at right with simple illustrated
+    paths, no other icons or lettering. Only the figures named in this shot appear. Keep story-defining faces
+    and objects in the upper half or center. Natural connected limbs, two arms and two hands per person. No visible
+    letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo entrance, footpath and elephant pool
+    time: a bright spring morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - One naturalistic zoo with cream stone footpath, teal railings and a large Asian elephant habitat beyond
+      a low moat. One gray elephant with small rounded ears and its single trunk. Mina carries a folded cream
+      picture map with one gray elephant and one reddish monkey icon on different sides; no text.
+    carry_over:
+    - 攤開的地圖上，左邊是猿，右邊是象。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 猿
+      romaji: saru
+      reading: さる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ちずのひだりにさるのえがあります。
+    romaji: Chizu no hidari ni saru no e ga arimasu.
+    translation_zh_tw: 地圖左邊有隻猴子圖案。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 象
+      romaji: zō
+      reading: ぞう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みぎにはぞうのえがあります。
+    romaji: Migi ni wa zō no e ga arimasu.
+    translation_zh_tw: 右邊則有大象圖案。
+  - id: s02-l03
+    speaker: mina
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 象
+      romaji: zō
+      reading: ぞう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見たい
+      romaji: mitai
+      reading: みたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きょうはぞうをみたいです。
+    romaji: Kyō wa zō o mitai desu.
+    translation_zh_tw: 今天我想看大象。
+- id: s03
+  image: images/0371/s03.webp
+  visual_zh_tw: 米娜收好地圖，朝右側有青綠欄杆的小路走。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One naturalistic zoo with cream stone footpath, teal railings and
+    a large Asian elephant habitat beyond a low moat. One gray elephant with small rounded ears and its single
+    trunk. Mina carries a folded cream picture map with one gray elephant and one reddish monkey icon on different
+    sides; no text. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair,
+    a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Three-quarter walking view.
+    Mina folds the same map and takes the right footpath, teal railing beginning along it. Only the figures named
+    in this shot appear. Keep story-defining faces and objects in the upper half or center. Natural connected
+    limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo entrance, footpath and elephant pool
+    time: a bright spring morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - One naturalistic zoo with cream stone footpath, teal railings and a large Asian elephant habitat beyond
+      a low moat. One gray elephant with small rounded ears and its single trunk. Mina carries a folded cream
+      picture map with one gray elephant and one reddish monkey icon on different sides; no text.
+    carry_over:
+    - 米娜收好地圖，朝右側有青綠欄杆的小路走。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 猿
+      romaji: Saru
+      reading: さる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 行きません。
+      romaji: ikimasen.
+      reading: いきません
+    spoken: さるのところへはいきません。
+    romaji: Saru no tokoro e wa ikimasen.
+    translation_zh_tw: 她先不去猴子區。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 閉じて、
+      romaji: tojite,
+      reading: とじて
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ちずをとじて、みぎのみちをいきます。
+    romaji: Chizu o tojite, migi no michi o ikimasu.
+    translation_zh_tw: 她收起地圖，沿著右邊的路走。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 象
+      romaji: zō
+      reading: ぞう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: みぎのみちからぞうのところへいきます。
+    romaji: Migi no michi kara zō no tokoro e ikimasu.
+    translation_zh_tw: 她從右邊這條路往象區走。
+- id: s04
+  image: images/0371/s04.webp
+  visual_zh_tw: 步道轉彎，米娜看到欄杆另一邊的大水池。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One naturalistic zoo with cream stone footpath, teal railings and
+    a large Asian elephant habitat beyond a low moat. One gray elephant with small rounded ears and its single
+    trunk. Mina carries a folded cream picture map with one gray elephant and one reddish monkey icon on different
+    sides; no text. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair,
+    a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Look past Mina toward the
+    first view of a large clear pool behind visitor safety rail and wide low moat. A single gray Asian elephant
+    visible beyond on far bank. Only the figures named in this shot appear. Keep story-defining faces and objects
+    in the upper half or center. Natural connected limbs, two arms and two hands per person. No visible letters,
+    captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo entrance, footpath and elephant pool
+    time: a bright spring morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - One naturalistic zoo with cream stone footpath, teal railings and a large Asian elephant habitat beyond
+      a low moat. One gray elephant with small rounded ears and its single trunk. Mina carries a folded cream
+      picture map with one gray elephant and one reddish monkey icon on different sides; no text.
+    carry_over:
+    - 步道轉彎，米娜看到欄杆另一邊的大水池。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 少し
+      romaji: Sukoshi
+      reading: すこし
+      space_after: true
+    - text: 歩いて、
+      romaji: aruite,
+      reading: あるいて
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 池
+      romaji: ike
+      reading: いけ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: すこしあるいて、おおきいいけのまえにきます。
+    romaji: Sukoshi aruite, ōkii ike no mae ni kimasu.
+    translation_zh_tw: 走一小段路，來到大水池前。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 池
+      romaji: Ike
+      reading: いけ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 向こう
+      romaji: mukō
+      reading: むこう
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 象
+      romaji: zō
+      reading: ぞう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: いけのむこうにぞうがいます。
+    romaji: Ike no mukō ni zō ga imasu.
+    translation_zh_tw: 水池對面有一隻大象。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 池
+      romaji: ike
+      reading: いけ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 止まります。
+      romaji: tomarimasu.
+      reading: とまります
+    spoken: ミナはいけのまえでとまります。
+    romaji: Mina wa ike no mae de tomarimasu.
+    translation_zh_tw: 米娜在水池前停下。
+- id: s05
+  image: images/0371/s05.webp
+  visual_zh_tw: 同一隻大象從池的另一側走近水邊。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One naturalistic zoo with cream stone footpath, teal railings and
+    a large Asian elephant habitat beyond a low moat. One gray elephant with small rounded ears and its single
+    trunk. Mina carries a folded cream picture map with one gray elephant and one reddish monkey icon on different
+    sides; no text. Profile of one elephant walking along the far bank toward the pool; long single trunk hangs
+    naturally down; diagonal waterline shows movement. Only the figures named in this shot appear. Keep story-defining
+    faces and objects in the upper half or center. Natural connected limbs, two arms and two hands per person.
+    No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - animal-only
+    location: a Japanese zoo entrance, footpath and elephant pool
+    time: a bright spring morning
+    character_details:
+    - No human figure in this shot.
+    location_details:
+    - One naturalistic zoo with cream stone footpath, teal railings and a large Asian elephant habitat beyond
+      a low moat. One gray elephant with small rounded ears and its single trunk. Mina carries a folded cream
+      picture map with one gray elephant and one reddish monkey icon on different sides; no text.
+    carry_over:
+    - 同一隻大象從池的另一側走近水邊。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 象
+      romaji: Zō
+      reading: ぞう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 池
+      romaji: ike
+      reading: いけ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ほう
+      romaji: hō
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 歩いて
+      romaji: aruite
+      reading: あるいて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ぞうがいけのほうへあるいています。
+    romaji: Zō ga ike no hō e aruite imasu.
+    translation_zh_tw: 大象正往水池走。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 象
+      romaji: Zō
+      reading: ぞう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 鼻
+      romaji: hana
+      reading: はな
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: とても
+      romaji: totemo
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ぞうのはなはとてもながいです。
+    romaji: Zō no hana wa totemo nagai desu.
+    translation_zh_tw: 大象的鼻子很長。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 鼻
+      romaji: Hana
+      reading: はな
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入って
+      romaji: haitte
+      reading: はいって
+      space_after: true
+    - text: いません。
+      romaji: imasen.
+    spoken: はなはまだみずにはいっていません。
+    romaji: Hana wa mada mizu ni haitte imasen.
+    translation_zh_tw: 鼻子還沒伸進水裡。
+- id: s06
+  image: images/0371/s06.webp
+  visual_zh_tw: 大象把鼻尖伸進水裡，米娜在欄杆外留意牠的鼻子。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One naturalistic zoo with cream stone footpath, teal railings and
+    a large Asian elephant habitat beyond a low moat. One gray elephant with small rounded ears and its single
+    trunk. Mina carries a folded cream picture map with one gray elephant and one reddish monkey icon on different
+    sides; no text. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair,
+    a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Mina at a safe teal viewing
+    rail watches one elephant in profile; trunk tip below a rippling pool surface and mouth still above the water.
+    Only the figures named in this shot appear. Keep story-defining faces and objects in the upper half or center.
+    Natural connected limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo entrance, footpath and elephant pool
+    time: a bright spring morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - One naturalistic zoo with cream stone footpath, teal railings and a large Asian elephant habitat beyond
+      a low moat. One gray elephant with small rounded ears and its single trunk. Mina carries a folded cream
+      picture map with one gray elephant and one reddish monkey icon on different sides; no text.
+    carry_over:
+    - 大象把鼻尖伸進水裡，米娜在欄杆外留意牠的鼻子。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 象
+      romaji: Zō
+      reading: ぞう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 鼻
+      romaji: hana
+      reading: はな
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れて
+      romaji: irete
+      reading: いれて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ぞうがはなをみずにいれています。
+    romaji: Zō ga hana o mizu ni irete imasu.
+    translation_zh_tw: 大象正把鼻子伸進水裡。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲んで
+      romaji: nonde
+      reading: のんで
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: みずをのんでいますか。
+    romaji: Mizu o nonde imasu ka.
+    translation_zh_tw: 牠在喝水嗎？
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: 鼻
+      romaji: hana
+      reading: はな
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ミナはながいはなをみています。
+    romaji: Mina wa nagai hana o mite imasu.
+    translation_zh_tw: 米娜正看著象的長鼻子。
+- id: s07
+  image: images/0371/s07.webp
+  visual_zh_tw: 象鼻彎到嘴邊，把水送進嘴裡。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One naturalistic zoo with cream stone footpath, teal railings and
+    a large Asian elephant habitat beyond a low moat. One gray elephant with small rounded ears and its single
+    trunk. Mina carries a folded cream picture map with one gray elephant and one reddish monkey icon on different
+    sides; no text. Close side view of the same elephant curving its one trunk up to its mouth, a few clear droplets
+    leading into the mouth, anatomically plausible action. Only the figures named in this shot appear. Keep story-defining
+    faces and objects in the upper half or center. Natural connected limbs, two arms and two hands per person.
+    No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - animal-only
+    location: a Japanese zoo entrance, footpath and elephant pool
+    time: a bright spring morning
+    character_details:
+    - No human figure in this shot.
+    location_details:
+    - One naturalistic zoo with cream stone footpath, teal railings and a large Asian elephant habitat beyond
+      a low moat. One gray elephant with small rounded ears and its single trunk. Mina carries a folded cream
+      picture map with one gray elephant and one reddish monkey icon on different sides; no text.
+    carry_over:
+    - 象鼻彎到嘴邊，把水送進嘴裡。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 象
+      romaji: Zō
+      reading: ぞう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: 鼻
+      romaji: hana
+      reading: はな
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 口
+      romaji: kuchi
+      reading: くち
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 上げます。
+      romaji: agemasu.
+      reading: あげます
+    spoken: ぞうはながいはなをくちまであげます。
+    romaji: Zō wa nagai hana o kuchi made agemasu.
+    translation_zh_tw: 大象把長鼻子抬到嘴邊。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 鼻
+      romaji: Hana
+      reading: はな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 口
+      romaji: kuchi
+      reading: くち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: はなのみずがくちにはいります。
+    romaji: Hana no mizu ga kuchi ni hairimasu.
+    translation_zh_tw: 鼻子裡的水流進嘴裡。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 象
+      romaji: Zō
+      reading: ぞう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲んで
+      romaji: nonde
+      reading: のんで
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ぞうがみずをのんでいます。
+    romaji: Zō ga mizu o nonde imasu.
+    translation_zh_tw: 大象正在喝水。
+- id: s08
+  image: images/0371/s08.webp
+  visual_zh_tw: 米娜在池外比對地圖的大象圖案與眼前的大象。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One naturalistic zoo with cream stone footpath, teal railings and
+    a large Asian elephant habitat beyond a low moat. One gray elephant with small rounded ears and its single
+    trunk. Mina carries a folded cream picture map with one gray elephant and one reddish monkey icon on different
+    sides; no text. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair,
+    a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Mina smiles at the teal rail
+    holding her same unfolded map beside her, matching its one tiny elephant icon to the living elephant by the
+    pool in the background. Only the figures named in this shot appear. Keep story-defining faces and objects
+    in the upper half or center. Natural connected limbs, two arms and two hands per person. No visible letters,
+    captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese zoo entrance, footpath and elephant pool
+    time: a bright spring morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - One naturalistic zoo with cream stone footpath, teal railings and a large Asian elephant habitat beyond
+      a low moat. One gray elephant with small rounded ears and its single trunk. Mina carries a folded cream
+      picture map with one gray elephant and one reddish monkey icon on different sides; no text.
+    carry_over:
+    - 米娜在池外比對地圖的大象圖案與眼前的大象。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナはてにあるちずのえをみます。
+    romaji: Mina wa te ni aru chizu no e o mimasu.
+    translation_zh_tw: 米娜看看手中地圖上的圖案。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 象
+      romaji: zō
+      reading: ぞう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: ちずのぞうがここにいますね。
+    romaji: Chizu no zō ga koko ni imasu ne.
+    translation_zh_tw: 地圖上的大象就在這裡呢。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 象
+      romaji: Zō
+      reading: ぞう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: 鼻
+      romaji: hana
+      reading: はな
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れて
+      romaji: irete
+      reading: いれて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ぞうはながいはなをみずにいれています。
+    romaji: Zō wa nagai hana o mizu ni irete imasu.
+    translation_zh_tw: 大象又正把長鼻子伸入水中。
