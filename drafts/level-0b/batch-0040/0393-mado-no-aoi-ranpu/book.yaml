@@ -1,0 +1,924 @@
+schema_version: 3
+id: 0393
+batch: batch-0040
+level: 0B
+slug: mado-no-aoi-ranpu
+title: 窓口の 青い ランプ
+summary_zh_tw: 鄰居拿文件到常去的窗口，卻看到玻璃板拉下、燈沒亮。她在等候椅坐下，很快看見原窗口的藍燈亮起。她確認同一個號碼標記，才回到窗口交文件。
+speakers:
+- narrator
+vocabulary:
+- surface: 窓口
+  lemma: 窓口
+  reading: まどぐち
+  romaji: madoguchi
+  translation_zh_tw: 窗口
+  scene_id: s01
+  spans:
+  - text: 窓口
+    romaji: madoguchi
+    reading: まどぐち
+- surface: 書類
+  lemma: 書類
+  reading: しょるい
+  romaji: shorui
+  translation_zh_tw: 文件
+  scene_id: s01
+  spans:
+  - text: 書類
+    romaji: shorui
+    reading: しょるい
+- surface: 番号
+  lemma: 番号
+  reading: ばんごう
+  romaji: bangō
+  translation_zh_tw: 號碼
+  scene_id: s02
+  spans:
+  - text: 番号
+    romaji: bangō
+    reading: ばんごう
+- surface: 待ちます
+  lemma: 待つ
+  reading: まちます
+  romaji: machimasu
+  translation_zh_tw: 等待
+  scene_id: s04
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+- surface: ランプ
+  lemma: ランプ
+  reading: ランプ
+  romaji: ranpu
+  translation_zh_tw: 燈
+  scene_id: s03
+  spans:
+  - text: ランプ
+    romaji: ranpu
+lexical_exceptions:
+- lemma: 市役所
+  reason: 同一座市公所內有玻璃窗口、淡色等候椅和小燈。
+  supporting_scene_ids:
+  - s01
+- lemma: 四番
+  reason: 窗口只用一個固定 4 號牌，燈熄與亮時皆一致。
+  supporting_scene_ids:
+  - s02
+  - s06
+  - s07
+- lemma: ランプ
+  reason: 窗口正上方的藍燈開頭暗著，之後亮起。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+  - s06
+  - s08
+- lemma: 閉まる
+  reason: 左窗口透明門板原先拉下，桌後無人。
+  supporting_scene_ids:
+  - s03
+- lemma: 点く
+  reason: 同一顆藍燈稍後亮起。
+  supporting_scene_ids:
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 消える
+  reason: 藍燈最初熄著，與亮起後的明顯變化對照。
+  supporting_scene_ids:
+  - s03
+- lemma: 開く
+  reason: 同一扇窗口下方玻璃後來升起，留出交文件的開口。
+  supporting_scene_ids:
+  - s06
+- lemma: 女の人
+  reason: 同一位女士從等候區回到已開啟的窗口。
+  supporting_scene_ids:
+  - s01
+  - s05
+  - s08
+scenes:
+- id: s01
+  image: images/0393/s01.webp
+  visual_zh_tw: 女士拿一個米色封套走進市公所，前方有玻璃窗口。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Modest Japanese municipal hall with two glass service bays. One near
+    left bay labeled only by simple exact digit 4, with fixed one blue lamp over it and removable clear lower
+    shutter. Right bay is deeper, low contrast and no numbers visible. The left bay is closed and lamp off early,
+    then open with lamp lit bright blue; one pale cream bench and one off-white document envelope. The neighbor
+    is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and
+    charcoal trousers. Older visitor with paper envelope enters quiet city hall lobby. The glass row is distant,
+    only same cream bench to side, lamps not emphasized. Only the figures named in this shot appear. Keep story-defining
+    faces and objects in the upper half or center. Natural connected limbs, two arms and two hands per person.
+    No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - neighbor
+    location: a Japanese municipal hall with one temporarily closed glass service window
+    time: late morning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Modest Japanese municipal hall with two glass service bays. One near left bay labeled only by simple exact
+      digit 4, with fixed one blue lamp over it and removable clear lower shutter. Right bay is deeper, low contrast
+      and no numbers visible. The left bay is closed and lamp off early, then open with lamp lit bright blue;
+      one pale cream bench and one off-white document envelope.
+    carry_over:
+    - 女士拿一個米色封套走進市公所，前方有玻璃窗口。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 市役所
+      romaji: shiyakusho
+      reading: しやくしょ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: おんなのひとはしやくしょにきました。
+    romaji: Onnanohito wa shiyakusho ni kimashita.
+    translation_zh_tw: 女士來到市公所。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 手
+      romaji: Te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 書類
+      romaji: shorui
+      reading: しょるい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: てにしょるいをもっています。
+    romaji: Te ni shorui o motte imasu.
+    translation_zh_tw: 她手上拿著文件。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 窓口
+      romaji: madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まえにまどぐちがあります。
+    romaji: Mae ni madoguchi ga arimasu.
+    translation_zh_tw: 前方有窗口。
+- id: s02
+  image: images/0393/s02.webp
+  visual_zh_tw: 她從窗口前確認左邊玻璃板上的 4 號標記。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Modest Japanese municipal hall with two glass service bays. One near
+    left bay labeled only by simple exact digit 4, with fixed one blue lamp over it and removable clear lower
+    shutter. Right bay is deeper, low contrast and no numbers visible. The left bay is closed and lamp off early,
+    then open with lamp lit bright blue; one pale cream bench and one off-white document envelope. The neighbor
+    is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and
+    charcoal trousers. Older visitor looks at small navy sign on glass service bay with single sharp digit 4 and
+    nothing else. Low clear sliding glass shutter is visibly closed. Only the figures named in this shot appear.
+    Keep story-defining faces and objects in the upper half or center. Natural connected limbs, two arms and two
+    hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - neighbor
+    location: a Japanese municipal hall with one temporarily closed glass service window
+    time: late morning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Modest Japanese municipal hall with two glass service bays. One near left bay labeled only by simple exact
+      digit 4, with fixed one blue lamp over it and removable clear lower shutter. Right bay is deeper, low contrast
+      and no numbers visible. The left bay is closed and lamp off early, then open with lamp lit bright blue;
+      one pale cream bench and one off-white document envelope.
+    carry_over:
+    - 她從窗口前確認左邊玻璃板上的 4 號標記。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 窓口
+      romaji: madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 番号
+      romaji: bangō
+      reading: ばんごう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ひだりのまどぐちにばんごうがあります。
+    romaji: Hidari no madoguchi ni bangō ga arimasu.
+    translation_zh_tw: 左邊的窗口有號碼。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 番号
+      romaji: Bangō
+      reading: ばんごう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 四番
+      romaji: yonban
+      reading: よんばん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ばんごうはよんばんです。
+    romaji: Bangō wa yonban desu.
+    translation_zh_tw: 號碼是 4 號。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 書類
+      romaji: shorui
+      reading: しょるい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します
+      romaji: dashimasu
+      reading: だします
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ここにしょるいをだしますか。
+    romaji: Koko ni shorui o dashimasu ka.
+    translation_zh_tw: 要在這裡交文件嗎？
+- id: s03
+  image: images/0393/s03.webp
+  visual_zh_tw: 4 號窗口玻璃板拉下，藍燈還不亮，後方沒有人。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Modest Japanese municipal hall with two glass service bays. One near
+    left bay labeled only by simple exact digit 4, with fixed one blue lamp over it and removable clear lower
+    shutter. Right bay is deeper, low contrast and no numbers visible. The left bay is closed and lamp off early,
+    then open with lamp lit bright blue; one pale cream bench and one off-white document envelope. The neighbor
+    is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and
+    charcoal trousers. Close at same left bay, clear shutter shut and dim blue lamp visibly OFF. Only the older
+    visitor is on public side. No attendant behind glass. Keep position of number sign, it is out of detail. Only
+    the figures named in this shot appear. Keep story-defining faces and objects in the upper half or center.
+    Natural connected limbs, two arms and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - neighbor
+    location: a Japanese municipal hall with one temporarily closed glass service window
+    time: late morning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Modest Japanese municipal hall with two glass service bays. One near left bay labeled only by simple exact
+      digit 4, with fixed one blue lamp over it and removable clear lower shutter. Right bay is deeper, low contrast
+      and no numbers visible. The left bay is closed and lamp off early, then open with lamp lit bright blue;
+      one pale cream bench and one off-white document envelope.
+    carry_over:
+    - 4 號窗口玻璃板拉下，藍燈還不亮，後方沒有人。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 窓口
+      romaji: Madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 閉まって
+      romaji: shimatte
+      reading: しまって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: まどぐちはしまっています。
+    romaji: Madoguchi wa shimatte imasu.
+    translation_zh_tw: 窗口關著。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: ランプ
+      romaji: ranpu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 消えて
+      romaji: kiete
+      reading: きえて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: あおいランプはきえています。
+    romaji: Aoi ranpu wa kiete imasu.
+    translation_zh_tw: 藍燈沒亮。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 中
+      romaji: Naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: いません。
+      romaji: imasen.
+    spoken: なかにひとがいません。
+    romaji: Naka ni hito ga imasen.
+    translation_zh_tw: 裡面沒有人。
+- id: s04
+  image: images/0393/s04.webp
+  visual_zh_tw: 女士拿著封套，坐在能看見窗口的淺色椅子上。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Modest Japanese municipal hall with two glass service bays. One near
+    left bay labeled only by simple exact digit 4, with fixed one blue lamp over it and removable clear lower
+    shutter. Right bay is deeper, low contrast and no numbers visible. The left bay is closed and lamp off early,
+    then open with lamp lit bright blue; one pale cream bench and one off-white document envelope. The neighbor
+    is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and
+    charcoal trousers. Older woman sits on cream waiting bench with closed ivory envelope in her lap, dark blue
+    lamp visible out of focus over the same left bay. Only the figures named in this shot appear. Keep story-defining
+    faces and objects in the upper half or center. Natural connected limbs, two arms and two hands per person.
+    No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - neighbor
+    location: a Japanese municipal hall with one temporarily closed glass service window
+    time: late morning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Modest Japanese municipal hall with two glass service bays. One near left bay labeled only by simple exact
+      digit 4, with fixed one blue lamp over it and removable clear lower shutter. Right bay is deeper, low contrast
+      and no numbers visible. The left bay is closed and lamp off early, then open with lamp lit bright blue;
+      one pale cream bench and one off-white document envelope.
+    carry_over:
+    - 女士拿著封套，坐在能看見窗口的淺色椅子上。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 書類
+      romaji: Shorui
+      reading: しょるい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: しょるいをもって、いすのところへいきます。
+    romaji: Shorui o motte, isu no tokoro e ikimasu.
+    translation_zh_tw: 她拿著文件走向椅子。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 椅子
+      romaji: Isu
+      reading: いす
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って、
+      romaji: suwatte,
+      reading: すわって
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: いすにすわって、まちます。
+    romaji: Isu ni suwatte, machimasu.
+    translation_zh_tw: 她坐在椅子上等候。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 窓口
+      romaji: Madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まどぐちはいすのまえにあります。
+    romaji: Madoguchi wa isu no mae ni arimasu.
+    translation_zh_tw: 窗口就在椅子前方。
+- id: s05
+  image: images/0393/s05.webp
+  visual_zh_tw: 先前沒亮的藍燈亮起，女士從椅子抬頭看。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Modest Japanese municipal hall with two glass service bays. One near
+    left bay labeled only by simple exact digit 4, with fixed one blue lamp over it and removable clear lower
+    shutter. Right bay is deeper, low contrast and no numbers visible. The left bay is closed and lamp off early,
+    then open with lamp lit bright blue; one pale cream bench and one off-white document envelope. The neighbor
+    is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and
+    charcoal trousers. Medium low seated view. One fixed blue lamp on above the left bay, bright translucent cobalt
+    light distinct from empty right bay. Same visitor turns upward. Only the figures named in this shot appear.
+    Keep story-defining faces and objects in the upper half or center. Natural connected limbs, two arms and two
+    hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - neighbor
+    location: a Japanese municipal hall with one temporarily closed glass service window
+    time: late morning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Modest Japanese municipal hall with two glass service bays. One near left bay labeled only by simple exact
+      digit 4, with fixed one blue lamp over it and removable clear lower shutter. Right bay is deeper, low contrast
+      and no numbers visible. The left bay is closed and lamp off early, then open with lamp lit bright blue;
+      one pale cream bench and one off-white document envelope.
+    carry_over:
+    - 先前沒亮的藍燈亮起，女士從椅子抬頭看。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: ランプ
+      romaji: ranpu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 点きます。
+      romaji: tsukimasu.
+      reading: つきます
+    spoken: あおいランプがつきます。
+    romaji: Aoi ranpu ga tsukimasu.
+    translation_zh_tw: 藍燈亮起來了。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓口
+      romaji: madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: おんなのひとはまどぐちをみます。
+    romaji: Onnanohito wa madoguchi o mimasu.
+    translation_zh_tw: 女士看看窗口。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 窓口
+      romaji: madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: みぎのまどぐちですか。
+    romaji: Migi no madoguchi desu ka.
+    translation_zh_tw: 是右邊的窗口嗎？
+- id: s06
+  image: images/0393/s06.webp
+  visual_zh_tw: 原來左邊 4 號窗口上方的燈亮了，玻璃口已打開。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Modest Japanese municipal hall with two glass service bays. One near
+    left bay labeled only by simple exact digit 4, with fixed one blue lamp over it and removable clear lower
+    shutter. Right bay is deeper, low contrast and no numbers visible. The left bay is closed and lamp off early,
+    then open with lamp lit bright blue; one pale cream bench and one off-white document envelope. The neighbor
+    is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and
+    charcoal trousers. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    At same left service bay the clear lower shutter now raised, one blue lamp glowing above fixed number 4 sign.
+    Clerk in russet apron comes into view behind opening. Only the figures named in this shot appear. Keep story-defining
+    faces and objects in the upper half or center. Natural connected limbs, two arms and two hands per person.
+    No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: &id001
+    - neighbor
+    - clerk
+    location: a Japanese municipal hall with one temporarily closed glass service window
+    time: late morning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Modest Japanese municipal hall with two glass service bays. One near left bay labeled only by simple exact
+      digit 4, with fixed one blue lamp over it and removable clear lower shutter. Right bay is deeper, low contrast
+      and no numbers visible. The left bay is closed and lamp off early, then open with lamp lit bright blue;
+      one pale cream bench and one off-white document envelope.
+    carry_over:
+    - 原來左邊 4 號窗口上方的燈亮了，玻璃口已打開。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: いいえ。
+      romaji: Iie.
+      space_after: true
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 窓口
+      romaji: madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いいえ。ひだりのまどぐちです。
+    romaji: Iie. Hidari no madoguchi desu.
+    translation_zh_tw: 不是，是左邊的窗口。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 同じ
+      romaji: Onaji
+      reading: おなじ
+      space_after: true
+    - text: 四番
+      romaji: yonban
+      reading: よんばん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 窓口
+      romaji: madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おなじよんばんのまどぐちです。
+    romaji: Onaji yonban no madoguchi desu.
+    translation_zh_tw: 還是原本的 4 號窗口。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓口
+      romaji: madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 開いて
+      romaji: aite
+      reading: あいて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: いまはまどぐちがあいています。
+    romaji: Ima wa madoguchi ga aite imasu.
+    translation_zh_tw: 現在窗口打開了。
+- id: s07
+  image: images/0393/s07.webp
+  visual_zh_tw: 女士看一眼 4 號牌，站起來走回亮燈窗口。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Modest Japanese municipal hall with two glass service bays. One near
+    left bay labeled only by simple exact digit 4, with fixed one blue lamp over it and removable clear lower
+    shutter. Right bay is deeper, low contrast and no numbers visible. The left bay is closed and lamp off early,
+    then open with lamp lit bright blue; one pale cream bench and one off-white document envelope. The neighbor
+    is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and
+    charcoal trousers. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    Visitor walks from empty seat toward same now open left bay, envelope at chest level, one blue lamp and exact
+    digit 4 ahead. Only the figures named in this shot appear. Keep story-defining faces and objects in the upper
+    half or center. Natural connected limbs, two arms and two hands per person. No visible letters, captions,
+    watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese municipal hall with one temporarily closed glass service window
+    time: late morning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Modest Japanese municipal hall with two glass service bays. One near left bay labeled only by simple exact
+      digit 4, with fixed one blue lamp over it and removable clear lower shutter. Right bay is deeper, low contrast
+      and no numbers visible. The left bay is closed and lamp off early, then open with lamp lit bright blue;
+      one pale cream bench and one off-white document envelope.
+    carry_over:
+    - 女士看一眼 4 號牌，站起來走回亮燈窗口。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 番号
+      romaji: Bangō
+      reading: ばんごう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 立ちます。
+      romaji: tachimasu.
+      reading: たちます
+    spoken: ばんごうをみて、いすからたちます。
+    romaji: Bangō o mite, isu kara tachimasu.
+    translation_zh_tw: 她確認號碼後從椅子站起來。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 書類
+      romaji: Shorui
+      reading: しょるい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 四番
+      romaji: yonban
+      reading: よんばん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 窓口
+      romaji: madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: しょるいをもって、よんばんのまどぐちへいきます。
+    romaji: Shorui o motte, yonban no madoguchi e ikimasu.
+    translation_zh_tw: 拿著文件走到 4 號窗口。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 窓口
+      romaji: Madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 止まります。
+      romaji: tomarimasu.
+      reading: とまります
+    spoken: まどぐちのまえでとまります。
+    romaji: Madoguchi no mae de tomarimasu.
+    translation_zh_tw: 她在窗口前停下。
+- id: s08
+  image: images/0393/s08.webp
+  visual_zh_tw: 工作人員從亮燈的窗口裡接過文件，女士點頭。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Modest Japanese municipal hall with two glass service bays. One near
+    left bay labeled only by simple exact digit 4, with fixed one blue lamp over it and removable clear lower
+    shutter. Right bay is deeper, low contrast and no numbers visible. The left bay is closed and lamp off early,
+    then open with lamp lit bright blue; one pale cream bench and one off-white document envelope. The neighbor
+    is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and
+    charcoal trousers. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    One clerk receives white papers from older woman through open glass opening, small blue lamp still glowing
+    at upper edge, two natural attached hands visible only as needed. Only the figures named in this shot appear.
+    Keep story-defining faces and objects in the upper half or center. Natural connected limbs, two arms and two
+    hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters: *id001
+    location: a Japanese municipal hall with one temporarily closed glass service window
+    time: late morning
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Modest Japanese municipal hall with two glass service bays. One near left bay labeled only by simple exact
+      digit 4, with fixed one blue lamp over it and removable clear lower shutter. Right bay is deeper, low contrast
+      and no numbers visible. The left bay is closed and lamp off early, then open with lamp lit bright blue;
+      one pale cream bench and one off-white document envelope.
+    carry_over:
+    - 工作人員從亮燈的窗口裡接過文件，女士點頭。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 書類
+      romaji: shorui
+      reading: しょるい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 渡します。
+      romaji: watashimasu.
+      reading: わたします
+    spoken: おんなのひとはしょるいをわたします。
+    romaji: Onnanohito wa shorui o watashimasu.
+    translation_zh_tw: 女士把文件交了出去。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 窓口
+      romaji: Madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 書類
+      romaji: shorui
+      reading: しょるい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: まどぐちのひとはしょるいをみます。
+    romaji: Madoguchi no hito wa shorui o mimasu.
+    translation_zh_tw: 窗口人員看看這份文件。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: ランプ
+      romaji: ranpu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 点いて
+      romaji: tsuite
+      reading: ついて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: あおいランプはついています。
+    romaji: Aoi ranpu wa tsuite imasu.
+    translation_zh_tw: 藍燈仍然亮著。

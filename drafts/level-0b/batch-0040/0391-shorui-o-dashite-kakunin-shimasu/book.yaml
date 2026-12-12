@@ -1,0 +1,974 @@
+schema_version: 3
+id: 0391
+batch: batch-0040
+level: 0B
+slug: shorui-o-dashite-kakunin-shimasu
+title: 書類を 出して、見ます
+summary_zh_tw: 米娜到市公所後從提袋取出書類，看看上面是不是自己的名字。她接著拿一張號碼牌，在等候區坐下，等到自己的號碼才帶書類去窗口。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 書類
+  lemma: 書類
+  reading: しょるい
+  romaji: shorui
+  translation_zh_tw: 文件
+  scene_id: s01
+  spans:
+  - text: 書類
+    romaji: shorui
+    reading: しょるい
+- surface: 番号
+  lemma: 番号
+  reading: ばんごう
+  romaji: bangō
+  translation_zh_tw: 號碼
+  scene_id: s04
+  spans:
+  - text: 番号
+    romaji: bangō
+    reading: ばんごう
+- surface: 窓口
+  lemma: 窓口
+  reading: まどぐち
+  romaji: madoguchi
+  translation_zh_tw: 窗口
+  scene_id: s06
+  spans:
+  - text: 窓口
+    romaji: madoguchi
+    reading: まどぐち
+- surface: 待ちます
+  lemma: 待つ
+  reading: まちます
+  romaji: machimasu
+  translation_zh_tw: 等待
+  scene_id: s05
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+- surface: 名前
+  lemma: 名前
+  reading: なまえ
+  romaji: namae
+  translation_zh_tw: 名字
+  scene_id: s03
+  spans:
+  - text: 名前
+    romaji: namae
+    reading: なまえ
+lexical_exceptions:
+- lemma: 市役所
+  reason: 入口、等候椅與玻璃窗口屬於同一座市公所。
+  supporting_scene_ids:
+  - s01
+  - s02
+- lemma: 番号札
+  reason: 一張印有數字 3 的白牌，一直留在米娜手中。
+  supporting_scene_ids:
+  - s04
+  - s05
+  - s06
+  - s07
+- lemma: 三番
+  reason: 白牌與窗口上方小螢幕都顯示 3。
+  supporting_scene_ids:
+  - s04
+  - s06
+  - s07
+- lemma: 書類
+  reason: 同一張白表格從淡藍夾中取出，最後交給窗口人員。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s07
+  - s08
+- lemma: 窓口
+  reason: 工作人員最後在同一個玻璃窗口接過書類。
+  supporting_scene_ids:
+  - s06
+  - s07
+  - s08
+- lemma: ファイル
+  reason: 米娜拿著的淡藍文件夾從準備處帶到窗口。
+  supporting_scene_ids:
+  - s03
+  - s05
+  - s07
+  - s08
+- lemma: 機械
+  reason: 準備桌旁有一台能取號碼牌的機器。
+  supporting_scene_ids:
+  - s04
+- lemma: ひざ
+  reason: 米娜坐下後把淡藍夾平放在膝上。
+  supporting_scene_ids:
+  - s05
+scenes:
+- id: s01
+  image: images/0391/s01.webp
+  visual_zh_tw: 米娜提著袋子，在市公所入口看見裡面的等候椅。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Original Japanese municipal hall with pale wood desk, cream waiting
+    chairs and one glass public service window. Mina carries one light blue folder containing one anonymized white
+    form. One small white ticket marked exactly 3, and the number display only shows a clear 3 when she is called.
+    No personal text anywhere. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark
+    brown hair, a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Quiet lobby with
+    glass and birch materials. Mina walks in with brown crossbody bag and can see empty cream waiting chairs,
+    no ticket or forms visible yet. Only the figures named in this shot appear. Keep story-defining faces and
+    objects in the upper half or center. Natural connected limbs, two arms and two hands per person. No visible
+    letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - mina
+    location: a Japanese municipal hall waiting area and service window
+    time: a quiet weekday morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Original Japanese municipal hall with pale wood desk, cream waiting chairs and one glass public service
+      window. Mina carries one light blue folder containing one anonymized white form. One small white ticket
+      marked exactly 3, and the number display only shows a clear 3 when she is called. No personal text anywhere.
+    carry_over:
+    - 米娜提著袋子，在市公所入口看見裡面的等候椅。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝、
+      romaji: asa,
+      reading: あさ
+      space_after: true
+    - text: 市役所
+      romaji: shiyakusho
+      reading: しやくしょ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ミナはあさ、しやくしょにきました。
+    romaji: Mina wa asa, shiyakusho ni kimashita.
+    translation_zh_tw: 米娜早上來到市公所。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 書類
+      romaji: shorui
+      reading: しょるい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ミナのかばんにしょるいがあります。
+    romaji: Mina no kaban ni shorui ga arimasu.
+    translation_zh_tw: 她包包裡有文件。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 入り口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いりぐちのちかくにつくえがあります。
+    romaji: Iriguchi no chikaku ni tsukue ga arimasu.
+    translation_zh_tw: 入口附近有一張桌。
+- id: s02
+  image: images/0391/s02.webp
+  visual_zh_tw: 米娜把淡藍文件夾放到桌上，從裡面取出白色文件。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Original Japanese municipal hall with pale wood desk, cream waiting
+    chairs and one glass public service window. Mina carries one light blue folder containing one anonymized white
+    form. One small white ticket marked exactly 3, and the number display only shows a clear 3 when she is called.
+    No personal text anywhere. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark
+    brown hair, a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Medium close-up
+    Mina by birch preparation desk taking one anonymous white form from pale blue folder on desk, one natural
+    attached hand moves paper while other rests on folder. Only the figures named in this shot appear. Keep story-defining
+    faces and objects in the upper half or center. Natural connected limbs, two arms and two hands per person.
+    No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - mina
+    location: a Japanese municipal hall waiting area and service window
+    time: a quiet weekday morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Original Japanese municipal hall with pale wood desk, cream waiting chairs and one glass public service
+      window. Mina carries one light blue folder containing one anonymized white form. One small white ticket
+      marked exactly 3, and the number display only shows a clear 3 when she is called. No personal text anywhere.
+    carry_over:
+    - 米娜把淡藍文件夾放到桌上，從裡面取出白色文件。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 止まります。
+      romaji: tomarimasu.
+      reading: とまります
+    spoken: ミナはつくえのまえでとまります。
+    romaji: Mina wa tsukue no mae de tomarimasu.
+    translation_zh_tw: 米娜在桌前停下。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 書類
+      romaji: Shorui
+      reading: しょるい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出して、
+      romaji: dashite,
+      reading: だして
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: しょるいをだして、つくえのうえにおきます。
+    romaji: Shorui o dashite, tsukue no ue ni okimasu.
+    translation_zh_tw: 從袋裡取出文件，放到桌上。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 書類
+      romaji: shorui
+      reading: しょるい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 一枚
+      romaji: ichimai
+      reading: いちまい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: しろいしょるいはいちまいです。
+    romaji: Shiroi shorui wa ichimai desu.
+    translation_zh_tw: 白色文件有一張。
+- id: s03
+  image: images/0391/s03.webp
+  visual_zh_tw: 米娜對著文件上方的名字欄看一眼，文件放回藍夾。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Original Japanese municipal hall with pale wood desk, cream waiting
+    chairs and one glass public service window. Mina carries one light blue folder containing one anonymized white
+    form. One small white ticket marked exactly 3, and the number display only shows a clear 3 when she is called.
+    No personal text anywhere. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark
+    brown hair, a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Close over shoulder
+    to a clean white form on top of pale blue folder, top small anonymous stroke where a name goes. No personal
+    information. Mina looks toward it. Only the figures named in this shot appear. Keep story-defining faces and
+    objects in the upper half or center. Natural connected limbs, two arms and two hands per person. No visible
+    letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - mina
+    location: a Japanese municipal hall waiting area and service window
+    time: a quiet weekday morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Original Japanese municipal hall with pale wood desk, cream waiting chairs and one glass public service
+      window. Mina carries one light blue folder containing one anonymized white form. One small white ticket
+      marked exactly 3, and the number display only shows a clear 3 when she is called. No personal text anywhere.
+    carry_over:
+    - 米娜對著文件上方的名字欄看一眼，文件放回藍夾。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 書類
+      romaji: Shorui
+      reading: しょるい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 名前
+      romaji: namae
+      reading: なまえ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しょるいのうえになまえがあります。
+    romaji: Shorui no ue ni namae ga arimasu.
+    translation_zh_tw: 文件上方有名字。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 名前
+      romaji: namae
+      reading: なまえ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ミナのなまえです。
+    romaji: Mina no namae desu.
+    translation_zh_tw: 是米娜的名字。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 書類
+      romaji: Shorui
+      reading: しょるい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: ファイル
+      romaji: fairu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: しょるいをあおいファイルにいれます。
+    romaji: Shorui o aoi fairu ni iremasu.
+    translation_zh_tw: 再把文件放進藍色資料夾。
+- id: s04
+  image: images/0391/s04.webp
+  visual_zh_tw: 米娜從桌旁的小機器拿到一張有數字 3 的號碼牌。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Original Japanese municipal hall with pale wood desk, cream waiting
+    chairs and one glass public service window. Mina carries one light blue folder containing one anonymized white
+    form. One small white ticket marked exactly 3, and the number display only shows a clear 3 when she is called.
+    No personal text anywhere. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark
+    brown hair, a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. One small ticket
+    dispenser on birch side pedestal, one small white card with clear printed digit 3 in Mina’s natural hand,
+    blue folder held under her other arm. No additional digits or letters. Only the figures named in this shot
+    appear. Keep story-defining faces and objects in the upper half or center. Natural connected limbs, two arms
+    and two hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - mina
+    location: a Japanese municipal hall waiting area and service window
+    time: a quiet weekday morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Original Japanese municipal hall with pale wood desk, cream waiting chairs and one glass public service
+      window. Mina carries one light blue folder containing one anonymized white form. One small white ticket
+      marked exactly 3, and the number display only shows a clear 3 when she is called. No personal text anywhere.
+    carry_over:
+    - 米娜從桌旁的小機器拿到一張有數字 3 的號碼牌。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 機械
+      romaji: kikai
+      reading: きかい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえのそばにちいさいきかいがあります。
+    romaji: Tsukue no soba ni chiisai kikai ga arimasu.
+    translation_zh_tw: 桌旁有台小機器。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 番号札
+      romaji: bangōsatsu
+      reading: ばんごうさつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: ミナはばんごうさつをとります。
+    romaji: Mina wa bangōsatsu o torimasu.
+    translation_zh_tw: 米娜拿一張號碼牌。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 番号札
+      romaji: Bangōsatsu
+      reading: ばんごうさつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 番号
+      romaji: bangō
+      reading: ばんごう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 三番
+      romaji: sanban
+      reading: さんばん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ばんごうさつのばんごうはさんばんです。
+    romaji: Bangōsatsu no bangō wa sanban desu.
+    translation_zh_tw: 號碼牌是 3 號。
+- id: s05
+  image: images/0391/s05.webp
+  visual_zh_tw: 米娜在米色椅子坐下，把淡藍夾放在腿上。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Original Japanese municipal hall with pale wood desk, cream waiting
+    chairs and one glass public service window. Mina carries one light blue folder containing one anonymized white
+    form. One small white ticket marked exactly 3, and the number display only shows a clear 3 when she is called.
+    No personal text anywhere. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark
+    brown hair, a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Quiet side view
+    seated apart on bench of cream waiting chairs, blue folder flat on lap, white number ticket steady in her
+    hand, service window farther out of focus. Only the figures named in this shot appear. Keep story-defining
+    faces and objects in the upper half or center. Natural connected limbs, two arms and two hands per person.
+    No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - mina
+    location: a Japanese municipal hall waiting area and service window
+    time: a quiet weekday morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Original Japanese municipal hall with pale wood desk, cream waiting chairs and one glass public service
+      window. Mina carries one light blue folder containing one anonymized white form. One small white ticket
+      marked exactly 3, and the number display only shows a clear 3 when she is called. No personal text anywhere.
+    carry_over:
+    - 米娜在米色椅子坐下，把淡藍夾放在腿上。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って、
+      romaji: suwatte,
+      reading: すわって
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: ミナはいすにすわって、まちます。
+    romaji: Mina wa isu ni suwatte, machimasu.
+    translation_zh_tw: 米娜坐到椅子上等候。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: ファイル
+      romaji: fairu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ひざ
+      romaji: hiza
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あおいファイルはひざのうえにあります。
+    romaji: Aoi fairu wa hiza no ue ni arimasu.
+    translation_zh_tw: 藍色資料夾放在膝上。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 番号札
+      romaji: Bangōsatsu
+      reading: ばんごうさつ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ばんごうさつはみぎのてにあります。
+    romaji: Bangōsatsu wa migi no te ni arimasu.
+    translation_zh_tw: 號碼牌在右手裡。
+- id: s06
+  image: images/0391/s06.webp
+  visual_zh_tw: 窗口上方顯示 3，米娜抬頭看向數字。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Original Japanese municipal hall with pale wood desk, cream waiting
+    chairs and one glass public service window. Mina carries one light blue folder containing one anonymized white
+    form. One small white ticket marked exactly 3, and the number display only shows a clear 3 when she is called.
+    No personal text anywhere. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark
+    brown hair, a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. View across public
+    hall from side of Mina’s seated profile, glass counter and a small display above it containing single crisp
+    digit 3. No other numbers or readable words. Folder is on her lap. Only the figures named in this shot appear.
+    Keep story-defining faces and objects in the upper half or center. Natural connected limbs, two arms and two
+    hands per person. No visible letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - mina
+    location: a Japanese municipal hall waiting area and service window
+    time: a quiet weekday morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Original Japanese municipal hall with pale wood desk, cream waiting chairs and one glass public service
+      window. Mina carries one light blue folder containing one anonymized white form. One small white ticket
+      marked exactly 3, and the number display only shows a clear 3 when she is called. No personal text anywhere.
+    carry_over:
+    - 窗口上方顯示 3，米娜抬頭看向數字。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 窓口
+      romaji: Madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 番号
+      romaji: bangō
+      reading: ばんごう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: まどぐちのうえにばんごうがでます。
+    romaji: Madoguchi no ue ni bangō ga demasu.
+    translation_zh_tw: 窗口上方出現號碼。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 番号
+      romaji: bangō
+      reading: ばんごう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: 立ちます。
+      romaji: tachimasu.
+      reading: たちます
+    spoken: ミナはばんごうをみて、たちます。
+    romaji: Mina wa bangō o mite, tachimasu.
+    translation_zh_tw: 米娜看到號碼就站起來。
+  - id: s06-l03
+    speaker: mina
+    spans:
+    - text: 三番
+      romaji: Sanban
+      reading: さんばん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 私
+      romaji: watakushi
+      reading: わたくし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 番号
+      romaji: bangō
+      reading: ばんごう
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: さんばんはわたくしのばんごうです。
+    romaji: Sanban wa watakushi no bangō desu.
+    translation_zh_tw: 3 號是我的號碼。
+- id: s07
+  image: images/0391/s07.webp
+  visual_zh_tw: 米娜拿起資料夾和 3 號牌，走到玻璃窗口前。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Original Japanese municipal hall with pale wood desk, cream waiting
+    chairs and one glass public service window. Mina carries one light blue folder containing one anonymized white
+    form. One small white ticket marked exactly 3, and the number display only shows a clear 3 when she is called.
+    No personal text anywhere. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark
+    brown hair, a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Medium walking
+    view; one blue folder held at her side, white 3 ticket at chest height, single glass service window ahead.
+    Only Mina visible from public side. Only the figures named in this shot appear. Keep story-defining faces
+    and objects in the upper half or center. Natural connected limbs, two arms and two hands per person. No visible
+    letters, captions, watermarks or logos.
+  continuity:
+    characters:
+    - mina
+    location: a Japanese municipal hall waiting area and service window
+    time: a quiet weekday morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Original Japanese municipal hall with pale wood desk, cream waiting chairs and one glass public service
+      window. Mina carries one light blue folder containing one anonymized white form. One small white ticket
+      marked exactly 3, and the number display only shows a clear 3 when she is called. No personal text anywhere.
+    carry_over:
+    - 米娜拿起資料夾和 3 號牌，走到玻璃窗口前。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: ファイル
+      romaji: fairu
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 番号札
+      romaji: bangōsatsu
+      reading: ばんごうさつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: あおいファイルとばんごうさつをもちます。
+    romaji: Aoi fairu to bangōsatsu o mochimasu.
+    translation_zh_tw: 她拿好藍色資料夾和號碼牌。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓口
+      romaji: madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ミナはまどぐちへあるきます。
+    romaji: Mina wa madoguchi e arukimasu.
+    translation_zh_tw: 米娜走向窗口。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 窓口
+      romaji: Madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 止まります。
+      romaji: tomarimasu.
+      reading: とまります
+    spoken: まどぐちのまえでとまります。
+    romaji: Madoguchi no mae de tomarimasu.
+    translation_zh_tw: 她在窗口前停下。
+- id: s08
+  image: images/0391/s08.webp
+  visual_zh_tw: 米娜從淡藍夾拿出白色文件，透過窗口交給工作人員。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Original Japanese municipal hall with pale wood desk, cream waiting
+    chairs and one glass public service window. Mina carries one light blue folder containing one anonymized white
+    form. One small white ticket marked exactly 3, and the number display only shows a clear 3 when she is called.
+    No personal text anywhere. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark
+    brown hair, a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. The clerk is
+    a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Clerk behind glass opening, Mina
+    passes exactly one white form at counter level with blue folder still in her other hand. Both hands connected,
+    no personal data. Only the figures named in this shot appear. Keep story-defining faces and objects in the
+    upper half or center. Natural connected limbs, two arms and two hands per person. No visible letters, captions,
+    watermarks or logos.
+  continuity:
+    characters:
+    - mina
+    - clerk
+    location: a Japanese municipal hall waiting area and service window
+    time: a quiet weekday morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Original Japanese municipal hall with pale wood desk, cream waiting chairs and one glass public service
+      window. Mina carries one light blue folder containing one anonymized white form. One small white ticket
+      marked exactly 3, and the number display only shows a clear 3 when she is called. No personal text anywhere.
+    carry_over:
+    - 米娜從淡藍夾拿出白色文件，透過窗口交給工作人員。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ファイル
+      romaji: fairu
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 書類
+      romaji: shorui
+      reading: しょるい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: ミナはファイルからしょるいをだします。
+    romaji: Mina wa fairu kara shorui o dashimasu.
+    translation_zh_tw: 米娜從夾子裡拿出文件。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 書類
+      romaji: Shorui
+      reading: しょるい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 窓口
+      romaji: madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 渡します。
+      romaji: watashimasu.
+      reading: わたします
+    spoken: しょるいをまどぐちのひとにわたします。
+    romaji: Shorui o madoguchi no hito ni watashimasu.
+    translation_zh_tw: 把文件交給窗口人員。
+  - id: s08-l03
+    speaker: mina
+    spans:
+    - text: 私
+      romaji: Watakushi
+      reading: わたくし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 書類
+      romaji: shorui
+      reading: しょるい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: わたくしのしょるいです。
+    romaji: Watakushi no shorui desu.
+    translation_zh_tw: 這是我的文件。
