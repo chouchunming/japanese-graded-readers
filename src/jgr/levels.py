@@ -43,6 +43,7 @@ class LevelProfile(FrozenModel):
     require_visual_support: bool
     require_romaji: bool
     require_kanji_readings: bool
+    warn_repeated_scene_openings: bool = True
     romanization_system: Literal["modified_hepburn"]
     vocabulary_count: CountRange
     allowed_speakers: tuple[str, ...]

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from argparse import ArgumentParser
 from collections import defaultdict
 from pathlib import Path
@@ -9,15 +10,21 @@ from jgr.models import BookSpec
 
 
 def render_indexes(library: Path) -> dict[Path, str]:
-    groups: dict[int, list[tuple[BookSpec, Path]]] = defaultdict(list)
+    groups: dict[tuple[str, int], list[tuple[BookSpec, Path]]] = defaultdict(list)
     seen: set[str] = set()
     for source in sorted(library.rglob("book.yaml")):
         book = load_book(source)
         directory = library / f"level-{book.level.lower()}" / book.batch / f"{book.id}-{book.slug}"
         if source.parent != directory or book.id in seen:
             raise ValueError(f"Unexpected book path or duplicate ID: {source}")
+        prefix = "S" if book.level.casefold() == "start" else ""
+        if not re.fullmatch(rf"{prefix}[0-9]{{4}}", book.id):
+            raise ValueError(f"Unexpected book ID for {book.level}: {book.id}")
+        number = int(book.id.removeprefix(prefix))
+        if number == 0:
+            raise ValueError(f"Book ID must start at one: {source}")
         seen.add(book.id)
-        groups[(int(book.id) - 1) // 100].append((book, directory))
+        groups[prefix, (number - 1) // 100].append((book, directory))
 
     overview = [
         "# 日文分級讀本", "",
@@ -25,11 +32,12 @@ def render_indexes(library: Path) -> dict[Path, str]:
         "| 書號 | 級別 | 冊數 |", "| --- | --- | ---: |",
     ]
     pages = {}
-    for group, entries in sorted(groups.items()):
+    for prefix, group in sorted(groups, key=lambda key: (key[0] != "S", key[1])):
+        entries = groups[prefix, group]
         entries.sort(key=lambda entry: entry[0].id)
         first, last = entries[0][0].id, entries[-1][0].id
         label = f"{first}–{last}"
-        index = Path("index") / f"{group * 100 + 1:04d}-{(group + 1) * 100:04d}.md"
+        index = Path("index") / f"{prefix}{group * 100 + 1:04d}-{prefix}{(group + 1) * 100:04d}.md"
         levels = "、".join(sorted({book.level for book, _ in entries}))
         overview.append(f"| [{label}]({index.as_posix()}) | {levels} | {len(entries)} |")
 

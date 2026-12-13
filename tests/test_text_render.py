@@ -432,6 +432,29 @@ def test_guided_schema_three_frame_centres_romaji_under_every_unit(
                     )
 
 
+def test_picture_first_guided_panel_keeps_the_full_illustration(tmp_path: Path) -> None:
+    text_render = importlib.import_module("jgr.text_render")
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    bundle = FontBundle.from_project_root(PROJECT_ROOT)
+    scene = load_book(PROJECT_ROOT / "books/level-0a/batch-0001/0001-asa-desu/book.yaml").scenes[0]
+    source = tmp_path / "picture.png"
+    picture = Image.new("RGB", (1920, 1080), "#89A9C2")
+    ImageDraw.Draw(picture).rectangle((0, 900, 1920, 1080), fill="#A04050")
+    picture.save(source)
+    rendered = text_render.render_scene_frame(
+        scene,
+        active_line_id=scene.lines[0].id,
+        illustration_path=source,
+        output_path=tmp_path / "guided.png",
+        font_bundle=bundle,
+        profile=profile,
+        show_romaji=False,
+    )
+    assert rendered.visible_text == tuple(line.display_text for line in scene.lines)
+    with Image.open(rendered.path).convert("RGB") as image:
+        assert image.getpixel((960, 690)) == (160, 64, 80)
+
+
 def test_guided_active_and_inactive_colours_apply_to_all_three_rows(
     tmp_path: Path,
 ) -> None:

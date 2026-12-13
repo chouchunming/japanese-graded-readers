@@ -37,6 +37,8 @@
   and book validator before promoting it to canonical content.
 - Keep working drafts in `output/authoring/`. Store each reviewed manuscript and its exports under
   `books/level-*/batch-####/####-<slug>/` using the global IDs in the [library layout](docs/content/library-layout.md).
+- Level Start uses `books/level-start/batch-s####/S####-<slug>/` and the visual repetition pattern
+  in the [Level Start plan](docs/content/level-start-reader-plan.md).
 - After adding or updating books, export the affected batch and regenerate `books/README.md` and
   the numbered indexes with `uv run python scripts/update_book_index.py`.
 

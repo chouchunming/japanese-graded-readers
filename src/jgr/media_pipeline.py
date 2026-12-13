@@ -176,7 +176,7 @@ def _prepare_output_directory(directory: Path, *, approved_root: Path) -> None:
 
 
 def _diagnostic_book_id(book_dir: Path) -> str | None:
-    match = re.match(r"^(?P<book_id>[0-9]{4})(?:-|$)", book_dir.name)
+    match = re.match(r"^(?P<book_id>S?[0-9]{4})(?:-|$)", book_dir.name)
     return match.group("book_id") if match is not None else None
 
 
@@ -186,7 +186,7 @@ def _prepare_diagnostic_directories(
     book_id: str,
     artifact_version: MediaArtifactVersion,
 ) -> None:
-    if re.fullmatch(r"[0-9]{4}", book_id) is None:
+    if re.fullmatch(r"S?[0-9]{4}", book_id) is None:
         return
     diagnostic_root = artifact_root / "video" / book_id / artifact_version
     _prepare_output_directory(
@@ -529,6 +529,7 @@ def _render_frame(
             output_path=output_path,
             font_bundle=font_bundle,
             profile=profile,
+            show_romaji=book.level.casefold() != "start",
         )
     elif cue.kind == "listening_transition":
         render_intermission(output_path=output_path, font_bundle=font_bundle, profile=profile)

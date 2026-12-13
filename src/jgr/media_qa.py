@@ -449,6 +449,7 @@ def _validate_canonical_frames(
                         output_path=output_path,
                         font_bundle=evidence.font_bundle,
                         profile=profile,
+                        show_romaji=evidence.book.level.casefold() != "start",
                     )
                 elif cue.kind == "listening_story_line":
                     _, illustration = illustration_for(cue.scene_id)

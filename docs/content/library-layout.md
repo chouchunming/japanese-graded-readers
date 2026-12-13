@@ -4,10 +4,11 @@
 
 ## 各級讀本
 
-全系列共用四位數書號。每十個書號為一個目錄批次，批次號也延續全系列編號。例如 `1201` 是 `batch-0121` 的第一本。規劃範圍沿用 [Level 0–4 課程框架](level-0-to-4-curriculum-framework.md)及 [Level 0 子級規劃](level-0-1200-book-plan.md)。
+Level Start 使用 `S` 加四位數的書號，排在原本的四位數書號前。Level 0A–4 共用四位數書號。每十個書號為一個目錄批次，批次號也延續全系列編號。例如 `1201` 是 `batch-0121` 的第一本。規劃範圍沿用 [Level Start 規劃](level-start-reader-plan.md)、[Level 0–4 課程框架](level-0-to-4-curriculum-framework.md)及 [Level 0 子級規劃](level-0-1200-book-plan.md)。
 
 | 級別 | 規劃書號 | 批次 | 路徑 |
 | --- | --- | --- | --- |
+| Start | S0001 起 | s0001 起 | `books/level-start/` |
 | 0A | 0001–0300 | 0001–0030 | `books/level-0a/` |
 | 0B | 0301–0600 | 0031–0060 | `books/level-0b/` |
 | 0C | 0601–0900 | 0061–0090 | `books/level-0c/` |

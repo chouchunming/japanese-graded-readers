@@ -306,6 +306,7 @@ def render_scene_command(
         output_path=output_path,
         font_bundle=FontBundle.from_project_root(project_root),
         profile=load_video_profile(project_root / "config" / "video.yaml"),
+        show_romaji=book.level.casefold() != "start",
     )
     payload = {
         "book_id": book.id,

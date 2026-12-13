@@ -304,3 +304,27 @@ def test_schema_three_timeline_preserves_existing_cue_order_and_timing() -> None
     assert [cue.pass_name for cue in schema_three.cues] == [
         cue.pass_name for cue in existing.cues
     ]
+
+
+def test_level_start_keeps_a_picture_preview_in_each_story_scene() -> None:
+    timeline_module = importlib.import_module("jgr.timeline")
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    book = schema_three_book().model_copy(update={"level": "Start"})
+    timeline = timeline_module.build_timeline(
+        book,
+        {
+            "guided_story": story_audio_build("guided_story"),
+            "listening_story": story_audio_build("listening_story"),
+        },
+        vocabulary_audio_build(),
+        profile,
+        artifact_version="v8",
+    )
+    for pass_name in ("guided_story", "listening_story"):
+        for scene in book.scenes:
+            cues = [
+                cue for cue in timeline.story_cues
+                if cue.pass_name == pass_name and cue.scene_id == scene.id
+            ]
+            assert cues[0].audio_start_ms - cues[0].start_ms == 1500
+            assert cues[-1].end_ms - cues[0].start_ms >= 7200

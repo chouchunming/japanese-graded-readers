@@ -190,18 +190,25 @@ def render_scene_frame(
     output_path: Path,
     font_bundle: FontBundle,
     profile: VideoProfile,
+    show_romaji: bool = True,
 ) -> RenderedImage:
     if active_line_id not in {line.id for line in scene.lines}:
         raise ValueError(f"Unknown active line for {scene.id}: {active_line_id}")
-    canvas = _fit_canvas(illustration_path, (profile.width, profile.height))
-    overlay = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
-    overlay_draw = ImageDraw.Draw(overlay)
-    panel_top = 640
-    overlay_draw.rectangle(
-        (0, panel_top, profile.width, profile.height),
-        fill=(250, 246, 235, 238),
-    )
-    canvas = Image.alpha_composite(canvas, overlay)
+    if show_romaji:
+        canvas = _fit_canvas(illustration_path, (profile.width, profile.height))
+        overlay = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+        panel_top = 640
+        ImageDraw.Draw(overlay).rectangle(
+            (0, panel_top, profile.width, profile.height),
+            fill=(250, 246, 235, 238),
+        )
+        canvas = Image.alpha_composite(canvas, overlay)
+    else:
+        panel_top = 2 * profile.height // 3
+        picture_width = 2 * profile.width // 3
+        picture = _fit_canvas(illustration_path, (picture_width, panel_top))
+        canvas = Image.new("RGBA", (profile.width, profile.height), "#FAF6EB")
+        canvas.alpha_composite(picture, ((profile.width - picture_width) // 2, 0))
     draw = ImageDraw.Draw(canvas)
     if len(scene.lines) == 1:
         base_size, ruby_size, romaji_size = (48, 22, 20)
@@ -209,6 +216,8 @@ def render_scene_frame(
         base_size, ruby_size, romaji_size = (40, 18, 18)
     else:
         base_size, ruby_size, romaji_size = (34, 15, 16)
+    if not show_romaji:
+        base_size += 12
     base_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=base_size)
     ruby_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=ruby_size)
     romaji_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=romaji_size)
@@ -226,7 +235,7 @@ def render_scene_frame(
     for line in scene.lines:
         color = "#9A4E2E" if line.id == active_line_id else "#34383A"
         visible_text.append(line.display_text)
-        if line.romaji is not None and all(span.romaji is not None for span in line.spans):
+        if show_romaji and line.romaji is not None and all(span.romaji is not None for span in line.spans):
             alignment_layout = layout_alignment_spans(
                 line.spans,
                 fonts=alignment_fonts,
@@ -294,7 +303,7 @@ def render_scene_frame(
             )[3]
             for span in placed
         )
-        if line.romaji is not None:
+        if show_romaji and line.romaji is not None:
             romaji_y = line_bottom + 8
             draw.text(
                 (start_x, romaji_y),

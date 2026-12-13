@@ -27,7 +27,7 @@ LEMMA_ALIASES = {
     "おいしい": "美味しい",
 }
 ROMAJI_PATTERN = re.compile(r"[A-Za-zĀĪŪĒŌāīūēō'.,!? -]+")
-BEGINNER_ROMAJI_LEVEL_PATTERN = re.compile(r"[01][A-D]", re.IGNORECASE)
+BEGINNER_ROMAJI_LEVEL_PATTERN = re.compile(r"Start|[01][A-D]", re.IGNORECASE)
 
 
 def beginner_level_requires_romaji(level: str) -> bool:
@@ -438,7 +438,7 @@ def validate_book(book: BookSpec, profile: LevelProfile) -> ValidationReport:
                     )
                 )
 
-        if scene.lines:
+        if scene.lines and profile.warn_repeated_scene_openings:
             openings.append((scene_path, _first_sentence(scene.lines[0])))
         for line_index, line in enumerate(scene.lines):
             line_path = f"{scene_path}.lines[{line_index}]"

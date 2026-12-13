@@ -120,6 +120,9 @@ def _append_story_pass(
     lead_ms = _milliseconds(profile.line_lead_seconds)
     tail_ms = _milliseconds(profile.line_tail_seconds)
     scene_min_ms = _milliseconds(profile.scene_min_seconds)
+    picture_first = book.level.casefold() == "start"
+    if picture_first:
+        scene_min_ms = 7200
     kind: CueKind = (
         "guided_story_line" if pass_name == "guided_story" else "listening_story_line"
     )
@@ -128,10 +131,10 @@ def _append_story_pass(
     for scene in book.scenes:
         scene_start = cursor
         scene_cues: list[TimelineCue] = []
-        for line in scene.lines:
+        for line_index, line in enumerate(scene.lines):
             audio_line = audio_by_id[line.id]
             audio_duration_ms = _milliseconds(audio_line.duration_seconds)
-            audio_start = cursor + lead_ms
+            audio_start = cursor + (1500 if picture_first and line_index == 0 else lead_ms)
             audio_end = audio_start + audio_duration_ms
             end = audio_end + tail_ms
             scene_cues.append(
