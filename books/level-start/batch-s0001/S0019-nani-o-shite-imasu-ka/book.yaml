@@ -1,0 +1,442 @@
+schema_version: 3
+id: S0019
+batch: batch-s0001
+level: Start
+slug: nani-o-shite-imasu-ka
+title: なにを していますか
+summary_zh_tw: 米娜在不同的地方碰到健。每次都用同一句話問他在做什麼，再從健手邊的東西看出答案。
+speakers:
+- mina
+- ken
+vocabulary:
+- surface: しています
+  reading: しています
+  romaji: shite imasu
+  lemma: する
+  translation_zh_tw: 正在做
+  scene_id: s01
+  spans:
+  - text: して
+    romaji: shite
+    space_after: true
+  - text: います
+    romaji: imasu
+- surface: おにぎり
+  reading: おにぎり
+  romaji: onigiri
+  lemma: おにぎり
+  translation_zh_tw: 飯糰
+  scene_id: s01
+  spans:
+  - text: おにぎり
+    romaji: onigiri
+- surface: かたづけています
+  reading: かたづけています
+  romaji: katazukete imasu
+  lemma: 片付ける
+  translation_zh_tw: 正在收拾
+  scene_id: s02
+  spans:
+  - text: かたづけて
+    romaji: katazukete
+    space_after: true
+  - text: います
+    romaji: imasu
+- surface: よんでいます
+  reading: よんでいます
+  romaji: yonde imasu
+  lemma: 読む
+  translation_zh_tw: 正在讀
+  scene_id: s03
+  spans:
+  - text: よんで
+    romaji: yonde
+    space_after: true
+  - text: います
+    romaji: imasu
+- surface: かいています
+  reading: かいています
+  romaji: kaite imasu
+  lemma: 書く
+  translation_zh_tw: 正在寫
+  scene_id: s05
+  spans:
+  - text: かいて
+    romaji: kaite
+    space_after: true
+  - text: います
+    romaji: imasu
+- surface: おんがく
+  reading: おんがく
+  romaji: ongaku
+  lemma: 音楽
+  translation_zh_tw: 音樂
+  scene_id: s06
+  spans:
+  - text: おんがく
+    romaji: ongaku
+lexical_exceptions:
+- lemma: かたづける
+  reason: 健把摺好的毛巾放進收納籃，示範收拾的動作。
+  supporting_scene_ids:
+  - s02
+- lemma: おちゃ
+  reason: 前冊已出現的茶，在杯子裡看得見。
+  supporting_scene_ids:
+  - s04
+- lemma: のむ
+  reason: 從健把杯子送到嘴邊的畫面看出正在喝。
+  supporting_scene_ids:
+  - s04
+- lemma: かく
+  reason: 健握筆在紙上寫，動作與文字對應。
+  supporting_scene_ids:
+  - s05
+- lemma: きく
+  reason: 健戴著耳罩式耳機，提示正在聽音樂。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/S0019/s01.webp
+  visual_zh_tw: 廚房裡，健把三角飯糰拿到嘴邊。米娜站在另一側問他在做什麼。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    matte gouache, subtle paper grain, mature anatomy, uncluttered horizontal 16:9 framing with the key visual
+    clue in the upper two-thirds and a calm lower quarter. Keep faces legible and hands anatomically attached.
+    No lettering, logos, watermarks or speech balloons. Mina, a 29-year-old Japanese woman with side-parted
+    shoulder-length dark-brown hair, mustard cardigan and ivory top. Ken, a 31-year-old Japanese man with
+    short black hair, moss-green overshirt and beige T-shirt. In a bright apartment kitchen Ken raises a
+    triangle of white rice wrapped with a small nori strip to his open mouth. Mina looks toward him.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: kitchen counter
+    time: morning
+    character_details:
+    - Mina, a 29-year-old Japanese woman with side-parted shoulder-length dark-brown hair, mustard cardigan
+      and ivory top.
+    - Ken, a 31-year-old Japanese man with short black hair, moss-green overshirt and beige T-shirt.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: なに
+      romaji: nani
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: して
+      romaji: shite
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なにをしていますか。
+    romaji: nani o shite imasu ka.
+    translation_zh_tw: 你在做什麼？
+  - id: s01-l02
+    speaker: ken
+    spans:
+    - text: おにぎり
+      romaji: onigiri
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: たべて
+      romaji: tabete
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: おにぎりをたべています。
+    romaji: onigiri o tabete imasu.
+    translation_zh_tw: 我在吃飯糰。
+- id: s02
+  image: images/S0019/s02.webp
+  visual_zh_tw: 客廳裡，健把摺好的淡藍毛巾放進收納籃。米娜在門邊看著他。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    matte gouache, subtle paper grain, mature anatomy, uncluttered horizontal 16:9 framing with the key visual
+    clue in the upper two-thirds and a calm lower quarter. Keep faces legible and hands anatomically attached.
+    No lettering, logos, watermarks or speech balloons. Mina, a 29-year-old Japanese woman with side-parted
+    shoulder-length dark-brown hair, mustard cardigan and ivory top. Ken, a 31-year-old Japanese man with
+    short black hair, moss-green overshirt and beige T-shirt. Ken places one clean folded pale-blue towel
+    into a visible wicker storage basket on a low shelf. Mina looks over from the doorway.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: living room shelf
+    time: late morning
+    character_details:
+    - Mina, a 29-year-old Japanese woman with side-parted shoulder-length dark-brown hair, mustard cardigan
+      and ivory top.
+    - Ken, a 31-year-old Japanese man with short black hair, moss-green overshirt and beige T-shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: なに
+      romaji: nani
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: して
+      romaji: shite
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なにをしていますか。
+    romaji: nani o shite imasu ka.
+    translation_zh_tw: 你在做什麼？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: タオル
+      reading: たおる
+      romaji: taoru
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かたづけて
+      romaji: katazukete
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: たおるをかたづけています。
+    romaji: taoru o katazukete imasu.
+    translation_zh_tw: 我在收毛巾。
+- id: s03
+  image: images/S0019/s03.webp
+  visual_zh_tw: 健坐在庭園的長椅上，低頭讀攤開的書。米娜站在一旁。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    matte gouache, subtle paper grain, mature anatomy, uncluttered horizontal 16:9 framing with the key visual
+    clue in the upper two-thirds and a calm lower quarter. Keep faces legible and hands anatomically attached.
+    No lettering, logos, watermarks or speech balloons. Mina, a 29-year-old Japanese woman with side-parted
+    shoulder-length dark-brown hair, mustard cardigan and ivory top. Ken, a 31-year-old Japanese man with
+    short black hair, moss-green overshirt and beige T-shirt. Side view of Ken seated on a shady green garden
+    bench, looking down to read a wide open book on his lap. Mina stands beside him.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: garden bench
+    time: light afternoon
+    character_details:
+    - Mina, a 29-year-old Japanese woman with side-parted shoulder-length dark-brown hair, mustard cardigan
+      and ivory top.
+    - Ken, a 31-year-old Japanese man with short black hair, moss-green overshirt and beige T-shirt.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: なに
+      romaji: nani
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: して
+      romaji: shite
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なにをしていますか。
+    romaji: nani o shite imasu ka.
+    translation_zh_tw: 你在做什麼？
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: ほん
+      romaji: hon
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: よんで
+      romaji: yonde
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ほんをよんでいます。
+    romaji: hon o yonde imasu.
+    translation_zh_tw: 我在看書。
+- id: s04
+  image: images/S0019/s04.webp
+  visual_zh_tw: 健在茶屋的吧檯旁，拿起一只杯子喝茶。米娜坐在旁邊看著他。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    matte gouache, subtle paper grain, mature anatomy, uncluttered horizontal 16:9 framing with the key visual
+    clue in the upper two-thirds and a calm lower quarter. Keep faces legible and hands anatomically attached.
+    No lettering, logos, watermarks or speech balloons. Mina, a 29-year-old Japanese woman with side-parted
+    shoulder-length dark-brown hair, mustard cardigan and ivory top. Ken, a 31-year-old Japanese man with
+    short black hair, moss-green overshirt and beige T-shirt. At a tearoom counter Ken drinks Japanese green
+    tea from a low blue ceramic cup using one attached hand in profile. Mina sits at his side.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: teahouse counter
+    time: afternoon
+    character_details:
+    - Mina, a 29-year-old Japanese woman with side-parted shoulder-length dark-brown hair, mustard cardigan
+      and ivory top.
+    - Ken, a 31-year-old Japanese man with short black hair, moss-green overshirt and beige T-shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: なに
+      romaji: nani
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: して
+      romaji: shite
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なにをしていますか。
+    romaji: nani o shite imasu ka.
+    translation_zh_tw: 你在做什麼？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: おちゃ
+      romaji: ocha
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: のんで
+      romaji: nonde
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: おちゃをのんでいます。
+    romaji: ocha o nonde imasu.
+    translation_zh_tw: 我在喝茶。
+- id: s05
+  image: images/S0019/s05.webp
+  visual_zh_tw: 健在窗邊握著筆寫便條，桌上放著一張小紙。米娜站在旁邊看。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    matte gouache, subtle paper grain, mature anatomy, uncluttered horizontal 16:9 framing with the key visual
+    clue in the upper two-thirds and a calm lower quarter. Keep faces legible and hands anatomically attached.
+    No lettering, logos, watermarks or speech balloons. Mina, a 29-year-old Japanese woman with side-parted
+    shoulder-length dark-brown hair, mustard cardigan and ivory top. Ken, a 31-year-old Japanese man with
+    short black hair, moss-green overshirt and beige T-shirt. At a sunlit desk Ken writes a note in plain
+    ink using a pen in his own hand. Show one partially marked sheet of paper. Mina watches.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: window writing desk
+    time: late afternoon
+    character_details:
+    - Mina, a 29-year-old Japanese woman with side-parted shoulder-length dark-brown hair, mustard cardigan
+      and ivory top.
+    - Ken, a 31-year-old Japanese man with short black hair, moss-green overshirt and beige T-shirt.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: なに
+      romaji: nani
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: して
+      romaji: shite
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なにをしていますか。
+    romaji: nani o shite imasu ka.
+    translation_zh_tw: 你在做什麼？
+  - id: s05-l02
+    speaker: ken
+    spans:
+    - text: かいて
+      romaji: kaite
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: かいています。
+    romaji: kaite imasu.
+    translation_zh_tw: 我在寫字。
+- id: s06
+  image: images/S0019/s06.webp
+  visual_zh_tw: 傍晚，健戴著耳罩式耳機坐在椅子上，閉眼聽音樂。米娜從一旁轉過來看他。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    matte gouache, subtle paper grain, mature anatomy, uncluttered horizontal 16:9 framing with the key visual
+    clue in the upper two-thirds and a calm lower quarter. Keep faces legible and hands anatomically attached.
+    No lettering, logos, watermarks or speech balloons. Mina, a 29-year-old Japanese woman with side-parted
+    shoulder-length dark-brown hair, mustard cardigan and ivory top. Ken, a 31-year-old Japanese man with
+    short black hair, moss-green overshirt and beige T-shirt. Ken wears unmistakable over-ear headphones,
+    eyes peacefully closed in an evening living room, a small phone near him. Mina turns to him.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: living room armchair
+    time: evening
+    character_details:
+    - Mina, a 29-year-old Japanese woman with side-parted shoulder-length dark-brown hair, mustard cardigan
+      and ivory top.
+    - Ken, a 31-year-old Japanese man with short black hair, moss-green overshirt and beige T-shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: なに
+      romaji: nani
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: して
+      romaji: shite
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なにをしていますか。
+    romaji: nani o shite imasu ka.
+    translation_zh_tw: 你在做什麼？
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: おんがく
+      romaji: ongaku
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: きいて
+      romaji: kiite
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: おんがくをきいています。
+    romaji: ongaku o kiite imasu.
+    translation_zh_tw: 我在聽音樂。

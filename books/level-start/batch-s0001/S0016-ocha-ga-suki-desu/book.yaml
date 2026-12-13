@@ -1,0 +1,293 @@
+schema_version: 3
+id: S0016
+batch: batch-s0001
+level: Start
+slug: ocha-ga-suki-desu
+title: おちゃが すきです
+summary_zh_tw: 週末，雪和健從家裡走到街上的小店，一路說出自己喜歡的飲料和食物。最後兩人坐下來喝茶。
+speakers:
+- yuki
+- ken
+vocabulary:
+- surface: おちゃ
+  reading: おちゃ
+  romaji: ocha
+  lemma: お茶
+  translation_zh_tw: 茶
+  scene_id: s01
+  spans:
+  - text: おちゃ
+    romaji: ocha
+- surface: すき
+  reading: すき
+  romaji: suki
+  lemma: 好き
+  translation_zh_tw: 喜歡
+  scene_id: s01
+  spans:
+  - text: すき
+    romaji: suki
+- surface: ケーキ
+  reading: けーき
+  romaji: kēki
+  lemma: ケーキ
+  translation_zh_tw: 蛋糕
+  scene_id: s02
+  spans:
+  - text: ケーキ
+    reading: けーき
+    romaji: kēki
+- surface: コーヒー
+  reading: こーひー
+  romaji: kōhī
+  lemma: コーヒー
+  translation_zh_tw: 咖啡
+  scene_id: s03
+  spans:
+  - text: コーヒー
+    reading: こーひー
+    romaji: kōhī
+- surface: りんご
+  reading: りんご
+  romaji: ringo
+  lemma: 林檎
+  translation_zh_tw: 蘋果
+  scene_id: s04
+  spans:
+  - text: りんご
+    romaji: ringo
+- surface: パン
+  reading: ぱん
+  romaji: pan
+  lemma: パン
+  translation_zh_tw: 麵包
+  scene_id: s05
+  spans:
+  - text: パン
+    reading: ぱん
+    romaji: pan
+lexical_exceptions:
+- lemma: おちゃ
+  reason: 既有讀本常見的茶，用低茶杯裡看得見的綠茶提示全假名寫法。
+  supporting_scene_ids:
+  - s01
+  - s06
+- lemma: ケーキ
+  reason: 草莓蛋糕出現在甜點櫃的近處，作本頁唯一新詞。
+  supporting_scene_ids:
+  - s02
+scenes:
+- id: s01
+  image: images/S0016/s01.webp
+  visual_zh_tw: 雪在家裡坐在餐桌旁，微笑著看離自己最近的那杯熱綠茶，旁邊還有一杯水。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    matte gouache, subtle paper grain, mature anatomy, uncluttered horizontal 16:9 framing with the key visual
+    clue in the upper two-thirds and a calm lower quarter. Keep faces legible and hands anatomically attached.
+    No lettering, logos, watermarks or speech balloons. Yuki, a 30-year-old Japanese woman with a short dark
+    bob, pale-blue blouse and blue-gray coat or cardigan, cream tote outdoors. Yuki smiles toward a low handleless
+    ceramic cup of steaming green tea by an apartment window. A glass of water is farther from her.
+  continuity:
+    characters:
+    - yuki
+    location: apartment breakfast table
+    time: weekend morning
+    character_details:
+    - Yuki, a 30-year-old Japanese woman with a short dark bob, pale-blue blouse and blue-gray coat or cardigan,
+      cream tote outdoors.
+  lines:
+  - id: s01-l01
+    speaker: yuki
+    spans:
+    - text: おちゃ
+      romaji: ocha
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: すき
+      romaji: suki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おちゃがすきです。
+    romaji: ocha ga suki desu.
+    translation_zh_tw: 我喜歡茶。
+- id: s02
+  image: images/S0016/s02.webp
+  visual_zh_tw: 健在甜點櫃前看著一片草莓蛋糕，玻璃櫃另一頭放著一塊餅乾。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    matte gouache, subtle paper grain, mature anatomy, uncluttered horizontal 16:9 framing with the key visual
+    clue in the upper two-thirds and a calm lower quarter. Keep faces legible and hands anatomically attached.
+    No lettering, logos, watermarks or speech balloons. Ken, a 31-year-old Japanese man with short black
+    hair, moss-green overshirt and beige T-shirt. At a small pastry-shop glass case, Ken leans toward a vividly
+    recognizable slice of strawberry shortcake, with a single plain cookie farther away.
+  continuity:
+    characters:
+    - ken
+    location: neighborhood pastry shop
+    time: late morning
+    character_details:
+    - Ken, a 31-year-old Japanese man with short black hair, moss-green overshirt and beige T-shirt.
+  lines:
+  - id: s02-l01
+    speaker: ken
+    spans:
+    - text: ケーキ
+      reading: けーき
+      romaji: kēki
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: すき
+      romaji: suki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: けーきがすきです。
+    romaji: kēki ga suki desu.
+    translation_zh_tw: 我喜歡蛋糕。
+- id: s03
+  image: images/S0016/s03.webp
+  visual_zh_tw: 健坐在露天咖啡攤前，面前的白色馬克杯裡有深色咖啡，水杯放得比較遠。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    matte gouache, subtle paper grain, mature anatomy, uncluttered horizontal 16:9 framing with the key visual
+    clue in the upper two-thirds and a calm lower quarter. Keep faces legible and hands anatomically attached.
+    No lettering, logos, watermarks or speech balloons. Ken, a 31-year-old Japanese man with short black
+    hair, moss-green overshirt and beige T-shirt. At a leafy street coffee stall, Ken looks down at dark
+    coffee in a handled white cup and saucer. A pale glass of water is farther away.
+  continuity:
+    characters:
+    - ken
+    location: street coffee stall
+    time: late morning
+    character_details:
+    - Ken, a 31-year-old Japanese man with short black hair, moss-green overshirt and beige T-shirt.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: コーヒー
+      reading: こーひー
+      romaji: kōhī
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: すき
+      romaji: suki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: こーひーがすきです。
+    romaji: kōhī ga suki desu.
+    translation_zh_tw: 我喜歡咖啡。
+- id: s04
+  image: images/S0016/s04.webp
+  visual_zh_tw: 露天市場裡，雪看向一箱紅蘋果。旁邊的木箱裝著黃色的梨。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    matte gouache, subtle paper grain, mature anatomy, uncluttered horizontal 16:9 framing with the key visual
+    clue in the upper two-thirds and a calm lower quarter. Keep faces legible and hands anatomically attached.
+    No lettering, logos, watermarks or speech balloons. Yuki, a 30-year-old Japanese woman with a short dark
+    bob, pale-blue blouse and blue-gray coat or cardigan, cream tote outdoors. At the open-air produce stall
+    Yuki smiles toward the raised crate of red apples. Keep a neighboring crate of yellow pears secondary.
+  continuity:
+    characters:
+    - yuki
+    location: produce stall
+    time: midday
+    character_details:
+    - Yuki, a 30-year-old Japanese woman with a short dark bob, pale-blue blouse and blue-gray coat or cardigan,
+      cream tote outdoors.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: りんご
+      romaji: ringo
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: すき
+      romaji: suki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: りんごがすきです。
+    romaji: ringo ga suki desu.
+    translation_zh_tw: 我喜歡蘋果。
+- id: s05
+  image: images/S0016/s05.webp
+  visual_zh_tw: 健在烘焙店裡看著一條切開的金黃色吐司，檯面另一側有一顆小飯糰。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    matte gouache, subtle paper grain, mature anatomy, uncluttered horizontal 16:9 framing with the key visual
+    clue in the upper two-thirds and a calm lower quarter. Keep faces legible and hands anatomically attached.
+    No lettering, logos, watermarks or speech balloons. Ken, a 31-year-old Japanese man with short black
+    hair, moss-green overshirt and beige T-shirt. At a wood-fired bakery counter Ken selects a prominently
+    displayed sliced loaf of Japanese milk bread. A small rice ball is at the edge.
+  continuity:
+    characters:
+    - ken
+    location: wood-fired bakery
+    time: early afternoon
+    character_details:
+    - Ken, a 31-year-old Japanese man with short black hair, moss-green overshirt and beige T-shirt.
+  lines:
+  - id: s05-l01
+    speaker: ken
+    spans:
+    - text: パン
+      reading: ぱん
+      romaji: pan
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: すき
+      romaji: suki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ぱんがすきです。
+    romaji: pan ga suki desu.
+    translation_zh_tw: 我喜歡麵包。
+- id: s06
+  image: images/S0016/s06.webp
+  visual_zh_tw: 雪和健坐在看得見庭園的茶屋裡。雪面向健，兩人面前各放一杯綠茶。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    matte gouache, subtle paper grain, mature anatomy, uncluttered horizontal 16:9 framing with the key visual
+    clue in the upper two-thirds and a calm lower quarter. Keep faces legible and hands anatomically attached.
+    No lettering, logos, watermarks or speech balloons. Yuki, a 30-year-old Japanese woman with a short dark
+    bob, pale-blue blouse and blue-gray coat or cardigan, cream tote outdoors. Ken, a 31-year-old Japanese
+    man with short black hair, moss-green overshirt and beige T-shirt. Yuki and Ken sit by a wide view of
+    a tea garden with one low ceramic cup of visible green tea in front of each. Yuki turns toward Ken to
+    speak.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: garden tearoom
+    time: afternoon
+    character_details:
+    - Yuki, a 30-year-old Japanese woman with a short dark bob, pale-blue blouse and blue-gray coat or cardigan,
+      cream tote outdoors.
+    - Ken, a 31-year-old Japanese man with short black hair, moss-green overshirt and beige T-shirt.
+  lines:
+  - id: s06-l01
+    speaker: yuki
+    spans:
+    - text: おちゃ
+      romaji: ocha
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: すき
+      romaji: suki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おちゃがすきです。
+    romaji: ocha ga suki desu.
+    translation_zh_tw: 我喜歡茶。

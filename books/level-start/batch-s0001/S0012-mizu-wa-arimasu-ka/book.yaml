@@ -1,0 +1,439 @@
+schema_version: 3
+id: S0012
+batch: batch-s0001
+level: Start
+slug: mizu-wa-arimasu-ka
+title: みずは ありますか
+summary_zh_tw: 米娜和健準備到公園野餐。一路上，米娜用同一句話問有沒有水，從杯子、水瓶和飲水台看出答案。
+speakers:
+- mina
+- ken
+vocabulary:
+- surface: みず
+  reading: みず
+  romaji: mizu
+  lemma: 水
+  translation_zh_tw: 水
+  scene_id: s01
+  spans:
+  - text: みず
+    romaji: mizu
+- surface: あります
+  reading: あります
+  romaji: arimasu
+  lemma: ある
+  translation_zh_tw: 有
+  scene_id: s01
+  spans:
+  - text: あります
+    romaji: arimasu
+- surface: ありません
+  reading: ありません
+  romaji: arimasen
+  lemma: ありません
+  translation_zh_tw: 沒有
+  scene_id: s02
+  spans:
+  - text: ありません
+    romaji: arimasen
+- surface: お茶
+  reading: おちゃ
+  romaji: ocha
+  lemma: お茶
+  translation_zh_tw: 茶
+  scene_id: s04
+  spans:
+  - text: お茶
+    reading: おちゃ
+    romaji: ocha
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: ここ
+  translation_zh_tw: 這裡
+  scene_id: s05
+  spans:
+  - text: ここ
+    romaji: koko
+lexical_exceptions:
+- lemma: お
+  reason: Honorific prefix in お茶, presented as one word beside the pictured tea.
+  supporting_scene_ids:
+  - s04
+- lemma: 茶
+  reason: Contrasts pictured amber tea with the water requested.
+  supporting_scene_ids:
+  - s04
+- lemma: どうぞ
+  reason: Common handover expression supported by the visible glass of water.
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/S0012/s01.webp
+  visual_zh_tw: 在家裡的廚房，健用透明水壺倒水，清楚看得到水流進米娜手裡的藍色杯子。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. In the morning kitchen Ken pours a clear stream of water from a glass pitcher into Mina’s
+    cobalt blue mug.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: apartment_kitchen
+    time: morning
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: みず
+      romaji: mizu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: みずはありますか。
+    romaji: mizu wa arimasu ka.
+    translation_zh_tw: 有水嗎？
+  - id: s01-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: はい、あります。
+    romaji: hai, arimasu.
+    translation_zh_tw: 有。
+- id: s02
+  image: images/S0012/s02.webp
+  visual_zh_tw: 出門前，健在鞋櫃旁把透明隨身瓶倒過來給米娜看。瓶子是空的，沒有水滴下來。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. By the entry shoe bench Ken tips an uncapped empty clear reusable water bottle sideways
+    above the bench.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: apartment_entry
+    time: morning
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: みず
+      romaji: mizu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: みずはありますか。
+    romaji: mizu wa arimasu ka.
+    translation_zh_tw: 有水嗎？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: いいえ、
+      romaji: iie,
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: いいえ、ありません。
+    romaji: iie, arimasen.
+    translation_zh_tw: 沒有。
+- id: s03
+  image: images/S0012/s03.webp
+  visual_zh_tw: 米娜提著野餐袋站在商店裡。健拿起一瓶水，透明瓶身上看得出水面。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. In a neighborhood market Ken holds up a clear water bottle with a pale blue cap and a visible
+    waterline.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: corner_market
+    time: morning
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: みず
+      romaji: mizu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: みずはありますか。
+    romaji: mizu wa arimasu ka.
+    translation_zh_tw: 有水嗎？
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: はい、あります。
+    romaji: hai, arimasu.
+    translation_zh_tw: 有。
+- id: s04
+  image: images/S0012/s04.webp
+  visual_zh_tw: 公園攤台上有一壺琥珀色的茶。健指著茶，旁邊放著空杯，沒有一壺清水。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. At an open-air park stall Ken indicates a clear jug of dark amber tea and an empty glass.
+    There is no water vessel.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: park_tea_stall
+    time: midday
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: みず
+      romaji: mizu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: みずはありますか。
+    romaji: mizu wa arimasu ka.
+    translation_zh_tw: 有水嗎？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: お茶
+      reading: おちゃ
+      romaji: ocha
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: おちゃはあります。
+    romaji: ocha wa arimasu.
+    translation_zh_tw: 有茶。
+- id: s05
+  image: images/S0012/s05.webp
+  visual_zh_tw: 野餐墊上有一壺水，透明壺裡看得出水面。健指向水壺。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. On a checked picnic blanket under a park tree Ken points out a clear pitcher with an obvious
+    water line.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: park_picnic_blanket
+    time: midday
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: みず
+      romaji: mizu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: みずはありますか。
+    romaji: mizu wa arimasu ka.
+    translation_zh_tw: 有水嗎？
+  - id: s05-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: はい、ここにあります。
+    romaji: hai, koko ni arimasu.
+    translation_zh_tw: 有，在這裡。
+- id: s06
+  image: images/S0012/s06.webp
+  visual_zh_tw: 休息時，米娜拿出已經喝空的藍色杯子，健把空水瓶橫過來給米娜看。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. At a wooden park bench Mina holds out her empty blue cup and Ken tips a visibly empty open
+    clear bottle sideways.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: park_bench
+    time: afternoon
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: みず
+      romaji: mizu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: みずはありますか。
+    romaji: mizu wa arimasu ka.
+    translation_zh_tw: 有水嗎？
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: いいえ、
+      romaji: iie,
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: いいえ、ありません。
+    romaji: iie, arimasen.
+    translation_zh_tw: 沒有。
+- id: s07
+  image: images/S0012/s07.webp
+  visual_zh_tw: 健在公園裡指向飲水台。出水口冒出一小道水，米娜拿著水瓶準備裝水。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. At a low stone park drinking fountain Ken points at the visible arc of clean water, and
+    Mina gets her bottle ready.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: park_drinking_fountain
+    time: afternoon
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: みず
+      romaji: mizu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: みずはありますか。
+    romaji: mizu wa arimasu ka.
+    translation_zh_tw: 有水嗎？
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: はい、ここにあります。
+    romaji: hai, koko ni arimasu.
+    translation_zh_tw: 有，在這裡。
+- id: s08
+  image: images/S0012/s08.webp
+  visual_zh_tw: 離開公園前，健拿起一杯水遞給米娜。長椅上的透明水瓶裝滿了。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. In late light at the park exit Ken hands Mina a clear tumbler full of water. A refilled
+    bottle sits on the bench.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: park_exit_bench
+    time: evening
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: みず
+      romaji: mizu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: みずはありますか。
+    romaji: mizu wa arimasu ka.
+    translation_zh_tw: 有水嗎？
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: はい、どうぞ。
+    romaji: hai, dōzo.
+    translation_zh_tw: 有，請用。

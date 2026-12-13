@@ -1,0 +1,294 @@
+schema_version: 3
+id: S0014
+batch: batch-s0001
+level: Start
+slug: douzo-arigatou-gozaimasu
+title: どうぞ。ありがとう ございます。
+summary_zh_tw: 米娜和健一起準備聚餐，從遞上水杯到臨走時借一把雨傘，每次接過東西都開口道謝。
+speakers:
+- mina
+- ken
+vocabulary:
+- surface: どうぞ
+  reading: どうぞ
+  romaji: dōzo
+  lemma: どうぞ
+  translation_zh_tw: 請；遞給對方時可以說「給你」
+  scene_id: s01
+  spans:
+  - text: どうぞ
+    romaji: dōzo
+- surface: ありがとうございます
+  reading: ありがとうございます
+  romaji: arigatō gozaimasu
+  lemma: ありがとうございます
+  translation_zh_tw: 謝謝（禮貌說法）
+  scene_id: s01
+  spans:
+  - text: ありがとう
+    romaji: arigatō
+    space_after: true
+  - text: ございます
+    romaji: gozaimasu
+- surface: コップ
+  reading: コップ
+  romaji: koppu
+  lemma: コップ
+  translation_zh_tw: 杯子
+  scene_id: s01
+  spans:
+  - text: コップ
+    romaji: koppu
+- surface: おにぎり
+  reading: おにぎり
+  romaji: onigiri
+  lemma: おにぎり
+  translation_zh_tw: 飯糰
+  scene_id: s04
+  spans:
+  - text: おにぎり
+    romaji: onigiri
+- surface: かさ
+  reading: かさ
+  romaji: kasa
+  lemma: 傘
+  translation_zh_tw: 雨傘
+  scene_id: s06
+  spans:
+  - text: かさ
+    romaji: kasa
+lexical_exceptions:
+- lemma: どうぞ
+  reason: Target handover word is supported by the offered object in every scene.
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: ありがとう
+  reason: Target thanks follows a visible act of handing over an object.
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: ござる
+  reason: Part of the fixed polite thanks formula, supported by the object transfer.
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+scenes:
+- id: s01
+  image: images/S0014/s01.webp
+  visual_zh_tw: 在社區廚房，健拿著藍色杯子遞向米娜。米娜朝杯子伸手。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. Ken passes a recognizable cobalt-blue enamel mug to Mina at a community kitchen counter.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: community_kitchen_counter
+    time: late_morning
+  lines:
+  - id: s01-l01
+    speaker: ken
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 給你。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ありがとうございます。
+    romaji: arigatō gozaimasu.
+    translation_zh_tw: 謝謝。
+- id: s02
+  image: images/S0014/s02.webp
+  visual_zh_tw: 穿上圍裙才能開始準備。米娜拿起一件綠色圍裙遞給健，圍裙的領圈和腰帶都看得見。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. Mina hands Ken a sage-green apron by its upper fabric, with neck loop and waist ties visible.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: community_kitchen_island
+    time: late_morning
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 給你。
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ありがとうございます。
+    romaji: arigatō gozaimasu.
+    translation_zh_tw: 謝謝。
+- id: s03
+  image: images/S0014/s03.webp
+  visual_zh_tw: 兩人坐在桌前。健把一張疊好的淺色紙巾遞給米娜。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. Ken passes a single pale neatly folded paper napkin to Mina at the lunch table.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: community_lunch_table
+    time: midday
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 給你。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ありがとうございます。
+    romaji: arigatō gozaimasu.
+    translation_zh_tw: 謝謝。
+- id: s04
+  image: images/S0014/s04.webp
+  visual_zh_tw: 米娜拿起一盤飯糰遞給健。三角飯糰在盤子中央，健伸出雙手接盤子。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. Mina passes Ken a round plate of triangular nori onigiri; he reaches to take the plate.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: community_lunch_table
+    time: midday
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 給你。
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ありがとうございます。
+    romaji: arigatō gozaimasu.
+    translation_zh_tw: 謝謝。
+- id: s05
+  image: images/S0014/s05.webp
+  visual_zh_tw: 收拾時，健拿起長椅旁的帆布提袋遞給米娜，提袋的兩個手把都看得見。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. Ken passes Mina a clear cream canvas tote with two visible handles beside a bench during
+    cleanup.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: community_kitchen_bench
+    time: afternoon
+  lines:
+  - id: s05-l01
+    speaker: ken
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 給你。
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ありがとうございます。
+    romaji: arigatō gozaimasu.
+    translation_zh_tw: 謝謝。
+- id: s06
+  image: images/S0014/s06.webp
+  visual_zh_tw: 門外下著小雨。米娜把收好的藍傘遞給健，健伸手接彎柄。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. In an open doorway with gentle rain beyond, Mina offers a closed cobalt-blue umbrella with
+    a hooked wood handle to Ken.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: community_kitchen_exit
+    time: afternoon
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 給你。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ありがとうございます。
+    romaji: arigatō gozaimasu.
+    translation_zh_tw: 謝謝。

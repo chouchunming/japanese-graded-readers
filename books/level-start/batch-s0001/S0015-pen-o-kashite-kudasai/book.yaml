@@ -1,0 +1,364 @@
+schema_version: 3
+id: S0015
+batch: batch-s0001
+level: Start
+slug: pen-o-kashite-kudasai
+title: ペンを かして ください
+summary_zh_tw: 米娜有幾次臨時需要寫字。她用同一句話向健借筆，從出門填表，到晚上寫卡片。
+speakers:
+- mina
+- ken
+vocabulary:
+- surface: ペン
+  reading: ペン
+  romaji: pen
+  lemma: ペン
+  translation_zh_tw: 筆
+  scene_id: s01
+  spans:
+  - text: ペン
+    romaji: pen
+- surface: かして
+  reading: かして
+  romaji: kashite
+  lemma: 貸す
+  translation_zh_tw: 借出
+  scene_id: s01
+  spans:
+  - text: かして
+    romaji: kashite
+- surface: ください
+  reading: ください
+  romaji: kudasai
+  lemma: ください
+  translation_zh_tw: 請；用在請求裡
+  scene_id: s01
+  spans:
+  - text: ください
+    romaji: kudasai
+- surface: どうぞ
+  reading: どうぞ
+  romaji: dōzo
+  lemma: どうぞ
+  translation_zh_tw: 請；請用
+  scene_id: s01
+  spans:
+  - text: どうぞ
+    romaji: dōzo
+- surface: これ
+  reading: これ
+  romaji: kore
+  lemma: これ
+  translation_zh_tw: 這個
+  scene_id: s02
+  spans:
+  - text: これ
+    romaji: kore
+lexical_exceptions:
+- lemma: かす
+  reason: The repeated request is illustrated by the temporary transfer of a writing pen.
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: どうぞ
+  reason: The reply accompanies a clear transfer of the pen.
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+scenes:
+- id: s01
+  image: images/S0015/s01.webp
+  visual_zh_tw: 租車櫃檯上放著空白表格，窗外看得到腳踏車。米娜伸手向健借筆，健把青綠色原子筆遞過去。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. At a bicycle rental counter Ken offers a teal click ballpoint over a blank form as Mina
+    holds her hand out.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: bike_rental_counter
+    time: morning
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かして
+      romaji: kashite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ペンをかしてください。
+    romaji: pen o kashite kudasai.
+    translation_zh_tw: 請借我一支筆。
+  - id: s01-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: はい、どうぞ。
+    romaji: hai, dōzo.
+    translation_zh_tw: 好，拿去吧。
+- id: s02
+  image: images/S0015/s02.webp
+  visual_zh_tw: 郵局櫃檯上放著還沒寫地址的明信片。健拿著珊瑚色原子筆遞向米娜伸出的手。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. At a post office counter Ken lends Mina a coral click ballpoint over an unwritten postcard;
+    small red postbox behind.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: post_office_counter
+    time: morning
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かして
+      romaji: kashite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ペンをかしてください。
+    romaji: pen o kashite kudasai.
+    translation_zh_tw: 請借我一支筆。
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: これをどうぞ。
+    romaji: kore o dōzo.
+    translation_zh_tw: 這支給你用。
+- id: s03
+  image: images/S0015/s03.webp
+  visual_zh_tw: 公園步道入口的桌上有一張要勾選的表格。健拿起一支綠色原子筆，米娜伸手接筆。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. At a park walking-tour desk Ken passes Mina a green ballpoint over a sheet of blank square
+    checkboxes.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: park_tour_signup_desk
+    time: midday
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かして
+      romaji: kashite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ペンをかしてください。
+    romaji: pen o kashite kudasai.
+    translation_zh_tw: 請借我一支筆。
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: はい、このペンをどうぞ。
+    romaji: hai, kono pen o dōzo.
+    translation_zh_tw: 好，這支筆給你用。
+- id: s04
+  image: images/S0015/s04.webp
+  visual_zh_tw: 手作課的桌上有一張還沒填名字的名牌。米娜伸出手，健把深藍色原子筆遞給她。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. At an art workshop Ken hands Mina a navy ballpoint above an empty rectangular name tag beside
+    paint pots.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: art_workshop_table
+    time: afternoon
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かして
+      romaji: kashite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ペンをかしてください。
+    romaji: pen o kashite kudasai.
+    translation_zh_tw: 請借我一支筆。
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: はい、どうぞ。
+    romaji: hai, dōzo.
+    translation_zh_tw: 好，拿去吧。
+- id: s05
+  image: images/S0015/s05.webp
+  visual_zh_tw: 陶藝展入口的桌上攤開一本留言簿。米娜伸手借筆，健把芥末黃色原子筆放在她手上方。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. By a ceramics display Ken passes a mustard ballpoint above an open visitor book as Mina
+    holds out her palm.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: ceramics_gallery_guestbook
+    time: afternoon
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かして
+      romaji: kashite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ペンをかしてください。
+    romaji: pen o kashite kudasai.
+    translation_zh_tw: 請借我一支筆。
+  - id: s05-l02
+    speaker: ken
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: これをどうぞ。
+    romaji: kore o dōzo.
+    translation_zh_tw: 這支給你用。
+- id: s06
+  image: images/S0015/s06.webp
+  visual_zh_tw: 回家後，米娜把空白卡片放在桌上。健拿起藍色原子筆遞給她，準備讓她寫張謝卡。
+  image_prompt_en: Original widescreen Japanese adult picture-book illustration, soft gouache color and
+    faint paper grain. Mina has dark-brown side-parted shoulder-length hair and a mustard cardigan over
+    an ivory top. Ken has short black hair and a moss-green overshirt over a beige top. Clear gestures
+    and unobstructed teaching objects above the lower quarter. No lettering, logos, watermarks or speech
+    balloons. At home around sunset Ken offers Mina a cobalt ballpoint above an open blank thank-you card
+    with a pressed flower.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: apartment_table
+    time: evening
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かして
+      romaji: kashite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ペンをかしてください。
+    romaji: pen o kashite kudasai.
+    translation_zh_tw: 請借我一支筆。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: はい、このペンをどうぞ。
+    romaji: hai, kono pen o dōzo.
+    translation_zh_tw: 好，這支筆給你用。
