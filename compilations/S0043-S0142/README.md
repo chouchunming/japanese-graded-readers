@@ -15,6 +15,7 @@
 | S0088–S0092 | 15:43 | 大賣場・付款、免稅和退貨 | [日文](S0088-S0092/ja.srt) · [繁中](S0088-S0092/zh-TW.srt) · [章節](S0088-S0092/chapters.txt) |
 | S0093–S0097 | 15:46 | 藥局・找備品、開口詢問 | [日文](S0093-S0097/ja.srt) · [繁中](S0093-S0097/zh-TW.srt) · [章節](S0093-S0097/chapters.txt) |
 | S0103–S0107 | 15:43 | 滑雪場・票券、裝備和置物 | [日文](S0103-S0107/ja.srt) · [繁中](S0103-S0107/zh-TW.srt) · [章節](S0103-S0107/chapters.txt) |
+| S0118–S0122 | 15:36 | 交通・車票、月台和下車 | [日文](S0118-S0122/ja.srt) · [繁中](S0118-S0122/zh-TW.srt) · [章節](S0118-S0122/chapters.txt) |
 
 [讀本目錄](../../books/README.md) · [四類旅遊場景](../../docs/content/level-start-reader-plan.md)
 
