@@ -1,0 +1,530 @@
+schema_version: 3
+id: S0087
+batch: batch-s0009
+level: Start
+slug: reji-wa-doko-desu-ka
+title: レジは どこですか
+summary_zh_tw: 米娜提著購物籃找收銀台。她詢問店員，看懂直走和右轉的指標，再到櫃檯結帳。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: レジ
+  reading: れじ
+  romaji: reji
+  lemma: レジ
+  translation_zh_tw: 收銀台
+  scene_id: s02
+  spans:
+  - text: レジ
+    romaji: reji
+    reading: れじ
+- surface: どこ
+  reading: どこ
+  romaji: doko
+  lemma: どこ
+  translation_zh_tw: 哪裡
+  scene_id: s01
+  spans:
+  - text: どこ
+    romaji: doko
+- surface: みぎ
+  reading: みぎ
+  romaji: migi
+  lemma: 右
+  translation_zh_tw: 右邊
+  scene_id: s04
+  spans:
+  - text: みぎ
+    romaji: migi
+- surface: まっすぐ
+  reading: まっすぐ
+  romaji: massugu
+  lemma: 真っ直ぐ
+  translation_zh_tw: 直走
+  scene_id: s02
+  spans:
+  - text: まっすぐ
+    romaji: massugu
+- surface: かご
+  reading: かご
+  romaji: kago
+  lemma: かご
+  translation_zh_tw: 購物籃
+  scene_id: s01
+  spans:
+  - text: かご
+    romaji: kago
+- surface: こちら
+  reading: こちら
+  romaji: kochira
+  lemma: こちら
+  translation_zh_tw: 這邊
+  scene_id: s07
+  spans:
+  - text: こちら
+    romaji: kochira
+lexical_exceptions:
+- lemma: レジ
+  reason: 只在實際結帳櫃檯的指標旁標「レジ」。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: まっすぐ
+  reason: 直行箭頭和米娜沿走道行走的方向一致。
+  supporting_scene_ids:
+  - s02
+  - s03
+- lemma: こちら
+  reason: 店員微笑引導米娜到眼前收銀櫃檯。
+  supporting_scene_ids:
+  - s07
+- lemma: どうぞ
+  reason: 店員在收銀台面向米娜示意讓她過來。
+  supporting_scene_ids:
+  - s07
+- lemma: はらいます
+  reason: 米娜在櫃檯旁用付款盤結帳。
+  supporting_scene_ids:
+  - s09
+- lemma: いく
+  reason: 米娜依右轉箭頭往結帳區。
+  supporting_scene_ids:
+  - s05
+scenes:
+- id: s01
+  image: images/S0087/s01.webp
+  visual_zh_tw: 米娜站在超市走道中央，提的藍灰購物籃放著一瓶水和紅蘋果。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Mina carries a slate-blue grocery basket holding one red apple and one water bottle,
+    seen in full aisle context.
+  continuity:
+    characters:
+    - mina
+    location: Grocery aisle
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: かごです。
+    romaji: kago desu.
+    translation_zh_tw: 米娜提著購物籃。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: レジ
+      romaji: reji
+      reading: れじ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: れじはどこですか。
+    romaji: reji wa doko desu ka.
+    translation_zh_tw: 收銀台在哪裡？
+- id: s02
+  image: images/S0087/s02.webp
+  visual_zh_tw: 走道邊的圍裙店員示意前方，米娜在店員旁問收銀台。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Mina asks Yuki in the aisle. Tall cream sign in background has exact レジ and a
+    straight ahead up-arrow.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Grocery aisle
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: レジ
+      romaji: reji
+      reading: れじ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: れじはどこですか。
+    romaji: reji wa doko desu ka.
+    translation_zh_tw: 收銀台在哪裡？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: まっすぐ
+      romaji: massugu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まっすぐです。
+    romaji: massugu desu.
+    translation_zh_tw: 直走。
+- id: s03
+  image: images/S0087/s03.webp
+  visual_zh_tw: 米娜抬頭看寫レジ和直行箭頭的牌子，照箭頭朝前走。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Mina looking up at the straight arrow beneath the exact Japanese レジ sign, views
+    the aisle ending ahead.
+  continuity:
+    characters:
+    - mina
+    location: Grocery aisle direction sign
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: レジ
+      romaji: reji
+      reading: れじ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: れじはどこですか。
+    romaji: reji wa doko desu ka.
+    translation_zh_tw: 收銀台在哪裡？
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: まっすぐ
+      romaji: massugu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まっすぐです。
+    romaji: massugu desu.
+    translation_zh_tw: 往前直走。
+- id: s04
+  image: images/S0087/s04.webp
+  visual_zh_tw: 走道盡頭的第二張牌子有レジ和向右箭頭，店員在路口旁。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. A second cream sign at aisle end reads レジ with one right-pointing arrow; cashier-side
+    wall is to the right.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Grocery aisle intersection
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: レジ
+      romaji: reji
+      reading: れじ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: れじはどこですか。
+    romaji: reji wa doko desu ka.
+    translation_zh_tw: 收銀台在哪裡？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みぎです。
+    romaji: migi desu.
+    translation_zh_tw: 在右邊。
+- id: s05
+  image: images/S0087/s05.webp
+  visual_zh_tw: 米娜向右轉，藍色購物籃還提在手上，前方有結帳櫃檯圖案。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Mina turns right following the original cashier pictogram, basket and same items
+    unchanged.
+  continuity:
+    characters:
+    - mina
+    location: Grocery checkout walkway
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: みぎにいきます。
+    romaji: migi ni ikimasu.
+    translation_zh_tw: 米娜往右走。
+- id: s06
+  image: images/S0087/s06.webp
+  visual_zh_tw: 右方出現兩處櫃檯，只有一處上方清楚掛著レジ。米娜走向那一處。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Wide view of checkout with one clear overhead レジ sign and a visible cashier behind
+    the correct wooden counter.
+  continuity:
+    characters:
+    - mina
+    location: Grocery checkout approach
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: レジ
+      romaji: reji
+      reading: れじ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: れじはどこですか。
+    romaji: reji wa doko desu ka.
+    translation_zh_tw: 收銀台在哪裡？
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: あそこ
+      romaji: asoko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あそこです。
+    romaji: asoko desu.
+    translation_zh_tw: 在那裡。
+- id: s07
+  image: images/S0087/s07.webp
+  visual_zh_tw: 店員在收銀櫃檯前朝米娜點頭，米娜走到她面前。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. At the identified counter, cashier welcomes Mina with a friendly expression and
+    the overhead cue レジ.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Grocery checkout
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: yuki
+    spans:
+    - text: こちら
+      romaji: kochira
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: こちらへどうぞ。
+    romaji: kochira e dōzo.
+    translation_zh_tw: 請到這邊。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: レジ
+      romaji: reji
+      reading: れじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: れじです。
+    romaji: reji desu.
+    translation_zh_tw: 這裡是收銀台。
+- id: s08
+  image: images/S0087/s08.webp
+  visual_zh_tw: 米娜把籃裡的蘋果和水瓶放在收銀櫃檯上，兩件都認得出來。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. The exact same one apple and one water bottle are set on the checkout counter,
+    empty basket beside.
+  continuity:
+    characters:
+    - mina
+    location: Grocery checkout
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: りんご
+      romaji: ringo
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: りんごとみずです。
+    romaji: ringo to mizu desu.
+    translation_zh_tw: 有蘋果和水。
+- id: s09
+  image: images/S0087/s09.webp
+  visual_zh_tw: 米娜在同一櫃檯小盤上付錢，商品已放在一旁。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Mina pays at the same checkout with a plain tray and abstract generic coins with
+    no official design.
+  continuity:
+    characters:
+    - mina
+    location: Grocery checkout
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: はらいます。
+      romaji: haraimasu.
+    spoken: ここではらいます。
+    romaji: koko de haraimasu.
+    translation_zh_tw: 米娜在這裡付錢。
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
+- id: s10
+  image: images/S0087/s10.webp
+  visual_zh_tw: 米娜拿著放好蘋果和水的紙袋，走到店外的廊下。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Mina leaves the grocery with the bag, one apple and water bottle partially visible.
+  continuity:
+    characters:
+    - mina
+    location: Grocery entrance
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s10-l01
+    speaker: mina
+    spans:
+    - text: よかった。
+      romaji: yokatta.
+    spoken: よかった。
+    romaji: yokatta.
+    translation_zh_tw: 太好了。

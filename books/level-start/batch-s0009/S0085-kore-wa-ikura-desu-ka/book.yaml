@@ -1,0 +1,558 @@
+schema_version: 3
+id: S0085
+batch: batch-s0009
+level: Start
+slug: kore-wa-ikura-desu-ka
+title: これは いくらですか
+summary_zh_tw: 米娜在超市指著不同商品問價格。她比較後買一顆蘋果和一瓶水。金額都是練習用。
+speakers:
+- mina
+- yuki
+- narrator
+vocabulary:
+- surface: いくら
+  reading: いくら
+  romaji: ikura
+  lemma: いくら
+  translation_zh_tw: 多少錢
+  scene_id: s01
+  spans:
+  - text: いくら
+    romaji: ikura
+- surface: 円
+  reading: えん
+  romaji: en
+  lemma: 円
+  translation_zh_tw: 日圓
+  scene_id: s01
+  spans:
+  - text: 円
+    romaji: en
+    reading: えん
+- surface: りんご
+  reading: りんご
+  romaji: ringo
+  lemma: りんご
+  translation_zh_tw: 蘋果
+  scene_id: s01
+  spans:
+  - text: りんご
+    romaji: ringo
+- surface: みず
+  reading: みず
+  romaji: mizu
+  lemma: 水
+  translation_zh_tw: 水
+  scene_id: s03
+  spans:
+  - text: みず
+    romaji: mizu
+- surface: タオル
+  reading: たおる
+  romaji: taoru
+  lemma: タオル
+  translation_zh_tw: 毛巾
+  scene_id: s04
+  spans:
+  - text: タオル
+    romaji: taoru
+    reading: たおる
+- surface: おかね
+  reading: おかね
+  romaji: okane
+  lemma: お金
+  translation_zh_tw: 錢
+  scene_id: s09
+  spans:
+  - text: おかね
+    romaji: okane
+lexical_exceptions:
+- lemma: いくら
+  reason: 每個練習價牌顯示一項商品的金額，或兩件商品的總金額。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s08
+- lemma: ぜんぶ
+  reason: 結帳時兩件商品並排，價牌顯示合計。
+  supporting_scene_ids:
+  - s08
+- lemma: ひとつ
+  reason: 米娜挑一顆蘋果和一瓶水，數量可數。
+  supporting_scene_ids:
+  - s06
+  - s07
+- lemma: おかね
+  reason: 付款盤上只畫原創抽象代幣，不複製流通硬幣。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0085/s01.webp
+  visual_zh_tw: 近看一顆紅蘋果和單一標價 100 円，米娜指著它問。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. One red apple on a low wood display next to crisp fictional 100円 price label,
+    Mina notices it.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Produce display
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いくら
+      romaji: ikura
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これはいくらですか。
+    romaji: kore wa ikura desu ka.
+    translation_zh_tw: 這個多少錢？
+  - id: s01-l02
+    speaker: yuki
+    spans:
+    - text: 100円
+      romaji: hyakuen
+      reading: ひゃくえん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ひゃくえんです。
+    romaji: hyakuen desu.
+    translation_zh_tw: 一百日圓。
+- id: s02
+  image: images/S0085/s02.webp
+  visual_zh_tw: 同一店內，黃色梨子一顆，旁邊的練習標價是 150 円。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. One round yellow Japanese pear and one simple label exactly 150円. Completely separate
+    nearby produce bay.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Produce display
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いくら
+      romaji: ikura
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これはいくらですか。
+    romaji: kore wa ikura desu ka.
+    translation_zh_tw: 這個多少錢？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: 150円
+      romaji: hyakugojūen
+      reading: ひゃくごじゅうえん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ひゃくごじゅうえんです。
+    romaji: hyakugojūen desu.
+    translation_zh_tw: 一百五十日圓。
+- id: s03
+  image: images/S0085/s03.webp
+  visual_zh_tw: 米娜看向一瓶透明飲用水，藍色水滴標籤旁的售價是 120 円。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. One clear bottle of water with an original blue droplet label; exact 120円 placard
+    beside it.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Drink display
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いくら
+      romaji: ikura
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これはいくらですか。
+    romaji: kore wa ikura desu ka.
+    translation_zh_tw: 這個多少錢？
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: 120円
+      romaji: hyakunijūen
+      reading: ひゃくにじゅうえん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ひゃくにじゅうえんです。
+    romaji: hyakunijūen desu.
+    translation_zh_tw: 一百二十日圓。
+- id: s04
+  image: images/S0085/s04.webp
+  visual_zh_tw: 橘色毛巾摺在用品架上，一旁是 300 円的獨立價格牌。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. One neatly folded small orange towel and exact 300円 on an original cream upright
+    card.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Housewares display
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いくら
+      romaji: ikura
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これはいくらですか。
+    romaji: kore wa ikura desu ka.
+    translation_zh_tw: 這個多少錢？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: 300円
+      romaji: sanbyakuen
+      reading: さんびゃくえん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: さんびゃくえんです。
+    romaji: sanbyakuen desu.
+    translation_zh_tw: 三百日圓。
+- id: s05
+  image: images/S0085/s05.webp
+  visual_zh_tw: 灰藍雨傘掛在店內傘架上，米娜抬頭看 800 円的牌子。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. One slate-blue folded umbrella hanging at shoulder height with original exact
+    800円 price card.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Umbrella display
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いくら
+      romaji: ikura
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これはいくらですか。
+    romaji: kore wa ikura desu ka.
+    translation_zh_tw: 這個多少錢？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: 800円
+      romaji: happyakuen
+      reading: はっぴゃくえん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はっぴゃくえんです。
+    romaji: happyakuen desu.
+    translation_zh_tw: 八百日圓。
+- id: s06
+  image: images/S0085/s06.webp
+  visual_zh_tw: 米娜在水果架旁挑中一顆紅蘋果，單顆放進空籃。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Mina selects one red apple; a single apple sits on the near side of the basket.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Produce display
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: りんご
+      romaji: ringo
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: りんごをひとつください。
+    romaji: ringo o hitotsu kudasai.
+    translation_zh_tw: 請給我一顆蘋果。
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s07
+  image: images/S0085/s07.webp
+  visual_zh_tw: 購物籃裡，透明水瓶放在紅蘋果旁，只有這兩件商品。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Exactly one familiar water bottle with blue drop and one red apple together in
+    the basket, nothing else.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Drink display
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: みず
+      romaji: mizu
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: みずもひとつください。
+    romaji: mizu mo hitotsu kudasai.
+    translation_zh_tw: 也請給我一瓶水。
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s08
+  image: images/S0085/s08.webp
+  visual_zh_tw: 結帳時，紅蘋果和水放在桌上，簡式小牌顯示總價 220 円。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. At shop checkout, precisely the apple and water bottle beside a single simple
+    220円 total display, no tax signage.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Grocery checkout
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: ぜんぶ
+      romaji: zenbu
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: いくら
+      romaji: ikura
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ぜんぶでいくらですか。
+    romaji: zenbu de ikura desu ka.
+    translation_zh_tw: 合計多少錢？
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: 220円
+      romaji: nihyakunijūen
+      reading: にひゃくにじゅうえん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にひゃくにじゅうえんです。
+    romaji: nihyakunijūen desu.
+    translation_zh_tw: 二百二十日圓。
+- id: s09
+  image: images/S0085/s09.webp
+  visual_zh_tw: 米娜把錢放在櫃檯小盤上，蘋果和水瓶都在旁邊。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. A generic payment tray with a few abstract unmarked coins and no reproduced currency
+    graphics next to apple and water.
+  continuity:
+    characters:
+    - mina
+    location: Grocery checkout
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: おかね
+      romaji: okane
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おかねです。
+    romaji: okane desu.
+    translation_zh_tw: 這是要付的錢。
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
+- id: s10
+  image: images/S0085/s10.webp
+  visual_zh_tw: 米娜在超市玻璃門外，紙袋口剛好看到一顆蘋果和一瓶水。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Mina leaves the grocery carrying a shallow paper bag containing only the same
+    red apple and water bottle.
+  continuity:
+    characters:
+    - mina
+    location: Grocery entrance
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s10-l01
+    speaker: narrator
+    spans:
+    - text: りんご
+      romaji: ringo
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: りんごとみずです。
+    romaji: ringo to mizu desu.
+    translation_zh_tw: 買了蘋果和水。

@@ -1,0 +1,502 @@
+schema_version: 3
+id: S0073
+batch: batch-s0008
+level: Start
+slug: tamago-no-arerugi-ga-arimasu
+title: たまごの アレルギーが あります
+summary_zh_tw: 米娜在餐廳先說自己對雞蛋過敏。她把蛋的圖示和桌上的菜單一起指給店員看，店員拿起食材表去確認。故事在點餐前停住，練習的是先把過敏情況說清楚。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: たまご
+  reading: たまご
+  romaji: tamago
+  lemma: 卵
+  translation_zh_tw: 雞蛋
+  scene_id: s01
+  spans:
+  - text: たまご
+    romaji: tamago
+- surface: アレルギー
+  reading: あれるぎー
+  romaji: arerugī
+  lemma: アレルギー
+  translation_zh_tw: 過敏
+  scene_id: s04
+  spans:
+  - text: アレルギー
+    romaji: arerugī
+    reading: あれるぎー
+- surface: あります
+  reading: あります
+  romaji: arimasu
+  lemma: ある
+  translation_zh_tw: 有
+  scene_id: s08
+  spans:
+  - text: あります
+    romaji: arimasu
+- surface: メニュー
+  reading: めにゅー
+  romaji: menyū
+  lemma: メニュー
+  translation_zh_tw: 菜單
+  scene_id: s03
+  spans:
+  - text: メニュー
+    romaji: menyū
+    reading: めにゅー
+- surface: かくにん
+  reading: かくにん
+  romaji: kakunin
+  lemma: 確認
+  translation_zh_tw: 確認
+  scene_id: s05
+  spans:
+  - text: かくにん
+    romaji: kakunin
+- surface: はい
+  reading: はい
+  romaji: hai
+  lemma: はい
+  translation_zh_tw: 好的
+  scene_id: s09
+  spans:
+  - text: はい
+    romaji: hai
+lexical_exceptions:
+- lemma: たまご
+  reason: 奶油色圖卡用整顆蛋和蛋殼提示雞蛋。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: アレルギー
+  reason: 米娜主動把圖卡給店員看並說明過敏。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: メニュー
+  reason: 桌上攤開的圖片菜單對應用語。
+  supporting_scene_ids:
+  - s03
+- lemma: かくにん
+  reason: 店員查看食材表並說要確認。
+  supporting_scene_ids:
+  - s05
+  - s07
+  - s08
+- lemma: すみません
+  reason: 米娜在餐桌旁先抬頭向店員招呼。
+  supporting_scene_ids:
+  - s06
+- lemma: おねがいします
+  reason: 米娜請店員查看食材後向對方表示拜託。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0073/s01.webp
+  visual_zh_tw: 米娜在餐廳門內拿出一張小卡，上面畫著一顆蛋和一半蛋殼。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese restaurant of light
+    ash wood with neutral sage-green menus. Mina's cream picture card shows one simple illustration of a whole egg
+    beside its cracked shell. Staff uses one original printed ingredient-reference sheet. No meal placed in front
+    of Mina and no health assurance or intervention. Quiet daytime light in a public dining room. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Wide welcome view. Mina holds her small cream
+    card showing one clear egg and a cracked egg shell at shoulder level, only symbolic illustration. Unoccupied
+    tables behind, no food.
+  continuity:
+    characters:
+    - mina
+    location: Fictional small Japanese restaurant of light ash wood with neutral sage-green menus. Mina's cream
+      picture card shows one simple illustration of a whole egg beside its cracked shell. Staff uses one original
+      printed ingredient-reference sheet. No meal placed in front of Mina and no health assurance or intervention.
+    time: Quiet daytime light in a public dining room.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: たまご
+      romaji: tamago
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: たまごです。
+    romaji: tamago desu.
+    translation_zh_tw: 這是雞蛋。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: たまご
+      romaji: tamago
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: アレルギー
+      romaji: arerugī
+      reading: あれるぎー
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: たまごのあれるぎーがあります。
+    romaji: tamago no arerugī ga arimasu.
+    translation_zh_tw: 我對雞蛋過敏。
+- id: s02
+  image: images/S0073/s02.webp
+  visual_zh_tw: 米娜站在迎賓櫃檯，向穿藍綠圍裙的店員出示小卡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese restaurant of light
+    ash wood with neutral sage-green menus. Mina's cream picture card shows one simple illustration of a whole egg
+    beside its cracked shell. Staff uses one original printed ingredient-reference sheet. No meal placed in front
+    of Mina and no health assurance or intervention. Quiet daytime light in a public dining room. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, Japanese dining-room employee with short
+    ink-black hair, a dark teal work apron and white shirt. Two-shot with Mina and teal-apron Yuki at front desk.
+    Mina holds the ivory egg card, Yuki listens attentively. Adult quiet expressions.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional small Japanese restaurant of light ash wood with neutral sage-green menus. Mina's cream
+      picture card shows one simple illustration of a whole egg beside its cracked shell. Staff uses one original
+      printed ingredient-reference sheet. No meal placed in front of Mina and no health assurance or intervention.
+    time: Quiet daytime light in a public dining room.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: たまご
+      romaji: tamago
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: アレルギー
+      romaji: arerugī
+      reading: あれるぎー
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: たまごのあれるぎーがあります。
+    romaji: tamago no arerugī ga arimasu.
+    translation_zh_tw: 我對雞蛋過敏。
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s03
+  image: images/S0073/s03.webp
+  visual_zh_tw: 米娜坐到餐桌旁，桌上攤開一本以圖片為主的菜單，小卡在一旁。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese restaurant of light
+    ash wood with neutral sage-green menus. Mina's cream picture card shows one simple illustration of a whole egg
+    beside its cracked shell. Staff uses one original printed ingredient-reference sheet. No meal placed in front
+    of Mina and no health assurance or intervention. Quiet daytime light in a public dining room. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Over shoulder of Mina seated, clean tabletop
+    with open illustrated menu and visibly separate egg card next to menu, one drinking water glass only.
+  continuity:
+    characters:
+    - mina
+    location: Fictional small Japanese restaurant of light ash wood with neutral sage-green menus. Mina's cream
+      picture card shows one simple illustration of a whole egg beside its cracked shell. Staff uses one original
+      printed ingredient-reference sheet. No meal placed in front of Mina and no health assurance or intervention.
+    time: Quiet daytime light in a public dining room.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: メニュー
+      romaji: menyū
+      reading: めにゅー
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: めにゅーです。
+    romaji: menyū desu.
+    translation_zh_tw: 這是菜單。
+- id: s04
+  image: images/S0073/s04.webp
+  visual_zh_tw: 米娜在桌旁把蛋圖卡推近店員，店員往卡上看。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese restaurant of light
+    ash wood with neutral sage-green menus. Mina's cream picture card shows one simple illustration of a whole egg
+    beside its cracked shell. Staff uses one original printed ingredient-reference sheet. No meal placed in front
+    of Mina and no health assurance or intervention. Quiet daytime light in a public dining room. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, Japanese dining-room employee with short
+    ink-black hair, a dark teal work apron and white shirt. Side table two-shot; Mina calls attention to egg card
+    placed upright in an original wood menu easel, Yuki leaning slightly to see, no food or order.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional small Japanese restaurant of light ash wood with neutral sage-green menus. Mina's cream
+      picture card shows one simple illustration of a whole egg beside its cracked shell. Staff uses one original
+      printed ingredient-reference sheet. No meal placed in front of Mina and no health assurance or intervention.
+    time: Quiet daytime light in a public dining room.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: たまご
+      romaji: tamago
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: アレルギー
+      romaji: arerugī
+      reading: あれるぎー
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: たまごのあれるぎーがあります。
+    romaji: tamago no arerugī ga arimasu.
+    translation_zh_tw: 我對雞蛋過敏。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: たまご
+      romaji: tamago
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: たまごですね。
+    romaji: tamago desune.
+    translation_zh_tw: 是雞蛋，對吧？
+- id: s05
+  image: images/S0073/s05.webp
+  visual_zh_tw: 店員走到工作檯旁，拿著不帶姓名或標誌的食材表。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese restaurant of light
+    ash wood with neutral sage-green menus. Mina's cream picture card shows one simple illustration of a whole egg
+    beside its cracked shell. Staff uses one original printed ingredient-reference sheet. No meal placed in front
+    of Mina and no health assurance or intervention. Quiet daytime light in a public dining room. Yuki, Japanese
+    dining-room employee with short ink-black hair, a dark teal work apron and white shirt. Side of service station
+    with Yuki looking down at an original ingredient sheet with a clear tiny row of egg and vegetable icons. No
+    red cross, green check, safe or unsafe symbol. No meal.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional small Japanese restaurant of light ash wood with neutral sage-green menus. Mina's cream
+      picture card shows one simple illustration of a whole egg beside its cracked shell. Staff uses one original
+      printed ingredient-reference sheet. No meal placed in front of Mina and no health assurance or intervention.
+    time: Quiet daytime light in a public dining room.
+    character_details:
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s05-l01
+    speaker: yuki
+    spans:
+    - text: かくにんします。
+      romaji: kakuninshimasu.
+    spoken: かくにんします。
+    romaji: kakuninshimasu.
+    translation_zh_tw: 我去確認一下。
+- id: s06
+  image: images/S0073/s06.webp
+  visual_zh_tw: 米娜坐在桌旁看著菜單，抬頭請店員等一下，再說一次。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese restaurant of light
+    ash wood with neutral sage-green menus. Mina's cream picture card shows one simple illustration of a whole egg
+    beside its cracked shell. Staff uses one original printed ingredient-reference sheet. No meal placed in front
+    of Mina and no health assurance or intervention. Quiet daytime light in a public dining room. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, Japanese dining-room employee with short
+    ink-black hair, a dark teal work apron and white shirt. In the public dining room, Mina lifts one palm gently,
+    the egg card next to open menu and Yuki faces her holding a simple clipboard. No food has been brought.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional small Japanese restaurant of light ash wood with neutral sage-green menus. Mina's cream
+      picture card shows one simple illustration of a whole egg beside its cracked shell. Staff uses one original
+      printed ingredient-reference sheet. No meal placed in front of Mina and no health assurance or intervention.
+    time: Quiet daytime light in a public dining room.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: すみません。
+      romaji: sumimasen.
+    spoken: すみません。
+    romaji: sumimasen.
+    translation_zh_tw: 不好意思。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: たまご
+      romaji: tamago
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: アレルギー
+      romaji: arerugī
+      reading: あれるぎー
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: たまごのあれるぎーがあります。
+    romaji: tamago no arerugī ga arimasu.
+    translation_zh_tw: 我對雞蛋過敏。
+- id: s07
+  image: images/S0073/s07.webp
+  visual_zh_tw: 店員在出餐口外看食材表，後方的廚房工作檯沒有擺菜。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese restaurant of light
+    ash wood with neutral sage-green menus. Mina's cream picture card shows one simple illustration of a whole egg
+    beside its cracked shell. Staff uses one original printed ingredient-reference sheet. No meal placed in front
+    of Mina and no health assurance or intervention. Quiet daytime light in a public dining room. Yuki, Japanese
+    dining-room employee with short ink-black hair, a dark teal work apron and white shirt. From clean dining side
+    of a public open service pass, Yuki consults ingredient reference sheet; no depiction of food prep, no recipe,
+    no verdict, no extra people.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional small Japanese restaurant of light ash wood with neutral sage-green menus. Mina's cream
+      picture card shows one simple illustration of a whole egg beside its cracked shell. Staff uses one original
+      printed ingredient-reference sheet. No meal placed in front of Mina and no health assurance or intervention.
+    time: Quiet daytime light in a public dining room.
+    character_details:
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s07-l01
+    speaker: yuki
+    spans:
+    - text: かくにんします。
+      romaji: kakuninshimasu.
+    spoken: かくにんします。
+    romaji: kakuninshimasu.
+    translation_zh_tw: 我去確認一下。
+- id: s08
+  image: images/S0073/s08.webp
+  visual_zh_tw: 米娜看著手上的蛋卡，店員站在桌旁等她說完。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese restaurant of light
+    ash wood with neutral sage-green menus. Mina's cream picture card shows one simple illustration of a whole egg
+    beside its cracked shell. Staff uses one original printed ingredient-reference sheet. No meal placed in front
+    of Mina and no health assurance or intervention. Quiet daytime light in a public dining room. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, Japanese dining-room employee with short
+    ink-black hair, a dark teal work apron and white shirt. Prediction scene. Prominent close of Mina and egg card
+    with Yuki facing Mina, menu still at table, no meal. Eyelines and card all within upper central region.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional small Japanese restaurant of light ash wood with neutral sage-green menus. Mina's cream
+      picture card shows one simple illustration of a whole egg beside its cracked shell. Staff uses one original
+      printed ingredient-reference sheet. No meal placed in front of Mina and no health assurance or intervention.
+    time: Quiet daytime light in a public dining room.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: たまご
+      romaji: tamago
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: アレルギー
+      romaji: arerugī
+      reading: あれるぎー
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: たまごのあれるぎーがあります。
+    romaji: tamago no arerugī ga arimasu.
+    translation_zh_tw: 我對雞蛋過敏。
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: かくにんします。
+      romaji: kakuninshimasu.
+    spoken: かくにんします。
+    romaji: kakuninshimasu.
+    translation_zh_tw: 我去確認一下。
+- id: s09
+  image: images/S0073/s09.webp
+  visual_zh_tw: 米娜把蛋圖卡放回菜單旁，店員拿著食材表往工作檯走。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese restaurant of light
+    ash wood with neutral sage-green menus. Mina's cream picture card shows one simple illustration of a whole egg
+    beside its cracked shell. Staff uses one original printed ingredient-reference sheet. No meal placed in front
+    of Mina and no health assurance or intervention. Quiet daytime light in a public dining room. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, Japanese dining-room employee with short
+    ink-black hair, a dark teal work apron and white shirt. Quiet ending from Mina's table, close foreground of
+    cream egg card beside open menu, Yuki in background carries clipboard to service counter to check. No dish or
+    reaction.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional small Japanese restaurant of light ash wood with neutral sage-green menus. Mina's cream
+      picture card shows one simple illustration of a whole egg beside its cracked shell. Staff uses one original
+      printed ingredient-reference sheet. No meal placed in front of Mina and no health assurance or intervention.
+    time: Quiet daytime light in a public dining room.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: はい、おねがいします。
+    romaji: hai, onegaishimasu.
+    translation_zh_tw: 好的，麻煩您了。

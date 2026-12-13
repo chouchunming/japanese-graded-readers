@@ -1,0 +1,571 @@
+schema_version: 3
+id: S0083
+batch: batch-s0009
+level: Start
+slug: kore-wa-mada-arimasu-ka
+title: これは まだ ありますか
+summary_zh_tw: 米娜看著果汁架上的蘋果圖，架上沒有她要的那款。她問店員還有沒有，最後從補貨箱拿到一瓶。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: これ
+  reading: これ
+  romaji: kore
+  lemma: これ
+  translation_zh_tw: 這個
+  scene_id: s01
+  spans:
+  - text: これ
+    romaji: kore
+- surface: まだ
+  reading: まだ
+  romaji: mada
+  lemma: まだ
+  translation_zh_tw: 還
+  scene_id: s02
+  spans:
+  - text: まだ
+    romaji: mada
+- surface: りんご
+  reading: りんご
+  romaji: ringo
+  lemma: りんご
+  translation_zh_tw: 蘋果
+  scene_id: s01
+  spans:
+  - text: りんご
+    romaji: ringo
+- surface: ジュース
+  reading: じゅーす
+  romaji: jūsu
+  lemma: ジュース
+  translation_zh_tw: 果汁
+  scene_id: s01
+  spans:
+  - text: ジュース
+    romaji: jūsu
+    reading: じゅーす
+- surface: あります
+  reading: あります
+  romaji: arimasu
+  lemma: ある
+  translation_zh_tw: 有
+  scene_id: s06
+  spans:
+  - text: あります
+    romaji: arimasu
+- surface: ありません
+  reading: ありません
+  romaji: arimasen
+  lemma: ない
+  translation_zh_tw: 沒有
+  scene_id: s02
+  spans:
+  - text: ありません
+    romaji: arimasen
+lexical_exceptions:
+- lemma: ジュース
+  reason: 帶紅蘋果圖示的小瓶從貨架標籤到補貨箱反覆出現。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s07
+  - s08
+- lemma: たな
+  reason: 有空格和商品的超市貨架。
+  supporting_scene_ids:
+  - s02
+- lemma: はこ
+  reason: 店員從無標記補貨箱拿出蘋果汁。
+  supporting_scene_ids:
+  - s05
+- lemma: ひとつ
+  reason: 米娜只挑一小瓶放進籃子。
+  supporting_scene_ids:
+  - s07
+  - s08
+- lemma: かいます
+  reason: 米娜將選好的果汁帶到收銀櫃檯。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0083/s01.webp
+  visual_zh_tw: 超市貨架上的原創提示卡畫有一瓶蘋果汁和紅蘋果。米娜看著卡片。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Mina sees the apple juice product cue, picture of the exact amber bottle with
+    the red apple icon.
+  continuity:
+    characters:
+    - mina
+    location: Grocery drink aisle
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: りんご
+      romaji: ringo
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ジュース
+      romaji: jūsu
+      reading: じゅーす
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: りんごのじゅーすです。
+    romaji: ringo no jūsu desu.
+    translation_zh_tw: 是蘋果汁。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これはまだありますか。
+    romaji: kore wa mada arimasu ka.
+    translation_zh_tw: 這個還有嗎？
+- id: s02
+  image: images/S0083/s02.webp
+  visual_zh_tw: 紅蘋果圖示在一個空貨格前，左右兩格還各有其他果汁。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Empty apple-juice bay by a red apple shelf icon, neighboring orange-juice bays
+    visibly stocked.
+  continuity:
+    characters:
+    - mina
+    location: Grocery drink shelf
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: たな
+      romaji: tana
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: たなにありません。
+    romaji: tana ni arimasen.
+    translation_zh_tw: 貨架上沒有。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これはまだありますか。
+    romaji: kore wa mada arimasu ka.
+    translation_zh_tw: 這個還有嗎？
+- id: s03
+  image: images/S0083/s03.webp
+  visual_zh_tw: 米娜沿貨架往旁邊看，另一排瓶子是有橘子圖樣的果汁。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Mina checks further on the drink shelf, sees only bottles marked by oranges instead
+    of the sought apple icon.
+  continuity:
+    characters:
+    - mina
+    location: Grocery aisle end
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: りんご
+      romaji: ringo
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ジュース
+      romaji: jūsu
+      reading: じゅーす
+      space_after: true
+    - text: では
+      romaji: dewa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: りんごのじゅーすではありません。
+    romaji: ringo no jūsu dewa arimasen.
+    translation_zh_tw: 這些不是蘋果汁。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これはまだありますか。
+    romaji: kore wa mada arimasu ka.
+    translation_zh_tw: 這個還有嗎？
+- id: s04
+  image: images/S0083/s04.webp
+  visual_zh_tw: 米娜站到店員旁，兩人的視線都指向紅蘋果貨架提示。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Mina asks Yuki by the shelf and both look at the empty apple-juice bay.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Grocery drink aisle
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これはまだありますか。
+    romaji: kore wa mada arimasu ka.
+    translation_zh_tw: 這個還有嗎？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s05
+  image: images/S0083/s05.webp
+  visual_zh_tw: 店員從走道側邊查找木色補貨箱，米娜在旁等待。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Yuki checks a small opened unbranded restock box by the aisle, Mina waits; do
+    not reveal the bottle yet.
+  continuity:
+    characters:
+    - mina
+    location: Grocery restock counter
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: はこ
+      romaji: hako
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はこです。
+    romaji: hako desu.
+    translation_zh_tw: 這是補貨箱。
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これはまだありますか。
+    romaji: kore wa mada arimasu ka.
+    translation_zh_tw: 這個還有嗎？
+- id: s06
+  image: images/S0083/s06.webp
+  visual_zh_tw: 補貨箱打開後，裡面看得到幾瓶同一個紅蘋果圖樣的果汁。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Close overhead into the open box reveals three identical amber drinks with red
+    apple labels.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Grocery restock counter
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: はい、まだあります。
+    romaji: hai, mada arimasu.
+    translation_zh_tw: 有，還有。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: りんご
+      romaji: ringo
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: りんごです。
+    romaji: ringo desu.
+    translation_zh_tw: 是紅蘋果的圖樣。
+- id: s07
+  image: images/S0083/s07.webp
+  visual_zh_tw: 一瓶蘋果汁放在米娜面前，標籤的紅蘋果跟貨架提示相同。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Yuki sets exactly one matching apple-juice bottle on an elevated ledge for Mina.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Grocery restock counter
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: りんご
+      romaji: ringo
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ジュース
+      romaji: jūsu
+      reading: じゅーす
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: りんごのじゅーすをひとつください。
+    romaji: ringo no jūsu o hitotsu kudasai.
+    translation_zh_tw: 請給我一瓶蘋果汁。
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s08
+  image: images/S0083/s08.webp
+  visual_zh_tw: 米娜提的藍灰色購物籃裡只有一瓶紅蘋果圖樣的果汁。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. One matching amber bottle in her slate-blue shopping basket, no extra products.
+  continuity:
+    characters:
+    - mina
+    location: Grocery aisle
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ジュース
+      romaji: jūsu
+      reading: じゅーす
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じゅーすはひとつです。
+    romaji: jūsu wa hitotsu desu.
+    translation_zh_tw: 是一瓶果汁。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: これです。
+    romaji: kore desu.
+    translation_zh_tw: 就是這個。
+- id: s09
+  image: images/S0083/s09.webp
+  visual_zh_tw: 米娜在結帳櫃檯前，把同一瓶蘋果汁放在櫃檯上。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. At checkout, the same single red-apple-label drink sits on the wood counter.
+  continuity:
+    characters:
+    - mina
+    location: Grocery checkout
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かいます。
+      romaji: kaimasu.
+    spoken: これをかいます。
+    romaji: kore o kaimasu.
+    translation_zh_tw: 米娜買了這瓶。
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
+- id: s10
+  image: images/S0083/s10.webp
+  visual_zh_tw: 米娜走到店外，紙袋口看得到一瓶蘋果汁的瓶蓋和蘋果圖。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, shop employee, Japanese adult around 30, neat short dark bob, muted blue-gray apron over an
+    ivory top, no branding. Mina leaves along the shopfront carrying a shallow paper bag with the apple-label
+    bottle visibly upright.
+  continuity:
+    characters:
+    - mina
+    location: Grocery entrance
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s10-l01
+    speaker: mina
+    spans:
+    - text: よかった。
+      romaji: yokatta.
+    spoken: よかった。
+    romaji: yokatta.
+    translation_zh_tw: 太好了。
+  - id: s10-l02
+    speaker: narrator
+    spans:
+    - text: りんご
+      romaji: ringo
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: りんごです。
+    romaji: ringo desu.
+    translation_zh_tw: 還認得出紅蘋果。

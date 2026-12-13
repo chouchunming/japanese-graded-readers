@@ -1,0 +1,486 @@
+schema_version: 3
+id: S0092
+batch: batch-s0010
+level: Start
+slug: chiisai-saizu-wa-arimasu-ka
+title: ちいさい サイズは ありますか
+summary_zh_tw: 米娜看上一個橘色收納盒，但架上那個太大。她向店員問有沒有同款小尺寸，從相同顏色、不同大小辨認小的，最後選小盒。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: ちいさい
+  reading: ちいさい
+  romaji: chiisai
+  lemma: 小さい
+  translation_zh_tw: 小的
+  scene_id: s05
+  spans:
+  - text: ちいさい
+    romaji: chiisai
+- surface: サイズ
+  reading: さいず
+  romaji: saizu
+  lemma: サイズ
+  translation_zh_tw: 尺寸
+  scene_id: s06
+  spans:
+  - text: サイズ
+    romaji: saizu
+    reading: さいず
+- surface: おおきい
+  reading: おおきい
+  romaji: ōkii
+  lemma: 大きい
+  translation_zh_tw: 大的
+  scene_id: s01
+  spans:
+  - text: おおきい
+    romaji: ōkii
+- surface: はこ
+  reading: はこ
+  romaji: hako
+  lemma: 箱
+  translation_zh_tw: 盒子
+  scene_id: s03
+  spans:
+  - text: はこ
+    romaji: hako
+- surface: あります
+  reading: あります
+  romaji: arimasu
+  lemma: ある
+  translation_zh_tw: 有
+  scene_id: s08
+  spans:
+  - text: あります
+    romaji: arimasu
+- surface: ください
+  reading: ください
+  romaji: kudasai
+  lemma: ください
+  translation_zh_tw: 請給我
+  scene_id: s09
+  spans:
+  - text: ください
+    romaji: kudasai
+lexical_exceptions:
+- lemma: サイズ
+  reason: 同樣外型與顏色的大小兩個盒子。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: はこ
+  reason: 小盒和大盒是同一系列的物件。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s05
+  - s09
+scenes:
+- id: s01
+  image: images/S0092/s01.webp
+  visual_zh_tw: 米娜在層架前，只看見一個很大的橘色盒子。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese home goods store with a
+    seafoam-and-oak shelf, one unbranded matte apricot storage container design with flush light lid. Two sizes
+    identical except size, do not show actual capacity or measurement numbers. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Wide of Mina in home-goods aisle,
+    exactly one large light apricot storage box on display at eye level.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese home goods store with a seafoam-and-oak shelf, one unbranded matte apricot storage
+      container design with flush light lid. Two sizes identical except size, do not show actual capacity or measurement
+      numbers.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: おおきい
+      romaji: ōkii
+      space_after: true
+    - text: はこ
+      romaji: hako
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おおきいはこです。
+    romaji: ōkii hako desu.
+    translation_zh_tw: 這是大盒子。
+- id: s02
+  image: images/S0092/s02.webp
+  visual_zh_tw: 米娜看著那個大盒，再轉向店員問有沒有小的。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese home goods store with a
+    seafoam-and-oak shelf, one unbranded matte apricot storage container design with flush light lid. Two sizes
+    identical except size, do not show actual capacity or measurement numbers. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese shop employee
+    with short black hair, dark teal apron and ivory shirt. Eye-level two-shot near large apricot box, Mina gestures
+    a little smaller with natural palms and employee listens.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese home goods store with a seafoam-and-oak shelf, one unbranded matte apricot storage
+      container design with flush light lid. Two sizes identical except size, do not show actual capacity or measurement
+      numbers.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: ちいさい
+      romaji: chiisai
+      space_after: true
+    - text: サイズ
+      romaji: saizu
+      reading: さいず
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ちいさいさいずはありますか。
+    romaji: chiisai saizu wa arimasu ka.
+    translation_zh_tw: 有小一點的尺寸嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 有。
+- id: s03
+  image: images/S0092/s03.webp
+  visual_zh_tw: 架上有兩張樣品小圖，一張畫大盒，另一張畫同色小盒。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese home goods store with a
+    seafoam-and-oak shelf, one unbranded matte apricot storage container design with flush light lid. Two sizes
+    identical except size, do not show actual capacity or measurement numbers. Soft daylight in a fictional story.
+    Close on two original generic comparison cards, left large apricot box symbol, right smaller of same proportions
+    on same background.
+  continuity:
+    characters: []
+    location: Fictional Japanese home goods store with a seafoam-and-oak shelf, one unbranded matte apricot storage
+      container design with flush light lid. Two sizes identical except size, do not show actual capacity or measurement
+      numbers.
+    time: Soft daylight in a fictional story.
+    character_details: []
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: おおきい
+      romaji: ōkii
+      space_after: true
+    - text: はこ
+      romaji: hako
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おおきいはこです。
+    romaji: ōkii hako desu.
+    translation_zh_tw: 是大盒子。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ちいさい
+      romaji: chiisai
+      space_after: true
+    - text: はこ
+      romaji: hako
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ちいさいはこです。
+    romaji: chiisai hako desu.
+    translation_zh_tw: 是小盒子。
+- id: s04
+  image: images/S0092/s04.webp
+  visual_zh_tw: 米娜在樣品圖前指小盒子，店員走到她旁邊。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese home goods store with a
+    seafoam-and-oak shelf, one unbranded matte apricot storage container design with flush light lid. Two sizes
+    identical except size, do not show actual capacity or measurement numbers. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese shop employee
+    with short black hair, dark teal apron and ivory shirt. Side aisle view Mina's finger indicates smaller matching
+    apricot drawing, teal uniform employee in frame.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese home goods store with a seafoam-and-oak shelf, one unbranded matte apricot storage
+      container design with flush light lid. Two sizes identical except size, do not show actual capacity or measurement
+      numbers.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: ちいさい
+      romaji: chiisai
+      space_after: true
+    - text: サイズ
+      romaji: saizu
+      reading: さいず
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ちいさいさいずはありますか。
+    romaji: chiisai saizu wa arimasu ka.
+    translation_zh_tw: 有小一點的尺寸嗎？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: ちいさい
+      romaji: chiisai
+      space_after: true
+    - text: サイズ
+      romaji: saizu
+      reading: さいず
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: ちいさいさいずですね。
+    romaji: chiisai saizu desune.
+    translation_zh_tw: 小尺寸，對吧？
+- id: s05
+  image: images/S0092/s05.webp
+  visual_zh_tw: 店員在另一個層架上看到同色小盒，伸手去拿。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese home goods store with a
+    seafoam-and-oak shelf, one unbranded matte apricot storage container design with flush light lid. Two sizes
+    identical except size, do not show actual capacity or measurement numbers. Soft daylight in a fictional story.
+    Yuki, adult Japanese shop employee with short black hair, dark teal apron and ivory shirt. Shelf close, staff
+    selects exactly one small apricot container with a light lid, matching first design.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional Japanese home goods store with a seafoam-and-oak shelf, one unbranded matte apricot storage
+      container design with flush light lid. Two sizes identical except size, do not show actual capacity or measurement
+      numbers.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Yuki, adult Japanese shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ちいさい
+      romaji: chiisai
+      space_after: true
+    - text: はこ
+      romaji: hako
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ちいさいはこです。
+    romaji: chiisai hako desu.
+    translation_zh_tw: 是小盒子。
+- id: s06
+  image: images/S0092/s06.webp
+  visual_zh_tw: 米娜站在比較檯前，大小兩個橘色盒子並排，沒有字或容量數。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese home goods store with a
+    seafoam-and-oak shelf, one unbranded matte apricot storage container design with flush light lid. Two sizes
+    identical except size, do not show actual capacity or measurement numbers. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese shop employee
+    with short black hair, dark teal apron and ivory shirt. Clean silhouette two-shot at comparison table, two containers
+    side by side, same color, obvious different size.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese home goods store with a seafoam-and-oak shelf, one unbranded matte apricot storage
+      container design with flush light lid. Two sizes identical except size, do not show actual capacity or measurement
+      numbers.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: ちいさい
+      romaji: chiisai
+      space_after: true
+    - text: サイズ
+      romaji: saizu
+      reading: さいず
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ちいさいさいずはありますか。
+    romaji: chiisai saizu wa arimasu ka.
+    translation_zh_tw: 有小一點的尺寸嗎？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 在這裡。
+- id: s07
+  image: images/S0092/s07.webp
+  visual_zh_tw: 米娜把手放到小盒旁，看看它和大盒子的差別。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese home goods store with a
+    seafoam-and-oak shelf, one unbranded matte apricot storage container design with flush light lid. Two sizes
+    identical except size, do not show actual capacity or measurement numbers. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Low table angle, one natural hand
+    rests beside smaller box, large one well separated and twice the volume.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese home goods store with a seafoam-and-oak shelf, one unbranded matte apricot storage
+      container design with flush light lid. Two sizes identical except size, do not show actual capacity or measurement
+      numbers.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: ちいさい
+      romaji: chiisai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ちいさいです。
+    romaji: chiisai desu.
+    translation_zh_tw: 比較小。
+- id: s08
+  image: images/S0092/s08.webp
+  visual_zh_tw: 米娜站在兩個盒子前，手指朝小盒，店員看看她選哪個。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese home goods store with a
+    seafoam-and-oak shelf, one unbranded matte apricot storage container design with flush light lid. Two sizes
+    identical except size, do not show actual capacity or measurement numbers. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese shop employee
+    with short black hair, dark teal apron and ivory shirt. Prediction composition from employee shoulder, Mina
+    leans near the smaller box, same two containers visible unobstructed.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese home goods store with a seafoam-and-oak shelf, one unbranded matte apricot storage
+      container design with flush light lid. Two sizes identical except size, do not show actual capacity or measurement
+      numbers.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: ちいさい
+      romaji: chiisai
+      space_after: true
+    - text: サイズ
+      romaji: saizu
+      reading: さいず
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ちいさいさいずはありますか。
+    romaji: chiisai saizu wa arimasu ka.
+    translation_zh_tw: 有小一點的尺寸嗎？
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: はい、あります。
+    romaji: hai, arimasu.
+    translation_zh_tw: 有。
+- id: s09
+  image: images/S0092/s09.webp
+  visual_zh_tw: 米娜只拿起小盒走往結帳處，大盒留在架上。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese home goods store with a
+    seafoam-and-oak shelf, one unbranded matte apricot storage container design with flush light lid. Two sizes
+    identical except size, do not show actual capacity or measurement numbers. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Closing aisle to register. Mina
+    naturally carries only small apricot container; matching big one stays on display behind.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese home goods store with a seafoam-and-oak shelf, one unbranded matte apricot storage
+      container design with flush light lid. Two sizes identical except size, do not show actual capacity or measurement
+      numbers.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ちいさい
+      romaji: chiisai
+      space_after: true
+    - text: はこ
+      romaji: hako
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ちいさいはこをください。
+    romaji: chiisai hako o kudasai.
+    translation_zh_tw: 我要小盒子。

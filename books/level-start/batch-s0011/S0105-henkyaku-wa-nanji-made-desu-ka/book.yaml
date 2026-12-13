@@ -1,0 +1,531 @@
+schema_version: 3
+id: S0105
+batch: batch-s0011
+level: Start
+slug: henkyaku-wa-nanji-made-desu-ka
+title: へんきゃくは なんじまでですか
+summary_zh_tw: 米娜要歸還租用的滑雪板，先問最晚幾點。故事用三點和四點的練習鐘，讓她辨認現在時間、練習截止時間，最後在櫃檯歸還雙板。時刻為虛構。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: へんきゃく
+  reading: へんきゃく
+  romaji: henkyaku
+  lemma: 返却
+  translation_zh_tw: 歸還
+  scene_id: s05
+  spans:
+  - text: へんきゃく
+    romaji: henkyaku
+- surface: なんじ
+  reading: なんじ
+  romaji: nanji
+  lemma: 何時
+  translation_zh_tw: 幾點
+  scene_id: s02
+  spans:
+  - text: なんじ
+    romaji: nanji
+- surface: まで
+  reading: まで
+  romaji: made
+  lemma: まで
+  translation_zh_tw: 到……為止
+  scene_id: s08
+  spans:
+  - text: まで
+    romaji: made
+- surface: さんじ
+  reading: さんじ
+  romaji: sanji
+  lemma: 三時
+  translation_zh_tw: 三點
+  scene_id: s03
+  spans:
+  - text: さんじ
+    romaji: sanji
+- surface: よじ
+  reading: よじ
+  romaji: yoji
+  lemma: 四時
+  translation_zh_tw: 四點
+  scene_id: s04
+  spans:
+  - text: よじ
+    romaji: yoji
+- surface: スキー
+  reading: すきー
+  romaji: sukī
+  lemma: スキー
+  translation_zh_tw: 滑雪板
+  scene_id: s01
+  spans:
+  - text: スキー
+    romaji: sukī
+    reading: すきー
+lexical_exceptions:
+- lemma: へんきゃく
+  reason: 練習圖卡、歸還架和藍色雙板都指向歸還。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s05
+  - s06
+  - s08
+- lemma: なんじ
+  reason: 虛構鐘面提示用時間回答。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: さんじ
+  reason: 故事當下以三點的鐘面表示。
+  supporting_scene_ids:
+  - s03
+- lemma: よじ
+  reason: 同一個四點示範時刻在虛構雪場櫃檯重複。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: スキー
+  reason: 米娜保管同一對藍色雙板。
+  supporting_scene_ids:
+  - s01
+- lemma: ありがとうございます
+  reason: 米娜歸還完成後道謝。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0105/s01.webp
+  visual_zh_tw: 米娜把藍色滑雪板靠在安全架旁，手上拿著返回箭頭圖卡。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented ski rental return counter in snowy
+    Japan, visitor paths only, no real operation or schedules. Practice analog clocks only: 3:00 now, 4:00 fictional
+    cutoff. One pair of slate-blue skis safely upright, practice return arrow around ski pictogram. A clock face
+    must be correct with one long hand up at 12 and shorter hand to 3 or 4 as specified. Soft daylight in a fictional
+    story. Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    Wide indoors near visitor return station, Mina holds original card of one curved return arrow and two skis,
+    slate-blue skis safely upright at side.'
+  continuity:
+    characters:
+    - mina
+    location: 'Invented ski rental return counter in snowy Japan, visitor paths only, no real operation or schedules.
+      Practice analog clocks only: 3:00 now, 4:00 fictional cutoff. One pair of slate-blue skis safely upright,
+      practice return arrow around ski pictogram. A clock face must be correct with one long hand up at 12 and shorter
+      hand to 3 or 4 as specified.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: スキー
+      romaji: sukī
+      reading: すきー
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: すきーです。
+    romaji: sukī desu.
+    translation_zh_tw: 這是雙板。
+- id: s02
+  image: images/S0105/s02.webp
+  visual_zh_tw: 米娜站在櫃檯前詢問，窗邊的練習鐘完整顯示四點。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented ski rental return counter in snowy
+    Japan, visitor paths only, no real operation or schedules. Practice analog clocks only: 3:00 now, 4:00 fictional
+    cutoff. One pair of slate-blue skis safely upright, practice return arrow around ski pictogram. A clock face
+    must be correct with one long hand up at 12 and shorter hand to 3 or 4 as specified. Soft daylight in a fictional
+    story. Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    Yuki, Japanese adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf. Eye-level
+    at return desk, two adults and one clear analog practice clock reading EXACTLY 4:00, minute points 12 hour points
+    4, dial entirely visible.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: 'Invented ski rental return counter in snowy Japan, visitor paths only, no real operation or schedules.
+      Practice analog clocks only: 3:00 now, 4:00 fictional cutoff. One pair of slate-blue skis safely upright,
+      practice return arrow around ski pictogram. A clock face must be correct with one long hand up at 12 and shorter
+      hand to 3 or 4 as specified.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    - Yuki, Japanese adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: へんきゃく
+      romaji: henkyaku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: へんきゃくはなんじまでですか。
+    romaji: henkyaku wa nanji made desu ka.
+    translation_zh_tw: 可以歸還到幾點？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: よじ
+      romaji: yoji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: よじまでです。
+    romaji: yoji made desu.
+    translation_zh_tw: 到四點。
+- id: s03
+  image: images/S0105/s03.webp
+  visual_zh_tw: 米娜抬頭看大廳另一個完整的鐘面，現在是三點。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented ski rental return counter in snowy
+    Japan, visitor paths only, no real operation or schedules. Practice analog clocks only: 3:00 now, 4:00 fictional
+    cutoff. One pair of slate-blue skis safely upright, practice return arrow around ski pictogram. A clock face
+    must be correct with one long hand up at 12 and shorter hand to 3 or 4 as specified. Soft daylight in a fictional
+    story. Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    Clear lobby view of another clock exactly 3:00, minute upward at 12 and hour right at 3, Mina looking up. No
+    return icon near current-time clock.'
+  continuity:
+    characters:
+    - mina
+    location: 'Invented ski rental return counter in snowy Japan, visitor paths only, no real operation or schedules.
+      Practice analog clocks only: 3:00 now, 4:00 fictional cutoff. One pair of slate-blue skis safely upright,
+      practice return arrow around ski pictogram. A clock face must be correct with one long hand up at 12 and shorter
+      hand to 3 or 4 as specified.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: いま、
+      romaji: ima,
+      space_after: true
+    - text: さんじ
+      romaji: sanji
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いま、さんじです。
+    romaji: ima, sanji desu.
+    translation_zh_tw: 現在是三點。
+- id: s04
+  image: images/S0105/s04.webp
+  visual_zh_tw: 米娜在歸還標示旁再次向店員確認，四點的練習鐘和返回圖示都看得見。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented ski rental return counter in snowy
+    Japan, visitor paths only, no real operation or schedules. Practice analog clocks only: 3:00 now, 4:00 fictional
+    cutoff. One pair of slate-blue skis safely upright, practice return arrow around ski pictogram. A clock face
+    must be correct with one long hand up at 12 and shorter hand to 3 or 4 as specified. Soft daylight in a fictional
+    story. Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    Yuki, Japanese adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf. Close
+    approach to distinct return-area practice clock correctly 4:00, short hand to 4, long hand to 12, generic arrow-and-skis
+    symbol visible nearby.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: 'Invented ski rental return counter in snowy Japan, visitor paths only, no real operation or schedules.
+      Practice analog clocks only: 3:00 now, 4:00 fictional cutoff. One pair of slate-blue skis safely upright,
+      practice return arrow around ski pictogram. A clock face must be correct with one long hand up at 12 and shorter
+      hand to 3 or 4 as specified.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    - Yuki, Japanese adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: へんきゃく
+      romaji: henkyaku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: へんきゃくはなんじまでですか。
+    romaji: henkyaku wa nanji made desu ka.
+    translation_zh_tw: 可以歸還到幾點？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: よじ
+      romaji: yoji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: よじまでです。
+    romaji: yoji made desu.
+    translation_zh_tw: 到四點。
+- id: s05
+  image: images/S0105/s05.webp
+  visual_zh_tw: 米娜把原有的藍色雙板移到歸還架旁，架子仍有空位。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented ski rental return counter in snowy
+    Japan, visitor paths only, no real operation or schedules. Practice analog clocks only: 3:00 now, 4:00 fictional
+    cutoff. One pair of slate-blue skis safely upright, practice return arrow around ski pictogram. A clock face
+    must be correct with one long hand up at 12 and shorter hand to 3 or 4 as specified. Soft daylight in a fictional
+    story. Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    Side view at public counter, Mina carries the one pair of skis a short distance into safe return rack area,
+    no lift machinery.'
+  continuity:
+    characters:
+    - mina
+    location: 'Invented ski rental return counter in snowy Japan, visitor paths only, no real operation or schedules.
+      Practice analog clocks only: 3:00 now, 4:00 fictional cutoff. One pair of slate-blue skis safely upright,
+      practice return arrow around ski pictogram. A clock face must be correct with one long hand up at 12 and shorter
+      hand to 3 or 4 as specified.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: へんきゃく
+      romaji: henkyaku
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: へんきゃくです。
+    romaji: henkyaku desu.
+    translation_zh_tw: 要歸還裝備。
+- id: s06
+  image: images/S0105/s06.webp
+  visual_zh_tw: 米娜站在櫃檯旁向店員確認，藍色雙板靠在歸還圖示下方。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented ski rental return counter in snowy
+    Japan, visitor paths only, no real operation or schedules. Practice analog clocks only: 3:00 now, 4:00 fictional
+    cutoff. One pair of slate-blue skis safely upright, practice return arrow around ski pictogram. A clock face
+    must be correct with one long hand up at 12 and shorter hand to 3 or 4 as specified. Soft daylight in a fictional
+    story. Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    Yuki, Japanese adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf. Long
+    counter perspective with teal clerk looking at Mina and slate-blue skis already safely resting in return area,
+    face height and icon visible.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: 'Invented ski rental return counter in snowy Japan, visitor paths only, no real operation or schedules.
+      Practice analog clocks only: 3:00 now, 4:00 fictional cutoff. One pair of slate-blue skis safely upright,
+      practice return arrow around ski pictogram. A clock face must be correct with one long hand up at 12 and shorter
+      hand to 3 or 4 as specified.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    - Yuki, Japanese adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: へんきゃく
+      romaji: henkyaku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: へんきゃくはなんじまでですか。
+    romaji: henkyaku wa nanji made desu ka.
+    translation_zh_tw: 可以歸還到幾點？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: よじ
+      romaji: yoji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: よじまでです。
+    romaji: yoji made desu.
+    translation_zh_tw: 到四點。
+- id: s07
+  image: images/S0105/s07.webp
+  visual_zh_tw: 米娜拿著小卡，走到櫃檯旁的歸還架前。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented ski rental return counter in snowy
+    Japan, visitor paths only, no real operation or schedules. Practice analog clocks only: 3:00 now, 4:00 fictional
+    cutoff. One pair of slate-blue skis safely upright, practice return arrow around ski pictogram. A clock face
+    must be correct with one long hand up at 12 and shorter hand to 3 or 4 as specified. Soft daylight in a fictional
+    story. Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    Quiet medium movement view, Mina reaches original separate return rack, return arrow-and-skis sign near her
+    eye level.'
+  continuity:
+    characters:
+    - mina
+    location: 'Invented ski rental return counter in snowy Japan, visitor paths only, no real operation or schedules.
+      Practice analog clocks only: 3:00 now, 4:00 fictional cutoff. One pair of slate-blue skis safely upright,
+      practice return arrow around ski pictogram. A clock face must be correct with one long hand up at 12 and shorter
+      hand to 3 or 4 as specified.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s08
+  image: images/S0105/s08.webp
+  visual_zh_tw: 米娜在歸還架前再看四點練習鐘，準備向旁邊工作人員開口。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented ski rental return counter in snowy
+    Japan, visitor paths only, no real operation or schedules. Practice analog clocks only: 3:00 now, 4:00 fictional
+    cutoff. One pair of slate-blue skis safely upright, practice return arrow around ski pictogram. A clock face
+    must be correct with one long hand up at 12 and shorter hand to 3 or 4 as specified. Soft daylight in a fictional
+    story. Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    Yuki, Japanese adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf. Prediction
+    scene with complete clear dial exactly 4:00 and arrow icon fully visible above Mina''s shoulder, Yuki nearby.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: 'Invented ski rental return counter in snowy Japan, visitor paths only, no real operation or schedules.
+      Practice analog clocks only: 3:00 now, 4:00 fictional cutoff. One pair of slate-blue skis safely upright,
+      practice return arrow around ski pictogram. A clock face must be correct with one long hand up at 12 and shorter
+      hand to 3 or 4 as specified.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    - Yuki, Japanese adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: へんきゃく
+      romaji: henkyaku
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: へんきゃくはなんじまでですか。
+    romaji: henkyaku wa nanji made desu ka.
+    translation_zh_tw: 可以歸還到幾點？
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: よじ
+      romaji: yoji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: よじまでです。
+    romaji: yoji made desu.
+    translation_zh_tw: 到四點。
+- id: s09
+  image: images/S0105/s09.webp
+  visual_zh_tw: 米娜把藍色滑雪板留在指定架上，向店員點頭道謝。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented ski rental return counter in snowy
+    Japan, visitor paths only, no real operation or schedules. Practice analog clocks only: 3:00 now, 4:00 fictional
+    cutoff. One pair of slate-blue skis safely upright, practice return arrow around ski pictogram. A clock face
+    must be correct with one long hand up at 12 and shorter hand to 3 or 4 as specified. Soft daylight in a fictional
+    story. Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    Yuki, Japanese adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf. Closing
+    wide indoors. Slate-blue pair in staffed return rack safely upright. Mina greets shop staff without removing
+    equipment outdoors.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: 'Invented ski rental return counter in snowy Japan, visitor paths only, no real operation or schedules.
+      Practice analog clocks only: 3:00 now, 4:00 fictional cutoff. One pair of slate-blue skis safely upright,
+      practice return arrow around ski pictogram. A clock face must be correct with one long hand up at 12 and shorter
+      hand to 3 or 4 as specified.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    - Yuki, Japanese adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ありがとうございます。
+    romaji: arigatō gozaimasu.
+    translation_zh_tw: 謝謝您。

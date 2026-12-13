@@ -1,0 +1,593 @@
+schema_version: 3
+id: S0082
+level: Start
+batch: batch-s0009
+slug: koko-de-tabemasu
+title: ここで たべます
+summary_zh_tw: 店員問米娜要不要外帶，米娜回答要在店裡吃。她和優希從外帶盒、餐盤、托盤和座位辨認內用流程，最後把餐點端到靠窗的桌子。
+speakers:
+- mina
+- yuki
+- ken
+- narrator
+vocabulary:
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: ここ
+  translation_zh_tw: 這裡
+  scene_id: s05
+  spans:
+  - text: ここ
+    romaji: koko
+    space_after: false
+- surface: たべます
+  reading: たべます
+  romaji: tabemasu
+  lemma: 食べる
+  translation_zh_tw: 吃
+  scene_id: s09
+  spans:
+  - text: たべます
+    romaji: tabemasu
+    space_after: false
+- surface: おさら
+  reading: おさら
+  romaji: osara
+  lemma: お皿
+  translation_zh_tw: 餐盤
+  scene_id: s03
+  spans:
+  - text: おさら
+    romaji: osara
+    space_after: false
+- surface: トレー
+  reading: とれー
+  romaji: torē
+  lemma: トレー
+  translation_zh_tw: 托盤
+  scene_id: s06
+  spans:
+  - text: トレー
+    romaji: torē
+    space_after: false
+    reading: とれー
+- surface: いす
+  reading: いす
+  romaji: isu
+  lemma: 椅子
+  translation_zh_tw: 椅子
+  scene_id: s07
+  spans:
+  - text: いす
+    romaji: isu
+    space_after: false
+- surface: おもちかえり
+  reading: おもちかえり
+  romaji: omochikaeri
+  lemma: お持ち帰り
+  translation_zh_tw: 外帶
+  scene_id: s02
+  spans:
+  - text: おもちかえり
+    romaji: omochikaeri
+    space_after: false
+lexical_exceptions:
+- lemma: おもちかえり
+  reason: 店員把內用餐盤和紙盒放一起詢問。
+  supporting_scene_ids:
+  - s02
+  - s03
+- lemma: おさら
+  reason: 食物放在陶瓷盤上，跟外帶盒有清楚差別。
+  supporting_scene_ids:
+  - s03
+  - s06
+  - s09
+- lemma: トレー
+  reason: 店員用托盤交餐，米娜再端到窗口桌子上。
+  supporting_scene_ids:
+  - s06
+  - s08
+- lemma: どうぞ
+  reason: 店員交餐時請客人拿取。
+  supporting_scene_ids:
+  - s06
+- lemma: いただきます
+  reason: 兩人坐好後要開始吃飯。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0082/s01.webp
+  visual_zh_tw: 米娜和優希來到餐廳入口，櫃檯後面看得到桌椅。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman, shoulder-length dark brown
+    hair, caramel cardigan and cream shirt. Yuki, Japanese adult woman, short black bob, lavender cardigan. An unbranded fictional
+    Japanese neighborhood restaurant with white oak, indigo cloth, cream ceramics and amber lights. All prices and policies are
+    fictional. Wide entrance, two adult travelers see both counter and dining area.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Restaurant order counter and window-side seats
+    time: late afternoon and evening
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length dark brown hair, caramel cardigan and cream shirt.
+    - Yuki, Japanese adult woman, short black bob, lavender cardigan.
+    location_details:
+    - An unbranded fictional Japanese neighborhood restaurant with white oak, indigo cloth, cream ceramics and amber lights. All
+      prices and policies are fictional.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: false
+    spoken: ここはいいですね。
+    romaji: Koko wa ii desu ne.
+    translation_zh_tw: 這裡很不錯呢。
+  - id: s01-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 中
+      romaji: naka
+      space_after: true
+      reading: なか
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      space_after: false
+      reading: はいります
+    spoken: はい。なかにはいります。
+    romaji: Hai. naka ni hairimasu.
+    translation_zh_tw: 嗯，我們進去吧。
+- id: s02
+  image: images/S0082/s02.webp
+  visual_zh_tw: 店員在櫃檯前，旁邊擺了一個餐盤和一個紙盒。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman, shoulder-length dark brown
+    hair, caramel cardigan and cream shirt. Ken, Japanese male adult restaurant worker, short dark hair, ivory shirt and teal apron.
+    An unbranded fictional Japanese neighborhood restaurant with white oak, indigo cloth, cream ceramics and amber lights. All
+    prices and policies are fictional. Worker offers choice of plain dine-in plate versus simple closed takeaway carton.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Restaurant order counter and window-side seats
+    time: late afternoon and evening
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length dark brown hair, caramel cardigan and cream shirt.
+    - Ken, Japanese male adult restaurant worker, short dark hair, ivory shirt and teal apron.
+    location_details:
+    - An unbranded fictional Japanese neighborhood restaurant with white oak, indigo cloth, cream ceramics and amber lights. All
+      prices and policies are fictional.
+  lines:
+  - id: s02-l01
+    speaker: ken
+    spans:
+    - text: おもちかえり
+      romaji: Omochikaeri
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: おもちかえりですか。
+    romaji: Omochikaeri desu ka.
+    translation_zh_tw: 您要外帶嗎？
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: たべます。
+      romaji: tabemasu.
+      space_after: false
+    spoken: ここでたべます。
+    romaji: Koko de tabemasu.
+    translation_zh_tw: 我在這裡吃。
+- id: s03
+  image: images/S0082/s03.webp
+  visual_zh_tw: 兩種做法在櫃台上並排，左邊是陶瓷餐盤，右邊是外帶盒。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. An unbranded fictional Japanese neighborhood restaurant
+    with white oak, indigo cloth, cream ceramics and amber lights. All prices and policies are fictional. On the oak counter, one
+    ceramic plate and a visibly distinct carton sit side by side.
+  continuity:
+    characters: []
+    location: Restaurant order counter and window-side seats
+    time: late afternoon and evening
+    character_details: []
+    location_details:
+    - An unbranded fictional Japanese neighborhood restaurant with white oak, indigo cloth, cream ceramics and amber lights. All
+      prices and policies are fictional.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ひだり
+      romaji: Hidari
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: おさら
+      romaji: osara
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ひだりはおさらです。
+    romaji: Hidari wa osara desu.
+    translation_zh_tw: 左邊是餐盤。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: みぎ
+      romaji: Migi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: おもちかえり
+      romaji: omochikaeri
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: みぎはおもちかえりです。
+    romaji: Migi wa omochikaeri desu.
+    translation_zh_tw: 右邊是外帶。
+- id: s04
+  image: images/S0082/s04.webp
+  visual_zh_tw: 米娜和優希在店內走道旁商量，窗邊的空桌能看到。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman, shoulder-length dark brown
+    hair, caramel cardigan and cream shirt. Yuki, Japanese adult woman, short black bob, lavender cardigan. An unbranded fictional
+    Japanese neighborhood restaurant with white oak, indigo cloth, cream ceramics and amber lights. All prices and policies are
+    fictional. Two women discuss near dining area with visible empty window table.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Restaurant order counter and window-side seats
+    time: late afternoon and evening
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length dark brown hair, caramel cardigan and cream shirt.
+    - Yuki, Japanese adult woman, short black bob, lavender cardigan.
+    location_details:
+    - An unbranded fictional Japanese neighborhood restaurant with white oak, indigo cloth, cream ceramics and amber lights. All
+      prices and policies are fictional.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: どこ
+      romaji: Doko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: たべます
+      romaji: tabemasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: どこでたべますか。
+    romaji: Doko de tabemasu ka.
+    translation_zh_tw: 在哪裡吃？
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: たべます。
+      romaji: tabemasu.
+      space_after: false
+    spoken: ここでたべます。
+    romaji: Koko de tabemasu.
+    translation_zh_tw: 我在這裡吃。
+- id: s05
+  image: images/S0082/s05.webp
+  visual_zh_tw: 櫃台上有「店内」「持ち帰り」練習牌，店員望向米娜確認。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman, shoulder-length dark brown
+    hair, caramel cardigan and cream shirt. Ken, Japanese male adult restaurant worker, short dark hair, ivory shirt and teal apron.
+    An unbranded fictional Japanese neighborhood restaurant with white oak, indigo cloth, cream ceramics and amber lights. All
+    prices and policies are fictional. At another checkout angle, neutral tableware and two cards typeset 店内 and 持ち帰り.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Restaurant order counter and window-side seats
+    time: late afternoon and evening
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length dark brown hair, caramel cardigan and cream shirt.
+    - Ken, Japanese male adult restaurant worker, short dark hair, ivory shirt and teal apron.
+    location_details:
+    - An unbranded fictional Japanese neighborhood restaurant with white oak, indigo cloth, cream ceramics and amber lights. All
+      prices and policies are fictional.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: たべます。
+      romaji: tabemasu.
+      space_after: false
+    spoken: ここでたべます。
+    romaji: Koko de tabemasu.
+    translation_zh_tw: 我在這裡吃。
+  - id: s05-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 好的。
+- id: s06
+  image: images/S0082/s06.webp
+  visual_zh_tw: 店員從櫃檯另一側把陶瓷餐盤放在托盤上交給米娜。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman, shoulder-length dark brown
+    hair, caramel cardigan and cream shirt. Ken, Japanese male adult restaurant worker, short dark hair, ivory shirt and teal apron.
+    An unbranded fictional Japanese neighborhood restaurant with white oak, indigo cloth, cream ceramics and amber lights. All
+    prices and policies are fictional. Worker slides tray carrying food on ceramic plate from a new viewpoint.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Restaurant order counter and window-side seats
+    time: late afternoon and evening
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length dark brown hair, caramel cardigan and cream shirt.
+    - Ken, Japanese male adult restaurant worker, short dark hair, ivory shirt and teal apron.
+    location_details:
+    - An unbranded fictional Japanese neighborhood restaurant with white oak, indigo cloth, cream ceramics and amber lights. All
+      prices and policies are fictional.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: どうぞ。
+      romaji: Dōzo.
+      space_after: false
+    spoken: どうぞ。
+    romaji: Dōzo.
+    translation_zh_tw: 給您。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: トレー
+      romaji: Torē
+      space_after: true
+      reading: とれー
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: おさら
+      romaji: osara
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: とれーにおさらがあります。
+    romaji: Torē ni osara ga arimasu.
+    translation_zh_tw: 托盤上有餐盤。
+- id: s07
+  image: images/S0082/s07.webp
+  visual_zh_tw: 米娜把托盤端到窗邊，優希看著她和旁邊的空椅。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman, shoulder-length dark brown
+    hair, caramel cardigan and cream shirt. Yuki, Japanese adult woman, short black bob, lavender cardigan. An unbranded fictional
+    Japanese neighborhood restaurant with white oak, indigo cloth, cream ceramics and amber lights. All prices and policies are
+    fictional. Mina arrives at an available table with food and a clear empty chair at window.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Restaurant order counter and window-side seats
+    time: late afternoon and evening
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length dark brown hair, caramel cardigan and cream shirt.
+    - Yuki, Japanese adult woman, short black bob, lavender cardigan.
+    location_details:
+    - An unbranded fictional Japanese neighborhood restaurant with white oak, indigo cloth, cream ceramics and amber lights. All
+      prices and policies are fictional.
+  lines:
+  - id: s07-l01
+    speaker: yuki
+    spans:
+    - text: いす
+      romaji: Isu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: いすがあります。
+    romaji: Isu ga arimasu.
+    translation_zh_tw: 這裡有椅子。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: たべます。
+      romaji: tabemasu.
+      space_after: false
+    spoken: ここでたべます。
+    romaji: Koko de tabemasu.
+    translation_zh_tw: 我在這裡吃。
+- id: s08
+  image: images/S0082/s08.webp
+  visual_zh_tw: 米娜把托盤放到窗邊桌上，桌旁有兩張空椅子。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman, shoulder-length dark brown
+    hair, caramel cardigan and cream shirt. An unbranded fictional Japanese neighborhood restaurant with white oak, indigo cloth,
+    cream ceramics and amber lights. All prices and policies are fictional. Mina sets down a food tray with both arms naturally
+    connected, table faces edge.
+  continuity:
+    characters:
+    - mina
+    location: Restaurant order counter and window-side seats
+    time: late afternoon and evening
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length dark brown hair, caramel cardigan and cream shirt.
+    location_details:
+    - An unbranded fictional Japanese neighborhood restaurant with white oak, indigo cloth, cream ceramics and amber lights. All
+      prices and policies are fictional.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: トレー
+      romaji: Torē
+      space_after: true
+      reading: とれー
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      space_after: true
+      reading: つくえ
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      space_after: true
+      reading: うえ
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      space_after: false
+      reading: おきます
+    spoken: とれーをつくえのうえにおきます。
+    romaji: Torē o tsukue no ue ni okimasu.
+    translation_zh_tw: 把托盤放在桌上。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      space_after: false
+      reading: すわります
+    spoken: ここにすわります。
+    romaji: Koko ni suwarimasu.
+    translation_zh_tw: 我們坐這裡。
+- id: s09
+  image: images/S0082/s09.webp
+  visual_zh_tw: 兩人坐在窗邊用餐，食物就在陶瓷餐盤上。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman, shoulder-length dark brown
+    hair, caramel cardigan and cream shirt. Yuki, Japanese adult woman, short black bob, lavender cardigan. An unbranded fictional
+    Japanese neighborhood restaurant with white oak, indigo cloth, cream ceramics and amber lights. All prices and policies are
+    fictional. Family-friendly closing shot, two adult friends are seated in restaurant with ceramic plates.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Restaurant order counter and window-side seats
+    time: late afternoon and evening
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length dark brown hair, caramel cardigan and cream shirt.
+    - Yuki, Japanese adult woman, short black bob, lavender cardigan.
+    location_details:
+    - An unbranded fictional Japanese neighborhood restaurant with white oak, indigo cloth, cream ceramics and amber lights. All
+      prices and policies are fictional.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: いただきます。
+      romaji: Itadakimasu.
+      space_after: false
+    spoken: いただきます。
+    romaji: Itadakimasu.
+    translation_zh_tw: 我開動了。
+  - id: s09-l02
+    speaker: yuki
+    spans:
+    - text: おさら
+      romaji: Osara
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ごはん
+      romaji: gohan
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: たべます。
+      romaji: tabemasu.
+      space_after: false
+    spoken: おさらのごはんをたべます。
+    romaji: Osara no gohan o tabemasu.
+    translation_zh_tw: 我來吃盤裡的飯。

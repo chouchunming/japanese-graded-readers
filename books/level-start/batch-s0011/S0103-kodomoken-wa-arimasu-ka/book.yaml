@@ -1,0 +1,494 @@
+schema_version: 3
+id: S0103
+batch: batch-s0011
+level: Start
+slug: kodomoken-wa-arimasu-ka
+title: こどもけんは ありますか
+summary_zh_tw: 米娜帶著孩子在虛構雪場找兒童票。她看大人和孩子的圖案，向店員問有沒有兒童票，最後認出紫色兒童票。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: こどもけん
+  reading: こどもけん
+  romaji: kodomoken
+  lemma: 子供券
+  translation_zh_tw: 兒童票
+  scene_id: s07
+  spans:
+  - text: こどもけん
+    romaji: kodomoken
+- surface: こども
+  reading: こども
+  romaji: kodomo
+  lemma: 子供
+  translation_zh_tw: 孩子
+  scene_id: s01
+  spans:
+  - text: こども
+    romaji: kodomo
+- surface: おとな
+  reading: おとな
+  romaji: otona
+  lemma: 大人
+  translation_zh_tw: 大人
+  scene_id: s03
+  spans:
+  - text: おとな
+    romaji: otona
+- surface: むらさき
+  reading: むらさき
+  romaji: murasaki
+  lemma: 紫
+  translation_zh_tw: 紫色
+  scene_id: s05
+  spans:
+  - text: むらさき
+    romaji: murasaki
+- surface: あります
+  reading: あります
+  romaji: arimasu
+  lemma: ある
+  translation_zh_tw: 有
+  scene_id: s06
+  spans:
+  - text: あります
+    romaji: arimasu
+- surface: カード
+  reading: かーど
+  romaji: kādo
+  lemma: カード
+  translation_zh_tw: 卡片
+  scene_id: s05
+  spans:
+  - text: カード
+    romaji: kādo
+    reading: かーど
+lexical_exceptions:
+- lemma: こどもけん
+  reason: 小孩圖樣和紫色票卡對應兒童票。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: こども
+  reason: 藍外套孩子和練習票中的孩子圖樣對應。
+  supporting_scene_ids:
+  - s01
+  - s03
+- lemma: おとな
+  reason: 金黃色票卡上的大人輪廓用於對照。
+  supporting_scene_ids:
+  - s03
+- lemma: むらさき
+  reason: 店員只提起一張紫色卡。
+  supporting_scene_ids:
+  - s05
+- lemma: カード
+  reason: 紫色卡和人物圖案是重複線索。
+  supporting_scene_ids:
+  - s05
+- lemma: どうぞ
+  reason: 店員把一張紫色兒童票遞給米娜。
+  supporting_scene_ids:
+  - s08
+- lemma: ありがとうございます
+  reason: 米娜帶著票向工作人員道謝。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0103/s01.webp
+  visual_zh_tw: 米娜和穿淺藍外套的孩子並排站在雪場大廳，窗外有白雪。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese snowy ski visitor center,
+    public pedestrian area away from all machinery. Two invented practice passes with no price, age or conditions:
+    amber adult silhouette and purple short-child-with-mittens silhouette. Never imitate a resort. Soft daylight
+    in a fictional story. Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal
+    snow trousers. A child about nine in a powder-blue winter parka, gray mittens, and navy knit cap. Wide indoor
+    visitor center, Mina and one blue-coated child waiting safely at hall, no skis moving or skiers.'
+  continuity:
+    characters:
+    - mina
+    - child
+    location: 'Fictional Japanese snowy ski visitor center, public pedestrian area away from all machinery. Two
+      invented practice passes with no price, age or conditions: amber adult silhouette and purple short-child-with-mittens
+      silhouette. Never imitate a resort.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    - A child about nine in a powder-blue winter parka, gray mittens, and navy knit cap.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: こども
+      romaji: kodomo
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: こどもです。
+    romaji: kodomo desu.
+    translation_zh_tw: 是孩子。
+- id: s02
+  image: images/S0103/s02.webp
+  visual_zh_tw: 米娜在售票櫃檯向店員開口，孩子站在她身旁。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese snowy ski visitor center,
+    public pedestrian area away from all machinery. Two invented practice passes with no price, age or conditions:
+    amber adult silhouette and purple short-child-with-mittens silhouette. Never imitate a resort. Soft daylight
+    in a fictional story. Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal
+    snow trousers. A child about nine in a powder-blue winter parka, gray mittens, and navy knit cap. Yuki, Japanese
+    adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf. Medium two-shot
+    at wood ticket counter, Mina addresses Yuki with child calmly on her left, only generic snowy window behind.'
+  continuity:
+    characters:
+    - mina
+    - child
+    - yuki
+    location: 'Fictional Japanese snowy ski visitor center, public pedestrian area away from all machinery. Two
+      invented practice passes with no price, age or conditions: amber adult silhouette and purple short-child-with-mittens
+      silhouette. Never imitate a resort.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    - A child about nine in a powder-blue winter parka, gray mittens, and navy knit cap.
+    - Yuki, Japanese adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: こどもけん
+      romaji: kodomoken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: こどもけんはありますか。
+    romaji: kodomoken wa arimasu ka.
+    translation_zh_tw: 有兒童票嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 有。
+- id: s03
+  image: images/S0103/s03.webp
+  visual_zh_tw: 櫃檯上是兩張大小相同的練習票，金黃色畫大人，紫色畫孩子。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese snowy ski visitor center,
+    public pedestrian area away from all machinery. Two invented practice passes with no price, age or conditions:
+    amber adult silhouette and purple short-child-with-mittens silhouette. Never imitate a resort. Soft daylight
+    in a fictional story. Over-counter detail of two generic pass examples, amber adult portrait next to purple
+    child-with-mittens icon; no words, exactly two.'
+  continuity:
+    characters: []
+    location: 'Fictional Japanese snowy ski visitor center, public pedestrian area away from all machinery. Two
+      invented practice passes with no price, age or conditions: amber adult silhouette and purple short-child-with-mittens
+      silhouette. Never imitate a resort.'
+    time: Soft daylight in a fictional story.
+    character_details: []
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: おとな
+      romaji: otona
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おとなです。
+    romaji: otona desu.
+    translation_zh_tw: 這是大人。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: こども
+      romaji: kodomo
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: こどもです。
+    romaji: kodomo desu.
+    translation_zh_tw: 這是孩子。
+- id: s04
+  image: images/S0103/s04.webp
+  visual_zh_tw: 米娜和孩子看著紫色練習卡，米娜指給店員看。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese snowy ski visitor center,
+    public pedestrian area away from all machinery. Two invented practice passes with no price, age or conditions:
+    amber adult silhouette and purple short-child-with-mittens silhouette. Never imitate a resort. Soft daylight
+    in a fictional story. Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal
+    snow trousers. A child about nine in a powder-blue winter parka, gray mittens, and navy knit cap. Yuki, Japanese
+    adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf. Side shot Mina indicates
+    purple child pass on small display, Yuki sees her point; child standing close to Mina.'
+  continuity:
+    characters:
+    - mina
+    - child
+    - yuki
+    location: 'Fictional Japanese snowy ski visitor center, public pedestrian area away from all machinery. Two
+      invented practice passes with no price, age or conditions: amber adult silhouette and purple short-child-with-mittens
+      silhouette. Never imitate a resort.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    - A child about nine in a powder-blue winter parka, gray mittens, and navy knit cap.
+    - Yuki, Japanese adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: こどもけん
+      romaji: kodomoken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: こどもけんはありますか。
+    romaji: kodomoken wa arimasu ka.
+    translation_zh_tw: 有兒童票嗎？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: こどもけん
+      romaji: kodomoken
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: こどもけんですね。
+    romaji: kodomoken desune.
+    translation_zh_tw: 是兒童票，對吧？
+- id: s05
+  image: images/S0103/s05.webp
+  visual_zh_tw: 店員從背後的票卡盒拿起一張紫色卡片，保留同樣的孩子圖案。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese snowy ski visitor center,
+    public pedestrian area away from all machinery. Two invented practice passes with no price, age or conditions:
+    amber adult silhouette and purple short-child-with-mittens silhouette. Never imitate a resort. Soft daylight
+    in a fictional story. Yuki, Japanese adult ski resort employee with short black hair, dark teal winter jacket
+    and oatmeal scarf. Tight staff-side view selecting one purple card from a separated stack, iconic small child
+    silhouette prominent, no other props.'
+  continuity:
+    characters:
+    - yuki
+    location: 'Fictional Japanese snowy ski visitor center, public pedestrian area away from all machinery. Two
+      invented practice passes with no price, age or conditions: amber adult silhouette and purple short-child-with-mittens
+      silhouette. Never imitate a resort.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Yuki, Japanese adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: むらさき
+      romaji: murasaki
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カード
+      romaji: kādo
+      reading: かーど
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: むらさきのかーどです。
+    romaji: murasaki no kādo desu.
+    translation_zh_tw: 是紫色卡片。
+- id: s06
+  image: images/S0103/s06.webp
+  visual_zh_tw: 米娜把手朝紫色票靠近一點，孩子站在她的身旁看。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese snowy ski visitor center,
+    public pedestrian area away from all machinery. Two invented practice passes with no price, age or conditions:
+    amber adult silhouette and purple short-child-with-mittens silhouette. Never imitate a resort. Soft daylight
+    in a fictional story. Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal
+    snow trousers. A child about nine in a powder-blue winter parka, gray mittens, and navy knit cap. Yuki, Japanese
+    adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf. Different view with
+    purple pass near Mina and amber example farther away, staff listens across counter.'
+  continuity:
+    characters:
+    - mina
+    - child
+    - yuki
+    location: 'Fictional Japanese snowy ski visitor center, public pedestrian area away from all machinery. Two
+      invented practice passes with no price, age or conditions: amber adult silhouette and purple short-child-with-mittens
+      silhouette. Never imitate a resort.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    - A child about nine in a powder-blue winter parka, gray mittens, and navy knit cap.
+    - Yuki, Japanese adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: こどもけん
+      romaji: kodomoken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: こどもけんはありますか。
+    romaji: kodomoken wa arimasu ka.
+    translation_zh_tw: 有兒童票嗎？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: はい、あります。
+    romaji: hai, arimasu.
+    translation_zh_tw: 有。
+- id: s07
+  image: images/S0103/s07.webp
+  visual_zh_tw: 孩子看著檯面上一張紫色票，米娜站在後方。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese snowy ski visitor center,
+    public pedestrian area away from all machinery. Two invented practice passes with no price, age or conditions:
+    amber adult silhouette and purple short-child-with-mittens silhouette. Never imitate a resort. Soft daylight
+    in a fictional story. Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal
+    snow trousers. A child about nine in a powder-blue winter parka, gray mittens, and navy knit cap. Eye-level
+    with child by safe stationary counter observing exactly one purple card, Mina nearby.'
+  continuity:
+    characters:
+    - mina
+    - child
+    location: 'Fictional Japanese snowy ski visitor center, public pedestrian area away from all machinery. Two
+      invented practice passes with no price, age or conditions: amber adult silhouette and purple short-child-with-mittens
+      silhouette. Never imitate a resort.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    - A child about nine in a powder-blue winter parka, gray mittens, and navy knit cap.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: こどもけん
+      romaji: kodomoken
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: こどもけんです。
+    romaji: kodomoken desu.
+    translation_zh_tw: 這是兒童票。
+- id: s08
+  image: images/S0103/s08.webp
+  visual_zh_tw: 店員拿著紫色票，還沒有遞過去，米娜面向孩子圖案。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese snowy ski visitor center,
+    public pedestrian area away from all machinery. Two invented practice passes with no price, age or conditions:
+    amber adult silhouette and purple short-child-with-mittens silhouette. Never imitate a resort. Soft daylight
+    in a fictional story. Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal
+    snow trousers. A child about nine in a powder-blue winter parka, gray mittens, and navy knit cap. Yuki, Japanese
+    adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf. Prediction shot
+    at counter, staff holds one purple child card high enough to distinguish mitten icon, both Mina and child visible.'
+  continuity:
+    characters:
+    - mina
+    - child
+    - yuki
+    location: 'Fictional Japanese snowy ski visitor center, public pedestrian area away from all machinery. Two
+      invented practice passes with no price, age or conditions: amber adult silhouette and purple short-child-with-mittens
+      silhouette. Never imitate a resort.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    - A child about nine in a powder-blue winter parka, gray mittens, and navy knit cap.
+    - Yuki, Japanese adult ski resort employee with short black hair, dark teal winter jacket and oatmeal scarf.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: こどもけん
+      romaji: kodomoken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: こどもけんはありますか。
+    romaji: kodomoken wa arimasu ka.
+    translation_zh_tw: 有兒童票嗎？
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 請收下。
+- id: s09
+  image: images/S0103/s09.webp
+  visual_zh_tw: 米娜和孩子走出售票區，米娜拿著一張紫色兒童票。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese snowy ski visitor center,
+    public pedestrian area away from all machinery. Two invented practice passes with no price, age or conditions:
+    amber adult silhouette and purple short-child-with-mittens silhouette. Never imitate a resort. Soft daylight
+    in a fictional story. Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal
+    snow trousers. A child about nine in a powder-blue winter parka, gray mittens, and navy knit cap. Closing public
+    corridor, Mina holds purple practice card with unmistakable child icon, its color contrasts her jacket. Adult
+    and child remain together.'
+  continuity:
+    characters:
+    - mina
+    - child
+    location: 'Fictional Japanese snowy ski visitor center, public pedestrian area away from all machinery. Two
+      invented practice passes with no price, age or conditions: amber adult silhouette and purple short-child-with-mittens
+      silhouette. Never imitate a resort.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese adult with chestnut bob, mustard ski jacket, cream knit hat and charcoal snow trousers.
+    - A child about nine in a powder-blue winter parka, gray mittens, and navy knit cap.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ありがとうございます。
+    romaji: arigatō gozaimasu.
+    translation_zh_tw: 謝謝您。

@@ -1,0 +1,451 @@
+schema_version: 3
+id: S0076
+batch: batch-s0008
+level: Start
+slug: ohashi-o-onegaishimasu
+title: おはしを おねがいします
+summary_zh_tw: 米娜的面前只有湯匙。她看到店員手中的餐具圖案，開口要筷子，最後接過一雙木筷，放在自己桌墊上。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: おはし
+  reading: おはし
+  romaji: ohashi
+  lemma: お箸
+  translation_zh_tw: 筷子
+  scene_id: s09
+  spans:
+  - text: おはし
+    romaji: ohashi
+- surface: スプーン
+  reading: すぷーん
+  romaji: supūn
+  lemma: スプーン
+  translation_zh_tw: 湯匙
+  scene_id: s01
+  spans:
+  - text: スプーン
+    romaji: supūn
+    reading: すぷーん
+- surface: き
+  reading: き
+  romaji: ki
+  lemma: 木
+  translation_zh_tw: 木頭
+  scene_id: s05
+  spans:
+  - text: き
+    romaji: ki
+- surface: どうぞ
+  reading: どうぞ
+  romaji: dōzo
+  lemma: どうぞ
+  translation_zh_tw: 請用
+  scene_id: s08
+  spans:
+  - text: どうぞ
+    romaji: dōzo
+- surface: はい
+  reading: はい
+  romaji: hai
+  lemma: はい
+  translation_zh_tw: 好的
+  scene_id: s02
+  spans:
+  - text: はい
+    romaji: hai
+lexical_exceptions:
+- lemma: おはし
+  reason: 兩根並排木筷是固定圖示和實物。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: スプーン
+  reason: 桌上湯匙和圖卡湯匙對照木筷。
+  supporting_scene_ids:
+  - s01
+  - s03
+- lemma: おねがいします
+  reason: 米娜重複向店員請求拿一雙筷子。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: どうぞ
+  reason: 店員要把一雙筷子放在桌上。
+  supporting_scene_ids:
+  - s08
+- lemma: ありがとうございます
+  reason: 米娜接到筷子後向店員道謝。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0076/s01.webp
+  visual_zh_tw: 米娜坐在桌旁，桌墊上只有一支湯匙，旁邊的筷架是空的。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional cozy Japanese eatery with oiled
+    ash tables, mustard-tan paper shades, moss-green cloth napkins. One polished soup spoon and one pair of thin
+    plain wood chopsticks clearly visually different. Unbranded plain ivory chopstick sleeve. Soft midday light.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Wide high table view. Mina notices
+    one soup spoon and empty small ceramic chopstick rest on her place mat. No chopsticks yet.
+  continuity:
+    characters:
+    - mina
+    location: Fictional cozy Japanese eatery with oiled ash tables, mustard-tan paper shades, moss-green cloth napkins.
+      One polished soup spoon and one pair of thin plain wood chopsticks clearly visually different. Unbranded plain
+      ivory chopstick sleeve.
+    time: Soft midday light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: スプーン
+      romaji: supūn
+      reading: すぷーん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: すぷーんです。
+    romaji: supūn desu.
+    translation_zh_tw: 是一支湯匙。
+- id: s02
+  image: images/S0076/s02.webp
+  visual_zh_tw: 米娜在桌旁抬頭向店員開口，桌上仍只有那支湯匙。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional cozy Japanese eatery with oiled
+    ash tables, mustard-tan paper shades, moss-green cloth napkins. One polished soup spoon and one pair of thin
+    plain wood chopsticks clearly visually different. Unbranded plain ivory chopstick sleeve. Soft midday light.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, Japanese dining-room employee
+    with short ink-black hair, a dark teal work apron and white shirt. Warm two-shot with attentive Yuki in apron
+    and Mina at seated eye-level; one steel spoon glints on table, the small chopstick rest is visibly empty.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional cozy Japanese eatery with oiled ash tables, mustard-tan paper shades, moss-green cloth napkins.
+      One polished soup spoon and one pair of thin plain wood chopsticks clearly visually different. Unbranded plain
+      ivory chopstick sleeve.
+    time: Soft midday light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: おはし
+      romaji: ohashi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: おはしをおねがいします。
+    romaji: ohashi o onegaishimasu.
+    translation_zh_tw: 麻煩給我筷子。
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s03
+  image: images/S0076/s03.webp
+  visual_zh_tw: 店員從餐具抽屜拿出一張圖卡，上方是湯匙，下方是兩根筷子。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional cozy Japanese eatery with oiled
+    ash tables, mustard-tan paper shades, moss-green cloth napkins. One polished soup spoon and one pair of thin
+    plain wood chopsticks clearly visually different. Unbranded plain ivory chopstick sleeve. Soft midday light.
+    Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt. Tight
+    counter detail, one wood drawer and an original tag with simple silhouettes of exactly one spoon above and two
+    thin parallel chopsticks below, no type.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional cozy Japanese eatery with oiled ash tables, mustard-tan paper shades, moss-green cloth napkins.
+      One polished soup spoon and one pair of thin plain wood chopsticks clearly visually different. Unbranded plain
+      ivory chopstick sleeve.
+    time: Soft midday light.
+    character_details:
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: スプーン
+      romaji: supūn
+      reading: すぷーん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: すぷーんです。
+    romaji: supūn desu.
+    translation_zh_tw: 這是湯匙。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: おはし
+      romaji: ohashi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おはしです。
+    romaji: ohashi desu.
+    translation_zh_tw: 這是筷子。
+- id: s04
+  image: images/S0076/s04.webp
+  visual_zh_tw: 米娜看向店員拿來的餐具圖卡，伸手指圖上的兩根筷子。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional cozy Japanese eatery with oiled
+    ash tables, mustard-tan paper shades, moss-green cloth napkins. One polished soup spoon and one pair of thin
+    plain wood chopsticks clearly visually different. Unbranded plain ivory chopstick sleeve. Soft midday light.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, Japanese dining-room employee
+    with short ink-black hair, a dark teal work apron and white shirt. Eye-level reverse angle with printed utensil
+    silhouettes supported upright. Mina points naturally to the two sticks and staff listens. Entire icon visible.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional cozy Japanese eatery with oiled ash tables, mustard-tan paper shades, moss-green cloth napkins.
+      One polished soup spoon and one pair of thin plain wood chopsticks clearly visually different. Unbranded plain
+      ivory chopstick sleeve.
+    time: Soft midday light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: おはし
+      romaji: ohashi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: おはしをおねがいします。
+    romaji: ohashi o onegaishimasu.
+    translation_zh_tw: 麻煩給我筷子。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: おはし
+      romaji: ohashi
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: おはしですね。
+    romaji: ohashi desune.
+    translation_zh_tw: 是筷子，對吧？
+- id: s05
+  image: images/S0076/s05.webp
+  visual_zh_tw: 店員在檯面上拿起一雙木筷，湯匙還放在另一格。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional cozy Japanese eatery with oiled
+    ash tables, mustard-tan paper shades, moss-green cloth napkins. One polished soup spoon and one pair of thin
+    plain wood chopsticks clearly visually different. Unbranded plain ivory chopstick sleeve. Soft midday light.
+    Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt. Close
+    with one hand on exactly two parallel chopsticks in an ivory sleeve and one metal spoon remains separately in
+    a divided tray. Natural anatomy.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional cozy Japanese eatery with oiled ash tables, mustard-tan paper shades, moss-green cloth napkins.
+      One polished soup spoon and one pair of thin plain wood chopsticks clearly visually different. Unbranded plain
+      ivory chopstick sleeve.
+    time: Soft midday light.
+    character_details:
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: き
+      romaji: ki
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: おはし
+      romaji: ohashi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きのおはしです。
+    romaji: ki no ohashi desu.
+    translation_zh_tw: 是木筷。
+- id: s06
+  image: images/S0076/s06.webp
+  visual_zh_tw: 米娜坐著看店員拿著一雙木筷走來，桌上的筷架還空著。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional cozy Japanese eatery with oiled
+    ash tables, mustard-tan paper shades, moss-green cloth napkins. One polished soup spoon and one pair of thin
+    plain wood chopsticks clearly visually different. Unbranded plain ivory chopstick sleeve. Soft midday light.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, Japanese dining-room employee
+    with short ink-black hair, a dark teal work apron and white shirt. From rear of scene, employee approaches holding
+    clearly one matching pair of plain wood chopsticks, guest looks over shoulder, empty rest in foreground.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional cozy Japanese eatery with oiled ash tables, mustard-tan paper shades, moss-green cloth napkins.
+      One polished soup spoon and one pair of thin plain wood chopsticks clearly visually different. Unbranded plain
+      ivory chopstick sleeve.
+    time: Soft midday light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: おはし
+      romaji: ohashi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: おはしをおねがいします。
+    romaji: ohashi o onegaishimasu.
+    translation_zh_tw: 麻煩給我筷子。
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s07
+  image: images/S0076/s07.webp
+  visual_zh_tw: 店員在米娜桌墊旁輕輕打開筷套，兩根木筷並排露出。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional cozy Japanese eatery with oiled
+    ash tables, mustard-tan paper shades, moss-green cloth napkins. One polished soup spoon and one pair of thin
+    plain wood chopsticks clearly visually different. Unbranded plain ivory chopstick sleeve. Soft midday light.
+    Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt. Close
+    table-level on one paper sleeve shifted just enough for two distinct wood sticks. Small individual napkin to
+    side, no extra utensils.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional cozy Japanese eatery with oiled ash tables, mustard-tan paper shades, moss-green cloth napkins.
+      One polished soup spoon and one pair of thin plain wood chopsticks clearly visually different. Unbranded plain
+      ivory chopstick sleeve.
+    time: Soft midday light.
+    character_details:
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: おはし
+      romaji: ohashi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おはしです。
+    romaji: ohashi desu.
+    translation_zh_tw: 是筷子。
+- id: s08
+  image: images/S0076/s08.webp
+  visual_zh_tw: 店員正要將兩根筷子放在空著的筷架上，米娜看著那一雙。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional cozy Japanese eatery with oiled
+    ash tables, mustard-tan paper shades, moss-green cloth napkins. One polished soup spoon and one pair of thin
+    plain wood chopsticks clearly visually different. Unbranded plain ivory chopstick sleeve. Soft midday light.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, Japanese dining-room employee
+    with short ink-black hair, a dark teal work apron and white shirt. Prediction beat medium angle. Staff shows
+    the one pair of two parallel sticks and the empty rest stays visible; Mina ready to speak.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional cozy Japanese eatery with oiled ash tables, mustard-tan paper shades, moss-green cloth napkins.
+      One polished soup spoon and one pair of thin plain wood chopsticks clearly visually different. Unbranded plain
+      ivory chopstick sleeve.
+    time: Soft midday light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: おはし
+      romaji: ohashi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: おはしをおねがいします。
+    romaji: ohashi o onegaishimasu.
+    translation_zh_tw: 麻煩給我筷子。
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 請收下。
+- id: s09
+  image: images/S0076/s09.webp
+  visual_zh_tw: 米娜的筷子現在並排放在小筷架上，湯匙仍在另一側。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional cozy Japanese eatery with oiled
+    ash tables, mustard-tan paper shades, moss-green cloth napkins. One polished soup spoon and one pair of thin
+    plain wood chopsticks clearly visually different. Unbranded plain ivory chopstick sleeve. Soft midday light.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Final close tabletop with exactly
+    two chopsticks resting together on one small ceramic rest, a separate steel spoon and folded napkin. Mina's
+    shoulder at edge.
+  continuity:
+    characters:
+    - mina
+    location: Fictional cozy Japanese eatery with oiled ash tables, mustard-tan paper shades, moss-green cloth napkins.
+      One polished soup spoon and one pair of thin plain wood chopsticks clearly visually different. Unbranded plain
+      ivory chopstick sleeve.
+    time: Soft midday light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ありがとうございます。
+    romaji: arigatō gozaimasu.
+    translation_zh_tw: 謝謝您。

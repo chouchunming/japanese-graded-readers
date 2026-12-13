@@ -1,0 +1,528 @@
+schema_version: 3
+id: S0074
+batch: batch-s0008
+level: Start
+slug: kore-o-mo-hitotsu-onegaishimasu
+title: これを もう ひとつ おねがいします
+summary_zh_tw: 米娜和健在小餐館點飯糰。桌上只有一份，米娜指著原本飯糰和菜單上的飯糰圖，請店員再來一份。最後兩人各有一盤。
+speakers:
+- narrator
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: これ
+  reading: これ
+  romaji: kore
+  lemma: これ
+  translation_zh_tw: 這個
+  scene_id: s04
+  spans:
+  - text: これ
+    romaji: kore
+- surface: もう
+  reading: もう
+  romaji: mō
+  lemma: もう
+  translation_zh_tw: 再
+  scene_id: s08
+  spans:
+  - text: もう
+    romaji: mō
+- surface: ひとつ
+  reading: ひとつ
+  romaji: hitotsu
+  lemma: 一つ
+  translation_zh_tw: 一份、一個
+  scene_id: s07
+  spans:
+  - text: ひとつ
+    romaji: hitotsu
+- surface: おにぎり
+  reading: おにぎり
+  romaji: onigiri
+  lemma: おにぎり
+  translation_zh_tw: 飯糰
+  scene_id: s01
+  spans:
+  - text: おにぎり
+    romaji: onigiri
+- surface: みかん
+  reading: みかん
+  romaji: mikan
+  lemma: みかん
+  translation_zh_tw: 橘子
+  scene_id: s03
+  spans:
+  - text: みかん
+    romaji: mikan
+- surface: ふたつ
+  reading: ふたつ
+  romaji: futatsu
+  lemma: 二つ
+  translation_zh_tw: 兩份、兩個
+  scene_id: s09
+  spans:
+  - text: ふたつ
+    romaji: futatsu
+lexical_exceptions:
+- lemma: これ
+  reason: 米娜指向桌上與菜單上的原飯糰。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: ひとつ
+  reason: 每一盤都只有一個飯糰。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: おねがいします
+  reason: 米娜以固定句子向店員加點。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: おにぎり
+  reason: 三角形飯糰在菜單和實物出現。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s04
+  - s05
+  - s07
+  - s09
+- lemma: みかん
+  reason: 橘子圖與飯糰圖相對，米娜挑飯糰。
+  supporting_scene_ids:
+  - s03
+- lemma: どうぞ
+  reason: 店員準備把新增的一份飯糰放到桌面。
+  supporting_scene_ids:
+  - s08
+- lemma: ふたつ
+  reason: 最後兩份飯糰各在一盤。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0074/s01.webp
+  visual_zh_tw: 米娜和健坐在餐檯前，桌上只有一個盛飯糰的淺色小盤。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese lunch counter in
+    muted yellow and slate blue. Original item is one plain triangular onigiri with dark nori belt on cream oval
+    saucer. Alternative is a separate orange-citrus small dish shown only as menu option. One portion is always
+    one onigiri on one cream saucer. Bright lunch-hour window light. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Ken, an adult Japanese dining companion with short black hair, gray-blue cotton
+    sweater and ivory shirt. Wide lunch counter view Mina and Ken seated with exactly one oval cream dish with one
+    triangular onigiri between them. Second place setting empty.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional small Japanese lunch counter in muted yellow and slate blue. Original item is one plain
+      triangular onigiri with dark nori belt on cream oval saucer. Alternative is a separate orange-citrus small
+      dish shown only as menu option. One portion is always one onigiri on one cream saucer.
+    time: Bright lunch-hour window light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, an adult Japanese dining companion with short black hair, gray-blue cotton sweater and ivory shirt.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: おにぎり
+      romaji: onigiri
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: おにぎりがひとつあります。
+    romaji: onigiri ga hitotsu arimasu.
+    translation_zh_tw: 有一個飯糰。
+- id: s02
+  image: images/S0074/s02.webp
+  visual_zh_tw: 米娜指著桌上那個飯糰，向站在餐檯後的店員再加點一份。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese lunch counter in
+    muted yellow and slate blue. Original item is one plain triangular onigiri with dark nori belt on cream oval
+    saucer. Alternative is a separate orange-citrus small dish shown only as menu option. One portion is always
+    one onigiri on one cream saucer. Bright lunch-hour window light. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work
+    apron and white shirt. Close three-quarter view Mina indicates the one onigiri directly, teal-apron staff opposite,
+    Ken outside frame, one attached hand each.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional small Japanese lunch counter in muted yellow and slate blue. Original item is one plain
+      triangular onigiri with dark nori belt on cream oval saucer. Alternative is a separate orange-citrus small
+      dish shown only as menu option. One portion is always one onigiri on one cream saucer.
+    time: Bright lunch-hour window light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: これをもうひとつおねがいします。
+    romaji: kore o mō hitotsu onegaishimasu.
+    translation_zh_tw: 這個請再來一份。
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s03
+  image: images/S0074/s03.webp
+  visual_zh_tw: 餐檯上攤著小菜單，一張圖是飯糰，另一張圖是橘子。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese lunch counter in
+    muted yellow and slate blue. Original item is one plain triangular onigiri with dark nori belt on cream oval
+    saucer. Alternative is a separate orange-citrus small dish shown only as menu option. One portion is always
+    one onigiri on one cream saucer. Bright lunch-hour window light. Tabletop choice clearly shows two original
+    menu pictures without text: single triangular rice ball and a small mandarin dish on separate panels.'
+  continuity:
+    characters: []
+    location: Fictional small Japanese lunch counter in muted yellow and slate blue. Original item is one plain
+      triangular onigiri with dark nori belt on cream oval saucer. Alternative is a separate orange-citrus small
+      dish shown only as menu option. One portion is always one onigiri on one cream saucer.
+    time: Bright lunch-hour window light.
+    character_details: []
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: おにぎり
+      romaji: onigiri
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おにぎりです。
+    romaji: onigiri desu.
+    translation_zh_tw: 這是飯糰。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: みかん
+      romaji: mikan
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みかんです。
+    romaji: mikan desu.
+    translation_zh_tw: 這是橘子。
+- id: s04
+  image: images/S0074/s04.webp
+  visual_zh_tw: 米娜拿起菜單，對照桌上的飯糰，手指選的是飯糰圖。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese lunch counter in
+    muted yellow and slate blue. Original item is one plain triangular onigiri with dark nori belt on cream oval
+    saucer. Alternative is a separate orange-citrus small dish shown only as menu option. One portion is always
+    one onigiri on one cream saucer. Bright lunch-hour window light. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work
+    apron and white shirt. Side eye-level view Mina indicates the rice-ball photo on the upright menu as Yuki waits
+    with simple order slip. Actual one cream saucer on table.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional small Japanese lunch counter in muted yellow and slate blue. Original item is one plain
+      triangular onigiri with dark nori belt on cream oval saucer. Alternative is a separate orange-citrus small
+      dish shown only as menu option. One portion is always one onigiri on one cream saucer.
+    time: Bright lunch-hour window light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: これをもうひとつおねがいします。
+    romaji: kore o mō hitotsu onegaishimasu.
+    translation_zh_tw: 這個請再來一份。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: おにぎり
+      romaji: onigiri
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: おにぎりですね。
+    romaji: onigiri desune.
+    translation_zh_tw: 是飯糰，對吧？
+- id: s05
+  image: images/S0074/s05.webp
+  visual_zh_tw: 健坐在還沒有飯糰的位置，望向桌上唯一一個飯糰。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese lunch counter in
+    muted yellow and slate blue. Original item is one plain triangular onigiri with dark nori belt on cream oval
+    saucer. Alternative is a separate orange-citrus small dish shown only as menu option. One portion is always
+    one onigiri on one cream saucer. Bright lunch-hour window light. Ken, an adult Japanese dining companion with
+    short black hair, gray-blue cotton sweater and ivory shirt. Reverse view over Ken's shoulder of empty second
+    place with a small ceramic cup, first saucer with a single onigiri clearly visible beyond.
+  continuity:
+    characters:
+    - ken
+    location: Fictional small Japanese lunch counter in muted yellow and slate blue. Original item is one plain
+      triangular onigiri with dark nori belt on cream oval saucer. Alternative is a separate orange-citrus small
+      dish shown only as menu option. One portion is always one onigiri on one cream saucer.
+    time: Bright lunch-hour window light.
+    character_details:
+    - Ken, an adult Japanese dining companion with short black hair, gray-blue cotton sweater and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: おにぎり
+      romaji: onigiri
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ここにおにぎりがありません。
+    romaji: koko ni onigiri ga arimasen.
+    translation_zh_tw: 這裡還沒有飯糰。
+- id: s06
+  image: images/S0074/s06.webp
+  visual_zh_tw: 店員在檯面另一端放好一個空盤，米娜朝原先的飯糰比了一下。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese lunch counter in
+    muted yellow and slate blue. Original item is one plain triangular onigiri with dark nori belt on cream oval
+    saucer. Alternative is a separate orange-citrus small dish shown only as menu option. One portion is always
+    one onigiri on one cream saucer. Bright lunch-hour window light. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work
+    apron and white shirt. Wider at end of counter: staff prepares exactly one empty matching cream plate, Mina
+    points back to original one onigiri still on its own plate.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional small Japanese lunch counter in muted yellow and slate blue. Original item is one plain
+      triangular onigiri with dark nori belt on cream oval saucer. Alternative is a separate orange-citrus small
+      dish shown only as menu option. One portion is always one onigiri on one cream saucer.
+    time: Bright lunch-hour window light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: これをもうひとつおねがいします。
+    romaji: kore o mō hitotsu onegaishimasu.
+    translation_zh_tw: 這個請再來一份。
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: ひとつですね。
+    romaji: hitotsu desune.
+    translation_zh_tw: 再一份，對吧？
+- id: s07
+  image: images/S0074/s07.webp
+  visual_zh_tw: 店員從工作檯端出另一個淺色小盤，盤上只有一個飯糰。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese lunch counter in
+    muted yellow and slate blue. Original item is one plain triangular onigiri with dark nori belt on cream oval
+    saucer. Alternative is a separate orange-citrus small dish shown only as menu option. One portion is always
+    one onigiri on one cream saucer. Bright lunch-hour window light. Yuki, Japanese dining-room employee with short
+    ink-black hair, a dark teal work apron and white shirt. Medium close food-service shot, staff walks safely holding
+    one cream oval saucer with exactly one rice ball, rice ball high enough to see. No orange dish.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional small Japanese lunch counter in muted yellow and slate blue. Original item is one plain
+      triangular onigiri with dark nori belt on cream oval saucer. Alternative is a separate orange-citrus small
+      dish shown only as menu option. One portion is always one onigiri on one cream saucer.
+    time: Bright lunch-hour window light.
+    character_details:
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: おにぎり
+      romaji: onigiri
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おにぎりがひとつです。
+    romaji: onigiri ga hitotsu desu.
+    translation_zh_tw: 是一個飯糰。
+- id: s08
+  image: images/S0074/s08.webp
+  visual_zh_tw: 米娜看著準備放下的那一盤，桌上原本的飯糰還沒動。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese lunch counter in
+    muted yellow and slate blue. Original item is one plain triangular onigiri with dark nori belt on cream oval
+    saucer. Alternative is a separate orange-citrus small dish shown only as menu option. One portion is always
+    one onigiri on one cream saucer. Bright lunch-hour window light. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work
+    apron and white shirt. Prediction before handover. The guest points to original one rice ball; waiter has one
+    matching rice ball in hand on its own saucer, visibly two dishes in this scene.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional small Japanese lunch counter in muted yellow and slate blue. Original item is one plain
+      triangular onigiri with dark nori belt on cream oval saucer. Alternative is a separate orange-citrus small
+      dish shown only as menu option. One portion is always one onigiri on one cream saucer.
+    time: Bright lunch-hour window light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese dining-room employee with short ink-black hair, a dark teal work apron and white shirt.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: これをもうひとつおねがいします。
+    romaji: kore o mō hitotsu onegaishimasu.
+    translation_zh_tw: 這個請再來一份。
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 請用。
+- id: s09
+  image: images/S0074/s09.webp
+  visual_zh_tw: 兩個相同小盤各有一個飯糰，米娜和健面前各放了一盤。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small Japanese lunch counter in
+    muted yellow and slate blue. Original item is one plain triangular onigiri with dark nori belt on cream oval
+    saucer. Alternative is a separate orange-citrus small dish shown only as menu option. One portion is always
+    one onigiri on one cream saucer. Bright lunch-hour window light. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Ken, an adult Japanese dining companion with short black hair, gray-blue cotton
+    sweater and ivory shirt. Final near-overhead lunch scene, two adult diners at edges and exactly two equal cream
+    plates with one rice ball each, one per diner. No other food or hands covering the count.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional small Japanese lunch counter in muted yellow and slate blue. Original item is one plain
+      triangular onigiri with dark nori belt on cream oval saucer. Alternative is a separate orange-citrus small
+      dish shown only as menu option. One portion is always one onigiri on one cream saucer.
+    time: Bright lunch-hour window light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, an adult Japanese dining companion with short black hair, gray-blue cotton sweater and ivory shirt.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: おにぎり
+      romaji: onigiri
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ふたつ
+      romaji: futatsu
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: おにぎりがふたつあります。
+    romaji: onigiri ga futatsu arimasu.
+    translation_zh_tw: 現在有兩個飯糰。

@@ -1,0 +1,586 @@
+schema_version: 3
+id: S0094
+level: Start
+batch: batch-s0010
+slug: yakuzaishi-san-wa-imasu-ka
+title: やくざいしさんは いますか
+summary_zh_tw: 米娜到藥局問藥師在不在。一般店員指向等候區；米娜在長椅等，看到藥師來到後再上前打招呼。
+speakers:
+- mina
+- ken
+- narrator
+- yuki
+vocabulary:
+- surface: やくざいしさん
+  reading: やくざいしさん
+  romaji: yakuzaishi san
+  lemma: 薬剤師さん
+  translation_zh_tw: 藥師
+  scene_id: s08
+  spans:
+  - text: やくざいし
+    romaji: yakuzaishi
+    space_after: true
+  - text: さん
+    romaji: san
+    space_after: false
+- surface: います
+  reading: います
+  romaji: imasu
+  lemma: いる
+  translation_zh_tw: 在
+  scene_id: s02
+  spans:
+  - text: います
+    romaji: imasu
+    space_after: false
+- surface: いま
+  reading: いま
+  romaji: ima
+  lemma: 今
+  translation_zh_tw: 現在
+  scene_id: s04
+  spans:
+  - text: いま
+    romaji: ima
+    space_after: false
+- surface: まちます
+  reading: まちます
+  romaji: machimasu
+  lemma: 待つ
+  translation_zh_tw: 等候
+  scene_id: s05
+  spans:
+  - text: まちます
+    romaji: machimasu
+    space_after: false
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: ここ
+  translation_zh_tw: 這裡
+  scene_id: s07
+  spans:
+  - text: ここ
+    romaji: koko
+    space_after: false
+- surface: はなします
+  reading: はなします
+  romaji: hanashimasu
+  lemma: 話す
+  translation_zh_tw: 說話
+  scene_id: s09
+  spans:
+  - text: はなします
+    romaji: hanashimasu
+    space_after: false
+lexical_exceptions:
+- lemma: やくざいしさん
+  reason: 白袍藥師和一般店員可辨。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+  - s09
+- lemma: やくざいし
+  reason: 藥師本人自我介紹。
+  supporting_scene_ids:
+  - s08
+- lemma: どうぞ
+  reason: 白袍藥師邀請米娜到桌前。
+  supporting_scene_ids:
+  - s08
+- lemma: こちら
+  reason: 店員指向白袍藥師。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/S0094/s01.webp
+  visual_zh_tw: 米娜走到藥局門內，櫃檯前有一般店員。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length dark
+    brown hair, caramel cardigan and cream shirt. Ken, Japanese adult male staff, short dark hair, sage apron, not a pharmacist.
+    Light oak, sage and cream, plain paper practice signs and blank training materials. The story illustrates communication without
+    suggesting a medical product or treatment. Mina enters, sage-apron clerk visible at a separate store counter.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: A fictional Japanese pharmacy and its consultation area
+    time: daylight
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length dark brown hair, caramel cardigan and cream shirt.
+    - Ken, Japanese adult male staff, short dark hair, sage apron, not a pharmacist.
+    location_details:
+    - Light oak, sage and cream, plain paper practice signs and blank training materials. The story illustrates communication without
+      suggesting a medical product or treatment.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: こんにちは。
+      romaji: Konnichiwa.
+      space_after: false
+    spoken: こんにちは。
+    romaji: Konnichiwa.
+    translation_zh_tw: 您好。
+  - id: s01-l02
+    speaker: ken
+    spans:
+    - text: こんにちは。
+      romaji: Konnichiwa.
+      space_after: false
+    spoken: こんにちは。
+    romaji: Konnichiwa.
+    translation_zh_tw: 您好。
+- id: s02
+  image: images/S0094/s02.webp
+  visual_zh_tw: 米娜在櫃檯前問，店員身旁沒有白袍藥師。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length dark
+    brown hair, caramel cardigan and cream shirt. Ken, Japanese adult male staff, short dark hair, sage apron, not a pharmacist.
+    Light oak, sage and cream, plain paper practice signs and blank training materials. The story illustrates communication without
+    suggesting a medical product or treatment. Mina asks green-apron male clerk, pharmacist not yet present.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: A fictional Japanese pharmacy and its consultation area
+    time: daylight
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length dark brown hair, caramel cardigan and cream shirt.
+    - Ken, Japanese adult male staff, short dark hair, sage apron, not a pharmacist.
+    location_details:
+    - Light oak, sage and cream, plain paper practice signs and blank training materials. The story illustrates communication without
+      suggesting a medical product or treatment.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: やくざいし
+      romaji: Yakuzaishi
+      space_after: true
+    - text: さん
+      romaji: san
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: やくざいしさんはいますか。
+    romaji: Yakuzaishi san wa imasu ka.
+    translation_zh_tw: 藥師在嗎？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: いま
+      romaji: Ima
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いません。
+      romaji: imasen.
+      space_after: false
+    spoken: いまはいません。
+    romaji: Ima wa imasen.
+    translation_zh_tw: 現在不在。
+- id: s03
+  image: images/S0094/s03.webp
+  visual_zh_tw: 走廊牆上有指向「薬剤師」桌位的練習牌。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Light oak, sage and cream, plain paper practice signs
+    and blank training materials. The story illustrates communication without suggesting a medical product or treatment. Large
+    plain attached direction sign typeset 薬剤師 by a corridor, no people.
+  continuity:
+    characters: []
+    location: A fictional Japanese pharmacy and its consultation area
+    time: daylight
+    character_details: []
+    location_details:
+    - Light oak, sage and cream, plain paper practice signs and blank training materials. The story illustrates communication without
+      suggesting a medical product or treatment.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: やくざいし
+      romaji: Yakuzaishi
+      space_after: true
+    - text: さん
+      romaji: san
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: やくざいしさんはいますか。
+    romaji: Yakuzaishi san wa imasu ka.
+    translation_zh_tw: 藥師在嗎？
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待って
+      romaji: matte
+      space_after: true
+      reading: まって
+    - text: ください。
+      romaji: kudasai.
+      space_after: false
+    spoken: ここでまってください。
+    romaji: Koko de matte kudasai.
+    translation_zh_tw: 請在這裡等一下。
+- id: s04
+  image: images/S0094/s04.webp
+  visual_zh_tw: 換成藥局側面的角度，店員指著可等候的長椅。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length dark
+    brown hair, caramel cardigan and cream shirt. Ken, Japanese adult male staff, short dark hair, sage apron, not a pharmacist.
+    Light oak, sage and cream, plain paper practice signs and blank training materials. The story illustrates communication without
+    suggesting a medical product or treatment. Staff gestures from the other side of counter toward lounge seating, no pharmacist
+    in view.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: A fictional Japanese pharmacy and its consultation area
+    time: daylight
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length dark brown hair, caramel cardigan and cream shirt.
+    - Ken, Japanese adult male staff, short dark hair, sage apron, not a pharmacist.
+    location_details:
+    - Light oak, sage and cream, plain paper practice signs and blank training materials. The story illustrates communication without
+      suggesting a medical product or treatment.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: やくざいし
+      romaji: Yakuzaishi
+      space_after: true
+    - text: さん
+      romaji: san
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: やくざいしさんはいますか。
+    romaji: Yakuzaishi san wa imasu ka.
+    translation_zh_tw: 藥師在嗎？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: すこし
+      romaji: Sukoshi
+      space_after: true
+    - text: 待って
+      romaji: matte
+      space_after: true
+      reading: まって
+    - text: ください。
+      romaji: kudasai.
+      space_after: false
+    spoken: すこしまってください。
+    romaji: Sukoshi matte kudasai.
+    translation_zh_tw: 請稍等一下。
+- id: s05
+  image: images/S0094/s05.webp
+  visual_zh_tw: 米娜在窗邊的長椅上稍等。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length dark
+    brown hair, caramel cardigan and cream shirt. Light oak, sage and cream, plain paper practice signs and blank training materials.
+    The story illustrates communication without suggesting a medical product or treatment. Mina waits quietly on oak bench beside
+    lit shop window.
+  continuity:
+    characters:
+    - mina
+    location: A fictional Japanese pharmacy and its consultation area
+    time: daylight
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length dark brown hair, caramel cardigan and cream shirt.
+    location_details:
+    - Light oak, sage and cream, plain paper practice signs and blank training materials. The story illustrates communication without
+      suggesting a medical product or treatment.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まちます。
+      romaji: machimasu.
+      space_after: false
+    spoken: ここでまちます。
+    romaji: Koko de machimasu.
+    translation_zh_tw: 我在這裡等。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      space_after: false
+      reading: すわります
+    spoken: ミナはいすにすわります。
+    romaji: Mina wa isu ni suwarimasu.
+    translation_zh_tw: 米娜坐在椅子上。
+- id: s06
+  image: images/S0094/s06.webp
+  visual_zh_tw: 詢問區的門開著，穿白袍的藥師走到門口。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Ken, Japanese adult male staff, short dark hair, sage
+    apron, not a pharmacist. Yuki, Japanese adult woman pharmacist with chin-length dark bob, simple white lab coat. Light oak,
+    sage and cream, plain paper practice signs and blank training materials. The story illustrates communication without suggesting
+    a medical product or treatment. At consultation opening white-coat pharmacist appears, plain blank plaque above for 薬剤師.
+  continuity:
+    characters:
+    - ken
+    - yuki
+    location: A fictional Japanese pharmacy and its consultation area
+    time: daylight
+    character_details:
+    - Ken, Japanese adult male staff, short dark hair, sage apron, not a pharmacist.
+    - Yuki, Japanese adult woman pharmacist with chin-length dark bob, simple white lab coat.
+    location_details:
+    - Light oak, sage and cream, plain paper practice signs and blank training materials. The story illustrates communication without
+      suggesting a medical product or treatment.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: やくざいし
+      romaji: Yakuzaishi
+      space_after: true
+    - text: さん
+      romaji: san
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: きます。
+      romaji: kimasu.
+      space_after: false
+    spoken: やくざいしさんがきます。
+    romaji: Yakuzaishi san ga kimasu.
+    translation_zh_tw: 藥師來了。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: こちら
+      romaji: kochira
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はい、こちらです。
+    romaji: Hai, kochira desu.
+    translation_zh_tw: 好，在這邊。
+- id: s07
+  image: images/S0094/s07.webp
+  visual_zh_tw: 米娜在第二個櫃檯前確認，白袍藥師正走近。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length dark
+    brown hair, caramel cardigan and cream shirt. Ken, Japanese adult male staff, short dark hair, sage apron, not a pharmacist.
+    Yuki, Japanese adult woman pharmacist with chin-length dark bob, simple white lab coat. Light oak, sage and cream, plain paper
+    practice signs and blank training materials. The story illustrates communication without suggesting a medical product or treatment.
+    Mina reconfirms at a new counter angle, pharmacist visibly near in background.
+  continuity:
+    characters:
+    - mina
+    - ken
+    - yuki
+    location: A fictional Japanese pharmacy and its consultation area
+    time: daylight
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length dark brown hair, caramel cardigan and cream shirt.
+    - Ken, Japanese adult male staff, short dark hair, sage apron, not a pharmacist.
+    - Yuki, Japanese adult woman pharmacist with chin-length dark bob, simple white lab coat.
+    location_details:
+    - Light oak, sage and cream, plain paper practice signs and blank training materials. The story illustrates communication without
+      suggesting a medical product or treatment.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: やくざいし
+      romaji: Yakuzaishi
+      space_after: true
+    - text: さん
+      romaji: san
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: やくざいしさんはいますか。
+    romaji: Yakuzaishi san wa imasu ka.
+    translation_zh_tw: 藥師在嗎？
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: います。
+      romaji: imasu.
+      space_after: false
+    spoken: はい、ここにいます。
+    romaji: Hai, koko ni imasu.
+    translation_zh_tw: 有，就在這裡。
+- id: s08
+  image: images/S0094/s08.webp
+  visual_zh_tw: 藥師在桌子後，面對米娜打招呼。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length dark
+    brown hair, caramel cardigan and cream shirt. Yuki, Japanese adult woman pharmacist with chin-length dark bob, simple white
+    lab coat. Light oak, sage and cream, plain paper practice signs and blank training materials. The story illustrates communication
+    without suggesting a medical product or treatment. One adult pharmacist in plain white coat and Mina greet each other at counter.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: A fictional Japanese pharmacy and its consultation area
+    time: daylight
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length dark brown hair, caramel cardigan and cream shirt.
+    - Yuki, Japanese adult woman pharmacist with chin-length dark bob, simple white lab coat.
+    location_details:
+    - Light oak, sage and cream, plain paper practice signs and blank training materials. The story illustrates communication without
+      suggesting a medical product or treatment.
+  lines:
+  - id: s08-l01
+    speaker: yuki
+    spans:
+    - text: こんにちは。
+      romaji: Konnichiwa.
+      space_after: true
+    - text: やくざいし
+      romaji: Yakuzaishi
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: こんにちは。やくざいしです。
+    romaji: Konnichiwa. Yakuzaishi desu.
+    translation_zh_tw: 您好，我是藥師。
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: どうぞ。
+      romaji: Dōzo.
+      space_after: false
+    spoken: どうぞ。
+    romaji: Dōzo.
+    translation_zh_tw: 請過來。
+- id: s09
+  image: images/S0094/s09.webp
+  visual_zh_tw: 米娜坐到詢問桌前，和藥師面對面說話。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length dark
+    brown hair, caramel cardigan and cream shirt. Yuki, Japanese adult woman pharmacist with chin-length dark bob, simple white
+    lab coat. Light oak, sage and cream, plain paper practice signs and blank training materials. The story illustrates communication
+    without suggesting a medical product or treatment. Seated conversation in a quiet adjacent consultation area, clear empty tabletop.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: A fictional Japanese pharmacy and its consultation area
+    time: daylight
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length dark brown hair, caramel cardigan and cream shirt.
+    - Yuki, Japanese adult woman pharmacist with chin-length dark bob, simple white lab coat.
+    location_details:
+    - Light oak, sage and cream, plain paper practice signs and blank training materials. The story illustrates communication without
+      suggesting a medical product or treatment.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 話します。
+      romaji: hanashimasu.
+      space_after: false
+      reading: はなします
+    spoken: ここではなします。
+    romaji: Koko de hanashimasu.
+    translation_zh_tw: 我在這裡說。
+  - id: s09-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 好。
