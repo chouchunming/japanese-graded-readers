@@ -1,0 +1,520 @@
+schema_version: 3
+id: S0130
+batch: batch-s0013
+level: Start
+slug: nanji-kara-desu-ka-katsudou
+title: なんじからですか
+summary_zh_tw: 米娜問下午的紙藝展示幾點開始。她看見現在是 13:40、活動 14:00 開始，先坐下等。時刻都是練習例子。
+speakers:
+- mina
+- yuki
+- narrator
+vocabulary:
+- surface: なんじ
+  reading: なんじ
+  romaji: nanji
+  lemma: 何時
+  translation_zh_tw: 幾點
+  scene_id: s01
+  spans:
+  - text: なんじ
+    romaji: nanji
+- surface: から
+  reading: から
+  romaji: kara
+  lemma: から
+  translation_zh_tw: 從……開始
+  scene_id: s02
+  spans:
+  - text: から
+    romaji: kara
+- surface: 午後
+  reading: ごご
+  romaji: gogo
+  lemma: 午後
+  translation_zh_tw: 下午
+  scene_id: s02
+  spans:
+  - text: 午後
+    romaji: gogo
+    reading: ごご
+- surface: 2時
+  reading: にじ
+  romaji: niji
+  lemma: 二時
+  translation_zh_tw: 兩點
+  scene_id: s03
+  spans:
+  - text: 2時
+    romaji: niji
+    reading: にじ
+- surface: いま
+  reading: いま
+  romaji: ima
+  lemma: 今
+  translation_zh_tw: 現在
+  scene_id: s06
+  spans:
+  - text: いま
+    romaji: ima
+- surface: まちます
+  reading: まちます
+  romaji: machimasu
+  lemma: 待つ
+  translation_zh_tw: 等候
+  scene_id: s08
+  spans:
+  - text: まちます
+    romaji: machimasu
+lexical_exceptions:
+- lemma: 午後
+  reason: 兩個時刻清楚區分活動開始和當下。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s09
+- lemma: まつ
+  reason: 米娜坐在展間外的公共長椅上。
+  supporting_scene_ids:
+  - s08
+- lemma: はじまります
+  reason: 居民坐在紙藝展示桌前，主持人已到桌後。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0130/s01.webp
+  visual_zh_tw: 米娜走到紙藝展示室門口，原創海報只有一個摺紙圖案。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese woman around 30 with a neat dark bob, blue-gray coat or vest over ivory blouse, venue
+    host or friend as specified. No actual company or event branding. Mina at a small community papercraft
+    demonstration room with original simple folded-paper figure poster, no real title or event name.
+  continuity:
+    characters:
+    - mina
+    location: Fictional local public venue or nearby pedestrian plaza
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんじからですか。
+    romaji: nanji kara desu ka.
+    translation_zh_tw: 幾點開始？
+- id: s02
+  image: images/S0130/s02.webp
+  visual_zh_tw: 米娜站到木櫃檯前，向穿藍背心的工作人員問時間。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese woman around 30 with a neat dark bob, blue-gray coat or vest over ivory blouse, venue
+    host or friend as specified. No actual company or event branding. Mina asks Yuki at the reception desk
+    for the fictional paper craft event, quiet polite faces.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional local public venue or nearby pedestrian plaza
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんじからですか。
+    romaji: nanji kara desu ka.
+    translation_zh_tw: 幾點開始？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: 2時
+      romaji: niji
+      reading: にじ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ごごにじからです。
+    romaji: gogo niji kara desu.
+    translation_zh_tw: 下午兩點開始。
+- id: s03
+  image: images/S0130/s03.webp
+  visual_zh_tw: 桌上的簡式開始牌寫 14:00，旁邊只有一個原創摺紙小圖。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese woman around 30 with a neat dark bob, blue-gray coat or vest over ivory blouse, venue
+    host or friend as specified. No actual company or event branding. One clean upright table notice shows
+    exactly 14:00 with a simple folded paper pictogram, no other time.
+  continuity:
+    characters:
+    - mina
+    location: Fictional local public venue or nearby pedestrian plaza
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんじからですか。
+    romaji: nanji kara desu ka.
+    translation_zh_tw: 幾點開始？
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: 2時
+      romaji: niji
+      reading: にじ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ごごにじからです。
+    romaji: gogo niji kara desu.
+    translation_zh_tw: 下午兩點開始。
+- id: s04
+  image: images/S0130/s04.webp
+  visual_zh_tw: 米娜站到展示桌旁，看見另一張同樣寫 14:00 的開始牌。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese woman around 30 with a neat dark bob, blue-gray coat or vest over ivory blouse, venue
+    host or friend as specified. No actual company or event branding. At demonstration room entrance another
+    small unbranded practice display reads 14:00, contrasting angle from inside.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional local public venue or nearby pedestrian plaza
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんじからですか。
+    romaji: nanji kara desu ka.
+    translation_zh_tw: 幾點開始？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: 2時
+      romaji: niji
+      reading: にじ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ごごにじからです。
+    romaji: gogo niji kara desu.
+    translation_zh_tw: 下午兩點開始。
+- id: s05
+  image: images/S0130/s05.webp
+  visual_zh_tw: 米娜抬頭向門邊的工作人員確認，在紙藝室門口也看得到 14:00。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese woman around 30 with a neat dark bob, blue-gray coat or vest over ivory blouse, venue
+    host or friend as specified. No actual company or event branding. Mina confirms exact 14:00 beside Yuki,
+    timestamp on a small notice above entrance and distinct from a current clock.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional local public venue or nearby pedestrian plaza
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんじからですか。
+    romaji: nanji kara desu ka.
+    translation_zh_tw: 幾點開始？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: 2時
+      romaji: niji
+      reading: にじ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ごごにじからです。
+    romaji: gogo niji kara desu.
+    translation_zh_tw: 下午兩點開始。
+- id: s06
+  image: images/S0130/s06.webp
+  visual_zh_tw: 外面的等候區時鐘顯示 13:40，米娜看向這個時鐘。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese woman around 30 with a neat dark bob, blue-gray coat or vest over ivory blouse, venue
+    host or friend as specified. No actual company or event branding. A separate digital wall clock in waiting
+    area clearly displays exactly 13:40; Mina looks at it from the bench.
+  continuity:
+    characters:
+    - mina
+    location: Fictional local public venue or nearby pedestrian plaza
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: いま
+      romaji: ima
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: 1時
+      romaji: ichiji
+      reading: いちじ
+      space_after: true
+    - text: 40分
+      romaji: yonjuppun
+      reading: よんじゅっぷん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いまはごごいちじよんじゅっぷんです。
+    romaji: ima wa gogo ichiji yonjuppun desu.
+    translation_zh_tw: 現在下午一點四十分。
+- id: s07
+  image: images/S0130/s07.webp
+  visual_zh_tw: 米娜看著門裡還空著的展示桌和座位，時間還沒到。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese woman around 30 with a neat dark bob, blue-gray coat or vest over ivory blouse, venue
+    host or friend as specified. No actual company or event branding. Empty demonstration table and visitor
+    chairs seen through the open room door, Mina waiting on public side.
+  continuity:
+    characters:
+    - mina
+    location: Fictional local public venue or nearby pedestrian plaza
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: じかん
+      romaji: jikan
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まだじかんがあります。
+    romaji: mada jikan ga arimasu.
+    translation_zh_tw: 還有時間。
+- id: s08
+  image: images/S0130/s08.webp
+  visual_zh_tw: 米娜坐到展間外的木長椅上，把包包放在自己旁邊。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese woman around 30 with a neat dark bob, blue-gray coat or vest over ivory blouse, venue
+    host or friend as specified. No actual company or event branding. Mina sits by her brown bag on the original
+    waiting bench in warm window light, time to wait.
+  continuity:
+    characters:
+    - mina
+    location: Fictional local public venue or nearby pedestrian plaza
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まちます。
+      romaji: machimasu.
+    spoken: ここでまちます。
+    romaji: koko de machimasu.
+    translation_zh_tw: 米娜在這裡等。
+- id: s09
+  image: images/S0130/s09.webp
+  visual_zh_tw: 展示桌旁的時鐘剛好顯示 14:00，主持人走到桌後。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese woman around 30 with a neat dark bob, blue-gray coat or vest over ivory blouse, venue
+    host or friend as specified. No actual company or event branding. The demonstration host is present behind
+    her display table, one clear original wall clock reads exactly 14:00.
+  continuity:
+    characters:
+    - mina
+    location: Fictional local public venue or nearby pedestrian plaza
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: 2時
+      romaji: niji
+      reading: にじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ごごにじです。
+    romaji: gogo niji desu.
+    translation_zh_tw: 下午兩點了。
+  - id: s09-l02
+    speaker: narrator
+    spans:
+    - text: はじまります。
+      romaji: hajimarimasu.
+    spoken: はじまります。
+    romaji: hajimarimasu.
+    translation_zh_tw: 活動開始了。
+- id: s10
+  image: images/S0130/s10.webp
+  visual_zh_tw: 米娜坐在展示室前排，看著主持人桌上的摺紙作品。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese woman around 30 with a neat dark bob, blue-gray coat or vest over ivory blouse, venue
+    host or friend as specified. No actual company or event branding. Quiet closing in paper craft demonstration,
+    fanfold paper sculpture visible, Mina audience left. No real course instructions.
+  continuity:
+    characters:
+    - mina
+    location: Fictional local public venue or nearby pedestrian plaza
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s10-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

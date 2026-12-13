@@ -1,0 +1,626 @@
+schema_version: 3
+id: S0112
+level: Start
+batch: batch-s0012
+slug: koko-de-yasunde-mo-ii
+title: ここで やすんでも いいですか
+summary_zh_tw: 米娜和優希進入雪地小屋，先詢問走道旁可不可以休息，再看已放包的長椅和窗旁空椅。得到同意後她們坐下休息。位置和安排是故事用例。
+speakers:
+- mina
+- yuki
+- ken
+- narrator
+vocabulary:
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: ここ
+  translation_zh_tw: 這裡
+  scene_id: s06
+  spans:
+  - text: ここ
+    romaji: koko
+    space_after: false
+- surface: やすみます
+  reading: やすみます
+  romaji: yasumimasu
+  lemma: 休む
+  translation_zh_tw: 休息
+  scene_id: s09
+  spans:
+  - text: やすみます
+    romaji: yasumimasu
+    space_after: false
+- surface: ろうか
+  reading: ろうか
+  romaji: rōka
+  lemma: 廊下
+  translation_zh_tw: 走廊
+  scene_id: s03
+  spans:
+  - text: ろうか
+    romaji: rōka
+    space_after: false
+- surface: いす
+  reading: いす
+  romaji: isu
+  lemma: 椅子
+  translation_zh_tw: 椅子
+  scene_id: s05
+  spans:
+  - text: いす
+    romaji: isu
+    space_after: false
+- surface: かばん
+  reading: かばん
+  romaji: kaban
+  lemma: 鞄
+  translation_zh_tw: 包包
+  scene_id: s04
+  spans:
+  - text: かばん
+    romaji: kaban
+    space_after: false
+- surface: どうぞ
+  reading: どうぞ
+  romaji: dōzo
+  lemma: どうぞ
+  translation_zh_tw: 請
+  scene_id: s06
+  spans:
+  - text: どうぞ
+    romaji: dōzo
+    space_after: false
+lexical_exceptions:
+- lemma: やすむ
+  reason: 從尋找位置到坐下，休息場景可辨。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+  - s09
+- lemma: ろうか
+  reason: 第一個位置是人行走廊。
+  supporting_scene_ids:
+  - s02
+  - s03
+- lemma: だめ
+  reason: 店員在走廊前說不能在這裡休息。
+  supporting_scene_ids:
+  - s02
+- lemma: どうぞ
+  reason: 店員示意窗邊可以坐。
+  supporting_scene_ids:
+  - s06
+- lemma: おく
+  reason: 包包放到空椅旁。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/S0112/s01.webp
+  visual_zh_tw: 兩位旅客揹包進入雪地小屋，窗外還看得到積雪。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, mustard winter jacket and charcoal trousers. Yuki, adult Japanese woman with short dark bob, lavender winter jacket.
+    All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+    operational advice. Wide opening from snowy exterior, two adults in winter jackets enter the lodge.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, mustard winter jacket and charcoal trousers.
+    - Yuki, adult Japanese woman with short dark bob, lavender winter jacket.
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: そと
+      romaji: Soto
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: さむい
+      romaji: samui
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: false
+    spoken: そとはさむいですね。
+    romaji: Soto wa samui desu ne.
+    translation_zh_tw: 外面好冷呢。
+  - id: s01-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 中
+      romaji: Naka
+      space_after: true
+      reading: なか
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      space_after: false
+      reading: はいります
+    spoken: はい。なかにはいります。
+    romaji: Hai. Naka ni hairimasu.
+    translation_zh_tw: 是啊，我們進去。
+- id: s02
+  image: images/S0112/s02.webp
+  visual_zh_tw: 米娜站在沒有椅子的通道邊，店員示意旁邊是走廊。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, mustard winter jacket and charcoal trousers. Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket.
+    All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+    operational advice. Mina asks in plain corridor, staff gently guides toward seating area.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, mustard winter jacket and charcoal trousers.
+    - Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket.
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: やすんで
+      romaji: yasunde
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: ここでやすんでもいいですか。
+    romaji: Koko de yasunde mo ii desu ka.
+    translation_zh_tw: 可以在這裡休息嗎？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: だめ
+      romaji: dame
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: ろうか
+      romaji: Rōka
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここはだめです。ろうかです。
+    romaji: Koko wa dame desu. Rōka desu.
+    translation_zh_tw: 這裡不行，這裡是走廊。
+- id: s03
+  image: images/S0112/s03.webp
+  visual_zh_tw: 室內木走廊向前延伸，沒有休息椅，旁邊有練習方向牌。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. All model course letters, signs and times are fictional.
+    People stay on public visitor paths, with no active skiing or actual operational advice. Clear walkway and an attached simple
+    direction plaque, no chairs or guests blocking it.
+  continuity:
+    characters: []
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details: []
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ろうか
+      romaji: Rōka
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ろうかです。
+    romaji: Rōka desu.
+    translation_zh_tw: 是走廊。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 知道了。
+- id: s04
+  image: images/S0112/s04.webp
+  visual_zh_tw: 一張長椅上有外套和包，米娜和店員在旁確認。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, mustard winter jacket and charcoal trousers. Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket.
+    All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+    operational advice. Mina pauses by a bench with an existing bag and coat, another staff viewpoint.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, mustard winter jacket and charcoal trousers.
+    - Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket.
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: やすんで
+      romaji: yasunde
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: ここでやすんでもいいですか。
+    romaji: Koko de yasunde mo ii desu ka.
+    translation_zh_tw: 可以在這裡休息嗎？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: かばん
+      romaji: Kaban
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: あそこ
+      romaji: Asoko
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      space_after: false
+      reading: いきます
+    spoken: かばんがあります。あそこへいきます。
+    romaji: Kaban ga arimasu. Asoko e ikimasu.
+    translation_zh_tw: 這裡有人放了包。我們去那邊。
+- id: s05
+  image: images/S0112/s05.webp
+  visual_zh_tw: 窗邊有兩張空椅，光從雪地外照進來。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. All model course letters, signs and times are fictional.
+    People stay on public visitor paths, with no active skiing or actual operational advice. Quiet evidence shot of two vacant
+    chairs by sunny winter lodge window.
+  continuity:
+    characters: []
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details: []
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: いす
+      romaji: Isu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: いすがあります。
+    romaji: Isu ga arimasu.
+    translation_zh_tw: 這裡有椅子。
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: false
+    spoken: ここですね。
+    romaji: Koko desu ne.
+    translation_zh_tw: 就是這裡吧。
+- id: s06
+  image: images/S0112/s06.webp
+  visual_zh_tw: 米娜和店員站在窗旁的休息區前，空椅就在旁邊。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, mustard winter jacket and charcoal trousers. Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket.
+    All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+    operational advice. Mina asks by high window in designated rest area, Ken beside an available chair.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, mustard winter jacket and charcoal trousers.
+    - Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket.
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: やすんで
+      romaji: yasunde
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: ここでやすんでもいいですか。
+    romaji: Koko de yasunde mo ii desu ka.
+    translation_zh_tw: 可以在這裡休息嗎？
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+      space_after: false
+    spoken: はい、どうぞ。
+    romaji: Hai, dōzo.
+    translation_zh_tw: 可以，請坐。
+- id: s07
+  image: images/S0112/s07.webp
+  visual_zh_tw: 米娜站在紅坐墊空椅旁，從另一角度向優希確認。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, mustard winter jacket and charcoal trousers. Yuki, adult Japanese woman with short dark bob, lavender winter jacket.
+    All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+    operational advice. New friendly profile looking across an empty red-upholstered chair to Yuki.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, mustard winter jacket and charcoal trousers.
+    - Yuki, adult Japanese woman with short dark bob, lavender winter jacket.
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: やすんで
+      romaji: yasunde
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: ここでやすんでもいいですか。
+    romaji: Koko de yasunde mo ii desu ka.
+    translation_zh_tw: 可以在這裡休息嗎？
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: よ。
+      romaji: yo.
+      space_after: false
+    spoken: はい、いいですよ。
+    romaji: Hai, ii desu yo.
+    translation_zh_tw: 嗯，可以。
+- id: s08
+  image: images/S0112/s08.webp
+  visual_zh_tw: 米娜把包放在椅腳旁，坐到椅子上。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, mustard winter jacket and charcoal trousers. All model course letters, signs and times are fictional. People stay on
+    public visitor paths, with no active skiing or actual operational advice. Mina settles into the chair, her zipped backpack
+    set beside the chair on floor.
+  continuity:
+    characters:
+    - mina
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, mustard winter jacket and charcoal trousers.
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: かばん
+      romaji: Kaban
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おきます。
+      romaji: okimasu.
+      space_after: false
+    spoken: かばんをおきます。
+    romaji: Kaban o okimasu.
+    translation_zh_tw: 我把包放好。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      space_after: false
+      reading: すわります
+    spoken: ここにすわります。
+    romaji: Koko ni suwarimasu.
+    translation_zh_tw: 我坐這裡。
+- id: s09
+  image: images/S0112/s09.webp
+  visual_zh_tw: 優希與米娜都坐著休息，桌上有兩個杯子。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, mustard winter jacket and charcoal trousers. Yuki, adult Japanese woman with short dark bob, lavender winter jacket.
+    All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+    operational advice. Quiet ending, both seated by tea mugs with snow through glazing.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, mustard winter jacket and charcoal trousers.
+    - Yuki, adult Japanese woman with short dark bob, lavender winter jacket.
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: やすみます。
+      romaji: yasumimasu.
+      space_after: false
+    spoken: ここでやすみます。
+    romaji: Koko de yasumimasu.
+    translation_zh_tw: 我們在這裡休息。
+  - id: s09-l02
+    speaker: yuki
+    spans:
+    - text: あたたかい
+      romaji: Atatakai
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: false
+    spoken: あたたかいですね。
+    romaji: Atatakai desu ne.
+    translation_zh_tw: 這裡好暖呢。

@@ -1,0 +1,469 @@
+schema_version: 3
+id: S0118
+batch: batch-s0012
+level: Start
+slug: kenbaiki-wa-doko-desu-ka
+title: けんばいきは どこですか
+summary_zh_tw: 米娜到虛構車站找售票機。她分辨服務窗口的問號和售票機的兩張票圖案，最後找到藍色售票機。沒有使用真實票價或車站配置。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: けんばいき
+  reading: けんばいき
+  romaji: kenbaiki
+  lemma: 券売機
+  translation_zh_tw: 售票機
+  scene_id: s07
+  spans:
+  - text: けんばいき
+    romaji: kenbaiki
+- surface: どこ
+  reading: どこ
+  romaji: doko
+  lemma: どこ
+  translation_zh_tw: 哪裡
+  scene_id: s03
+  spans:
+  - text: どこ
+    romaji: doko
+- surface: えき
+  reading: えき
+  romaji: eki
+  lemma: 駅
+  translation_zh_tw: 車站
+  scene_id: s01
+  spans:
+  - text: えき
+    romaji: eki
+- surface: ろうか
+  reading: ろうか
+  romaji: rōka
+  lemma: 廊下
+  translation_zh_tw: 走廊
+  scene_id: s07
+  spans:
+  - text: ろうか
+    romaji: rōka
+- surface: みぎ
+  reading: みぎ
+  romaji: migi
+  lemma: 右
+  translation_zh_tw: 右邊
+  scene_id: s04
+  spans:
+  - text: みぎ
+    romaji: migi
+- surface: きっぷ
+  reading: きっぷ
+  romaji: kippu
+  lemma: 切符
+  translation_zh_tw: 車票
+  scene_id: s09
+  spans:
+  - text: きっぷ
+    romaji: kippu
+lexical_exceptions:
+- lemma: けんばいき
+  reason: 從藍色圖示到同色實體機器反覆提示售票機。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: ろうか
+  reason: 工作人員指向公共走廊。
+  supporting_scene_ids:
+  - s02
+- lemma: あちら
+  reason: 工作人員示意岔路的另一側。
+  supporting_scene_ids:
+  - s06
+- lemma: きっぷ
+  reason: 結尾一張沒有價錢或路線的練習票。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0118/s01.webp
+  visual_zh_tw: 米娜走到車站大廳，面前有兩條公共走廊。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional Japanese railway lobby
+    with light maple counters, cream tiles and muted blue. A generic blue ticket vending cabinet has one obviously
+    blank screen and a pale ticket-slot pictogram, no pricing, actual operator interface or route. Help counter
+    has simple round question mark bubble. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Wide inside imaginative station entrance with two clean hallway options,
+    Mina holding an unlettered ticket-study sample on clear pedestrian tiles.
+  continuity:
+    characters:
+    - mina
+    location: Original fictional Japanese railway lobby with light maple counters, cream tiles and muted blue. A
+      generic blue ticket vending cabinet has one obviously blank screen and a pale ticket-slot pictogram, no pricing,
+      actual operator interface or route. Help counter has simple round question mark bubble.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: えき
+      romaji: eki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: えきです。
+    romaji: eki desu.
+    translation_zh_tw: 這是車站。
+- id: s02
+  image: images/S0118/s02.webp
+  visual_zh_tw: 米娜在服務窗口問售票機在哪，旁邊是問號圖示。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional Japanese railway lobby
+    with light maple counters, cream tiles and muted blue. A generic blue ticket vending cabinet has one obviously
+    blank screen and a pale ticket-slot pictogram, no pricing, actual operator interface or route. Help counter
+    has simple round question mark bubble. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese transit employee with short black hair, dark
+    teal uniform jacket and ivory shirt. Two-shot at visible information desk with a simple question mark bubble,
+    Yuki listens and Mina holds blank ticket sample.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Original fictional Japanese railway lobby with light maple counters, cream tiles and muted blue. A
+      generic blue ticket vending cabinet has one obviously blank screen and a pale ticket-slot pictogram, no pricing,
+      actual operator interface or route. Help counter has simple round question mark bubble.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese transit employee with short black hair, dark teal uniform jacket and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: けんばいき
+      romaji: kenbaiki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: けんばいきはどこですか。
+    romaji: kenbaiki wa doko desu ka.
+    translation_zh_tw: 售票機在哪裡？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: ろうか
+      romaji: rōka
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ろうかです。
+    romaji: rōka desu.
+    translation_zh_tw: 在走廊上。
+- id: s03
+  image: images/S0118/s03.webp
+  visual_zh_tw: 兩張指標並排在牆上，一張是問號，一張畫從機器出來的兩張票。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional Japanese railway lobby
+    with light maple counters, cream tiles and muted blue. A generic blue ticket vending cabinet has one obviously
+    blank screen and a pale ticket-slot pictogram, no pricing, actual operator interface or route. Help counter
+    has simple round question mark bubble. Soft daylight in a fictional story. Close two separated wayfinding drawings,
+    slate-gray help bubble to left and blue ticket cabinet pictogram to right, tiny white rectangular ticket cut-outs.
+  continuity:
+    characters: []
+    location: Original fictional Japanese railway lobby with light maple counters, cream tiles and muted blue. A
+      generic blue ticket vending cabinet has one obviously blank screen and a pale ticket-slot pictogram, no pricing,
+      actual operator interface or route. Help counter has simple round question mark bubble.
+    time: Soft daylight in a fictional story.
+    character_details: []
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: けんばいき
+      romaji: kenbaiki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: けんばいきです。
+    romaji: kenbaiki desu.
+    translation_zh_tw: 這是售票機。
+- id: s04
+  image: images/S0118/s04.webp
+  visual_zh_tw: 米娜站在圖示下問店員，店員指向藍色售票機圖案。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional Japanese railway lobby
+    with light maple counters, cream tiles and muted blue. A generic blue ticket vending cabinet has one obviously
+    blank screen and a pale ticket-slot pictogram, no pricing, actual operator interface or route. Help counter
+    has simple round question mark bubble. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese transit employee with short black hair, dark
+    teal uniform jacket and ivory shirt. Side view with Mina and staff; Yuki points directly to the unmistakable
+    blue ticket machine icon and right passage.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Original fictional Japanese railway lobby with light maple counters, cream tiles and muted blue. A
+      generic blue ticket vending cabinet has one obviously blank screen and a pale ticket-slot pictogram, no pricing,
+      actual operator interface or route. Help counter has simple round question mark bubble.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese transit employee with short black hair, dark teal uniform jacket and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: けんばいき
+      romaji: kenbaiki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: けんばいきはどこですか。
+    romaji: kenbaiki wa doko desu ka.
+    translation_zh_tw: 售票機在哪裡？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みぎです。
+    romaji: migi desu.
+    translation_zh_tw: 在右邊。
+- id: s05
+  image: images/S0118/s05.webp
+  visual_zh_tw: 米娜走過左邊服務窗口，看見問號圖案和檯面。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional Japanese railway lobby
+    with light maple counters, cream tiles and muted blue. A generic blue ticket vending cabinet has one obviously
+    blank screen and a pale ticket-slot pictogram, no pricing, actual operator interface or route. Help counter
+    has simple round question mark bubble. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Near view from passenger side of the left service desk, Mina walking
+    past on protected public walkway, no blue machine here.
+  continuity:
+    characters:
+    - mina
+    location: Original fictional Japanese railway lobby with light maple counters, cream tiles and muted blue. A
+      generic blue ticket vending cabinet has one obviously blank screen and a pale ticket-slot pictogram, no pricing,
+      actual operator interface or route. Help counter has simple round question mark bubble.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ここですか。
+    romaji: koko desu ka.
+    translation_zh_tw: 是在這裡嗎？
+- id: s06
+  image: images/S0118/s06.webp
+  visual_zh_tw: 米娜回到岔路，店員指向另一邊的藍色圖示。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional Japanese railway lobby
+    with light maple counters, cream tiles and muted blue. A generic blue ticket vending cabinet has one obviously
+    blank screen and a pale ticket-slot pictogram, no pricing, actual operator interface or route. Help counter
+    has simple round question mark bubble. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese transit employee with short black hair, dark
+    teal uniform jacket and ivory shirt. Wide from other side of junction. Original blue ticket symbol hangs over
+    right hallway, Mina turns toward it as Yuki directs.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Original fictional Japanese railway lobby with light maple counters, cream tiles and muted blue. A
+      generic blue ticket vending cabinet has one obviously blank screen and a pale ticket-slot pictogram, no pricing,
+      actual operator interface or route. Help counter has simple round question mark bubble.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese transit employee with short black hair, dark teal uniform jacket and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: けんばいき
+      romaji: kenbaiki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: けんばいきはどこですか。
+    romaji: kenbaiki wa doko desu ka.
+    translation_zh_tw: 售票機在哪裡？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: あちら
+      romaji: achira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あちらです。
+    romaji: achira desu.
+    translation_zh_tw: 在那一邊。
+- id: s07
+  image: images/S0118/s07.webp
+  visual_zh_tw: 米娜沿右邊走廊走，藍色售票機出現在牆邊。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional Japanese railway lobby
+    with light maple counters, cream tiles and muted blue. A generic blue ticket vending cabinet has one obviously
+    blank screen and a pale ticket-slot pictogram, no pricing, actual operator interface or route. Help counter
+    has simple round question mark bubble. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Wide approach to generic blue ticket cabinet against cream wall.
+    Empty mock screen and single ticket dispensing slot, no controls copied.
+  continuity:
+    characters:
+    - mina
+    location: Original fictional Japanese railway lobby with light maple counters, cream tiles and muted blue. A
+      generic blue ticket vending cabinet has one obviously blank screen and a pale ticket-slot pictogram, no pricing,
+      actual operator interface or route. Help counter has simple round question mark bubble.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: けんばいき
+      romaji: kenbaiki
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: けんばいきがあります。
+    romaji: kenbaiki ga arimasu.
+    translation_zh_tw: 有售票機。
+- id: s08
+  image: images/S0118/s08.webp
+  visual_zh_tw: 米娜站在一台藍色售票機前，手上的練習票卡和票口圖案相符。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional Japanese railway lobby
+    with light maple counters, cream tiles and muted blue. A generic blue ticket vending cabinet has one obviously
+    blank screen and a pale ticket-slot pictogram, no pricing, actual operator interface or route. Help counter
+    has simple round question mark bubble. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Prediction before answer, Mina faces blue vending cabinet; both study
+    card and machine's ticket slot icon readily visible.
+  continuity:
+    characters:
+    - mina
+    location: Original fictional Japanese railway lobby with light maple counters, cream tiles and muted blue. A
+      generic blue ticket vending cabinet has one obviously blank screen and a pale ticket-slot pictogram, no pricing,
+      actual operator interface or route. Help counter has simple round question mark bubble.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: けんばいき
+      romaji: kenbaiki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: けんばいきはどこですか。
+    romaji: kenbaiki wa doko desu ka.
+    translation_zh_tw: 售票機在哪裡？
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 就是這裡。
+- id: s09
+  image: images/S0118/s09.webp
+  visual_zh_tw: 米娜在售票機旁拿起一張沒有文字的練習車票。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional Japanese railway lobby
+    with light maple counters, cream tiles and muted blue. A generic blue ticket vending cabinet has one obviously
+    blank screen and a pale ticket-slot pictogram, no pricing, actual operator interface or route. Help counter
+    has simple round question mark bubble. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Close end view at generic blue machine, Mina takes one blank pale-lavender
+    exercise ticket from slot, with one natural hand.
+  continuity:
+    characters:
+    - mina
+    location: Original fictional Japanese railway lobby with light maple counters, cream tiles and muted blue. A
+      generic blue ticket vending cabinet has one obviously blank screen and a pale ticket-slot pictogram, no pricing,
+      actual operator interface or route. Help counter has simple round question mark bubble.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: きっぷ
+      romaji: kippu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きっぷです。
+    romaji: kippu desu.
+    translation_zh_tw: 是車票。

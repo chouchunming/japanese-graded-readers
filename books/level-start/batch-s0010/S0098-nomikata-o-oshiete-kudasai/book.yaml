@@ -1,0 +1,532 @@
+schema_version: 3
+id: S0098
+batch: batch-s0010
+level: Start
+slug: nomikata-o-oshiete-kudasai
+title: のみかたを おしえて ください
+summary_zh_tw: 米娜在藥局出示沒有品牌的練習藥盒，向藥師詢問怎麼服用。畫面練習請人說明的日文，不呈現藥品名稱或用法內容。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: のみかた
+  reading: のみかた
+  romaji: nomikata
+  lemma: 飲み方
+  translation_zh_tw: 服用方式
+  scene_id: s02
+  spans:
+  - text: のみかた
+    romaji: nomikata
+- surface: おしえて
+  reading: おしえて
+  romaji: oshiete
+  lemma: 教える
+  translation_zh_tw: 告訴我
+  scene_id: s03
+  spans:
+  - text: おしえて
+    romaji: oshiete
+- surface: くすり
+  reading: くすり
+  romaji: kusuri
+  lemma: 薬
+  translation_zh_tw: 藥
+  scene_id: s01
+  spans:
+  - text: くすり
+    romaji: kusuri
+- surface: はこ
+  reading: はこ
+  romaji: hako
+  lemma: 箱
+  translation_zh_tw: 盒子
+  scene_id: s02
+  spans:
+  - text: はこ
+    romaji: hako
+- surface: かみ
+  reading: かみ
+  romaji: kami
+  lemma: 紙
+  translation_zh_tw: 紙
+  scene_id: s05
+  spans:
+  - text: かみ
+    romaji: kami
+- surface: はなし
+  reading: はなし
+  romaji: hanashi
+  lemma: 話
+  translation_zh_tw: 說明的話
+  scene_id: s07
+  spans:
+  - text: はなし
+    romaji: hanashi
+lexical_exceptions:
+- lemma: のみかた
+  reason: 練習藥盒和藥師的核對動作提示詢問服用方式。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+- lemma: くすり
+  reason: 只是無字練習用的藥盒，不呈現實際成分。
+  supporting_scene_ids:
+  - s02
+- lemma: おしえて
+  reason: 米娜請櫃檯藥師說明。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+- lemma: 話
+  reason: 藥師說話，米娜安靜聽。
+  supporting_scene_ids:
+  - s07
+- lemma: やっきょく
+  reason: 架上是藥局的原創空白練習盒，藥師穿白衣。
+  supporting_scene_ids:
+  - s01
+- lemma: はこ
+  reason: 原創的空白盒沒有標出配方或品牌。
+  supporting_scene_ids:
+  - s02
+  - s04
+- lemma: いれます
+  reason: 米娜把不露出內容的說明紙收進袋。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0098/s01.webp
+  visual_zh_tw: 米娜走進藥局，拿著沒有名稱的練習藥盒。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. Pharmacy entrance from inside,
+    Mina holds a small closed generic cream medicine carton with a single lilac stripe and absolutely no writing.
+  continuity:
+    characters:
+    - mina
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: やっきょく
+      romaji: yakkyoku
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここはやっきょくです。
+    romaji: koko wa yakkyoku desu.
+    translation_zh_tw: 這裡是藥局。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: のみかた
+      romaji: nomikata
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おしえて
+      romaji: oshiete
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: のみかたをおしえてください。
+    romaji: nomikata o oshiete kudasai.
+    translation_zh_tw: 請告訴我怎麼服用。
+- id: s02
+  image: images/S0098/s02.webp
+  visual_zh_tw: 米娜看手邊的練習藥盒，盒面沒有文字。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. Close-up of only a small closed
+    plain cream practice carton, with a lilac stripe and no product, dose, units or writing.
+  continuity:
+    characters:
+    - mina
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: くすり
+      romaji: kusuri
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: はこ
+      romaji: hako
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: くすりのはこです。
+    romaji: kusuri no hako desu.
+    translation_zh_tw: 是藥盒。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: のみかた
+      romaji: nomikata
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おしえて
+      romaji: oshiete
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: のみかたをおしえてください。
+    romaji: nomikata o oshiete kudasai.
+    translation_zh_tw: 請告訴我怎麼服用。
+- id: s03
+  image: images/S0098/s03.webp
+  visual_zh_tw: 米娜站在藥師面前，練習藥盒在櫃檯木盤上。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. Mina addresses a pharmacist at
+    eye level with the closed unmarked carton set between them on the counter tray; no hands needed.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: のみかた
+      romaji: nomikata
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おしえて
+      romaji: oshiete
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: のみかたをおしえてください。
+    romaji: nomikata o oshiete kudasai.
+    translation_zh_tw: 請告訴我怎麼服用。
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s04
+  image: images/S0098/s04.webp
+  visual_zh_tw: 藥師把練習藥盒轉過來看，米娜再確認要請對方說明。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. The pharmacist examines the same
+    carton back, the visible side is completely blank other than the consistent lilac stripe.
+  continuity:
+    characters:
+    - mina
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: はこ
+      romaji: hako
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: はこをみます。
+    romaji: hako o mimasu.
+    translation_zh_tw: 藥師看了盒子。
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: のみかた
+      romaji: nomikata
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おしえて
+      romaji: oshiete
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: のみかたをおしえてください。
+    romaji: nomikata o oshiete kudasai.
+    translation_zh_tw: 請告訴我怎麼服用。
+- id: s05
+  image: images/S0098/s05.webp
+  visual_zh_tw: 藥師把一張練習紙放在櫃檯上，紙面朝著自己，米娜看向藥師。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. An opaque sheet facing entirely
+    away from the camera near the carton; the customer asks the pharmacist verbally.
+  continuity:
+    characters:
+    - mina
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: かみ
+      romaji: kami
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: かみです。
+    romaji: kami desu.
+    translation_zh_tw: 這是一張紙。
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: のみかた
+      romaji: nomikata
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おしえて
+      romaji: oshiete
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: のみかたをおしえてください。
+    romaji: nomikata o oshiete kudasai.
+    translation_zh_tw: 請告訴我怎麼服用。
+- id: s06
+  image: images/S0098/s06.webp
+  visual_zh_tw: 藥師站在櫃檯內說明，空白紙背和盒子留在桌上。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. Reverse view, pharmacist talking
+    to Mina, sheet shown from the entirely blank back only; no dosing, times or numerals.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ここをみてください。
+    romaji: koko o mite kudasai.
+    translation_zh_tw: 請看這裡。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s07
+  image: images/S0098/s07.webp
+  visual_zh_tw: 米娜看著藥師的臉聽說明，桌上練習紙仍然看不到內容。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. Medium close listening scene with
+    Mina attentive, generic carton out of focus; no readable handout.
+  continuity:
+    characters:
+    - mina
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 話
+      romaji: hanashi
+      reading: はなし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: はなしをききます。
+    romaji: hanashi o kikimasu.
+    translation_zh_tw: 米娜仔細聽。
+- id: s08
+  image: images/S0098/s08.webp
+  visual_zh_tw: 藥師已把一張紙對摺放在木盤上，米娜準備收起來。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. A folded sheet, solid blank outward
+    side, rests on the daylit front-desk tray next to lilac-stripe carton.
+  continuity:
+    characters:
+    - mina
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: かみ
+      romaji: kami
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: かみがあります。
+    romaji: kami ga arimasu.
+    translation_zh_tw: 桌上有張紙。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
+- id: s09
+  image: images/S0098/s09.webp
+  visual_zh_tw: 米娜把對摺的紙放進自己的棕色包包裡，紙面沒有展開。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. Mina stores the folded blank-outward
+    paper in her brown shoulder bag, without opening the carton.
+  continuity:
+    characters:
+    - mina
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: かみ
+      romaji: kami
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いれます。
+      romaji: iremasu.
+    spoken: かみをかばんにいれます。
+    romaji: kami o kaban ni iremasu.
+    translation_zh_tw: 米娜把紙放進包包。
+- id: s10
+  image: images/S0098/s10.webp
+  visual_zh_tw: 米娜在門邊回頭向藥師道謝，提著包包走出去。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. Mina leaves the pharmacy, looking
+    back to thank Yuki from the glass door, no treatment or product advice implied.
+  continuity:
+    characters:
+    - mina
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s10-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

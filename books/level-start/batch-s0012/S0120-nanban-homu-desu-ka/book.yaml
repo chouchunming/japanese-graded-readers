@@ -1,0 +1,492 @@
+schema_version: 3
+id: S0120
+batch: batch-s0012
+level: Start
+slug: nanban-homu-desu-ka
+title: なんばん ホームですか
+summary_zh_tw: 米娜在虛構車站詢問要去幾號月台。她練習分辨「1」與「2」，最後沿著數字「2」走到有遮棚的候車處。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: なんばん
+  reading: なんばん
+  romaji: nanban
+  lemma: 何番
+  translation_zh_tw: 幾號
+  scene_id: s03
+  spans:
+  - text: なんばん
+    romaji: nanban
+- surface: ホーム
+  reading: ほーむ
+  romaji: hōmu
+  lemma: ホーム
+  translation_zh_tw: 月台
+  scene_id: s07
+  spans:
+  - text: ホーム
+    romaji: hōmu
+    reading: ほーむ
+- surface: いちばん
+  reading: いちばん
+  romaji: ichiban
+  lemma: 一番
+  translation_zh_tw: 一號
+  scene_id: s03
+  spans:
+  - text: いちばん
+    romaji: ichiban
+- surface: にばん
+  reading: にばん
+  romaji: niban
+  lemma: 二番
+  translation_zh_tw: 二號
+  scene_id: s05
+  spans:
+  - text: にばん
+    romaji: niban
+- surface: えき
+  reading: えき
+  romaji: eki
+  lemma: 駅
+  translation_zh_tw: 車站
+  scene_id: s01
+  spans:
+  - text: えき
+    romaji: eki
+- surface: まちます
+  reading: まちます
+  romaji: machimasu
+  lemma: 待つ
+  translation_zh_tw: 等候
+  scene_id: s09
+  spans:
+  - text: まちます
+    romaji: machimasu
+lexical_exceptions:
+- lemma: なんばん
+  reason: 相同問句用兩塊練習數字牌對照。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: ホーム
+  reason: 以車站的安全候車區呈現月台。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: いちばん
+  reason: 琥珀色一號練習牌顯示「1」。
+  supporting_scene_ids:
+  - s03
+- lemma: にばん
+  reason: 藍色二號練習牌顯示「2」。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s08
+- lemma: まつ
+  reason: 米娜在藍色「2」牌下的長椅等。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0120/s01.webp
+  visual_zh_tw: 米娜站在車站大廳，看見兩條不同方向的走道。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented Japanese small station, visitor-only
+    hall and platform approach. Practice platform indications are simple exactly numeral 1 or 2, 1 on amber rectangle
+    to left and 2 on blue rectangle to right. No operator logos, train timetable, track crossing, actual locations
+    or live operations. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Wide in fictional rail hall with two well-separated pedestrian corridors, no tracks, Mina
+    holding abstract bluish ticket.
+  continuity:
+    characters:
+    - mina
+    location: Invented Japanese small station, visitor-only hall and platform approach. Practice platform indications
+      are simple exactly numeral 1 or 2, 1 on amber rectangle to left and 2 on blue rectangle to right. No operator
+      logos, train timetable, track crossing, actual locations or live operations.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: えき
+      romaji: eki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: えきです。
+    romaji: eki desu.
+    translation_zh_tw: 是車站。
+- id: s02
+  image: images/S0120/s02.webp
+  visual_zh_tw: 米娜在詢問處拿著票查問月台。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented Japanese small station, visitor-only
+    hall and platform approach. Practice platform indications are simple exactly numeral 1 or 2, 1 on amber rectangle
+    to left and 2 on blue rectangle to right. No operator logos, train timetable, track crossing, actual locations
+    or live operations. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese transit employee with short black hair, dark teal uniform jacket and
+    ivory shirt. Station desk with Mina and Yuki facing each other. Blue numeral 2 plate high behind staff, faint
+    amber 1 farther away.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented Japanese small station, visitor-only hall and platform approach. Practice platform indications
+      are simple exactly numeral 1 or 2, 1 on amber rectangle to left and 2 on blue rectangle to right. No operator
+      logos, train timetable, track crossing, actual locations or live operations.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese transit employee with short black hair, dark teal uniform jacket and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: なんばん
+      romaji: nanban
+      space_after: true
+    - text: ホーム
+      romaji: hōmu
+      reading: ほーむ
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんばんほーむですか。
+    romaji: nanban hōmu desu ka.
+    translation_zh_tw: 是幾號月台？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: にばん
+      romaji: niban
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にばんです。
+    romaji: niban desu.
+    translation_zh_tw: 二號。
+- id: s03
+  image: images/S0120/s03.webp
+  visual_zh_tw: 牆上兩塊練習牌並排，一塊寫「1」，另一塊寫「2」。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented Japanese small station, visitor-only
+    hall and platform approach. Practice platform indications are simple exactly numeral 1 or 2, 1 on amber rectangle
+    to left and 2 on blue rectangle to right. No operator logos, train timetable, track crossing, actual locations
+    or live operations. Soft daylight in a fictional story. Exact bold western 1 on muted amber plaque and 2 on
+    matte blue plaque. Show both large and well separated. No other characters.
+  continuity:
+    characters: []
+    location: Invented Japanese small station, visitor-only hall and platform approach. Practice platform indications
+      are simple exactly numeral 1 or 2, 1 on amber rectangle to left and 2 on blue rectangle to right. No operator
+      logos, train timetable, track crossing, actual locations or live operations.
+    time: Soft daylight in a fictional story.
+    character_details: []
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: いちばん
+      romaji: ichiban
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いちばんです。
+    romaji: ichiban desu.
+    translation_zh_tw: 一號。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: にばん
+      romaji: niban
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にばんです。
+    romaji: niban desu.
+    translation_zh_tw: 二號。
+- id: s04
+  image: images/S0120/s04.webp
+  visual_zh_tw: 米娜走到琥珀色「1」牌旁，向站務員確認。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented Japanese small station, visitor-only
+    hall and platform approach. Practice platform indications are simple exactly numeral 1 or 2, 1 on amber rectangle
+    to left and 2 on blue rectangle to right. No operator logos, train timetable, track crossing, actual locations
+    or live operations. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese transit employee with short black hair, dark teal uniform jacket and
+    ivory shirt. From other side of division, Mina briefly stops below large amber 1 sign. Staff indicates the blue
+    2 corridor nearby.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented Japanese small station, visitor-only hall and platform approach. Practice platform indications
+      are simple exactly numeral 1 or 2, 1 on amber rectangle to left and 2 on blue rectangle to right. No operator
+      logos, train timetable, track crossing, actual locations or live operations.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese transit employee with short black hair, dark teal uniform jacket and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: なんばん
+      romaji: nanban
+      space_after: true
+    - text: ホーム
+      romaji: hōmu
+      reading: ほーむ
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんばんほーむですか。
+    romaji: nanban hōmu desu ka.
+    translation_zh_tw: 是幾號月台？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: にばん
+      romaji: niban
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にばんです。
+    romaji: niban desu.
+    translation_zh_tw: 二號。
+- id: s05
+  image: images/S0120/s05.webp
+  visual_zh_tw: 米娜回到轉角，看到藍色「2」牌就在右側。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented Japanese small station, visitor-only
+    hall and platform approach. Practice platform indications are simple exactly numeral 1 or 2, 1 on amber rectangle
+    to left and 2 on blue rectangle to right. No operator logos, train timetable, track crossing, actual locations
+    or live operations. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Down-corridor shot, woman looks at large exact numeral 2 plaque with original right arrow,
+    safety barrier near platform beyond.
+  continuity:
+    characters:
+    - mina
+    location: Invented Japanese small station, visitor-only hall and platform approach. Practice platform indications
+      are simple exactly numeral 1 or 2, 1 on amber rectangle to left and 2 on blue rectangle to right. No operator
+      logos, train timetable, track crossing, actual locations or live operations.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: にばん
+      romaji: niban
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: にばんがあります。
+    romaji: niban ga arimasu.
+    translation_zh_tw: 有二號指標。
+- id: s06
+  image: images/S0120/s06.webp
+  visual_zh_tw: 米娜站到藍色「2」牌前，讓店員看她手上的練習票。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented Japanese small station, visitor-only
+    hall and platform approach. Practice platform indications are simple exactly numeral 1 or 2, 1 on amber rectangle
+    to left and 2 on blue rectangle to right. No operator logos, train timetable, track crossing, actual locations
+    or live operations. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese transit employee with short black hair, dark teal uniform jacket and
+    ivory shirt. Two-shot beside the blue 2 sign, staff at public path meeting Mina with original ticket, 1 sign
+    distant.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented Japanese small station, visitor-only hall and platform approach. Practice platform indications
+      are simple exactly numeral 1 or 2, 1 on amber rectangle to left and 2 on blue rectangle to right. No operator
+      logos, train timetable, track crossing, actual locations or live operations.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese transit employee with short black hair, dark teal uniform jacket and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: なんばん
+      romaji: nanban
+      space_after: true
+    - text: ホーム
+      romaji: hōmu
+      reading: ほーむ
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんばんほーむですか。
+    romaji: nanban hōmu desu ka.
+    translation_zh_tw: 是幾號月台？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: にばん
+      romaji: niban
+      space_after: true
+    - text: ホーム
+      romaji: hōmu
+      reading: ほーむ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にばんほーむです。
+    romaji: niban hōmu desu.
+    translation_zh_tw: 二號月台。
+- id: s07
+  image: images/S0120/s07.webp
+  visual_zh_tw: 米娜沿著藍色數字指標走，前方是有遮棚的候車區。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented Japanese small station, visitor-only
+    hall and platform approach. Practice platform indications are simple exactly numeral 1 or 2, 1 on amber rectangle
+    to left and 2 on blue rectangle to right. No operator logos, train timetable, track crossing, actual locations
+    or live operations. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Wide safe public approach down corridor to covered guest platform, one blue 2 plaque above,
+    no person near track edge.
+  continuity:
+    characters:
+    - mina
+    location: Invented Japanese small station, visitor-only hall and platform approach. Practice platform indications
+      are simple exactly numeral 1 or 2, 1 on amber rectangle to left and 2 on blue rectangle to right. No operator
+      logos, train timetable, track crossing, actual locations or live operations.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ホーム
+      romaji: hōmu
+      reading: ほーむ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ほーむです。
+    romaji: hōmu desu.
+    translation_zh_tw: 是月台。
+- id: s08
+  image: images/S0120/s08.webp
+  visual_zh_tw: 米娜在候車處看見清楚的「2」，對旁邊站務員開口確認。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented Japanese small station, visitor-only
+    hall and platform approach. Practice platform indications are simple exactly numeral 1 or 2, 1 on amber rectangle
+    to left and 2 on blue rectangle to right. No operator logos, train timetable, track crossing, actual locations
+    or live operations. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese transit employee with short black hair, dark teal uniform jacket and
+    ivory shirt. Prediction near blue exact 2 plaque, Mina in public waiting area with employee several steps from
+    track edge.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented Japanese small station, visitor-only hall and platform approach. Practice platform indications
+      are simple exactly numeral 1 or 2, 1 on amber rectangle to left and 2 on blue rectangle to right. No operator
+      logos, train timetable, track crossing, actual locations or live operations.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese transit employee with short black hair, dark teal uniform jacket and ivory shirt.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: なんばん
+      romaji: nanban
+      space_after: true
+    - text: ホーム
+      romaji: hōmu
+      reading: ほーむ
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんばんほーむですか。
+    romaji: nanban hōmu desu ka.
+    translation_zh_tw: 是幾號月台？
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: にばん
+      romaji: niban
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にばんです。
+    romaji: niban desu.
+    translation_zh_tw: 二號。
+- id: s09
+  image: images/S0120/s09.webp
+  visual_zh_tw: 米娜坐在「2」牌下方的候車長椅，手上拿著票。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented Japanese small station, visitor-only
+    hall and platform approach. Practice platform indications are simple exactly numeral 1 or 2, 1 on amber rectangle
+    to left and 2 on blue rectangle to right. No operator logos, train timetable, track crossing, actual locations
+    or live operations. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Closing safe quiet public waiting bench, Mina seated by blue numeral 2 sign at upper centre,
+    no train movement.
+  continuity:
+    characters:
+    - mina
+    location: Invented Japanese small station, visitor-only hall and platform approach. Practice platform indications
+      are simple exactly numeral 1 or 2, 1 on amber rectangle to left and 2 on blue rectangle to right. No operator
+      logos, train timetable, track crossing, actual locations or live operations.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まちます。
+      romaji: machimasu.
+    spoken: ここでまちます。
+    romaji: koko de machimasu.
+    translation_zh_tw: 我在這裡等。

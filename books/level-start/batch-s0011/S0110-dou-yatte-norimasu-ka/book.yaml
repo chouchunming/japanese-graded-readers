@@ -1,0 +1,598 @@
+schema_version: 3
+id: S0110
+level: Start
+batch: batch-s0011
+slug: dou-yatte-norimasu-ka
+title: どうやって のりますか
+summary_zh_tw: 米娜在吊椅纜車服務處詢問怎麼搭乘。她依故事店員的示意出示練習票，在指定的人行區等待，再和店員到門口。畫面只練習問路和聽人員說明。
+speakers:
+- mina
+- yuki
+- ken
+- narrator
+vocabulary:
+- surface: どうやって
+  reading: どうやって
+  romaji: dō yatte
+  lemma: どうやって
+  translation_zh_tw: 怎麼做
+  scene_id: s02
+  spans:
+  - text: どう
+    romaji: dō
+    space_after: true
+  - text: やって
+    romaji: yatte
+    space_after: false
+- surface: のります
+  reading: のります
+  romaji: norimasu
+  lemma: 乗る
+  translation_zh_tw: 搭乘
+  scene_id: s02
+  spans:
+  - text: のります
+    romaji: norimasu
+    space_after: false
+- surface: チケット
+  reading: ちけっと
+  romaji: chiketto
+  lemma: チケット
+  translation_zh_tw: 票
+  scene_id: s03
+  spans:
+  - text: チケット
+    romaji: chiketto
+    space_after: false
+    reading: ちけっと
+- surface: みせて
+  reading: みせて
+  romaji: misete
+  lemma: 見せる
+  translation_zh_tw: 拿給人看
+  scene_id: s05
+  spans:
+  - text: みせて
+    romaji: misete
+    space_after: false
+- surface: 待って
+  reading: まって
+  romaji: matte
+  lemma: 待つ
+  translation_zh_tw: 等一下
+  scene_id: s06
+  spans:
+  - text: 待って
+    romaji: matte
+    space_after: false
+    reading: まって
+- surface: リフト
+  reading: りふと
+  romaji: rifuto
+  lemma: リフト
+  translation_zh_tw: 吊椅纜車
+  scene_id: s01
+  spans:
+  - text: リフト
+    romaji: rifuto
+    space_after: false
+    reading: りふと
+lexical_exceptions:
+- lemma: どうやって
+  reason: 在不同的服務點請店員說明。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s05
+  - s07
+- lemma: のる
+  reason: 聽說法時有遠處的吊椅和入口照應。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s05
+  - s07
+- lemma: チケット
+  reason: 一張練習票在服務處手上和桌面反覆出現。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s05
+- lemma: みせる
+  reason: 米娜把票正面拿給店員看。
+  supporting_scene_ids:
+  - s02
+  - s05
+- lemma: リフト
+  reason: 畫面背景是開放式吊椅。
+  supporting_scene_ids:
+  - s01
+  - s03
+scenes:
+- id: s01
+  image: images/S0110/s01.webp
+  visual_zh_tw: 米娜與優希站在遊客步道欄旁，後面是遠處空吊椅。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, mustard winter jacket and charcoal trousers. Yuki, adult Japanese woman with short dark bob, lavender winter jacket.
+    All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+    operational advice. Wide public pedestrian vista and empty chairlift in distance.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, mustard winter jacket and charcoal trousers.
+    - Yuki, adult Japanese woman with short dark bob, lavender winter jacket.
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: リフト
+      romaji: Rifuto
+      space_after: true
+      reading: りふと
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: false
+    spoken: りふとですね。
+    romaji: Rifuto desu ne.
+    translation_zh_tw: 是吊椅纜車呢。
+  - id: s01-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 對。
+- id: s02
+  image: images/S0110/s02.webp
+  visual_zh_tw: 米娜拿練習票站在服務窗口前，向店員發問。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, mustard winter jacket and charcoal trousers. Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket.
+    All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+    operational advice. Mina asks staff across service window; one paper ticket at chest height.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, mustard winter jacket and charcoal trousers.
+    - Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket.
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: どう
+      romaji: Dō
+      space_after: true
+    - text: やって
+      romaji: yatte
+      space_after: true
+    - text: のります
+      romaji: norimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: どうやってのりますか。
+    romaji: Dō yatte norimasu ka.
+    translation_zh_tw: 要怎麼搭乘？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: チケット
+      romaji: Chiketto
+      space_after: true
+      reading: ちけっと
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みせて
+      romaji: misete
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+      space_after: false
+    spoken: ちけっとをみせてください。
+    romaji: Chiketto o misete kudasai.
+    translation_zh_tw: 請出示票券。
+- id: s03
+  image: images/S0110/s03.webp
+  visual_zh_tw: 木桌上的練習票有簡單的吊椅圖案。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. All model course letters, signs and times are fictional.
+    People stay on public visitor paths, with no active skiing or actual operational advice. One practice ticket on oak desk, clear
+    open-chair icon.
+  continuity:
+    characters: []
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details: []
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: リフト
+      romaji: Rifuto
+      space_after: true
+      reading: りふと
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: チケット
+      romaji: chiketto
+      space_after: true
+      reading: ちけっと
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: りふとのちけっとです。
+    romaji: Rifuto no chiketto desu.
+    translation_zh_tw: 是吊椅纜車的票。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: false
+    spoken: これですね。
+    romaji: Kore desu ne.
+    translation_zh_tw: 就是這張吧。
+- id: s04
+  image: images/S0110/s04.webp
+  visual_zh_tw: 走到人行區另一側，米娜請同一位店員再說明。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, mustard winter jacket and charcoal trousers. Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket.
+    All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+    operational advice. Mina asks at the side walkway, staff nearby without involving machinery.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, mustard winter jacket and charcoal trousers.
+    - Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket.
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: どう
+      romaji: Dō
+      space_after: true
+    - text: やって
+      romaji: yatte
+      space_after: true
+    - text: のります
+      romaji: norimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: どうやってのりますか。
+    romaji: Dō yatte norimasu ka.
+    translation_zh_tw: 要怎麼搭乘？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待って
+      romaji: matte
+      space_after: true
+      reading: まって
+    - text: ください。
+      romaji: kudasai.
+      space_after: false
+    spoken: ここでまってください。
+    romaji: Koko de matte kudasai.
+    translation_zh_tw: 請在這裡等。
+- id: s05
+  image: images/S0110/s05.webp
+  visual_zh_tw: 米娜站在櫃檯前，只拿一張練習票給店員看。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, mustard winter jacket and charcoal trousers. Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket.
+    All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+    operational advice. Mina holds one paper ticket upright under viewing window, attached gloved hand.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, mustard winter jacket and charcoal trousers.
+    - Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket.
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: どう
+      romaji: Dō
+      space_after: true
+    - text: やって
+      romaji: yatte
+      space_after: true
+    - text: のります
+      romaji: norimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: どうやってのりますか。
+    romaji: Dō yatte norimasu ka.
+    translation_zh_tw: 要怎麼搭乘？
+  - id: s05-l02
+    speaker: ken
+    spans:
+    - text: チケット
+      romaji: Chiketto
+      space_after: true
+      reading: ちけっと
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みせて
+      romaji: misete
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+      space_after: false
+    spoken: ちけっとをみせてください。
+    romaji: Chiketto o misete kudasai.
+    translation_zh_tw: 請讓我看票券。
+- id: s06
+  image: images/S0110/s06.webp
+  visual_zh_tw: 米娜和優希在人行欄內等，店員在旁。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, mustard winter jacket and charcoal trousers. Yuki, adult Japanese woman with short dark bob, lavender winter jacket.
+    Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket. All model course letters, signs and times are
+    fictional. People stay on public visitor paths, with no active skiing or actual operational advice. Visitors wait inside pedestrian
+    fence with employee, no access to machinery.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    - ken
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, mustard winter jacket and charcoal trousers.
+    - Yuki, adult Japanese woman with short dark bob, lavender winter jacket.
+    - Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket.
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待って
+      romaji: matte
+      space_after: true
+      reading: まって
+    - text: ください。
+      romaji: kudasai.
+      space_after: false
+    spoken: ここでまってください。
+    romaji: Koko de matte kudasai.
+    translation_zh_tw: 請在這裡等。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まちます。
+      romaji: machimasu.
+      space_after: false
+    spoken: はい。ここでまちます。
+    romaji: Hai. Koko de machimasu.
+    translation_zh_tw: 好，我在這裡等。
+- id: s07
+  image: images/S0110/s07.webp
+  visual_zh_tw: 從優希肩後看到米娜問，店員指向室內的遊客通道。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, mustard winter jacket and charcoal trousers. Yuki, adult Japanese woman with short dark bob, lavender winter jacket.
+    Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket. All model course letters, signs and times are
+    fictional. People stay on public visitor paths, with no active skiing or actual operational advice. From Yuki's shoulder, Mina
+    asks while employee gestures along public passage.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    - ken
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, mustard winter jacket and charcoal trousers.
+    - Yuki, adult Japanese woman with short dark bob, lavender winter jacket.
+    - Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket.
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: どう
+      romaji: Dō
+      space_after: true
+    - text: やって
+      romaji: yatte
+      space_after: true
+    - text: のります
+      romaji: norimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: どうやってのりますか。
+    romaji: Dō yatte norimasu ka.
+    translation_zh_tw: 要怎麼搭乘？
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: いっしょ
+      romaji: Issho
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      space_after: false
+      reading: いきます
+    spoken: いっしょにいきます。
+    romaji: Issho ni ikimasu.
+    translation_zh_tw: 我們一起走。
+- id: s08
+  image: images/S0110/s08.webp
+  visual_zh_tw: 木門上方的練習牌標出入口；店員站在門旁。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Ken, Japanese adult male mountain visitor staff in
+    a dark teal winter jacket. All model course letters, signs and times are fictional. People stay on public visitor paths, with
+    no active skiing or actual operational advice. Practice plaque 入り口 mounted on public visitor door, employee beside it.
+  continuity:
+    characters:
+    - ken
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details:
+    - Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket.
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 在這裡。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 好。
+- id: s09
+  image: images/S0110/s09.webp
+  visual_zh_tw: 米娜和優希跟在店員後面，一起走在木棧道上。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, mustard winter jacket and charcoal trousers. Yuki, adult Japanese woman with short dark bob, lavender winter jacket.
+    Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket. All model course letters, signs and times are
+    fictional. People stay on public visitor paths, with no active skiing or actual operational advice. Closing, both visitors
+    follow employee along safe public cedar passage.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    - ken
+    location: Invented snowy Japanese mountain lodge and public visitor walkways
+    time: winter daylight
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, mustard winter jacket and charcoal trousers.
+    - Yuki, adult Japanese woman with short dark bob, lavender winter jacket.
+    - Ken, Japanese adult male mountain visitor staff in a dark teal winter jacket.
+    location_details:
+    - All model course letters, signs and times are fictional. People stay on public visitor paths, with no active skiing or actual
+      operational advice.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: いっしょ
+      romaji: Issho
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      space_after: false
+      reading: いきます
+    spoken: いっしょにいきます。
+    romaji: Issho ni ikimasu.
+    translation_zh_tw: 我們一起走。
+  - id: s09-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 好。

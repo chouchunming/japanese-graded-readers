@@ -1,0 +1,450 @@
+schema_version: 3
+id: S0136
+batch: batch-s0014
+level: Start
+slug: tsumetai-desu-ka
+title: つめたいですか
+summary_zh_tw: 米娜在飲料櫃檯找冷水。她比較有水珠的透明玻璃杯和沒有水珠的杯子，多次問冷不冷，最後拿到有小冰塊的那杯。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: つめたい
+  reading: つめたい
+  romaji: tsumetai
+  lemma: 冷たい
+  translation_zh_tw: 冰的、冷的
+  scene_id: s07
+  spans:
+  - text: つめたい
+    romaji: tsumetai
+- surface: みず
+  reading: みず
+  romaji: mizu
+  lemma: 水
+  translation_zh_tw: 水
+  scene_id: s01
+  spans:
+  - text: みず
+    romaji: mizu
+- surface: こおり
+  reading: こおり
+  romaji: kōri
+  lemma: 氷
+  translation_zh_tw: 冰塊
+  scene_id: s05
+  spans:
+  - text: こおり
+    romaji: kōri
+- surface: コップ
+  reading: こっぷ
+  romaji: koppu
+  lemma: コップ
+  translation_zh_tw: 杯子
+  scene_id: s03
+  spans:
+  - text: コップ
+    romaji: koppu
+    reading: こっぷ
+- surface: はい
+  reading: はい
+  romaji: hai
+  lemma: はい
+  translation_zh_tw: 是、好的
+  scene_id: s02
+  spans:
+  - text: はい
+    romaji: hai
+- surface: どうぞ
+  reading: どうぞ
+  romaji: dōzo
+  lemma: どうぞ
+  translation_zh_tw: 請用
+  scene_id: s08
+  spans:
+  - text: どうぞ
+    romaji: dōzo
+lexical_exceptions:
+- lemma: つめたい
+  reason: 冰和凝結水珠用於對照兩杯水。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: コップ
+  reason: 開場有一個透明杯。
+  supporting_scene_ids:
+  - s01
+- lemma: こおり
+  reason: 冰塊在透明杯裡持續看得見。
+  supporting_scene_ids:
+  - s03
+  - s05
+- lemma: どうぞ
+  reason: 店員用托盤遞出那杯冰水。
+  supporting_scene_ids:
+  - s08
+- lemma: ありがとうございます
+  reason: 米娜到窗邊準備喝水前道謝。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0136/s01.webp
+  visual_zh_tw: 米娜站在飲料檯前，看著透明杯裡的水。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese café on warm clear afternoon.
+    One tall clear drinking glass with water droplets and three little ice cubes. Alternative is unchilled plain
+    water in matching glass with no condensation or ice. No actual temperature readings or health claims. Soft daylight
+    in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Wide warm
+    daylight café counter, Mina holds a tiny blank water pictogram card, single tall glass of water on shelf, no
+    ice or writing visible yet.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese café on warm clear afternoon. One tall clear drinking glass with water droplets
+      and three little ice cubes. Alternative is unchilled plain water in matching glass with no condensation or
+      ice. No actual temperature readings or health claims.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: コップ
+      romaji: koppu
+      reading: こっぷ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: こっぷです。
+    romaji: koppu desu.
+    translation_zh_tw: 這是杯子。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: みず
+      romaji: mizu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みずです。
+    romaji: mizu desu.
+    translation_zh_tw: 這是水。
+- id: s02
+  image: images/S0136/s02.webp
+  visual_zh_tw: 米娜在檯前問店員，手指朝有水珠的玻璃杯。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese café on warm clear afternoon.
+    One tall clear drinking glass with water droplets and three little ice cubes. Alternative is unchilled plain
+    water in matching glass with no condensation or ice. No actual temperature readings or health claims. Soft daylight
+    in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult
+    Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Café two-shot, one small
+    condensation-beaded water glass in eye line and clerk at counter.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese café on warm clear afternoon. One tall clear drinking glass with water droplets
+      and three little ice cubes. Alternative is unchilled plain water in matching glass with no condensation or
+      ice. No actual temperature readings or health claims.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: つめたい
+      romaji: tsumetai
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: つめたいですか。
+    romaji: tsumetai desu ka.
+    translation_zh_tw: 是冰的嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 是冰的。
+- id: s03
+  image: images/S0136/s03.webp
+  visual_zh_tw: 桌上兩個透明杯並排，一杯裡有冰塊，另一杯裡沒有。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese café on warm clear afternoon.
+    One tall clear drinking glass with water droplets and three little ice cubes. Alternative is unchilled plain
+    water in matching glass with no condensation or ice. No actual temperature readings or health claims. Soft daylight
+    in a fictional story. Clear comparison shot, two identical water glasses on neutral wood, left no condensation
+    or ice, right clear water with three small ice pieces and beaded exterior, nothing else.
+  continuity:
+    characters: []
+    location: Fictional Japanese café on warm clear afternoon. One tall clear drinking glass with water droplets
+      and three little ice cubes. Alternative is unchilled plain water in matching glass with no condensation or
+      ice. No actual temperature readings or health claims.
+    time: Soft daylight in a fictional story.
+    character_details: []
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: こおり
+      romaji: kōri
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: こおりです。
+    romaji: kōri desu.
+    translation_zh_tw: 是冰塊。
+- id: s04
+  image: images/S0136/s04.webp
+  visual_zh_tw: 米娜站在兩杯水面前，指向右邊有水珠的那杯。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese café on warm clear afternoon.
+    One tall clear drinking glass with water droplets and three little ice cubes. Alternative is unchilled plain
+    water in matching glass with no condensation or ice. No actual temperature readings or health claims. Soft daylight
+    in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult
+    Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Side counter shot: Mina
+    points exactly to nearer beaded glass with ice, second room-temp glass kept aside as contrast.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese café on warm clear afternoon. One tall clear drinking glass with water droplets
+      and three little ice cubes. Alternative is unchilled plain water in matching glass with no condensation or
+      ice. No actual temperature readings or health claims.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: つめたい
+      romaji: tsumetai
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: つめたいですか。
+    romaji: tsumetai desu ka.
+    translation_zh_tw: 是冰的嗎？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: つめたい
+      romaji: tsumetai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: つめたいです。
+    romaji: tsumetai desu.
+    translation_zh_tw: 是冰的。
+- id: s05
+  image: images/S0136/s05.webp
+  visual_zh_tw: 店員拿起右邊的玻璃杯，杯緣附近看得到小冰塊。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese café on warm clear afternoon.
+    One tall clear drinking glass with water droplets and three little ice cubes. Alternative is unchilled plain
+    water in matching glass with no condensation or ice. No actual temperature readings or health claims. Soft daylight
+    in a fictional story. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and
+    ivory shirt. Tight natural grip on selected glass, ice and water beads obvious, room-temp glass stays in background.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional Japanese café on warm clear afternoon. One tall clear drinking glass with water droplets
+      and three little ice cubes. Alternative is unchilled plain water in matching glass with no condensation or
+      ice. No actual temperature readings or health claims.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: こおり
+      romaji: kōri
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: こおりがあります。
+    romaji: kōri ga arimasu.
+    translation_zh_tw: 有冰塊。
+- id: s06
+  image: images/S0136/s06.webp
+  visual_zh_tw: 米娜在飲料檯前看店員把冰水放在小托盤上。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese café on warm clear afternoon.
+    One tall clear drinking glass with water droplets and three little ice cubes. Alternative is unchilled plain
+    water in matching glass with no condensation or ice. No actual temperature readings or health claims. Soft daylight
+    in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult
+    Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Different viewpoint:
+    tea-gold sunlight and one ice glass on a simple tray, Yuki and Mina face each other without drinks other than
+    water.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese café on warm clear afternoon. One tall clear drinking glass with water droplets
+      and three little ice cubes. Alternative is unchilled plain water in matching glass with no condensation or
+      ice. No actual temperature readings or health claims.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: つめたい
+      romaji: tsumetai
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: つめたいですか。
+    romaji: tsumetai desu ka.
+    translation_zh_tw: 是冰的嗎？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 是冰的。
+- id: s07
+  image: images/S0136/s07.webp
+  visual_zh_tw: 米娜靠近托盤，看著玻璃杯上的水珠和杯裡的冰塊。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese café on warm clear afternoon.
+    One tall clear drinking glass with water droplets and three little ice cubes. Alternative is unchilled plain
+    water in matching glass with no condensation or ice. No actual temperature readings or health claims. Soft daylight
+    in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Macro view
+    cold water glass on shallow tray, visible ice and condensation at y=upper middle, soft guest silhouette.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese café on warm clear afternoon. One tall clear drinking glass with water droplets
+      and three little ice cubes. Alternative is unchilled plain water in matching glass with no condensation or
+      ice. No actual temperature readings or health claims.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: つめたい
+      romaji: tsumetai
+      space_after: true
+    - text: みず
+      romaji: mizu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: つめたいみずです。
+    romaji: tsumetai mizu desu.
+    translation_zh_tw: 是冰水。
+- id: s08
+  image: images/S0136/s08.webp
+  visual_zh_tw: 米娜看著店員還沒遞出飲料，準備把問句再說一次。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese café on warm clear afternoon.
+    One tall clear drinking glass with water droplets and three little ice cubes. Alternative is unchilled plain
+    water in matching glass with no condensation or ice. No actual temperature readings or health claims. Soft daylight
+    in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult
+    Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Prediction before handoff,
+    one condensation-beaded clear glass centered and two adult faces at either side, employee holding tray.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese café on warm clear afternoon. One tall clear drinking glass with water droplets
+      and three little ice cubes. Alternative is unchilled plain water in matching glass with no condensation or
+      ice. No actual temperature readings or health claims.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: つめたい
+      romaji: tsumetai
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: つめたいですか。
+    romaji: tsumetai desu ka.
+    translation_zh_tw: 是冰的嗎？
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 請用。
+- id: s09
+  image: images/S0136/s09.webp
+  visual_zh_tw: 米娜坐到窗邊，桌上是一杯有冰的水。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese café on warm clear afternoon.
+    One tall clear drinking glass with water droplets and three little ice cubes. Alternative is unchilled plain
+    water in matching glass with no condensation or ice. No actual temperature readings or health claims. Soft daylight
+    in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Closing
+    at café window, Mina sits with one tall chilled plain glass of water with ice and no other beverage.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese café on warm clear afternoon. One tall clear drinking glass with water droplets
+      and three little ice cubes. Alternative is unchilled plain water in matching glass with no condensation or
+      ice. No actual temperature readings or health claims.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ありがとうございます。
+    romaji: arigatō gozaimasu.
+    translation_zh_tw: 謝謝您。

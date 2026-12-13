@@ -1,0 +1,524 @@
+schema_version: 3
+id: S0101
+batch: batch-s0011
+level: Start
+slug: eigo-no-setsumei-wa-arimasu-ka
+title: えいごの せつめいは ありますか
+summary_zh_tw: 米娜在虛構藥局找英文說明。她辨認「日本語」和「English」兩種標題，向藥師問到英文版本。沒有展示內頁內容。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: えいご
+  reading: えいご
+  romaji: eigo
+  lemma: 英語
+  translation_zh_tw: 英文
+  scene_id: s02
+  spans:
+  - text: えいご
+    romaji: eigo
+- surface: せつめい
+  reading: せつめい
+  romaji: setsumei
+  lemma: 説明
+  translation_zh_tw: 說明
+  scene_id: s03
+  spans:
+  - text: せつめい
+    romaji: setsumei
+- surface: にほんご
+  reading: にほんご
+  romaji: nihongo
+  lemma: 日本語
+  translation_zh_tw: 日文
+  scene_id: s01
+  spans:
+  - text: にほんご
+    romaji: nihongo
+- surface: あります
+  reading: あります
+  romaji: arimasu
+  lemma: ある
+  translation_zh_tw: 有
+  scene_id: s05
+  spans:
+  - text: あります
+    romaji: arimasu
+- surface: かみ
+  reading: かみ
+  romaji: kami
+  lemma: 紙
+  translation_zh_tw: 紙
+  scene_id: s07
+  spans:
+  - text: かみ
+    romaji: kami
+- surface: よみます
+  reading: よみます
+  romaji: yomimasu
+  lemma: 読む
+  translation_zh_tw: 閱讀
+  scene_id: s08
+  spans:
+  - text: よみます
+    romaji: yomimasu
+lexical_exceptions:
+- lemma: せつめい
+  reason: 兩張紙只畫語言標題，支持詢問說明的語言。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+- lemma: えいご
+  reason: 英文版只有 English 標題可見。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+- lemma: にほんご
+  reason: 日文版封面只寫練習標題「日本語」。
+  supporting_scene_ids:
+  - s01
+  - s06
+- lemma: よむ
+  reason: 米娜讀朝著自己的紙，內容不對鏡頭。
+  supporting_scene_ids:
+  - s08
+- lemma: いれます
+  reason: 米娜把折過的紙放進棕色包包。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0101/s01.webp
+  visual_zh_tw: 米娜在藥局櫃檯旁看見桌上只有一張寫「日本語」標題的紙。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. One handmade Japanese practice
+    handout with exact heading 日本語 only, upright on a low oak stand; no product content or other lettering.
+  continuity:
+    characters:
+    - mina
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: にほんご
+      romaji: nihongo
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にほんごです。
+    romaji: nihongo desu.
+    translation_zh_tw: 是日文。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: えいご
+      romaji: eigo
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: せつめい
+      romaji: setsumei
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: えいごのせつめいはありますか。
+    romaji: eigo no setsumei wa arimasu ka.
+    translation_zh_tw: 有英文說明嗎？
+- id: s02
+  image: images/S0101/s02.webp
+  visual_zh_tw: 米娜靠近櫃檯旁的文件架，第二個紙槽空著，找不到英文版。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. Original paperwork stand with one
+    occupied slot and one visibly empty slot, no printed clinical or dosage information.
+  continuity:
+    characters:
+    - mina
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: えいご
+      romaji: eigo
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: せつめい
+      romaji: setsumei
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: えいごのせつめいはありますか。
+    romaji: eigo no setsumei wa arimasu ka.
+    translation_zh_tw: 有英文說明嗎？
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ここにありません。
+    romaji: koko ni arimasen.
+    translation_zh_tw: 這裡沒有。
+- id: s03
+  image: images/S0101/s03.webp
+  visual_zh_tw: 米娜站在藥師面前，把一張紙放在桌上，問有沒有英文版。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. Mina asks the pharmacist at the
+    oak consultation counter, separated from private area; paper text faces away.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: えいご
+      romaji: eigo
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: せつめい
+      romaji: setsumei
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: えいごのせつめいはありますか。
+    romaji: eigo no setsumei wa arimasu ka.
+    translation_zh_tw: 有英文說明嗎？
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s04
+  image: images/S0101/s04.webp
+  visual_zh_tw: 藥師往旁邊的紙架找另一張紙，米娜看著她再確認。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. Pharmacist looks at a side rack
+    of blank clean sheets, Mina politely repeats the language preference.
+  continuity:
+    characters:
+    - mina
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: えいご
+      romaji: eigo
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: せつめい
+      romaji: setsumei
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: えいごのせつめいはありますか。
+    romaji: eigo no setsumei wa arimasu ka.
+    translation_zh_tw: 有英文說明嗎？
+- id: s05
+  image: images/S0101/s05.webp
+  visual_zh_tw: 藥師從後方取出一張只寫 English 標題的說明紙。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. Close original English handout
+    cover shows the exact single Latin word English, no medication content anywhere.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: えいご
+      romaji: eigo
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: せつめい
+      romaji: setsumei
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: えいごのせつめいはありますか。
+    romaji: eigo no setsumei wa arimasu ka.
+    translation_zh_tw: 有英文說明嗎？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: はい、あります。
+    romaji: hai, arimasu.
+    translation_zh_tw: 有。
+- id: s06
+  image: images/S0101/s06.webp
+  visual_zh_tw: 兩張紙放在櫃檯上，左邊標著「日本語」，右邊標著 English。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. Two distinct paper covers on the
+    same wooden counter, left exact 日本語, right exactly English, no extra text or labels.
+  continuity:
+    characters:
+    - mina
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: にほんご
+      romaji: nihongo
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: えいご
+      romaji: eigo
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にほんごとえいごです。
+    romaji: nihongo to eigo desu.
+    translation_zh_tw: 有日文和英文。
+- id: s07
+  image: images/S0101/s07.webp
+  visual_zh_tw: 米娜看桌上標有 English 的紙，日文版留在紙架上。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. Mina looks at the English sheet
+    she was given; English only as a heading, other contents hidden.
+  continuity:
+    characters:
+    - mina
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: えいご
+      romaji: eigo
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: これはえいごですね。
+    romaji: kore wa eigo desu ne.
+    translation_zh_tw: 這份是英文呢。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: かみ
+      romaji: kami
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: かみです。
+    romaji: kami desu.
+    translation_zh_tw: 這是一張紙。
+- id: s08
+  image: images/S0101/s08.webp
+  visual_zh_tw: 米娜坐在等候處閱讀那張紙，紙的正面朝向她。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. Mina reads the paper with its entirely
+    plain back facing the viewer, no clinical information visible.
+  continuity:
+    characters:
+    - mina
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: かみ
+      romaji: kami
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: よみます。
+      romaji: yomimasu.
+    spoken: かみをよみます。
+    romaji: kami o yomimasu.
+    translation_zh_tw: 米娜閱讀說明紙。
+- id: s09
+  image: images/S0101/s09.webp
+  visual_zh_tw: 米娜把紙摺好放進棕色包包，沒有露出裡面的內容。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. Mina places the folded page in
+    her brown shoulder bag, sheet back cropped completely blank.
+  continuity:
+    characters:
+    - mina
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いれます。
+      romaji: iremasu.
+    spoken: かばんにいれます。
+    romaji: kaban ni iremasu.
+    translation_zh_tw: 米娜把紙放進包包。
+- id: s10
+  image: images/S0101/s10.webp
+  visual_zh_tw: 米娜走向藥局門口，提著包包轉身向藥師道謝。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki, Japanese neighborhood pharmacist, adult woman with neat short dark bob and plain ivory clinic
+    jacket. No brand, printed medication details or visible personal data. Wide ending at the glass pharmacy
+    exit. Mina thanks the pharmacist with her shoulder bag in view.
+  continuity:
+    characters:
+    - mina
+    location: Original neighborhood pharmacy or its public entrance, fictional speaking practice
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s10-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

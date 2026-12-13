@@ -1,0 +1,544 @@
+schema_version: 3
+id: S0125
+level: Start
+batch: batch-s0013
+slug: migi-desu-ka
+title: みぎですか
+summary_zh_tw: 米娜和優希找咖啡館，第一次在岔路選右邊。到了第二條走廊，看見告示改指左側門口。牌子和動線是練習用例。
+speakers:
+- mina
+- yuki
+- ken
+- narrator
+vocabulary:
+- surface: みぎ
+  reading: みぎ
+  romaji: migi
+  lemma: 右
+  translation_zh_tw: 右邊
+  scene_id: s02
+  spans:
+  - text: みぎ
+    romaji: migi
+    space_after: false
+- surface: ひだり
+  reading: ひだり
+  romaji: hidari
+  lemma: 左
+  translation_zh_tw: 左邊
+  scene_id: s06
+  spans:
+  - text: ひだり
+    romaji: hidari
+    space_after: false
+- surface: まがります
+  reading: まがります
+  romaji: magarimasu
+  lemma: 曲がる
+  translation_zh_tw: 轉彎
+  scene_id: s05
+  spans:
+  - text: まがります
+    romaji: magarimasu
+    space_after: false
+- surface: カフェ
+  reading: かふぇ
+  romaji: kafe
+  lemma: カフェ
+  translation_zh_tw: 咖啡館
+  scene_id: s07
+  spans:
+  - text: カフェ
+    romaji: kafe
+    space_after: false
+    reading: かふぇ
+- surface: ドア
+  reading: どあ
+  romaji: doa
+  lemma: ドア
+  translation_zh_tw: 門
+  scene_id: s07
+  spans:
+  - text: ドア
+    romaji: doa
+    space_after: false
+    reading: どあ
+- surface: いす
+  reading: いす
+  romaji: isu
+  lemma: 椅子
+  translation_zh_tw: 椅子
+  scene_id: s09
+  spans:
+  - text: いす
+    romaji: isu
+    space_after: false
+lexical_exceptions:
+- lemma: カフェ
+  reason: 右側走道和下個轉角左側入口標示咖啡館。
+  supporting_scene_ids:
+  - s01
+  - s06
+  - s07
+  - s08
+  - s09
+- lemma: まがる
+  reason: 兩人沿第一個箭頭往右轉。
+  supporting_scene_ids:
+  - s05
+scenes:
+- id: s01
+  image: images/S0125/s01.webp
+  visual_zh_tw: 米娜和優希走進公用走廊，尋找咖啡館。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length coffee-brown
+    hair, caramel coat, dark navy trousers. Yuki, Japanese adult woman with short black bob and pale lavender jacket. Warm white
+    oak, cream, indigo. Routes, signs, and photo rules are fictional. No particular venue or identifiable visitor. Foyer opening,
+    visitors enter a pale oak café hallway.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented Japanese visitor center and small gallery
+    time: daylight
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length coffee-brown hair, caramel coat, dark navy trousers.
+    - Yuki, Japanese adult woman with short black bob and pale lavender jacket.
+    location_details:
+    - Warm white oak, cream, indigo. Routes, signs, and photo rules are fictional. No particular venue or identifiable visitor.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: カフェ
+      romaji: Kafe
+      space_after: true
+      reading: かふぇ
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      space_after: false
+      reading: いきます
+    spoken: かふぇへいきます。
+    romaji: Kafe e ikimasu.
+    translation_zh_tw: 我們去咖啡館。
+  - id: s01-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 好。
+- id: s02
+  image: images/S0125/s02.webp
+  visual_zh_tw: 米娜站在接待台前，店員和往右的練習牌同框。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length coffee-brown
+    hair, caramel coat, dark navy trousers. Ken, Japanese adult man with short black hair and a teal cardigan. Warm white oak,
+    cream, indigo. Routes, signs, and photo rules are fictional. No particular venue or identifiable visitor. Public desk, Ken
+    and high plaque with a clear right arrow.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented Japanese visitor center and small gallery
+    time: daylight
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length coffee-brown hair, caramel coat, dark navy trousers.
+    - Ken, Japanese adult man with short black hair and a teal cardigan.
+    location_details:
+    - Warm white oak, cream, indigo. Routes, signs, and photo rules are fictional. No particular venue or identifiable visitor.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: みぎ
+      romaji: Migi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: みぎですか。
+    romaji: Migi desu ka.
+    translation_zh_tw: 是右邊嗎？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はい、みぎです。
+    romaji: Hai, migi desu.
+    translation_zh_tw: 對，在右邊。
+- id: s03
+  image: images/S0125/s03.webp
+  visual_zh_tw: 從走廊正面看，提示牌的箭頭指向右邊的通道。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Warm white oak, cream, indigo. Routes, signs, and
+    photo rules are fictional. No particular venue or identifiable visitor. Two corridor branches, a high right arrow beside right-hand
+    door.
+  continuity:
+    characters: []
+    location: Invented Japanese visitor center and small gallery
+    time: daylight
+    character_details: []
+    location_details:
+    - Warm white oak, cream, indigo. Routes, signs, and photo rules are fictional. No particular venue or identifiable visitor.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: みぎ
+      romaji: Migi
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: みぎです。
+    romaji: Migi desu.
+    translation_zh_tw: 在右邊。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 好。
+- id: s04
+  image: images/S0125/s04.webp
+  visual_zh_tw: 米娜在青色盆栽旁問優希是哪一邊。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length coffee-brown
+    hair, caramel coat, dark navy trousers. Yuki, Japanese adult woman with short black bob and pale lavender jacket. Warm white
+    oak, cream, indigo. Routes, signs, and photo rules are fictional. No particular venue or identifiable visitor. At a second
+    corridor corner with one teal planter, Mina checks with Yuki.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented Japanese visitor center and small gallery
+    time: daylight
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length coffee-brown hair, caramel coat, dark navy trousers.
+    - Yuki, Japanese adult woman with short black bob and pale lavender jacket.
+    location_details:
+    - Warm white oak, cream, indigo. Routes, signs, and photo rules are fictional. No particular venue or identifiable visitor.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: みぎ
+      romaji: Migi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: みぎですか。
+    romaji: Migi desu ka.
+    translation_zh_tw: 是右邊嗎？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はい、みぎです。
+    romaji: Hai, migi desu.
+    translation_zh_tw: 對，在右邊。
+- id: s05
+  image: images/S0125/s05.webp
+  visual_zh_tw: 從後方看兩人往右轉，前方木走廊繼續延伸。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length coffee-brown
+    hair, caramel coat, dark navy trousers. Yuki, Japanese adult woman with short black bob and pale lavender jacket. Warm white
+    oak, cream, indigo. Routes, signs, and photo rules are fictional. No particular venue or identifiable visitor. Two visitors
+    in new rear angle turning right at a broad walking junction.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented Japanese visitor center and small gallery
+    time: daylight
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length coffee-brown hair, caramel coat, dark navy trousers.
+    - Yuki, Japanese adult woman with short black bob and pale lavender jacket.
+    location_details:
+    - Warm white oak, cream, indigo. Routes, signs, and photo rules are fictional. No particular venue or identifiable visitor.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: みぎ
+      romaji: Migi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: まがります。
+      romaji: magarimasu.
+      space_after: false
+    spoken: みぎにまがります。
+    romaji: Migi ni magarimasu.
+    translation_zh_tw: 她們右轉。
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 嗯。
+- id: s06
+  image: images/S0125/s06.webp
+  visual_zh_tw: 來到下一段走廊，店員站在左側門旁。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length coffee-brown
+    hair, caramel coat, dark navy trousers. Ken, Japanese adult man with short black hair and a teal cardigan. Warm white oak,
+    cream, indigo. Routes, signs, and photo rules are fictional. No particular venue or identifiable visitor. Next section, Ken
+    stands beside left café entrance marked by one small plaque.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented Japanese visitor center and small gallery
+    time: daylight
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length coffee-brown hair, caramel coat, dark navy trousers.
+    - Ken, Japanese adult man with short black hair and a teal cardigan.
+    location_details:
+    - Warm white oak, cream, indigo. Routes, signs, and photo rules are fictional. No particular venue or identifiable visitor.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: みぎ
+      romaji: Migi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: みぎですか。
+    romaji: Migi desu ka.
+    translation_zh_tw: 是右邊嗎？
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: いいえ。
+      romaji: Iie.
+      space_after: true
+    - text: カフェ
+      romaji: Kafe
+      space_after: true
+      reading: かふぇ
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ひだり
+      romaji: hidari
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: いいえ。かふぇはひだりです。
+    romaji: Iie. Kafe wa hidari desu.
+    translation_zh_tw: 不，咖啡館在左邊。
+- id: s07
+  image: images/S0125/s07.webp
+  visual_zh_tw: 近看的咖啡館門牌上附有一個左箭頭。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Warm white oak, cream, indigo. Routes, signs, and
+    photo rules are fictional. No particular venue or identifiable visitor. Close high door sign reads ← カフェ, no real name.
+  continuity:
+    characters: []
+    location: Invented Japanese visitor center and small gallery
+    time: daylight
+    character_details: []
+    location_details:
+    - Warm white oak, cream, indigo. Routes, signs, and photo rules are fictional. No particular venue or identifiable visitor.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: ひだり
+      romaji: Hidari
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+      reading: どあ
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: false
+    spoken: ひだりのどあですね。
+    romaji: Hidari no doa desu ne.
+    translation_zh_tw: 是左邊這扇門吧。
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: カフェ
+      romaji: Kafe
+      space_after: true
+      reading: かふぇ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はい。かふぇです。
+    romaji: Hai. Kafe desu.
+    translation_zh_tw: 對，這是咖啡館。
+- id: s08
+  image: images/S0125/s08.webp
+  visual_zh_tw: 從咖啡館桌邊看兩人，入口的牌子還看得見。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length coffee-brown
+    hair, caramel coat, dark navy trousers. Yuki, Japanese adult woman with short black bob and pale lavender jacket. Warm white
+    oak, cream, indigo. Routes, signs, and photo rules are fictional. No particular venue or identifiable visitor. New view toward
+    entry from light timber café table.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented Japanese visitor center and small gallery
+    time: daylight
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length coffee-brown hair, caramel coat, dark navy trousers.
+    - Yuki, Japanese adult woman with short black bob and pale lavender jacket.
+    location_details:
+    - Warm white oak, cream, indigo. Routes, signs, and photo rules are fictional. No particular venue or identifiable visitor.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: みぎ
+      romaji: Migi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: みぎですか。
+    romaji: Migi desu ka.
+    translation_zh_tw: 是右邊嗎？
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: いいえ、
+      romaji: Iie,
+      space_after: true
+    - text: カフェ
+      romaji: kafe
+      space_after: true
+      reading: かふぇ
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ひだり
+      romaji: hidari
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: いいえ、かふぇはひだりです。
+    romaji: Iie, kafe wa hidari desu.
+    translation_zh_tw: 不，咖啡館在左邊。
+- id: s09
+  image: images/S0125/s09.webp
+  visual_zh_tw: 兩人到咖啡館坐下，桌上有茶杯，門邊的盆栽還在。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length coffee-brown
+    hair, caramel coat, dark navy trousers. Yuki, Japanese adult woman with short black bob and pale lavender jacket. Warm white
+    oak, cream, indigo. Routes, signs, and photo rules are fictional. No particular venue or identifiable visitor. Both adults
+    seated at small café table, cream plain cup and teal planter visible.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented Japanese visitor center and small gallery
+    time: daylight
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length coffee-brown hair, caramel coat, dark navy trousers.
+    - Yuki, Japanese adult woman with short black bob and pale lavender jacket.
+    location_details:
+    - Warm white oak, cream, indigo. Routes, signs, and photo rules are fictional. No particular venue or identifiable visitor.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ここにいすがあります。
+    romaji: Koko ni isu ga arimasu.
+    translation_zh_tw: 這裡有椅子。
+  - id: s09-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 座ります。
+      romaji: Suwarimasu.
+      space_after: false
+      reading: すわります
+    spoken: はい。すわります。
+    romaji: Hai. Suwarimasu.
+    translation_zh_tw: 嗯，我們坐下來。
