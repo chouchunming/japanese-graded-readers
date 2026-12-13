@@ -1,0 +1,334 @@
+schema_version: 3
+id: S0026
+batch: batch-s0003
+level: Start
+slug: masuku-wa-doko-desu-ka
+title: "マスクは どこですか"
+summary_zh_tw: "米娜在幾家藥妝店找口罩。店員指給她看貨架的位置，最後她拿一盒到收銀台。"
+speakers:
+- mina
+- yuki
+vocabulary:
+- surface: "マスク"
+  reading: "ますく"
+  romaji: "masuku"
+  lemma: "マスク"
+  translation_zh_tw: "口罩"
+  scene_id: s01
+  spans:
+  - text: "マスク"
+    reading: "ますく"
+    romaji: "masuku"
+- surface: "どこ"
+  reading: "どこ"
+  romaji: "doko"
+  lemma: "どこ"
+  translation_zh_tw: "哪裡"
+  scene_id: s01
+  spans:
+  - text: "どこ"
+    romaji: "doko"
+- surface: "レジ"
+  reading: "れじ"
+  romaji: "reji"
+  lemma: "レジ"
+  translation_zh_tw: "收銀台"
+  scene_id: s02
+  spans:
+  - text: "レジ"
+    reading: "れじ"
+    romaji: "reji"
+- surface: "たな"
+  reading: "たな"
+  romaji: "tana"
+  lemma: "棚"
+  translation_zh_tw: "架子"
+  scene_id: s03
+  spans:
+  - text: "たな"
+    romaji: "tana"
+- surface: "ばんそうこう"
+  reading: "ばんそうこう"
+  romaji: "bansōkō"
+  lemma: "絆創膏"
+  translation_zh_tw: "OK 繃"
+  scene_id: s04
+  spans:
+  - text: "ばんそうこう"
+    romaji: "bansōkō"
+lexical_exceptions:
+- lemma: "マスク"
+  reason: "所找的口罩在貨架、櫃檯或有口罩圖案的盒子上。"
+  supporting_scene_ids: [s01, s02, s03, s04, s05]
+- lemma: "いりぐち"
+  reason: "可從玻璃入口旁看到第一排口罩。"
+  supporting_scene_ids: [s01]
+- lemma: "レジ"
+  reason: "口罩緊鄰收銀機。"
+  supporting_scene_ids: [s02]
+- lemma: "ばんそうこう"
+  reason: "口罩旁的包裝有簡單的 OK 繃圖案。"
+  supporting_scene_ids: [s04]
+- lemma: "こちら"
+  reason: "店員拿起一盒口罩指給米娜看。"
+  supporting_scene_ids: [s05]
+- lemma: "ひとつ"
+  reason: "米娜只拿一盒口罩去櫃檯。"
+  supporting_scene_ids: [s06]
+- lemma: "たな"
+  reason: "店員指給米娜看有口罩的架子。"
+  supporting_scene_ids: [s03]
+- lemma: "となり"
+  reason: "口罩和 OK 繃擺在相鄰貨架上。"
+  supporting_scene_ids: [s04]
+scenes:
+- id: s01
+  image: images/S0026/s01.webp
+  visual_zh_tw: "藥妝店入口旁有個貨架，上面是一包包印有口罩圖案的藍色包裝。米娜在門邊詢問店員。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Mina is a Japanese adult shopper with side-parted shoulder-length dark-brown hair, a mustard cardigan and ivory top. Mask packaging shows one large clear pleated mask pictogram with two ear loops, no printed language. Cool green drugstore with an open windbreak entrance. The blue apron clerk guides Mina to a shelf of pale blue mask packets immediately beside the door."
+  continuity:
+    characters: [mina, shop_clerk]
+    location: "drugstore entrance"
+    time: "morning"
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: "マスク"
+      romaji: "masuku"
+      space_after: true
+    - text: "は"
+      romaji: "wa"
+      space_after: true
+    - text: "どこ"
+      romaji: "doko"
+      space_after: true
+    - text: "です"
+      romaji: "desu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "マスクはどこですか。"
+    romaji: "masuku wa doko desu ka."
+    translation_zh_tw: "請問口罩在哪裡？"
+  - id: s01-l02
+    speaker: yuki
+    spans:
+    - text: "いりぐち"
+      romaji: "iriguchi"
+      space_after: true
+    - text: "の"
+      romaji: "no"
+      space_after: true
+    - text: "そば"
+      romaji: "soba"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "いりぐちのそばです。"
+    romaji: "iriguchi no soba desu."
+    translation_zh_tw: "在入口旁邊。"
+- id: s02
+  image: images/S0026/s02.webp
+  visual_zh_tw: "收銀機旁的粉色盒架裝滿了口罩包裝。米娜問話時，店員指向收銀機旁的盒架。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Mina is a Japanese adult shopper with side-parted shoulder-length dark-brown hair, a mustard cardigan and ivory top. Mask packaging shows one large clear pleated mask pictogram with two ear loops, no printed language. Oblique view of a white checkout counter. A pink rack of packages bearing clear mask pictograms sits immediately beside a compact register."
+  continuity:
+    characters: [mina, shop_clerk]
+    location: "drugstore checkout area"
+    time: "daytime"
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: "マスク"
+      romaji: "masuku"
+      space_after: true
+    - text: "は"
+      romaji: "wa"
+      space_after: true
+    - text: "どこ"
+      romaji: "doko"
+      space_after: true
+    - text: "です"
+      romaji: "desu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "マスクはどこですか。"
+    romaji: "masuku wa doko desu ka."
+    translation_zh_tw: "請問口罩在哪裡？"
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: "レジ"
+      romaji: "reji"
+      space_after: true
+    - text: "の"
+      romaji: "no"
+      space_after: true
+    - text: "そば"
+      romaji: "soba"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "レジのそばです。"
+    romaji: "reji no soba desu."
+    translation_zh_tw: "在收銀台旁邊。"
+- id: s03
+  image: images/S0026/s03.webp
+  visual_zh_tw: "店員指向貨架的下層，米娜順著往下看，看到有口罩圖案的幾個盒子。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Mina is a Japanese adult shopper with side-parted shoulder-length dark-brown hair, a mustard cardigan and ivory top. Mask packaging shows one large clear pleated mask pictogram with two ear loops, no printed language. Low three-quarter view along a cream and teal aisle. Employee indicates low shelf, which has obvious boxes of masks, on the lower middle of the painting."
+  continuity:
+    characters: [mina, shop_clerk]
+    location: "drugstore shelving aisle"
+    time: "daytime"
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: "マスク"
+      romaji: "masuku"
+      space_after: true
+    - text: "は"
+      romaji: "wa"
+      space_after: true
+    - text: "どこ"
+      romaji: "doko"
+      space_after: true
+    - text: "です"
+      romaji: "desu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "マスクはどこですか。"
+    romaji: "masuku wa doko desu ka."
+    translation_zh_tw: "請問口罩在哪裡？"
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: "した"
+      romaji: "shita"
+      space_after: true
+    - text: "の"
+      romaji: "no"
+      space_after: true
+    - text: "たな"
+      romaji: "tana"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "したのたなです。"
+    romaji: "shita no tana desu."
+    translation_zh_tw: "在下層的架子上。"
+- id: s04
+  image: images/S0026/s04.webp
+  visual_zh_tw: "店員指給米娜看米白色的口罩包裝。緊鄰的另一排小盒子印有 OK 繃圖案。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Mina is a Japanese adult shopper with side-parted shoulder-length dark-brown hair, a mustard cardigan and ivory top. Mask packaging shows one large clear pleated mask pictogram with two ear loops, no printed language. Pale lavender wall and bamboo trim. One row of ear-loop mask packets beside a separate row of smaller boxes with a tan adhesive-bandage pictogram."
+  continuity:
+    characters: [mina, shop_clerk]
+    location: "drugstore bandage display"
+    time: "afternoon"
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: "マスク"
+      romaji: "masuku"
+      space_after: true
+    - text: "は"
+      romaji: "wa"
+      space_after: true
+    - text: "どこ"
+      romaji: "doko"
+      space_after: true
+    - text: "です"
+      romaji: "desu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "マスクはどこですか。"
+    romaji: "masuku wa doko desu ka."
+    translation_zh_tw: "請問口罩在哪裡？"
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: "ばんそうこう"
+      romaji: "bansōkō"
+      space_after: true
+    - text: "の"
+      romaji: "no"
+      space_after: true
+    - text: "となり"
+      romaji: "tonari"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "ばんそうこうのとなりです。"
+    romaji: "bansōkō no tonari desu."
+    translation_zh_tw: "在 OK 繃旁邊。"
+- id: s05
+  image: images/S0026/s05.webp
+  visual_zh_tw: "在淡紫色陳列台旁，店員拿起一盒淡藍色口罩，盒面有一個大大的口罩圖案。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Mina is a Japanese adult shopper with side-parted shoulder-length dark-brown hair, a mustard cardigan and ivory top. Mask packaging shows one large clear pleated mask pictogram with two ear loops, no printed language. Lilac end display island, gentle warm light. Employee holds up one blue box with a large dark teal mask pictogram for Mina."
+  continuity:
+    characters: [mina, shop_clerk]
+    location: "drugstore central display"
+    time: "afternoon"
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: "マスク"
+      romaji: "masuku"
+      space_after: true
+    - text: "は"
+      romaji: "wa"
+      space_after: true
+    - text: "どこ"
+      romaji: "doko"
+      space_after: true
+    - text: "です"
+      romaji: "desu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "マスクはどこですか。"
+    romaji: "masuku wa doko desu ka."
+    translation_zh_tw: "請問口罩在哪裡？"
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: "こちら"
+      romaji: "kochira"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "こちらです。"
+    romaji: "kochira desu."
+    translation_zh_tw: "在這裡。"
+- id: s06
+  image: images/S0026/s06.webp
+  visual_zh_tw: "在同一家藥妝店，米娜拿著一盒口罩，準備放到收銀台上。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Mina is a Japanese adult shopper with side-parted shoulder-length dark-brown hair, a mustard cardigan and ivory top. Mask packaging shows one large clear pleated mask pictogram with two ear loops, no printed language. Close checkout view, Mina holds one blue-and-white box with large ear-loop mask pictogram. Only one box; clerk at the payment counter."
+  continuity:
+    characters: [mina, shop_clerk]
+    location: "drugstore checkout"
+    time: "afternoon"
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: "これ"
+      romaji: "kore"
+      space_after: true
+    - text: "を"
+      romaji: "o"
+      space_after: true
+    - text: "ひとつ"
+      romaji: "hitotsu"
+      space_after: true
+    - text: "ください。"
+      romaji: "kudasai."
+    spoken: "これをひとつください。"
+    romaji: "kore o hitotsu kudasai."
+    translation_zh_tw: "這個請給我一盒。"

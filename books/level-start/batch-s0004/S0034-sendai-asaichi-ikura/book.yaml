@@ -1,0 +1,363 @@
+schema_version: 3
+id: S0034
+batch: batch-s0004
+level: Start
+slug: sendai-asaichi-ikura
+title: いくらですか
+summary_zh_tw: 米娜在仙台朝市看水果、菇和熟食，每換一樣就問它多少錢。一個商品配一個練習價，讓讀者把聽到的日圓金額對上價牌。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: 仙台朝市
+  reading: せんだいあさいち
+  romaji: Sendai Asaichi
+  lemma: 仙台朝市
+  translation_zh_tw: 仙台朝市
+  scene_id: s01
+  spans:
+  - text: 仙台
+    romaji: Sendai
+    reading: せんだい
+    space_after: true
+  - text: 朝市
+    romaji: Asaichi
+    reading: あさいち
+- surface: いくら
+  reading: いくら
+  romaji: ikura
+  lemma: いくら
+  translation_zh_tw: 多少錢
+  scene_id: s01
+  spans:
+  - text: いくら
+    romaji: ikura
+- surface: 100円
+  reading: ひゃくえん
+  romaji: hyakuen
+  lemma: 100円
+  translation_zh_tw: 一百日圓
+  scene_id: s01
+  spans:
+  - text: 100円
+    romaji: hyakuen
+    reading: ひゃくえん
+- surface: 300円
+  reading: さんびゃくえん
+  romaji: sanbyakuen
+  lemma: 300円
+  translation_zh_tw: 三百日圓
+  scene_id: s02
+  spans:
+  - text: 300円
+    romaji: sanbyakuen
+    reading: さんびゃくえん
+- surface: 600円
+  reading: ろっぴゃくえん
+  romaji: roppyakuen
+  lemma: 600円
+  translation_zh_tw: 六百日圓
+  scene_id: s04
+  spans:
+  - text: 600円
+    romaji: roppyakuen
+    reading: ろっぴゃくえん
+- surface: 800円
+  reading: はっぴゃくえん
+  romaji: happyakuen
+  lemma: 800円
+  translation_zh_tw: 八百日圓
+  scene_id: s06
+  spans:
+  - text: 800円
+    romaji: happyakuen
+    reading: はっぴゃくえん
+lexical_exceptions:
+- lemma: 仙台朝市
+  reason: 一開始看到仙台朝市商店街的練習場景。
+  supporting_scene_ids:
+  - s01
+- lemma: いくら
+  reason: 每件商品只搭配一個價牌。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: 円
+  reason: 每個練習價牌以一個數字配日圓單位。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+scenes:
+- id: s01
+  image: images/S0034/s01.webp
+  visual_zh_tw: 米娜走入有遮棚的仙台朝市，蘋果攤上一顆紅蘋果旁只有一張「100円」練習價牌。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. View into a Japanese market arcade, with one
+    red apple on a cerulean cloth and wide light blank price card at its side, viewed by Mina. Typeset 100円
+    on its surface. No other signs.
+  continuity:
+    characters:
+    - mina
+    location: sendai_asaichi_apple_stall
+    time: market_morning
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 仙台
+      romaji: Sendai
+      reading: せんだい
+      space_after: true
+    - text: 朝市
+      romaji: Asaichi
+      reading: あさいち
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: せんだいあさいちです。
+    romaji: Sendai Asaichi desu.
+    translation_zh_tw: 這裡是仙台朝市。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: いくら
+      romaji: ikura
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: いくらですか。
+    romaji: ikura desu ka.
+    translation_zh_tw: 多少錢？
+  - id: s01-l03
+    speaker: yuki
+    spans:
+    - text: 100円
+      romaji: hyakuen
+      reading: ひゃくえん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ひゃくえんです。
+    romaji: hyakuen desu.
+    translation_zh_tw: 一百日圓。
+- id: s02
+  image: images/S0034/s02.webp
+  visual_zh_tw: 一袋橘子放在木箱上，旁邊只有一張「300円」練習價牌。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Show one group of fresh mandarins displayed
+    as a bundle on a plain wooden crate. Close still life with one cream horizontal price card to be typeset
+    300円. No other text.
+  continuity:
+    characters: []
+    location: sendai_asaichi_mandarin_stall
+    time: market_morning
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: いくら
+      romaji: ikura
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: いくらですか。
+    romaji: ikura desu ka.
+    translation_zh_tw: 多少錢？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: 300円
+      romaji: sanbyakuen
+      reading: さんびゃくえん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: さんびゃくえんです。
+    romaji: sanbyakuen desu.
+    translation_zh_tw: 三百日圓。
+- id: s03
+  image: images/S0034/s03.webp
+  visual_zh_tw: 米娜在攤邊看向一盤褐色菇，菇的旁邊只有一張「400円」練習價牌。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Side market counter angle with Mina and one
+    tray of fresh chestnut mushrooms. Flat cream price card on counter to be typeset 400円.
+  continuity:
+    characters:
+    - mina
+    location: sendai_asaichi_mushroom_stall
+    time: market_morning
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: いくら
+      romaji: ikura
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: いくらですか。
+    romaji: ikura desu ka.
+    translation_zh_tw: 多少錢？
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: 400円
+      romaji: yonhyakuen
+      reading: よんひゃくえん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: よんひゃくえんです。
+    romaji: yonhyakuen desu.
+    translation_zh_tw: 四百日圓。
+- id: s04
+  image: images/S0034/s04.webp
+  visual_zh_tw: 冰台上只有一盒密封的鮭魚切片，旁邊放著一張「600円」練習價牌。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. One sealed plain pack of salmon slices on ice,
+    sole flat broad cream price card at its side typeset 600円. Slate-toned fish counter, no other packaging
+    or print.
+  continuity:
+    characters: []
+    location: sendai_asaichi_fish_stall
+    time: market_morning
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: いくら
+      romaji: ikura
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: いくらですか。
+    romaji: ikura desu ka.
+    translation_zh_tw: 多少錢？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: 600円
+      romaji: roppyakuen
+      reading: ろっぴゃくえん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ろっぴゃくえんです。
+    romaji: roppyakuen desu.
+    translation_zh_tw: 六百日圓。
+- id: s05
+  image: images/S0034/s05.webp
+  visual_zh_tw: 米娜在攤前看一個金黃色可樂餅，點心旁只有一張「200円」練習價牌。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. One golden croquette on a simple ceramic dish
+    in foreground, Mina and female vendor Yuki behind. Set one wide flat cream price card near food for 200円.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: sendai_asaichi_croquette_stall
+    time: market_morning
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: いくら
+      romaji: ikura
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: いくらですか。
+    romaji: ikura desu ka.
+    translation_zh_tw: 多少錢？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: 200円
+      romaji: nihyakuen
+      reading: にひゃくえん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にひゃくえんです。
+    romaji: nihyakuen desu.
+    translation_zh_tw: 兩百日圓。
+- id: s06
+  image: images/S0034/s06.webp
+  visual_zh_tw: 木箱裡擺了一盒草莓，旁邊只有一張「800円」練習價牌。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Close view of a single clear unbranded package
+    of strawberries in a shallow cedar crate, market roof softly behind. Wide flat cream price card beside
+    it will say 800円.
+  continuity:
+    characters: []
+    location: sendai_asaichi_strawberry_stall
+    time: market_morning
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: いくら
+      romaji: ikura
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: いくらですか。
+    romaji: ikura desu ka.
+    translation_zh_tw: 多少錢？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: 800円
+      romaji: happyakuen
+      reading: はっぴゃくえん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はっぴゃくえんです。
+    romaji: happyakuen desu.
+    translation_zh_tw: 八百日圓。

@@ -1,0 +1,276 @@
+schema_version: 3
+id: S0024
+batch: batch-s0003
+level: Start
+slug: menyuu-o-onegaishimasu
+title: "メニューを おねがいします"
+summary_zh_tw: "雪在不同的餐廳開口要菜單。她看到單張、摺頁、平板和小冊子，最後指著菜單點了一份餐。"
+speakers:
+- yuki
+- mina
+vocabulary:
+- surface: "メニュー"
+  reading: "めにゅー"
+  romaji: "menyū"
+  lemma: "メニュー"
+  translation_zh_tw: "菜單"
+  scene_id: s01
+  spans:
+  - text: "メニュー"
+    reading: "めにゅー"
+    romaji: "menyū"
+- surface: "おねがいします"
+  reading: "おねがいします"
+  romaji: "onegai shimasu"
+  lemma: "お願いする"
+  translation_zh_tw: "麻煩您"
+  scene_id: s01
+  spans:
+  - text: "おねがい"
+    romaji: "onegai"
+    space_after: true
+  - text: "します"
+    romaji: "shimasu"
+- surface: "どうぞ"
+  reading: "どうぞ"
+  romaji: "dōzo"
+  lemma: "どうぞ"
+  translation_zh_tw: "請用"
+  scene_id: s01
+  spans:
+  - text: "どうぞ"
+    romaji: "dōzo"
+- surface: "これ"
+  reading: "これ"
+  romaji: "kore"
+  lemma: "これ"
+  translation_zh_tw: "這個"
+  scene_id: s06
+  spans:
+  - text: "これ"
+    romaji: "kore"
+- surface: "ひとつ"
+  reading: "ひとつ"
+  romaji: "hitotsu"
+  lemma: "一つ"
+  translation_zh_tw: "一份"
+  scene_id: s06
+  spans:
+  - text: "ひとつ"
+    romaji: "hitotsu"
+lexical_exceptions:
+- lemma: "メニュー"
+  reason: "每一頁都能看到店員拿出有餐點圖片的菜單。"
+  supporting_scene_ids: [s01, s02, s03, s04, s05]
+- lemma: "ひとつ"
+  reason: "雪只指著菜單上一份套餐。"
+  supporting_scene_ids: [s06]
+- lemma: "おねがいします"
+  reason: "雪說出請求，店員把菜單遞上。"
+  supporting_scene_ids: [s01, s02, s03, s04, s05]
+- lemma: "どうぞ"
+  reason: "店員把菜單遞給雪。"
+  supporting_scene_ids: [s01, s02, s05]
+- lemma: "こちら"
+  reason: "店員轉向雪，展示手上的菜單。"
+  supporting_scene_ids: [s03, s04, s05]
+scenes:
+- id: s01
+  image: images/S0024/s01.webp
+  visual_zh_tw: "咖啡館的橡木桌邊，店員拿出一張印有吐司圖片的奶油色菜單，雪抬頭看著店員。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Yuki, a Japanese adult woman with a short straight dark bob, pale-blue blouse and blue-gray cardigan. Menus show recognizable food pictures with no visible writing. Oak café table in daylight. The server presents one cream paper menu sheet with a small toast image. Yuki looks up from her seat."
+  continuity:
+    characters: [yuki, server]
+    location: "sunny cafe table"
+    time: "morning"
+  lines:
+  - id: s01-l01
+    speaker: yuki
+    spans:
+    - text: "メニュー"
+      romaji: "menyū"
+      space_after: true
+    - text: "を"
+      romaji: "o"
+      space_after: true
+    - text: "おねがいします。"
+      romaji: "onegaishimasu."
+    spoken: "メニューをおねがいします。"
+    romaji: "menyū o onegaishimasu."
+    translation_zh_tw: "請給我菜單。"
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: "はい、"
+      romaji: "hai,"
+      space_after: true
+    - text: "どうぞ。"
+      romaji: "dōzo."
+    spoken: "はい、どうぞ。"
+    romaji: "hai, dōzo."
+    translation_zh_tw: "好的，請看。"
+- id: s02
+  image: images/S0024/s02.webp
+  visual_zh_tw: "拉麵店店員把一本深紅色菜單攤在吧台上。雪坐在高椅上看著菜單裡的麵碗。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Yuki, a Japanese adult woman with a short straight dark bob, pale-blue blouse and blue-gray cardigan. Menus show recognizable food pictures with no visible writing. Dark-red accents at a lacquered ramen counter. An apron-wearing server lays down an open red menu with noodle-bowl pictures."
+  continuity:
+    characters: [yuki, server]
+    location: "ramen counter"
+    time: "midday"
+  lines:
+  - id: s02-l01
+    speaker: yuki
+    spans:
+    - text: "メニュー"
+      romaji: "menyū"
+      space_after: true
+    - text: "を"
+      romaji: "o"
+      space_after: true
+    - text: "おねがいします。"
+      romaji: "onegaishimasu."
+    spoken: "メニューをおねがいします。"
+    romaji: "menyū o onegaishimasu."
+    translation_zh_tw: "請給我菜單。"
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: "どうぞ。"
+      romaji: "dōzo."
+    spoken: "どうぞ。"
+    romaji: "dōzo."
+    translation_zh_tw: "請看。"
+- id: s03
+  image: images/S0024/s03.webp
+  visual_zh_tw: "蕎麥麵店的店員把一份狹長的淺褐色摺頁放到木桌上，摺頁上有好幾個碗的圖案。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Yuki, a Japanese adult woman with a short straight dark bob, pale-blue blouse and blue-gray cardigan. Menus show recognizable food pictures with no visible writing. Side view at a soba-shop wood table. The server sets down one long narrow foldout menu with small bowl illustrations."
+  continuity:
+    characters: [yuki, server]
+    location: "soba shop table"
+    time: "afternoon"
+  lines:
+  - id: s03-l01
+    speaker: yuki
+    spans:
+    - text: "メニュー"
+      romaji: "menyū"
+      space_after: true
+    - text: "を"
+      romaji: "o"
+      space_after: true
+    - text: "おねがいします。"
+      romaji: "onegaishimasu."
+    spoken: "メニューをおねがいします。"
+    romaji: "menyū o onegaishimasu."
+    translation_zh_tw: "請給我菜單。"
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: "こちら"
+      romaji: "kochira"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "こちらです。"
+    romaji: "kochira desu."
+    translation_zh_tw: "這是菜單。"
+- id: s04
+  image: images/S0024/s04.webp
+  visual_zh_tw: "在有綠色燈光的現代餐廳，店員把平板面向雪，螢幕上排著一格格的餐點照片。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Yuki, a Japanese adult woman with a short straight dark bob, pale-blue blouse and blue-gray cardigan. Menus show recognizable food pictures with no visible writing. Modern luncheon café under jade-green light. The server tilts a small tablet in a stand to show the diner a simple grid of food pictures."
+  continuity:
+    characters: [yuki, server]
+    location: "modern cafe table"
+    time: "afternoon"
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: "メニュー"
+      romaji: "menyū"
+      space_after: true
+    - text: "を"
+      romaji: "o"
+      space_after: true
+    - text: "おねがいします。"
+      romaji: "onegaishimasu."
+    spoken: "メニューをおねがいします。"
+    romaji: "menyū o onegaishimasu."
+    translation_zh_tw: "請給我菜單。"
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: "はい、"
+      romaji: "hai,"
+      space_after: true
+    - text: "こちら"
+      romaji: "kochira"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "はい、こちらです。"
+    romaji: "hai, kochira desu."
+    translation_zh_tw: "好的，請看這裡。"
+- id: s05
+  image: images/S0024/s05.webp
+  visual_zh_tw: "暖黃色吊燈下，店員把一本打開的藍色菜單放到桌上，頁面上的套餐有一碗飯和一碗湯。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Yuki, a Japanese adult woman with a short straight dark bob, pale-blue blouse and blue-gray cardigan. Menus show recognizable food pictures with no visible writing. Small set-meal restaurant under amber pendants. The server opens a blue booklet menu to a large tray illustration with rice and soup."
+  continuity:
+    characters: [yuki, server]
+    location: "set-meal restaurant table"
+    time: "evening"
+  lines:
+  - id: s05-l01
+    speaker: yuki
+    spans:
+    - text: "メニュー"
+      romaji: "menyū"
+      space_after: true
+    - text: "を"
+      romaji: "o"
+      space_after: true
+    - text: "おねがいします。"
+      romaji: "onegaishimasu."
+    spoken: "メニューをおねがいします。"
+    romaji: "menyū o onegaishimasu."
+    translation_zh_tw: "請給我菜單。"
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: "こちら"
+      romaji: "kochira"
+      space_after: true
+    - text: "を"
+      romaji: "o"
+      space_after: true
+    - text: "どうぞ。"
+      romaji: "dōzo."
+    spoken: "こちらをどうぞ。"
+    romaji: "kochira o dōzo."
+    translation_zh_tw: "請看這一本。"
+- id: s06
+  image: images/S0024/s06.webp
+  visual_zh_tw: "在同一張桌子旁，雪指著藍色菜單上那份有飯和湯的套餐，抬頭向店員點餐。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Yuki, a Japanese adult woman with a short straight dark bob, pale-blue blouse and blue-gray cardigan. Menus show recognizable food pictures with no visible writing. Same restaurant, tight oblique angle. The diner points at the rice-and-soup meal illustration in the blue booklet and looks up at the server."
+  continuity:
+    characters: [yuki, server]
+    location: "set-meal restaurant table"
+    time: "evening"
+  lines:
+  - id: s06-l01
+    speaker: yuki
+    spans:
+    - text: "これ"
+      romaji: "kore"
+      space_after: true
+    - text: "を"
+      romaji: "o"
+      space_after: true
+    - text: "ひとつ"
+      romaji: "hitotsu"
+      space_after: true
+    - text: "ください。"
+      romaji: "kudasai."
+    spoken: "これをひとつください。"
+    romaji: "kore o hitotsu kudasai."
+    translation_zh_tw: "這個請給我一份。"

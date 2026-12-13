@@ -1,0 +1,425 @@
+schema_version: 3
+id: S0040
+batch: batch-s0004
+level: Start
+slug: shuugoubasho-wa-doko-desu-ka
+title: しゅうごうばしょは どこですか
+summary_zh_tw: 米娜在藏王溫泉雪場找滑雪課的集合點。她從櫃檯、簡圖和指標一路認出同一面紅旗，最後到旗旁等候。
+speakers:
+- narrator
+- mina
+- ken
+vocabulary:
+- surface: しゅうごうばしょ
+  reading: しゅうごうばしょ
+  romaji: shūgō basho
+  lemma: 集合場所
+  translation_zh_tw: 集合地點
+  scene_id: s01
+  spans:
+  - text: しゅうごう
+    romaji: shūgō
+    space_after: true
+  - text: ばしょ
+    romaji: basho
+- surface: どこ
+  reading: どこ
+  romaji: doko
+  lemma: どこ
+  translation_zh_tw: 哪裡
+  scene_id: s03
+  spans:
+  - text: どこ
+    romaji: doko
+- surface: ちず
+  reading: ちず
+  romaji: chizu
+  lemma: 地図
+  translation_zh_tw: 地圖
+  scene_id: s02
+  spans:
+  - text: ちず
+    romaji: chizu
+- surface: みぎ
+  reading: みぎ
+  romaji: migi
+  lemma: 右
+  translation_zh_tw: 右邊
+  scene_id: s03
+  spans:
+  - text: みぎ
+    romaji: migi
+- surface: はた
+  reading: はた
+  romaji: hata
+  lemma: 旗
+  translation_zh_tw: 旗子
+  scene_id: s05
+  spans:
+  - text: はた
+    romaji: hata
+lexical_exceptions:
+- lemma: しゅうごうばしょ
+  reason: 櫃檯、地圖、指標和實景重複使用同一面集合旗。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: ちず
+  reason: 紙上清楚標示簡化的行走路線及終點。
+  supporting_scene_ids:
+  - s02
+- lemma: はた
+  reason: 同一面紅底白圓旗在圖示與雪地實景重現。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s05
+  - s06
+- lemma: こちら
+  reason: 滑雪課櫃檯人員指出集合旗的圖樣。
+  supporting_scene_ids:
+  - s01
+- lemma: みる
+  reason: 人物低頭看櫃檯上的紙本簡圖。
+  supporting_scene_ids:
+  - s02
+- lemma: ところ
+  reason: 寬景中同一面旗清楚標示集合位置。
+  supporting_scene_ids:
+  - s04
+scenes:
+- id: s01
+  image: images/S0040/s01.webp
+  visual_zh_tw: 米娜站在課程櫃檯前，教練旁放著紅底白圓的集合旗圖示。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Ken, a Japanese adult male ski instructor with short black hair,
+    rust-red winter coat, charcoal snow pants and slate hat. Warm lesson reception desk, Mina and rust-red-clad
+    instructor with a plain small red flag pictogram with single white circle on a desk stand.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Zao Onsen ski lesson reception
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Ken, a Japanese adult male ski instructor with short black hair, rust-red winter coat, charcoal snow
+      pants and slate hat.
+    location_details:
+    - Fictional lesson meeting area at Zao Onsen. A coral-red flag with one white circle links all illustrations.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: しゅうごうばしょ
+      romaji: shūgōbasho
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: しゅうごうばしょはどこですか。
+    romaji: shūgōbasho wa doko desu ka.
+    translation_zh_tw: 集合地點在哪裡？
+  - id: s01-l02
+    speaker: ken
+    spans:
+    - text: こちら
+      romaji: kochira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: こちらです。
+    romaji: kochira desu.
+    translation_zh_tw: 在這邊。
+- id: s02
+  image: images/S0040/s02.webp
+  visual_zh_tw: 簡圖上有小屋、藍色虛線和紅底白圓集合旗，米娜從櫃檯上方看。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Ken, a Japanese adult male ski instructor with short black hair,
+    rust-red winter coat, charcoal snow pants and slate hat. Overhead look at fictional meeting sketch with
+    only a brown hut, dotted walking route and red meeting flag with white circle. No words.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Zao Onsen lesson desk map
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Ken, a Japanese adult male ski instructor with short black hair, rust-red winter coat, charcoal snow
+      pants and slate hat.
+    location_details:
+    - Fictional lesson meeting area at Zao Onsen. A coral-red flag with one white circle links all illustrations.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: しゅうごうばしょ
+      romaji: shūgōbasho
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: しゅうごうばしょはどこですか。
+    romaji: shūgōbasho wa doko desu ka.
+    translation_zh_tw: 集合地點在哪裡？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: ちず
+      romaji: chizu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みて
+      romaji: mite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ちずをみてください。
+    romaji: chizu o mite kudasai.
+    translation_zh_tw: 請看地圖。
+- id: s03
+  image: images/S0040/s03.webp
+  visual_zh_tw: 雪地有遮棚，紅旗圖示旁的箭頭指向右邊，米娜站在指標外側。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Ken, a Japanese adult male ski instructor with short black hair,
+    rust-red winter coat, charcoal snow pants and slate hat. Covered pedestrian lane, one original direction
+    board where a right arrow accompanies a red flag with white circle. Mina asks an attendant in a safe
+    pedestrian area.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Zao Onsen covered pedestrian walkway
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Ken, a Japanese adult male ski instructor with short black hair, rust-red winter coat, charcoal snow
+      pants and slate hat.
+    location_details:
+    - Fictional lesson meeting area at Zao Onsen. A coral-red flag with one white circle links all illustrations.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: しゅうごうばしょ
+      romaji: shūgōbasho
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: しゅうごうばしょはどこですか。
+    romaji: shūgōbasho wa doko desu ka.
+    translation_zh_tw: 集合地點在哪裡？
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みぎです。
+    romaji: migi desu.
+    translation_zh_tw: 在右邊。
+- id: s04
+  image: images/S0040/s04.webp
+  visual_zh_tw: 教練站在雪地行人區，指向右邊木屋旁的紅底白圓集合旗。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Ken, a Japanese adult male ski instructor with short black hair,
+    rust-red winter coat, charcoal snow pants and slate hat. Wide pedestrian view from inside lodge, one
+    red rectangular flag with a white circle to the right of a timber hut. Instructor gives a simple directional
+    gesture.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Zao Onsen lesson meeting plaza
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Ken, a Japanese adult male ski instructor with short black hair, rust-red winter coat, charcoal snow
+      pants and slate hat.
+    location_details:
+    - Fictional lesson meeting area at Zao Onsen. A coral-red flag with one white circle links all illustrations.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: しゅうごうばしょ
+      romaji: shūgōbasho
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: しゅうごうばしょはどこですか。
+    romaji: shūgōbasho wa doko desu ka.
+    translation_zh_tw: 集合地點在哪裡？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: はた
+      romaji: hata
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はたのところです。
+    romaji: hata no tokoro desu.
+    translation_zh_tw: 在旗子那裡。
+- id: s05
+  image: images/S0040/s05.webp
+  visual_zh_tw: 米娜走到紅底白圓旗旁，向站在旗桿旁的教練再確認。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Ken, a Japanese adult male ski instructor with short black hair,
+    rust-red winter coat, charcoal snow pants and slate hat. Medium view next to a pole with one red flag
+    with one white circle, Mina checking with standing instructor. Snowy pines and calm pedestrian area
+    beyond.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Zao Onsen ski lesson flag
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Ken, a Japanese adult male ski instructor with short black hair, rust-red winter coat, charcoal snow
+      pants and slate hat.
+    location_details:
+    - Fictional lesson meeting area at Zao Onsen. A coral-red flag with one white circle links all illustrations.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: しゅうごうばしょ
+      romaji: shūgōbasho
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: しゅうごうばしょはどこですか。
+    romaji: shūgōbasho wa doko desu ka.
+    translation_zh_tw: 集合地點在哪裡？
+  - id: s05-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、ここです。
+    romaji: hai, koko desu.
+    translation_zh_tw: 對，就是這裡。
+- id: s06
+  image: images/S0040/s06.webp
+  visual_zh_tw: 米娜在旗子旁停下等候，教練和其他等候的人也站在附近。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Ken, a Japanese adult male ski instructor with short black hair,
+    rust-red winter coat, charcoal snow pants and slate hat. Wide reverse view from side of the timber lesson
+    hut, one clear red flag with a white circle, Mina stationary next to instructor and two distant waiting
+    adults.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Zao Onsen lesson waiting area
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Ken, a Japanese adult male ski instructor with short black hair, rust-red winter coat, charcoal snow
+      pants and slate hat.
+    location_details:
+    - Fictional lesson meeting area at Zao Onsen. A coral-red flag with one white circle links all illustrations.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: しゅうごうばしょ
+      romaji: shūgōbasho
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここがしゅうごうばしょです。
+    romaji: koko ga shūgōbasho desu.
+    translation_zh_tw: 這裡就是集合地點。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。

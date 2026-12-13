@@ -1,0 +1,311 @@
+schema_version: 3
+id: S0021
+batch: batch-s0003
+level: Start
+slug: yoyaku-shite-imasu
+title: "よやくして います"
+summary_zh_tw: "米娜在不同的旅館櫃檯說自己有訂房。有時拿出手機或紙本，有時和旅伴一起確認，最後拿到房間鑰匙。"
+speakers:
+- mina
+- yuki
+vocabulary:
+- surface: "よやく"
+  reading: "よやく"
+  romaji: "yoyaku"
+  lemma: "予約"
+  translation_zh_tw: "預約"
+  scene_id: s01
+  spans:
+  - text: "よやく"
+    romaji: "yoyaku"
+- surface: "スマホ"
+  reading: "すまほ"
+  romaji: "sumaho"
+  lemma: "スマホ"
+  translation_zh_tw: "手機"
+  scene_id: s02
+  spans:
+  - text: "スマホ"
+    reading: "すまほ"
+    romaji: "sumaho"
+- surface: "かみ"
+  reading: "かみ"
+  romaji: "kami"
+  lemma: "紙"
+  translation_zh_tw: "紙"
+  scene_id: s03
+  spans:
+  - text: "かみ"
+    romaji: "kami"
+- surface: "ふたり"
+  reading: "ふたり"
+  romaji: "futari"
+  lemma: "二人"
+  translation_zh_tw: "兩位"
+  scene_id: s04
+  spans:
+  - text: "ふたり"
+    romaji: "futari"
+- surface: "かぎ"
+  reading: "かぎ"
+  romaji: "kagi"
+  lemma: "鍵"
+  translation_zh_tw: "鑰匙"
+  scene_id: s05
+  spans:
+  - text: "かぎ"
+    romaji: "kagi"
+lexical_exceptions:
+- lemma: "よやく"
+  reason: "櫃檯的登記簿、手機與紙本提供訂房線索。"
+  supporting_scene_ids: [s01, s02, s03, s04, s05]
+- lemma: "スマホ"
+  reason: "米娜拿出手機顯示訂房資料。"
+  supporting_scene_ids: [s02]
+- lemma: "なんめいさま"
+  reason: "旅伴站在米娜身邊，接待員詢問兩人的人數。"
+  supporting_scene_ids: [s04]
+- lemma: "ごよやく"
+  reason: "櫃檯接待員手上有打開的訂房登記簿。"
+  supporting_scene_ids: [s01]
+- lemma: "どうぞ"
+  reason: "接待員把鑰匙放在托盤上給米娜。"
+  supporting_scene_ids: [s05]
+- lemma: "ふたり"
+  reason: "兩位旅客並肩在接待櫃檯前。"
+  supporting_scene_ids: [s04]
+scenes:
+- id: s01
+  image: images/S0021/s01.webp
+  visual_zh_tw: "山間旅館的接待員翻開登記簿，米娜拉著行李箱走到木櫃檯前。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Mina has shoulder-length side-parted dark brown hair, mustard outerwear, an ivory top and a tan rolling case. An open guest register on a little timber reception desk, greenery behind; Mina and a friendly attendant face each other."
+  continuity:
+    characters: [mina, front_desk_attendant]
+    location: "mountain inn desk"
+    time: "morning"
+  lines:
+  - id: s01-l01
+    speaker: yuki
+    spans:
+    - text: "ごよやく"
+      romaji: "goyoyaku"
+      space_after: true
+    - text: "は"
+      romaji: "wa"
+      space_after: true
+    - text: "あります"
+      romaji: "arimasu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "ごよやくはありますか。"
+    romaji: "goyoyaku wa arimasu ka."
+    translation_zh_tw: "請問有訂房嗎？"
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: "はい、"
+      romaji: "hai,"
+      space_after: true
+    - text: "よやく"
+      romaji: "yoyaku"
+      space_after: true
+    - text: "して"
+      romaji: "shite"
+      space_after: true
+    - text: "います。"
+      romaji: "imasu."
+    spoken: "はい、よやくしています。"
+    romaji: "hai, yoyaku shite imasu."
+    translation_zh_tw: "有，我有訂房。"
+- id: s02
+  image: images/S0021/s02.webp
+  visual_zh_tw: "米娜在城市旅館的櫃檯前把顯示訂房確認的手機轉向接待員。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Mina has shoulder-length side-parted dark brown hair, mustard outerwear, an ivory top and a tan rolling case. Modern green-tiled reception. Mina tilts a smartphone toward the attendant, screen with one green confirmation check in a circle."
+  continuity:
+    characters: [mina, front_desk_attendant]
+    location: "city hotel counter"
+    time: "daytime"
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: "よやく"
+      romaji: "yoyaku"
+      space_after: true
+    - text: "して"
+      romaji: "shite"
+      space_after: true
+    - text: "います。"
+      romaji: "imasu."
+    spoken: "よやくしています。"
+    romaji: "yoyaku shite imasu."
+    translation_zh_tw: "我有訂房。"
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: "スマホ"
+      romaji: "sumaho"
+      space_after: true
+    - text: "を"
+      romaji: "o"
+      space_after: true
+    - text: "みせて"
+      romaji: "misete"
+      space_after: true
+    - text: "ください。"
+      romaji: "kudasai."
+    spoken: "スマホをみせてください。"
+    romaji: "sumaho o misete kudasai."
+    translation_zh_tw: "請給我看一下手機。"
+- id: s03
+  image: images/S0021/s03.webp
+  visual_zh_tw: "有紙拉門的旅館櫃檯上，米娜把印好的訂房單放在接待員面前。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Mina has shoulder-length side-parted dark brown hair, mustard outerwear, an ivory top and a tan rolling case. Traditional shoji-lined inn, a cream paper with a few blank ruled lines and green check rests flat between Mina and the attendant."
+  continuity:
+    characters: [mina, front_desk_attendant]
+    location: "ryokan reception"
+    time: "afternoon"
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: "よやく"
+      romaji: "yoyaku"
+      space_after: true
+    - text: "して"
+      romaji: "shite"
+      space_after: true
+    - text: "います。"
+      romaji: "imasu."
+    spoken: "よやくしています。"
+    romaji: "yoyaku shite imasu."
+    translation_zh_tw: "我有訂房。"
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: "かみ"
+      romaji: "kami"
+      space_after: true
+    - text: "を"
+      romaji: "o"
+      space_after: true
+    - text: "みせて"
+      romaji: "misete"
+      space_after: true
+    - text: "ください。"
+      romaji: "kudasai."
+    spoken: "かみをみせてください。"
+    romaji: "kami o misete kudasai."
+    translation_zh_tw: "請給我看一下那張紙。"
+- id: s04
+  image: images/S0021/s04.webp
+  visual_zh_tw: "海邊旅館裡，米娜和健並肩站在櫃檯前，兩人身旁各有一件行李。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Mina has shoulder-length side-parted dark brown hair, mustard outerwear, an ivory top and a tan rolling case. Blue ocean through the window of a brick inn. Mina and Ken, a short-haired traveler in moss green, stand with one bag each in front of a silver-haired concierge."
+  continuity:
+    characters: [mina, ken, front_desk_attendant]
+    location: "seaside lodging desk"
+    time: "late afternoon"
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: "よやく"
+      romaji: "yoyaku"
+      space_after: true
+    - text: "して"
+      romaji: "shite"
+      space_after: true
+    - text: "います。"
+      romaji: "imasu."
+    spoken: "よやくしています。"
+    romaji: "yoyaku shite imasu."
+    translation_zh_tw: "我有訂房。"
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: "なんめいさま"
+      romaji: "nanmeisama"
+      space_after: true
+    - text: "です"
+      romaji: "desu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "なんめいさまですか。"
+    romaji: "nanmeisama desu ka."
+    translation_zh_tw: "請問幾位？"
+  - id: s04-l03
+    speaker: mina
+    spans:
+    - text: "ふたり"
+      romaji: "futari"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "ふたりです。"
+    romaji: "futari desu."
+    translation_zh_tw: "兩位。"
+- id: s05
+  image: images/S0021/s05.webp
+  visual_zh_tw: "夜裡的旅館櫃檯上，接待員把一把掛著藍色吊牌的房間鑰匙放進托盤，交給米娜。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Mina has shoulder-length side-parted dark brown hair, mustard outerwear, an ivory top and a tan rolling case. Low boutique desk under amber lighting. The attendant presents one actual silver room key with a plain blue fob on a small wooden tray."
+  continuity:
+    characters: [mina, front_desk_attendant]
+    location: "boutique hotel desk"
+    time: "night"
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: "よやく"
+      romaji: "yoyaku"
+      space_after: true
+    - text: "して"
+      romaji: "shite"
+      space_after: true
+    - text: "います。"
+      romaji: "imasu."
+    spoken: "よやくしています。"
+    romaji: "yoyaku shite imasu."
+    translation_zh_tw: "我有訂房。"
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: "かぎ"
+      romaji: "kagi"
+      space_after: true
+    - text: "を"
+      romaji: "o"
+      space_after: true
+    - text: "どうぞ。"
+      romaji: "dōzo."
+    spoken: "かぎをどうぞ。"
+    romaji: "kagi o dōzo."
+    translation_zh_tw: "這是您的鑰匙。"
+- id: s06
+  image: images/S0021/s06.webp
+  visual_zh_tw: "米娜用掛藍色吊牌的鑰匙開門。門裡有張鋪好的床，行李箱在門邊。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Mina has shoulder-length side-parted dark brown hair, mustard outerwear, an ivory top and a tan rolling case. Same amber-lit hotel. Mina opens a blue door with the silver key and blue fob; tan rolling bag nearby, bed visible beyond."
+  continuity:
+    characters: [mina]
+    location: "boutique hotel corridor"
+    time: "night"
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: "ここ"
+      romaji: "koko"
+      space_after: true
+    - text: "が"
+      romaji: "ga"
+      space_after: true
+    - text: "へや"
+      romaji: "heya"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "ここがへやです。"
+    romaji: "koko ga heya desu."
+    translation_zh_tw: "這裡就是房間。"

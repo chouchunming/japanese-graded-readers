@@ -1,0 +1,359 @@
+schema_version: 3
+id: S0027
+batch: batch-s0003
+level: Start
+slug: rifutoken-wa-doko-de-kaemasu-ka
+title: "リフトけんは どこで かえますか"
+summary_zh_tw: "健在不同滑雪場問去哪裡買纜車票。店員指向售票窗、自動售票機、大廳裡和入口旁的櫃檯，最後健買到一張票。"
+speakers:
+- ken
+- yuki
+vocabulary:
+- surface: "リフトけん"
+  reading: "りふとけん"
+  romaji: "rifutoken"
+  lemma: "リフト券"
+  translation_zh_tw: "纜車票"
+  scene_id: s01
+  spans:
+  - text: "リフト"
+    reading: "りふと"
+    romaji: "rifuto"
+  - text: "けん"
+    romaji: "ken"
+- surface: "かえます"
+  reading: "かえます"
+  romaji: "kaemasu"
+  lemma: "買える"
+  translation_zh_tw: "可以買"
+  scene_id: s01
+  spans:
+  - text: "かえます"
+    romaji: "kaemasu"
+- surface: "まどぐち"
+  reading: "まどぐち"
+  romaji: "madoguchi"
+  lemma: "窓口"
+  translation_zh_tw: "窗口"
+  scene_id: s01
+  spans:
+  - text: "まどぐち"
+    romaji: "madoguchi"
+- surface: "きかい"
+  reading: "きかい"
+  romaji: "kikai"
+  lemma: "機械"
+  translation_zh_tw: "機器"
+  scene_id: s02
+  spans:
+  - text: "きかい"
+    romaji: "kikai"
+- surface: "いちまい"
+  reading: "いちまい"
+  romaji: "ichimai"
+  lemma: "一枚"
+  translation_zh_tw: "一張"
+  scene_id: s06
+  spans:
+  - text: "いちまい"
+    romaji: "ichimai"
+lexical_exceptions:
+- lemma: "リフトけん"
+  reason: "健在滑雪場的各種售票處詢問，最後拿到一張票。"
+  supporting_scene_ids: [s01, s02, s03, s04, s05, s06]
+- lemma: "かえる"
+  reason: "畫面有售票窗口、自行購票的機器或售票櫃檯。"
+  supporting_scene_ids: [s01, s02, s03, s04, s05]
+- lemma: "まどぐち"
+  reason: "木屋牆上有一個清楚的售票窗口。"
+  supporting_scene_ids: [s01]
+- lemma: "きかい"
+  reason: "入口內有售票機，螢幕下有出紙口。"
+  supporting_scene_ids: [s02]
+- lemma: "ロッジ"
+  reason: "木石大廳的門內可看到售票櫃檯。"
+  supporting_scene_ids: [s03]
+- lemma: "いりぐち"
+  reason: "售票櫃檯就在前門旁邊。"
+  supporting_scene_ids: [s04]
+- lemma: "いちまい"
+  reason: "最後一頁的健只買一張票。"
+  supporting_scene_ids: [s06]
+scenes:
+- id: s01
+  image: images/S0027/s01.webp
+  visual_zh_tw: "纜車在雪場上方。健問站在木屋外的工作人員，對方指向有售票員的窗口。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Ken is a Japanese adult skier with short black hair, moss-green ski jacket and navy ski pants. Staff wear plain russet jackets. Unnamed fictional mountain facilities. Snowy timber cabin with blue roof, an adult attendant in the window, chairlift behind. Ken talks to a staff member who indicates the staffed service window."
+  continuity:
+    characters: [ken, ski_staff]
+    location: "outdoor ski ticket cabin"
+    time: "morning"
+  lines:
+  - id: s01-l01
+    speaker: ken
+    spans:
+    - text: "リフト"
+      romaji: "rifuto"
+    - text: "けん"
+      romaji: "ken"
+      space_after: true
+    - text: "は"
+      romaji: "wa"
+      space_after: true
+    - text: "どこ"
+      romaji: "doko"
+      space_after: true
+    - text: "で"
+      romaji: "de"
+      space_after: true
+    - text: "かえます"
+      romaji: "kaemasu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "リフトけんはどこでかえますか。"
+    romaji: "rifutoken wa doko de kaemasu ka."
+    translation_zh_tw: "請問在哪裡可以買滑雪纜車票？"
+  - id: s01-l02
+    speaker: yuki
+    spans:
+    - text: "あの"
+      romaji: "ano"
+      space_after: true
+    - text: "まどぐち"
+      romaji: "madoguchi"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "あのまどぐちです。"
+    romaji: "ano madoguchi desu."
+    translation_zh_tw: "在那個售票窗口。"
+- id: s02
+  image: images/S0027/s02.webp
+  visual_zh_tw: "玻璃門內有台自動售票機，看得見螢幕、插卡口和出票口。工作人員告訴健可以在那台機器買票。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Ken is a Japanese adult skier with short black hair, moss-green ski jacket and navy ski pants. Staff wear plain russet jackets. Unnamed fictional mountain facilities. Modern glass entry, clearly identifiable self-service machine with screen, card slot and ticket output tray. Ken and one staff member nearby, snow outside."
+  continuity:
+    characters: [ken, ski_staff]
+    location: "self-service ski lobby"
+    time: "midday"
+  lines:
+  - id: s02-l01
+    speaker: ken
+    spans:
+    - text: "リフト"
+      romaji: "rifuto"
+    - text: "けん"
+      romaji: "ken"
+      space_after: true
+    - text: "は"
+      romaji: "wa"
+      space_after: true
+    - text: "どこ"
+      romaji: "doko"
+      space_after: true
+    - text: "で"
+      romaji: "de"
+      space_after: true
+    - text: "かえます"
+      romaji: "kaemasu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "リフトけんはどこでかえますか。"
+    romaji: "rifutoken wa doko de kaemasu ka."
+    translation_zh_tw: "請問在哪裡可以買滑雪纜車票？"
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: "あの"
+      romaji: "ano"
+      space_after: true
+    - text: "きかい"
+      romaji: "kikai"
+      space_after: true
+    - text: "で"
+      romaji: "de"
+      space_after: true
+    - text: "かえます。"
+      romaji: "kaemasu."
+    spoken: "あのきかいでかえます。"
+    romaji: "ano kikai de kaemasu."
+    translation_zh_tw: "可以在那台機器買。"
+- id: s03
+  image: images/S0027/s03.webp
+  visual_zh_tw: "健從木石大廳外和工作人員說話。大門開著，看得見大廳裡有人值班的售票櫃檯。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Ken is a Japanese adult skier with short black hair, moss-green ski jacket and navy ski pants. Staff wear plain russet jackets. Unnamed fictional mountain facilities. Over Ken’s shoulder from outside a broad stone-and-wood lodge. An open door reveals a staffed ticket desk and plain ticket roll inside."
+  continuity:
+    characters: [ken, ski_staff]
+    location: "ski lodge exterior"
+    time: "midday"
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: "リフト"
+      romaji: "rifuto"
+    - text: "けん"
+      romaji: "ken"
+      space_after: true
+    - text: "は"
+      romaji: "wa"
+      space_after: true
+    - text: "どこ"
+      romaji: "doko"
+      space_after: true
+    - text: "で"
+      romaji: "de"
+      space_after: true
+    - text: "かえます"
+      romaji: "kaemasu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "リフトけんはどこでかえますか。"
+    romaji: "rifutoken wa doko de kaemasu ka."
+    translation_zh_tw: "請問在哪裡可以買滑雪纜車票？"
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: "ロッジ"
+      romaji: "rojji"
+      space_after: true
+    - text: "の"
+      romaji: "no"
+      space_after: true
+    - text: "なか"
+      romaji: "naka"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "ロッジのなかです。"
+    romaji: "rojji no naka desu."
+    translation_zh_tw: "在滑雪大廳裡面。"
+- id: s04
+  image: images/S0027/s04.webp
+  visual_zh_tw: "健在雪場大廳的門廊問工作人員。開著的雙扇門旁就是小小的藍色售票櫃檯。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Ken is a Japanese adult skier with short black hair, moss-green ski jacket and navy ski pants. Staff wear plain russet jackets. Unnamed fictional mountain facilities. Entrance foyer from a diagonal viewpoint. Blue staffed ticket counter immediately adjacent to high open doors, chairlift visible through the window."
+  continuity:
+    characters: [ken, ski_staff]
+    location: "ski entrance foyer"
+    time: "afternoon"
+  lines:
+  - id: s04-l01
+    speaker: ken
+    spans:
+    - text: "リフト"
+      romaji: "rifuto"
+    - text: "けん"
+      romaji: "ken"
+      space_after: true
+    - text: "は"
+      romaji: "wa"
+      space_after: true
+    - text: "どこ"
+      romaji: "doko"
+      space_after: true
+    - text: "で"
+      romaji: "de"
+      space_after: true
+    - text: "かえます"
+      romaji: "kaemasu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "リフトけんはどこでかえますか。"
+    romaji: "rifutoken wa doko de kaemasu ka."
+    translation_zh_tw: "請問在哪裡可以買滑雪纜車票？"
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: "いりぐち"
+      romaji: "iriguchi"
+      space_after: true
+    - text: "の"
+      romaji: "no"
+      space_after: true
+    - text: "そば"
+      romaji: "soba"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "いりぐちのそばです。"
+    romaji: "iriguchi no soba desu."
+    translation_zh_tw: "在入口旁邊。"
+- id: s05
+  image: images/S0027/s05.webp
+  visual_zh_tw: "健站在掛著暖色燈的木櫃檯前。工作人員示意就在這裡買，托盤上有一張淡藍色票卡。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Ken is a Japanese adult skier with short black hair, moss-green ski jacket and navy ski pants. Staff wear plain russet jackets. Unnamed fictional mountain facilities. Late-afternoon rosy snow outside dark timber ticket counter with copper lanterns. A staff member at this desk places one pale blue ticket on a tray."
+  continuity:
+    characters: [ken, ski_staff]
+    location: "base-level ticket desk"
+    time: "late afternoon"
+  lines:
+  - id: s05-l01
+    speaker: ken
+    spans:
+    - text: "リフト"
+      romaji: "rifuto"
+    - text: "けん"
+      romaji: "ken"
+      space_after: true
+    - text: "は"
+      romaji: "wa"
+      space_after: true
+    - text: "どこ"
+      romaji: "doko"
+      space_after: true
+    - text: "で"
+      romaji: "de"
+      space_after: true
+    - text: "かえます"
+      romaji: "kaemasu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "リフトけんはどこでかえますか。"
+    romaji: "rifutoken wa doko de kaemasu ka."
+    translation_zh_tw: "請問在哪裡可以買滑雪纜車票？"
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: "ここ"
+      romaji: "koko"
+      space_after: true
+    - text: "で"
+      romaji: "de"
+      space_after: true
+    - text: "かえます。"
+      romaji: "kaemasu."
+    spoken: "ここでかえます。"
+    romaji: "koko de kaemasu."
+    translation_zh_tw: "在這裡就能買。"
+- id: s06
+  image: images/S0027/s06.webp
+  visual_zh_tw: "在同一個售票櫃檯，健買了一張淡藍色的纜車票，笑著拿起票卡。窗外看得到纜車。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Ken is a Japanese adult skier with short black hair, moss-green ski jacket and navy ski pants. Staff wear plain russet jackets. Unnamed fictional mountain facilities. At the same wooden ticket desk, Ken holds one pale blue lift card, smiling. The chairlift hangs against snowy mountain slopes through the window."
+  continuity:
+    characters: [ken, ski_staff]
+    location: "base-level ticket desk"
+    time: "late afternoon"
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: "リフト"
+      romaji: "rifuto"
+    - text: "けん"
+      romaji: "ken"
+      space_after: true
+    - text: "を"
+      romaji: "o"
+      space_after: true
+    - text: "いちまい"
+      romaji: "ichimai"
+      space_after: true
+    - text: "ください。"
+      romaji: "kudasai."
+    spoken: "リフトけんをいちまいください。"
+    romaji: "rifutoken o ichimai kudasai."
+    translation_zh_tw: "請給我一張滑雪纜車票。"

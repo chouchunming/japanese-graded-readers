@@ -1,0 +1,398 @@
+schema_version: 3
+id: S0037
+batch: batch-s0004
+level: Start
+slug: nijuugo-senchi-o-onegaishimasu
+title: 25センチを おねがいします
+summary_zh_tw: 米娜在藏王溫泉雪場試滑雪靴。從量腳板、鞋標到櫃檯確認單，她用同一句話請店員拿 25 公分的尺碼。
+speakers:
+- mina
+- ken
+vocabulary:
+- surface: 25センチ
+  reading: にじゅうごせんち
+  romaji: nijūgo-senchi
+  lemma: センチ
+  translation_zh_tw: 25 公分
+  scene_id: s02
+  spans:
+  - text: 25センチ
+    reading: にじゅうごせんち
+    romaji: nijūgo-senchi
+- surface: サイズ
+  reading: さいず
+  romaji: saizu
+  lemma: サイズ
+  translation_zh_tw: 尺寸
+  scene_id: s03
+  spans:
+  - text: サイズ
+    reading: さいず
+    romaji: saizu
+- surface: ブーツ
+  reading: ぶーつ
+  romaji: būtsu
+  lemma: ブーツ
+  translation_zh_tw: 滑雪靴
+  scene_id: s04
+  spans:
+  - text: ブーツ
+    reading: ぶーつ
+    romaji: būtsu
+- surface: おねがいします
+  reading: おねがいします
+  romaji: onegai shimasu
+  lemma: お願い
+  translation_zh_tw: 麻煩您
+  scene_id: s01
+  spans:
+  - text: おねがい
+    romaji: onegai
+    space_after: true
+  - text: します
+    romaji: shimasu
+- surface: ちょうどいい
+  reading: ちょうどいい
+  romaji: chōdo ii
+  lemma: 丁度
+  translation_zh_tw: 剛剛好
+  scene_id: s06
+  spans:
+  - text: ちょうど
+    romaji: chōdo
+    space_after: true
+  - text: いい
+    romaji: ii
+lexical_exceptions:
+- lemma: センチ
+  reason: 量腳板、鞋標及確認單都給出同一個練習尺碼。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+- lemma: サイズ
+  reason: 確認單上標出角色此回練習的尺碼。
+  supporting_scene_ids:
+  - s03
+- lemma: ブーツ
+  reason: 滑雪靴出現在換鞋長凳和試穿場景。
+  supporting_scene_ids:
+  - s04
+  - s06
+- lemma: ちょうど
+  reason: 米娜坐在長凳上，雙腳穿好同一雙滑雪靴，回應試穿。
+  supporting_scene_ids:
+  - s06
+- lemma: おねがいします
+  reason: 每次報尺寸都用同一句禮貌說法。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+- lemma: こちら
+  reason: 店員在鞋架旁指出所需尺碼。
+  supporting_scene_ids:
+  - s02
+- lemma: どうぞ
+  reason: 店員把靴子交給米娜試穿。
+  supporting_scene_ids:
+  - s04
+  - s05
+scenes:
+- id: s01
+  image: images/S0037/s01.webp
+  visual_zh_tw: 米娜坐在換鞋長凳上，一隻穿襪子的腳平放在標示 25 的量腳板上。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Ken, adult with short black hair and an unbranded dark-teal winter
+    coat or indoor apron. Side view of seated Mina and one navy socked foot flat on a length gauge. A heel
+    stop and 25 make the gadget clear.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Zao Onsen boot fitting alcove
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Ken, adult with short black hair and an unbranded dark-teal winter coat or indoor apron.
+    location_details:
+    - Fictional boot fitting stations at Zao Onsen. Size 25 is Mina’s practice example.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: 25センチ
+      reading: にじゅうごせんち
+      romaji: nijūgo-senchi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがい
+      romaji: onegai
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: にじゅうごせんちをおねがいします。
+    romaji: nijūgo-senchi o onegai shimasu.
+    translation_zh_tw: 麻煩給我 25 公分的。
+  - id: s01-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s02
+  image: images/S0037/s02.webp
+  visual_zh_tw: 鞋架上有一雙滑雪靴，靠前那隻的外殼上貼著 25。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment.  Product close-up of a rigid charcoal alpine ski boot with a simple
+    white label reading 25. Matched boot farther back.
+  continuity:
+    characters: []
+    location: Zao Onsen rental boot shelves
+    time: winter daylight
+    character_details: []
+    location_details:
+    - Fictional boot fitting stations at Zao Onsen. Size 25 is Mina’s practice example.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: 25センチ
+      reading: にじゅうごせんち
+      romaji: nijūgo-senchi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがい
+      romaji: onegai
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: にじゅうごせんちをおねがいします。
+    romaji: nijūgo-senchi o onegai shimasu.
+    translation_zh_tw: 麻煩給我 25 公分的。
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: こちら
+      romaji: kochira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: こちらです。
+    romaji: kochira desu.
+    translation_zh_tw: 這邊這雙。
+- id: s03
+  image: images/S0037/s03.webp
+  visual_zh_tw: 店員將寫著 25 的確認單放在櫃檯上，米娜低頭看。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Ken, adult with short black hair and an unbranded dark-teal winter
+    coat or indoor apron. Over-shoulder view of a plain size slip with one large 25, a pen beside it, and
+    an attendant across the wood counter.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Zao Onsen rental fitting desk
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Ken, adult with short black hair and an unbranded dark-teal winter coat or indoor apron.
+    location_details:
+    - Fictional boot fitting stations at Zao Onsen. Size 25 is Mina’s practice example.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: 25センチ
+      reading: にじゅうごせんち
+      romaji: nijūgo-senchi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがい
+      romaji: onegai
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: にじゅうごせんちをおねがいします。
+    romaji: nijūgo-senchi o onegai shimasu.
+    translation_zh_tw: 麻煩給我 25 公分的。
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: サイズ
+      reading: さいず
+      romaji: saizu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 25センチ
+      reading: にじゅうごせんち
+      romaji: nijūgo-senchi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: さいずはにじゅうごせんちです。
+    romaji: saizu wa nijūgo-senchi desu.
+    translation_zh_tw: 尺碼是 25 公分。
+- id: s04
+  image: images/S0037/s04.webp
+  visual_zh_tw: 米娜坐在長凳上，一腳套著滑雪靴，另一隻靴子在穿襪的另一腳旁。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Low side view of Mina at a fitting bench, one alpine ski boot properly
+    worn and its matching boot standing by the opposite socked foot.
+  continuity:
+    characters:
+    - mina
+    location: Zao Onsen boot fitting bench
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    location_details:
+    - Fictional boot fitting stations at Zao Onsen. Size 25 is Mina’s practice example.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: 25センチ
+      reading: にじゅうごせんち
+      romaji: nijūgo-senchi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがい
+      romaji: onegai
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: にじゅうごせんちをおねがいします。
+    romaji: nijūgo-senchi o onegai shimasu.
+    translation_zh_tw: 麻煩給我 25 公分的。
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: ブーツ
+      reading: ぶーつ
+      romaji: būtsu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: ぶーつをどうぞ。
+    romaji: būtsu o dōzo.
+    translation_zh_tw: 請試這雙滑雪靴。
+- id: s05
+  image: images/S0037/s05.webp
+  visual_zh_tw: 店員把兩隻滑雪靴並排擺在檯面上，後方鞋架隔板標著 25。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Ken, adult with short black hair and an unbranded dark-teal winter
+    coat or indoor apron. Eye-level interaction across a counter with exactly two matching ski boots resting
+    on it; a large 25 on the shelf divider behind.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Zao Onsen rental pickup counter
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Ken, adult with short black hair and an unbranded dark-teal winter coat or indoor apron.
+    location_details:
+    - Fictional boot fitting stations at Zao Onsen. Size 25 is Mina’s practice example.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: 25センチ
+      reading: にじゅうごせんち
+      romaji: nijūgo-senchi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがい
+      romaji: onegai
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: にじゅうごせんちをおねがいします。
+    romaji: nijūgo-senchi o onegai shimasu.
+    translation_zh_tw: 麻煩給我 25 公分的。
+  - id: s05-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: はい、どうぞ。
+    romaji: hai, dōzo.
+    translation_zh_tw: 好，請拿。
+- id: s06
+  image: images/S0037/s06.webp
+  visual_zh_tw: 米娜坐在長凳上，兩腳穿著同一雙滑雪靴，平放在地板上。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Low side prop composition, charcoal pants and worn pair of matching
+    alpine boots flat on floor, no other limbs or footwear.
+  continuity:
+    characters:
+    - mina
+    location: Zao Onsen boot fitting bench
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    location_details:
+    - Fictional boot fitting stations at Zao Onsen. Size 25 is Mina’s practice example.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: ちょうど
+      romaji: chōdo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ちょうどいいです。
+    romaji: chōdo ii desu.
+    translation_zh_tw: 剛剛好。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: よかった
+      romaji: yokatta
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: よかったです。
+    romaji: yokatta desu.
+    translation_zh_tw: 那就好。

@@ -1,0 +1,410 @@
+schema_version: 3
+id: S0036
+batch: batch-s0004
+level: Start
+slug: sukii-o-karitai-desu
+title: スキーを かりたいです
+summary_zh_tw: 米娜在山形藏王溫泉雪場租雙板滑雪裝備。從滑雪板、滑雪靴到雪杖，她在櫃檯用同一句話說明需求，最後看到一整套。
+speakers:
+- narrator
+- mina
+- ken
+vocabulary:
+- surface: スキー
+  reading: すきー
+  romaji: sukī
+  lemma: スキー
+  translation_zh_tw: 雙板滑雪板
+  scene_id: s01
+  spans:
+  - text: スキー
+    reading: すきー
+    romaji: sukī
+- surface: かりたい
+  reading: かりたい
+  romaji: karitai
+  lemma: 借りる
+  translation_zh_tw: 想租借
+  scene_id: s01
+  spans:
+  - text: かりたい
+    romaji: karitai
+- surface: ブーツ
+  reading: ぶーつ
+  romaji: būtsu
+  lemma: ブーツ
+  translation_zh_tw: 滑雪靴
+  scene_id: s02
+  spans:
+  - text: ブーツ
+    reading: ぶーつ
+    romaji: būtsu
+- surface: ストック
+  reading: すとっく
+  romaji: sutokku
+  lemma: ストック
+  translation_zh_tw: 雪杖
+  scene_id: s03
+  spans:
+  - text: ストック
+    reading: すとっく
+    romaji: sutokku
+- surface: セット
+  reading: せっと
+  romaji: setto
+  lemma: セット
+  translation_zh_tw: 一整套
+  scene_id: s06
+  spans:
+  - text: セット
+    reading: せっと
+    romaji: setto
+lexical_exceptions:
+- lemma: スキー
+  reason: 以兩支平行的滑雪板提示租借項目。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+- lemma: ブーツ
+  reason: 店員把一雙有硬殼和扣具的滑雪靴放在櫃檯。
+  supporting_scene_ids:
+  - s02
+- lemma: ストック
+  reason: 工作臺上兩支雪杖清楚可見。
+  supporting_scene_ids:
+  - s03
+- lemma: セット
+  reason: 租借圖卡和取件架把全套租具放在一起。
+  supporting_scene_ids:
+  - s04
+  - s06
+- lemma: かりたい
+  reason: 同一個租借請求對應到租借服務、滑雪裝備和櫃檯。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+- lemma: 蔵王温泉
+  reason: 開場以山形藏王溫泉的冬季雪場提示地名。
+  supporting_scene_ids:
+  - s01
+- lemma: こちら
+  reason: 店員指向維修臺上的滑雪板。
+  supporting_scene_ids:
+  - s05
+- lemma: ありがとうございます
+  reason: 裝備備妥後，米娜面向店員道謝。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/S0036/s01.webp
+  visual_zh_tw: 米娜在租借店入口向店員開口，牆上掛著一對滑雪板。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Ken, adult with short black hair and an unbranded dark-teal winter
+    coat or indoor apron. Mina addresses the attendant beside one wall-mounted pair of downhill skis, with
+    two visible tips and bindings. Timber entrance and snow beyond the doorway.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Zao Onsen ski rental entrance
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Ken, adult with short black hair and an unbranded dark-teal winter coat or indoor apron.
+    location_details:
+    - Fictional, unbranded rental service in the Zao Onsen ski area.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 蔵王温泉
+      reading: ざおうおんせん
+      romaji: Zaō-Onsen
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ざおうおんせんです。
+    romaji: Zaō-Onsen desu.
+    translation_zh_tw: 這裡是藏王溫泉。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: スキー
+      reading: すきー
+      romaji: sukī
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かりたい
+      romaji: karitai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: すきーをかりたいです。
+    romaji: sukī o karitai desu.
+    translation_zh_tw: 我想租雙板滑雪裝備。
+  - id: s01-l03
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s02
+  image: images/S0036/s02.webp
+  visual_zh_tw: 店員把一雙滑雪靴放在木櫃檯上，米娜邊看邊問。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Ken, adult with short black hair and an unbranded dark-teal winter
+    coat or indoor apron. Side-on wooden counter view with a pair of charcoal alpine ski boots, properly
+    separated, soles flat and buckles visible.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Zao Onsen rental boot counter
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Ken, adult with short black hair and an unbranded dark-teal winter coat or indoor apron.
+    location_details:
+    - Fictional, unbranded rental service in the Zao Onsen ski area.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: スキー
+      reading: すきー
+      romaji: sukī
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かりたい
+      romaji: karitai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: すきーをかりたいです。
+    romaji: sukī o karitai desu.
+    translation_zh_tw: 我想租雙板滑雪裝備。
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: ブーツ
+      reading: ぶーつ
+      romaji: būtsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ぶーつです。
+    romaji: būtsu desu.
+    translation_zh_tw: 這是滑雪靴。
+- id: s03
+  image: images/S0036/s03.webp
+  visual_zh_tw: 木工作臺上有一對雪杖，米娜在後方和店員說話。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Ken, adult with short black hair and an unbranded dark-teal winter
+    coat or indoor apron. Low editorial study of two matching, separate teal ski poles with shafts and baskets;
+    Mina and the attendant talk beyond the bench.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Zao Onsen rental pole display
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Ken, adult with short black hair and an unbranded dark-teal winter coat or indoor apron.
+    location_details:
+    - Fictional, unbranded rental service in the Zao Onsen ski area.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: スキー
+      reading: すきー
+      romaji: sukī
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かりたい
+      romaji: karitai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: すきーをかりたいです。
+    romaji: sukī o karitai desu.
+    translation_zh_tw: 我想租雙板滑雪裝備。
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: ストック
+      reading: すとっく
+      romaji: sutokku
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: すとっくです。
+    romaji: sutokku desu.
+    translation_zh_tw: 這是雪杖。
+- id: s04
+  image: images/S0036/s04.webp
+  visual_zh_tw: 店員在櫃檯上攤開一張裝備圖卡，米娜看到雙板、滑雪靴和雪杖的圖案。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Ken, adult with short black hair and an unbranded dark-teal winter
+    coat or indoor apron. Over-shoulder view of a fictional unlettered rental pictogram card showing two
+    parallel skis, a ski boot, and a pole.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Zao Onsen rental fitting desk
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Ken, adult with short black hair and an unbranded dark-teal winter coat or indoor apron.
+    location_details:
+    - Fictional, unbranded rental service in the Zao Onsen ski area.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: スキー
+      reading: すきー
+      romaji: sukī
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かりたい
+      romaji: karitai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: すきーをかりたいです。
+    romaji: sukī o karitai desu.
+    translation_zh_tw: 我想租雙板滑雪裝備。
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: セット
+      reading: せっと
+      romaji: setto
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: せっとです。
+    romaji: setto desu.
+    translation_zh_tw: 這是一整套。
+- id: s05
+  image: images/S0036/s05.webp
+  visual_zh_tw: 維修臺上放著一對有固定器的滑雪板，店員站在臺旁回應米娜。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Ken, adult with short black hair and an unbranded dark-teal winter
+    coat or indoor apron. Workshop side view of one pair of parallel alpine skis lying lengthwise; toe and
+    heel bindings visible. No one wears skis.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Zao Onsen ski workshop
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Ken, adult with short black hair and an unbranded dark-teal winter coat or indoor apron.
+    location_details:
+    - Fictional, unbranded rental service in the Zao Onsen ski area.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: スキー
+      reading: すきー
+      romaji: sukī
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かりたい
+      romaji: karitai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: すきーをかりたいです。
+    romaji: sukī o karitai desu.
+    translation_zh_tw: 我想租雙板滑雪裝備。
+  - id: s05-l02
+    speaker: ken
+    spans:
+    - text: こちら
+      romaji: kochira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: こちらです。
+    romaji: kochira desu.
+    translation_zh_tw: 在這邊。
+- id: s06
+  image: images/S0036/s06.webp
+  visual_zh_tw: 在取件區，一對雙板、一雙滑雪靴和一對雪杖放在同一個架子旁，米娜向店員道謝。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Ken, adult with short black hair and an unbranded dark-teal winter
+    coat or indoor apron. Wide collection alcove. One pair of alpine skis, one pair of charcoal boots, and
+    one pair of poles clearly separate on and by an equipment rack. Snowy window.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Zao Onsen rental pickup alcove
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Ken, adult with short black hair and an unbranded dark-teal winter coat or indoor apron.
+    location_details:
+    - Fictional, unbranded rental service in the Zao Onsen ski area.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: セット
+      reading: せっと
+      romaji: setto
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: せっとです。
+    romaji: setto desu.
+    translation_zh_tw: 這是一整套。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ありがとうございます。
+    romaji: arigatō gozaimasu.
+    translation_zh_tw: 謝謝。

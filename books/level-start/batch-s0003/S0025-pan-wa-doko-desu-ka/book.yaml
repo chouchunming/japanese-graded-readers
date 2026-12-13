@@ -1,0 +1,325 @@
+schema_version: 3
+id: S0025
+batch: batch-s0003
+level: Start
+slug: pan-wa-doko-desu-ka
+title: "パンは どこですか"
+summary_zh_tw: "雪在幾家大賣場找麵包。店員指給她看的位置各不相同，最後她選了一個麵包放進籃子。"
+speakers:
+- yuki
+- ken
+vocabulary:
+- surface: "パン"
+  reading: "ぱん"
+  romaji: "pan"
+  lemma: "パン"
+  translation_zh_tw: "麵包"
+  scene_id: s01
+  spans:
+  - text: "パン"
+    reading: "ぱん"
+    romaji: "pan"
+- surface: "どこ"
+  reading: "どこ"
+  romaji: "doko"
+  lemma: "どこ"
+  translation_zh_tw: "哪裡"
+  scene_id: s01
+  spans:
+  - text: "どこ"
+    romaji: "doko"
+- surface: "いりぐち"
+  reading: "いりぐち"
+  romaji: "iriguchi"
+  lemma: "入り口"
+  translation_zh_tw: "入口"
+  scene_id: s01
+  spans:
+  - text: "いりぐち"
+    romaji: "iriguchi"
+- surface: "おく"
+  reading: "おく"
+  romaji: "oku"
+  lemma: "奥"
+  translation_zh_tw: "裡面"
+  scene_id: s02
+  spans:
+  - text: "おく"
+    romaji: "oku"
+- surface: "レジ"
+  reading: "れじ"
+  romaji: "reji"
+  lemma: "レジ"
+  translation_zh_tw: "收銀台"
+  scene_id: s04
+  spans:
+  - text: "レジ"
+    reading: "れじ"
+    romaji: "reji"
+lexical_exceptions:
+- lemma: "いりぐち"
+  reason: "麵包架就在入口門邊。"
+  supporting_scene_ids: [s01]
+- lemma: "ぎゅうにゅう"
+  reason: "麵包架旁邊是擺牛奶的冷藏櫃。"
+  supporting_scene_ids: [s03]
+- lemma: "レジ"
+  reason: "麵包架緊鄰收銀台。"
+  supporting_scene_ids: [s04]
+- lemma: "こちら"
+  reason: "店員指向眼前的麵包區。"
+  supporting_scene_ids: [s05]
+- lemma: "となり"
+  reason: "兩座相鄰的貨架分別裝麵包和牛奶。"
+  supporting_scene_ids: [s03]
+scenes:
+- id: s01
+  image: images/S0025/s01.webp
+  visual_zh_tw: "雪在大片玻璃入口旁向店員問路。離入口一步遠，有一座擺滿圓麵包和法棍的矮架。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Yuki is a Japanese adult shopper with a short straight dark bob, pale-blue blouse, slate cardigan and cream tote. Sunlit store entrance with produce crates. The employee indicates a nearby low rack with round bread and baguettes immediately inside the door."
+  continuity:
+    characters: [yuki, shop_clerk]
+    location: "supermarket entrance"
+    time: "morning"
+  lines:
+  - id: s01-l01
+    speaker: yuki
+    spans:
+    - text: "パン"
+      romaji: "pan"
+      space_after: true
+    - text: "は"
+      romaji: "wa"
+      space_after: true
+    - text: "どこ"
+      romaji: "doko"
+      space_after: true
+    - text: "です"
+      romaji: "desu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "パンはどこですか。"
+    romaji: "pan wa doko desu ka."
+    translation_zh_tw: "請問麵包在哪裡？"
+  - id: s01-l02
+    speaker: ken
+    spans:
+    - text: "いりぐち"
+      romaji: "iriguchi"
+      space_after: true
+    - text: "の"
+      romaji: "no"
+      space_after: true
+    - text: "そば"
+      romaji: "soba"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "いりぐちのそばです。"
+    romaji: "iriguchi no soba desu."
+    translation_zh_tw: "在入口旁邊。"
+- id: s02
+  image: images/S0025/s02.webp
+  visual_zh_tw: "高架排出一條長走道。店員指向走道最裡面的麵包區，那裡有架擺著金黃色的麵包。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Yuki is a Japanese adult shopper with a short straight dark bob, pale-blue blouse, slate cardigan and cream tote. Blue steel warehouse shelves recede into the distance. The employee shows Yuki a well-lit bakery display at the very back with obvious bread loaves."
+  continuity:
+    characters: [yuki, shop_clerk]
+    location: "warehouse aisle"
+    time: "late morning"
+  lines:
+  - id: s02-l01
+    speaker: yuki
+    spans:
+    - text: "パン"
+      romaji: "pan"
+      space_after: true
+    - text: "は"
+      romaji: "wa"
+      space_after: true
+    - text: "どこ"
+      romaji: "doko"
+      space_after: true
+    - text: "です"
+      romaji: "desu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "パンはどこですか。"
+    romaji: "pan wa doko desu ka."
+    translation_zh_tw: "請問麵包在哪裡？"
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: "みせ"
+      romaji: "mise"
+      space_after: true
+    - text: "の"
+      romaji: "no"
+      space_after: true
+    - text: "おく"
+      romaji: "oku"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "みせのおくです。"
+    romaji: "mise no oku desu."
+    translation_zh_tw: "在店的最裡面。"
+- id: s03
+  image: images/S0025/s03.webp
+  visual_zh_tw: "店員指給雪看麵包架。緊鄰麵包架的冷藏櫃裡，排著一盒盒白色的牛奶。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Yuki is a Japanese adult shopper with a short straight dark bob, pale-blue blouse, slate cardigan and cream tote. Cool blue dairy refrigerator of plain white milk cartons with a blue droplet motif, right next to a wood rack clearly full of bread."
+  continuity:
+    characters: [yuki, shop_clerk]
+    location: "dairy section"
+    time: "midday"
+  lines:
+  - id: s03-l01
+    speaker: yuki
+    spans:
+    - text: "パン"
+      romaji: "pan"
+      space_after: true
+    - text: "は"
+      romaji: "wa"
+      space_after: true
+    - text: "どこ"
+      romaji: "doko"
+      space_after: true
+    - text: "です"
+      romaji: "desu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "パンはどこですか。"
+    romaji: "pan wa doko desu ka."
+    translation_zh_tw: "請問麵包在哪裡？"
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: "ぎゅうにゅう"
+      romaji: "gyūnyū"
+      space_after: true
+    - text: "の"
+      romaji: "no"
+      space_after: true
+    - text: "となり"
+      romaji: "tonari"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "ぎゅうにゅうのとなりです。"
+    romaji: "gyūnyū no tonari desu."
+    translation_zh_tw: "在牛奶旁邊。"
+- id: s04
+  image: images/S0025/s04.webp
+  visual_zh_tw: "店員站在有輸送帶和收銀機的櫃檯旁，指向緊鄰收銀台、擺滿麵包的木架。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Yuki is a Japanese adult shopper with a short straight dark bob, pale-blue blouse, slate cardigan and cream tote. Warm market checkout with a conveyor and register screen. An employee gestures toward a bread display immediately next to the register."
+  continuity:
+    characters: [yuki, shop_clerk]
+    location: "checkout area"
+    time: "afternoon"
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: "パン"
+      romaji: "pan"
+      space_after: true
+    - text: "は"
+      romaji: "wa"
+      space_after: true
+    - text: "どこ"
+      romaji: "doko"
+      space_after: true
+    - text: "です"
+      romaji: "desu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "パンはどこですか。"
+    romaji: "pan wa doko desu ka."
+    translation_zh_tw: "請問麵包在哪裡？"
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: "レジ"
+      romaji: "reji"
+      space_after: true
+    - text: "の"
+      romaji: "no"
+      space_after: true
+    - text: "そば"
+      romaji: "soba"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "レジのそばです。"
+    romaji: "reji no soba desu."
+    translation_zh_tw: "在收銀台旁邊。"
+- id: s05
+  image: images/S0025/s05.webp
+  visual_zh_tw: "雪剛好問到站在麵包區旁的店員。店員攤開一隻手，指給她看眼前的麵包。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Yuki is a Japanese adult shopper with a short straight dark bob, pale-blue blouse, slate cardigan and cream tote. Side angle, in-store bakery with salmon and timber accents. A nearby employee opens one hand beside trays of rolls and sliced bread."
+  continuity:
+    characters: [yuki, shop_clerk]
+    location: "in-store bakery"
+    time: "late afternoon"
+  lines:
+  - id: s05-l01
+    speaker: yuki
+    spans:
+    - text: "パン"
+      romaji: "pan"
+      space_after: true
+    - text: "は"
+      romaji: "wa"
+      space_after: true
+    - text: "どこ"
+      romaji: "doko"
+      space_after: true
+    - text: "です"
+      romaji: "desu"
+      space_after: true
+    - text: "か。"
+      romaji: "ka."
+    spoken: "パンはどこですか。"
+    romaji: "pan wa doko desu ka."
+    translation_zh_tw: "請問麵包在哪裡？"
+  - id: s05-l02
+    speaker: ken
+    spans:
+    - text: "こちら"
+      romaji: "kochira"
+      space_after: true
+    - text: "です。"
+      romaji: "desu."
+    spoken: "こちらです。"
+    romaji: "kochira desu."
+    translation_zh_tw: "就在這裡。"
+- id: s06
+  image: images/S0025/s06.webp
+  visual_zh_tw: "雪站在同一座麵包架前，把一個用透明袋包好的長麵包放進藍色購物籃。"
+  image_prompt_en: "Original warm contemporary Japanese lifestyle illustration for adult learners, in muted matte gouache with natural light and fine paper grain. Compose a finished 16:9 scene with the main action in the middle or upper middle and a calm lower quarter for captions. Use realistic adult anatomy, hands only as needed and connected to their wrists. No logos, typography, speech balloons or copied landmarks. Yuki is a Japanese adult shopper with a short straight dark bob, pale-blue blouse, slate cardigan and cream tote. Close high angle at the same bakery, Yuki puts one wrapped golden bread roll into a blue hand basket."
+  continuity:
+    characters: [yuki]
+    location: "in-store bakery"
+    time: "late afternoon"
+  lines:
+  - id: s06-l01
+    speaker: yuki
+    spans:
+    - text: "この"
+      romaji: "kono"
+      space_after: true
+    - text: "パン"
+      romaji: "pan"
+      space_after: true
+    - text: "に"
+      romaji: "ni"
+      space_after: true
+    - text: "します。"
+      romaji: "shimasu."
+    spoken: "このパンにします。"
+    romaji: "kono pan ni shimasu."
+    translation_zh_tw: "我就選這個麵包。"

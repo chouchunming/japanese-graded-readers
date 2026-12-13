@@ -1,0 +1,357 @@
+schema_version: 3
+id: S0032
+batch: batch-s0004
+level: Start
+slug: nimotsu-o-azuketai
+title: にもつを あずけたいです
+summary_zh_tw: 米娜到仙台的飯店想先寄放行李。背包、登機箱和提袋換著出現，最後飯店人員把領取憑條交給她。
+speakers:
+- mina
+- yuki
+- narrator
+vocabulary:
+- surface: にもつ
+  reading: にもつ
+  romaji: nimotsu
+  lemma: にもつ
+  translation_zh_tw: 行李
+  scene_id: s01
+  spans:
+  - text: にもつ
+    romaji: nimotsu
+- surface: あずけたい
+  reading: あずけたい
+  romaji: azuketai
+  lemma: あずけたい
+  translation_zh_tw: 想寄放
+  scene_id: s02
+  spans:
+  - text: あずけたい
+    romaji: azuketai
+- surface: リュック
+  reading: りゅっく
+  romaji: ryukku
+  lemma: リュック
+  translation_zh_tw: 後背包
+  scene_id: s02
+  spans:
+  - text: リュック
+    romaji: ryukku
+    reading: りゅっく
+- surface: スーツケース
+  reading: すーつけーす
+  romaji: sūtsukēsu
+  lemma: スーツケース
+  translation_zh_tw: 行李箱
+  scene_id: s03
+  spans:
+  - text: スーツケース
+    romaji: sūtsukēsu
+    reading: すーつけーす
+- surface: トートバッグ
+  reading: とーとばっぐ
+  romaji: tōtobaggu
+  lemma: トートバッグ
+  translation_zh_tw: 托特包
+  scene_id: s04
+  spans:
+  - text: トートバッグ
+    romaji: tōtobaggu
+    reading: とーとばっぐ
+- surface: タグ
+  reading: たぐ
+  romaji: tagu
+  lemma: タグ
+  translation_zh_tw: 行李牌
+  scene_id: s06
+  spans:
+  - text: タグ
+    romaji: tagu
+    reading: たぐ
+lexical_exceptions:
+- lemma: あずけたい
+  reason: 每輪都把一件行李放到飯店櫃檯前，最後交付行李牌。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+- lemma: にもつ
+  reason: 背包、登機箱、托特包和旅行袋輪流出現。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+- lemma: リュック
+  reason: 櫃檯上只有一個後背包。
+  supporting_scene_ids:
+  - s02
+- lemma: スーツケース
+  reason: 特寫一個有滾輪和伸縮拉桿的小行李箱。
+  supporting_scene_ids:
+  - s03
+- lemma: トートバッグ
+  reason: 櫃檯上只有一個雙提把帆布袋。
+  supporting_scene_ids:
+  - s04
+- lemma: タグ
+  reason: 不含個人資料的行李牌和領取憑條在桌上。
+  supporting_scene_ids:
+  - s06
+- lemma: どうぞ
+  reason: 接待人員交付領取憑條時說出。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/S0032/s01.webp
+  visual_zh_tw: 米娜拉著小行李箱，走到飯店木製櫃台前，向接待人員提出寄放行李。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Wide original Japanese city hotel lobby, maple
+    reception desk and mustard lamp. Mina approaches the attendant Yuki with one terracotta roller suitcase.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: sendai_hotel_reception
+    time: daytime
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: あずけたい
+      romaji: azuketai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にもつをあずけたいです。
+    romaji: nimotsu o azuketai desu.
+    translation_zh_tw: 我想寄放行李。
+  - id: s01-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s02
+  image: images/S0032/s02.webp
+  visual_zh_tw: 櫃檯上只有一個藍灰色後背包，米娜和接待人員一起看向背包。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Medium shot of Mina and hotel clerk Yuki with
+    a blue-gray daypack prominent on the counter. Simple bag shape and natural relaxed hands.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: sendai_hotel_backpack
+    time: daytime
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: リュック
+      romaji: ryukku
+      reading: りゅっく
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: りゅっくです。
+    romaji: ryukku desu.
+    translation_zh_tw: 這是後背包。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: あずけたい
+      romaji: azuketai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にもつをあずけたいです。
+    romaji: nimotsu o azuketai desu.
+    translation_zh_tw: 我想寄放行李。
+- id: s03
+  image: images/S0032/s03.webp
+  visual_zh_tw: 鏡頭移到米娜身旁的一個登機箱，能看到滾輪和拉起的伸縮把手。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Low-angle near profile of a single upright
+    terracotta cabin roller, both wheels and handle visually clear. Mina stands beside it.
+  continuity:
+    characters:
+    - mina
+    location: sendai_hotel_carry_on
+    time: daytime
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: スーツケース
+      romaji: sūtsukēsu
+      reading: すーつけーす
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: すーつけーすです。
+    romaji: sūtsukēsu desu.
+    translation_zh_tw: 這是行李箱。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: あずけたい
+      romaji: azuketai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にもつをあずけたいです。
+    romaji: nimotsu o azuketai desu.
+    translation_zh_tw: 我想寄放行李。
+- id: s04
+  image: images/S0032/s04.webp
+  visual_zh_tw: 從上方看木製櫃檯，桌面只放著一個米白色雙提把托特包。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Overhead still life of a single cream canvas
+    tote with two natural handles on a maple hotel counter. No visible hands.
+  continuity:
+    characters: []
+    location: sendai_hotel_canvas_tote
+    time: daytime
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: トートバッグ
+      romaji: tōtobaggu
+      reading: とーとばっぐ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: とーとばっぐです。
+    romaji: tōtobaggu desu.
+    translation_zh_tw: 這是托特包。
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: あずけたい
+      romaji: azuketai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にもつをあずけたいです。
+    romaji: nimotsu o azuketai desu.
+    translation_zh_tw: 我想寄放行李。
+- id: s05
+  image: images/S0032/s05.webp
+  visual_zh_tw: 接待人員看向櫃檯旁一個棕色旅行袋，桌面放著一張當作道具的行李牌。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Show the hotel attendant Yuki preparing a plain
+    paper tag beside a single brown weekend duffel at a low reception counter. Keep all tag faces blank.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: sendai_hotel_weekend_bag
+    time: daytime
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: あずけたい
+      romaji: azuketai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にもつをあずけたいです。
+    romaji: nimotsu o azuketai desu.
+    translation_zh_tw: 我想寄放行李。
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s06
+  image: images/S0032/s06.webp
+  visual_zh_tw: 櫃檯上可以看到空白行李牌和配對的領取憑條，後方有米娜的登機箱。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Close table-level detail of the blank hotel
+    tag with string and matching tear-off claim card. Terracotta suitcase softly visible behind. No names,
+    numbers, room data or any other details.
+  continuity:
+    characters: []
+    location: sendai_hotel_claim_stub
+    time: daytime
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: タグ
+      romaji: tagu
+      reading: たぐ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: たぐです。
+    romaji: tagu desu.
+    translation_zh_tw: 這是行李牌。
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 請收下。

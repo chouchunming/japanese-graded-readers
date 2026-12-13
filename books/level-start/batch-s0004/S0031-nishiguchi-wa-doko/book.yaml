@@ -1,0 +1,353 @@
+schema_version: 3
+id: S0031
+batch: batch-s0004
+level: Start
+slug: nishiguchi-wa-doko
+title: にしぐちは どこですか
+summary_zh_tw: 到了仙台站，米娜從大廳一路找西口。看清西口、東口各自的箭頭，最後走到西口外。讀本的箭頭是練習示意。
+speakers:
+- narrator
+- mina
+- ken
+vocabulary:
+- surface: 仙台駅
+  reading: せんだいえき
+  romaji: sendai-eki
+  lemma: 仙台駅
+  translation_zh_tw: 仙台站
+  scene_id: s01
+  spans:
+  - text: 仙台駅
+    romaji: sendai-eki
+    reading: せんだいえき
+- surface: 西口
+  reading: にしぐち
+  romaji: nishiguchi
+  lemma: 西口
+  translation_zh_tw: 西口、西側出口
+  scene_id: s02
+  spans:
+  - text: 西口
+    romaji: nishiguchi
+    reading: にしぐち
+- surface: 東口
+  reading: ひがしぐち
+  romaji: higashiguchi
+  lemma: 東口
+  translation_zh_tw: 東口、東側出口
+  scene_id: s04
+  spans:
+  - text: 東口
+    romaji: higashiguchi
+    reading: ひがしぐち
+- surface: うえ
+  reading: うえ
+  romaji: ue
+  lemma: うえ
+  translation_zh_tw: 上面
+  scene_id: s05
+  spans:
+  - text: うえ
+    romaji: ue
+lexical_exceptions:
+- lemma: 仙台駅
+  reason: 大廳的站名牌與第一次朗讀對應。
+  supporting_scene_ids:
+  - s01
+- lemma: にしぐち
+  reason: 每次提問都能看到西口標示或通往西口的方向。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: 西口
+  reason: 標示和最後的出口對應。
+  supporting_scene_ids:
+  - s06
+- lemma: 東口
+  reason: 一對方向牌分別顯示東口和西口。
+  supporting_scene_ids:
+  - s04
+- lemma: こちら
+  reason: 站務員看往西口通道，旁邊有箭頭。
+  supporting_scene_ids:
+  - s03
+scenes:
+- id: s01
+  image: images/S0031/s01.webp
+  visual_zh_tw: 米娜拉著橘棕色小行李箱，站在仙台站大廳的「仙台駅」站名牌下。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Wide station concourse introduction, Mina with
+    a terracotta carry-on. A cream overhead sign will be typeset 仙台駅. Show two different colors of corridor
+    and an original station layout.
+  continuity:
+    characters:
+    - mina
+    location: sendai_station_concourse
+    time: daytime
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 仙台駅
+      romaji: sendai-eki
+      reading: せんだいえき
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: せんだいえきです。
+    romaji: sendai-eki desu.
+    translation_zh_tw: 這裡是仙台站。
+- id: s02
+  image: images/S0031/s02.webp
+  visual_zh_tw: 米娜站在大廳通道分岔處，抬頭看指向左側的「西口」練習牌。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. At a station corridor fork, a flat horizontal
+    blank practice sign will show a left arrow and 西口. Mina faces the left passage.
+  continuity:
+    characters:
+    - mina
+    location: sendai_concourse_fork
+    time: daytime
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: にしぐち
+      romaji: nishiguchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: にしぐちはどこですか。
+    romaji: nishiguchi wa doko desu ka.
+    translation_zh_tw: 西口在哪裡？
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: ひだり
+      romaji: hidari
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ひだりです。
+    romaji: hidari desu.
+    translation_zh_tw: 在左邊。
+- id: s03
+  image: images/S0031/s03.webp
+  visual_zh_tw: 米娜在櫃台前詢問站務員，站務員看向有「西口」指標的走道。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Front-facing two-shot of Mina asking a station
+    attendant Ken in unbranded navy attire, hands resting below the counter. The flat blank sign above will
+    show 西口 and an arrow.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: sendai_concourse_attendant
+    time: daytime
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: にしぐち
+      romaji: nishiguchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: にしぐちはどこですか。
+    romaji: nishiguchi wa doko desu ka.
+    translation_zh_tw: 西口在哪裡？
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: こちら
+      romaji: kochira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: こちらです。
+    romaji: kochira desu.
+    translation_zh_tw: 往這邊。
+- id: s04
+  image: images/S0031/s04.webp
+  visual_zh_tw: 她在牆上的兩列練習方向牌前停下，上列「西口」指左，下列「東口」指右。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Show a straight-on board with two distinct
+    visually quiet horizontal rows for later labels. Typeset ← 西口 in top row and 東口 → underneath. Use terracotta
+    and blue-green accents.
+  continuity:
+    characters:
+    - mina
+    location: sendai_exit_direction_board
+    time: daytime
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: にしぐち
+      romaji: nishiguchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: にしぐちはどこですか。
+    romaji: nishiguchi wa doko desu ka.
+    translation_zh_tw: 西口在哪裡？
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 東口
+      romaji: higashiguchi
+      reading: ひがしぐち
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みぎはひがしぐちです。
+    romaji: migi wa higashiguchi desu.
+    translation_zh_tw: 右邊是東口。
+- id: s05
+  image: images/S0031/s05.webp
+  visual_zh_tw: 米娜踏上階梯，日光下的「西口」練習牌指向上方。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Rear view of Mina going up broad shallow stairs
+    toward daylight. Flat cream sign will show 西口 with straight-ahead arrow.
+  continuity:
+    characters:
+    - mina
+    location: sendai_station_west_stairs
+    time: daytime
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: にしぐち
+      romaji: nishiguchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: にしぐちはどこですか。
+    romaji: nishiguchi wa doko desu ka.
+    translation_zh_tw: 西口在哪裡？
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: うえ
+      romaji: ue
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: うえです。
+    romaji: ue desu.
+    translation_zh_tw: 在上面。
+- id: s06
+  image: images/S0031/s06.webp
+  visual_zh_tw: 米娜從玻璃門走到站外廣場，門上清楚標著「西口」。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Sunlit raised station forecourt with original
+    Sendai-inspired railway station architecture. Mina with her small carry-on passes through wide glass doors
+    beneath a flat sign to be typeset 西口.
+  continuity:
+    characters:
+    - mina
+    location: sendai_station_west_forecourt
+    time: daytime
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: にしぐち
+      romaji: nishiguchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: にしぐちはどこですか。
+    romaji: nishiguchi wa doko desu ka.
+    translation_zh_tw: 西口在哪裡？
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 西口
+      romaji: nishiguchi
+      reading: にしぐち
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここがにしぐちです。
+    romaji: koko ga nishiguchi desu.
+    translation_zh_tw: 這裡就是西口。

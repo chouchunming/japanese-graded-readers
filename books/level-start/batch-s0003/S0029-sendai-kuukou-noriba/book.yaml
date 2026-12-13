@@ -1,0 +1,338 @@
+schema_version: 3
+id: S0029
+batch: batch-s0003
+level: Start
+slug: sendai-kuukou-noriba
+title: のりばは どこですか
+summary_zh_tw: 米娜抵達仙台機場，看見電車圖示後一路辨認乘車標示，從連通走道找到電車月台。箭頭是讀本練習用的示意。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 仙台空港
+  reading: せんだいくうこう
+  romaji: Sendai Kūkō
+  lemma: 仙台空港
+  translation_zh_tw: 仙台機場
+  scene_id: s01
+  spans:
+  - text: 仙台
+    romaji: Sendai
+    reading: せんだい
+    space_after: true
+  - text: 空港
+    romaji: Kūkō
+    reading: くうこう
+- surface: のりば
+  reading: のりば
+  romaji: noriba
+  lemma: のりば
+  translation_zh_tw: 乘車處、月台
+  scene_id: s02
+  spans:
+  - text: のりば
+    romaji: noriba
+- surface: どこ
+  reading: どこ
+  romaji: doko
+  lemma: どこ
+  translation_zh_tw: 哪裡
+  scene_id: s02
+  spans:
+  - text: どこ
+    romaji: doko
+- surface: まっすぐ
+  reading: まっすぐ
+  romaji: massugu
+  lemma: まっすぐ
+  translation_zh_tw: 直走
+  scene_id: s03
+  spans:
+  - text: まっすぐ
+    romaji: massugu
+lexical_exceptions:
+- lemma: 仙台空港
+  reason: 機場大廳的地名與第一次朗讀對應。
+  supporting_scene_ids:
+  - s01
+- lemma: のりば
+  reason: 電車圖示和沿路的乘車處標示反覆提示詞義。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: まっすぐ
+  reason: 連通走道向前延伸，標示有直行箭頭。
+  supporting_scene_ids:
+  - s03
+- lemma: こちら
+  reason: 電車圖示旁的箭頭指出乘車方向。
+  supporting_scene_ids:
+  - s02
+scenes:
+- id: s01
+  image: images/S0029/s01.webp
+  visual_zh_tw: 米娜拉著小行李箱，站在仙台機場抵達大廳的「仙台空港」牌下。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Show Mina in an airy airport arrivals hall
+    under a wide cream overhead nameplate. Typeset only 仙台空港 after artwork. This is an original airport practice
+    interior. Terracotta carry-on.
+  continuity:
+    characters:
+    - mina
+    location: airport_arrivals_hall
+    time: daytime
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 仙台
+      romaji: Sendai
+      reading: せんだい
+      space_after: true
+    - text: 空港
+      romaji: Kūkō
+      reading: くうこう
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: せんだいくうこうです。
+    romaji: Sendai Kūkō desu.
+    translation_zh_tw: 這裡是仙台機場。
+- id: s02
+  image: images/S0029/s02.webp
+  visual_zh_tw: 米娜在大廳抬頭看電車圖示，旁邊的「のりば」牌指向連通走道。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Frame a hanging sign with train pictogram and
+    clear adjacent space for separately typeset のりば and arrow, then Mina looking up from the side.
+  continuity:
+    characters:
+    - mina
+    location: airport_rail_wayfinding
+    time: daytime
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: のりば
+      romaji: noriba
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: のりばはどこですか。
+    romaji: noriba wa doko desu ka.
+    translation_zh_tw: 搭車月台在哪裡？
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: こちら
+      romaji: kochira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: こちらです。
+    romaji: kochira desu.
+    translation_zh_tw: 往這裡走。
+- id: s03
+  image: images/S0029/s03.webp
+  visual_zh_tw: 米娜朝玻璃連通走道看去，牆上的「のりば」直行箭頭順著走道。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Show a light glass pedestrian connection receding
+    deep into the central background, Mina from behind. A flat blank plaque at left will show のりば and an up
+    arrow for straight ahead.
+  continuity:
+    characters:
+    - mina
+    location: airport_rail_connecting_bridge
+    time: daytime
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: のりば
+      romaji: noriba
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: のりばはどこですか。
+    romaji: noriba wa doko desu ka.
+    translation_zh_tw: 搭車月台在哪裡？
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: まっすぐ
+      romaji: massugu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まっすぐです。
+    romaji: massugu desu.
+    translation_zh_tw: 直走。
+- id: s04
+  image: images/S0029/s04.webp
+  visual_zh_tw: 走過連通走道後，米娜站在車站側的電扶梯前，扶梯旁是「のりば」向下的練習指標。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. At the station side after the glass connection,
+    show the top of a wide downward escalator and Mina looking downward. A flat sign face will be typeset
+    with のりば and a down arrow. Practice layout.
+  continuity:
+    characters:
+    - mina
+    location: airport_rail_escalator
+    time: daytime
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: のりば
+      romaji: noriba
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: のりばはどこですか。
+    romaji: noriba wa doko desu ka.
+    translation_zh_tw: 搭車月台在哪裡？
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: した
+      romaji: shita
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: したです。
+    romaji: shita desu.
+    translation_zh_tw: 在下面。
+- id: s05
+  image: images/S0029/s05.webp
+  visual_zh_tw: 米娜走到車站閘門外，閘門上方的「のりば」牌朝前指。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Show a station ticket gate approach with Mina
+    walking toward the gates. Flat horizontal sign over gates for later のりば and straight-ahead arrow.
+  continuity:
+    characters:
+    - mina
+    location: airport_rail_ticket_gate
+    time: daytime
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: のりば
+      romaji: noriba
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: のりばはどこですか。
+    romaji: noriba wa doko desu ka.
+    translation_zh_tw: 搭車月台在哪裡？
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: あそこ
+      romaji: asoko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あそこです。
+    romaji: asoko desu.
+    translation_zh_tw: 就在那裡。
+- id: s06
+  image: images/S0029/s06.webp
+  visual_zh_tw: 米娜站在黃色導盲磚內側，面前是電車和「のりば」月台牌。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration for adults, matte gouache and soft
+    colored-pencil texture. Wide 16:9 with all focal objects, adults and signs above the lower subtitle fifth.
+    Mina is a Japanese woman around 30, dark-brown shoulder-length side-parted bob, mustard cardigan, ivory
+    shirt and charcoal trousers. Original practice setting with visually clear objects, natural mature anatomy,
+    no personal details, brands, logos or generated lettering. Show a covered rail platform next to a generic
+    commuter train. Mina remains behind tactile paving. The flat sign will show only のりば.
+  continuity:
+    characters:
+    - mina
+    location: airport_rail_platform
+    time: daytime
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: のりば
+      romaji: noriba
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: のりばはどこですか。
+    romaji: noriba wa doko desu ka.
+    translation_zh_tw: 搭車月台在哪裡？
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 就在這裡。

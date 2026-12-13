@@ -1,0 +1,448 @@
+schema_version: 3
+id: S0041
+batch: batch-s0005
+level: Start
+slug: shoshinsha-koosu-wa-doko-desu-ka
+title: しょしんしゃコースは どこですか
+summary_zh_tw: 米娜在藏王溫泉雪場問初學者雪道在哪。她從服務檯、簡化地圖和綠色指標，找到練習緩坡的入口。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: しょしんしゃ
+  reading: しょしんしゃ
+  romaji: shoshinsha
+  lemma: 初心者
+  translation_zh_tw: 初學者
+  scene_id: s02
+  spans:
+  - text: しょしんしゃ
+    romaji: shoshinsha
+- surface: コース
+  reading: こーす
+  romaji: kōsu
+  lemma: コース
+  translation_zh_tw: 雪道
+  scene_id: s02
+  spans:
+  - text: コース
+    reading: こーす
+    romaji: kōsu
+- surface: どこ
+  reading: どこ
+  romaji: doko
+  lemma: どこ
+  translation_zh_tw: 哪裡
+  scene_id: s01
+  spans:
+  - text: どこ
+    romaji: doko
+- surface: いりぐち
+  reading: いりぐち
+  romaji: iriguchi
+  lemma: 入口
+  translation_zh_tw: 入口
+  scene_id: s05
+  spans:
+  - text: いりぐち
+    romaji: iriguchi
+- surface: みぎ
+  reading: みぎ
+  romaji: migi
+  lemma: 右
+  translation_zh_tw: 右邊
+  scene_id: s03
+  spans:
+  - text: みぎ
+    romaji: migi
+lexical_exceptions:
+- lemma: しょしんしゃ
+  reason: 綠色練習坡圖示、低緩坡和入口互相對應。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: コース
+  reason: 簡圖和實際練習坡能對上。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: ちず
+  reason: 服務檯的紙本簡圖上有一塊顯眼的綠色練習區。
+  supporting_scene_ids:
+  - s02
+- lemma: いりぐち
+  reason: 兩個入口標桿和綠色雪坡圖示提供位置提示。
+  supporting_scene_ids:
+  - s05
+- lemma: みえます
+  reason: 從行人區護欄外就能看到寬廣的練習坡。
+  supporting_scene_ids:
+  - s04
+- lemma: みる
+  reason: 櫃檯上的簡圖是要看的對象。
+  supporting_scene_ids:
+  - s02
+- lemma: こちら
+  reason: 服務檯人員引導米娜看初學雪道的方位。
+  supporting_scene_ids:
+  - s01
+scenes:
+- id: s01
+  image: images/S0041/s01.webp
+  visual_zh_tw: 米娜站在服務檯前，櫃檯的牌子上畫著一道簡單的雪坡。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Yuki, a Japanese adult female ski-area attendant wearing a dark-teal
+    winter coat, charcoal pants and a cream knit hat. Warm guest information desk and an original gentle-slope
+    pictogram. Mina asks a teal-clad attendant; snowy window.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Zao Onsen guest information desk
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Yuki, a Japanese adult female ski-area attendant wearing a dark-teal winter coat, charcoal pants and
+      a cream knit hat.
+    location_details:
+    - Fictional pedestrian directions near the Zao Onsen ski area. The abstract green slope marker and route
+      exist only in the story.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: しょしんしゃ
+      romaji: shoshinsha
+      space_after: true
+    - text: コース
+      reading: こーす
+      romaji: kōsu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: しょしんしゃこーすはどこですか。
+    romaji: shoshinsha kōsu wa doko desu ka.
+    translation_zh_tw: 初學者雪道在哪裡？
+  - id: s01-l02
+    speaker: yuki
+    spans:
+    - text: こちら
+      romaji: kochira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: こちらです。
+    romaji: kochira desu.
+    translation_zh_tw: 在這邊。
+- id: s02
+  image: images/S0041/s02.webp
+  visual_zh_tw: 服務檯上攤著一張簡圖，綠色區塊表示初學者雪道，另有一條藍色步行虛線。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Yuki, a Japanese adult female ski-area attendant wearing a dark-teal
+    winter coat, charcoal pants and a cream knit hat. Overhead on unlettered imaginary trail sketch with
+    only geometric green gentle-slope region, tiny lodge symbol, dotted walking route and one green arrow.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Zao Onsen guest map counter
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Yuki, a Japanese adult female ski-area attendant wearing a dark-teal winter coat, charcoal pants and
+      a cream knit hat.
+    location_details:
+    - Fictional pedestrian directions near the Zao Onsen ski area. The abstract green slope marker and route
+      exist only in the story.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: しょしんしゃ
+      romaji: shoshinsha
+      space_after: true
+    - text: コース
+      reading: こーす
+      romaji: kōsu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: しょしんしゃこーすはどこですか。
+    romaji: shoshinsha kōsu wa doko desu ka.
+    translation_zh_tw: 初學者雪道在哪裡？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: ちず
+      romaji: chizu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みて
+      romaji: mite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ちずをみてください。
+    romaji: chizu o mite kudasai.
+    translation_zh_tw: 請看地圖。
+- id: s03
+  image: images/S0041/s03.webp
+  visual_zh_tw: 行人道旁的綠色牌子畫著緩坡圖案，旁邊的箭頭指向右邊。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Yuki, a Japanese adult female ski-area attendant wearing a dark-teal
+    winter coat, charcoal pants and a cream knit hat. Snowy pedestrian lane and a single fictional green
+    sign with a shallow slope pictogram and right arrow. Mina addresses an attendant beside the lane.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Zao Onsen walking path marker
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Yuki, a Japanese adult female ski-area attendant wearing a dark-teal winter coat, charcoal pants and
+      a cream knit hat.
+    location_details:
+    - Fictional pedestrian directions near the Zao Onsen ski area. The abstract green slope marker and route
+      exist only in the story.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: しょしんしゃ
+      romaji: shoshinsha
+      space_after: true
+    - text: コース
+      reading: こーす
+      romaji: kōsu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: しょしんしゃこーすはどこですか。
+    romaji: shoshinsha kōsu wa doko desu ka.
+    translation_zh_tw: 初學者雪道在哪裡？
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みぎです。
+    romaji: migi desu.
+    translation_zh_tw: 在右邊。
+- id: s04
+  image: images/S0041/s04.webp
+  visual_zh_tw: 米娜和雪場人員站在行人護欄旁，外面看得見一片寬廣的緩坡。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Yuki, a Japanese adult female ski-area attendant wearing a dark-teal
+    winter coat, charcoal pants and a cream knit hat. Wide safe pedestrian viewpoint. Mina and attendant
+    stand behind public path rail overlooking a very broad shallow practice slope. No skiing or boarding.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Zao Onsen practice-slope pedestrian overlook
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Yuki, a Japanese adult female ski-area attendant wearing a dark-teal winter coat, charcoal pants and
+      a cream knit hat.
+    location_details:
+    - Fictional pedestrian directions near the Zao Onsen ski area. The abstract green slope marker and route
+      exist only in the story.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: しょしんしゃ
+      romaji: shoshinsha
+      space_after: true
+    - text: コース
+      reading: こーす
+      romaji: kōsu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: しょしんしゃこーすはどこですか。
+    romaji: shoshinsha kōsu wa doko desu ka.
+    translation_zh_tw: 初學者雪道在哪裡？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: あそこ
+      romaji: asoko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: みえます。
+      romaji: miemasu.
+    spoken: あそこにみえます。
+    romaji: asoko ni miemasu.
+    translation_zh_tw: 在那邊，看得到。
+- id: s05
+  image: images/S0041/s05.webp
+  visual_zh_tw: 綠色緩坡圖示立在入口桿旁，米娜在護欄外再向人員確認。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Yuki, a Japanese adult female ski-area attendant wearing a dark-teal
+    winter coat, charcoal pants and a cream knit hat. From a kiosk angle, marked gentle practice-slope entrance
+    stands behind a low boundary. One fictional green slope post, Mina speaking with the attendant at the
+    public side.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Zao Onsen fictional practice-slope entrance
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Yuki, a Japanese adult female ski-area attendant wearing a dark-teal winter coat, charcoal pants and
+      a cream knit hat.
+    location_details:
+    - Fictional pedestrian directions near the Zao Onsen ski area. The abstract green slope marker and route
+      exist only in the story.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: しょしんしゃ
+      romaji: shoshinsha
+      space_after: true
+    - text: コース
+      reading: こーす
+      romaji: kōsu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: しょしんしゃこーすはどこですか。
+    romaji: shoshinsha kōsu wa doko desu ka.
+    translation_zh_tw: 初學者雪道在哪裡？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: いりぐち
+      romaji: iriguchi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここがいりぐちです。
+    romaji: koko ga iriguchi desu.
+    translation_zh_tw: 這裡是入口。
+- id: s06
+  image: images/S0041/s06.webp
+  visual_zh_tw: 米娜停在低護欄旁，望向門桿後的寬廣緩坡。
+  image_prompt_en: Original warm Japanese travel editorial picture-book illustration for adults, matte gouache
+    with subtle paper grain. Clear 16:9 composition with primary clue above a quiet lower quarter. Anatomically
+    believable people and equipment. Mina, adult with dark brown shoulder-length hair, mustard ski jacket
+    with ivory zipper, charcoal pants. Yuki, a Japanese adult female ski-area attendant wearing a dark-teal
+    winter coat, charcoal pants and a cream knit hat. Wide reverse pedestrian view of bright shallow snowfield
+    and two simple teal marker posts. Mina and attendant stopped beside a low rail, no activity on slope.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Zao Onsen pedestrian practice-area view
+    time: winter daylight
+    character_details:
+    - Mina, adult with dark brown shoulder-length hair, mustard ski jacket with ivory zipper, charcoal pants.
+    - Yuki, a Japanese adult female ski-area attendant wearing a dark-teal winter coat, charcoal pants and
+      a cream knit hat.
+    location_details:
+    - Fictional pedestrian directions near the Zao Onsen ski area. The abstract green slope marker and route
+      exist only in the story.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: しょしんしゃ
+      romaji: shoshinsha
+      space_after: true
+    - text: コース
+      reading: こーす
+      romaji: kōsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここがしょしんしゃこーすです。
+    romaji: koko ga shoshinsha kōsu desu.
+    translation_zh_tw: 這裡就是初學者雪道。
