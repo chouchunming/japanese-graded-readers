@@ -1,0 +1,452 @@
+schema_version: 3
+id: S0060
+batch: batch-s0006
+level: Start
+slug: takushi-o-onegaishimasu
+title: タクシーを おねがいします
+summary_zh_tw: 米娜提著行李請旅館櫃檯叫計程車。她認出候車區的車頂燈圖案，在旅館門內等待，最後看見一輛有車頂燈的白色計程車停妥。
+speakers:
+- narrator
+- mina
+- ken
+- yuki
+vocabulary:
+- surface: タクシー
+  reading: たくしー
+  romaji: takushī
+  lemma: タクシー
+  translation_zh_tw: 計程車
+  scene_id: s08
+  spans:
+  - text: タクシー
+    romaji: takushī
+    reading: たくしー
+- surface: にもつ
+  reading: にもつ
+  romaji: nimotsu
+  lemma: 荷物
+  translation_zh_tw: 行李
+  scene_id: s01
+  spans:
+  - text: にもつ
+    romaji: nimotsu
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: ここ
+  translation_zh_tw: 這裡
+  scene_id: s05
+  spans:
+  - text: ここ
+    romaji: koko
+- surface: まちます
+  reading: まちます
+  romaji: machimasu
+  lemma: 待つ
+  translation_zh_tw: 等候
+  scene_id: s05
+  spans:
+  - text: まちます
+    romaji: machimasu
+- surface: きます
+  reading: きます
+  romaji: kimasu
+  lemma: 来る
+  translation_zh_tw: 來
+  scene_id: s07
+  spans:
+  - text: きます
+    romaji: kimasu
+- surface: ください
+  reading: ください
+  romaji: kudasai
+  lemma: ください
+  translation_zh_tw: 請
+  scene_id: s04
+  spans:
+  - text: ください
+    romaji: kudasai
+lexical_exceptions:
+- lemma: タクシー
+  reason: 同一個車頂燈圖樣從圖卡出現到車輛抵達。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: おねがいします
+  reason: 米娜以同一句向服務人員請求叫車。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s06
+- lemma: にもつ
+  reason: 暗紅色行李箱就在米娜腳邊。
+  supporting_scene_ids:
+  - s01
+- lemma: まつ
+  reason: 米娜在旅館門口的長椅等計程車。
+  supporting_scene_ids:
+  - s04
+  - s05
+- lemma: ありがとうございます
+  reason: 米娜搭車前向送行的旅館員工道謝。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0060/s01.webp
+  visual_zh_tw: 米娜拿著暗紅色行李箱在旅館門旁看雨後的街道。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel, low maple reception,
+    rain-reflecting covered entrance. Small cloth-red wheeled suitcase. Original taxi is matte white four-door sedan
+    with small cyan unlettered rooftop light. Soft cloudy morning just after the rain. Mina, Japanese woman with
+    chestnut bob, mustard cardigan and charcoal slacks. Mina stands inside glass hotel door beside small rust-red
+    roller bag, wetted street outside and no taxi yet.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel, low maple reception, rain-reflecting covered entrance. Small cloth-red wheeled
+      suitcase. Original taxi is matte white four-door sedan with small cyan unlettered rooftop light.
+    time: Soft cloudy morning just after the rain.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にもつです。
+    romaji: nimotsu desu.
+    translation_zh_tw: 是行李。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: タクシー
+      romaji: takushī
+      reading: たくしー
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: たくしーをおねがいします。
+    romaji: takushī o onegaishimasu.
+    translation_zh_tw: 麻煩幫我叫計程車。
+- id: s02
+  image: images/S0060/s02.webp
+  visual_zh_tw: 米娜站在櫃檯前，把行李放在腳邊，向店員開口。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel, low maple reception,
+    rain-reflecting covered entrance. Small cloth-red wheeled suitcase. Original taxi is matte white four-door sedan
+    with small cyan unlettered rooftop light. Soft cloudy morning just after the rain. Mina, Japanese woman with
+    chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese hotel clerk with short black hair, gray
+    vest and ivory shirt. Lobby reception two-shot, red roller case and Mina with one hand on handle as Ken listens.
+    Hands relaxed.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese hotel, low maple reception, rain-reflecting covered entrance. Small cloth-red wheeled
+      suitcase. Original taxi is matte white four-door sedan with small cyan unlettered rooftop light.
+    time: Soft cloudy morning just after the rain.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: タクシー
+      romaji: takushī
+      reading: たくしー
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: たくしーをおねがいします。
+    romaji: takushī o onegaishimasu.
+    translation_zh_tw: 麻煩幫我叫計程車。
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s03
+  image: images/S0060/s03.webp
+  visual_zh_tw: 店員站在櫃檯內打電話，手邊有白色計程車圖案的圖卡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel, low maple reception,
+    rain-reflecting covered entrance. Small cloth-red wheeled suitcase. Original taxi is matte white four-door sedan
+    with small cyan unlettered rooftop light. Soft cloudy morning just after the rain. Ken, adult Japanese hotel
+    clerk with short black hair, gray vest and ivory shirt. Reverse angle Ken makes a call with one attached hand,
+    blank card on little display has sedan plus cyan roof marker. No telephone numbers.
+  continuity:
+    characters:
+    - ken
+    location: Fictional Japanese hotel, low maple reception, rain-reflecting covered entrance. Small cloth-red wheeled
+      suitcase. Original taxi is matte white four-door sedan with small cyan unlettered rooftop light.
+    time: Soft cloudy morning just after the rain.
+    character_details:
+    - Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: タクシー
+      romaji: takushī
+      reading: たくしー
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: たくしーです。
+    romaji: takushī desu.
+    translation_zh_tw: 是計程車。
+- id: s04
+  image: images/S0060/s04.webp
+  visual_zh_tw: 工作人員在候車入口旁，米娜看著她手指的車頂燈圖案。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel, low maple reception,
+    rain-reflecting covered entrance. Small cloth-red wheeled suitcase. Original taxi is matte white four-door sedan
+    with small cyan unlettered rooftop light. Soft cloudy morning just after the rain. Mina, Japanese woman with
+    chestnut bob, mustard cardigan and charcoal slacks. Yuki, Japanese woman with short ink-black hair, dark teal
+    staff cardigan and white shirt. Reception edge toward covered entrance, Yuki indicates small original sedan-and-cyan-roof-light
+    pictogram. A separate distant bus icon remains on interior wall.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese hotel, low maple reception, rain-reflecting covered entrance. Small cloth-red wheeled
+      suitcase. Original taxi is matte white four-door sedan with small cyan unlettered rooftop light.
+    time: Soft cloudy morning just after the rain.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese woman with short ink-black hair, dark teal staff cardigan and white shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: タクシー
+      romaji: takushī
+      reading: たくしー
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: たくしーをおねがいします。
+    romaji: takushī o onegaishimasu.
+    translation_zh_tw: 麻煩幫我叫計程車。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まって
+      romaji: matte
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ここでまってください。
+    romaji: koko de matte kudasai.
+    translation_zh_tw: 請在這裡等。
+- id: s05
+  image: images/S0060/s05.webp
+  visual_zh_tw: 米娜坐在玻璃門內的長椅上，身旁擺著暗紅行李箱。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel, low maple reception,
+    rain-reflecting covered entrance. Small cloth-red wheeled suitcase. Original taxi is matte white four-door sedan
+    with small cyan unlettered rooftop light. Soft cloudy morning just after the rain. Mina, Japanese woman with
+    chestnut bob, mustard cardigan and charcoal slacks. Near shot with Mina seated by entrance and red suitcase
+    at side. Outside light shows empty safe pickup area.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel, low maple reception, rain-reflecting covered entrance. Small cloth-red wheeled
+      suitcase. Original taxi is matte white four-door sedan with small cyan unlettered rooftop light.
+    time: Soft cloudy morning just after the rain.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まちます。
+      romaji: machimasu.
+    spoken: ここでまちます。
+    romaji: koko de machimasu.
+    translation_zh_tw: 我在這裡等。
+- id: s06
+  image: images/S0060/s06.webp
+  visual_zh_tw: 米娜在旅館門內看見工作人員走來，兩人面向外面候車處。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel, low maple reception,
+    rain-reflecting covered entrance. Small cloth-red wheeled suitcase. Original taxi is matte white four-door sedan
+    with small cyan unlettered rooftop light. Soft cloudy morning just after the rain. Mina, Japanese woman with
+    chestnut bob, mustard cardigan and charcoal slacks. Yuki, Japanese woman with short ink-black hair, dark teal
+    staff cardigan and white shirt. Prediction scene. Original taxi pictogram above dry guest area and red suitcase
+    held by Mina, approaching Yuki. Outside through window road still clear.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese hotel, low maple reception, rain-reflecting covered entrance. Small cloth-red wheeled
+      suitcase. Original taxi is matte white four-door sedan with small cyan unlettered rooftop light.
+    time: Soft cloudy morning just after the rain.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese woman with short ink-black hair, dark teal staff cardigan and white shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: タクシー
+      romaji: takushī
+      reading: たくしー
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: たくしーをおねがいします。
+    romaji: takushī o onegaishimasu.
+    translation_zh_tw: 麻煩幫我叫計程車。
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s07
+  image: images/S0060/s07.webp
+  visual_zh_tw: 一輛有淺藍車頂燈的白車慢慢駛到旅館廊下。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel, low maple reception,
+    rain-reflecting covered entrance. Small cloth-red wheeled suitcase. Original taxi is matte white four-door sedan
+    with small cyan unlettered rooftop light. Soft cloudy morning just after the rain. Wide shot from lobby, white
+    taxi approaches covered pickup at modest speed, no driver detail or logos, visible cyan roof light, pedestrians
+    inside.
+  continuity:
+    characters: []
+    location: Fictional Japanese hotel, low maple reception, rain-reflecting covered entrance. Small cloth-red wheeled
+      suitcase. Original taxi is matte white four-door sedan with small cyan unlettered rooftop light.
+    time: Soft cloudy morning just after the rain.
+    character_details: []
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: タクシー
+      romaji: takushī
+      reading: たくしー
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: きます。
+      romaji: kimasu.
+    spoken: たくしーがきます。
+    romaji: takushī ga kimasu.
+    translation_zh_tw: 計程車來了。
+- id: s08
+  image: images/S0060/s08.webp
+  visual_zh_tw: 白色計程車停妥，米娜站在乾燥的人行區，看見車頂燈。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel, low maple reception,
+    rain-reflecting covered entrance. Small cloth-red wheeled suitcase. Original taxi is matte white four-door sedan
+    with small cyan unlettered rooftop light. Soft cloudy morning just after the rain. Mina, Japanese woman with
+    chestnut bob, mustard cardigan and charcoal slacks. From behind shoulder, Mina and red case at sidewalk outside
+    beside stopped white taxi, one short teal roof light with no text.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel, low maple reception, rain-reflecting covered entrance. Small cloth-red wheeled
+      suitcase. Original taxi is matte white four-door sedan with small cyan unlettered rooftop light.
+    time: Soft cloudy morning just after the rain.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: タクシー
+      romaji: takushī
+      reading: たくしー
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: たくしーですね。
+    romaji: takushī desu ne.
+    translation_zh_tw: 是計程車呢。
+- id: s09
+  image: images/S0060/s09.webp
+  visual_zh_tw: 米娜從停妥的車旁打開後座車門，工作人員在旅館門口送行。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel, low maple reception,
+    rain-reflecting covered entrance. Small cloth-red wheeled suitcase. Original taxi is matte white four-door sedan
+    with small cyan unlettered rooftop light. Soft cloudy morning just after the rain. Mina, Japanese woman with
+    chestnut bob, mustard cardigan and charcoal slacks. Yuki, Japanese woman with short ink-black hair, dark teal
+    staff cardigan and white shirt. Warm ending with stopped original taxi, Mina calmly getting into rear passenger
+    seat from the sidewalk, Yuki in doorway, no recognizable vehicle badge.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese hotel, low maple reception, rain-reflecting covered entrance. Small cloth-red wheeled
+      suitcase. Original taxi is matte white four-door sedan with small cyan unlettered rooftop light.
+    time: Soft cloudy morning just after the rain.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese woman with short ink-black hair, dark teal staff cardigan and white shirt.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ありがとうございます。
+    romaji: arigatō gozaimasu.
+    translation_zh_tw: 謝謝您。

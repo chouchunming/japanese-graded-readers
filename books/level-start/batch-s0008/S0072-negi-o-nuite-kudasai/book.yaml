@@ -1,0 +1,558 @@
+schema_version: 3
+id: S0072
+batch: batch-s0008
+level: Start
+slug: negi-o-nuite-kudasai
+title: ねぎを ぬいて ください
+summary_zh_tw: 米娜點烏龍麵時請店員不要加蔥。店員確認後，廚房在製作這一碗時省略蔥，米娜收到沒有蔥的烏龍麵。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: ねぎ
+  reading: ねぎ
+  romaji: negi
+  lemma: 葱
+  translation_zh_tw: 蔥
+  scene_id: s02
+  spans:
+  - text: ねぎ
+    romaji: negi
+- surface: ぬいて
+  reading: ぬいて
+  romaji: nuite
+  lemma: 抜く
+  translation_zh_tw: 省略（配料）
+  scene_id: s03
+  spans:
+  - text: ぬいて
+    romaji: nuite
+- surface: うどん
+  reading: うどん
+  romaji: udon
+  lemma: うどん
+  translation_zh_tw: 烏龍麵
+  scene_id: s01
+  spans:
+  - text: うどん
+    romaji: udon
+- surface: いれません
+  reading: いれません
+  romaji: iremasen
+  lemma: 入れる
+  translation_zh_tw: 不加
+  scene_id: s05
+  spans:
+  - text: いれません
+    romaji: iremasen
+- surface: あります
+  reading: あります
+  romaji: arimasu
+  lemma: ある
+  translation_zh_tw: 有
+  scene_id: s02
+  spans:
+  - text: あります
+    romaji: arimasu
+- surface: ありません
+  reading: ありません
+  romaji: arimasen
+  lemma: ない
+  translation_zh_tw: 沒有
+  scene_id: s08
+  spans:
+  - text: ありません
+    romaji: arimasen
+lexical_exceptions:
+- lemma: ねぎ
+  reason: 碗上方、配料碟和對照圖都能看見切成綠色細圈的蔥。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+  - s10
+- lemma: ぬいて
+  reason: 米娜指照片上的蔥，將不要加蔥的請求對照預先做的無蔥版本。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s07
+- lemma: いれません
+  reason: 廚房組裝餐點時把蔥留在配料碟。
+  supporting_scene_ids:
+  - s05
+- lemma: どうぞ
+  reason: 店員把無蔥的那一碗放到米娜面前。
+  supporting_scene_ids:
+  - s08
+- lemma: いただきます
+  reason: 米娜準備吃沒有蔥的烏龍麵。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0072/s01.webp
+  visual_zh_tw: 米娜在餐館看到烏龍麵圖，粗白麵條旁有綠色蔥圈。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. An original menu photo of thick white udon in broth and a few unmistakable sliced
+    green scallion rings, Mina looks at the sample.
+  continuity:
+    characters:
+    - mina
+    location: Restaurant menu
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: うどん
+      romaji: udon
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: うどんです。
+    romaji: udon desu.
+    translation_zh_tw: 這是烏龍麵。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: ねぎ
+      romaji: negi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ぬいて
+      romaji: nuite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ねぎをぬいてください。
+    romaji: negi o nuite kudasai.
+    translation_zh_tw: 請不要加蔥。
+- id: s02
+  image: images/S0072/s02.webp
+  visual_zh_tw: 碗的圖片旁有一小盤切成細圈的蔥，米娜看著這個配料。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Close of the default scallion garnish illustration and separate little plate of green
+    sliced scallions.
+  continuity:
+    characters:
+    - mina
+    location: Restaurant ingredient display
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: ねぎ
+      romaji: negi
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ねぎがあります。
+    romaji: negi ga arimasu.
+    translation_zh_tw: 有蔥。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: ねぎ
+      romaji: negi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ぬいて
+      romaji: nuite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ねぎをぬいてください。
+    romaji: negi o nuite kudasai.
+    translation_zh_tw: 請不要加蔥。
+- id: s03
+  image: images/S0072/s03.webp
+  visual_zh_tw: 米娜在櫃檯點烏龍麵，對店員指著圖片上的蔥說不要加。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. At the counter, Mina indicates the green garnish on the menu before any cooking begins;
+    natural interaction.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Restaurant order counter
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: ねぎ
+      romaji: negi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ぬいて
+      romaji: nuite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ねぎをぬいてください。
+    romaji: negi o nuite kudasai.
+    translation_zh_tw: 請不要加蔥。
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s04
+  image: images/S0072/s04.webp
+  visual_zh_tw: 店員翻開另一張配料圖，圖上左邊那碗有蔥，右邊是同一款烏龍麵但沒有蔥。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Two original food example photos side by side, regular udon with sliced green scallion
+    on the left, plain version on the right.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Restaurant counter menu
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: ねぎ
+      romaji: negi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ぬいて
+      romaji: nuite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ねぎをぬいてください。
+    romaji: negi o nuite kudasai.
+    translation_zh_tw: 請不要加蔥。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: ねぎ
+      romaji: negi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: はい、ねぎはありません。
+    romaji: hai, negi wa arimasen.
+    translation_zh_tw: 好，這一碗沒有蔥。
+- id: s05
+  image: images/S0072/s05.webp
+  visual_zh_tw: 廚房桌邊有一小碟蔥，店員先把蔥留在配料碟裡，沒有倒進新碗。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. From the public side of the cafe counter, see an untouched plate of chopped scallions
+    kept separate from the new bowl.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Open restaurant service station
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: yuki
+    spans:
+    - text: ねぎ
+      romaji: negi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いれません。
+      romaji: iremasen.
+    spoken: ねぎはいれません。
+    romaji: negi wa iremasen.
+    translation_zh_tw: 這碗不加蔥。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: うどん
+      romaji: udon
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: うどんです。
+    romaji: udon desu.
+    translation_zh_tw: 這是烏龍麵。
+- id: s06
+  image: images/S0072/s06.webp
+  visual_zh_tw: 近看新的一碗，清湯和粗白麵條上完全沒有綠色蔥圈。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Close overhead of a new white udon bowl assembled without toppings, no scallion garnish
+    in the bowl.
+  continuity:
+    characters:
+    - mina
+    location: Open restaurant service station
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ねぎ
+      romaji: negi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ねぎはありません。
+    romaji: negi wa arimasen.
+    translation_zh_tw: 沒有蔥。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: うどん
+      romaji: udon
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: うどんがあります。
+    romaji: udon ga arimasu.
+    translation_zh_tw: 碗裡是烏龍麵。
+- id: s07
+  image: images/S0072/s07.webp
+  visual_zh_tw: 店員站在桌旁，米娜指著桌上的有蔥菜色圖，再確認她要無蔥的版本。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Server pauses at Mina’s table while Mina indicates the scallions on a small menu
+    picture and confirms the request before the bowl comes.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Restaurant dining table
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: ねぎ
+      romaji: negi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ぬいて
+      romaji: nuite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ねぎをぬいてください。
+    romaji: negi o nuite kudasai.
+    translation_zh_tw: 請不要加蔥。
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s08
+  image: images/S0072/s08.webp
+  visual_zh_tw: 店員端上沒有蔥的烏龍麵，米娜看著麵條和沒有蔥的湯面。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. The server places the actual no-scallion udon in front of Mina, clean top of bowl
+    directly visible.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Restaurant dining table
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: yuki
+    spans:
+    - text: うどん
+      romaji: udon
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: うどんです。
+    romaji: udon desu.
+    translation_zh_tw: 這是您的烏龍麵。
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 請用。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: ねぎ
+      romaji: negi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ねぎはありません。
+    romaji: negi wa arimasen.
+    translation_zh_tw: 沒有蔥。
+- id: s09
+  image: images/S0072/s09.webp
+  visual_zh_tw: 米娜從碗裡用筷子挑起幾根粗白麵條，準備吃第一口。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Mina about to taste the thick white noodles; chopstick grip realistic, no scallions
+    visible.
+  continuity:
+    characters:
+    - mina
+    location: Restaurant dining table
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: いただきます。
+      romaji: itadakimasu.
+    spoken: いただきます。
+    romaji: itadakimasu.
+    translation_zh_tw: 我要開動了。
+  - id: s09-l02
+    speaker: narrator
+    spans:
+    - text: うどん
+      romaji: udon
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: たべます。
+      romaji: tabemasu.
+    spoken: うどんをたべます。
+    romaji: udon o tabemasu.
+    translation_zh_tw: 米娜吃烏龍麵。
+- id: s10
+  image: images/S0072/s10.webp
+  visual_zh_tw: 窗邊米娜的碗沒有蔥，桌後遠處的菜色圖還能看到原本有蔥的版本。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Wide closing picture, Mina happy with her plain udon, the default room menu with
+    green garnish in soft background.
+  continuity:
+    characters:
+    - mina
+    location: Restaurant dining table
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s10-l01
+    speaker: mina
+    spans:
+    - text: ねぎ
+      romaji: negi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ねぎはありません。
+    romaji: negi wa arimasen.
+    translation_zh_tw: 這碗沒有蔥。
+  - id: s10-l02
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

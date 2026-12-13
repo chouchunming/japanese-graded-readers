@@ -1,0 +1,560 @@
+schema_version: 3
+id: S0070
+batch: batch-s0007
+level: Start
+slug: atatakai-ocha-o-onegaishimasu
+title: あたたかい おちゃを おねがいします
+summary_zh_tw: 米娜走進咖啡館想喝熱茶。她看懂有冰塊和有熱氣的兩種飲品，說出想要的那一種。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: あたたかい
+  reading: あたたかい
+  romaji: atatakai
+  lemma: 暖かい
+  translation_zh_tw: 溫熱的
+  scene_id: s02
+  spans:
+  - text: あたたかい
+    romaji: atatakai
+- surface: おちゃ
+  reading: おちゃ
+  romaji: ocha
+  lemma: お茶
+  translation_zh_tw: 茶
+  scene_id: s03
+  spans:
+  - text: おちゃ
+    romaji: ocha
+- surface: つめたい
+  reading: つめたい
+  romaji: tsumetai
+  lemma: 冷たい
+  translation_zh_tw: 冰的
+  scene_id: s04
+  spans:
+  - text: つめたい
+    romaji: tsumetai
+- surface: こおり
+  reading: こおり
+  romaji: kōri
+  lemma: 氷
+  translation_zh_tw: 冰塊
+  scene_id: s04
+  spans:
+  - text: こおり
+    romaji: kōri
+- surface: カップ
+  reading: かっぷ
+  romaji: kappu
+  lemma: カップ
+  translation_zh_tw: 杯子
+  scene_id: s05
+  spans:
+  - text: カップ
+    romaji: kappu
+    reading: かっぷ
+- surface: どうぞ
+  reading: どうぞ
+  romaji: dōzo
+  lemma: どうぞ
+  translation_zh_tw: 請用
+  scene_id: s08
+  spans:
+  - text: どうぞ
+    romaji: dōzo
+lexical_exceptions:
+- lemma: おちゃ
+  reason: 有熱氣的瓷杯和含冰塊的冷茶，兩種都依場景對照。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+  - s09
+  - s10
+- lemma: おねがいします
+  reason: 米娜指著熱飲圖或對服務人員說出請求。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s05
+  - s06
+- lemma: こおり
+  reason: 透明杯中有明顯的冰塊。
+  supporting_scene_ids:
+  - s04
+- lemma: つめたい
+  reason: 透明玻璃杯裡有冰塊，外壁有冷凝水。
+  supporting_scene_ids:
+  - s04
+- lemma: カップ
+  reason: 熱茶用深綠色瓷杯，冷茶用透明玻璃杯。
+  supporting_scene_ids:
+  - s05
+- lemma: どうぞ
+  reason: 店員已把深綠色瓷杯端到桌上。
+  supporting_scene_ids:
+  - s08
+- lemma: のみます
+  reason: 茶稍微放涼後，米娜用手握杯喝茶。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0070/s01.webp
+  visual_zh_tw: 米娜從窗外看見咖啡館內有一杯冒熱氣的茶，手縮在外套袖子裡。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Mina at the cafe entrance from cold outside, a clearly steaming ceramic tea cup visible
+    indoors.
+  continuity:
+    characters:
+    - mina
+    location: Cafe entrance
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: さむい
+      romaji: samui
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: さむいです。
+    romaji: samui desu.
+    translation_zh_tw: 天氣很冷。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: あたたかい
+      romaji: atatakai
+      space_after: true
+    - text: おちゃ
+      romaji: ocha
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: あたたかいおちゃをおねがいします。
+    romaji: atatakai ocha o onegaishimasu.
+    translation_zh_tw: 請給我熱茶。
+- id: s02
+  image: images/S0070/s02.webp
+  visual_zh_tw: 櫃檯有兩張原創飲品圖，左邊一杯有熱氣，右邊透明杯裡有冰塊。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Two original unlabeled picture cards contrast a steaming cup and the iced drink in
+    a tall glass.
+  continuity:
+    characters:
+    - mina
+    location: Cafe counter drink display
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: あたたかい
+      romaji: atatakai
+      space_after: true
+    - text: おちゃ
+      romaji: ocha
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あたたかいおちゃです。
+    romaji: atatakai ocha desu.
+    translation_zh_tw: 這是熱茶。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: あたたかい
+      romaji: atatakai
+      space_after: true
+    - text: おちゃ
+      romaji: ocha
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: あたたかいおちゃをおねがいします。
+    romaji: atatakai ocha o onegaishimasu.
+    translation_zh_tw: 請給我熱茶。
+- id: s03
+  image: images/S0070/s03.webp
+  visual_zh_tw: 米娜站在木櫃檯前向店員點熱茶，手邊是深綠瓷杯的飲品圖。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Mina orders from the cafe server beside the separate steaming dark-green tea cup
+    picture.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Cafe service counter
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: あたたかい
+      romaji: atatakai
+      space_after: true
+    - text: おちゃ
+      romaji: ocha
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: あたたかいおちゃをおねがいします。
+    romaji: atatakai ocha o onegaishimasu.
+    translation_zh_tw: 請給我熱茶。
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: おちゃ
+      romaji: ocha
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: はい、おちゃですね。
+    romaji: hai, ocha desu ne.
+    translation_zh_tw: 好，您要茶。
+- id: s04
+  image: images/S0070/s04.webp
+  visual_zh_tw: 單獨近看另一杯飲料，透明玻璃杯有明顯冰塊，外壁也有水珠。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Cooling iced tea example, only clear glass with ice and droplets, not the drink Mina
+    picked.
+  continuity:
+    characters:
+    - mina
+    location: Cafe counter iced tea cue
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: こおり
+      romaji: kōri
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: こおりがあります。
+    romaji: kōri ga arimasu.
+    translation_zh_tw: 裡面有冰塊。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: つめたい
+      romaji: tsumetai
+      space_after: true
+    - text: おちゃ
+      romaji: ocha
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: つめたいおちゃです。
+    romaji: tsumetai ocha desu.
+    translation_zh_tw: 這是冰茶。
+- id: s05
+  image: images/S0070/s05.webp
+  visual_zh_tw: 米娜在點餐區看著深綠色瓷杯，清楚跟隔開的透明杯區分。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Set of two different empty cups at the cafe counter, Mina looks at the dark green
+    ceramic cup for hot tea.
+  continuity:
+    characters:
+    - mina
+    location: Cafe counter cup selection
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: みどり
+      romaji: midori
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カップ
+      romaji: kappu
+      reading: かっぷ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みどりのかっぷです。
+    romaji: midori no kappu desu.
+    translation_zh_tw: 是深綠色的杯子。
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: あたたかい
+      romaji: atatakai
+      space_after: true
+    - text: おちゃ
+      romaji: ocha
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: あたたかいおちゃをおねがいします。
+    romaji: atatakai ocha o onegaishimasu.
+    translation_zh_tw: 請給我熱茶。
+- id: s06
+  image: images/S0070/s06.webp
+  visual_zh_tw: 米娜坐到窗邊，不遠處有冒熱氣的茶壺和深綠色杯子。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Mina at the window seat sees staff approaching with a teapot and green cup, poised
+    for anticipated request.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Cafe window table
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: あたたかい
+      romaji: atatakai
+      space_after: true
+    - text: おちゃ
+      romaji: ocha
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: あたたかいおちゃをおねがいします。
+    romaji: atatakai ocha o onegaishimasu.
+    translation_zh_tw: 請給我熱茶。
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s07
+  image: images/S0070/s07.webp
+  visual_zh_tw: 店員倒好一杯熱茶，把還在冒熱氣的深綠色瓷杯放在木托盤上。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Close still life of brewed tea in one dark-green ceramic cup with gentle steam on
+    a serving tray.
+  continuity:
+    characters:
+    - mina
+    location: Cafe service station
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: おちゃ
+      romaji: ocha
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おちゃです。
+    romaji: ocha desu.
+    translation_zh_tw: 是茶。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: あたたかい
+      romaji: atatakai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あたたかいです。
+    romaji: atatakai desu.
+    translation_zh_tw: 是熱的。
+- id: s08
+  image: images/S0070/s08.webp
+  visual_zh_tw: 店員把同一杯茶送到米娜面前，米娜看著杯子上方一點熱氣。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Server has served precisely the same green cup at Mina’s window seat, with gentle
+    steam.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Cafe window table
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: yuki
+    spans:
+    - text: あたたかい
+      romaji: atatakai
+      space_after: true
+    - text: おちゃ
+      romaji: ocha
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あたたかいおちゃです。
+    romaji: atatakai ocha desu.
+    translation_zh_tw: 這是您的熱茶。
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 請用。
+- id: s09
+  image: images/S0070/s09.webp
+  visual_zh_tw: 熱氣淡下來，米娜在窗邊端起同一個深綠杯，小口喝茶。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Mina takes a comfortable sip from the green cup after the steam has faded.
+  continuity:
+    characters:
+    - mina
+    location: Cafe window table
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: おちゃ
+      romaji: ocha
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: のみます。
+      romaji: nomimasu.
+    spoken: おちゃをのみます。
+    romaji: ocha o nomimasu.
+    translation_zh_tw: 米娜喝茶。
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: おいしい
+      romaji: oishii
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おいしいです。
+    romaji: oishii desu.
+    translation_zh_tw: 很好喝。
+- id: s10
+  image: images/S0070/s10.webp
+  visual_zh_tw: 米娜放下瓷杯，坐在斜照進來的日光裡，表情已經很放鬆。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Mina has put down the cup and calmly enjoys the warm, late-morning window light.
+  continuity:
+    characters:
+    - mina
+    location: Cafe window table
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s10-l01
+    speaker: mina
+    spans:
+    - text: あたたかい
+      romaji: atatakai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あたたかいです。
+    romaji: atatakai desu.
+    translation_zh_tw: 暖和多了。
+  - id: s10-l02
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

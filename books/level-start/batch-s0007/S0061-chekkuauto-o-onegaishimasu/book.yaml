@@ -1,0 +1,477 @@
+schema_version: 3
+id: S0061
+batch: batch-s0007
+level: Start
+slug: chekkuauto-o-onegaishimasu
+title: チェックアウトを おねがいします
+summary_zh_tw: 米娜整理好行李，拿著房卡到櫃檯退房。她先看見退房和寄放行李的不同圖案，再把房卡放進櫃檯的淺木托盤。
+speakers:
+- narrator
+- mina
+- ken
+vocabulary:
+- surface: カードキー
+  reading: かーどきー
+  romaji: kādokī
+  lemma: カードキー
+  translation_zh_tw: 房卡
+  scene_id: s05
+  spans:
+  - text: カードキー
+    romaji: kādokī
+    reading: かーどきー
+- surface: にもつ
+  reading: にもつ
+  romaji: nimotsu
+  lemma: 荷物
+  translation_zh_tw: 行李
+  scene_id: s01
+  spans:
+  - text: にもつ
+    romaji: nimotsu
+- surface: かえします
+  reading: かえします
+  romaji: kaeshimasu
+  lemma: 返す
+  translation_zh_tw: 歸還
+  scene_id: s07
+  spans:
+  - text: かえします
+    romaji: kaeshimasu
+- surface: ください
+  reading: ください
+  romaji: kudasai
+  lemma: ください
+  translation_zh_tw: 請給我
+  scene_id: s04
+  spans:
+  - text: ください
+    romaji: kudasai
+- surface: チェックアウト
+  reading: ちぇっくあうと
+  romaji: chekku auto
+  lemma: チェックアウト
+  translation_zh_tw: 退房
+  scene_id: s08
+  spans:
+  - text: チェック
+    romaji: chekku
+    reading: ちぇっく
+    space_after: true
+  - text: アウト
+    romaji: auto
+    reading: あうと
+- surface: どうぞ
+  reading: どうぞ
+  romaji: dōzo
+  lemma: どうぞ
+  translation_zh_tw: 請
+  scene_id: s07
+  spans:
+  - text: どうぞ
+    romaji: dōzo
+lexical_exceptions:
+- lemma: チェックアウト
+  reason: 關上的行李箱、歸還房卡和最後離開旅館提示退房。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: おねがいします
+  reason: 米娜以固定說法向櫃檯提出請求。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s06
+- lemma: にもつ
+  reason: 暗紅行李箱和行李圖案都清楚入鏡。
+  supporting_scene_ids:
+  - s01
+  - s03
+- lemma: カードキー
+  reason: 同一張綠色卡從米娜手裡移到托盤上。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: かえす
+  reason: 米娜把客房鑰匙卡交回櫃檯。
+  supporting_scene_ids:
+  - s06
+- lemma: どうぞ
+  reason: 店員接回房卡後簡短示意。
+  supporting_scene_ids:
+  - s07
+- lemma: ありがとうございます
+  reason: 旅客離開前向店員道謝。
+  supporting_scene_ids:
+  - s09
+- lemma: おわる
+  reason: 店員收回房卡後送米娜離開。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/S0061/s01.webp
+  visual_zh_tw: 米娜在客房把行李箱蓋好，桌上有一張綠色房卡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with maple reception,
+    small red suitcase, one plain green hotel key card with an original white room-door silhouette, shallow maple
+    return tray. Bright late morning. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Guest-room departure view with red roller case zip closed and plain sage-green room key card high on shelf.
+    Mina looks down at luggage.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel with maple reception, small red suitcase, one plain green hotel key card
+      with an original white room-door silhouette, shallow maple return tray.
+    time: Bright late morning.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にもつです。
+    romaji: nimotsu desu.
+    translation_zh_tw: 是行李。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: チェックアウト
+      romaji: chekkuauto
+      reading: ちぇっくあうと
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: ちぇっくあうとをおねがいします。
+    romaji: chekkuauto o onegaishimasu.
+    translation_zh_tw: 麻煩幫我辦理退房。
+- id: s02
+  image: images/S0061/s02.webp
+  visual_zh_tw: 米娜走到櫃檯前，拿起綠色房卡給店員看。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with maple reception,
+    small red suitcase, one plain green hotel key card with an original white room-door silhouette, shallow maple
+    return tray. Bright late morning. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt. Morning light, face-to-face
+    Mina and Ken at maple reception. Unbranded green key card held up by Mina, no printed name or numbers.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese hotel with maple reception, small red suitcase, one plain green hotel key card
+      with an original white room-door silhouette, shallow maple return tray.
+    time: Bright late morning.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: チェックアウト
+      romaji: chekkuauto
+      reading: ちぇっくあうと
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: ちぇっくあうとをおねがいします。
+    romaji: chekkuauto o onegaishimasu.
+    translation_zh_tw: 麻煩幫我辦理退房。
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s03
+  image: images/S0061/s03.webp
+  visual_zh_tw: 櫃檯上有兩張小圖卡，一張畫房卡和托盤，一張畫行李箱。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with maple reception,
+    small red suitcase, one plain green hotel key card with an original white room-door silhouette, shallow maple
+    return tray. Bright late morning. Isolated paired practice signs at eye level on countertop stand: green key
+    card over tray versus rust-red suitcase, separated by whitespace, no writing.'
+  continuity:
+    characters: []
+    location: Fictional Japanese hotel with maple reception, small red suitcase, one plain green hotel key card
+      with an original white room-door silhouette, shallow maple return tray.
+    time: Bright late morning.
+    character_details: []
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: カードキー
+      romaji: kādokī
+      reading: かーどきー
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: かーどきーです。
+    romaji: kādokī desu.
+    translation_zh_tw: 是房卡。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にもつです。
+    romaji: nimotsu desu.
+    translation_zh_tw: 是行李。
+- id: s04
+  image: images/S0061/s04.webp
+  visual_zh_tw: 米娜朝有房卡圖案的櫃檯走近，店員在裡面等候。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with maple reception,
+    small red suitcase, one plain green hotel key card with an original white room-door silhouette, shallow maple
+    return tray. Bright late morning. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt. Reception corner view; Mina
+    keeps suitcase by her and approaches window with original card-over-tray pictogram, Ken on other side.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese hotel with maple reception, small red suitcase, one plain green hotel key card
+      with an original white room-door silhouette, shallow maple return tray.
+    time: Bright late morning.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: チェックアウト
+      romaji: chekkuauto
+      reading: ちぇっくあうと
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: ちぇっくあうとをおねがいします。
+    romaji: chekkuauto o onegaishimasu.
+    translation_zh_tw: 麻煩幫我辦理退房。
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: カードキー
+      romaji: kādokī
+      reading: かーどきー
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: かーどきーをください。
+    romaji: kādokī o kudasai.
+    translation_zh_tw: 請把房卡給我。
+- id: s05
+  image: images/S0061/s05.webp
+  visual_zh_tw: 米娜手裡只有一張綠色房卡，店員放上小木托盤。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with maple reception,
+    small red suitcase, one plain green hotel key card with an original white room-door silhouette, shallow maple
+    return tray. Bright late morning. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt. Close-up on blank green hotel
+    key card and empty maple tray, single hand prepares to place card. Keep both props high enough in centered frame.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese hotel with maple reception, small red suitcase, one plain green hotel key card
+      with an original white room-door silhouette, shallow maple return tray.
+    time: Bright late morning.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: カードキー
+      romaji: kādokī
+      reading: かーどきー
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: かーどきーです。
+    romaji: kādokī desu.
+    translation_zh_tw: 這是房卡。
+- id: s06
+  image: images/S0061/s06.webp
+  visual_zh_tw: 米娜站在托盤前，行李箱在身旁，她準備再說一次退房的請求。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with maple reception,
+    small red suitcase, one plain green hotel key card with an original white room-door silhouette, shallow maple
+    return tray. Bright late morning. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt. Prediction scene illustrating
+    closed suitcase, return tray, and Mina with blank green key card about to speak, Ken poised to receive it.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese hotel with maple reception, small red suitcase, one plain green hotel key card
+      with an original white room-door silhouette, shallow maple return tray.
+    time: Bright late morning.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: チェックアウト
+      romaji: chekkuauto
+      reading: ちぇっくあうと
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: ちぇっくあうとをおねがいします。
+    romaji: chekkuauto o onegaishimasu.
+    translation_zh_tw: 麻煩幫我辦理退房。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: カードキー
+      romaji: kādokī
+      reading: かーどきー
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かえします。
+      romaji: kaeshimasu.
+    spoken: かーどきーをかえします。
+    romaji: kādokī o kaeshimasu.
+    translation_zh_tw: 我把房卡還給您。
+- id: s07
+  image: images/S0061/s07.webp
+  visual_zh_tw: 綠色房卡放進托盤，店員從櫃檯內側把托盤拉近。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with maple reception,
+    small red suitcase, one plain green hotel key card with an original white room-door silhouette, shallow maple
+    return tray. Bright late morning. Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory
+    shirt. Detail of exactly one green card inside small maple tray with clerk's one hand beside tray, no obvious
+    duplicate fingers or text.
+  continuity:
+    characters:
+    - ken
+    location: Fictional Japanese hotel with maple reception, small red suitcase, one plain green hotel key card
+      with an original white room-door silhouette, shallow maple return tray.
+    time: Bright late morning.
+    character_details:
+    - Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt.
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: はい、どうぞ。
+    romaji: hai, dōzo.
+    translation_zh_tw: 好的，您可以了。
+- id: s08
+  image: images/S0061/s08.webp
+  visual_zh_tw: 米娜拿好行李站在櫃檯旁，對面的店員向她點頭。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with maple reception,
+    small red suitcase, one plain green hotel key card with an original white room-door silhouette, shallow maple
+    return tray. Bright late morning. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt. Wider distinct angle with
+    Mina and closed suitcase now standing by completed reception, Ken bows gently across desk, old key card stays
+    on tray by employee.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese hotel with maple reception, small red suitcase, one plain green hotel key card
+      with an original white room-door silhouette, shallow maple return tray.
+    time: Bright late morning.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: チェックアウト
+      romaji: chekkuauto
+      reading: ちぇっくあうと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: おわりました。
+      romaji: owarimashita.
+    spoken: ちぇっくあうとはおわりました。
+    romaji: chekkuauto wa owarimashita.
+    translation_zh_tw: 退房辦好了。
+- id: s09
+  image: images/S0061/s09.webp
+  visual_zh_tw: 米娜拖著行李走到旅館門口，回頭向櫃檯道謝。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with maple reception,
+    small red suitcase, one plain green hotel key card with an original white room-door silhouette, shallow maple
+    return tray. Bright late morning. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Far side of wooden entrance with one glass doorway, adult Mina with red luggage turns to say thanks before departure.
+    Daylight, no other street figures.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel with maple reception, small red suitcase, one plain green hotel key card
+      with an original white room-door silhouette, shallow maple return tray.
+    time: Bright late morning.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ありがとうございます。
+    romaji: arigatō gozaimasu.
+    translation_zh_tw: 謝謝您。

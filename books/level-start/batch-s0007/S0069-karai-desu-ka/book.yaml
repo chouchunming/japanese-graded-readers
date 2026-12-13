@@ -1,0 +1,570 @@
+schema_version: 3
+id: S0069
+batch: batch-s0007
+level: Start
+slug: karai-desu-ka
+title: からいですか
+summary_zh_tw: 米娜看到兩種咖哩，先問會不會辣，再選一盤不辣的。辣椒圖示只是這家虛構餐廳用來區分選項的提示。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: からい
+  reading: からい
+  romaji: karai
+  lemma: 辛い
+  translation_zh_tw: 辣
+  scene_id: s02
+  spans:
+  - text: からい
+    romaji: karai
+- surface: カレー
+  reading: かれー
+  romaji: karē
+  lemma: カレー
+  translation_zh_tw: 咖哩
+  scene_id: s01
+  spans:
+  - text: カレー
+    romaji: karē
+    reading: かれー
+- surface: とうがらし
+  reading: とうがらし
+  romaji: tōgarashi
+  lemma: 唐辛子
+  translation_zh_tw: 辣椒
+  scene_id: s02
+  spans:
+  - text: とうがらし
+    romaji: tōgarashi
+- surface: からくない
+  reading: からくない
+  romaji: karakunai
+  lemma: からくない
+  translation_zh_tw: 不辣
+  scene_id: s03
+  spans:
+  - text: からくない
+    romaji: karakunai
+- surface: みず
+  reading: みず
+  romaji: mizu
+  lemma: 水
+  translation_zh_tw: 飲用水
+  scene_id: s07
+  spans:
+  - text: みず
+    romaji: mizu
+- surface: おいしい
+  reading: おいしい
+  romaji: oishii
+  lemma: 美味しい
+  translation_zh_tw: 好吃
+  scene_id: s10
+  spans:
+  - text: おいしい
+    romaji: oishii
+lexical_exceptions:
+- lemma: カレー
+  reason: 橘紅色與金棕色的兩盤飯和咖哩醬顏色不同。
+  supporting_scene_ids:
+  - s01
+  - s04
+  - s06
+- lemma: からい
+  reason: 紅辣椒圖示與不帶辣椒的選項形成對比。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s06
+- lemma: からくない
+  reason: 店員明確指出不辣的金棕色咖哩，米娜試吃也確認。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s06
+  - s08
+  - s09
+- lemma: とうがらし
+  reason: 紅咖哩標示旁只有兩個紅色辣椒圖示。
+  supporting_scene_ids:
+  - s02
+- lemma: どうぞ
+  reason: 飲用水已放在米娜桌上。
+  supporting_scene_ids:
+  - s07
+- lemma: いただきます
+  reason: 米娜準備吃一口咖哩。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/S0069/s01.webp
+  visual_zh_tw: 米娜在餐館門口看兩張原創菜色圖，一盤紅咖哩、一盤金棕色咖哩。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Mina sees an original restaurant display with two clearly separate photo-style dishes,
+    red and golden curry with rice.
+  continuity:
+    characters:
+    - mina
+    location: Restaurant entrance
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: カレー
+      romaji: karē
+      reading: かれー
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: かれーです。
+    romaji: karē desu.
+    translation_zh_tw: 是咖哩。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: からい
+      romaji: karai
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: からいですか。
+    romaji: karai desu ka.
+    translation_zh_tw: 會辣嗎？
+- id: s02
+  image: images/S0069/s02.webp
+  visual_zh_tw: 近看紅咖哩的料理圖。圖旁有兩個紅辣椒小圖示，並不是盤裡的配菜。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Close view of red curry rice model with red pepper pictograms on a separate card,
+    no writing.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Restaurant counter display
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: からい
+      romaji: karai
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: からいですか。
+    romaji: karai desu ka.
+    translation_zh_tw: 會辣嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: からい
+      romaji: karai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、からいです。
+    romaji: hai, karai desu.
+    translation_zh_tw: 會辣。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: とうがらし
+      romaji: tōgarashi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: とうがらしです。
+    romaji: tōgarashi desu.
+    translation_zh_tw: 圖案是辣椒。
+- id: s03
+  image: images/S0069/s03.webp
+  visual_zh_tw: 另一張料理圖是金棕色咖哩，店員在圖旁示意這盤不辣。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Golden mild curry, no red pepper pictogram, server clearly indicating this separate
+    selection.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Restaurant counter display
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: からい
+      romaji: karai
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: からいですか。
+    romaji: karai desu ka.
+    translation_zh_tw: 會辣嗎？
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: いいえ、
+      romaji: iie,
+      space_after: true
+    - text: からくない
+      romaji: karakunai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いいえ、からくないです。
+    romaji: iie, karakunai desu.
+    translation_zh_tw: 不辣。
+- id: s04
+  image: images/S0069/s04.webp
+  visual_zh_tw: 兩張咖哩圖並排，米娜看著手邊的金棕色咖哩，向店員確認它會不會辣。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Both plates are visible below the seated server, Mina and server look at the golden
+    dish rather than the red one.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Restaurant service counter
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: からい
+      romaji: karai
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: からいですか。
+    romaji: karai desu ka.
+    translation_zh_tw: 會辣嗎？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: カレー
+      romaji: karē
+      reading: かれー
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: からくない
+      romaji: karakunai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このかれーはからくないです。
+    romaji: kono karē wa karakunai desu.
+    translation_zh_tw: 這一盤咖哩不辣。
+- id: s05
+  image: images/S0069/s05.webp
+  visual_zh_tw: 米娜把金棕色咖哩的小圖卡放在點餐盤上，挑這一盤。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. At counter, Mina chooses the golden curry picture card and leaves the red one farther
+    away.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Restaurant order counter
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: これをください。
+    romaji: kore o kudasai.
+    translation_zh_tw: 請給我這個。
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s06
+  image: images/S0069/s06.webp
+  visual_zh_tw: 店員把金棕色咖哩飯送到桌上，米娜看著送來的餐點再確認。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Server has set down the actual gold curry with rice; clear visual match with the
+    selected photo.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Restaurant dining table
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: からい
+      romaji: karai
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: からいですか。
+    romaji: karai desu ka.
+    translation_zh_tw: 會辣嗎？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: いいえ、
+      romaji: iie,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: カレー
+      romaji: karē
+      reading: かれー
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: からくない
+      romaji: karakunai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いいえ、このかれーはからくないです。
+    romaji: iie, kono karē wa karakunai desu.
+    translation_zh_tw: 不會，這盤咖哩不辣。
+- id: s07
+  image: images/S0069/s07.webp
+  visual_zh_tw: 金棕色咖哩旁放下一杯清水，米娜看見杯子。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Distinct table close angle on glass of plain water beside the gold curry.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Restaurant dining table
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: yuki
+    spans:
+    - text: みず
+      romaji: mizu
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: みずもどうぞ。
+    romaji: mizu mo dōzo.
+    translation_zh_tw: 也請喝水。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
+- id: s08
+  image: images/S0069/s08.webp
+  visual_zh_tw: 米娜在餐桌旁用小匙試吃金棕色咖哩，表情放鬆。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Mina tastes a small bite with a correctly held short spoon, calm and pleased.
+  continuity:
+    characters:
+    - mina
+    location: Restaurant dining table
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: いただきます。
+      romaji: itadakimasu.
+    spoken: いただきます。
+    romaji: itadakimasu.
+    translation_zh_tw: 我要開動了。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: からくない
+      romaji: karakunai
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: からくないですね。
+    romaji: karakunai desu ne.
+    translation_zh_tw: 真的不辣呢。
+- id: s09
+  image: images/S0069/s09.webp
+  visual_zh_tw: 桌邊的小圖還看得到紅咖哩和辣椒，但米娜吃的是金棕色那盤。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Wide profile contrasts the red menu image in the background with the real gold dish
+    in front of Mina.
+  continuity:
+    characters:
+    - mina
+    location: Restaurant dining table
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: からくない
+      romaji: karakunai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: これはからくないです。
+    romaji: kore wa karakunai desu.
+    translation_zh_tw: 這盤不辣。
+  - id: s09-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: mina
+      reading: みな
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: たべます。
+      romaji: tabemasu.
+    spoken: みながたべます。
+    romaji: mina ga tabemasu.
+    translation_zh_tw: 米娜繼續吃。
+- id: s10
+  image: images/S0069/s10.webp
+  visual_zh_tw: 米娜坐在窗邊吃完，空盤留在桌上，她笑著向店員道謝。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. The Japanese restaurant server, Yuki, has a short dark bob and wears a blue-gray apron over a pale
+    blouse, no branding. Quiet close at the end of lunch, Mina smiles and the plate of golden curry is now
+    nearly empty.
+  continuity:
+    characters:
+    - mina
+    location: Restaurant dining table
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s10-l01
+    speaker: mina
+    spans:
+    - text: おいしい
+      romaji: oishii
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おいしいです。
+    romaji: oishii desu.
+    translation_zh_tw: 很好吃。
+  - id: s10-l02
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

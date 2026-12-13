@@ -1,0 +1,679 @@
+schema_version: 3
+id: S0067
+level: Start
+batch: batch-s0007
+slug: osusume-wa-nan-desu-ka
+title: おすすめは なんですか
+summary_zh_tw: 米娜和優希看到樣品和圖像菜單，以同一個問句請店員推薦。她們辨認烤魚定食和烏龍麵的不同，最後選了有魚、飯和湯的定食。
+speakers:
+- mina
+- yuki
+- ken
+- narrator
+vocabulary:
+- surface: おすすめ
+  reading: おすすめ
+  romaji: osusume
+  lemma: おすすめ
+  translation_zh_tw: 推薦
+  scene_id: s02
+  spans:
+  - text: おすすめ
+    romaji: osusume
+    space_after: false
+- surface: さかな
+  reading: さかな
+  romaji: sakana
+  lemma: 魚
+  translation_zh_tw: 魚
+  scene_id: s05
+  spans:
+  - text: さかな
+    romaji: sakana
+    space_after: false
+- surface: ていしょく
+  reading: ていしょく
+  romaji: teishoku
+  lemma: 定食
+  translation_zh_tw: 定食
+  scene_id: s05
+  spans:
+  - text: ていしょく
+    romaji: teishoku
+    space_after: false
+- surface: うどん
+  reading: うどん
+  romaji: udon
+  lemma: うどん
+  translation_zh_tw: 烏龍麵
+  scene_id: s03
+  spans:
+  - text: うどん
+    romaji: udon
+    space_after: false
+- surface: メニュー
+  reading: めにゅー
+  romaji: menyū
+  lemma: メニュー
+  translation_zh_tw: 菜單
+  scene_id: s02
+  spans:
+  - text: メニュー
+    romaji: menyū
+    space_after: false
+    reading: めにゅー
+- surface: えらびます
+  reading: えらびます
+  romaji: erabimasu
+  lemma: 選ぶ
+  translation_zh_tw: 選擇
+  scene_id: s07
+  spans:
+  - text: えらびます
+    romaji: erabimasu
+    space_after: false
+lexical_exceptions:
+- lemma: おすすめ
+  reason: 店員和優希先後指向同一種魚定食。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+- lemma: ていしょく
+  reason: 餐盤上的魚、白飯和湯反覆出現在模型、菜單和實物。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+  - s09
+- lemma: メニュー
+  reason: 餐廳的菜單以手繪食物區分選項。
+  supporting_scene_ids:
+  - s05
+  - s06
+- lemma: みる
+  reason: 米娜在菜單和模型前比較兩個選項。
+  supporting_scene_ids:
+  - s01
+  - s05
+- lemma: えらぶ
+  reason: 米娜在實物模型旁決定要魚定食。
+  supporting_scene_ids:
+  - s07
+- lemma: どうぞ
+  reason: 店員端上定食時招呼米娜。
+  supporting_scene_ids:
+  - s08
+- lemma: いただきます
+  reason: 米娜和優希在桌邊開動。
+  supporting_scene_ids:
+  - s09
+- lemma: ちょっと
+  reason: 兩人在櫥窗邊暫停，看一下食物樣品。
+  supporting_scene_ids:
+  - s01
+scenes:
+- id: s01
+  image: images/S0067/s01.webp
+  visual_zh_tw: 米娜和優希從餐廳外看玻璃窗裡的食物模型。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length dark
+    brown hair, caramel cardigan and cream blouse. Yuki, Japanese adult woman with short black bob, pale lavender cardigan. Invented
+    neighborhood Japanese restaurant, light oak and cedar, slate-indigo linens, cream ceramic bowls, peach evening light. All timings,
+    reservations and arrangements are fictional. Evening exterior window, two travelers recognize distinct food models in the glass
+    display.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional neighborhood restaurant exterior model display, picture menu counter, and dining table
+    time: evening
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length dark brown hair, caramel cardigan and cream blouse.
+    - Yuki, Japanese adult woman with short black bob, pale lavender cardigan.
+    location_details:
+    - Invented neighborhood Japanese restaurant, light oak and cedar, slate-indigo linens, cream ceramic bowls, peach evening light.
+      All timings, reservations and arrangements are fictional.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: たべもの
+      romaji: tabemono
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ここにたべものがあります。
+    romaji: Koko ni tabemono ga arimasu.
+    translation_zh_tw: 這裡有食物。
+  - id: s01-l02
+    speaker: yuki
+    spans:
+    - text: ちょっと
+      romaji: Chotto
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+      space_after: false
+    spoken: ちょっとみます。
+    romaji: Chotto mimasu.
+    translation_zh_tw: 我們看一下。
+- id: s02
+  image: images/S0067/s02.webp
+  visual_zh_tw: 米娜在櫃檯前問店員，打開的圖像菜單並列魚定食和麵。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length dark
+    brown hair, caramel cardigan and cream blouse. Ken, friendly Japanese adult man, short black hair, ivory shirt and dark teal
+    apron. Invented neighborhood Japanese restaurant, light oak and cedar, slate-indigo linens, cream ceramic bowls, peach evening
+    light. All timings, reservations and arrangements are fictional. Mina asks Ken over elevated oak counter, upright open illustrated
+    menu with fish set and udon bowl side by side.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood restaurant exterior model display, picture menu counter, and dining table
+    time: evening
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length dark brown hair, caramel cardigan and cream blouse.
+    - Ken, friendly Japanese adult man, short black hair, ivory shirt and dark teal apron.
+    location_details:
+    - Invented neighborhood Japanese restaurant, light oak and cedar, slate-indigo linens, cream ceramic bowls, peach evening light.
+      All timings, reservations and arrangements are fictional.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: おすすめ
+      romaji: Osusume
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なん
+      romaji: nan
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: おすすめはなんですか。
+    romaji: Osusume wa nan desu ka.
+    translation_zh_tw: 您推薦哪一道？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: さかな
+      romaji: Sakana
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ていしょく
+      romaji: teishoku
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: さかなのていしょくです。
+    romaji: Sakana no teishoku desu.
+    translation_zh_tw: 推薦魚定食。
+- id: s03
+  image: images/S0067/s03.webp
+  visual_zh_tw: 從近處看樣品櫃，同時看到魚定食托盤和一碗烏龍麵。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Invented neighborhood Japanese restaurant, light oak
+    and cedar, slate-indigo linens, cream ceramic bowls, peach evening light. All timings, reservations and arrangements are fictional.
+    High-angle clear food display, one tray of fish set and separate clearly differing noodle bowl.
+  continuity:
+    characters: []
+    location: Fictional neighborhood restaurant exterior model display, picture menu counter, and dining table
+    time: evening
+    character_details: []
+    location_details:
+    - Invented neighborhood Japanese restaurant, light oak and cedar, slate-indigo linens, cream ceramic bowls, peach evening light.
+      All timings, reservations and arrangements are fictional.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: さかな
+      romaji: Sakana
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ていしょく
+      romaji: teishoku
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: さかなのていしょくがあります。
+    romaji: Sakana no teishoku ga arimasu.
+    translation_zh_tw: 有魚定食。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: うどん
+      romaji: Udon
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: うどんもあります。
+    romaji: Udon mo arimasu.
+    translation_zh_tw: 也有烏龍麵。
+- id: s04
+  image: images/S0067/s04.webp
+  visual_zh_tw: 米娜坐到桌邊，再向店員問推薦。桌上放著圖像菜單。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length dark
+    brown hair, caramel cardigan and cream blouse. Ken, friendly Japanese adult man, short black hair, ivory shirt and dark teal
+    apron. Invented neighborhood Japanese restaurant, light oak and cedar, slate-indigo linens, cream ceramic bowls, peach evening
+    light. All timings, reservations and arrangements are fictional. From table side, guest asks server again with menu pictures
+    supporting the same choice.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood restaurant exterior model display, picture menu counter, and dining table
+    time: evening
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length dark brown hair, caramel cardigan and cream blouse.
+    - Ken, friendly Japanese adult man, short black hair, ivory shirt and dark teal apron.
+    location_details:
+    - Invented neighborhood Japanese restaurant, light oak and cedar, slate-indigo linens, cream ceramic bowls, peach evening light.
+      All timings, reservations and arrangements are fictional.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: おすすめ
+      romaji: Osusume
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なん
+      romaji: nan
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: おすすめはなんですか。
+    romaji: Osusume wa nan desu ka.
+    translation_zh_tw: 您推薦哪一道？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: さかな
+      romaji: sakana
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ていしょく
+      romaji: teishoku
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はい、さかなのていしょくです。
+    romaji: Hai, sakana no teishoku desu.
+    translation_zh_tw: 我推薦魚定食。
+- id: s05
+  image: images/S0067/s05.webp
+  visual_zh_tw: 直立的看板圖畫把魚、飯、湯放在同一個托盤上。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Invented neighborhood Japanese restaurant, light oak
+    and cedar, slate-indigo linens, cream ceramic bowls, peach evening light. All timings, reservations and arrangements are fictional.
+    Close mounted illustrated menu board, with grilled fish, rice and a soup bowl together as one meal.
+  continuity:
+    characters: []
+    location: Fictional neighborhood restaurant exterior model display, picture menu counter, and dining table
+    time: evening
+    character_details: []
+    location_details:
+    - Invented neighborhood Japanese restaurant, light oak and cedar, slate-indigo linens, cream ceramic bowls, peach evening light.
+      All timings, reservations and arrangements are fictional.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: メニュー
+      romaji: Menyū
+      space_after: true
+      reading: めにゅー
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+      space_after: false
+    spoken: めにゅーをみます。
+    romaji: Menyū o mimasu.
+    translation_zh_tw: 我看看菜單。
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: さかな
+      romaji: sakana
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ていしょく
+      romaji: teishoku
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: false
+    spoken: これはさかなのていしょくですね。
+    romaji: Kore wa sakana no teishoku desu ne.
+    translation_zh_tw: 這是魚定食，對吧？
+- id: s06
+  image: images/S0067/s06.webp
+  visual_zh_tw: 靠窗的桌旁，米娜和優希看著圖像菜單一起選。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length dark
+    brown hair, caramel cardigan and cream blouse. Yuki, Japanese adult woman with short black bob, pale lavender cardigan. Invented
+    neighborhood Japanese restaurant, light oak and cedar, slate-indigo linens, cream ceramic bowls, peach evening light. All timings,
+    reservations and arrangements are fictional. Mina asks Yuki by window, clear upper focus on faces and their grilled fish menu
+    picture.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional neighborhood restaurant exterior model display, picture menu counter, and dining table
+    time: evening
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length dark brown hair, caramel cardigan and cream blouse.
+    - Yuki, Japanese adult woman with short black bob, pale lavender cardigan.
+    location_details:
+    - Invented neighborhood Japanese restaurant, light oak and cedar, slate-indigo linens, cream ceramic bowls, peach evening light.
+      All timings, reservations and arrangements are fictional.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: おすすめ
+      romaji: Osusume
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なん
+      romaji: nan
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: おすすめはなんですか。
+    romaji: Osusume wa nan desu ka.
+    translation_zh_tw: 您推薦哪一道？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: わたし
+      romaji: Watashi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: さかな
+      romaji: sakana
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ていしょく
+      romaji: teishoku
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: わたしはさかなのていしょくがいいです。
+    romaji: Watashi wa sakana no teishoku ga ii desu.
+    translation_zh_tw: 我想吃魚定食。
+- id: s07
+  image: images/S0067/s07.webp
+  visual_zh_tw: 店員站在樣品區旁向米娜回答。兩人之間看得到同一個魚定食托盤。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length dark
+    brown hair, caramel cardigan and cream blouse. Yuki, Japanese adult woman with short black bob, pale lavender cardigan. Ken,
+    friendly Japanese adult man, short black hair, ivory shirt and dark teal apron. Invented neighborhood Japanese restaurant,
+    light oak and cedar, slate-indigo linens, cream ceramic bowls, peach evening light. All timings, reservations and arrangements
+    are fictional. Another side view in the food display area, fish set tray visible between staff and guest.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    - ken
+    location: Fictional neighborhood restaurant exterior model display, picture menu counter, and dining table
+    time: evening
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length dark brown hair, caramel cardigan and cream blouse.
+    - Yuki, Japanese adult woman with short black bob, pale lavender cardigan.
+    - Ken, friendly Japanese adult man, short black hair, ivory shirt and dark teal apron.
+    location_details:
+    - Invented neighborhood Japanese restaurant, light oak and cedar, slate-indigo linens, cream ceramic bowls, peach evening light.
+      All timings, reservations and arrangements are fictional.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: おすすめ
+      romaji: Osusume
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なん
+      romaji: nan
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: おすすめはなんですか。
+    romaji: Osusume wa nan desu ka.
+    translation_zh_tw: 您推薦哪一道？
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: さかな
+      romaji: sakana
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ていしょく
+      romaji: teishoku
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: このさかなのていしょくです。
+    romaji: Kono sakana no teishoku desu.
+    translation_zh_tw: 推薦這份魚定食。
+  - id: s07-l03
+    speaker: mina
+    spans:
+    - text: さかな
+      romaji: Sakana
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ていしょく
+      romaji: teishoku
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: えらびます。
+      romaji: erabimasu.
+      space_after: false
+    spoken: さかなのていしょくをえらびます。
+    romaji: Sakana no teishoku o erabimasu.
+    translation_zh_tw: 我選魚定食。
+- id: s08
+  image: images/S0067/s08.webp
+  visual_zh_tw: 店員拿托盤到餐桌旁，上面有烤魚、白飯和味噌湯。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length dark
+    brown hair, caramel cardigan and cream blouse. Yuki, Japanese adult woman with short black bob, pale lavender cardigan. Ken,
+    friendly Japanese adult man, short black hair, ivory shirt and dark teal apron. Invented neighborhood Japanese restaurant,
+    light oak and cedar, slate-indigo linens, cream ceramic bowls, peach evening light. All timings, reservations and arrangements
+    are fictional. Server brings one tray containing grilled fish, rice and soup using two relaxed hands naturally attached.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    - ken
+    location: Fictional neighborhood restaurant exterior model display, picture menu counter, and dining table
+    time: evening
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length dark brown hair, caramel cardigan and cream blouse.
+    - Yuki, Japanese adult woman with short black bob, pale lavender cardigan.
+    - Ken, friendly Japanese adult man, short black hair, ivory shirt and dark teal apron.
+    location_details:
+    - Invented neighborhood Japanese restaurant, light oak and cedar, slate-indigo linens, cream ceramic bowls, peach evening light.
+      All timings, reservations and arrangements are fictional.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: さかな
+      romaji: Sakana
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ていしょく
+      romaji: teishoku
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: どうぞ。
+      romaji: Dōzo.
+      space_after: false
+    spoken: さかなのていしょくです。どうぞ。
+    romaji: Sakana no teishoku desu. Dōzo.
+    translation_zh_tw: 這是魚定食，請慢用。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: Arigatō.
+      space_after: false
+    spoken: ありがとう。
+    romaji: Arigatō.
+    translation_zh_tw: 謝謝。
+- id: s09
+  image: images/S0067/s09.webp
+  visual_zh_tw: 從桌邊看兩人和餐盤。米娜和優希準備開動。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, Japanese adult woman with shoulder-length dark
+    brown hair, caramel cardigan and cream blouse. Yuki, Japanese adult woman with short black bob, pale lavender cardigan. Invented
+    neighborhood Japanese restaurant, light oak and cedar, slate-indigo linens, cream ceramic bowls, peach evening light. All timings,
+    reservations and arrangements are fictional. Closing view of two women with the served fish meal and natural resting gestures.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional neighborhood restaurant exterior model display, picture menu counter, and dining table
+    time: evening
+    character_details:
+    - Mina, Japanese adult woman with shoulder-length dark brown hair, caramel cardigan and cream blouse.
+    - Yuki, Japanese adult woman with short black bob, pale lavender cardigan.
+    location_details:
+    - Invented neighborhood Japanese restaurant, light oak and cedar, slate-indigo linens, cream ceramic bowls, peach evening light.
+      All timings, reservations and arrangements are fictional.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: いただきます。
+      romaji: Itadakimasu.
+      space_after: false
+    spoken: いただきます。
+    romaji: Itadakimasu.
+    translation_zh_tw: 我開動了。
+  - id: s09-l02
+    speaker: yuki
+    spans:
+    - text: わたし
+      romaji: Watashi
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: いただきます。
+      romaji: itadakimasu.
+      space_after: false
+    spoken: わたしもいただきます。
+    romaji: Watashi mo itadakimasu.
+    translation_zh_tw: 我也開動了。
