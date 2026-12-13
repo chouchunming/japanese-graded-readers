@@ -1,0 +1,338 @@
+schema_version: 3
+id: S0002
+batch: batch-s0001
+level: Start
+slug: nani-o-tabemasu-ka
+title: なにを たべますか
+summary_zh_tw: 雪和健在幾次用餐前互相問想吃什麼。桌上換了食物，問法保持相同。
+speakers:
+- yuki
+- ken
+vocabulary:
+- surface: たべます
+  reading: たべます
+  romaji: tabemasu
+  lemma: 食べる
+  translation_zh_tw: 吃
+  scene_id: s01
+  spans:
+  - text: たべます
+    romaji: tabemasu
+- surface: パン
+  reading: ぱん
+  romaji: pan
+  lemma: パン
+  translation_zh_tw: 麵包
+  scene_id: s01
+  spans:
+  - text: パン
+    romaji: pan
+    reading: ぱん
+- surface: おにぎり
+  reading: おにぎり
+  romaji: onigiri
+  lemma: おにぎり
+  translation_zh_tw: 飯糰
+  scene_id: s02
+  spans:
+  - text: おにぎり
+    romaji: onigiri
+- surface: りんご
+  reading: りんご
+  romaji: ringo
+  lemma: りんご
+  translation_zh_tw: 蘋果
+  scene_id: s06
+  spans:
+  - text: りんご
+    romaji: ringo
+scenes:
+- id: s01
+  image: images/S0002/s01.webp
+  visual_zh_tw: 早上，雪坐在家裡的桌旁問，健看向桌上的金黃烤麵包。旁邊還有一碗白飯。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    natural light, calm matte color, warm cream walls where applicable, subtle paper grain, realistic
+    mature anatomy, simple uncluttered teaching composition. Single wide horizontal 16:9 panel, the focal
+    interaction and objects fully in the upper two-thirds, lower quarter visually calm for an overlay.
+    No captions, logos, or legible signs. Show hands only where helpful, naturally attached, never extra
+    hands or limbs. Yuki, a 30-year-old Japanese woman, short dark bob, pale-blue blouse, blue-gray outdoor
+    coat if needed, cream tote. Ken, a 31-year-old Japanese man, short black hair, moss-green overshirt,
+    beige T-shirt, charcoal trousers. At a bright morning kitchen table Yuki sits on the left, looking
+    toward Ken on the right. Two separated options, a foreground cream plate with one thick square of
+    golden Japanese toast nearest Ken and a small bowl of steamed white rice near Yuki. Ken looks directly
+    at the toast with a decisive smile, hands relaxed below table level.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: kitchen breakfast table
+    time: a sunny morning
+    character_details:
+    - Yuki, a 30-year-old Japanese woman, short dark bob, pale-blue blouse, blue-gray outdoor coat if
+      needed, cream tote.
+    - Ken, a 31-year-old Japanese man, short black hair, moss-green overshirt, beige T-shirt, charcoal
+      trousers.
+  lines:
+  - id: s01-l01
+    speaker: yuki
+    spans: &id001
+    - text: なに
+      romaji: nani
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: たべます
+      romaji: tabemasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なにをたべますか。
+    romaji: nani o tabemasu ka.
+    translation_zh_tw: 你要吃什麼？
+  - id: s01-l02
+    speaker: ken
+    spans:
+    - text: パン
+      romaji: pan
+      reading: ぱん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: たべます。
+      romaji: tabemasu.
+    spoken: ぱんをたべます。
+    romaji: pan o tabemasu.
+    translation_zh_tw: 我要吃麵包。
+- id: s02
+  image: images/S0002/s02.webp
+  visual_zh_tw: 中午，健和雪坐在公園長椅旁的野餐桌。健問，雪看向盤裡的三角飯糰。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    natural light, calm matte color, warm cream walls where applicable, subtle paper grain, realistic
+    mature anatomy, simple uncluttered teaching composition. Single wide horizontal 16:9 panel, the focal
+    interaction and objects fully in the upper two-thirds, lower quarter visually calm for an overlay.
+    No captions, logos, or legible signs. Show hands only where helpful, naturally attached, never extra
+    hands or limbs. Yuki, a 30-year-old Japanese woman, short dark bob, pale-blue blouse, blue-gray outdoor
+    coat if needed, cream tote. Ken, a 31-year-old Japanese man, short black hair, moss-green overshirt,
+    beige T-shirt, charcoal trousers. At a Japanese park picnic table, same two adults in relaxed outdoor
+    attire, Yuki on the right choosing a distinct triangular white rice ball with a small dark nori strip
+    that sits on her foreground plate. Ken on left asks. A red apple on a separate small plate is the
+    other option. Visible park greenery, clean picnic table, and both adults' eyes at the selected food.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: park lunch bench
+    time: a clear lunchtime
+    character_details:
+    - Yuki, a 30-year-old Japanese woman, short dark bob, pale-blue blouse, blue-gray outdoor coat if
+      needed, cream tote.
+    - Ken, a 31-year-old Japanese man, short black hair, moss-green overshirt, beige T-shirt, charcoal
+      trousers.
+  lines:
+  - id: s02-l01
+    speaker: ken
+    spans: *id001
+    spoken: なにをたべますか。
+    romaji: nani o tabemasu ka.
+    translation_zh_tw: 你要吃什麼？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: おにぎり
+      romaji: onigiri
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: たべます。
+      romaji: tabemasu.
+    spoken: おにぎりをたべます。
+    romaji: onigiri o tabemasu.
+    translation_zh_tw: 我要吃飯糰。
+- id: s03
+  image: images/S0002/s03.webp
+  visual_zh_tw: 傍晚，雪與健坐在烏龍麵店的桌旁。雪問，健看向碗裡的粗白烏龍麵。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    natural light, calm matte color, warm cream walls where applicable, subtle paper grain, realistic
+    mature anatomy, simple uncluttered teaching composition. Single wide horizontal 16:9 panel, the focal
+    interaction and objects fully in the upper two-thirds, lower quarter visually calm for an overlay.
+    No captions, logos, or legible signs. Show hands only where helpful, naturally attached, never extra
+    hands or limbs. Yuki, a 30-year-old Japanese woman, short dark bob, pale-blue blouse, blue-gray outdoor
+    coat if needed, cream tote. Ken, a 31-year-old Japanese man, short black hair, moss-green overshirt,
+    beige T-shirt, charcoal trousers. A modest adult noodle shop booth with cedar dividers, Yuki asks
+    Ken while Ken clearly looks at a foreground stoneware bowl with broad pale Japanese udon ribbons in
+    clear broth. The only other dish is a side plate with a rice ball, distinct and farther from Ken.
+    The bowl is the visual focus and both faces are above it.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: noodle shop booth
+    time: early evening
+    character_details:
+    - Yuki, a 30-year-old Japanese woman, short dark bob, pale-blue blouse, blue-gray outdoor coat if
+      needed, cream tote.
+    - Ken, a 31-year-old Japanese man, short black hair, moss-green overshirt, beige T-shirt, charcoal
+      trousers.
+  lines:
+  - id: s03-l01
+    speaker: yuki
+    spans: *id001
+    spoken: なにをたべますか。
+    romaji: nani o tabemasu ka.
+    translation_zh_tw: 你要吃什麼？
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: うどん
+      romaji: udon
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: たべます。
+      romaji: tabemasu.
+    spoken: うどんをたべます。
+    romaji: udon o tabemasu.
+    translation_zh_tw: 我要吃烏龍麵。
+- id: s04
+  image: images/S0002/s04.webp
+  visual_zh_tw: 另一天早上，餐桌上有白飯和麵包。健問，雪看向靠近自己的那碗白飯。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    natural light, calm matte color, warm cream walls where applicable, subtle paper grain, realistic
+    mature anatomy, simple uncluttered teaching composition. Single wide horizontal 16:9 panel, the focal
+    interaction and objects fully in the upper two-thirds, lower quarter visually calm for an overlay.
+    No captions, logos, or legible signs. Show hands only where helpful, naturally attached, never extra
+    hands or limbs. Yuki, a 30-year-old Japanese woman, short dark bob, pale-blue blouse, blue-gray outdoor
+    coat if needed, cream tote. Ken, a 31-year-old Japanese man, short black hair, moss-green overshirt,
+    beige T-shirt, charcoal trousers. A different morning in a small room with a low wooden dining table
+    and pale sliding screen, distant view. Ken asks from the right, Yuki chooses and looks at the clearly
+    visible foreground bowl of plain white steamed Japanese rice nearest her. A distinct single slice
+    of bread on a farther plate is the other choice. No dishes or food obscured.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: small Japanese dining room
+    time: another morning
+    character_details:
+    - Yuki, a 30-year-old Japanese woman, short dark bob, pale-blue blouse, blue-gray outdoor coat if
+      needed, cream tote.
+    - Ken, a 31-year-old Japanese man, short black hair, moss-green overshirt, beige T-shirt, charcoal
+      trousers.
+  lines:
+  - id: s04-l01
+    speaker: ken
+    spans: *id001
+    spoken: なにをたべますか。
+    romaji: nani o tabemasu ka.
+    translation_zh_tw: 你要吃什麼？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: ごはん
+      romaji: gohan
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: たべます。
+      romaji: tabemasu.
+    spoken: ごはんをたべます。
+    romaji: gohan o tabemasu.
+    translation_zh_tw: 我要吃白飯。
+- id: s05
+  image: images/S0002/s05.webp
+  visual_zh_tw: 週末下午，雪在露天咖啡店的桌旁問。健看向對切的三明治，另一側放著一碗湯。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    natural light, calm matte color, warm cream walls where applicable, subtle paper grain, realistic
+    mature anatomy, simple uncluttered teaching composition. Single wide horizontal 16:9 panel, the focal
+    interaction and objects fully in the upper two-thirds, lower quarter visually calm for an overlay.
+    No captions, logos, or legible signs. Show hands only where helpful, naturally attached, never extra
+    hands or limbs. Yuki, a 30-year-old Japanese woman, short dark bob, pale-blue blouse, blue-gray outdoor
+    coat if needed, cream tote. Ken, a 31-year-old Japanese man, short black hair, moss-green overshirt,
+    beige T-shirt, charcoal trousers. A quiet open-air café covered by a simple white canopy. Yuki on
+    the right asks, Ken on the left chooses the plate holding two recognizable triangular halves of cut
+    sandwich with visible layers, closest and centered in front of him. The only other option is one simple
+    small cup of soup farther to the right. Make sandwich shapes the easy focal clue.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: open-air café
+    time: a weekend afternoon
+    character_details:
+    - Yuki, a 30-year-old Japanese woman, short dark bob, pale-blue blouse, blue-gray outdoor coat if
+      needed, cream tote.
+    - Ken, a 31-year-old Japanese man, short black hair, moss-green overshirt, beige T-shirt, charcoal
+      trousers.
+  lines:
+  - id: s05-l01
+    speaker: yuki
+    spans: *id001
+    spoken: なにをたべますか。
+    romaji: nani o tabemasu ka.
+    translation_zh_tw: 你要吃什麼？
+  - id: s05-l02
+    speaker: ken
+    spans:
+    - text: サンドイッチ
+      romaji: sandoitchi
+      reading: さんどいっち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: たべます。
+      romaji: tabemasu.
+    spoken: さんどいっちをたべます。
+    romaji: sandoitchi o tabemasu.
+    translation_zh_tw: 我要吃三明治。
+- id: s06
+  image: images/S0002/s06.webp
+  visual_zh_tw: 下午回到家裡，桌上有香蕉和紅蘋果。健問，雪選了靠近自己的一顆蘋果。
+  image_prompt_en: Original warm Japanese lifestyle editorial picture-book illustration for adults. Soft
+    natural light, calm matte color, warm cream walls where applicable, subtle paper grain, realistic
+    mature anatomy, simple uncluttered teaching composition. Single wide horizontal 16:9 panel, the focal
+    interaction and objects fully in the upper two-thirds, lower quarter visually calm for an overlay.
+    No captions, logos, or legible signs. Show hands only where helpful, naturally attached, never extra
+    hands or limbs. Yuki, a 30-year-old Japanese woman, short dark bob, pale-blue blouse, blue-gray outdoor
+    coat if needed, cream tote. Ken, a 31-year-old Japanese man, short black hair, moss-green overshirt,
+    beige T-shirt, charcoal trousers. A warm side-lit apartment fruit table at the end of the afternoon.
+    On separate small shallow dishes are one bright red apple visibly nearest Yuki and one yellow banana
+    nearer Ken. Ken asks and Yuki looks at the apple with a restrained cheerful smile. A calm closing
+    scene, objects separated, uncluttered background, hands away from dishes.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: apartment fruit table
+    time: later in the afternoon
+    character_details:
+    - Yuki, a 30-year-old Japanese woman, short dark bob, pale-blue blouse, blue-gray outdoor coat if
+      needed, cream tote.
+    - Ken, a 31-year-old Japanese man, short black hair, moss-green overshirt, beige T-shirt, charcoal
+      trousers.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans: *id001
+    spoken: なにをたべますか。
+    romaji: nani o tabemasu ka.
+    translation_zh_tw: 你要吃什麼？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: りんご
+      romaji: ringo
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: たべます。
+      romaji: tabemasu.
+    spoken: りんごをたべます。
+    romaji: ringo o tabemasu.
+    translation_zh_tw: 我要吃蘋果。
