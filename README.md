@@ -21,6 +21,7 @@ policy identifies the work as a Japanese self-study project and invites viewers 
 The current library contains Level 0A and 0B books. The Level 1–4 documents describe planned content.
 
 - [Level Start 讀本規劃（100 種場景）](docs/content/level-start-reader-plan.md)
+- [仙台旅遊與藏王滑雪日文特輯](docs/content/sendai-zao-specials-plan.md)
 - [Level 0–4 curriculum framework: 6,400 core books](docs/content/level-0-to-4-curriculum-framework.md)
 - [Level 0 long-term plan: 1,200 books](docs/content/level-0-1200-book-plan.md)
 - [Level 0 master catalog: books 0001–1200](curriculum/level-0/generated/level-0-master.md)
