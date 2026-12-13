@@ -9,6 +9,7 @@
 | S0053–S0057 | 17:09 | 旅館・住宿問題與退房時間 | [日文](S0053-S0057/ja.srt) · [繁中](S0053-S0057/zh-TW.srt) · [章節](S0053-S0057/chapters.txt) |
 | S0058–S0062 | 15:43 | 旅館・加備品、叫車與退房 | [日文](S0058-S0062/ja.srt) · [繁中](S0058-S0062/zh-TW.srt) · [章節](S0058-S0062/chapters.txt) |
 | S0063–S0067 | 15:50 | 餐廳・報訂位、等候和入座 | [日文](S0063-S0067/ja.srt) · [繁中](S0063-S0067/zh-TW.srt) · [章節](S0063-S0067/chapters.txt) |
+| S0073–S0077 | 15:36 | 餐廳・加點與用餐中的請求 | [日文](S0073-S0077/ja.srt) · [繁中](S0073-S0077/zh-TW.srt) · [章節](S0073-S0077/chapters.txt) |
 
 [讀本目錄](../../books/README.md) · [四類旅遊場景](../../docs/content/level-start-reader-plan.md)
 
