@@ -1,0 +1,463 @@
+schema_version: 3
+id: S0051
+batch: batch-s0006
+level: Start
+slug: osouji-o-onegaishimasu
+title: おそうじを おねがいします
+summary_zh_tw: 米娜要請旅館打掃房間。她先向櫃檯開口，再分辨掃把圖案，出門前確認打掃安排，最後回到整理好的客房。
+speakers:
+- narrator
+- mina
+- ken
+- yuki
+vocabulary:
+- surface: おそうじ
+  reading: おそうじ
+  romaji: osōji
+  lemma: お掃除
+  translation_zh_tw: 打掃
+  scene_id: s05
+  spans:
+  - text: おそうじ
+    romaji: osōji
+- surface: カップ
+  reading: かっぷ
+  romaji: kappu
+  lemma: カップ
+  translation_zh_tw: 杯子
+  scene_id: s03
+  spans:
+  - text: カップ
+    romaji: kappu
+    reading: かっぷ
+- surface: へや
+  reading: へや
+  romaji: heya
+  lemma: 部屋
+  translation_zh_tw: 房間
+  scene_id: s01
+  spans:
+  - text: へや
+    romaji: heya
+- surface: ほうき
+  reading: ほうき
+  romaji: hōki
+  lemma: 箒
+  translation_zh_tw: 掃把
+  scene_id: s03
+  spans:
+  - text: ほうき
+    romaji: hōki
+- surface: あさごはん
+  reading: あさごはん
+  romaji: asagohan
+  lemma: 朝ごはん
+  translation_zh_tw: 早餐
+  scene_id: s07
+  spans:
+  - text: あさごはん
+    romaji: asagohan
+- surface: きれい
+  reading: きれい
+  romaji: kirei
+  lemma: きれい
+  translation_zh_tw: 乾淨
+  scene_id: s09
+  spans:
+  - text: きれい
+    romaji: kirei
+lexical_exceptions:
+- lemma: おそうじ
+  reason: 掃把圖案與整理前後的客房對照打掃。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s05
+  - s06
+  - s08
+- lemma: おねがいします
+  reason: 米娜用固定說法請工作人員打掃。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: ほうき
+  reason: 門牌上是清楚的掃把圖案。
+  supporting_scene_ids:
+  - s03
+- lemma: カップ
+  reason: 另一張練習用門牌上是杯子圖案。
+  supporting_scene_ids:
+  - s03
+- lemma: あさごはん
+  reason: 米娜在靠窗的早餐區用餐，順便把客房留給工作人員。
+  supporting_scene_ids:
+  - s06
+  - s07
+- lemma: いく
+  reason: 米娜準備離開房間，往一樓早餐區走。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/S0051/s01.webp
+  visual_zh_tw: 米娜在客房門旁往裡看，床上被子沒摺好，桌面放著一個用過的杯子。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel guest hall and room.
+    The room has one soft rust bedspread, honey-oak door, deep teal chair and one ceramic white cup. A housekeeping
+    card has only an indigo broom pictogram. Morning daylight. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Wide room view from doorway, Mina looking in at rumpled rust bedspread and used white mug
+    on desk. Normal everyday untidiness.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel guest hall and room. The room has one soft rust bedspread, honey-oak door,
+      deep teal chair and one ceramic white cup. A housekeeping card has only an indigo broom pictogram.
+    time: Morning daylight.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: mina
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ミナのへやです。
+    romaji: mina no heya desu.
+    translation_zh_tw: 這是米娜的房間。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: おそうじ
+      romaji: osōji
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: おそうじをおねがいします。
+    romaji: osōji o onegaishimasu.
+    translation_zh_tw: 麻煩幫我打掃房間。
+- id: s02
+  image: images/S0051/s02.webp
+  visual_zh_tw: 米娜站在一樓櫃檯前，向店員提出打掃房間的請求。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel guest hall and room.
+    The room has one soft rust bedspread, honey-oak door, deep teal chair and one ceramic white cup. A housekeeping
+    card has only an indigo broom pictogram. Morning daylight. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt. Calm
+    lobby profile, Mina addresses gray-vested front desk clerk, empty clean reception surface with one small broom
+    tag nearby.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese hotel guest hall and room. The room has one soft rust bedspread, honey-oak door,
+      deep teal chair and one ceramic white cup. A housekeeping card has only an indigo broom pictogram.
+    time: Morning daylight.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: おそうじ
+      romaji: osōji
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: おそうじをおねがいします。
+    romaji: osōji o onegaishimasu.
+    translation_zh_tw: 麻煩幫我打掃房間。
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s03
+  image: images/S0051/s03.webp
+  visual_zh_tw: 椅背旁的檯面放著兩張門牌，一張有掃把圖示，另一張只有杯子圖示。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel guest hall and room.
+    The room has one soft rust bedspread, honey-oak door, deep teal chair and one ceramic white cup. A housekeeping
+    card has only an indigo broom pictogram. Morning daylight. Clean split options on a neutral oak counter, indigo
+    broom tag and pale blue cup tag, each held only by a plain hook, no wording.
+  continuity:
+    characters: []
+    location: Fictional Japanese hotel guest hall and room. The room has one soft rust bedspread, honey-oak door,
+      deep teal chair and one ceramic white cup. A housekeeping card has only an indigo broom pictogram.
+    time: Morning daylight.
+    character_details: []
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ほうき
+      romaji: hōki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ほうきです。
+    romaji: hōki desu.
+    translation_zh_tw: 是掃把。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: カップ
+      romaji: kappu
+      reading: かっぷ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: かっぷです。
+    romaji: kappu desu.
+    translation_zh_tw: 是杯子。
+- id: s04
+  image: images/S0051/s04.webp
+  visual_zh_tw: 米娜把掃把圖案門牌掛到房門把手上，旅館工作人員站在旁邊。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel guest hall and room.
+    The room has one soft rust bedspread, honey-oak door, deep teal chair and one ceramic white cup. A housekeeping
+    card has only an indigo broom pictogram. Morning daylight. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, Japanese woman with short ink-black hair, dark teal staff cardigan and white shirt.
+    Room corridor. Mina turns to Yuki while holding the small indigo broom hangtag on door handle raised above lower
+    third, cup tag absent.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese hotel guest hall and room. The room has one soft rust bedspread, honey-oak door,
+      deep teal chair and one ceramic white cup. A housekeeping card has only an indigo broom pictogram.
+    time: Morning daylight.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese woman with short ink-black hair, dark teal staff cardigan and white shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: おそうじ
+      romaji: osōji
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: おそうじをおねがいします。
+    romaji: osōji o onegaishimasu.
+    translation_zh_tw: 麻煩幫我打掃房間。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: おそうじ
+      romaji: osōji
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: はい、おそうじですね。
+    romaji: hai, osōji desu ne.
+    translation_zh_tw: 好的，要打掃房間。
+- id: s05
+  image: images/S0051/s05.webp
+  visual_zh_tw: 工作人員從走廊推來備品車，車上看得見摺好的床單和清潔布。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel guest hall and room.
+    The room has one soft rust bedspread, honey-oak door, deep teal chair and one ceramic white cup. A housekeeping
+    card has only an indigo broom pictogram. Morning daylight. Yuki, Japanese woman with short ink-black hair, dark
+    teal staff cardigan and white shirt. Realistic slim hotel linen cart arriving along empty wooden corridor, folded
+    ivory linen on upper shelf and single small plain cleaning cloth. Yuki pushes cart safely.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional Japanese hotel guest hall and room. The room has one soft rust bedspread, honey-oak door,
+      deep teal chair and one ceramic white cup. A housekeeping card has only an indigo broom pictogram.
+    time: Morning daylight.
+    character_details:
+    - Yuki, Japanese woman with short ink-black hair, dark teal staff cardigan and white shirt.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: おそうじ
+      romaji: osōji
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おそうじです。
+    romaji: osōji desu.
+    translation_zh_tw: 要開始打掃了。
+- id: s06
+  image: images/S0051/s06.webp
+  visual_zh_tw: 米娜在房門口向工作人員再說一次請求，身上背著出門用的小包。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel guest hall and room.
+    The room has one soft rust bedspread, honey-oak door, deep teal chair and one ceramic white cup. A housekeeping
+    card has only an indigo broom pictogram. Morning daylight. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, Japanese woman with short ink-black hair, dark teal staff cardigan and white shirt.
+    Check-in at room doorway pre-cleaning, Mina with a small teal day bag and staff now next to linen cart, clear
+    eye contact. Room still rumpled behind.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese hotel guest hall and room. The room has one soft rust bedspread, honey-oak door,
+      deep teal chair and one ceramic white cup. A housekeeping card has only an indigo broom pictogram.
+    time: Morning daylight.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, Japanese woman with short ink-black hair, dark teal staff cardigan and white shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: おそうじ
+      romaji: osōji
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: おそうじをおねがいします。
+    romaji: osōji o onegaishimasu.
+    translation_zh_tw: 麻煩幫我打掃房間。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: あさごはん
+      romaji: asagohan
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: あさごはんにいきます。
+    romaji: asagohan ni ikimasu.
+    translation_zh_tw: 我去吃早餐。
+- id: s07
+  image: images/S0051/s07.webp
+  visual_zh_tw: 米娜離開客房往一樓走，沿途可見靠窗的餐桌。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel guest hall and room.
+    The room has one soft rust bedspread, honey-oak door, deep teal chair and one ceramic white cup. A housekeeping
+    card has only an indigo broom pictogram. Morning daylight. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. From staircase rail, Mina walks toward cozy breakfast room; distant place setting with
+    tray and warm sun through windows. No room shown.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel guest hall and room. The room has one soft rust bedspread, honey-oak door,
+      deep teal chair and one ceramic white cup. A housekeeping card has only an indigo broom pictogram.
+    time: Morning daylight.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: あさごはん
+      romaji: asagohan
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あさごはんです。
+    romaji: asagohan desu.
+    translation_zh_tw: 吃早餐了。
+- id: s08
+  image: images/S0051/s08.webp
+  visual_zh_tw: 工作人員正要推車進房，在門上看見明確的掃把圖示。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel guest hall and room.
+    The room has one soft rust bedspread, honey-oak door, deep teal chair and one ceramic white cup. A housekeeping
+    card has only an indigo broom pictogram. Morning daylight. Yuki, Japanese woman with short ink-black hair, dark
+    teal staff cardigan and white shirt. Prediction shot. Mina's doorway in corner, broom placard prominently high
+    and staff enters with linen cart. Do not show Mina in this shot.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional Japanese hotel guest hall and room. The room has one soft rust bedspread, honey-oak door,
+      deep teal chair and one ceramic white cup. A housekeeping card has only an indigo broom pictogram.
+    time: Morning daylight.
+    character_details:
+    - Yuki, Japanese woman with short ink-black hair, dark teal staff cardigan and white shirt.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: おそうじ
+      romaji: osōji
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: おそうじをおねがいします。
+    romaji: osōji o onegaishimasu.
+    translation_zh_tw: 麻煩幫我打掃房間。
+- id: s09
+  image: images/S0051/s09.webp
+  visual_zh_tw: 米娜走回客房，床罩摺得平整，原來的白杯子已經收好。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel guest hall and room.
+    The room has one soft rust bedspread, honey-oak door, deep teal chair and one ceramic white cup. A housekeeping
+    card has only an indigo broom pictogram. Morning daylight. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Same wide room angle as opening with bed now neatly made, clear desk and Mina returning
+    and smiling, morning sunlight.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel guest hall and room. The room has one soft rust bedspread, honey-oak door,
+      deep teal chair and one ceramic white cup. A housekeeping card has only an indigo broom pictogram.
+    time: Morning daylight.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: きれい
+      romaji: kirei
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きれいです。
+    romaji: kirei desu.
+    translation_zh_tw: 好乾淨。

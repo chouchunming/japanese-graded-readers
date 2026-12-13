@@ -1,0 +1,692 @@
+schema_version: 3
+id: S0044
+level: Start
+batch: batch-s0005
+slug: heya-wa-nangai
+title: へやは なんがいですか
+summary_zh_tw: 米娜問房間在幾樓，從櫃檯、電梯和走廊辨認樓層，找到三樓的 307 號房。所有樓層和房號均為日文練習用例。
+speakers:
+- mina
+- ken
+- yuki
+vocabulary:
+- surface: へや
+  reading: へや
+  romaji: heya
+  lemma: 部屋
+  translation_zh_tw: 房間
+  scene_id: s01
+  spans:
+  - text: へや
+    romaji: heya
+    space_after: false
+- surface: なんがい
+  reading: なんがい
+  romaji: nangai
+  lemma: 何階
+  translation_zh_tw: 幾樓
+  scene_id: s02
+  spans:
+  - text: なんがい
+    romaji: nangai
+    space_after: false
+- surface: 3がい
+  reading: さんがい
+  romaji: sangai
+  lemma: 三階
+  translation_zh_tw: 三樓
+  scene_id: s06
+  spans:
+  - text: 3がい
+    romaji: sangai
+    space_after: false
+    reading: さんがい
+- surface: カード
+  reading: かーど
+  romaji: kādo
+  lemma: カード
+  translation_zh_tw: 卡片
+  scene_id: s03
+  spans:
+  - text: カード
+    romaji: kādo
+    space_after: false
+    reading: かーど
+- surface: 307ごうしつ
+  reading: さんまるななごうしつ
+  romaji: sanmarunana gōshitsu
+  lemma: 三〇七号室
+  translation_zh_tw: 307 號房
+  scene_id: s08
+  spans:
+  - text: '307'
+    romaji: sanmarunana
+    space_after: true
+    reading: さんまるなな
+  - text: ごうしつ
+    romaji: gōshitsu
+    space_after: false
+- surface: エレベーター
+  reading: えれべーたー
+  romaji: erebētā
+  lemma: エレベーター
+  translation_zh_tw: 電梯
+  scene_id: s05
+  spans:
+  - text: エレベーター
+    romaji: erebētā
+    space_after: false
+    reading: えれべーたー
+lexical_exceptions:
+- lemma: なんがい
+  reason: 店員、樓層卡、電梯和走廊都提示要問樓層。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s07
+- lemma: かい
+  reason: 二樓和三樓分別以樓層標記提示。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+  - s09
+- lemma: がい
+  reason: 答句中的三樓讀作さんがい，對照 3F 標示。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+  - s09
+- lemma: カード
+  reason: 房卡和卡套在櫃檯以及電梯前清楚可見。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s04
+- lemma: ごうしつ
+  reason: 房卡套的 307 和房門牌互相對照。
+  supporting_scene_ids:
+  - s03
+  - s08
+- lemma: エレベーター
+  reason: 在電梯前和轎廂內看到同一部電梯。
+  supporting_scene_ids:
+  - s04
+  - s05
+- lemma: みる
+  reason: 店員請米娜看卡片和練習樓層牌。
+  supporting_scene_ids:
+  - s02
+  - s03
+scenes:
+- id: s01
+  image: images/S0044/s01.webp
+  visual_zh_tw: 米娜到櫃檯拿房卡，站在店員前先問房間的樓層。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, caramel coat over ivory top, navy trousers, muted blue suitcase when in transit. Ken, adult Japanese male hotel worker,
+    short black hair, charcoal suit with a teal waistcoat. A fictional unbranded modern Japanese business hotel, cream walls, white
+    oak and teal details. Any hours, room numbers, example password or directions are for the story. Hotel reception desk, Mina
+    and Ken with one teal key card in pale sleeve on ledge.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Hotel reception lobby, elevator and an invented third-floor guest corridor
+    time: afternoon
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, caramel coat over ivory top, navy trousers, muted blue suitcase
+      when in transit.
+    - Ken, adult Japanese male hotel worker, short black hair, charcoal suit with a teal waistcoat.
+    location_details:
+    - A fictional unbranded modern Japanese business hotel, cream walls, white oak and teal details. Any hours, room numbers, example
+      password or directions are for the story.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: へや
+      romaji: Heya
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんがい
+      romaji: nangai
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: へやはなんがいですか。
+    romaji: Heya wa nangai desu ka.
+    translation_zh_tw: 房間在幾樓？
+  - id: s01-l02
+    speaker: ken
+    spans:
+    - text: 3がい
+      romaji: Sangai
+      space_after: true
+      reading: さんがい
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: さんがいです。
+    romaji: Sangai desu.
+    translation_zh_tw: 在三樓。
+- id: s02
+  image: images/S0044/s02.webp
+  visual_zh_tw: 木牆上的大樓層牌有簡單的 2F 和 3F。店員在牌子旁回答。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, caramel coat over ivory top, navy trousers, muted blue suitcase when in transit. Ken, adult Japanese male hotel worker,
+    short black hair, charcoal suit with a teal waistcoat. A fictional unbranded modern Japanese business hotel, cream walls, white
+    oak and teal details. Any hours, room numbers, example password or directions are for the story. Front-facing floor information
+    plate, 2F and 3F marked, 3F highlighted, worker and guest nearby.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Hotel reception lobby, elevator and an invented third-floor guest corridor
+    time: afternoon
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, caramel coat over ivory top, navy trousers, muted blue suitcase
+      when in transit.
+    - Ken, adult Japanese male hotel worker, short black hair, charcoal suit with a teal waistcoat.
+    location_details:
+    - A fictional unbranded modern Japanese business hotel, cream walls, white oak and teal details. Any hours, room numbers, example
+      password or directions are for the story.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: へや
+      romaji: Heya
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんがい
+      romaji: nangai
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: へやはなんがいですか。
+    romaji: Heya wa nangai desu ka.
+    translation_zh_tw: 房間在幾樓？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: 3がい
+      romaji: sangai
+      space_after: true
+      reading: さんがい
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みて
+      romaji: mite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+      space_after: false
+    spoken: はい、さんがいです。ここをみてください。
+    romaji: Hai, sangai desu. koko o mite kudasai.
+    translation_zh_tw: 在三樓。請看這裡。
+- id: s03
+  image: images/S0044/s03.webp
+  visual_zh_tw: 直立的房卡套上有清楚的「3F」「307」，房卡從旁邊露出。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional unbranded modern Japanese business hotel,
+    cream walls, white oak and teal details. Any hours, room numbers, example password or directions are for the story. Ivory key
+    sleeve displays 3F and 307 in its flat cream front. One teal keycard peeks out.
+  continuity:
+    characters: []
+    location: Hotel reception lobby, elevator and an invented third-floor guest corridor
+    time: afternoon
+    character_details: []
+    location_details:
+    - A fictional unbranded modern Japanese business hotel, cream walls, white oak and teal details. Any hours, room numbers, example
+      password or directions are for the story.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: カード
+      romaji: Kādo
+      space_after: true
+      reading: かーど
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みて
+      romaji: mite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+      space_after: false
+    spoken: かーどをみてください。
+    romaji: Kādo o mite kudasai.
+    translation_zh_tw: 請看房卡。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: 3がい
+      romaji: Sangai
+      space_after: true
+      reading: さんがい
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: '307'
+      romaji: sanmarunana
+      space_after: true
+      reading: さんまるなな
+    - text: ごうしつ
+      romaji: gōshitsu
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: false
+    spoken: さんがいのさんまるななごうしつですね。
+    romaji: Sangai no sanmarunana gōshitsu desu ne.
+    translation_zh_tw: 是三樓的 307 號房，對吧？
+- id: s04
+  image: images/S0044/s04.webp
+  visual_zh_tw: 電梯前，米娜和優希看著房卡套再確認。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, caramel coat over ivory top, navy trousers, muted blue suitcase when in transit. Yuki, adult Japanese female traveler
+    with short black bob, pale lavender jacket and beige trousers. A fictional unbranded modern Japanese business hotel, cream
+    walls, white oak and teal details. Any hours, room numbers, example password or directions are for the story. Mina and Yuki
+    in elevator vestibule matching documented floor to key sleeve, faces high.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Hotel reception lobby, elevator and an invented third-floor guest corridor
+    time: afternoon
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, caramel coat over ivory top, navy trousers, muted blue suitcase
+      when in transit.
+    - Yuki, adult Japanese female traveler with short black bob, pale lavender jacket and beige trousers.
+    location_details:
+    - A fictional unbranded modern Japanese business hotel, cream walls, white oak and teal details. Any hours, room numbers, example
+      password or directions are for the story.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: へや
+      romaji: Heya
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんがい
+      romaji: nangai
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: へやはなんがいですか。
+    romaji: Heya wa nangai desu ka.
+    translation_zh_tw: 房間在幾樓？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: 3がい
+      romaji: Sangai
+      space_after: true
+      reading: さんがい
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: エレベーター
+      romaji: Erebētā
+      space_after: true
+      reading: えれべーたー
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗ります。
+      romaji: norimasu.
+      space_after: false
+      reading: のります
+    spoken: さんがいです。えれべーたーにのります。
+    romaji: Sangai desu. Erebētā ni norimasu.
+    translation_zh_tw: 在三樓。來搭電梯吧。
+- id: s05
+  image: images/S0044/s05.webp
+  visual_zh_tw: 電梯轎廂內的顯示器亮著 2F，兩人站在一旁等。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, caramel coat over ivory top, navy trousers, muted blue suitcase when in transit. Yuki, adult Japanese female traveler
+    with short black bob, pale lavender jacket and beige trousers. A fictional unbranded modern Japanese business hotel, cream
+    walls, white oak and teal details. Any hours, room numbers, example password or directions are for the story. Inside cabin,
+    muted teal rectangular LED display to be typeset 2F, coherent two traveler silhouettes.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Hotel reception lobby, elevator and an invented third-floor guest corridor
+    time: afternoon
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, caramel coat over ivory top, navy trousers, muted blue suitcase
+      when in transit.
+    - Yuki, adult Japanese female traveler with short black bob, pale lavender jacket and beige trousers.
+    location_details:
+    - A fictional unbranded modern Japanese business hotel, cream walls, white oak and teal details. Any hours, room numbers, example
+      password or directions are for the story.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: いま
+      romaji: Ima
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 2かい
+      romaji: nikai
+      space_after: true
+      reading: にかい
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: いまはにかいです。
+    romaji: Ima wa nikai desu.
+    translation_zh_tw: 現在在二樓。
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: まだ
+      romaji: Mada
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: false
+    spoken: まだですね。
+    romaji: Mada desu ne.
+    translation_zh_tw: 還沒到呢。
+- id: s06
+  image: images/S0044/s06.webp
+  visual_zh_tw: 電梯門打開，外面牆牌寫著 3F；米娜和優希往走廊走。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, caramel coat over ivory top, navy trousers, muted blue suitcase when in transit. Yuki, adult Japanese female traveler
+    with short black bob, pale lavender jacket and beige trousers. A fictional unbranded modern Japanese business hotel, cream
+    walls, white oak and teal details. Any hours, room numbers, example password or directions are for the story. View from inside
+    open cabin as women step toward hall marked 3F on a flat wall plaque.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Hotel reception lobby, elevator and an invented third-floor guest corridor
+    time: afternoon
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, caramel coat over ivory top, navy trousers, muted blue suitcase
+      when in transit.
+    - Yuki, adult Japanese female traveler with short black bob, pale lavender jacket and beige trousers.
+    location_details:
+    - A fictional unbranded modern Japanese business hotel, cream walls, white oak and teal details. Any hours, room numbers, example
+      password or directions are for the story.
+  lines:
+  - id: s06-l01
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: 3がい
+      romaji: sangai
+      space_after: true
+      reading: さんがい
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はい、さんがいです。
+    romaji: Hai, sangai desu.
+    translation_zh_tw: 嗯，三樓到了。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 降ります。
+      romaji: orimasu.
+      space_after: false
+      reading: おります
+    spoken: ここでおります。
+    romaji: Koko de orimasu.
+    translation_zh_tw: 我們在這裡下電梯。
+- id: s07
+  image: images/S0044/s07.webp
+  visual_zh_tw: 三樓走廊轉角，兩人站在樓層目錄旁最後確認。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, caramel coat over ivory top, navy trousers, muted blue suitcase when in transit. Yuki, adult Japanese female traveler
+    with short black bob, pale lavender jacket and beige trousers. A fictional unbranded modern Japanese business hotel, cream
+    walls, white oak and teal details. Any hours, room numbers, example password or directions are for the story. Corridor close
+    side view of the women, small ivory wall directory label 3F and 307 with pointer.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Hotel reception lobby, elevator and an invented third-floor guest corridor
+    time: afternoon
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, caramel coat over ivory top, navy trousers, muted blue suitcase
+      when in transit.
+    - Yuki, adult Japanese female traveler with short black bob, pale lavender jacket and beige trousers.
+    location_details:
+    - A fictional unbranded modern Japanese business hotel, cream walls, white oak and teal details. Any hours, room numbers, example
+      password or directions are for the story.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: へや
+      romaji: Heya
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんがい
+      romaji: nangai
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: false
+    spoken: へやはなんがいですか。
+    romaji: Heya wa nangai desu ka.
+    translation_zh_tw: 房間在幾樓？
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: 3がい
+      romaji: Sangai
+      space_after: true
+      reading: さんがい
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: さんがいです。ここです。
+    romaji: Sangai desu. koko desu.
+    translation_zh_tw: 在三樓，就是這一層。
+- id: s08
+  image: images/S0044/s08.webp
+  visual_zh_tw: 門旁標牌寫著 307，米娜拿淺藍房卡站在門口。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, caramel coat over ivory top, navy trousers, muted blue suitcase when in transit. A fictional unbranded modern Japanese
+    business hotel, cream walls, white oak and teal details. Any hours, room numbers, example password or directions are for the
+    story. High frontal cream 307 room plaque on oak slab, Mina by door with teal keycard.
+  continuity:
+    characters:
+    - mina
+    location: Hotel reception lobby, elevator and an invented third-floor guest corridor
+    time: afternoon
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, caramel coat over ivory top, navy trousers, muted blue suitcase
+      when in transit.
+    location_details:
+    - A fictional unbranded modern Japanese business hotel, cream walls, white oak and teal details. Any hours, room numbers, example
+      password or directions are for the story.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: '307'
+      romaji: Sanmarunana
+      space_after: true
+      reading: さんまるなな
+    - text: ごうしつ
+      romaji: gōshitsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: さんまるななごうしつです。
+    romaji: Sanmarunana gōshitsu desu.
+    translation_zh_tw: 是 307 號房。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここがわたしのへやです。
+    romaji: Koko ga watashi no heya desu.
+    translation_zh_tw: 這是我的房間。
+- id: s09
+  image: images/S0044/s09.webp
+  visual_zh_tw: 米娜和優希走進房間，窗和床在房間裡清楚可見。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark brown shoulder-length
+    hair, caramel coat over ivory top, navy trousers, muted blue suitcase when in transit. Yuki, adult Japanese female traveler
+    with short black bob, pale lavender jacket and beige trousers. A fictional unbranded modern Japanese business hotel, cream
+    walls, white oak and teal details. Any hours, room numbers, example password or directions are for the story. From inside a
+    hotel guest room, quiet wide closing view, Mina with blue suitcase and Yuki at the threshold.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Hotel reception lobby, elevator and an invented third-floor guest corridor
+    time: afternoon
+    character_details:
+    - Mina, adult Japanese woman, dark brown shoulder-length hair, caramel coat over ivory top, navy trousers, muted blue suitcase
+      when in transit.
+    - Yuki, adult Japanese female traveler with short black bob, pale lavender jacket and beige trousers.
+    location_details:
+    - A fictional unbranded modern Japanese business hotel, cream walls, white oak and teal details. Any hours, room numbers, example
+      password or directions are for the story.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: へや
+      romaji: Heya
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      space_after: false
+      reading: はいります
+    spoken: へやにはいります。
+    romaji: Heya ni hairimasu.
+    translation_zh_tw: 我們進房間吧。
+  - id: s09-l02
+    speaker: yuki
+    spans:
+    - text: いい
+      romaji: Ii
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: false
+    spoken: いいへやですね。
+    romaji: Ii heya desu ne.
+    translation_zh_tw: 房間很不錯呢。

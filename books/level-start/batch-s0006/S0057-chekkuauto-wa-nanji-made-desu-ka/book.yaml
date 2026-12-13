@@ -1,0 +1,658 @@
+schema_version: 3
+id: S0057
+batch: batch-s0006
+level: Start
+slug: chekkuauto-wa-nanji-made-desu-ka
+title: チェックアウトは なんじまでですか
+summary_zh_tw: 米娜問旅館最晚幾點退房。她看到期限是十點，比對當下時間，先吃早餐再收行李，最後交回房卡。時刻都是情境練習用。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: チェックアウト
+  reading: ちぇっくあうと
+  romaji: chekku auto
+  lemma: チェックアウト
+  translation_zh_tw: 退房
+  scene_id: s02
+  spans:
+  - text: チェック
+    romaji: chekku
+    reading: ちぇっく
+    space_after: true
+  - text: アウト
+    romaji: auto
+    reading: あうと
+- surface: なんじ
+  reading: なんじ
+  romaji: nanji
+  lemma: 何時
+  translation_zh_tw: 幾點
+  scene_id: s02
+  spans:
+  - text: なんじ
+    romaji: nanji
+- surface: まで
+  reading: まで
+  romaji: made
+  lemma: まで
+  translation_zh_tw: 到……為止
+  scene_id: s03
+  spans:
+  - text: まで
+    romaji: made
+- surface: 10時
+  reading: じゅうじ
+  romaji: jūji
+  lemma: 十時
+  translation_zh_tw: 十點
+  scene_id: s03
+  spans:
+  - text: 10時
+    romaji: jūji
+    reading: じゅうじ
+- surface: あさごはん
+  reading: あさごはん
+  romaji: asagohan
+  lemma: 朝ご飯
+  translation_zh_tw: 早餐
+  scene_id: s05
+  spans:
+  - text: あさごはん
+    romaji: asagohan
+- surface: カード
+  reading: かーど
+  romaji: kādo
+  lemma: カード
+  translation_zh_tw: 房卡
+  scene_id: s09
+  spans:
+  - text: カード
+    romaji: kādo
+    reading: かーど
+lexical_exceptions:
+- lemma: チェックアウト
+  reason: 退房牌和交回房卡提示。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s08
+  - s09
+- lemma: あさごはん
+  reason: 旅館早餐桌上有飯、味噌湯和魚。
+  supporting_scene_ids:
+  - s05
+- lemma: もどります
+  reason: 早餐後米娜回原房間收行李。
+  supporting_scene_ids:
+  - s06
+- lemma: しめる
+  reason: 米娜拉上橘色行李箱的拉鍊。
+  supporting_scene_ids:
+  - s07
+- lemma: カード
+  reason: 退房時把灰色房卡放在木盤。
+  supporting_scene_ids:
+  - s09
+- lemma: おねがいします
+  reason: 米娜交還房卡，請櫃檯辦退房。
+  supporting_scene_ids:
+  - s09
+- lemma: ホテル
+  reason: 從同一旅館的玻璃門離開。
+  supporting_scene_ids:
+  - s10
+- lemma: ありがとうございました
+  reason: 米娜向櫃檯道謝後離開。
+  supporting_scene_ids:
+  - s10
+scenes:
+- id: s01
+  image: images/S0057/s01.webp
+  visual_zh_tw: 早上的光照進旅館房間，米娜站在橘色行李箱和摺好的衣服前想著退房時間。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Morning in hotel room,
+    Mina and her packed orange luggage near sunny window, no clock yet.
+  continuity:
+    characters:
+    - mina
+    location: Hotel guestroom
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: あさ
+      romaji: asa
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あさです。
+    romaji: asa desu.
+    translation_zh_tw: 是早上。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: チェックアウト
+      romaji: chekkuauto
+      reading: ちぇっくあうと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ちぇっくあうとはなんじまでですか。
+    romaji: chekkuauto wa nanji made desu ka.
+    translation_zh_tw: 最晚幾點退房？
+- id: s02
+  image: images/S0057/s02.webp
+  visual_zh_tw: 米娜在櫃檯詢問，桌上小牌寫著チェックアウト與 10:00。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Receptionist explains
+    the original illustrated sign with exact チェックアウト and 10:00.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Hotel reception
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: チェックアウト
+      romaji: chekkuauto
+      reading: ちぇっくあうと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ちぇっくあうとはなんじまでですか。
+    romaji: chekkuauto wa nanji made desu ka.
+    translation_zh_tw: 最晚幾點退房？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: 10時
+      romaji: jūji
+      reading: じゅうじ
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じゅうじまでです。
+    romaji: jūji made desu.
+    translation_zh_tw: 最晚十點。
+- id: s03
+  image: images/S0057/s03.webp
+  visual_zh_tw: 近看同一張退房牌，上面明確寫著 10:00，米娜望向牌面。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Close original checkout
+    hours sign チェックアウト then 10:00.
+  continuity:
+    characters:
+    - mina
+    location: Hotel reception sign
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: チェックアウト
+      romaji: chekkuauto
+      reading: ちぇっくあうと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ちぇっくあうとはなんじまでですか。
+    romaji: chekkuauto wa nanji made desu ka.
+    translation_zh_tw: 最晚幾點退房？
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 10時
+      romaji: jūji
+      reading: じゅうじ
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じゅうじまでです。
+    romaji: jūji made desu.
+    translation_zh_tw: 最晚十點。
+- id: s04
+  image: images/S0057/s04.webp
+  visual_zh_tw: 回房間看時鐘，目前是 08:00。米娜看到距離十點還早。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Mina compares the cream
+    room clock reading 08:00 to the known deadline.
+  continuity:
+    characters:
+    - mina
+    location: Guestroom clock
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: チェックアウト
+      romaji: chekkuauto
+      reading: ちぇっくあうと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ちぇっくあうとはなんじまでですか。
+    romaji: chekkuauto wa nanji made desu ka.
+    translation_zh_tw: 最晚幾點退房？
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: いま
+      romaji: ima
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 8時
+      romaji: hachiji
+      reading: はちじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いまははちじです。
+    romaji: ima wa hachiji desu.
+    translation_zh_tw: 現在八點。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: じかん
+      romaji: jikan
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まだじかんがあります。
+    romaji: mada jikan ga arimasu.
+    translation_zh_tw: 還有時間。
+- id: s05
+  image: images/S0057/s05.webp
+  visual_zh_tw: 米娜坐在旅館早餐桌前，托盤裡有飯、湯、魚和茶。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Mina has a simple Japanese
+    breakfast with traditional food at a quiet table.
+  continuity:
+    characters:
+    - mina
+    location: Hotel breakfast room
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: あさごはん
+      romaji: asagohan
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: たべます。
+      romaji: tabemasu.
+    spoken: あさごはんをたべます。
+    romaji: asagohan o tabemasu.
+    translation_zh_tw: 米娜吃早餐。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: さかな
+      romaji: sakana
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: さかなもあります。
+    romaji: sakana mo arimasu.
+    translation_zh_tw: 還有魚。
+- id: s06
+  image: images/S0057/s06.webp
+  visual_zh_tw: 吃完早餐，米娜走過大廳時鐘，上面顯示 09:30。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. After breakfast Mina checks
+    the lobby clock now at 09:30.
+  continuity:
+    characters:
+    - mina
+    location: Hotel lobby clock
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: いま
+      romaji: ima
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 9時半
+      romaji: kujihan
+      reading: くじはん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いまはくじはんです。
+    romaji: ima wa kujihan desu.
+    translation_zh_tw: 現在九點半。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: もどります。
+      romaji: modorimasu.
+    spoken: へやにもどります。
+    romaji: heya ni modorimasu.
+    translation_zh_tw: 米娜回房間。
+- id: s07
+  image: images/S0057/s07.webp
+  visual_zh_tw: 回到房間，米娜把床上的橘色行李箱拉鍊拉好。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Mina closes the orange
+    carry-on on the raised end of the bed.
+  continuity:
+    characters:
+    - mina
+    location: Hotel guestroom
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: しめます。
+      romaji: shimemasu.
+    spoken: かばんをしめます。
+    romaji: kaban o shimemasu.
+    translation_zh_tw: 米娜把行李箱關好。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: これをもっていきます。
+    romaji: kore o motte ikimasu.
+    translation_zh_tw: 她帶著行李出門。
+- id: s08
+  image: images/S0057/s08.webp
+  visual_zh_tw: 米娜帶行李到櫃檯，再確認一次，旁邊的時鐘顯示 09:45。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Mina is back at reception
+    with luggage when the desk clock reads 09:45.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Hotel reception clock
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: チェックアウト
+      romaji: chekkuauto
+      reading: ちぇっくあうと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ちぇっくあうとはなんじまでですか。
+    romaji: chekkuauto wa nanji made desu ka.
+    translation_zh_tw: 最晚幾點退房？
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: 10時
+      romaji: jūji
+      reading: じゅうじ
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じゅうじまでです。
+    romaji: jūji made desu.
+    translation_zh_tw: 最晚十點。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: いま
+      romaji: ima
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 9時45分
+      romaji: kujiyonjūgofun
+      reading: くじよんじゅうごふん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いまはくじよんじゅうごふんです。
+    romaji: ima wa kujiyonjūgofun desu.
+    translation_zh_tw: 現在九點四十五分。
+- id: s09
+  image: images/S0057/s09.webp
+  visual_zh_tw: 米娜把灰色房卡放在櫃檯的淺盤上，身旁是橘色行李箱。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. The returned gray room
+    key card rests in a high tray at the reception during checkout.
+  continuity:
+    characters:
+    - mina
+    location: Hotel checkout desk
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: カード
+      romaji: kādo
+      reading: かーど
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: かーどです。
+    romaji: kādo desu.
+    translation_zh_tw: 這是房卡。
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: チェックアウト
+      romaji: chekkuauto
+      reading: ちぇっくあうと
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: ちぇっくあうとをおねがいします。
+    romaji: chekkuauto o onegaishimasu.
+    translation_zh_tw: 麻煩幫我退房。
+- id: s10
+  image: images/S0057/s10.webp
+  visual_zh_tw: 米娜拉著行李從早晨有日光的玻璃門走出去，向櫃檯道謝。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Mina leaves through the
+    hotel entrance with her orange carry-on in bright morning sun.
+  continuity:
+    characters:
+    - mina
+    location: Hotel entrance
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s10-l01
+    speaker: mina
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございました。
+      romaji: gozaimashita.
+    spoken: ありがとうございました。
+    romaji: arigatō gozaimashita.
+    translation_zh_tw: 謝謝您。
+  - id: s10-l02
+    speaker: narrator
+    spans:
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: でます。
+      romaji: demasu.
+    spoken: ホテルをでます。
+    romaji: hoteru o demasu.
+    translation_zh_tw: 米娜離開旅館。

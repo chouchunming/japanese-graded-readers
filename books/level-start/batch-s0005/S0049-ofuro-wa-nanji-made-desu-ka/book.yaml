@@ -1,0 +1,534 @@
+schema_version: 3
+id: S0049
+batch: batch-s0005
+level: Start
+slug: ofuro-wa-nanji-made-desu-ka
+title: おふろは なんじまでですか
+summary_zh_tw: 晚上八點，米娜要先問清楚浴場幾點關。她用旅館外廊的蒸氣圖案和九點時鐘辨認浴場，九點後看到入口關閉。書中的時刻只供練習。
+speakers:
+- narrator
+- mina
+- ken
+vocabulary:
+- surface: おふろ
+  reading: おふろ
+  romaji: ofuro
+  lemma: お風呂
+  translation_zh_tw: 浴場
+  scene_id: s04
+  spans:
+  - text: おふろ
+    romaji: ofuro
+- surface: なんじ
+  reading: なんじ
+  romaji: nanji
+  lemma: 何時
+  translation_zh_tw: 幾點
+  scene_id: s02
+  spans:
+  - text: なんじ
+    romaji: nanji
+- surface: まで
+  reading: まで
+  romaji: made
+  lemma: まで
+  translation_zh_tw: 到……為止
+  scene_id: s06
+  spans:
+  - text: まで
+    romaji: made
+- surface: はちじ
+  reading: はちじ
+  romaji: hachiji
+  lemma: 八時
+  translation_zh_tw: 八點
+  scene_id: s03
+  spans:
+  - text: はちじ
+    romaji: hachiji
+- surface: くじ
+  reading: くじ
+  romaji: kuji
+  lemma: 九時
+  translation_zh_tw: 九點
+  scene_id: s08
+  spans:
+  - text: くじ
+    romaji: kuji
+- surface: へや
+  reading: へや
+  romaji: heya
+  lemma: 部屋
+  translation_zh_tw: 房間
+  scene_id: s01
+  spans:
+  - text: へや
+    romaji: heya
+lexical_exceptions:
+- lemma: おふろ
+  reason: 乾區外門以靛色蒸氣圖案標示浴場。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s05
+  - s06
+  - s08
+- lemma: なんじ
+  reason: 鐘面提示用時間回答。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: はちじ
+  reason: 當下時間以八點鐘面呈現。
+  supporting_scene_ids:
+  - s03
+- lemma: くじ
+  reason: 示範閉門時間以九點鐘面呈現。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: もどる
+  reason: 米娜離開休息區、沿走廊回客房。
+  supporting_scene_ids:
+  - s09
+- lemma: カード
+  reason: 米娜拿著只有蒸氣圖案的小卡。
+  supporting_scene_ids:
+  - s01
+- lemma: いく
+  reason: 米娜拿毛巾朝浴場外門前進。
+  supporting_scene_ids:
+  - s05
+- lemma: のむ
+  reason: 米娜把一杯水拿到嘴邊。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/S0049/s01.webp
+  visual_zh_tw: 米娜站在客房門邊，拿著旅館印有三道蒸氣的小卡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn with a public bath
+    marked by a dark indigo steam pictogram. Only depict dry lobby and corridors, people fully dressed, no occupied
+    bath or actual posted times. Early evening warm indoor light. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Mina at a guest-room door with a small folded towel under her arm and ivory bath
+    pictogram card high in frame.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese inn with a public bath marked by a dark indigo steam pictogram. Only depict dry
+      lobby and corridors, people fully dressed, no occupied bath or actual posted times.
+    time: Early evening warm indoor light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: おふろ
+      romaji: ofuro
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カード
+      romaji: kādo
+      reading: かーど
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おふろのかーどです。
+    romaji: ofuro no kādo desu.
+    translation_zh_tw: 這是浴場的小卡。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: おふろ
+      romaji: ofuro
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: おふろはなんじまでですか。
+    romaji: ofuro wa nanji made desu ka.
+    translation_zh_tw: 浴場開到幾點？
+- id: s02
+  image: images/S0049/s02.webp
+  visual_zh_tw: 櫃檯前，米娜出示蒸氣圖案小卡，店員指向九點的示範鐘。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn with a public bath
+    marked by a dark indigo steam pictogram. Only depict dry lobby and corridors, people fully dressed, no occupied
+    bath or actual posted times. Early evening warm indoor light. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt.
+    Reception two-shot, Ken indicates fictional wall clock exactly 9:00, large above attendants' eyelines, with
+    indigo steam pictogram beside it.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese inn with a public bath marked by a dark indigo steam pictogram. Only depict dry
+      lobby and corridors, people fully dressed, no occupied bath or actual posted times.
+    time: Early evening warm indoor light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: おふろ
+      romaji: ofuro
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: おふろはなんじまでですか。
+    romaji: ofuro wa nanji made desu ka.
+    translation_zh_tw: 浴場開到幾點？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: くじ
+      romaji: kuji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: くじまでです。
+    romaji: kuji made desu.
+    translation_zh_tw: 開到九點。
+- id: s03
+  image: images/S0049/s03.webp
+  visual_zh_tw: 大廳的另一個時鐘指八點，米娜抬頭看鐘。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn with a public bath
+    marked by a dark indigo steam pictogram. Only depict dry lobby and corridors, people fully dressed, no occupied
+    bath or actual posted times. Early evening warm indoor light. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Wide lobby angle with time-now clock at 8:00, prominent in upper middle, Mina
+    looking up. No steam icon on this current-time clock.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese inn with a public bath marked by a dark indigo steam pictogram. Only depict dry
+      lobby and corridors, people fully dressed, no occupied bath or actual posted times.
+    time: Early evening warm indoor light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: いま、
+      romaji: ima,
+      space_after: true
+    - text: はちじ
+      romaji: hachiji
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いま、はちじです。
+    romaji: ima, hachiji desu.
+    translation_zh_tw: 現在八點。
+- id: s04
+  image: images/S0049/s04.webp
+  visual_zh_tw: 米娜走到走廊，蒸氣牌旁有九點的練習鐘。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn with a public bath
+    marked by a dark indigo steam pictogram. Only depict dry lobby and corridors, people fully dressed, no occupied
+    bath or actual posted times. Early evening warm indoor light. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Cool-toned corridor close view of indigo steam icon and a different practice clock
+    at exactly 9:00, both fully above midline. Mina's shoulder by sign.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese inn with a public bath marked by a dark indigo steam pictogram. Only depict dry
+      lobby and corridors, people fully dressed, no occupied bath or actual posted times.
+    time: Early evening warm indoor light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: おふろ
+      romaji: ofuro
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: おふろはなんじまでですか。
+    romaji: ofuro wa nanji made desu ka.
+    translation_zh_tw: 浴場開到幾點？
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: くじ
+      romaji: kuji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: くじまでです。
+    romaji: kuji made desu.
+    translation_zh_tw: 開到九點。
+- id: s05
+  image: images/S0049/s05.webp
+  visual_zh_tw: 米娜拿好摺好的毛巾，在走廊朝開著的外門走去。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn with a public bath
+    marked by a dark indigo steam pictogram. Only depict dry lobby and corridors, people fully dressed, no occupied
+    bath or actual posted times. Early evening warm indoor light. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Medium side view of Mina approaching outer bath anteroom, linen towel under arm,
+    open wooden door to dry vestibule and no bath visible.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese inn with a public bath marked by a dark indigo steam pictogram. Only depict dry
+      lobby and corridors, people fully dressed, no occupied bath or actual posted times.
+    time: Early evening warm indoor light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: おふろ
+      romaji: ofuro
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: おふろへいきます。
+    romaji: ofuro e ikimasu.
+    translation_zh_tw: 我去浴場。
+- id: s06
+  image: images/S0049/s06.webp
+  visual_zh_tw: 浴場外門旁，店員站在有蒸氣圖案的布簾前等候。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn with a public bath
+    marked by a dark indigo steam pictogram. Only depict dry lobby and corridors, people fully dressed, no occupied
+    bath or actual posted times. Early evening warm indoor light. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt.
+    Frontal question before the dry bath lobby, staff Ken on one side, Mina with folded towel on the other. Single
+    overhead steam pictogram on a short indigo curtain.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese inn with a public bath marked by a dark indigo steam pictogram. Only depict dry
+      lobby and corridors, people fully dressed, no occupied bath or actual posted times.
+    time: Early evening warm indoor light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: おふろ
+      romaji: ofuro
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: おふろはなんじまでですか。
+    romaji: ofuro wa nanji made desu ka.
+    translation_zh_tw: 浴場開到幾點？
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: くじ
+      romaji: kuji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: くじまでです。
+    romaji: kuji made desu.
+    translation_zh_tw: 開到九點。
+- id: s07
+  image: images/S0049/s07.webp
+  visual_zh_tw: 米娜從浴場出來後在休息區喝水，仍穿著整齊的便服。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn with a public bath
+    marked by a dark indigo steam pictogram. Only depict dry lobby and corridors, people fully dressed, no occupied
+    bath or actual posted times. Early evening warm indoor light. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Mina relaxing fully dressed in mustard cardigan with a glass of water in dry corridor
+    lounge, folded towel on her lap, no wet area.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese inn with a public bath marked by a dark indigo steam pictogram. Only depict dry
+      lobby and corridors, people fully dressed, no occupied bath or actual posted times.
+    time: Early evening warm indoor light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: みず
+      romaji: mizu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: のみます。
+      romaji: nomimasu.
+    spoken: みずをのみます。
+    romaji: mizu o nomimasu.
+    translation_zh_tw: 我喝水。
+- id: s08
+  image: images/S0049/s08.webp
+  visual_zh_tw: 浴場外廊的示範牌有蒸氣圖案和九點時鐘，米娜停下看著，準備把問句再說一次。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn with a public bath
+    marked by a dark indigo steam pictogram. Only depict dry lobby and corridors, people fully dressed, no occupied
+    bath or actual posted times. Early evening warm indoor light. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Prediction beat. Oblique view of the bath clock now clearly reading exactly nine,
+    closed outer wooden doorway and a plain indigo steam icon. Show entire dial near the top.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese inn with a public bath marked by a dark indigo steam pictogram. Only depict dry
+      lobby and corridors, people fully dressed, no occupied bath or actual posted times.
+    time: Early evening warm indoor light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: おふろ
+      romaji: ofuro
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: おふろはなんじまでですか。
+    romaji: ofuro wa nanji made desu ka.
+    translation_zh_tw: 浴場開到幾點？
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: くじ
+      romaji: kuji
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: くじまでです。
+    romaji: kuji made desu.
+    translation_zh_tw: 開到九點。
+- id: s09
+  image: images/S0049/s09.webp
+  visual_zh_tw: 外門已關，掛在門旁的蒸氣圖案仍看得見。米娜拿著毛巾返回客房。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn with a public bath
+    marked by a dark indigo steam pictogram. Only depict dry lobby and corridors, people fully dressed, no occupied
+    bath or actual posted times. Early evening warm indoor light. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Wide closing view of closed bath outer doors, indigo steam-only sign and Mina
+    returning with folded towel down dry guest corridor.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese inn with a public bath marked by a dark indigo steam pictogram. Only depict dry
+      lobby and corridors, people fully dressed, no occupied bath or actual posted times.
+    time: Early evening warm indoor light.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: もどります。
+      romaji: modorimasu.
+    spoken: へやへもどります。
+    romaji: heya e modorimasu.
+    translation_zh_tw: 我回房間。

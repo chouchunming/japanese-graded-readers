@@ -1,0 +1,605 @@
+schema_version: 3
+id: S0054
+batch: batch-s0006
+level: Start
+slug: tonari-no-heya-ga-urusai-desu
+title: となりの へやが うるさいです
+summary_zh_tw: 米娜晚上在房內看書，聽到隔壁傳來聲音。她向櫃檯說明，工作人員幫她換到安靜的房間。房號是情境練習用。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: となり
+  reading: となり
+  romaji: tonari
+  lemma: 隣
+  translation_zh_tw: 隔壁
+  scene_id: s02
+  spans:
+  - text: となり
+    romaji: tonari
+- surface: へや
+  reading: へや
+  romaji: heya
+  lemma: 部屋
+  translation_zh_tw: 房間
+  scene_id: s01
+  spans:
+  - text: へや
+    romaji: heya
+- surface: うるさい
+  reading: うるさい
+  romaji: urusai
+  lemma: うるさい
+  translation_zh_tw: 吵
+  scene_id: s03
+  spans:
+  - text: うるさい
+    romaji: urusai
+- surface: でんわ
+  reading: でんわ
+  romaji: denwa
+  lemma: 電話
+  translation_zh_tw: 電話
+  scene_id: s04
+  spans:
+  - text: でんわ
+    romaji: denwa
+- surface: しずか
+  reading: しずか
+  romaji: shizuka
+  lemma: 静か
+  translation_zh_tw: 安靜
+  scene_id: s07
+  spans:
+  - text: しずか
+    romaji: shizuka
+- surface: ほん
+  reading: ほん
+  romaji: hon
+  lemma: 本
+  translation_zh_tw: 書
+  scene_id: s09
+  spans:
+  - text: ほん
+    romaji: hon
+lexical_exceptions:
+- lemma: うるさい
+  reason: 門外、隔牆與米娜的表情提示隔壁房間的聲音。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+- lemma: となり
+  reason: 兩間相鄰的房門提示隔壁。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: 号室
+  reason: 兩間房門的房號與換房時的新房號都清楚可見。
+  supporting_scene_ids:
+  - s02
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: おく
+  reason: 米娜把書放在桌上。
+  supporting_scene_ids:
+  - s03
+- lemma: よむ
+  reason: 米娜坐在窗旁翻開書。
+  supporting_scene_ids:
+  - s09
+- lemma: どうぞ
+  reason: 櫃檯人員讓米娜使用新房。
+  supporting_scene_ids:
+  - s07
+- lemma: おやすみなさい
+  reason: 結尾米娜在安靜的房間睡著。
+  supporting_scene_ids:
+  - s10
+scenes:
+- id: s01
+  image: images/S0054/s01.webp
+  visual_zh_tw: 夜裡米娜坐在藍椅上看書，聽到隔牆的聲音便轉頭。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Mina pauses reading as
+    she hears muffled sound through room wall.
+  continuity:
+    characters:
+    - mina
+    location: Original guestroom
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: よる
+      romaji: yoru
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: よるです。
+    romaji: yoru desu.
+    translation_zh_tw: 是晚上。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: となり
+      romaji: tonari
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: うるさい
+      romaji: urusai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: となりのへやがうるさいです。
+    romaji: tonari no heya ga urusai desu.
+    translation_zh_tw: 隔壁房間很吵。
+- id: s02
+  image: images/S0054/s02.webp
+  visual_zh_tw: 305 和 306 房門相鄰。米娜站在自己房門旁，聽見關著的 306 房門後的聲音。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Adjacent 305 and 306 plaques
+    on separate doors; Mina listens from her own open doorway.
+  continuity:
+    characters:
+    - mina
+    location: Hotel corridor
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 306号室
+      romaji: sanmarurokugōshitsu
+      reading: さんまるろくごうしつ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: となり
+      romaji: tonari
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: さんまるろくごうしつはとなりです。
+    romaji: sanmarurokugōshitsu wa tonari desu.
+    translation_zh_tw: 隔壁是 306 號房。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: となり
+      romaji: tonari
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: うるさい
+      romaji: urusai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: となりのへやがうるさいです。
+    romaji: tonari no heya ga urusai desu.
+    translation_zh_tw: 隔壁房間很吵。
+- id: s03
+  image: images/S0054/s03.webp
+  visual_zh_tw: 米娜放下手上的書，側頭用一隻手摀住耳朵。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Close angle at nightstand
+    as Mina puts down the book and cups one ear.
+  continuity:
+    characters:
+    - mina
+    location: Original guestroom
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ほん
+      romaji: hon
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おきます。
+      romaji: okimasu.
+    spoken: ほんをおきます。
+    romaji: hon o okimasu.
+    translation_zh_tw: 米娜放下書。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: となり
+      romaji: tonari
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: うるさい
+      romaji: urusai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: となりのへやがうるさいです。
+    romaji: tonari no heya ga urusai desu.
+    translation_zh_tw: 隔壁房間很吵。
+- id: s04
+  image: images/S0054/s04.webp
+  visual_zh_tw: 米娜在房內拿起房間電話，打給旅館櫃檯。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Mina calls reception from
+    her room with a corded phone.
+  continuity:
+    characters:
+    - mina
+    location: Guestroom telephone
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: でんわ
+      romaji: denwa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: でんわをします。
+    romaji: denwa o shimasu.
+    translation_zh_tw: 米娜打電話。
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: となり
+      romaji: tonari
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: うるさい
+      romaji: urusai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: となりのへやがうるさいです。
+    romaji: tonari no heya ga urusai desu.
+    translation_zh_tw: 隔壁房間很吵。
+- id: s05
+  image: images/S0054/s05.webp
+  visual_zh_tw: 米娜走到櫃檯當面說明，桌上有她的 305 房卡套。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Mina speaks to receptionist
+    face to face about the adjacent room. Her 305 key sleeve is in view.
+  continuity:
+    characters:
+    - mina
+    location: Hotel reception
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: 305号室
+      romaji: sanmarugogōshitsu
+      reading: さんまるごごうしつ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: さんまるごごうしつです。
+    romaji: sanmarugogōshitsu desu.
+    translation_zh_tw: 我住 305 號房。
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: となり
+      romaji: tonari
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: うるさい
+      romaji: urusai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: となりのへやがうるさいです。
+    romaji: tonari no heya ga urusai desu.
+    translation_zh_tw: 隔壁房間很吵。
+- id: s06
+  image: images/S0054/s06.webp
+  visual_zh_tw: 工作人員走到走廊，從通道確認 305 與 306 房門相鄰。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Receptionist checks adjacent
+    room plaques from the corridor without touching a guest door.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Hotel corridor
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 306号室
+      romaji: sanmarurokugōshitsu
+      reading: さんまるろくごうしつ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここはさんまるろくごうしつです。
+    romaji: koko wa sanmarurokugōshitsu desu.
+    translation_zh_tw: 這裡是 306 號房。
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: となり
+      romaji: tonari
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: となりですね。
+    romaji: tonari desu ne.
+    translation_zh_tw: 是隔壁房呢。
+- id: s07
+  image: images/S0054/s07.webp
+  visual_zh_tw: 櫃檯人員放下一張新房卡和寫著 412 的卡套，米娜看著新房卡。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Receptionist offers a
+    new green key and the large exact 412 sleeve.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Hotel reception
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: yuki
+    spans:
+    - text: 412号室
+      romaji: yonichinigōshitsu
+      reading: よんいちにごうしつ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: しずか
+      romaji: shizuka
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: よんいちにごうしつはしずかです。
+    romaji: yonichinigōshitsu wa shizuka desu.
+    translation_zh_tw: 412 號房很安靜。
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 請。
+- id: s08
+  image: images/S0054/s08.webp
+  visual_zh_tw: 米娜背小包走到寫著 412 的門口，新房裡亮著溫暖的燈。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Mina reaches the open
+    doorway of new room 412.
+  continuity:
+    characters:
+    - mina
+    location: New guestroom door
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 412号室
+      romaji: yonichinigōshitsu
+      reading: よんいちにごうしつ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: よんいちにごうしつです。
+    romaji: yonichinigōshitsu desu.
+    translation_zh_tw: 是 412 號房。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: しずか
+      romaji: shizuka
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここはしずかです。
+    romaji: koko wa shizuka desu.
+    translation_zh_tw: 這裡很安靜。
+- id: s09
+  image: images/S0054/s09.webp
+  visual_zh_tw: 米娜坐在新房窗邊翻開原來那本書，肩膀放鬆了。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Mina reads the same book
+    quietly by the new guestroom window.
+  continuity:
+    characters:
+    - mina
+    location: New guestroom chair
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: ほん
+      romaji: hon
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: よみます。
+      romaji: yomimasu.
+    spoken: ほんをよみます。
+    romaji: hon o yomimasu.
+    translation_zh_tw: 米娜看書。
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: しずか
+      romaji: shizuka
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このへやはしずかです。
+    romaji: kono heya wa shizuka desu.
+    translation_zh_tw: 這間房很安靜。
+- id: s10
+  image: images/S0054/s10.webp
+  visual_zh_tw: 夜燈下，米娜在床上安睡，合起來的書放在床邊。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Mina is asleep in her
+    quiet room, with paperback closed on high nightstand.
+  continuity:
+    characters:
+    - mina
+    location: New guestroom bed
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s10-l01
+    speaker: narrator
+    spans:
+    - text: しずか
+      romaji: shizuka
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: しずかです。
+    romaji: shizuka desu.
+    translation_zh_tw: 很安靜。
+  - id: s10-l02
+    speaker: narrator
+    spans:
+    - text: おやすみなさい。
+      romaji: oyasuminasai.
+    spoken: おやすみなさい。
+    romaji: oyasuminasai.
+    translation_zh_tw: 晚安。

@@ -1,0 +1,553 @@
+schema_version: 3
+id: S0053
+batch: batch-s0006
+level: Start
+slug: heya-ga-samui-desu
+title: へやが さむいです
+summary_zh_tw: 米娜進到旅館房間，看到窗外的雪和偏低的室溫。她打電話說房間很冷，請櫃檯派人來開暖氣。
+speakers:
+- narrator
+- mina
+- ken
+vocabulary:
+- surface: へや
+  reading: へや
+  romaji: heya
+  lemma: 部屋
+  translation_zh_tw: 房間
+  scene_id: s01
+  spans:
+  - text: へや
+    romaji: heya
+- surface: さむい
+  reading: さむい
+  romaji: samui
+  lemma: 寒い
+  translation_zh_tw: 冷
+  scene_id: s02
+  spans:
+  - text: さむい
+    romaji: samui
+- surface: まど
+  reading: まど
+  romaji: mado
+  lemma: 窓
+  translation_zh_tw: 窗戶
+  scene_id: s02
+  spans:
+  - text: まど
+    romaji: mado
+- surface: もうふ
+  reading: もうふ
+  romaji: mōfu
+  lemma: 毛布
+  translation_zh_tw: 毯子
+  scene_id: s04
+  spans:
+  - text: もうふ
+    romaji: mōfu
+- surface: だんぼう
+  reading: だんぼう
+  romaji: danbō
+  lemma: 暖房
+  translation_zh_tw: 暖氣
+  scene_id: s07
+  spans:
+  - text: だんぼう
+    romaji: danbō
+- surface: あたたかい
+  reading: あたたかい
+  romaji: atatakai
+  lemma: 暖かい
+  translation_zh_tw: 暖和
+  scene_id: s09
+  spans:
+  - text: あたたかい
+    romaji: atatakai
+lexical_exceptions:
+- lemma: もうふ
+  reason: 紅毯披肩，另有一條折好的毯子。
+  supporting_scene_ids:
+  - s04
+  - s08
+- lemma: だんぼう
+  reason: 暖氣機和有太陽圖示的遙控器。
+  supporting_scene_ids:
+  - s06
+  - s07
+- lemma: 16度
+  reason: 白色溫度計顯示 16°C。
+  supporting_scene_ids:
+  - s03
+- lemma: 22度
+  reason: 同一個溫度計顯示 22°C。
+  supporting_scene_ids:
+  - s09
+- lemma: しまっています
+  reason: 窗戶的兩扇玻璃已闔上。
+  supporting_scene_ids:
+  - s02
+- lemma: つける
+  reason: 肯按下暖氣的按鈕。
+  supporting_scene_ids:
+  - s07
+- lemma: どうぞ
+  reason: 工作人員讓米娜使用床上的毯子。
+  supporting_scene_ids:
+  - s08
+- lemma: ありがとうございます
+  reason: 米娜接受毯子並在結尾向肯道謝。
+  supporting_scene_ids:
+  - s08
+  - s10
+scenes:
+- id: s01
+  image: images/S0053/s01.webp
+  visual_zh_tw: 米娜走進旅館房間，抱著手臂，看見窗外在下雪。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Inside room door. Mina
+    shivers with snow visible through the window.
+  continuity:
+    characters:
+    - mina
+    location: Guestroom entrance
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ゆき
+      romaji: yuki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ゆきです。
+    romaji: yuki desu.
+    translation_zh_tw: 下雪了。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: さむい
+      romaji: samui
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: へやがさむいです。
+    romaji: heya ga samui desu.
+    translation_zh_tw: 房間好冷。
+- id: s02
+  image: images/S0053/s02.webp
+  visual_zh_tw: 米娜走到關緊的窗戶旁，摸到玻璃附近很冷。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Side close-up at closed
+    snowy window, Mina tests air near glass with one hand.
+  continuity:
+    characters:
+    - mina
+    location: Guestroom window
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: まど
+      romaji: mado
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: しまって
+      romaji: shimatte
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: まどはしまっています。
+    romaji: mado wa shimatte imasu.
+    translation_zh_tw: 窗戶關著。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: さむい
+      romaji: samui
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: へやがさむいです。
+    romaji: heya ga samui desu.
+    translation_zh_tw: 房間好冷。
+- id: s03
+  image: images/S0053/s03.webp
+  visual_zh_tw: 米娜看房內白色溫度計，顯示 16°C。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Close focus the cream
+    thermometer on a raised oak ledge. Exact display 16°C.
+  continuity:
+    characters:
+    - mina
+    location: Guestroom thermometer
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 16度
+      romaji: jūrokudo
+      reading: じゅうろくど
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じゅうろくどです。
+    romaji: jūrokudo desu.
+    translation_zh_tw: 現在是十六度。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: さむい
+      romaji: samui
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: へやがさむいです。
+    romaji: heya ga samui desu.
+    translation_zh_tw: 房間好冷。
+- id: s04
+  image: images/S0053/s04.webp
+  visual_zh_tw: 米娜坐在藍椅上，披著紅毯，肩膀仍縮著。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. In blue chair Mina wraps
+    herself in a rust-red throw but is still chilly.
+  continuity:
+    characters:
+    - mina
+    location: Guestroom chair
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: もうふ
+      romaji: mōfu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あかいもうふです。
+    romaji: akai mōfu desu.
+    translation_zh_tw: 是一條紅色毯子。
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: さむい
+      romaji: samui
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: へやがさむいです。
+    romaji: heya ga samui desu.
+    translation_zh_tw: 房間好冷。
+- id: s05
+  image: images/S0053/s05.webp
+  visual_zh_tw: 米娜在床頭拿電話話筒，打給旅館櫃檯。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. With the throw on her
+    shoulders Mina calls the desk using the attached hotel room telephone.
+  continuity:
+    characters:
+    - mina
+    location: Guestroom telephone
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: でんわ
+      romaji: denwa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: でんわをします。
+    romaji: denwa o shimasu.
+    translation_zh_tw: 米娜打電話。
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: さむい
+      romaji: samui
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: へやがさむいです。
+    romaji: heya ga samui desu.
+    translation_zh_tw: 房間好冷。
+- id: s06
+  image: images/S0053/s06.webp
+  visual_zh_tw: 工作人員肯走進房間，和米娜一起看牆上沒有亮燈的暖氣機。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Ken comes to the doorway
+    and looks at the wall-mounted heater with Mina.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Guestroom doorway
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: だんぼう
+      romaji: danbō
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: だんぼうです。
+    romaji: danbō desu.
+    translation_zh_tw: 這是暖氣機。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s07
+  image: images/S0053/s07.webp
+  visual_zh_tw: 肯拿暖氣遙控器，按太陽模式，暖氣機的燈亮了。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Close heater control with
+    one original sun icon. Heater turns on.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Guestroom heater control
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: だんぼう
+      romaji: danbō
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: つけます。
+      romaji: tsukemasu.
+    spoken: だんぼうをつけます。
+    romaji: danbō o tsukemasu.
+    translation_zh_tw: 我把暖氣打開。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s08
+  image: images/S0053/s08.webp
+  visual_zh_tw: 床上還有一條折好的淺色毯子。肯請米娜用這條毯子。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Distinct angle on neatly
+    folded cream blanket on bed rail, with rust throw still on Mina.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Guestroom bed
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: もうふ
+      romaji: mōfu
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: もうふもどうぞ。
+    romaji: mōfu mo dōzo.
+    translation_zh_tw: 毯子也請用。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ありがとうございます。
+    romaji: arigatō gozaimasu.
+    translation_zh_tw: 謝謝。
+- id: s09
+  image: images/S0053/s09.webp
+  visual_zh_tw: 同一個房間溫度計顯示 22°C，米娜看著溫度微笑。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Same cream thermometer
+    shows exact 22°C after the room warms.
+  continuity:
+    characters:
+    - mina
+    location: Guestroom thermometer
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: いま
+      romaji: ima
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 22度
+      romaji: nijūnido
+      reading: にじゅうにど
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いまはにじゅうにどです。
+    romaji: ima wa nijūnido desu.
+    translation_zh_tw: 現在二十二度。
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あたたかい
+      romaji: atatakai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: へやがあたたかいです。
+    romaji: heya ga atatakai desu.
+    translation_zh_tw: 房間暖起來了。
+- id: s10
+  image: images/S0053/s10.webp
+  visual_zh_tw: 米娜把紅毯摺在床上，笑著向門邊的肯道謝。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Hotel staff wear unbranded navy and ivory, with quiet natural expressions. Warm closing in guestroom,
+    rust-red blanket folded next to relaxed Mina.
+  continuity:
+    characters:
+    - mina
+    location: Guestroom bed
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s10-l01
+    speaker: mina
+    spans:
+    - text: あたたかい
+      romaji: atatakai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あたたかいです。
+    romaji: atatakai desu.
+    translation_zh_tw: 好暖和。
+  - id: s10-l02
+    speaker: mina
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ありがとうございます。
+    romaji: arigatō gozaimasu.
+    translation_zh_tw: 謝謝。

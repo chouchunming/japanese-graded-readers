@@ -1,0 +1,471 @@
+schema_version: 3
+id: S0052
+batch: batch-s0006
+level: Start
+slug: eakon-ga-tsukimasen
+title: エアコンが つきません
+summary_zh_tw: 米娜發現客房冷氣打不開。她看遙控器和冷氣燈號、向櫃檯說明，選擇工作人員提供的另一間房，再看見正常的綠色燈號。
+speakers:
+- narrator
+- mina
+- ken
+vocabulary:
+- surface: エアコン
+  reading: えあこん
+  romaji: eakon
+  lemma: エアコン
+  translation_zh_tw: 冷氣
+  scene_id: s01
+  spans:
+  - text: エアコン
+    romaji: eakon
+    reading: えあこん
+- surface: つきません
+  reading: つきません
+  romaji: tsukimasen
+  lemma: つく
+  translation_zh_tw: 打不開
+  scene_id: s03
+  spans:
+  - text: つきません
+    romaji: tsukimasen
+- surface: リモコン
+  reading: りもこん
+  romaji: rimokon
+  lemma: リモコン
+  translation_zh_tw: 遙控器
+  scene_id: s02
+  spans:
+  - text: リモコン
+    romaji: rimokon
+    reading: りもこん
+- surface: べつ
+  reading: べつ
+  romaji: betsu
+  lemma: 別
+  translation_zh_tw: 另一個
+  scene_id: s06
+  spans:
+  - text: べつ
+    romaji: betsu
+- surface: へや
+  reading: へや
+  romaji: heya
+  lemma: 部屋
+  translation_zh_tw: 房間
+  scene_id: s08
+  spans:
+  - text: へや
+    romaji: heya
+- surface: すずしい
+  reading: すずしい
+  romaji: suzushii
+  lemma: 涼しい
+  translation_zh_tw: 涼快
+  scene_id: s09
+  spans:
+  - text: すずしい
+    romaji: suzushii
+lexical_exceptions:
+- lemma: エアコン
+  reason: 牆上的同一款家電和燈號是固定線索。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: つく
+  reason: 用暗燈和亮綠燈的對比表示家電有沒有開。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: リモコン
+  reason: 米娜拿一個無品牌遙控器。
+  supporting_scene_ids:
+  - s02
+- lemma: べつ
+  reason: 房卡顏色與房內色調的差異表示換房。
+  supporting_scene_ids:
+  - s05
+  - s07
+- lemma: どうぞ
+  reason: 店員遞出淺綠色房卡。
+  supporting_scene_ids:
+  - s06
+- lemma: すずしい
+  reason: 米娜在冷氣亮燈的新房間放鬆。
+  supporting_scene_ids:
+  - s09
+- lemma: いく
+  reason: 米娜提著包，準備前往有淺綠房卡的房間。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/S0052/s01.webp
+  visual_zh_tw: 米娜在原客房內抬頭看牆上的冷氣，機身沒有亮燈。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel annex. First room
+    honey-oak floor, rust blanket and teal chair. Second room pale olive blanket and cream chair. Small ivory split-system
+    air conditioner and plain gray remote; original unbranded fixtures. Warm daytime daylight. Mina, Japanese woman
+    with chestnut bob, mustard cardigan and charcoal slacks. Guest room wide establishing view: Mina below split
+    indoor AC with blank indicator high in frame and warm beige room, rust blanket behind.'
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel annex. First room honey-oak floor, rust blanket and teal chair. Second room
+      pale olive blanket and cream chair. Small ivory split-system air conditioner and plain gray remote; original
+      unbranded fixtures.
+    time: Warm daytime daylight.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: エアコン
+      romaji: eakon
+      reading: えあこん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: えあこんです。
+    romaji: eakon desu.
+    translation_zh_tw: 這是冷氣。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: エアコン
+      romaji: eakon
+      reading: えあこん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: つきません。
+      romaji: tsukimasen.
+    spoken: えあこんがつきません。
+    romaji: eakon ga tsukimasen.
+    translation_zh_tw: 冷氣打不開。
+- id: s02
+  image: images/S0052/s02.webp
+  visual_zh_tw: 米娜拿起灰色遙控器，冷氣在上方，兩件物品都在視線中央。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel annex. First room
+    honey-oak floor, rust blanket and teal chair. Second room pale olive blanket and cream chair. Small ivory split-system
+    air conditioner and plain gray remote; original unbranded fixtures. Warm daytime daylight. Mina, Japanese woman
+    with chestnut bob, mustard cardigan and charcoal slacks. Close up view of one hand with one small gray remote,
+    plain round activation button, dark indoor AC indicator in same upper field. No close control instructions.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel annex. First room honey-oak floor, rust blanket and teal chair. Second room
+      pale olive blanket and cream chair. Small ivory split-system air conditioner and plain gray remote; original
+      unbranded fixtures.
+    time: Warm daytime daylight.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: リモコン
+      romaji: rimokon
+      reading: りもこん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: りもこんです。
+    romaji: rimokon desu.
+    translation_zh_tw: 這是遙控器。
+- id: s03
+  image: images/S0052/s03.webp
+  visual_zh_tw: 米娜站在機身下方拿著遙控器，抬頭看著沒有亮燈的冷氣。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel annex. First room
+    honey-oak floor, rust blanket and teal chair. Second room pale olive blanket and cream chair. Small ivory split-system
+    air conditioner and plain gray remote; original unbranded fixtures. Warm daytime daylight. Mina, Japanese woman
+    with chestnut bob, mustard cardigan and charcoal slacks. Different side angle with Mina looking at high ivory
+    AC indicator blank; remote at chest height. No disassembly or wires.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel annex. First room honey-oak floor, rust blanket and teal chair. Second room
+      pale olive blanket and cream chair. Small ivory split-system air conditioner and plain gray remote; original
+      unbranded fixtures.
+    time: Warm daytime daylight.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: エアコン
+      romaji: eakon
+      reading: えあこん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: つきません。
+      romaji: tsukimasen.
+    spoken: えあこんがつきません。
+    romaji: eakon ga tsukimasen.
+    translation_zh_tw: 冷氣打不開。
+- id: s04
+  image: images/S0052/s04.webp
+  visual_zh_tw: 米娜從客房打電話說明，房內冷氣在背景上方。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel annex. First room
+    honey-oak floor, rust blanket and teal chair. Second room pale olive blanket and cream chair. Small ivory split-system
+    air conditioner and plain gray remote; original unbranded fixtures. Warm daytime daylight. Mina, Japanese woman
+    with chestnut bob, mustard cardigan and charcoal slacks. Close eye-level at a side table room phone. Mina describes
+    issue with one phone in hand, off air conditioner seen over her shoulder.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel annex. First room honey-oak floor, rust blanket and teal chair. Second room
+      pale olive blanket and cream chair. Small ivory split-system air conditioner and plain gray remote; original
+      unbranded fixtures.
+    time: Warm daytime daylight.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: エアコン
+      romaji: eakon
+      reading: えあこん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: つきません。
+      romaji: tsukimasen.
+    spoken: えあこんがつきません。
+    romaji: eakon ga tsukimasen.
+    translation_zh_tw: 冷氣打不開。
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s05
+  image: images/S0052/s05.webp
+  visual_zh_tw: 櫃檯旁有兩張不同色的房卡，店員把淺綠色房卡放在檯面較高的卡架上。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel annex. First room
+    honey-oak floor, rust blanket and teal chair. Second room pale olive blanket and cream chair. Small ivory split-system
+    air conditioner and plain gray remote; original unbranded fixtures. Warm daytime daylight. Ken, adult Japanese
+    hotel clerk with short black hair, gray vest and ivory shirt. Simple hotel reception angled close-up, two blank
+    original key cards, rust card on right bottom and pale olive card inserted in holder, clerk's gray vest in background.
+  continuity:
+    characters:
+    - ken
+    location: Fictional Japanese hotel annex. First room honey-oak floor, rust blanket and teal chair. Second room
+      pale olive blanket and cream chair. Small ivory split-system air conditioner and plain gray remote; original
+      unbranded fixtures.
+    time: Warm daytime daylight.
+    character_details:
+    - Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: ken
+    spans:
+    - text: べつ
+      romaji: betsu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: べつのへやです。
+    romaji: betsu no heya desu.
+    translation_zh_tw: 有另一間房。
+- id: s06
+  image: images/S0052/s06.webp
+  visual_zh_tw: 米娜走到櫃檯，面對店員又說了一次；店員準備把淺綠房卡交給她。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel annex. First room
+    honey-oak floor, rust blanket and teal chair. Second room pale olive blanket and cream chair. Small ivory split-system
+    air conditioner and plain gray remote; original unbranded fixtures. Warm daytime daylight. Mina, Japanese woman
+    with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese hotel clerk with short black hair,
+    gray vest and ivory shirt. Counter two-shot with natural profiles and one pale olive key card held high between
+    Mina and clerk, whole hands visible.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese hotel annex. First room honey-oak floor, rust blanket and teal chair. Second room
+      pale olive blanket and cream chair. Small ivory split-system air conditioner and plain gray remote; original
+      unbranded fixtures.
+    time: Warm daytime daylight.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese hotel clerk with short black hair, gray vest and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: エアコン
+      romaji: eakon
+      reading: えあこん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: つきません。
+      romaji: tsukimasen.
+    spoken: えあこんがつきません。
+    romaji: eakon ga tsukimasen.
+    translation_zh_tw: 冷氣打不開。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 請收下。
+- id: s07
+  image: images/S0052/s07.webp
+  visual_zh_tw: 米娜回原客房拿包包，最後抬頭看還沒有亮燈的冷氣。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel annex. First room
+    honey-oak floor, rust blanket and teal chair. Second room pale olive blanket and cream chair. Small ivory split-system
+    air conditioner and plain gray remote; original unbranded fixtures. Warm daytime daylight. Mina, Japanese woman
+    with chestnut bob, mustard cardigan and charcoal slacks. Prediction shot in original warm room. Mina has teal
+    bag and one pale olive replacement card while looking once more at old unit's dark indicator. No signs.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel annex. First room honey-oak floor, rust blanket and teal chair. Second room
+      pale olive blanket and cream chair. Small ivory split-system air conditioner and plain gray remote; original
+      unbranded fixtures.
+    time: Warm daytime daylight.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: エアコン
+      romaji: eakon
+      reading: えあこん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: つきません。
+      romaji: tsukimasen.
+    spoken: えあこんがつきません。
+    romaji: eakon ga tsukimasen.
+    translation_zh_tw: 冷氣打不開。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: べつ
+      romaji: betsu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: べつのへやへいきます。
+    romaji: betsu no heya e ikimasu.
+    translation_zh_tw: 我去另一間房。
+- id: s08
+  image: images/S0052/s08.webp
+  visual_zh_tw: 米娜走進床罩淡綠的新客房，冷氣機身有一顆清楚的綠燈。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel annex. First room
+    honey-oak floor, rust blanket and teal chair. Second room pale olive blanket and cream chair. Small ivory split-system
+    air conditioner and plain gray remote; original unbranded fixtures. Warm daytime daylight. Mina, Japanese woman
+    with chestnut bob, mustard cardigan and charcoal slacks. New hotel room from threshold, pale olive bedspread
+    and cream chair, different indoor AC with one tiny vivid green indicator easily visible above the midpoint.
+    Mina looks up.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel annex. First room honey-oak floor, rust blanket and teal chair. Second room
+      pale olive blanket and cream chair. Small ivory split-system air conditioner and plain gray remote; original
+      unbranded fixtures.
+    time: Warm daytime daylight.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: エアコン
+      romaji: eakon
+      reading: えあこん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: つきました。
+      romaji: tsukimashita.
+    spoken: えあこんがつきました。
+    romaji: eakon ga tsukimashita.
+    translation_zh_tw: 冷氣打開了。
+- id: s09
+  image: images/S0052/s09.webp
+  visual_zh_tw: 米娜在新房間的椅子上放鬆，冷氣的綠燈和輕動的布簾都看得見。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel annex. First room
+    honey-oak floor, rust blanket and teal chair. Second room pale olive blanket and cream chair. Small ivory split-system
+    air conditioner and plain gray remote; original unbranded fixtures. Warm daytime daylight. Mina, Japanese woman
+    with chestnut bob, mustard cardigan and charcoal slacks. Relaxed close sunny room, Mina comfortably seated below
+    working ivory AC with green light, sheer curtain slightly stirred with natural air, no visual effect arrows.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel annex. First room honey-oak floor, rust blanket and teal chair. Second room
+      pale olive blanket and cream chair. Small ivory split-system air conditioner and plain gray remote; original
+      unbranded fixtures.
+    time: Warm daytime daylight.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: すずしい
+      romaji: suzushii
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: すずしいです。
+    romaji: suzushii desu.
+    translation_zh_tw: 涼快了。
