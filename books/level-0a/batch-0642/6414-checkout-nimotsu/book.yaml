@@ -1,0 +1,707 @@
+schema_version: 3
+id: '6414'
+batch: batch-0642
+level: 0A
+slug: checkout-nimotsu
+title: 荷物を 預けても いいですか
+summary_zh_tw: 米娜退房時把房卡交回櫃檯，問能不能先寄放行李。拿到領取憑單並約好回來的時間後，她輕裝出門，再回飯店領行李。領取時間為練習用。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: チェックアウト
+  reading: チェックアウト
+  romaji: chekku auto
+  lemma: チェックアウト
+  translation_zh_tw: 退房
+  scene_id: s02
+  spans:
+  - text: チェック
+    romaji: chekku
+    space_after: true
+  - text: アウト
+    romaji: auto
+- surface: 荷物
+  reading: にもつ
+  romaji: nimotsu
+  lemma: 荷物
+  translation_zh_tw: 行李
+  scene_id: s01
+  spans:
+  - text: 荷物
+    romaji: nimotsu
+    reading: にもつ
+- surface: カード
+  reading: カード
+  romaji: kādo
+  lemma: カード
+  translation_zh_tw: 房卡
+  scene_id: s02
+  spans:
+  - text: カード
+    romaji: kādo
+- surface: 預ける
+  reading: あずける
+  romaji: azukeru
+  lemma: 預ける
+  translation_zh_tw: 寄放
+  scene_id: s03
+  spans:
+  - text: 預ける
+    romaji: azukeru
+    reading: あずける
+- surface: 午後三時
+  reading: ごごさんじ
+  romaji: gogo sanji
+  lemma: 午後三時
+  translation_zh_tw: 下午三點
+  scene_id: s06
+  spans:
+  - text: 午後
+    romaji: gogo
+    reading: ごご
+    space_after: true
+  - text: 三時
+    romaji: sanji
+    reading: さんじ
+lexical_exceptions:
+- lemma: ホテル
+  reason: 一開始是飯店客房、最後回到同一間飯店。
+  supporting_scene_ids:
+  - s01
+  - s07
+  - s08
+- lemma: 荷物
+  reason: 同一只橘色行李箱從房間到櫃檯，再到領取處。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s07
+  - s08
+- lemma: 預ける
+  reason: 在櫃檯留下橘色行李，拿領取單。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s05
+- lemma: チェックアウトをお願いします
+  reason: 放在櫃檯盤上的房卡提示退房手續。
+  supporting_scene_ids:
+  - s02
+- lemma: カード
+  reason: 櫃檯盤上有一張灰色房卡。
+  supporting_scene_ids:
+  - s02
+- lemma: 預かる
+  reason: 溫和的櫃檯人員將橘色箱子放進寄放區。
+  supporting_scene_ids:
+  - s04
+- lemma: 午後三時
+  reason: 櫃檯用 15:00 表示練習用領取時刻。
+  supporting_scene_ids:
+  - s06
+  - s08
+- lemma: 受け取る
+  reason: 米娜在櫃檯用領取單領回同一只橘色行李箱。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/6414/s01.webp
+  visual_zh_tw: 米娜看著飯店客房窗邊收拾好的橘色行李箱，想能不能先寄放。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Checkout morning, Mina studies her packed
+    rust-orange carry-on with two vertical ridges by the hotel room window.'
+  continuity:
+    characters:
+    - mina
+    location: Sendai hotel guest room
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: きょうはホテルをでます。
+    romaji: Kyō wa hoteru o demasu.
+    translation_zh_tw: 今天要退房了。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 荷物
+      romaji: nimotsu
+      reading: にもつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 行きます
+      romaji: ikimasu
+      reading: いきます
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このにもつをもっていきますか。
+    romaji: Kono nimotsu o motte ikimasu ka.
+    translation_zh_tw: 要帶著這件行李走嗎？
+  - id: s01-l03
+    speaker: mina
+    spans:
+    - text: 荷物
+      romaji: Nimotsu
+      reading: にもつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 預けても
+      romaji: azuketemo
+      reading: あずけても
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: にもつをあずけてもいいですか。
+    romaji: Nimotsu o azuketemo ii desu ka.
+    translation_zh_tw: 可以寄放行李嗎？
+- id: s02
+  image: images/6414/s02.webp
+  visual_zh_tw: 灰色房卡放在櫃檯的淺盤上，米娜退房並問行李能不能寄放。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. At the pale-oak hotel desk the gray room
+    key card lies in an elevated tray and the rust carry-on stays by Mina.'
+  continuity:
+    characters:
+    - mina
+    - hotel employee
+    location: Sendai hotel reception
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: チェックアウト
+      romaji: Chekkuauto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: お願いします。
+      romaji: onegaishimasu.
+      reading: おねがいします
+    spoken: チェックアウトをおねがいします。
+    romaji: Chekkuauto o onegaishimasu.
+    translation_zh_tw: 麻煩幫我辦理退房。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: カード
+      romaji: Kādo
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: カードです。
+    romaji: Kādo desu.
+    translation_zh_tw: 這是房卡。
+  - id: s02-l03
+    speaker: mina
+    spans:
+    - text: 荷物
+      romaji: Nimotsu
+      reading: にもつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 預けても
+      romaji: azuketemo
+      reading: あずけても
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: にもつをあずけてもいいですか。
+    romaji: Nimotsu o azuketemo ii desu ka.
+    translation_zh_tw: 可以寄放行李嗎？
+- id: s03
+  image: images/6414/s03.webp
+  visual_zh_tw: 米娜走到櫃檯另一側，讓櫃檯人員看清楚她要寄放的橘色行李箱。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. From the side of pale-oak reception Mina
+    shows the same orange suitcase with the dark telescoping handle.'
+  continuity:
+    characters:
+    - mina
+    - hotel employee
+    location: Sendai hotel reception
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 荷物
+      romaji: nimotsu
+      reading: にもつ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このおおきいにもつです。
+    romaji: Kono ōkii nimotsu desu.
+    translation_zh_tw: 是這件大的行李。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: 荷物
+      romaji: Nimotsu
+      reading: にもつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 預けても
+      romaji: azuketemo
+      reading: あずけても
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: にもつをあずけてもいいですか。
+    romaji: Nimotsu o azuketemo ii desu ka.
+    translation_zh_tw: 可以寄放行李嗎？
+- id: s04
+  image: images/6414/s04.webp
+  visual_zh_tw: 櫃檯人員收下橘色箱子，箱子提把上掛著白色紙牌。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Beyond the desk the clerk has stored the
+    orange carry-on on a high luggage platform, with an oval white tag attached.'
+  continuity:
+    characters:
+    - mina
+    - hotel employee
+    location: Sendai hotel reception luggage alcove
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 荷物
+      romaji: nimotsu
+      reading: にもつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 預かります。
+      romaji: azukarimasu.
+      reading: あずかります
+    spoken: はい、ここでにもつをあずかります。
+    romaji: Hai, koko de nimotsu o azukarimasu.
+    translation_zh_tw: 可以，行李會放在這裡替您保管。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 荷物
+      romaji: Nimotsu
+      reading: にもつ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 付けます。
+      romaji: tsukemasu.
+      reading: つけます
+    spoken: にもつにしろいかみをつけます。
+    romaji: Nimotsu ni shiroi kami o tsukemasu.
+    translation_zh_tw: 櫃檯人員在行李上掛一張白色紙牌。
+- id: s05
+  image: images/6414/s05.webp
+  visual_zh_tw: 櫃檯人員在米娜面前放下有行李小圖示的領取單，橘色箱子留在後方。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Attention goes to the separate small paper
+    claim slip with a plain luggage icon resting in front of Mina.'
+  continuity:
+    characters:
+    - mina
+    - hotel employee
+    location: Sendai hotel reception
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: 荷物
+      romaji: Nimotsu
+      reading: にもつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 預けても
+      romaji: azuketemo
+      reading: あずけても
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: にもつをあずけてもいいですか。
+    romaji: Nimotsu o azuketemo ii desu ka.
+    translation_zh_tw: 可以寄放行李嗎？
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: いて
+      romaji: ite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: はい。このかみをもっていてください。
+    romaji: Hai. kono kami o motte ite kudasai.
+    translation_zh_tw: 可以，請留著這張領取單。
+- id: s06
+  image: images/6414/s06.webp
+  visual_zh_tw: 米娜和櫃檯人員約好下午三點回來，桌上刻意顯示練習時間 15:00。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. An original cream desk display shows the
+    fictional pickup time 15:00, with the receipt slip beside it.'
+  continuity:
+    characters:
+    - mina
+    - hotel employee
+    location: Sendai hotel reception
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 何時
+      romaji: Nanji
+      reading: なんじ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 取り
+      romaji: tori
+      reading: とり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ます
+      romaji: kimasu
+      reading: きます
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんじにとりにきますか。
+    romaji: Nanji ni tori ni kimasu ka.
+    translation_zh_tw: 您會幾點回來領呢？
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: 午後
+      romaji: Gogo
+      reading: ごご
+      space_after: true
+    - text: 三時
+      romaji: sanji
+      reading: さんじ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 取り
+      romaji: tori
+      reading: とり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: ごごさんじにとりにきます。
+    romaji: Gogo sanji ni tori ni kimasu.
+    translation_zh_tw: 我下午三點回來領。
+- id: s07
+  image: images/6414/s07.webp
+  visual_zh_tw: 米娜只背小包走出飯店。玻璃門內的櫃檯還留著她的橘色行李箱。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Mina heads out of the hotel with only her
+    small crossbody, leaving the visible suitcase behind the reception desk.'
+  continuity:
+    characters:
+    - mina
+    location: Outside Sendai hotel
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 荷物
+      romaji: Nimotsu
+      reading: にもつ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: にもつはホテルにあります。
+    romaji: Nimotsu wa hoteru ni arimasu.
+    translation_zh_tw: 行李還在飯店。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 小さい
+      romaji: Chiisai
+      reading: ちいさい
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: だけ
+      romaji: dake
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ちいさいかばんだけでそとにいきます。
+    romaji: Chiisai kaban dake de soto ni ikimasu.
+    translation_zh_tw: 她只背著小包出門。
+- id: s08
+  image: images/6414/s08.webp
+  visual_zh_tw: 米娜回到飯店，把領取單放在櫃檯盤上，旁邊是同一只橘色箱子。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Afternoon return. Mina has put the claim
+    slip on the tray; the same tagged rust-orange suitcase awaits collection on a trolley.'
+  continuity:
+    characters:
+    - mina
+    - hotel employee
+    location: Sendai hotel reception
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 午後
+      romaji: Gogo
+      reading: ごご
+      space_after: true
+    - text: 三時
+      romaji: sanji
+      reading: さんじ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ごごさんじにホテルにきました。
+    romaji: Gogo sanji ni hoteru ni kimashita.
+    translation_zh_tw: 米娜下午三點回到飯店。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 渡します。
+      romaji: watashimasu.
+      reading: わたします
+    spoken: このかみをわたします。
+    romaji: Kono kami o watashimasu.
+    translation_zh_tw: 她把領取單交給櫃檯。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 荷物
+      romaji: Nimotsu
+      reading: にもつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 受け取ります。
+      romaji: uketorimasu.
+      reading: うけとります
+    spoken: にもつをうけとります。
+    romaji: Nimotsu o uketorimasu.
+    translation_zh_tw: 她領回行李。

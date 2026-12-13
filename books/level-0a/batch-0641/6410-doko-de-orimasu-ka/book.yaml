@@ -1,0 +1,659 @@
+schema_version: 3
+id: '6410'
+batch: batch-0641
+level: 0A
+slug: doko-de-orimasu-ka
+title: 瑞鳳殿へは どこで 降りますか
+summary_zh_tw: 米娜搭循環巴士去瑞鳳殿，先向司機問哪裡下車，再聽站名並看「瑞鳳殿前」練習站牌。她在前一站繼續坐，到正確的一站才下車。
+speakers:
+- narrator
+- mina
+- ken
+vocabulary:
+- surface: 瑞鳳殿
+  reading: ずいほうでん
+  romaji: zuihōden
+  lemma: 瑞鳳殿
+  translation_zh_tw: 瑞鳳殿
+  scene_id: s01
+  spans:
+  - text: 瑞鳳殿
+    romaji: zuihōden
+    reading: ずいほうでん
+- surface: 降りる
+  reading: おりる
+  romaji: oriru
+  lemma: 降りる
+  translation_zh_tw: 下車
+  scene_id: s02
+  spans:
+  - text: 降りる
+    romaji: oriru
+    reading: おりる
+- surface: 瑞鳳殿前
+  reading: ずいほうでんまえ
+  romaji: zuihōdenmae
+  lemma: 瑞鳳殿前
+  translation_zh_tw: 瑞鳳殿前（站名）
+  scene_id: s06
+  spans:
+  - text: 瑞鳳殿前
+    romaji: zuihōdenmae
+    reading: ずいほうでんまえ
+- surface: 次
+  reading: つぎ
+  romaji: tsugi
+  lemma: 次
+  translation_zh_tw: 下一個
+  scene_id: s05
+  spans:
+  - text: 次
+    romaji: tsugi
+    reading: つぎ
+- surface: バス停
+  reading: ばすてい
+  romaji: basutei
+  lemma: バス停
+  translation_zh_tw: 公車站
+  scene_id: s06
+  spans:
+  - text: バス停
+    romaji: basutei
+    reading: ばすてい
+lexical_exceptions:
+- lemma: 瑞鳳殿
+  reason: 參觀目的地以林間建築小卡和最後的步道提示。
+  supporting_scene_ids:
+  - s01
+  - s06
+  - s08
+- lemma: 瑞鳳殿前
+  reason: 車內練習牌、下車前的站牌和下車動作反覆呈現站名。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s05
+  - s06
+  - s07
+- lemma: 降りる
+  reason: 用繼續坐著和下車的連續畫面說明動作。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s05
+  - s06
+  - s07
+- lemma: バス停
+  reason: 窗外與下車後的站牌呈現公車站。
+  supporting_scene_ids:
+  - s05
+  - s06
+  - s08
+- lemma: 次
+  reason: 巴士停靠兩個不同的站，讓學習者知道下一站要下車。
+  supporting_scene_ids:
+  - s05
+- lemma: ありがとうございました
+  reason: 米娜下車後轉頭向司機道謝。
+  supporting_scene_ids:
+  - s07
+- lemma: 向こう
+  reason: 步道延伸到樹林另一邊。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/6410/s01.webp
+  visual_zh_tw: 米娜拿著有林間建築圖案的小卡，在循環巴士前準備上車。
+  image_prompt_en: Original Japanese travel editorial picture-book illustration for adults, soft gouache with paper
+    grain, credible anatomy, exact wide 16:9 composition. All faces and required visual clues in the upper 60%.
+    No route map reproductions, logos or typography except an explicitly requested practice sign. Mina, Japanese
+    adult with a warm chestnut bob, mustard parka, charcoal pants and teal backpack. Sendai winter daylight and
+    an original retro olive-and-cream city bus. Exact fictional practice sign 瑞鳳殿前. No real timetable or route artwork.
+    Mina approaches a stationary bus at curb, carrying a leaflet depicting a forest shrine without text.
+  continuity:
+    characters:
+    - mina
+    location: Sendai winter daylight and an original retro olive-and-cream city bus. Exact fictional practice sign
+      瑞鳳殿前. No real timetable or route artwork.
+    time: winter daylight
+    character_details:
+    - Mina, Japanese adult with a warm chestnut bob, mustard parka, charcoal pants and teal backpack.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: バス
+      romaji: basu
+      reading: ばす
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗ります。
+      romaji: norimasu.
+      reading: のります
+    spoken: ミナはばすにのります。
+    romaji: mina wa basu ni norimasu.
+    translation_zh_tw: 米娜搭上巴士。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: 瑞鳳殿
+      romaji: zuihōden
+      reading: ずいほうでん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きたい
+      romaji: ikitai
+      reading: いきたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ずいほうでんにいきたいです。
+    romaji: zuihōden ni ikitai desu.
+    translation_zh_tw: 我想去瑞鳳殿。
+- id: s02
+  image: images/6410/s02.webp
+  visual_zh_tw: 巴士還停在路邊，米娜站在前門內向司機問在哪裡下車。
+  image_prompt_en: Original Japanese travel editorial picture-book illustration for adults, soft gouache with paper
+    grain, credible anatomy, exact wide 16:9 composition. All faces and required visual clues in the upper 60%.
+    No route map reproductions, logos or typography except an explicitly requested practice sign. Mina, Japanese
+    adult with a warm chestnut bob, mustard parka, charcoal pants and teal backpack. Sendai winter daylight and
+    an original retro olive-and-cream city bus. Exact fictional practice sign 瑞鳳殿前. No real timetable or route artwork.
+    Doorway two-shot of Mina and driver in an unbranded navy jacket, bus stationary.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Sendai winter daylight and an original retro olive-and-cream city bus. Exact fictional practice sign
+      瑞鳳殿前. No real timetable or route artwork.
+    time: winter daylight
+    character_details:
+    - Mina, Japanese adult with a warm chestnut bob, mustard parka, charcoal pants and teal backpack.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 降ります
+      romaji: orimasu
+      reading: おります
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どこでおりますか。
+    romaji: doko de orimasu ka.
+    translation_zh_tw: 要在哪裡下車？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: 瑞鳳殿前
+      romaji: zuihōdenmae
+      reading: ずいほうでんまえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 降ります。
+      romaji: orimasu.
+      reading: おります
+    spoken: ずいほうでんまえでおります。
+    romaji: zuihōdenmae de orimasu.
+    translation_zh_tw: 在瑞鳳殿前下車。
+- id: s03
+  image: images/6410/s03.webp
+  visual_zh_tw: 車內練習牌上只有「瑞鳳殿前」四個字，米娜朝上仔細看。
+  image_prompt_en: Original Japanese travel editorial picture-book illustration for adults, soft gouache with paper
+    grain, credible anatomy, exact wide 16:9 composition. All faces and required visual clues in the upper 60%.
+    No route map reproductions, logos or typography except an explicitly requested practice sign. Mina, Japanese
+    adult with a warm chestnut bob, mustard parka, charcoal pants and teal backpack. Sendai winter daylight and
+    an original retro olive-and-cream city bus. Exact fictional practice sign 瑞鳳殿前. No real timetable or route artwork.
+    Clean exact big dark characters 瑞鳳殿前 on a fictional sign inside the vehicle, Mina's gaze follows.
+  continuity:
+    characters:
+    - mina
+    location: Sendai winter daylight and an original retro olive-and-cream city bus. Exact fictional practice sign
+      瑞鳳殿前. No real timetable or route artwork.
+    time: winter daylight
+    character_details:
+    - Mina, Japanese adult with a warm chestnut bob, mustard parka, charcoal pants and teal backpack.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: 瑞鳳殿前
+      romaji: zuihōdenmae
+      reading: ずいほうでんまえ
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: ずいほうでんまえですね。
+    romaji: zuihōdenmae desu ne.
+    translation_zh_tw: 是瑞鳳殿前，對吧？
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: バス
+      romaji: basu
+      reading: ばす
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: その
+      romaji: sono
+      space_after: true
+    - text: 名前
+      romaji: namae
+      reading: なまえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナはばすのなかでそのなまえをみます。
+    romaji: mina wa basu no naka de sono namae o mimasu.
+    translation_zh_tw: 米娜在車內看見那個站名。
+- id: s04
+  image: images/6410/s04.webp
+  visual_zh_tw: 巴士停在較熱鬧的街邊，米娜還坐著，看窗外的圖形站牌。
+  image_prompt_en: Original Japanese travel editorial picture-book illustration for adults, soft gouache with paper
+    grain, credible anatomy, exact wide 16:9 composition. All faces and required visual clues in the upper 60%.
+    No route map reproductions, logos or typography except an explicitly requested practice sign. Mina, Japanese
+    adult with a warm chestnut bob, mustard parka, charcoal pants and teal backpack. Sendai winter daylight and
+    an original retro olive-and-cream city bus. Exact fictional practice sign 瑞鳳殿前. No real timetable or route artwork.
+    Side bus interior view of Mina seated; other stop outside has a simple square urban motif, no text.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Sendai winter daylight and an original retro olive-and-cream city bus. Exact fictional practice sign
+      瑞鳳殿前. No real timetable or route artwork.
+    time: winter daylight
+    character_details:
+    - Mina, Japanese adult with a warm chestnut bob, mustard parka, charcoal pants and teal backpack.
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: バス
+      romaji: basu
+      reading: ばす
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 止まりました。
+      romaji: tomarimashita.
+      reading: とまりました
+    spoken: ばすがとまりました。
+    romaji: basu ga tomarimashita.
+    translation_zh_tw: 巴士停下來了。
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 降ります
+      romaji: orimasu
+      reading: おります
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ここでおりますか。
+    romaji: koko de orimasu ka.
+    translation_zh_tw: 是這裡下車嗎？
+  - id: s04-l03
+    speaker: ken
+    spans:
+    - text: いいえ、
+      romaji: iie,
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いいえ、まだです。
+    romaji: iie, mada desu.
+    translation_zh_tw: 還沒到。
+- id: s05
+  image: images/6410/s05.webp
+  visual_zh_tw: 米娜在座位上往車頭看，司機提醒她要聽瑞鳳殿前這個站名。
+  image_prompt_en: Original Japanese travel editorial picture-book illustration for adults, soft gouache with paper
+    grain, credible anatomy, exact wide 16:9 composition. All faces and required visual clues in the upper 60%.
+    No route map reproductions, logos or typography except an explicitly requested practice sign. Mina, Japanese
+    adult with a warm chestnut bob, mustard parka, charcoal pants and teal backpack. Sendai winter daylight and
+    an original retro olive-and-cream city bus. Exact fictional practice sign 瑞鳳殿前. No real timetable or route artwork.
+    View from just behind the middle of the stationary bus, Mina in her seat and driver ahead, quiet city blocks
+    outside.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Sendai winter daylight and an original retro olive-and-cream city bus. Exact fictional practice sign
+      瑞鳳殿前. No real timetable or route artwork.
+    time: winter daylight
+    character_details:
+    - Mina, Japanese adult with a warm chestnut bob, mustard parka, charcoal pants and teal backpack.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 降ります
+      romaji: orimasu
+      reading: おります
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どこでおりますか。
+    romaji: doko de orimasu ka.
+    translation_zh_tw: 要在哪裡下車？
+  - id: s05-l02
+    speaker: ken
+    spans:
+    - text: 次
+      romaji: tsugi
+      reading: つぎ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 瑞鳳殿前
+      romaji: zuihōdenmae
+      reading: ずいほうでんまえ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: つぎはずいほうでんまえです。
+    romaji: tsugi wa zuihōdenmae desu.
+    translation_zh_tw: 下一站是瑞鳳殿前。
+  - id: s05-l03
+    speaker: mina
+    spans:
+    - text: じゃあ、
+      romaji: jā,
+      space_after: true
+    - text: 次
+      romaji: tsugi
+      reading: つぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: バス停
+      romaji: basutei
+      reading: ばすてい
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 降ります。
+      romaji: orimasu.
+      reading: おります
+    spoken: じゃあ、つぎのばすていでおります。
+    romaji: jā, tsugi no basutei de orimasu.
+    translation_zh_tw: 那我下一站下車。
+- id: s06
+  image: images/6410/s06.webp
+  visual_zh_tw: 車窗外的站牌清楚寫著「瑞鳳殿前」，後方是有樹的石階步道。
+  image_prompt_en: Original Japanese travel editorial picture-book illustration for adults, soft gouache with paper
+    grain, credible anatomy, exact wide 16:9 composition. All faces and required visual clues in the upper 60%.
+    No route map reproductions, logos or typography except an explicitly requested practice sign. Mina, Japanese
+    adult with a warm chestnut bob, mustard parka, charcoal pants and teal backpack. Sendai winter daylight and
+    an original retro olive-and-cream city bus. Exact fictional practice sign 瑞鳳殿前. No real timetable or route artwork.
+    Eye-level view through bus window of a plain white practice stop sign, only exact 瑞鳳殿前 in dark lettering, with
+    cedar path behind.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Sendai winter daylight and an original retro olive-and-cream city bus. Exact fictional practice sign
+      瑞鳳殿前. No real timetable or route artwork.
+    time: winter daylight
+    character_details:
+    - Mina, Japanese adult with a warm chestnut bob, mustard parka, charcoal pants and teal backpack.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 瑞鳳殿前
+      romaji: zuihōdenmae
+      reading: ずいほうでんまえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: バス停
+      romaji: basutei
+      reading: ばすてい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: そとにずいほうでんまえのばすていがあります。
+    romaji: soto ni zuihōdenmae no basutei ga arimasu.
+    translation_zh_tw: 外面就是瑞鳳殿前公車站。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: 瑞鳳殿
+      romaji: zuihōden
+      reading: ずいほうでん
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 降ります
+      romaji: orimasu
+      reading: おります
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ずいほうでんへはここでおりますか。
+    romaji: zuihōden e wa koko de orimasu ka.
+    translation_zh_tw: 去瑞鳳殿是這裡下車嗎？
+  - id: s06-l03
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 降ります。
+      romaji: orimasu.
+      reading: おります
+    spoken: はい、ここでおります。
+    romaji: hai, koko de orimasu.
+    translation_zh_tw: 對，在這裡下車。
+- id: s07
+  image: images/6410/s07.webp
+  visual_zh_tw: 米娜從停妥的巴士踏到人行道上，轉頭和司機致謝。
+  image_prompt_en: Original Japanese travel editorial picture-book illustration for adults, soft gouache with paper
+    grain, credible anatomy, exact wide 16:9 composition. All faces and required visual clues in the upper 60%.
+    No route map reproductions, logos or typography except an explicitly requested practice sign. Mina, Japanese
+    adult with a warm chestnut bob, mustard parka, charcoal pants and teal backpack. Sendai winter daylight and
+    an original retro olive-and-cream city bus. Exact fictional practice sign 瑞鳳殿前. No real timetable or route artwork.
+    Stationary bus at safe curb, Mina stepping down onto pavement; exact sign if visible only in far background.
+  continuity:
+    characters:
+    - mina
+    location: Sendai winter daylight and an original retro olive-and-cream city bus. Exact fictional practice sign
+      瑞鳳殿前. No real timetable or route artwork.
+    time: winter daylight
+    character_details:
+    - Mina, Japanese adult with a warm chestnut bob, mustard parka, charcoal pants and teal backpack.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 瑞鳳殿前
+      romaji: zuihōdenmae
+      reading: ずいほうでんまえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: バス
+      romaji: basu
+      reading: ばす
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 降ります。
+      romaji: orimasu.
+      reading: おります
+    spoken: ミナはずいほうでんまえでばすをおります。
+    romaji: mina wa zuihōdenmae de basu o orimasu.
+    translation_zh_tw: 米娜在瑞鳳殿前下車。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございました。
+      romaji: gozaimashita.
+    spoken: ありがとうございました。
+    romaji: arigatō gozaimashita.
+    translation_zh_tw: 謝謝您。
+- id: s08
+  image: images/6410/s08.webp
+  visual_zh_tw: 米娜從人行道走向林間入口，身後是她剛下車的公車站。
+  image_prompt_en: Original Japanese travel editorial picture-book illustration for adults, soft gouache with paper
+    grain, credible anatomy, exact wide 16:9 composition. All faces and required visual clues in the upper 60%.
+    No route map reproductions, logos or typography except an explicitly requested practice sign. Mina, Japanese
+    adult with a warm chestnut bob, mustard parka, charcoal pants and teal backpack. Sendai winter daylight and
+    an original retro olive-and-cream city bus. Exact fictional practice sign 瑞鳳殿前. No real timetable or route artwork.
+    Warm closing shot of Mina walking away from bus stop toward cedar grove and original illustrated stone steps.
+  continuity:
+    characters: []
+    location: Sendai winter daylight and an original retro olive-and-cream city bus. Exact fictional practice sign
+      瑞鳳殿前. No real timetable or route artwork.
+    time: winter daylight
+    character_details:
+    - Mina, Japanese adult with a warm chestnut bob, mustard parka, charcoal pants and teal backpack.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 瑞鳳殿
+      romaji: zuihōden
+      reading: ずいほうでん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あの
+      romaji: ano
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 向こう
+      romaji: mukō
+      reading: むこう
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ずいほうでんはあのきのむこうです。
+    romaji: zuihōden wa ano ki no mukō desu.
+    translation_zh_tw: 瑞鳳殿在那些樹的另一邊。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: バス停
+      romaji: basutei
+      reading: ばすてい
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ミナはばすていからあるきます。
+    romaji: mina wa basutei kara arukimasu.
+    translation_zh_tw: 米娜從公車站走過去。

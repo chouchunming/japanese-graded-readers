@@ -1,0 +1,749 @@
+schema_version: 3
+id: '6412'
+batch: batch-0642
+level: 0A
+slug: matsushima-yuuransen
+title: 今日、遊覧船は 出ますか
+summary_zh_tw: 米娜在松島港問今天遊覽船有沒有開。下一班還有時間，她先沿岸走一走，再回到碼頭上船。時刻為練習用。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 遊覧船
+  reading: ゆうらんせん
+  romaji: yūransen
+  lemma: 遊覧船
+  translation_zh_tw: 遊覽船
+  scene_id: s01
+  spans:
+  - text: 遊覧
+    romaji: yūran
+    reading: ゆうらん
+  - text: 船
+    romaji: sen
+    reading: せん
+- surface: 乗り場
+  reading: のりば
+  romaji: noriba
+  lemma: 乗り場
+  translation_zh_tw: 乘船處
+  scene_id: s02
+  spans:
+  - text: 乗り場
+    romaji: noriba
+    reading: のりば
+- surface: 出ます
+  reading: でます
+  romaji: demasu
+  lemma: 出る
+  translation_zh_tw: 出發
+  scene_id: s03
+  spans:
+  - text: 出ます
+    romaji: demasu
+    reading: でます
+- surface: 何時
+  reading: なんじ
+  romaji: nanji
+  lemma: 何時
+  translation_zh_tw: 幾點
+  scene_id: s04
+  spans:
+  - text: 何時
+    romaji: nanji
+    reading: なんじ
+- surface: 乗ります
+  reading: のります
+  romaji: norimasu
+  lemma: 乗る
+  translation_zh_tw: 搭乘
+  scene_id: s08
+  spans:
+  - text: 乗ります
+    romaji: norimasu
+    reading: のります
+lexical_exceptions:
+- lemma: 遊覧船
+  reason: 白船有深藍色腰線，每次都出現在松島灣的場景裡。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s07
+  - s08
+- lemma: 乗り場
+  reason: 碼頭入口和同一個登船處。
+  supporting_scene_ids:
+  - s02
+  - s08
+- lemma: 次
+  reason: 櫃檯的下一班時間和回到門口時的預告。
+  supporting_scene_ids:
+  - s04
+  - s07
+- lemma: 十一時四十分
+  reason: 櫃檯的練習時刻 11:40。
+  supporting_scene_ids:
+  - s04
+- lemma: 十一時五分
+  reason: 候船處時鐘顯示現在的練習時刻 11:05。
+  supporting_scene_ids:
+  - s05
+- lemma: 島
+  reason: 松島灣露出一座松樹小島。
+  supporting_scene_ids:
+  - s01
+scenes:
+- id: s01
+  image: images/6412/s01.webp
+  visual_zh_tw: 米娜走到松島灣海邊，看見松樹小島和停靠的白色遊覽船。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Wide bay waterfront in Matsushima with
+    a pine-topped island and the white navy-striped tour boat.'
+  continuity:
+    characters:
+    - mina
+    location: Matsushima bay waterfront
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 松島
+      romaji: Matsushima
+      reading: まつしま
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 海
+      romaji: umi
+      reading: うみ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: まつしまのうみにきました。
+    romaji: Matsushima no umi ni kimashita.
+    translation_zh_tw: 米娜來到松島海邊。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 小さい
+      romaji: Chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 島
+      romaji: shima
+      reading: しま
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 遊覧
+      romaji: yūran
+      reading: ゆうらん
+    - text: 船
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ちいさいしまとしろいゆうらんせんをみます。
+    romaji: Chiisai shima to shiroi yūransen o mimasu.
+    translation_zh_tw: 她看到小島和白色遊覽船。
+  - id: s01-l03
+    speaker: mina
+    spans:
+    - text: 今日、
+      romaji: Kyō,
+      reading: きょう
+      space_after: true
+    - text: 遊覧
+      romaji: yūran
+      reading: ゆうらん
+    - text: 船
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 出ます
+      romaji: demasu
+      reading: でます
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: きょう、ゆうらんせんはでますか。
+    romaji: Kyō, yūransen wa demasu ka.
+    translation_zh_tw: 今天遊覽船有開嗎？
+- id: s02
+  image: images/6412/s02.webp
+  visual_zh_tw: 米娜來到寫著遊覧船的碼頭入口，還沒有看到有人上船。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Mina approaches the generic pier entrance
+    with a cream wayfinding sign reading 遊覧船 and the white ship beyond.'
+  continuity:
+    characters:
+    - mina
+    location: Matsushima tour pier entrance
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 遊覧
+      romaji: yūran
+      reading: ゆうらん
+    - text: 船
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 乗り場
+      romaji: noriba
+      reading: のりば
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここはゆうらんせんののりばです。
+    romaji: Koko wa yūransen no noriba desu.
+    translation_zh_tw: 這裡是遊覽船乘船處。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: 今日、
+      romaji: Kyō,
+      reading: きょう
+      space_after: true
+    - text: 遊覧
+      romaji: yūran
+      reading: ゆうらん
+    - text: 船
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 出ます
+      romaji: demasu
+      reading: でます
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: きょう、ゆうらんせんはでますか。
+    romaji: Kyō, yūransen wa demasu ka.
+    translation_zh_tw: 今天遊覽船有開嗎？
+- id: s03
+  image: images/6412/s03.webp
+  visual_zh_tw: 米娜在木造售票櫃檯問工作人員，白船還停在後面的碼頭。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. At a warm oak ticket booth, Mina asks a
+    navy-coated worker, with the still-moored boat visible behind the hatch.'
+  continuity:
+    characters:
+    - mina
+    - boat attendant
+    location: Matsushima tour pier ticket booth
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: 今日、
+      romaji: Kyō,
+      reading: きょう
+      space_after: true
+    - text: 遊覧
+      romaji: yūran
+      reading: ゆうらん
+    - text: 船
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 出ます
+      romaji: demasu
+      reading: でます
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: きょう、ゆうらんせんはでますか。
+    romaji: Kyō, yūransen wa demasu ka.
+    translation_zh_tw: 今天遊覽船有開嗎？
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: 今日
+      romaji: kyō
+      reading: きょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 遊覧
+      romaji: yūran
+      reading: ゆうらん
+    - text: 船
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: はい、きょうのゆうらんせんはでます。
+    romaji: Hai, kyō no yūransen wa demasu.
+    translation_zh_tw: 有，今天遊覽船有開。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: でも、
+      romaji: Demo,
+      space_after: true
+    - text: 今
+      romaji: ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 出ません。
+      romaji: demasen.
+      reading: でません
+    spoken: でも、いまはまだでません。
+    romaji: Demo, ima wa mada demasen.
+    translation_zh_tw: 可是現在還不會開。
+- id: s04
+  image: images/6412/s04.webp
+  visual_zh_tw: 櫃檯上只有一個練習用出發時刻 11:40，米娜看著那個數字。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. The ticket worker shows Mina a cream desk
+    display with only 11:40 and a simple originating boat pictogram.'
+  continuity:
+    characters:
+    - mina
+    - boat attendant
+    location: Matsushima tour pier ticket booth
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: 次
+      romaji: Tsugi
+      reading: つぎ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 何時
+      romaji: nanji
+      reading: なんじ
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: つぎはなんじですか。
+    romaji: Tsugi wa nanji desu ka.
+    translation_zh_tw: 下一班是幾點？
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 十一時
+      romaji: Jūichiji
+      reading: じゅういちじ
+      space_after: true
+    - text: 四十分
+      romaji: yonjuppun
+      reading: よんじゅっぷん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じゅういちじよんじゅっぷんです。
+    romaji: Jūichiji yonjuppun desu.
+    translation_zh_tw: 十一點四十分。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 遊覧
+      romaji: yūran
+      reading: ゆうらん
+    - text: 船
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 十一時
+      romaji: jūichiji
+      reading: じゅういちじ
+      space_after: true
+    - text: 四十分
+      romaji: yonjuppun
+      reading: よんじゅっぷん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: しろいゆうらんせんはじゅういちじよんじゅっぷんにでます。
+    romaji: Shiroi yūransen wa jūichiji yonjuppun ni demasu.
+    translation_zh_tw: 白色遊覽船十一點四十分開。
+- id: s05
+  image: images/6412/s05.webp
+  visual_zh_tw: 候船處時鐘是 11:05，側窗還能看到沒有開走的白船。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. In the adjacent waiting shelter Mina compares
+    11:05 on a wall clock with the boat still at rest beyond the glass.'
+  continuity:
+    characters:
+    - mina
+    location: Matsushima tour pier waiting shelter
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 十一時
+      romaji: jūichiji
+      reading: じゅういちじ
+      space_after: true
+    - text: 五分
+      romaji: gofun
+      reading: ごふん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いまはじゅういちじごふんです。
+    romaji: Ima wa jūichiji gofun desu.
+    translation_zh_tw: 現在是十一點零五分。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 船
+      romaji: Fune
+      reading: ふね
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 出る
+      romaji: deru
+      reading: でる
+      space_after: true
+    - text: まで、
+      romaji: made,
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふねがでるまで、まだじかんがあります。
+    romaji: Fune ga deru made, mada jikan ga arimasu.
+    translation_zh_tw: 離開船還有時間。
+- id: s06
+  image: images/6412/s06.webp
+  visual_zh_tw: 米娜離開候船處，沿有矮欄杆的海濱步道走，看得到灣內松樹小島。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Mina makes a short stroll on the public
+    shore promenade, with the moored boat and pine islets seen over a chestnut rail.'
+  continuity:
+    characters:
+    - mina
+    location: Matsushima bay shore promenade
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: まだ
+      romaji: Mada
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗りません。
+      romaji: norimasen.
+      reading: のりません
+    spoken: まだふねにのりません。
+    romaji: Mada fune ni norimasen.
+    translation_zh_tw: 米娜還不上船。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 海
+      romaji: Umi
+      reading: うみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ながら
+      romaji: minagara
+      reading: みながら
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: うみをみながらすこしあるきます。
+    romaji: Umi o minagara sukoshi arukimasu.
+    translation_zh_tw: 她一邊看海，一邊走一小段路。
+- id: s07
+  image: images/6412/s07.webp
+  visual_zh_tw: 米娜走回碼頭入口問工作人員，白船仍在，登船門已經打開。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Mina returns and confirms with a pier attendant
+    near the open wooden gate just before the same boat departs.'
+  continuity:
+    characters:
+    - mina
+    - boat attendant
+    location: Matsushima tour pier entrance
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: 今日、
+      romaji: Kyō,
+      reading: きょう
+      space_after: true
+    - text: 遊覧
+      romaji: yūran
+      reading: ゆうらん
+    - text: 船
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 出ます
+      romaji: demasu
+      reading: でます
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: きょう、ゆうらんせんはでますか。
+    romaji: Kyō, yūransen wa demasu ka.
+    translation_zh_tw: 今天遊覽船有開嗎？
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: 次
+      romaji: tsugi
+      reading: つぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 遊覧
+      romaji: yūran
+      reading: ゆうらん
+    - text: 船
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: すぐ
+      romaji: sugu
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: はい、つぎのゆうらんせんはもうすぐでます。
+    romaji: Hai, tsugi no yūransen wa mō sugu demasu.
+    translation_zh_tw: 有，下一班遊覽船快開了。
+- id: s08
+  image: images/6412/s08.webp
+  visual_zh_tw: 米娜走上有兩側欄杆的短坡道，登上同一艘白色遊覽船。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Mina boards the same white and navy tour
+    boat using a short ramp with handrails, with pine islands beyond.'
+  continuity:
+    characters:
+    - mina
+    location: Matsushima tour pier boarding ramp
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: また
+      romaji: Mata
+      space_after: true
+    - text: 遊覧
+      romaji: yūran
+      reading: ゆうらん
+    - text: 船
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 乗り場
+      romaji: noriba
+      reading: のりば
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: またゆうらんせんののりばにきました。
+    romaji: Mata yūransen no noriba ni kimashita.
+    translation_zh_tw: 米娜回到遊覽船乘船處。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 遊覧
+      romaji: yūran
+      reading: ゆうらん
+    - text: 船
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗ります。
+      romaji: norimasu.
+      reading: のります
+    spoken: しろいゆうらんせんにのります。
+    romaji: Shiroi yūransen ni norimasu.
+    translation_zh_tw: 她搭上白色遊覽船。

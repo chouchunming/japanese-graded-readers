@@ -1,0 +1,736 @@
+schema_version: 3
+id: '6411'
+batch: batch-0642
+level: 0A
+slug: matsushima-kaigan-eki
+title: 松島海岸駅に 止まりますか
+summary_zh_tw: 米娜想去海邊。她在仙台站分辨松島站與松島海岸站，問清楚下一班車的時間，再搭車去看海。時刻為練習用。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 松島海岸駅
+  reading: まつしまかいがんえき
+  romaji: matsushima-kaigan-eki
+  lemma: 松島海岸駅
+  translation_zh_tw: 松島海岸站
+  scene_id: s01
+  spans:
+  - text: 松島
+    romaji: matsushima-
+    reading: まつしま
+  - text: 海岸
+    romaji: kaigan-
+    reading: かいがん
+  - text: 駅
+    romaji: eki
+    reading: えき
+- surface: 松島駅
+  reading: まつしまえき
+  romaji: matsushima-eki
+  lemma: 松島駅
+  translation_zh_tw: 松島站
+  scene_id: s02
+  spans:
+  - text: 松島
+    romaji: matsushima-
+    reading: まつしま
+  - text: 駅
+    romaji: eki
+    reading: えき
+- surface: 止まります
+  reading: とまります
+  romaji: tomarimasu
+  lemma: 止まる
+  translation_zh_tw: 停靠
+  scene_id: s04
+  spans:
+  - text: 止まります
+    romaji: tomarimasu
+    reading: とまります
+- surface: 次
+  reading: つぎ
+  romaji: tsugi
+  lemma: 次
+  translation_zh_tw: 下一個
+  scene_id: s05
+  spans:
+  - text: 次
+    romaji: tsugi
+    reading: つぎ
+- surface: 電車
+  reading: でんしゃ
+  romaji: densha
+  lemma: 電車
+  translation_zh_tw: 電車
+  scene_id: s07
+  spans:
+  - text: 電車
+    romaji: densha
+    reading: でんしゃ
+lexical_exceptions:
+- lemma: 止まる
+  reason: 站名和車門對應是否停靠。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s07
+- lemma: 仙石線
+  reason: 站務員拿出仙石線的簡式指標。
+  supporting_scene_ids:
+  - s04
+- lemma: 次
+  reason: 看板顯示下班車，米娜到月台等車。
+  supporting_scene_ids:
+  - s05
+  - s06
+- lemma: 十時二十五分
+  reason: 看板上只有一個練習時刻 10:25。
+  supporting_scene_ids:
+  - s05
+- lemma: ホーム
+  reason: 有上車安全線、長椅及電車。
+  supporting_scene_ids:
+  - s06
+- lemma: 見える
+  reason: 窗外的海讓人從車內也看得到。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/6411/s01.webp
+  visual_zh_tw: 米娜在仙台站看寫著松島海岸駅的行程卡，卡上有海和松樹小島。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Sendai concourse, Mina looks at her cream
+    itinerary card marked 松島海岸駅 and a little bay thumbnail.'
+  continuity:
+    characters:
+    - mina
+    location: Sendai Station concourse
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 仙台
+      romaji: Sendai-
+      reading: せんだい
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: せんだいえきにいます。
+    romaji: Sendai-eki ni imasu.
+    translation_zh_tw: 米娜在仙台站。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: 松島
+      romaji: Matsushima-
+      reading: まつしま
+    - text: 海岸
+      romaji: kaigan-
+      reading: かいがん
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きたい
+      romaji: ikitai
+      reading: いきたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まつしまかいがんえきにいきたいです。
+    romaji: Matsushima-kaigan-eki ni ikitai desu.
+    translation_zh_tw: 我想去松島海岸站。
+  - id: s01-l03
+    speaker: mina
+    spans:
+    - text: 海
+      romaji: Umi
+      reading: うみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見たい
+      romaji: mitai
+      reading: みたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: うみをみたいです。
+    romaji: Umi o mitai desu.
+    translation_zh_tw: 我想去看海。
+- id: s02
+  image: images/6411/s02.webp
+  visual_zh_tw: 站內兩張簡式指標寫著不同站名，米娜停步比較方向。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. At a station passage fork she compares
+    simple overhead destination labels 松島駅 and 松島海岸駅.'
+  continuity:
+    characters:
+    - mina
+    location: Sendai Station concourse
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 松島
+      romaji: Matsushima-
+      reading: まつしま
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 松島
+      romaji: matsushima-
+      reading: まつしま
+    - text: 海岸
+      romaji: kaigan-
+      reading: かいがん
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まつしまえきとまつしまかいがんえきがあります。
+    romaji: Matsushima-eki to matsushima-kaigan-eki ga arimasu.
+    translation_zh_tw: 有松島站，也有松島海岸站。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: 松島
+      romaji: Matsushima-
+      reading: まつしま
+    - text: 海岸
+      romaji: kaigan-
+      reading: かいがん
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 止まります
+      romaji: tomarimasu
+      reading: とまります
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: まつしまかいがんえきにとまりますか。
+    romaji: Matsushima-kaigan-eki ni tomarimasu ka.
+    translation_zh_tw: 這班車會停松島海岸站嗎？
+- id: s03
+  image: images/6411/s03.webp
+  visual_zh_tw: 站務員指向寫著松島駅的牌子，米娜先確認這班車。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. A rail worker beside the rust-accented
+    松島駅 sign answers Mina at an oak counter.'
+  continuity:
+    characters:
+    - mina
+    - rail attendant
+    location: Sendai Station information counter
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: 松島
+      romaji: Matsushima-
+      reading: まつしま
+    - text: 海岸
+      romaji: kaigan-
+      reading: かいがん
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 止まります
+      romaji: tomarimasu
+      reading: とまります
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: まつしまかいがんえきにとまりますか。
+    romaji: Matsushima-kaigan-eki ni tomarimasu ka.
+    translation_zh_tw: 這班車會停松島海岸站嗎？
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: いいえ、
+      romaji: Iie,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 松島
+      romaji: matsushima-
+      reading: まつしま
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: いいえ、このでんしゃはまつしまえきにいきます。
+    romaji: Iie, kono densha wa matsushima-eki ni ikimasu.
+    translation_zh_tw: 不會，這班車開往松島站。
+- id: s04
+  image: images/6411/s04.webp
+  visual_zh_tw: 站務員拿出寫有仙石線和松島海岸駅的牌子，米娜接著確認另一班車。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Rail attendant shows Mina a marine-bordered
+    teaching board reading 仙石線 and 松島海岸駅.'
+  continuity:
+    characters:
+    - mina
+    - rail attendant
+    location: Sendai Station information counter
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: 松島
+      romaji: Matsushima-
+      reading: まつしま
+    - text: 海岸
+      romaji: kaigan-
+      reading: かいがん
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 止まります
+      romaji: tomarimasu
+      reading: とまります
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: まつしまかいがんえきにとまりますか。
+    romaji: Matsushima-kaigan-eki ni tomarimasu ka.
+    translation_zh_tw: 這班車會停松島海岸站嗎？
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 仙石
+      romaji: senseki-
+      reading: せんせき
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 松島
+      romaji: matsushima-
+      reading: まつしま
+    - text: 海岸
+      romaji: kaigan-
+      reading: かいがん
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 止まります。
+      romaji: tomarimasu.
+      reading: とまります
+    spoken: はい、このせんせきせんのでんしゃはまつしまかいがんえきにとまります。
+    romaji: Hai, kono senseki-sen no densha wa matsushima-kaigan-eki ni tomarimasu.
+    translation_zh_tw: 會，這班仙石線電車會停靠松島海岸站。
+- id: s05
+  image: images/6411/s05.webp
+  visual_zh_tw: 米娜抬頭看到出發看板上的練習時刻 10:25。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Mina looks up at one fictional departure
+    time, 10:25, on a simple original station board.'
+  continuity:
+    characters:
+    - mina
+    location: Sendai Station concourse
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: 次
+      romaji: Tsugi
+      reading: つぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 何時
+      romaji: nanji
+      reading: なんじ
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: つぎのでんしゃはなんじですか。
+    romaji: Tsugi no densha wa nanji desu ka.
+    translation_zh_tw: 下一班電車是幾點？
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 十時
+      romaji: Jūji
+      reading: じゅうじ
+      space_after: true
+    - text: 二十五分
+      romaji: nijūgofun
+      reading: にじゅうごふん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じゅうじにじゅうごふんです。
+    romaji: Jūji nijūgofun desu.
+    translation_zh_tw: 十點二十五分。
+- id: s06
+  image: images/6411/s06.webp
+  visual_zh_tw: 米娜走到月台，在長椅旁和黃線後方等藍條紋電車。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Mina waits behind the tactile strip beside
+    a platform bench as the silver and deep-blue train approaches.'
+  continuity:
+    characters:
+    - mina
+    location: Sendai Station platform
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ホーム
+      romaji: hōmu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ミナはホームにいきます。
+    romaji: Mina wa hōmu ni ikimasu.
+    translation_zh_tw: 米娜走到月台。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: ホーム
+      romaji: Hōmu
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 次
+      romaji: tsugi
+      reading: つぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: ホームでつぎのでんしゃをまちます。
+    romaji: Hōmu de tsugi no densha o machimasu.
+    translation_zh_tw: 她在月台等下一班車。
+- id: s07
+  image: images/6411/s07.webp
+  visual_zh_tw: 藍條紋電車已停妥，米娜向站務員確認門上方牌子的站名。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. At the stopped silver-blue commuter train,
+    Mina checks the 松島海岸駅 destination with a railway worker.'
+  continuity:
+    characters:
+    - mina
+    - rail attendant
+    location: Sendai Station platform
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: 松島
+      romaji: Matsushima-
+      reading: まつしま
+    - text: 海岸
+      romaji: kaigan-
+      reading: かいがん
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 止まります
+      romaji: tomarimasu
+      reading: とまります
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: まつしまかいがんえきにとまりますか。
+    romaji: Matsushima-kaigan-eki ni tomarimasu ka.
+    translation_zh_tw: 這班車會停松島海岸站嗎？
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 松島
+      romaji: matsushima-
+      reading: まつしま
+    - text: 海岸
+      romaji: kaigan-
+      reading: かいがん
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 止まります。
+      romaji: tomarimasu.
+      reading: とまります
+    spoken: はい、このでんしゃはまつしまかいがんえきにとまります。
+    romaji: Hai, kono densha wa matsushima-kaigan-eki ni tomarimasu.
+    translation_zh_tw: 會，這班電車會停靠松島海岸站。
+- id: s08
+  image: images/6411/s08.webp
+  visual_zh_tw: 米娜已坐在車內，看見窗外的松島海岸站牌和遠處海面。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Mina is sitting inside the silver-blue
+    train, looking past a platform sign of 松島海岸駅 toward the bay.'
+  continuity:
+    characters:
+    - mina
+    location: Matsushima-Kaigan Station platform
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 電車
+      romaji: Densha
+      reading: でんしゃ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 松島
+      romaji: matsushima-
+      reading: まつしま
+    - text: 海岸
+      romaji: kaigan-
+      reading: かいがん
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 着きました。
+      romaji: tsukimashita.
+      reading: つきました
+    spoken: でんしゃはまつしまかいがんえきにつきました。
+    romaji: Densha wa matsushima-kaigan-eki ni tsukimashita.
+    translation_zh_tw: 電車到松島海岸站了。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナはでんしゃのまどをみます。
+    romaji: Mina wa densha no mado o mimasu.
+    translation_zh_tw: 米娜望向車窗。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 海
+      romaji: umi
+      reading: うみ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: まどからうみがみえます。
+    romaji: Mado kara umi ga miemasu.
+    translation_zh_tw: 從車窗看得到海。

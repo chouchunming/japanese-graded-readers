@@ -1,0 +1,720 @@
+schema_version: 3
+id: '6413'
+batch: batch-0642
+level: 0A
+slug: uminomori-suizokukan
+title: 水族館へ 行く 駅は どこですか
+summary_zh_tw: 仙台下雪了，米娜改去仙台海之杜水族館。她問該在哪一站下車，經過陸前高砂站後，在中野榮站下車。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 雪
+  reading: ゆき
+  romaji: yuki
+  lemma: 雪
+  translation_zh_tw: 雪
+  scene_id: s01
+  spans:
+  - text: 雪
+    romaji: yuki
+    reading: ゆき
+- surface: 水族館
+  reading: すいぞくかん
+  romaji: suizokukan
+  lemma: 水族館
+  translation_zh_tw: 水族館
+  scene_id: s02
+  spans:
+  - text: 水族館
+    romaji: suizokukan
+    reading: すいぞくかん
+- surface: 中野栄駅
+  reading: なかのさかええき
+  romaji: nakano-sakae-eki
+  lemma: 中野栄駅
+  translation_zh_tw: 中野榮站
+  scene_id: s04
+  spans:
+  - text: 中野
+    romaji: nakano-
+    reading: なかの
+  - text: 栄
+    romaji: sakae-
+    reading: さかえ
+  - text: 駅
+    romaji: eki
+    reading: えき
+- surface: 降ります
+  reading: おります
+  romaji: orimasu
+  lemma: 降りる
+  translation_zh_tw: 下車
+  scene_id: s07
+  spans:
+  - text: 降ります
+    romaji: orimasu
+    reading: おります
+- surface: 魚
+  reading: さかな
+  romaji: sakana
+  lemma: 魚
+  translation_zh_tw: 魚
+  scene_id: s08
+  spans:
+  - text: 魚
+    romaji: sakana
+    reading: さかな
+lexical_exceptions:
+- lemma: 降る
+  reason: 窗外正在飄雪。
+  supporting_scene_ids:
+  - s01
+- lemma: 杜
+  reason: 水族館館名裡的字，對照行程牌與水槽畫面。
+  supporting_scene_ids:
+  - s02
+  - s08
+- lemma: 水族館
+  reason: 旅遊牌和水槽內的魚提示同一目的地。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s08
+- lemma: 降りません
+  reason: 車窗外的牌子還不是中野榮站，米娜留在座位。
+  supporting_scene_ids:
+  - s06
+- lemma: 仙石線
+  reason: 月台上清楚見到仙石線識別牌。
+  supporting_scene_ids:
+  - s05
+scenes:
+- id: s01
+  image: images/6413/s01.webp
+  visual_zh_tw: 米娜看到窗外下雪，窗邊放著原本要搭船去看海的圖卡。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Snow falls outside a warm lobby window;
+    a personal illustrated itinerary card of a boat and pine island is propped at the ledge.'
+  continuity:
+    characters:
+    - mina
+    location: Sendai hotel lobby
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 雪
+      romaji: yuki
+      reading: ゆき
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 降って
+      romaji: futte
+      reading: ふって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: きょうはゆきがふっています。
+    romaji: Kyō wa yuki ga futte imasu.
+    translation_zh_tw: 今天下雪。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗りません。
+      romaji: norimasen.
+      reading: のりません
+    spoken: きょうはふねにのりません。
+    romaji: Kyō wa fune ni norimasen.
+    translation_zh_tw: 今天我不搭船。
+- id: s02
+  image: images/6413/s02.webp
+  visual_zh_tw: 站內米娜看到有魚圖與仙台うみの杜水族館館名的旅行牌，決定改去水族館。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Mina looks at an original upright travel
+    cue with a silver fish and exact public name 仙台うみの杜水族館.'
+  continuity:
+    characters:
+    - mina
+    location: Sendai Station main concourse
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: 仙台
+      romaji: Sendai
+      reading: せんだい
+      space_after: true
+    - text: うみ
+      romaji: umi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 杜
+      romaji: mori
+      reading: もり
+      space_after: true
+    - text: 水族館
+      romaji: suizokukan
+      reading: すいぞくかん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きたい
+      romaji: ikitai
+      reading: いきたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: せんだいうみのもりすいぞくかんにいきたいです。
+    romaji: Sendai umi no mori suizokukan ni ikitai desu.
+    translation_zh_tw: 我想去仙台海之杜水族館。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 水族館
+      romaji: suizokukan
+      reading: すいぞくかん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: きょうはすいぞくかんにいきます。
+    romaji: Kyō wa suizokukan ni ikimasu.
+    translation_zh_tw: 今天就去水族館。
+  - id: s02-l03
+    speaker: mina
+    spans:
+    - text: どの
+      romaji: Dono
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 降ります
+      romaji: orimasu
+      reading: おります
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どのえきでおりますか。
+    romaji: Dono eki de orimasu ka.
+    translation_zh_tw: 要在哪一站下車？
+- id: s03
+  image: images/6413/s03.webp
+  visual_zh_tw: 簡式練習圖並列陸前高砂駅和中野栄駅，米娜先找不同的文字。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. A two-stop fictional lesson aid shows 陸前高砂駅
+    and 中野栄駅 side by side, with no actual route map graphics.'
+  continuity:
+    characters:
+    - mina
+    location: Sendai Station rail information board
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 陸前
+      romaji: Rikuzen-
+      reading: りくぜん
+    - text: 高砂
+      romaji: takasago-
+      reading: たかさご
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 中野
+      romaji: nakano-
+      reading: なかの
+    - text: 栄
+      romaji: sakae-
+      reading: さかえ
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: りくぜんたかさごえきとなかのさかええきがあります。
+    romaji: Rikuzen-takasago-eki to nakano-sakae-eki ga arimasu.
+    translation_zh_tw: 有陸前高砂站和中野榮站。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: どの
+      romaji: Dono
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 降ります
+      romaji: orimasu
+      reading: おります
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どのえきでおりますか。
+    romaji: Dono eki de orimasu ka.
+    translation_zh_tw: 要在哪一站下車？
+- id: s04
+  image: images/6413/s04.webp
+  visual_zh_tw: 站務員用只寫中野栄駅的牌子，向米娜確認正確下車站。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. The rail worker indicates a large individual
+    ivory 中野栄駅 card to answer Mina at the counter.'
+  continuity:
+    characters:
+    - mina
+    - rail attendant
+    location: Sendai Station information counter
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: どの
+      romaji: Dono
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 降ります
+      romaji: orimasu
+      reading: おります
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どのえきでおりますか。
+    romaji: Dono eki de orimasu ka.
+    translation_zh_tw: 要在哪一站下車？
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 中野
+      romaji: Nakano-
+      reading: なかの
+    - text: 栄
+      romaji: sakae-
+      reading: さかえ
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 降ります。
+      romaji: orimasu.
+      reading: おります
+    spoken: なかのさかええきでおります。
+    romaji: Nakano-sakae-eki de orimasu.
+    translation_zh_tw: 在中野榮站下車。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 水族館
+      romaji: Suizokukan
+      reading: すいぞくかん
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行く
+      romaji: iku
+      reading: いく
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 中野
+      romaji: nakano-
+      reading: なかの
+    - text: 栄
+      romaji: sakae-
+      reading: さかえ
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: すいぞくかんへいくえきはなかのさかええきです。
+    romaji: Suizokukan e iku eki wa nakano-sakae-eki desu.
+    translation_zh_tw: 去水族館要在中野榮站下車。
+- id: s05
+  image: images/6413/s05.webp
+  visual_zh_tw: 米娜在寫著仙石線的牌子下，再練一次下車的問句，準備搭藍條紋電車。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Mina stands on a snowy platform below the
+    simple 仙石線 rail placard at the stopped blue-striped train doors.'
+  continuity:
+    characters:
+    - mina
+    location: Sendai Station Senseki Line platform
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 仙石
+      romaji: Senseki-
+      reading: せんせき
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗ります。
+      romaji: norimasu.
+      reading: のります
+    spoken: せんせきせんのでんしゃにのります。
+    romaji: Senseki-sen no densha ni norimasu.
+    translation_zh_tw: 米娜搭上仙石線電車。
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: どの
+      romaji: Dono
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 降ります
+      romaji: orimasu
+      reading: おります
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どのえきでおりますか。
+    romaji: Dono eki de orimasu ka.
+    translation_zh_tw: 要在哪一站下車？
+- id: s06
+  image: images/6413/s06.webp
+  visual_zh_tw: 米娜留在車上的座位，從車窗看見列車先停在陸前高砂駅。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Mina remains seated when the first clearly
+    visible platform sign reads 陸前高砂駅 through the train window.'
+  continuity:
+    characters:
+    - mina
+    location: Rikuzen-Takasago Station by train
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 陸前
+      romaji: rikuzen-
+      reading: りくぜん
+    - text: 高砂
+      romaji: takasago-
+      reading: たかさご
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここはりくぜんたかさごえきです。
+    romaji: Koko wa rikuzen-takasago-eki desu.
+    translation_zh_tw: 這裡是陸前高砂站。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: まだ
+      romaji: Mada
+      space_after: true
+    - text: 降りません。
+      romaji: orimasen.
+      reading: おりません
+    spoken: まだおりません。
+    romaji: Mada orimasen.
+    translation_zh_tw: 我還不下車。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 電車
+      romaji: Densha
+      reading: でんしゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: でんしゃのなかでまちます。
+    romaji: Densha no naka de machimasu.
+    translation_zh_tw: 米娜留在車上等。
+- id: s07
+  image: images/6413/s07.webp
+  visual_zh_tw: 米娜在下一個畫面看見中野栄駅，走下停妥的電車。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. Mina has just disembarked safely and looks
+    at the large public-name placard 中野栄駅.'
+  continuity:
+    characters:
+    - mina
+    location: Nakanosakae Station platform
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 中野
+      romaji: nakano-
+      reading: なかの
+    - text: 栄
+      romaji: sakae-
+      reading: さかえ
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここはなかのさかええきです。
+    romaji: Koko wa nakano-sakae-eki desu.
+    translation_zh_tw: 這裡是中野榮站。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 降ります。
+      romaji: orimasu.
+      reading: おります
+    spoken: このえきでおります。
+    romaji: Kono eki de orimasu.
+    translation_zh_tw: 米娜在這一站下車。
+- id: s08
+  image: images/6413/s08.webp
+  visual_zh_tw: 米娜到水族館，在大水槽前看著一群銀色魚游過。
+  image_prompt_en: 'Original warm mature Japanese travel-editorial illustration, hand-painted pencil and
+    gouache on textured paper, realistic adult proportions, widescreen 16:9. Keep the teaching cue and
+    faces above the subtitle band. No logos, watermarks, captions or copied design. Show only specified
+    in-scene text. Natural connected hands with one thumb and four fingers, or hands naturally out of
+    view. Mina: Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf,
+    deep teal winter coat and plain chocolate crossbody purse. At a large indoor aquarium display window,
+    Mina sees a silver school of fish in deep blue light.'
+  continuity:
+    characters:
+    - mina
+    location: Sendai Umino-Mori Aquarium exhibit gallery
+    time: winter day
+    character_details:
+    - Japanese woman in her early thirties, straight chin-length black bob, muted mustard scarf, deep
+      teal winter coat and plain chocolate crossbody purse.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 仙台
+      romaji: Sendai
+      reading: せんだい
+      space_after: true
+    - text: うみ
+      romaji: umi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 杜
+      romaji: mori
+      reading: もり
+      space_after: true
+    - text: 水族館
+      romaji: suizokukan
+      reading: すいぞくかん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 着きました。
+      romaji: tsukimashita.
+      reading: つきました
+    spoken: せんだいうみのもりすいぞくかんにつきました。
+    romaji: Sendai umi no mori suizokukan ni tsukimashita.
+    translation_zh_tw: 到仙台海之杜水族館了。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: たくさん
+      romaji: takusan
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: みずのなかにさかながたくさんいます。
+    romaji: Mizu no naka ni sakana ga takusan imasu.
+    translation_zh_tw: 水裡有很多魚。

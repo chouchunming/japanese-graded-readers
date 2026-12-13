@@ -17,6 +17,9 @@ Level Start 使用 `S` 加四位數的書號，排在原本的四位數書號前
 | 2 | 3201–4800 | 0321–0480 | `books/level-2/` |
 | 3 | 4801–5800 | 0481–0580 | `books/level-3/` |
 | 4 | 5801–6400 | 0581–0640 | `books/level-4/` |
+| 0A 特輯 | 6401–6414 | 0641–0642 | `books/level-0a/` |
+
+主題特輯沿用四位數書號，從 6401 接續主課程的規劃範圍，並依實際難度存入各級目錄。6401–6407 是藏王滑雪特輯的 Level 0A，6408–6414 是仙台旅遊特輯的 Level 0A。
 
 每冊使用 `books/level-*/batch-####/####-<slug>/`。例如 [第 0031 本](../../books/level-0a/batch-0004/0031-shiroi-shatsu-desu-ka)在 `books/level-0a/batch-0004/0031-shiroi-shatsu-desu-ka/`，第 1201 本則使用 `books/level-1/batch-0121/1201-<slug>/`。Level 3 可分五本製作，Level 4 可分兩到三本製作，仍沿用表中的批次資料夾。
 
