@@ -21,6 +21,7 @@
 | S0118–S0122 | 15:36 | 交通・車票、月台和下車 | [日文](S0118-S0122/ja.srt) · [繁中](S0118-S0122/zh-TW.srt) · [章節](S0118-S0122/chapters.txt) |
 | S0123–S0127 | 15:44 | 街上・方向、地圖與公共設施 | [日文](S0123-S0127/ja.srt) · [繁中](S0123-S0127/zh-TW.srt) · [章節](S0123-S0127/chapters.txt) |
 | S0133–S0137 | 15:43 | 日常・顏色、份數和冷熱 | [日文](S0133-S0137/ja.srt) · [繁中](S0133-S0137/zh-TW.srt) · [章節](S0133-S0137/chapters.txt) |
+| S0138–S0142 | 15:52 | 日常・交談中的請求和道別 | [日文](S0138-S0142/ja.srt) · [繁中](S0138-S0142/zh-TW.srt) · [章節](S0138-S0142/chapters.txt) |
 
 [讀本目錄](../../books/README.md) · [四類旅遊場景](../../docs/content/level-start-reader-plan.md)
 
