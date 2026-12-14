@@ -1,0 +1,526 @@
+schema_version: 3
+id: S0177
+level: Start
+batch: batch-s0018
+slug: toree-ni-nosemasu
+title: トレーに のせます
+summary_zh_tw: 每種麵包選好後放上托盤。從不同角度看空托盤、夾起麵包、麵包落在托盤上，練習同一句話。
+speakers:
+- mina
+- narrator
+- yuki
+- ken
+vocabulary:
+- surface: トレー
+  reading: とれー
+  romaji: torē
+  lemma: トレー
+  translation_zh_tw: 托盤
+  scene_id: s02
+  spans:
+  - text: トレー
+    romaji: torē
+    space_after: false
+    reading: とれー
+- surface: のせます
+  reading: のせます
+  romaji: nosemasu
+  lemma: 載せる
+  translation_zh_tw: 放上去
+  scene_id: s02
+  spans:
+  - text: のせます
+    romaji: nosemasu
+    space_after: false
+- surface: パン
+  reading: ぱん
+  romaji: pan
+  lemma: パン
+  translation_zh_tw: 麵包
+  scene_id: s01
+  spans:
+  - text: パン
+    romaji: pan
+    space_after: false
+    reading: ぱん
+- surface: まるい
+  reading: まるい
+  romaji: marui
+  lemma: 丸い
+  translation_zh_tw: 圓的
+  scene_id: s02
+  spans:
+  - text: まるい
+    romaji: marui
+    space_after: false
+- surface: ながい
+  reading: ながい
+  romaji: nagai
+  lemma: 長い
+  translation_zh_tw: 長的
+  scene_id: s04
+  spans:
+  - text: ながい
+    romaji: nagai
+    space_after: false
+lexical_exceptions:
+- lemma: トレー
+  reason: 四種托盤或同類托盤承接麵包。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s06
+  - s08
+  - s09
+- lemma: のせる
+  reason: 夾或手拿後放到托盤上。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: まるい
+  reason: 圓麵包清楚。
+  supporting_scene_ids:
+  - s02
+  - s03
+- lemma: ながい
+  reason: 長餐包很容易與圓包區分。
+  supporting_scene_ids:
+  - s04
+  - s05
+- lemma: どうぞ
+  reason: 結尾把托盤遞給店員。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0177/s01.webp
+  visual_zh_tw: 米娜在店內入口架旁拿起一個空的木托盤。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber
+    paper lamps, matte trays and plain bags. No brands. Mina picks up one clearly empty wooden service tray next to bakery counter,
+    bread in case beyond.
+  continuity:
+    characters:
+    - mina
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: トレー
+      romaji: Torē
+      space_after: true
+      reading: とれー
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: とれーです。
+    romaji: Torē desu.
+    translation_zh_tw: 這是托盤。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+      reading: ぱん
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ぱんがあります。
+    romaji: Pan ga arimasu.
+    translation_zh_tw: 櫃裡有麵包。
+- id: s02
+  image: images/S0177/s02.webp
+  visual_zh_tw: 米娜拿夾子把一顆圓麵包放到木托盤。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber
+    paper lamps, matte trays and plain bags. No brands. Mina with one simple bakery tong lowers single round bun onto clearly visible
+    wood tray at chest level.
+  continuity:
+    characters:
+    - mina
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: トレー
+      romaji: Torē
+      space_after: true
+      reading: とれー
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: のせます。
+      romaji: nosemasu.
+      space_after: false
+    spoken: とれーにのせます。
+    romaji: Torē ni nosemasu.
+    translation_zh_tw: 我要放到托盤上。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: まるい
+      romaji: Marui
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+      reading: ぱん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: まるいぱんです。
+    romaji: Marui pan desu.
+    translation_zh_tw: 是圓麵包。
+- id: s03
+  image: images/S0177/s03.webp
+  visual_zh_tw: 從上面看，同一顆圓麵包已經在托盤上。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional small Japanese neighborhood bakery, warm
+    oak bread cases, cream walls, amber paper lamps, matte trays and plain bags. No brands. Overhead one round bun resting on same
+    empty-around bun wood tray, no additional buns.
+  continuity:
+    characters: []
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: まるい
+      romaji: Marui
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+      reading: ぱん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: まるいぱんです。
+    romaji: Marui pan desu.
+    translation_zh_tw: 這是圓麵包。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ここにあります。
+    romaji: Koko ni arimasu.
+    translation_zh_tw: 就在這裡。
+- id: s04
+  image: images/S0177/s04.webp
+  visual_zh_tw: 優希在另側挑長餐包，把它放到淺綠托盤中央。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls,
+    amber paper lamps, matte trays and plain bags. No brands. Yuki places one elongated little loaf on shallow sage bakery tray,
+    sunflower-colored shelf shapes behind.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: トレー
+      romaji: Torē
+      space_after: true
+      reading: とれー
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: のせます。
+      romaji: nosemasu.
+      space_after: false
+    spoken: とれーにのせます。
+    romaji: Torē ni nosemasu.
+    translation_zh_tw: 我要放到托盤上。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: ながい
+      romaji: Nagai
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+      reading: ぱん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ながいぱんです。
+    romaji: Nagai pan desu.
+    translation_zh_tw: 是長的麵包。
+- id: s05
+  image: images/S0177/s05.webp
+  visual_zh_tw: 近看淺綠托盤，麵包長長地橫在中間。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional small Japanese neighborhood bakery, warm
+    oak bread cases, cream walls, amber paper lamps, matte trays and plain bags. No brands. Side close long dinner roll centered
+    across pale sage tray, no people.
+  continuity:
+    characters: []
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ながい
+      romaji: Nagai
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+      reading: ぱん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ながいぱんです。
+    romaji: Nagai pan desu.
+    translation_zh_tw: 這是長麵包。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s06
+  image: images/S0177/s06.webp
+  visual_zh_tw: 檯內健把一塊方吐司移到乾淨的藍托盤上。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Ken, adult Japanese baker, short dark hair, navy apron
+    over white shirt. A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte
+    trays and plain bags. No brands. Baker Ken in navy apron places thick square bread square on his deep blue counter tray, clear
+    attached hand.
+  continuity:
+    characters:
+    - ken
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details:
+    - Ken, adult Japanese baker, short dark hair, navy apron over white shirt.
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: トレー
+      romaji: Torē
+      space_after: true
+      reading: とれー
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: のせます。
+      romaji: nosemasu.
+      space_after: false
+    spoken: とれーにのせます。
+    romaji: Torē ni nosemasu.
+    translation_zh_tw: 我會放到托盤上。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+      reading: ぱん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ぱんです。
+    romaji: Pan desu.
+    translation_zh_tw: 是麵包。
+- id: s07
+  image: images/S0177/s07.webp
+  visual_zh_tw: 藍托盤上的厚吐司正好放在最中間，四邊看得清楚。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional small Japanese neighborhood bakery, warm
+    oak bread cases, cream walls, amber paper lamps, matte trays and plain bags. No brands. Top view of that square bread section
+    on blue tray, unique rectangular composition and warm light.
+  continuity:
+    characters: []
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+      reading: ぱん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ぱんです。
+    romaji: Pan desu.
+    translation_zh_tw: 這是麵包。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ここにあります。
+    romaji: Koko ni arimasu.
+    translation_zh_tw: 放在這裡。
+- id: s08
+  image: images/S0177/s08.webp
+  visual_zh_tw: 米娜在玻璃門旁取一個螺旋小捲，放上深褐托盤。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber
+    paper lamps, matte trays and plain bags. No brands. At corner by glass door from a new perspective, Mina sets one spiral roll
+    on dark brown tray, bright entrance.
+  continuity:
+    characters:
+    - mina
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: トレー
+      romaji: Torē
+      space_after: true
+      reading: とれー
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: のせます。
+      romaji: nosemasu.
+      space_after: false
+    spoken: とれーにのせます。
+    romaji: Torē ni nosemasu.
+    translation_zh_tw: 我要放到托盤上。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+      reading: ぱん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ぱんです。
+    romaji: Pan desu.
+    translation_zh_tw: 是麵包。
+- id: s09
+  image: images/S0177/s09.webp
+  visual_zh_tw: 結帳時米娜把深褐托盤輕推到健前方，小捲還在裡面。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese baker, short dark hair, navy apron over white shirt. A fictional small
+    Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain bags. No brands.
+    Mina slides dark tray with spiral roll across check-out counter to Ken; calm attached hands and face.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese baker, short dark hair, navy apron over white shirt.
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: どうぞ。
+      romaji: Dōzo.
+      space_after: false
+    spoken: どうぞ。
+    romaji: Dōzo.
+    translation_zh_tw: 給您。
+  - id: s09-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 好的。

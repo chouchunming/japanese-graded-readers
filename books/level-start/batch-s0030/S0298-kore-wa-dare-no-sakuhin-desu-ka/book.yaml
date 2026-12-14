@@ -1,0 +1,480 @@
+schema_version: 3
+id: S0298
+batch: batch-s0030
+level: Start
+slug: kore-wa-dare-no-sakuhin-desu-ka
+title: これは だれの さくひんですか
+summary_zh_tw: 米娜在小展覽看幾件不同的作品。她問作者是誰，再和優希一起看簡單的作者小卡。圖像和署名都是虛構的。
+speakers:
+- mina
+- yuki
+vocabulary:
+- surface: これ
+  reading: これ
+  romaji: kore
+  lemma: これ
+  translation_zh_tw: 這個
+  scene_id: s01
+  spans:
+  - text: これ
+    romaji: kore
+- surface: だれ
+  reading: だれ
+  romaji: dare
+  lemma: 誰
+  translation_zh_tw: 誰
+  scene_id: s01
+  spans:
+  - text: だれ
+    romaji: dare
+- surface: さくひん
+  reading: さくひん
+  romaji: sakuhin
+  lemma: 作品
+  translation_zh_tw: 作品
+  scene_id: s01
+  spans:
+  - text: さくひん
+    romaji: sakuhin
+- surface: え
+  reading: え
+  romaji: e
+  lemma: 絵
+  translation_zh_tw: 畫
+  scene_id: s02
+  spans:
+  - text: え
+    romaji: e
+- surface: かみ
+  reading: かみ
+  romaji: kami
+  lemma: 紙
+  translation_zh_tw: 紙
+  scene_id: s07
+  spans:
+  - text: かみ
+    romaji: kami
+lexical_exceptions:
+- lemma: さくひん
+  reason: 每件原創作品旁都有指定署名小卡。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s08
+scenes:
+- id: s01
+  image: images/S0298/s01.webp
+  visual_zh_tw: 米娜停在入口的海景畫前，作品旁的小作者卡只寫「リナ」。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Gallery entrance, one original turquoise
+    seascape painting and single large paper artist placard EXACT リナ, no other writing.
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: だれ
+      romaji: dare
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: さくひん
+      romaji: sakuhin
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これはだれのさくひんですか。
+    romaji: kore wa dare no sakuhin desu ka.
+    translation_zh_tw: 這是誰的作品？
+- id: s02
+  image: images/S0298/s02.webp
+  visual_zh_tw: 優希指著海景畫的小卡。「リナ」的名字朝向米娜。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Closer diagonal ocean painting with
+    separate readable placard EXACT リナ; host gently indicates just the artist card.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: yuki
+    spans:
+    - text: え
+      romaji: e
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: えです。
+    romaji: e desu.
+    translation_zh_tw: 是一幅畫。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: だれ
+      romaji: dare
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: さくひん
+      romaji: sakuhin
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これはだれのさくひんですか。
+    romaji: kore wa dare no sakuhin desu ka.
+    translation_zh_tw: 這是誰的作品？
+  - id: s02-l03
+    speaker: yuki
+    spans:
+    - text: リナ
+      romaji: Rina
+      reading: りな
+      space_after: true
+    - text: さん
+      romaji: san
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: りなさんです。
+    romaji: Rina san desu.
+    translation_zh_tw: 是莉娜的作品。
+- id: s03
+  image: images/S0298/s03.webp
+  visual_zh_tw: 另一面牆掛著暖黃的村路畫，旁邊的作者小卡只寫「ナオ」。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Different golden neighborhood lane
+    original painting appears with only large exact author name ナオ on discreet white card, distinguish from
+    blue seascape.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: だれ
+      romaji: dare
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: さくひん
+      romaji: sakuhin
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これはだれのさくひんですか。
+    romaji: kore wa dare no sakuhin desu ka.
+    translation_zh_tw: 這是誰的作品？
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: ナオ
+      romaji: Nao
+      reading: なお
+      space_after: true
+    - text: さん
+      romaji: san
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: なおさんです。
+    romaji: Nao san desu.
+    translation_zh_tw: 是奈緒的作品。
+- id: s04
+  image: images/S0298/s04.webp
+  visual_zh_tw: 展桌上有一件平放的摺紙鳥，作者卡只寫「エミ」。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Low close side angle where an original
+    blue folded paper bird sits on pale timber display, single exact author name エミ in clear ivory desk card.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: だれ
+      romaji: dare
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: さくひん
+      romaji: sakuhin
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これはだれのさくひんですか。
+    romaji: kore wa dare no sakuhin desu ka.
+    translation_zh_tw: 這是誰的作品？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: エミ
+      romaji: Emi
+      reading: えみ
+      space_after: true
+    - text: さん
+      romaji: san
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: えみさんです。
+    romaji: Emi san desu.
+    translation_zh_tw: 是惠美的作品。
+- id: s05
+  image: images/S0298/s05.webp
+  visual_zh_tw: 最後一件是掛在木架上的紅紙花，右側小卡只寫「マキ」。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Different tall wood display, one original
+    large coral paper rosette composition and an adjacent small exact マキ artist card.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: だれ
+      romaji: dare
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: さくひん
+      romaji: sakuhin
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これはだれのさくひんですか。
+    romaji: kore wa dare no sakuhin desu ka.
+    translation_zh_tw: 這是誰的作品？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: マキ
+      romaji: Maki
+      reading: まき
+      space_after: true
+    - text: さん
+      romaji: san
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まきさんです。
+    romaji: Maki san desu.
+    translation_zh_tw: 是真紀的作品。
+- id: s06
+  image: images/S0298/s06.webp
+  visual_zh_tw: 米娜回到入口的海景前，看到作者卡上仍寫著「リナ」。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Mina returns to the original clear
+    turquoise seascape painting from s01, reverse with same exact リナ label beside picture. No other label.
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: リナ
+      romaji: Rina
+      reading: りな
+      space_after: true
+    - text: さん
+      romaji: san
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: りなさんです。
+    romaji: Rina san desu.
+    translation_zh_tw: 是莉娜的作品。
+- id: s07
+  image: images/S0298/s07.webp
+  visual_zh_tw: 米娜走到摺紙鳥旁，看得出翅膀是摺出來的，卡片上寫「エミ」。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Quiet paper texture closeup with easily
+    recognized seams on the blue folded bird and exact エミ card beside it.
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: かみ
+      romaji: kami
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: かみです。
+    romaji: kami desu.
+    translation_zh_tw: 是用紙做的。
+- id: s08
+  image: images/S0298/s08.webp
+  visual_zh_tw: 在最後一區回頭看，黃村路畫和紅紙花掛在不一樣的地方。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Wide gallery rack view, yellow lane
+    art to left, independent red flower composition to right, clear original physical division, no extra labels.
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: さくひん
+      romaji: sakuhin
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: さくひんです。
+    romaji: sakuhin desu.
+    translation_zh_tw: 這些都是展出的作品。
+- id: s09
+  image: images/S0298/s09.webp
+  visual_zh_tw: 米娜走到出口外，回頭向帶她看作者卡的優希道謝。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Final gallery door, Mina thanks Yuki
+    in warm light; recognizable turquoise color from nearby painting behind.
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

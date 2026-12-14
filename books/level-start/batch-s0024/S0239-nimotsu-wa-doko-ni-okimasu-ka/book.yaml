@@ -1,0 +1,496 @@
+schema_version: 3
+id: S0239
+batch: batch-s0024
+level: Start
+slug: nimotsu-wa-doko-ni-okimasu-ka
+title: にもつは どこに おきますか
+summary_zh_tw: 米娜坐進小電車，問工作人員手提包可以放在哪裡。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: にもつ
+  reading: にもつ
+  romaji: nimotsu
+  lemma: 荷物
+  translation_zh_tw: 行李
+  scene_id: s01
+  spans:
+  - text: にもつ
+    romaji: nimotsu
+- surface: どこ
+  reading: どこ
+  romaji: doko
+  lemma: 何処
+  translation_zh_tw: 哪裡
+  scene_id: s02
+  spans:
+  - text: どこ
+    romaji: doko
+- surface: おきます
+  reading: おきます
+  romaji: okimasu
+  lemma: 置く
+  translation_zh_tw: 放置
+  scene_id: s02
+  spans:
+  - text: おきます
+    romaji: okimasu
+- surface: した
+  reading: した
+  romaji: shita
+  lemma: 下
+  translation_zh_tw: 下面
+  scene_id: s02
+  spans:
+  - text: した
+    romaji: shita
+- surface: たな
+  reading: たな
+  romaji: tana
+  lemma: 棚
+  translation_zh_tw: 架子
+  scene_id: s04
+  spans:
+  - text: たな
+    romaji: tana
+lexical_exceptions:
+- lemma: にもつ
+  reason: 角色以不同大小的手提包練習位置。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: おく
+  reason: 空座椅下或架子的放置選項清楚。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: たな
+  reason: 淺綠色矮架與可放包包的格子很清楚。
+  supporting_scene_ids:
+  - s04
+  - s07
+  - s08
+scenes:
+- id: s01
+  image: images/S0239/s01.webp
+  visual_zh_tw: 列車還停著，米娜把小手提包捧在膝前，先看看身邊空間。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional stopped passenger coach at quiet
+    terminal. Props: one SMALL tan handbag, one sage tote, pale-green freely accessible waist-high luggage nook,
+    under-seat area. Safe public interior and natural positioning. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Quiet stopped local coach, Mina seated holding small tan fabric bag on her lap,
+    visible under-seat niche and wide unblocked aisle, Ken seated far side.'
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: 'Fictional stopped passenger coach at quiet terminal. Props: one SMALL tan handbag, one sage tote,
+      pale-green freely accessible waist-high luggage nook, under-seat area. Safe public interior and natural positioning.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: わたしのにもつです。
+    romaji: watashi no nimotsu desu.
+    translation_zh_tw: 這是我的行李。
+- id: s02
+  image: images/S0239/s02.webp
+  visual_zh_tw: 工作人員到座位旁，米娜問，工作人員伸手指向米娜座位的底下。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional stopped passenger coach at quiet
+    terminal. Props: one SMALL tan handbag, one sage tote, pale-green freely accessible waist-high luggage nook,
+    under-seat area. Safe public interior and natural positioning. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with
+    short black hair, dark teal apron and ivory shirt. Three-quarter below-shoulder, Yuki in rail teal jacket crouches
+    slightly to show clear open under-seat spot marked by structural edge, Mina keeps bag in lap initially.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: 'Fictional stopped passenger coach at quiet terminal. Props: one SMALL tan handbag, one sage tote,
+      pale-green freely accessible waist-high luggage nook, under-seat area. Safe public interior and natural positioning.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: おきます
+      romaji: okimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: にもつはどこにおきますか。
+    romaji: nimotsu wa doko ni okimasu ka.
+    translation_zh_tw: 行李要放在哪裡？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: した
+      romaji: shita
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いすのしたです。
+    romaji: isu no shita desu.
+    translation_zh_tw: 放在椅子下面。
+- id: s03
+  image: images/S0239/s03.webp
+  visual_zh_tw: 米娜把小手提包放進座椅底下，走道沒放東西。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional stopped passenger coach at quiet
+    terminal. Props: one SMALL tan handbag, one sage tote, pale-green freely accessible waist-high luggage nook,
+    under-seat area. Safe public interior and natural positioning. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Low calm floor-level shot, tan handbag stowed
+    neatly far inside the box space under Mina’s rail seat so no loose straps enter aisle, one hand letting go naturally,
+    both feet apart by seat.'
+  continuity:
+    characters:
+    - mina
+    location: 'Fictional stopped passenger coach at quiet terminal. Props: one SMALL tan handbag, one sage tote,
+      pale-green freely accessible waist-high luggage nook, under-seat area. Safe public interior and natural positioning.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: した
+      romaji: shita
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: したですね。
+    romaji: shita desune.
+    translation_zh_tw: 放下面吧。
+- id: s04
+  image: images/S0239/s04.webp
+  visual_zh_tw: 健帶的綠色手提袋比較大，請米娜先代問放哪裡。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional stopped passenger coach at quiet
+    terminal. Props: one SMALL tan handbag, one sage tote, pale-green freely accessible waist-high luggage nook,
+    under-seat area. Safe public interior and natural positioning. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron
+    and ivory shirt. View from front of row, Ken has compact sage tote balanced safely, Mina and Yuki look toward
+    unoccupied shallow pale-green waist-high dedicated luggage nook away from aisle.'
+  continuity:
+    characters:
+    - mina
+    - ken
+    - yuki
+    location: 'Fictional stopped passenger coach at quiet terminal. Props: one SMALL tan handbag, one sage tote,
+      pale-green freely accessible waist-high luggage nook, under-seat area. Safe public interior and natural positioning.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: おきます
+      romaji: okimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: にもつはどこにおきますか。
+    romaji: nimotsu wa doko ni okimasu ka.
+    translation_zh_tw: 行李要放在哪裡？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: あの
+      romaji: ano
+      space_after: true
+    - text: たな
+      romaji: tana
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あのたなです。
+    romaji: ano tana desu.
+    translation_zh_tw: 放在那個架子。
+- id: s05
+  image: images/S0239/s05.webp
+  visual_zh_tw: 健把綠袋放進矮架的空格，架子旁的路保持暢通。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional stopped passenger coach at quiet
+    terminal. Props: one SMALL tan handbag, one sage tote, pale-green freely accessible waist-high luggage nook,
+    under-seat area. Safe public interior and natural positioning. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Wide cutaway at pale-green baggage nook, Ken gently places sage tote onto clear
+    waist-high shelf near end of coach; no arms above head and aisle remains empty. Mina further behind.'
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: 'Fictional stopped passenger coach at quiet terminal. Props: one SMALL tan handbag, one sage tote,
+      pale-green freely accessible waist-high luggage nook, under-seat area. Safe public interior and natural positioning.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s05-l01
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: ここですね。
+    romaji: koko desune.
+    translation_zh_tw: 是放在這裡吧。
+- id: s06
+  image: images/S0239/s06.webp
+  visual_zh_tw: 換到另一排，米娜拿著自己的小包，問健位置。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional stopped passenger coach at quiet
+    terminal. Props: one SMALL tan handbag, one sage tote, pale-green freely accessible waist-high luggage nook,
+    under-seat area. Safe public interior and natural positioning. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Different rail row by window, Mina holds small beige handbag, Ken points with
+    palm toward under-seat cavity while lots of empty room next to seat remains, no shelving near foreground.'
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: 'Fictional stopped passenger coach at quiet terminal. Props: one SMALL tan handbag, one sage tote,
+      pale-green freely accessible waist-high luggage nook, under-seat area. Safe public interior and natural positioning.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: おきます
+      romaji: okimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: にもつはどこにおきますか。
+    romaji: nimotsu wa doko ni okimasu ka.
+    translation_zh_tw: 行李要放在哪裡？
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: した
+      romaji: shita
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いすのしたです。
+    romaji: isu no shita desu.
+    translation_zh_tw: 放在椅子下面。
+- id: s07
+  image: images/S0239/s07.webp
+  visual_zh_tw: 米娜換座位後，健確認自己的綠袋還在架子裡。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional stopped passenger coach at quiet
+    terminal. Props: one SMALL tan handbag, one sage tote, pale-green freely accessible waist-high luggage nook,
+    under-seat area. Safe public interior and natural positioning. Soft daylight in a fictional story. Ken, adult
+    Japanese companion with short black hair and a slate-blue sweater. Shelf-side diagonal composition, compact
+    sage tote visible tucked into pale-green low shelf beside train wall, Ken seated across in slate sweater sees
+    it, no other luggage.'
+  continuity:
+    characters:
+    - ken
+    location: 'Fictional stopped passenger coach at quiet terminal. Props: one SMALL tan handbag, one sage tote,
+      pale-green freely accessible waist-high luggage nook, under-seat area. Safe public interior and natural positioning.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: たな
+      romaji: tana
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: たなにあります。
+    romaji: tana ni arimasu.
+    translation_zh_tw: 在架子上。
+- id: s08
+  image: images/S0239/s08.webp
+  visual_zh_tw: 健跟工作人員問一次同樣的問題，對方指著有空位的架子。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional stopped passenger coach at quiet
+    terminal. Props: one SMALL tan handbag, one sage tote, pale-green freely accessible waist-high luggage nook,
+    under-seat area. Safe public interior and natural positioning. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron
+    and ivory shirt. Warm reverse view facing car end from public waiting seat, Yuki extends open palm to empty
+    clear adjacent section of sage-green low baggage shelf, Ken asks while still holding tote after getting it back
+    briefly, Mina nearby.'
+  continuity:
+    characters:
+    - mina
+    - ken
+    - yuki
+    location: 'Fictional stopped passenger coach at quiet terminal. Props: one SMALL tan handbag, one sage tote,
+      pale-green freely accessible waist-high luggage nook, under-seat area. Safe public interior and natural positioning.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: おきます
+      romaji: okimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: にもつはどこにおきますか。
+    romaji: nimotsu wa doko ni okimasu ka.
+    translation_zh_tw: 行李要放在哪裡？
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: その
+      romaji: sono
+      space_after: true
+    - text: たな
+      romaji: tana
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: そのたなです。
+    romaji: sono tana desu.
+    translation_zh_tw: 放在那個架子。
+- id: s09
+  image: images/S0239/s09.webp
+  visual_zh_tw: 兩人坐好，米娜從座位看見自己放在椅子下的小包。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional stopped passenger coach at quiet
+    terminal. Props: one SMALL tan handbag, one sage tote, pale-green freely accessible waist-high luggage nook,
+    under-seat area. Safe public interior and natural positioning. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Sunlit low across aisle without clutter, tan tiny pouch secured beneath Mina’s
+    seat clearly visible, two well composed adult faces and soft watercolor, no extra baggage.'
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: 'Fictional stopped passenger coach at quiet terminal. Props: one SMALL tan handbag, one sage tote,
+      pale-green freely accessible waist-high luggage nook, under-seat area. Safe public interior and natural positioning.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

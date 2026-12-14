@@ -1,0 +1,438 @@
+schema_version: 3
+id: S0303
+batch: batch-s0031
+level: Start
+slug: nanji-ga-ii-desu-ka
+title: なんじが いいですか
+summary_zh_tw: 米娜和優希約社區活動的準備時間。她拿出不同的時刻卡，先問大家幾點方便，最後選定下午兩點。
+speakers:
+- mina
+- yuki
+vocabulary:
+- surface: なんじ
+  reading: なんじ
+  romaji: nanji
+  lemma: 何時
+  translation_zh_tw: 幾點
+  scene_id: s01
+  spans:
+  - text: なんじ
+    romaji: nanji
+- surface: いい
+  reading: いい
+  romaji: ii
+  lemma: いい
+  translation_zh_tw: 合適
+  scene_id: s01
+  spans:
+  - text: いい
+    romaji: ii
+- surface: ごご
+  reading: ごご
+  romaji: gogo
+  lemma: 午後
+  translation_zh_tw: 下午
+  scene_id: s02
+  spans:
+  - text: ごご
+    romaji: gogo
+- surface: 2時
+  reading: にじ
+  romaji: niji
+  lemma: 二時
+  translation_zh_tw: 兩點
+  scene_id: s02
+  spans:
+  - text: 2時
+    romaji: niji
+    reading: にじ
+- surface: カード
+  reading: カード
+  romaji: kādo
+  lemma: カード
+  translation_zh_tw: 卡片
+  scene_id: s07
+  spans:
+  - text: カード
+    romaji: kādo
+lexical_exceptions:
+- lemma: ごご
+  reason: 卡片上的時間全部刻意選在下午。
+  supporting_scene_ids:
+  - s02
+  - s06
+  - s08
+- lemma: カード
+  reason: 其他時刻卡背面朝上，桌上只留選好的 14:00。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/S0303/s01.webp
+  visual_zh_tw: 米娜在社區中心的小桌上放兩張卡，左邊 13:00，右邊 14:00。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. Wide original community room with two stand-up exact cards 13:00 and
+    14:00 on desk, Mina asks friend to choose. No other writing.
+  continuity:
+    characters:
+    - mina
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんじがいいですか。
+    romaji: nanji ga ii desu ka.
+    translation_zh_tw: 幾點方便？
+- id: s02
+  image: images/S0303/s02.webp
+  visual_zh_tw: 優希指著兩張卡中的 14:00，沒有指向 13:00。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. Closer view from right looking at both exact time cards 13:00 / 14:00,
+    Yuki’s connected finger unmistakably indicates right 14:00 only.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんじがいいですか。
+    romaji: nanji ga ii desu ka.
+    translation_zh_tw: 幾點方便？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: ごご
+      romaji: gogo
+      space_after: true
+    - text: 2時
+      romaji: niji
+      reading: にじ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ごごにじがいいです。
+    romaji: gogo niji ga ii desu.
+    translation_zh_tw: 我下午兩點方便。
+- id: s03
+  image: images/S0303/s03.webp
+  visual_zh_tw: 窗邊的鄰居看另外一組時刻卡，14:00 和 15:00。米娜拿著兩張給她選。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. Different window alcove, Mina holds exactly two separate calligraphy-free
+    cards 14:00 and 15:00 side by side to another adult, wide natural seats.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんじがいいですか。
+    romaji: nanji ga ii desu ka.
+    translation_zh_tw: 幾點方便？
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: 2時
+      romaji: niji
+      reading: にじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にじです。
+    romaji: niji desu.
+    translation_zh_tw: 兩點。
+- id: s04
+  image: images/S0303/s04.webp
+  visual_zh_tw: 米娜在戶外桌上放 14:00 和 16:00，另一位來幫忙的鄰居指著 14:00。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. Outdoor daylight table, exact 14:00 and exact 16:00 tentative times;
+    attached adult hand indicates 14:00 only. Mina asks beside potted plants.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんじがいいですか。
+    romaji: nanji ga ii desu ka.
+    translation_zh_tw: 幾點方便？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: 2時
+      romaji: niji
+      reading: にじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にじです。
+    romaji: niji desu.
+    translation_zh_tw: 兩點。
+- id: s05
+  image: images/S0303/s05.webp
+  visual_zh_tw: 回到入口時，米娜向優希拿起最後的 14:00 卡，確認大家都可以。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. Entry desk new angle, Mina holds single exact 14:00 decision card
+    facing Yuki, warm strip light and no other number.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんじがいいですか。
+    romaji: nanji ga ii desu ka.
+    translation_zh_tw: 幾點方便？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s06
+  image: images/S0303/s06.webp
+  visual_zh_tw: 米娜把 14:00 放在置物架的活動提醒盤裡。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. Long shelf and single pale exact 14:00 note secured in a tiny display
+    stand, Mina’s fingertips not obscuring time.
+  continuity:
+    characters:
+    - mina
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: ごご
+      romaji: gogo
+      space_after: true
+    - text: 2時
+      romaji: niji
+      reading: にじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ごごにじです。
+    romaji: gogo niji desu.
+    translation_zh_tw: 是下午兩點。
+- id: s07
+  image: images/S0303/s07.webp
+  visual_zh_tw: 優希把另外幾張還沒選到的卡收到盒子裡，桌上只留 14:00。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. Different overhead desk, remaining assortment blank backs facing up
+    in box, sole readable 14:00 chosen card at right. One linked wrist.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: yuki
+    spans:
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: カードです。
+    romaji: kādo desu.
+    translation_zh_tw: 這是一張時刻卡。
+- id: s08
+  image: images/S0303/s08.webp
+  visual_zh_tw: 下午兩點，牆上的時鐘顯示 14:00，來幫忙的人已經坐好。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. Original class meeting with three adults gathering, exact 14:00 digital
+    wall clock clearly separated from the earlier planning card.
+  continuity:
+    characters:
+    - mina
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: ごご
+      romaji: gogo
+      space_after: true
+    - text: 2時
+      romaji: niji
+      reading: にじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ごごにじです。
+    romaji: gogo niji desu.
+    translation_zh_tw: 現在是下午兩點。
+- id: s09
+  image: images/S0303/s09.webp
+  visual_zh_tw: 米娜坐下，向一起選時間的朋友們點頭道謝。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. Warm closing view of simple adult meeting, three adults sit around
+    table, closed blank planner, faces and natural hands.
+  continuity:
+    characters:
+    - mina
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

@@ -1,0 +1,507 @@
+schema_version: 3
+id: S0174
+level: Start
+batch: batch-s0018
+slug: ikutsu-desu-ka
+title: いくつ ですか
+summary_zh_tw: 買麵包時確認數量，用同一問法得到一、二、三、四個。畫面只讓當輪數量突出，方便數和對照。
+speakers:
+- ken
+- mina
+- narrator
+- yuki
+vocabulary:
+- surface: いくつ
+  reading: いくつ
+  romaji: ikutsu
+  lemma: 幾つ
+  translation_zh_tw: 幾個
+  scene_id: s02
+  spans:
+  - text: いくつ
+    romaji: ikutsu
+    space_after: false
+- surface: 1つ
+  reading: ひとつ
+  romaji: hitotsu
+  lemma: 一つ
+  translation_zh_tw: 一個
+  scene_id: s02
+  spans:
+  - text: 1つ
+    romaji: hitotsu
+    space_after: false
+    reading: ひとつ
+- surface: 2つ
+  reading: ふたつ
+  romaji: futatsu
+  lemma: 二つ
+  translation_zh_tw: 兩個
+  scene_id: s04
+  spans:
+  - text: 2つ
+    romaji: futatsu
+    space_after: false
+    reading: ふたつ
+- surface: 3つ
+  reading: みっつ
+  romaji: mittsu
+  lemma: 三つ
+  translation_zh_tw: 三個
+  scene_id: s06
+  spans:
+  - text: 3つ
+    romaji: mittsu
+    space_after: false
+    reading: みっつ
+- surface: 4つ
+  reading: よっつ
+  romaji: yottsu
+  lemma: 四つ
+  translation_zh_tw: 四個
+  scene_id: s08
+  spans:
+  - text: 4つ
+    romaji: yottsu
+    space_after: false
+    reading: よっつ
+lexical_exceptions:
+- lemma: いくつ
+  reason: 在點麵包的情境問要幾個。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: つ
+  reason: 畫面依序可數一、二、三、四個。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+  - s09
+- lemma: いらっしゃる
+  reason: 顧客剛走到櫃檯時店員招呼。
+  supporting_scene_ids:
+  - s01
+scenes:
+- id: s01
+  image: images/S0174/s01.webp
+  visual_zh_tw: 客人到麵包店，健在空木盤旁等她開口。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese baker, short dark hair, navy apron over white shirt. A fictional small
+    Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain bags. No brands.
+    Ken at checkout with one empty plain service tray, Mina arrives at opening.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese baker, short dark hair, navy apron over white shirt.
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s01-l01
+    speaker: ken
+    spans:
+    - text: いらっしゃいませ。
+      romaji: Irasshaimase.
+      space_after: false
+    spoken: いらっしゃいませ。
+    romaji: Irasshaimase.
+    translation_zh_tw: 歡迎光臨。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+      reading: ぱん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ぱんです。
+    romaji: Pan desu.
+    translation_zh_tw: 我想買麵包。
+- id: s02
+  image: images/S0174/s02.webp
+  visual_zh_tw: 米娜指著一顆圓麵包，健問要幾個。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese baker, short dark hair, navy apron over white shirt. A fictional small
+    Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain bags. No brands.
+    Ken faces Mina holding just ONE round bun on small tray, no other foreground buns.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese baker, short dark hair, navy apron over white shirt.
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s02-l01
+    speaker: ken
+    spans:
+    - text: いくつ
+      romaji: Ikutsu
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: いくつですか。
+    romaji: Ikutsu desu ka?
+    translation_zh_tw: 要幾個？
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: 1つ
+      romaji: Hitotsu
+      space_after: true
+      reading: ひとつ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ひとつです。
+    romaji: Hitotsu desu.
+    translation_zh_tw: 一個。
+- id: s03
+  image: images/S0174/s03.webp
+  visual_zh_tw: 白紙上的小圓麵包只有一顆，整顆可見。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional small Japanese neighborhood bakery, warm
+    oak bread cases, cream walls, amber paper lamps, matte trays and plain bags. No brands. Overhead solitary one round bun on
+    white paper, no other visible food.
+  continuity:
+    characters: []
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 1つ
+      romaji: Hitotsu
+      space_after: true
+      reading: ひとつ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ひとつです。
+    romaji: Hitotsu desu.
+    translation_zh_tw: 一個。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+      reading: ぱん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ぱんです。
+    romaji: Pan desu.
+    translation_zh_tw: 是麵包。
+- id: s04
+  image: images/S0174/s04.webp
+  visual_zh_tw: 另一位客人優希指向淡色小捲，健拿出兩個。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese baker, short dark hair, navy apron over white shirt. A fictional
+    small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain bags. No brands.
+    Yuki and Ken speak beside exactly TWO pale spiral rolls on a narrow wood tray, stems separated.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese baker, short dark hair, navy apron over white shirt.
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s04-l01
+    speaker: ken
+    spans:
+    - text: いくつ
+      romaji: Ikutsu
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: いくつですか。
+    romaji: Ikutsu desu ka?
+    translation_zh_tw: 要幾個？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: 2つ
+      romaji: Futatsu
+      space_after: true
+      reading: ふたつ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ふたつです。
+    romaji: Futatsu desu.
+    translation_zh_tw: 兩個。
+- id: s05
+  image: images/S0174/s05.webp
+  visual_zh_tw: 木盤上兩個小捲並排，旁邊是還沒用到的紙袋。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional small Japanese neighborhood bakery, warm
+    oak bread cases, cream walls, amber paper lamps, matte trays and plain bags. No brands. Close precisely two spiral rolls side
+    by side on small board; empty kraft bag aside.
+  continuity:
+    characters: []
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 2つ
+      romaji: Futatsu
+      space_after: true
+      reading: ふたつ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ふたつです。
+    romaji: Futatsu desu.
+    translation_zh_tw: 兩個。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+      reading: ぱん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ぱんです。
+    romaji: Pan desu.
+    translation_zh_tw: 是麵包。
+- id: s06
+  image: images/S0174/s06.webp
+  visual_zh_tw: 米娜另一次在側櫃點小圓麵包，健把三個放到盤裡。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese baker, short dark hair, navy apron over white shirt. A fictional small
+    Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain bags. No brands.
+    At cake-case side of shop, Ken and Mina facing, exactly THREE small round buns only on a teal tray.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese baker, short dark hair, navy apron over white shirt.
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: いくつ
+      romaji: Ikutsu
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: いくつですか。
+    romaji: Ikutsu desu ka?
+    translation_zh_tw: 要幾個？
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: 3つ
+      romaji: Mittsu
+      space_after: true
+      reading: みっつ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: みっつです。
+    romaji: Mittsu desu.
+    translation_zh_tw: 三個。
+- id: s07
+  image: images/S0174/s07.webp
+  visual_zh_tw: 三個小圓麵包在藍盤上排成三角，邊緣清楚。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional small Japanese neighborhood bakery, warm
+    oak bread cases, cream walls, amber paper lamps, matte trays and plain bags. No brands. Overhead precisely THREE golden buns
+    arranged triangularly in blue tray, no other bread visible.
+  continuity:
+    characters: []
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 3つ
+      romaji: Mittsu
+      space_after: true
+      reading: みっつ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: みっつです。
+    romaji: Mittsu desu.
+    translation_zh_tw: 三個。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+      reading: ぱん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ぱんです。
+    romaji: Pan desu.
+    translation_zh_tw: 是麵包。
+- id: s08
+  image: images/S0174/s08.webp
+  visual_zh_tw: 最後優希在結帳檯，健數出四個長一點的餐包。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese baker, short dark hair, navy apron over white shirt. A fictional
+    small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain bags. No brands.
+    Yuki at register and Ken checking exactly FOUR slightly elongated dinner rolls in a straight row.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese baker, short dark hair, navy apron over white shirt.
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: いくつ
+      romaji: Ikutsu
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: いくつですか。
+    romaji: Ikutsu desu ka?
+    translation_zh_tw: 要幾個？
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: 4つ
+      romaji: Yottsu
+      space_after: true
+      reading: よっつ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: よっつです。
+    romaji: Yottsu desu.
+    translation_zh_tw: 四個。
+- id: s09
+  image: images/S0174/s09.webp
+  visual_zh_tw: 最後一張畫面是四個長餐包整齊排在木盤上。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional small Japanese neighborhood bakery, warm
+    oak bread cases, cream walls, amber paper lamps, matte trays and plain bags. No brands. Precisely four small elongated bread
+    rolls lined up on wood tray as count confirmation.
+  continuity:
+    characters: []
+    location: Fictional neighborhood bakery
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional small Japanese neighborhood bakery, warm oak bread cases, cream walls, amber paper lamps, matte trays and plain
+      bags. No brands.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: 4つ
+      romaji: Yottsu
+      space_after: true
+      reading: よっつ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: よっつです。
+    romaji: Yottsu desu.
+    translation_zh_tw: 四個。
+  - id: s09-l02
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+      reading: ぱん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ぱんです。
+    romaji: Pan desu.
+    translation_zh_tw: 是麵包。

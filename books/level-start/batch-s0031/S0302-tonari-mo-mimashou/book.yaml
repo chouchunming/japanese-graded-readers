@@ -1,0 +1,409 @@
+schema_version: 3
+id: S0302
+batch: batch-s0031
+level: Start
+slug: tonari-mo-mimashou
+title: となりも みましょう
+summary_zh_tw: 兩位朋友看過一個展間，看看相鄰空間還有什麼。門都相鄰，每走到一處，都能從旁邊的展品猜到下一間。
+speakers:
+- mina
+- yuki
+vocabulary:
+- surface: となり
+  reading: となり
+  romaji: tonari
+  lemma: 隣
+  translation_zh_tw: 隔壁
+  scene_id: s01
+  spans:
+  - text: となり
+    romaji: tonari
+- surface: みましょう
+  reading: みましょう
+  romaji: mimashō
+  lemma: 見る
+  translation_zh_tw: 來看看吧
+  scene_id: s01
+  spans:
+  - text: みましょう
+    romaji: mimashō
+- surface: へや
+  reading: へや
+  romaji: heya
+  lemma: 部屋
+  translation_zh_tw: 房間
+  scene_id: s02
+  spans:
+  - text: へや
+    romaji: heya
+- surface: え
+  reading: え
+  romaji: e
+  lemma: 絵
+  translation_zh_tw: 畫
+  scene_id: s03
+  spans:
+  - text: え
+    romaji: e
+- surface: いっしょに
+  reading: いっしょに
+  romaji: issho ni
+  lemma: 一緒に
+  translation_zh_tw: 一起
+  scene_id: s08
+  spans:
+  - text: いっしょ
+    romaji: issho
+    space_after: true
+  - text: に
+    romaji: ni
+lexical_exceptions:
+- lemma: となり
+  reason: 每次兩個展間門框都相鄰，人物示意下一扇。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+- lemma: みる
+  reason: 人物邀同伴走去相鄰展間。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+- lemma: いく
+  reason: 兩人並排走過相鄰的門。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/S0302/s01.webp
+  visual_zh_tw: 米娜和優希站在並排的兩扇門前，左邊有畫框，右邊露出放摺紙的淺桌。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Wide close side angle of two adjacent
+    open original museum doorways sharing one jamb. Painting visible left, paper craft display right; Mina
+    gestures to neighboring door.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: となり
+      romaji: tonari
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: みましょう。
+      romaji: mimashō.
+    spoken: となりもみましょう。
+    romaji: tonari mo mimashō.
+    translation_zh_tw: 也去看看隔壁吧。
+  - id: s01-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s02
+  image: images/S0302/s02.webp
+  visual_zh_tw: 兩人站在摺紙房門內，右側同一走廊緊接一扇有陶碗的門。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Distinct view from inside paper exhibit
+    left of near shared jamb, directly adjoining right doorway shows one original pale bowl on pedestal.
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: へやです。
+    romaji: heya desu.
+    translation_zh_tw: 這是一個展間。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: となり
+      romaji: tonari
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: みましょう。
+      romaji: mimashō.
+    spoken: となりもみましょう。
+    romaji: tonari mo mimashō.
+    translation_zh_tw: 也去看看隔壁吧。
+- id: s03
+  image: images/S0302/s03.webp
+  visual_zh_tw: 陶碗旁的一扇門開著，從門口能看見隔壁的藍色海景畫。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Reverse from ceramic room, adjacent
+    open doorway with clear large blue sea painting beyond. Mina gestures toward blue room while Yuki beside
+    ceramic plinth.
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: え
+      romaji: e
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: えです。
+    romaji: e desu.
+    translation_zh_tw: 是一幅畫。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: となり
+      romaji: tonari
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: みましょう。
+      romaji: mimashō.
+    spoken: となりもみましょう。
+    romaji: tonari mo mimashō.
+    translation_zh_tw: 也去看看隔壁吧。
+- id: s04
+  image: images/S0302/s04.webp
+  visual_zh_tw: 看完海景後，米娜在共用門框旁指向隔壁的橘色布展。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Two open side-by-side galleries with
+    distinct cool seascape left and original orange woven textile hanging right. Distinguish the external
+    divider clearly.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: となり
+      romaji: tonari
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: みましょう。
+      romaji: mimashō.
+    spoken: となりもみましょう。
+    romaji: tonari mo mimashō.
+    translation_zh_tw: 也去看看隔壁吧。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s05
+  image: images/S0302/s05.webp
+  visual_zh_tw: 布展的最後一張桌子旁，隔壁房間有一扇很亮的窗和小畫。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. New from textile display onward, immediately
+    adjacent sunny room with small picture and white bench, Mina invites companion to visit neighboring room.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: となり
+      romaji: tonari
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: みましょう。
+      romaji: mimashō.
+    spoken: となりもみましょう。
+    romaji: tonari mo mimashō.
+    translation_zh_tw: 也去看看隔壁吧。
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s06
+  image: images/S0302/s06.webp
+  visual_zh_tw: 兩人跨進有亮窗的房間，窗旁正是之前看到的小花畫。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Wide from inside the bright window
+    room, Mina and Yuki walk across shared threshold, small original folk flower picture rests near window.
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 就是這一間。
+- id: s07
+  image: images/S0302/s07.webp
+  visual_zh_tw: 米娜站在窗旁看花畫，優希在隔壁房門旁等她。
+  image_prompt_en: 'Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Quiet medium interior: Mina before
+    little red flower art near pale window; Yuki waits at immediately adjacent textile-room doorway.'
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: え
+      romaji: e
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: えです。
+    romaji: e desu.
+    translation_zh_tw: 是一幅畫。
+- id: s08
+  image: images/S0302/s08.webp
+  visual_zh_tw: 兩人從兩扇相鄰的門前走回同一條走廊。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. From back of original gallery corridor,
+    both women walk together, successive only two adjacent doors clearly visible, frames accurately realistic.
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: いっしょ
+      romaji: issho
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: いっしょにいきます。
+    romaji: issho ni ikimasu.
+    translation_zh_tw: 我們一起走。
+- id: s09
+  image: images/S0302/s09.webp
+  visual_zh_tw: 到了出口外，米娜和優希回頭看有畫框的第一個入口，笑著道謝。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Quiet completion and thanks at gallery
+    exit, glance back to first original paintings room with picture frame visible through door.
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

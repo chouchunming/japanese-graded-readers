@@ -1,0 +1,469 @@
+schema_version: 3
+id: S0241
+batch: batch-s0025
+level: Start
+slug: baggu-o-totte-kudasai
+title: バッグを とって ください
+summary_zh_tw: 米娜請同行的健幫忙拿淺綠色手提袋，拿到後再道謝。
+speakers:
+- mina
+- ken
+vocabulary:
+- surface: バッグ
+  reading: バッグ
+  romaji: baggu
+  lemma: バッグ
+  translation_zh_tw: 包包
+  scene_id: s01
+  spans:
+  - text: バッグ
+    romaji: baggu
+- surface: とって
+  reading: とって
+  romaji: totte
+  lemma: 取る
+  translation_zh_tw: 拿取
+  scene_id: s02
+  spans:
+  - text: とって
+    romaji: totte
+- surface: ください
+  reading: ください
+  romaji: kudasai
+  lemma: 下さい
+  translation_zh_tw: 請
+  scene_id: s02
+  spans:
+  - text: ください
+    romaji: kudasai
+- surface: どっち
+  reading: どっち
+  romaji: docchi
+  lemma: どっち
+  translation_zh_tw: 哪一個
+  scene_id: s03
+  spans:
+  - text: どっち
+    romaji: docchi
+- surface: どうぞ
+  reading: どうぞ
+  romaji: dōzo
+  lemma: どうぞ
+  translation_zh_tw: 請、給你
+  scene_id: s04
+  spans:
+  - text: どうぞ
+    romaji: dōzo
+lexical_exceptions:
+- lemma: とる
+  reason: 同行者拿起可輕鬆碰到的小手提袋。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: バッグ
+  reason: 淺綠手提袋加上可抓握的提把。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s06
+  - s08
+- lemma: どっち
+  reason: 淺綠手提袋與米色小袋並排。
+  supporting_scene_ids:
+  - s03
+- lemma: どうぞ
+  reason: 同行者伸手遞輕便的小包包。
+  supporting_scene_ids:
+  - s04
+  - s08
+scenes:
+- id: s01
+  image: images/S0241/s01.webp
+  visual_zh_tw: 米娜在觀景車廂坐下，把淺綠色手提袋放在健旁邊的小台上。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional scenic stationary train and public
+    waiting lounge, original warm watercolor, physically clear only lightweight sage canvas handbag versus tan pouch
+    and dark blue coat. Bags always within comfortable arm’s reach, no overhead racks. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Warm daylight across fictional coach seats, Mina on far side
+    of a little low table, Ken beside table, exactly one sage-green tiny canvas handbag with handle near Ken’s reasonably
+    comfortable reach.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional scenic stationary train and public waiting lounge, original warm watercolor, physically
+      clear only lightweight sage canvas handbag versus tan pouch and dark blue coat. Bags always within comfortable
+      arm’s reach, no overhead racks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: バッグ
+      romaji: baggu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: わたしのバッグです。
+    romaji: watashi no baggu desu.
+    translation_zh_tw: 這是我的包包。
+- id: s02
+  image: images/S0241/s02.webp
+  visual_zh_tw: 米娜手裡還拿著票卡，請健替她拿靠近他的淺綠手提袋。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional scenic stationary train and public
+    waiting lounge, original warm watercolor, physically clear only lightweight sage canvas handbag versus tan pouch
+    and dark blue coat. Bags always within comfortable arm’s reach, no overhead racks. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Medium near table from side, Mina holds one blank cream ticket
+    and looks to Ken, sage handbag on little table near Ken, Ken starts an easy reach to its handle.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional scenic stationary train and public waiting lounge, original warm watercolor, physically
+      clear only lightweight sage canvas handbag versus tan pouch and dark blue coat. Bags always within comfortable
+      arm’s reach, no overhead racks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: バッグ
+      romaji: baggu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: とって
+      romaji: totte
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: バッグをとってください。
+    romaji: baggu o totte kudasai.
+    translation_zh_tw: 請幫我拿一下包包。
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s03
+  image: images/S0241/s03.webp
+  visual_zh_tw: 桌上一邊有淺綠包，另一邊是米色小袋，健先確認是哪個。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional scenic stationary train and public
+    waiting lounge, original warm watercolor, physically clear only lightweight sage canvas handbag versus tan pouch
+    and dark blue coat. Bags always within comfortable arm’s reach, no overhead racks. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Downward close precisely two possessions, roomy sage canvas
+    handbag with handles left and small flat tan cloth pouch right, one natural Ken hand gesturing in between, Mina
+    finger indicates sage handle.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional scenic stationary train and public waiting lounge, original warm watercolor, physically
+      clear only lightweight sage canvas handbag versus tan pouch and dark blue coat. Bags always within comfortable
+      arm’s reach, no overhead racks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: どっち
+      romaji: docchi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どっちですか。
+    romaji: docchi desu ka.
+    translation_zh_tw: 要哪一個？
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: バッグ
+      romaji: baggu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このバッグです。
+    romaji: kono baggu desu.
+    translation_zh_tw: 要這個包包。
+- id: s04
+  image: images/S0241/s04.webp
+  visual_zh_tw: 在車內的小桌旁，健伸手拿起淺綠手提袋的提把，米娜請他幫忙。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional scenic stationary train and public
+    waiting lounge, original warm watercolor, physically clear only lightweight sage canvas handbag versus tan pouch
+    and dark blue coat. Bags always within comfortable arm’s reach, no overhead racks. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Lower tight view, one natural male hand closes around sage canvas
+    handbag handle on sturdy small table, Mina holds her natural hand nearby but not overlapping, tiny tan pouch
+    out of focus far left.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional scenic stationary train and public waiting lounge, original warm watercolor, physically
+      clear only lightweight sage canvas handbag versus tan pouch and dark blue coat. Bags always within comfortable
+      arm’s reach, no overhead racks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: バッグ
+      romaji: baggu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: とって
+      romaji: totte
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: バッグをとってください。
+    romaji: baggu o totte kudasai.
+    translation_zh_tw: 請幫我拿一下包包。
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: はい、どうぞ。
+    romaji: hai, dōzo.
+    translation_zh_tw: 好，給你。
+- id: s05
+  image: images/S0241/s05.webp
+  visual_zh_tw: 米娜接到包包，把它放在自己膝上。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional scenic stationary train and public
+    waiting lounge, original warm watercolor, physically clear only lightweight sage canvas handbag versus tan pouch
+    and dark blue coat. Bags always within comfortable arm’s reach, no overhead racks. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Soft profile, seated Mina with green handbag in lap and two
+    natural hands gently touching sides, Ken trims face in background, correct calm scale.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional scenic stationary train and public waiting lounge, original warm watercolor, physically
+      clear only lightweight sage canvas handbag versus tan pouch and dark blue coat. Bags always within comfortable
+      arm’s reach, no overhead racks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
+- id: s06
+  image: images/S0241/s06.webp
+  visual_zh_tw: 等車時，淺綠手提袋在長椅一端，健站得比米娜靠近。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional scenic stationary train and public
+    waiting lounge, original warm watercolor, physically clear only lightweight sage canvas handbag versus tan pouch
+    and dark blue coat. Bags always within comfortable arm’s reach, no overhead racks. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Wide waiting room with sunny wood bench, sage handbag rests
+    on bench corner close to standing Ken, Mina holds a folded jacket with both hands at opposite end and asks.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional scenic stationary train and public waiting lounge, original warm watercolor, physically
+      clear only lightweight sage canvas handbag versus tan pouch and dark blue coat. Bags always within comfortable
+      arm’s reach, no overhead racks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: バッグ
+      romaji: baggu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: とって
+      romaji: totte
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: バッグをとってください。
+    romaji: baggu o totte kudasai.
+    translation_zh_tw: 請幫我拿一下包包。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s07
+  image: images/S0241/s07.webp
+  visual_zh_tw: 健把淺綠包拿起來，米娜用空出的手接過。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional scenic stationary train and public
+    waiting lounge, original warm watercolor, physically clear only lightweight sage canvas handbag versus tan pouch
+    and dark blue coat. Bags always within comfortable arm’s reach, no overhead racks. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Midshot standing ordinary object handoff, Ken holds one thin
+    green handle while Mina’s one open palm approaches the same handle, no fingers overlapped, bench soft behind.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional scenic stationary train and public waiting lounge, original warm watercolor, physically
+      clear only lightweight sage canvas handbag versus tan pouch and dark blue coat. Bags always within comfortable
+      arm’s reach, no overhead racks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
+- id: s08
+  image: images/S0241/s08.webp
+  visual_zh_tw: 健在安靜車內讀完小冊，把小冊放下，請米娜也幫他拿淺綠包。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional scenic stationary train and public
+    waiting lounge, original warm watercolor, physically clear only lightweight sage canvas handbag versus tan pouch
+    and dark blue coat. Bags always within comfortable arm’s reach, no overhead racks. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Reverse comfortable coach seats with sage canvas handbag on
+    proximal slim table nearest Mina, Ken sits across beside neatly folded dark blue jacket and rests book on his
+    lap.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional scenic stationary train and public waiting lounge, original warm watercolor, physically
+      clear only lightweight sage canvas handbag versus tan pouch and dark blue coat. Bags always within comfortable
+      arm’s reach, no overhead racks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: バッグ
+      romaji: baggu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: とって
+      romaji: totte
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: バッグをとってください。
+    romaji: baggu o totte kudasai.
+    translation_zh_tw: 請幫我拿一下包包。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: はい、どうぞ。
+    romaji: hai, dōzo.
+    translation_zh_tw: 好，給你。
+- id: s09
+  image: images/S0241/s09.webp
+  visual_zh_tw: 兩個人走到出口，淺綠包已在健手裡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional scenic stationary train and public
+    waiting lounge, original warm watercolor, physically clear only lightweight sage canvas handbag versus tan pouch
+    and dark blue coat. Bags always within comfortable arm’s reach, no overhead racks. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Warm wider closing route through empty apron-like station lounge,
+    Ken holds small sage tote naturally, Mina walks beside with her folded dark jacket, no additional bags.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional scenic stationary train and public waiting lounge, original warm watercolor, physically
+      clear only lightweight sage canvas handbag versus tan pouch and dark blue coat. Bags always within comfortable
+      arm’s reach, no overhead racks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: ken
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

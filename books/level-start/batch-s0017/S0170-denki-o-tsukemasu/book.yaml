@@ -1,0 +1,488 @@
+schema_version: 3
+id: S0170
+level: Start
+batch: batch-s0017
+slug: denki-o-tsukemasu
+title: でんきを つけます
+summary_zh_tw: 有時開玄關大燈，有時開書桌燈、廚房燈或床邊小燈。透過光線改變，理解「でんきを つけます」。
+speakers:
+- narrator
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: でんき
+  reading: でんき
+  romaji: denki
+  lemma: 電気
+  translation_zh_tw: 電燈
+  scene_id: s02
+  spans:
+  - text: でんき
+    romaji: denki
+    space_after: false
+- surface: つけます
+  reading: つけます
+  romaji: tsukemasu
+  lemma: 点ける
+  translation_zh_tw: 打開
+  scene_id: s02
+  spans:
+  - text: つけます
+    romaji: tsukemasu
+    space_after: false
+- surface: くらい
+  reading: くらい
+  romaji: kurai
+  lemma: 暗い
+  translation_zh_tw: 暗
+  scene_id: s01
+  spans:
+  - text: くらい
+    romaji: kurai
+    space_after: false
+- surface: あかるい
+  reading: あかるい
+  romaji: akarui
+  lemma: 明るい
+  translation_zh_tw: 亮
+  scene_id: s03
+  spans:
+  - text: あかるい
+    romaji: akarui
+    space_after: false
+- surface: ほん
+  reading: ほん
+  romaji: hon
+  lemma: 本
+  translation_zh_tw: 書
+  scene_id: s05
+  spans:
+  - text: ほん
+    romaji: hon
+    space_after: false
+lexical_exceptions:
+- lemma: でんき
+  reason: 四盞不同燈具由暗轉亮。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: つける
+  reason: 四次按開不同燈具。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: くらい
+  reason: 燈尚未開時。
+  supporting_scene_ids:
+  - s01
+  - s04
+  - s07
+- lemma: あかるい
+  reason: 開燈後亮處可辨。
+  supporting_scene_ids:
+  - s03
+  - s05
+  - s07
+  - s09
+scenes:
+- id: s01
+  image: images/S0170/s01.webp
+  visual_zh_tw: 太陽剛下山，公寓玄關的天花板燈沒有亮。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Twilight indoor entrance with dark ceiling pendant, exposure enough
+    to see unlit fixture and doorway.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: くらい
+      romaji: Kurai
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: くらいです。
+    romaji: Kurai desu.
+    translation_zh_tw: 很暗。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 就是這裡。
+- id: s02
+  image: images/S0170/s02.webp
+  visual_zh_tw: 米娜按玄關牆面開關，天花板燈發光。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. One hand at entry toggle switch, Mina profile, visible newly glowing ceiling light.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: でんき
+      romaji: Denki
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: つけます。
+      romaji: tsukemasu.
+      space_after: false
+    spoken: でんきをつけます。
+    romaji: Denki o tsukemasu.
+    translation_zh_tw: 我要開燈。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 好。
+- id: s03
+  image: images/S0170/s03.webp
+  visual_zh_tw: 同一玄關現在亮起來，地磚上有柔和反光。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Same entry from opposite direction now lit warmly, tile reflections
+    and ceiling fixture visible.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: あかるい
+      romaji: Akarui
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あかるいです。
+    romaji: Akarui desu.
+    translation_zh_tw: 很亮。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 就是這裡。
+- id: s04
+  image: images/S0170/s04.webp
+  visual_zh_tw: 優希在書桌旁拉一下小燈開關，桌面剛亮起。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue
+    and warm natural light. Yuki switches on brass desk lamp, shade softly glowing onto book, room remains naturally dark elsewhere.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: でんき
+      romaji: Denki
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: つけます。
+      romaji: tsukemasu.
+      space_after: false
+    spoken: でんきをつけます。
+    romaji: Denki o tsukemasu.
+    translation_zh_tw: 我要開燈。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: くらい
+      romaji: Kurai
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: から。
+      romaji: kara.
+      space_after: false
+    spoken: くらいですから。
+    romaji: Kurai desu kara.
+    translation_zh_tw: 因為很暗。
+- id: s05
+  image: images/S0170/s05.webp
+  visual_zh_tw: 書桌上的攤開書本清楚地被黃光照亮。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Close readable open blank book with warm pool under small desk lamp,
+    no hands.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: あかるい
+      romaji: Akarui
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あかるいです。
+    romaji: Akarui desu.
+    translation_zh_tw: 這裡很亮。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ほん
+      romaji: Hon
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ほんがあります。
+    romaji: Hon ga arimasu.
+    translation_zh_tw: 桌上有一本書。
+- id: s06
+  image: images/S0170/s06.webp
+  visual_zh_tw: 健在廚房柱旁按開關，流理臺上方長燈剛亮。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Ken, adult Japanese man, short black hair, dark blue
+    knit top and calm expression. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm
+    natural light. Dark kitchenette, Ken switches on long warm under-cabinet light from wall toggle, sink and wood surfaces catch
+    light.
+  continuity:
+    characters:
+    - ken
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Ken, adult Japanese man, short black hair, dark blue knit top and calm expression.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: でんき
+      romaji: Denki
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: つけます。
+      romaji: tsukemasu.
+      space_after: false
+    spoken: でんきをつけます。
+    romaji: Denki o tsukemasu.
+    translation_zh_tw: 我要開燈。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 就是這裡。
+- id: s07
+  image: images/S0170/s07.webp
+  visual_zh_tw: 從走廊看，廚房亮著，另一間房間仍暗。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Split lighting seen from hallway, kitchen visibly lit under cabinetry
+    and farther room unlit.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あかるい
+      romaji: akarui
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここはあかるいです。
+    romaji: Koko wa akarui desu.
+    translation_zh_tw: 這裡是亮的。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: あそこ
+      romaji: Asoko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: くらい
+      romaji: kurai
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あそこはくらいです。
+    romaji: Asoko wa kurai desu.
+    translation_zh_tw: 那裡是暗的。
+- id: s08
+  image: images/S0170/s08.webp
+  visual_zh_tw: 晚上米娜在房間拉亮床邊米色小燈，床頭露出光圈。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Mina switches bedside lamp on, low warm light at headboard and dark night window.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: でんき
+      romaji: Denki
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: つけます。
+      romaji: tsukemasu.
+      space_after: false
+    spoken: でんきをつけます。
+    romaji: Denki o tsukemasu.
+    translation_zh_tw: 我要開燈。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s09
+  image: images/S0170/s09.webp
+  visual_zh_tw: 床邊有一圈暖黃光照到杯子，窗外是夜晚。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Small bedside lamp pools warm light onto a cup, deep nighttime window,
+    no people.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: あかるい
+      romaji: Akarui
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あかるいです。
+    romaji: Akarui desu.
+    translation_zh_tw: 這裡很亮。
+  - id: s09-l02
+    speaker: narrator
+    spans:
+    - text: よる
+      romaji: Yoru
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: よるです。
+    romaji: Yoru desu.
+    translation_zh_tw: 現在是晚上。
