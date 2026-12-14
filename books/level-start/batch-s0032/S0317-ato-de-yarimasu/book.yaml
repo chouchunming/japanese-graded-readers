@@ -1,0 +1,387 @@
+schema_version: 3
+id: S0317
+batch: batch-s0032
+level: Start
+slug: ato-de-yarimasu
+title: あとで やります
+summary_zh_tw: 米娜有幾件小事要做。她把未完成的東西留在桌上，先忙眼前的事，等一下再回來寫卡片。
+speakers:
+- mina
+- yuki
+vocabulary:
+- surface: あとで
+  reading: あとで
+  romaji: ato de
+  lemma: 後で
+  translation_zh_tw: 待會
+  scene_id: s01
+  spans:
+  - text: あと
+    romaji: ato
+    space_after: true
+  - text: で
+    romaji: de
+- surface: やります
+  reading: やります
+  romaji: yarimasu
+  lemma: やる
+  translation_zh_tw: 做
+  scene_id: s01
+  spans:
+  - text: やります
+    romaji: yarimasu
+- surface: カード
+  reading: カード
+  romaji: kādo
+  lemma: カード
+  translation_zh_tw: 卡片
+  scene_id: s02
+  spans:
+  - text: カード
+    romaji: kādo
+- surface: はこ
+  reading: はこ
+  romaji: hako
+  lemma: 箱
+  translation_zh_tw: 盒子
+  scene_id: s03
+  spans:
+  - text: はこ
+    romaji: hako
+- surface: ペン
+  reading: ペン
+  romaji: pen
+  lemma: ペン
+  translation_zh_tw: 筆
+  scene_id: s07
+  spans:
+  - text: ペン
+    romaji: pen
+lexical_exceptions:
+- lemma: あと
+  reason: 各畫面先做眼前的事，待處理的物件留在旁邊。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+- lemma: やる
+  reason: 人物把手邊待做的物件留在一旁，之後才回來完成。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+- lemma: カード
+  reason: 桌上的卡片原本是空白。
+  supporting_scene_ids:
+  - s02
+- lemma: はこ
+  reason: 未整理的小盒子留在架邊。
+  supporting_scene_ids:
+  - s03
+scenes:
+- id: s01
+  image: images/S0317/s01.webp
+  visual_zh_tw: 桌上有空白卡和一疊待整理的紙，米娜先拿起紙，卡留著沒寫。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. Wide original home or center table, blank card untouched beside set
+    of loose papers Mina now picks up, no words.
+  continuity:
+    characters:
+    - mina
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: あと
+      romaji: ato
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: やります。
+      romaji: yarimasu.
+    spoken: あとでやります。
+    romaji: ato de yarimasu.
+    translation_zh_tw: 我等一下再做。
+- id: s02
+  image: images/S0317/s02.webp
+  visual_zh_tw: 米娜把空白卡推到托盤裡，先接優希遞來的紙。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. High view, Mina moves unmarked card aside in its small tray and accepts
+    different loose sheets to sort.
+  continuity:
+    characters:
+    - mina
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: カードです。
+    romaji: kādo desu.
+    translation_zh_tw: 這是一張卡。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: あと
+      romaji: ato
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: やります。
+      romaji: yarimasu.
+    spoken: あとでやります。
+    romaji: ato de yarimasu.
+    translation_zh_tw: 我等一下再做。
+- id: s03
+  image: images/S0317/s03.webp
+  visual_zh_tw: 架上有個還沒收好的小盒子，米娜先把已經拿在手上的紙放下。
+  image_prompt_en: 'Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. Different shelving angle: unclosed little plain paper box waits on
+    shelf, Mina sets loose papers on clear table first.'
+  continuity:
+    characters:
+    - mina
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: はこ
+      romaji: hako
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はこです。
+    romaji: hako desu.
+    translation_zh_tw: 這是盒子。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: あと
+      romaji: ato
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: やります。
+      romaji: yarimasu.
+    spoken: あとでやります。
+    romaji: ato de yarimasu.
+    translation_zh_tw: 我等一下再做。
+- id: s04
+  image: images/S0317/s04.webp
+  visual_zh_tw: 優希把一杯水放到米娜旁邊。米娜先收拾桌緣，原本那張空白卡還在托盤裡。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. New side view, same blank cream greeting card clearly visible in a
+    shallow holding tray as Yuki sets a plain water glass to the side and Mina tidies the table edge first.
+    The card remains visibly untouched.
+  continuity:
+    characters:
+    - mina
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: あと
+      romaji: ato
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: やります。
+      romaji: yarimasu.
+    spoken: あとでやります。
+    romaji: ato de yarimasu.
+    translation_zh_tw: 我等一下再做。
+- id: s05
+  image: images/S0317/s05.webp
+  visual_zh_tw: 米娜看見空白卡仍在盤裡，手已經拿起要先收的盒子。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. Close simple view of untouched blank card down in waiting tray, Mina
+    chooses to move closed small box before writing.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: あと
+      romaji: ato
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: やります。
+      romaji: yarimasu.
+    spoken: あとでやります。
+    romaji: ato de yarimasu.
+    translation_zh_tw: 我等一下再做。
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s06
+  image: images/S0317/s06.webp
+  visual_zh_tw: 紙張已經整理好，盒子也到架上了。米娜坐回卡片前。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. Quiet new at eye level, small plain closed box stored on shelf and
+    organized stack, Mina sits down at the still blank waiting card.
+  continuity:
+    characters:
+    - mina
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 在這裡。
+- id: s07
+  image: images/S0317/s07.webp
+  visual_zh_tw: 米娜拿起放在卡片旁的筆，準備補上圖案。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. Close upright pen in naturally attached hand above original unlettered
+    card, a faint outline just started, no text.
+  continuity:
+    characters:
+    - mina
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ペンです。
+    romaji: pen desu.
+    translation_zh_tw: 這是一支筆。
+- id: s08
+  image: images/S0317/s08.webp
+  visual_zh_tw: 米娜在桌上的卡片中央畫了一朵小花，剛才的卡片終於做好。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. Overhead completed original simple coral flower picture on card with
+    same pen placed aside, light oak table.
+  continuity:
+    characters:
+    - mina
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: できました。
+      romaji: dekimashita.
+    spoken: できました。
+    romaji: dekimashita.
+    translation_zh_tw: 做好了。
+- id: s09
+  image: images/S0317/s09.webp
+  visual_zh_tw: 站在桌旁的米娜把畫了小花的卡片遞給優希，和她微笑道謝。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is an adult Japanese friend with a neat black bob and muted teal cardigan. The reminders and
+    hours shown are fictional examples. Warm completion view of handing over delayed decorative card at simple
+    table, original flower visible to viewer.
+  continuity:
+    characters:
+    - mina
+    location: Original local community venue, neighborhood outdoor spaces or the women’s separate homes
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

@@ -1,0 +1,478 @@
+schema_version: 3
+id: S0254
+batch: batch-s0026
+level: Start
+slug: kaanabi-wa-tsuite-imasu-ka
+title: カーナビは ついていますか
+summary_zh_tw: 米娜想知道租的車有沒有車用導航，向工作人員比對車內與展示照片。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: カーナビ
+  reading: カーナビ
+  romaji: kānabi
+  lemma: カーナビ
+  translation_zh_tw: 車用導航
+  scene_id: s02
+  spans:
+  - text: カーナビ
+    romaji: kānabi
+- surface: ついて
+  reading: ついて
+  romaji: tsuite
+  lemma: 付く
+  translation_zh_tw: 裝有
+  scene_id: s05
+  spans:
+  - text: ついて
+    romaji: tsuite
+- surface: これ
+  reading: これ
+  romaji: kore
+  lemma: 此れ
+  translation_zh_tw: 這個
+  scene_id: s04
+  spans:
+  - text: これ
+    romaji: kore
+- surface: どっち
+  reading: どっち
+  romaji: docchi
+  lemma: どっち
+  translation_zh_tw: 哪一個
+  scene_id: s04
+  spans:
+  - text: どっち
+    romaji: docchi
+- surface: おなじ
+  reading: おなじ
+  romaji: onaji
+  lemma: 同じ
+  translation_zh_tw: 一樣
+  scene_id: s06
+  spans:
+  - text: おなじ
+    romaji: onaji
+lexical_exceptions:
+- lemma: ふたつ
+  reason: 收音機及導航圖分開呈現。
+  supporting_scene_ids:
+  - s01
+- lemma: カーナビ
+  reason: 藍箭頭的車用螢幕或缺少它的儀表板。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s05
+  - s07
+- lemma: ついて
+  reason: 用車內螢幕或收音機辨認是否裝有導航。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s05
+  - s07
+- lemma: どっち
+  reason: 較大方螢幕和小收音機明確對照。
+  supporting_scene_ids:
+  - s04
+scenes:
+- id: s01
+  image: images/S0254/s01.webp
+  visual_zh_tw: 工作人員在桌上放了兩張內裝圖，一張有藍色箭頭的方形螢幕，一張只有小收音機。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional outdoor rental counter and three
+    safely stopped generic parked models. Navy sample car and sage final car have simple blue arrow on wide central
+    monitor, ochre sample has ordinary small radio panel only. Show no functional settings or controls in use. No
+    readable brand marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Close clean rental desk with two distinct training cards, wide blue arrow display at left and small buttoned
+    radio at right, Mina seated facing both Yuki professional.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional outdoor rental counter and three safely stopped generic parked models. Navy sample car and
+      sage final car have simple blue arrow on wide central monitor, ochre sample has ordinary small radio panel
+      only. Show no functional settings or controls in use. No readable brand marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: ふたつ
+      romaji: futatsu
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふたつあります。
+    romaji: futatsu arimasu.
+    translation_zh_tw: 有兩種。
+- id: s02
+  image: images/S0254/s02.webp
+  visual_zh_tw: 米娜先在淺橘色車旁問，從車門看得到儀表板只有小收音機。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional outdoor rental counter and three
+    safely stopped generic parked models. Navy sample car and sage final car have simple blue arrow on wide central
+    monitor, ochre sample has ordinary small radio panel only. Show no functional settings or controls in use. No
+    readable brand marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Parked ochre rental from outside open passenger side, narrow dashboard radio with no screen bearing arrow,
+    Yuki listening behind Mina, teal uniform, hands away from controls.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional outdoor rental counter and three safely stopped generic parked models. Navy sample car and
+      sage final car have simple blue arrow on wide central monitor, ochre sample has ordinary small radio panel
+      only. Show no functional settings or controls in use. No readable brand marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: カーナビ
+      romaji: kānabi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ついて
+      romaji: tsuite
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: カーナビはついていますか。
+    romaji: kānabi wa tsuite imasu ka.
+    translation_zh_tw: 有裝車用導航嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: いいえ。
+      romaji: iie.
+    spoken: いいえ。
+    romaji: iie.
+    translation_zh_tw: 沒有。
+- id: s03
+  image: images/S0254/s03.webp
+  visual_zh_tw: 工作人員展示藍車的照片，車內中間有方形藍色箭頭的螢幕。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional outdoor rental counter and three
+    safely stopped generic parked models. Navy sample car and sage final car have simple blue arrow on wide central
+    monitor, ochre sample has ordinary small radio panel only. Show no functional settings or controls in use. No
+    readable brand marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. At wood check-out podium, small training photo of NAVY car interior and centrally mounted azure arrow
+    screen, card held by Yuki, Mina asks not touching it.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional outdoor rental counter and three safely stopped generic parked models. Navy sample car and
+      sage final car have simple blue arrow on wide central monitor, ochre sample has ordinary small radio panel
+      only. Show no functional settings or controls in use. No readable brand marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: カーナビ
+      romaji: kānabi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ついて
+      romaji: tsuite
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: カーナビはついていますか。
+    romaji: kānabi wa tsuite imasu ka.
+    translation_zh_tw: 有裝車用導航嗎？
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 有。
+- id: s04
+  image: images/S0254/s04.webp
+  visual_zh_tw: 健把小收音機和藍箭頭螢幕並排再看一次，指出較大的螢幕。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional outdoor rental counter and three
+    safely stopped generic parked models. Navy sample car and sage final car have simple blue arrow on wide central
+    monitor, ochre sample has ordinary small radio panel only. Show no functional settings or controls in use. No
+    readable brand marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Near garage
+    side bench with two image cards physically separate, small gray radio versus broad blue rectangle with arrow.
+    Ken one relaxed fingertip toward blue rectangle, Mina seated beside.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional outdoor rental counter and three safely stopped generic parked models. Navy sample car and
+      sage final car have simple blue arrow on wide central monitor, ochre sample has ordinary small radio panel
+      only. Show no functional settings or controls in use. No readable brand marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s04-l01
+    speaker: ken
+    spans:
+    - text: どっち
+      romaji: docchi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どっちですか。
+    romaji: docchi desu ka.
+    translation_zh_tw: 是哪一個？
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: これです。
+    romaji: kore desu.
+    translation_zh_tw: 是這個。
+- id: s05
+  image: images/S0254/s05.webp
+  visual_zh_tw: 換到停妥的綠車旁，工作人員站在車門外，請米娜看螢幕。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional outdoor rental counter and three
+    safely stopped generic parked models. Navy sample car and sage final car have simple blue arrow on wide central
+    monitor, ochre sample has ordinary small radio panel only. Show no functional settings or controls in use. No
+    readable brand marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Wider gentle front interior across opened sage rental passenger door, blue rectangular screen with one
+    crisp blue direction arrow at dashboard center, Yuki standing outside beside Mina.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional outdoor rental counter and three safely stopped generic parked models. Navy sample car and
+      sage final car have simple blue arrow on wide central monitor, ochre sample has ordinary small radio panel
+      only. Show no functional settings or controls in use. No readable brand marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: カーナビ
+      romaji: kānabi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ついて
+      romaji: tsuite
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: カーナビはついていますか。
+    romaji: kānabi wa tsuite imasu ka.
+    translation_zh_tw: 有裝車用導航嗎？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: ついて
+      romaji: tsuite
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: はい、ついています。
+    romaji: hai, tsuite imasu.
+    translation_zh_tw: 有裝。
+- id: s06
+  image: images/S0254/s06.webp
+  visual_zh_tw: 米娜把內裝圖和綠車中的螢幕對照，都有相同的藍箭頭。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional outdoor rental counter and three
+    safely stopped generic parked models. Navy sample car and sage final car have simple blue arrow on wide central
+    monitor, ochre sample has ordinary small radio panel only. Show no functional settings or controls in use. No
+    readable brand marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Close but safe while parked, Mina’s one hand holds tiny practice picture with arrow near
+    familiar wide dashboard display with clear blue arrow. Controls all idle, no letters or timers.
+  continuity:
+    characters:
+    - mina
+    location: Fictional outdoor rental counter and three safely stopped generic parked models. Navy sample car and
+      sage final car have simple blue arrow on wide central monitor, ochre sample has ordinary small radio panel
+      only. Show no functional settings or controls in use. No readable brand marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: おなじ
+      romaji: onaji
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おなじです。
+    romaji: onaji desu.
+    translation_zh_tw: 是一樣的。
+- id: s07
+  image: images/S0254/s07.webp
+  visual_zh_tw: 健在綠車旁也問一次，米娜指著儀表板中間的螢幕。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional outdoor rental counter and three
+    safely stopped generic parked models. Navy sample car and sage final car have simple blue arrow on wide central
+    monitor, ochre sample has ordinary small radio panel only. Show no functional settings or controls in use. No
+    readable brand marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Reverse from
+    quiet car lot walk, stopped sage car with front open passenger door and visible wide arrow at center console,
+    Ken asks from paved exterior, Mina gesture clearly directs his eyes to arrow.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional outdoor rental counter and three safely stopped generic parked models. Navy sample car and
+      sage final car have simple blue arrow on wide central monitor, ochre sample has ordinary small radio panel
+      only. Show no functional settings or controls in use. No readable brand marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: カーナビ
+      romaji: kānabi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ついて
+      romaji: tsuite
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: カーナビはついていますか。
+    romaji: kānabi wa tsuite imasu ka.
+    translation_zh_tw: 有裝車用導航嗎？
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 有。
+- id: s08
+  image: images/S0254/s08.webp
+  visual_zh_tw: 兩人還在停車處，從座位看見藍色螢幕，雙手都沒有在操作。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional outdoor rental counter and three
+    safely stopped generic parked models. Navy sample car and sage final car have simple blue arrow on wide central
+    monitor, ochre sample has ordinary small radio panel only. Show no functional settings or controls in use. No
+    readable brand marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Inside stationary
+    sage car, Mina and Ken seated buckled calmly with both hands on knees and generic blue arrow shaped monitor
+    visible, rows of fixed parked cars outside, no driving.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional outdoor rental counter and three safely stopped generic parked models. Navy sample car and
+      sage final car have simple blue arrow on wide central monitor, ochre sample has ordinary small radio panel
+      only. Show no functional settings or controls in use. No readable brand marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: これです。
+    romaji: kore desu.
+    translation_zh_tw: 就是這個。
+- id: s09
+  image: images/S0254/s09.webp
+  visual_zh_tw: 米娜下車走到工作人員身旁，向她道謝。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional outdoor rental counter and three
+    safely stopped generic parked models. Navy sample car and sage final car have simple blue arrow on wide central
+    monitor, ochre sample has ordinary small radio panel only. Show no functional settings or controls in use. No
+    readable brand marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Warm closing from opposite wall near rental kiosk, two unbranded parked cars sage foreground and ochre
+    far to side, Mina gives polite nod to Yuki after seeing details.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional outdoor rental counter and three safely stopped generic parked models. Navy sample car and
+      sage final car have simple blue arrow on wide central monitor, ochre sample has ordinary small radio panel
+      only. Show no functional settings or controls in use. No readable brand marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

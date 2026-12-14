@@ -1,0 +1,507 @@
+schema_version: 3
+id: S0187
+level: Start
+batch: batch-s0019
+slug: futa-wa-arimasu-ka
+title: ふたは ありますか
+summary_zh_tw: 看看每個容器是不是有蓋子。一個碗、一個玻璃罐、一只盒子都能搭蓋子，最後的敞口杯則沒有。
+speakers:
+- narrator
+- mina
+- ken
+- yuki
+vocabulary:
+- surface: ふた
+  reading: ふた
+  romaji: futa
+  lemma: 蓋
+  translation_zh_tw: 蓋子
+  scene_id: s02
+  spans:
+  - text: ふた
+    romaji: futa
+    space_after: false
+- surface: あります
+  reading: あります
+  romaji: arimasu
+  lemma: 有る
+  translation_zh_tw: 有
+  scene_id: s02
+  spans:
+  - text: あります
+    romaji: arimasu
+    space_after: false
+- surface: びん
+  reading: びん
+  romaji: bin
+  lemma: 瓶
+  translation_zh_tw: 玻璃罐
+  scene_id: s04
+  spans:
+  - text: びん
+    romaji: bin
+    space_after: false
+- surface: はこ
+  reading: はこ
+  romaji: hako
+  lemma: 箱
+  translation_zh_tw: 盒子
+  scene_id: s06
+  spans:
+  - text: はこ
+    romaji: hako
+    space_after: false
+- surface: ありません
+  reading: ありません
+  romaji: arimasen
+  lemma: 無い
+  translation_zh_tw: 沒有
+  scene_id: s08
+  spans:
+  - text: ありません
+    romaji: arimasen
+    space_after: false
+lexical_exceptions:
+- lemma: ふた
+  reason: 三次配件並排，最後清楚沒有。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+  - s09
+- lemma: びん
+  reason: 玻璃罐有可分辨的蓋。
+  supporting_scene_ids:
+  - s04
+  - s05
+- lemma: はこ
+  reason: 長方盒與長方蓋子。
+  supporting_scene_ids:
+  - s06
+  - s07
+scenes:
+- id: s01
+  image: images/S0187/s01.webp
+  visual_zh_tw: 木層架上放著一個圓陶碗，這時沒有蓋在上面。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional useful household goods shop, unbranded,
+    light oak shelves, quiet paper lamps and cream signs without lettering. Round ceramic vessel in light oak shop display, open
+    top and no attached lid yet.
+  continuity:
+    characters: []
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ここにあります。
+    romaji: Koko ni arimasu.
+    translation_zh_tw: 東西放在這裡。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      space_after: true
+      reading: しろい
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: しろいです。
+    romaji: Shiroi desu.
+    translation_zh_tw: 是白色的。
+- id: s02
+  image: images/S0187/s02.webp
+  visual_zh_tw: 米娜拿一個白圓碗問健，健準備拿出圓陶蓋。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese shop assistant in muted indigo cardigan and white shirt, short dark
+    hair. Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+    Mina holds white bowl near counter, Ken shows separate matching round white lid directly above it.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese shop assistant in muted indigo cardigan and white shirt, short dark hair.
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: ふた
+      romaji: Futa
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: ふたはありますか。
+    romaji: Futa wa arimasu ka?
+    translation_zh_tw: 有蓋子嗎？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: はい、あります。
+    romaji: Hai, arimasu.
+    translation_zh_tw: 有。
+- id: s03
+  image: images/S0187/s03.webp
+  visual_zh_tw: 碗和白色圓蓋平放並排，蓋頂有小凸點。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional useful household goods shop, unbranded,
+    light oak shelves, quiet paper lamps and cream signs without lettering. Close matching white ceramic bowl and detached lid
+    with small central knob, adjacent, no text.
+  continuity:
+    characters: []
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ふた
+      romaji: Futa
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ふたです。
+    romaji: Futa desu.
+    translation_zh_tw: 是蓋子。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ここにあります。
+    romaji: Koko ni arimasu.
+    translation_zh_tw: 就在這裡。
+- id: s04
+  image: images/S0187/s04.webp
+  visual_zh_tw: 優希拿玻璃罐問，健把一個小木圓蓋示給她看。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese shop assistant in muted indigo cardigan and white shirt, short
+    dark hair. Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+    At pantry shelf angle Yuki asks with one glass jar and Ken offers its separate wooden cap.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese shop assistant in muted indigo cardigan and white shirt, short dark hair.
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: ふた
+      romaji: Futa
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: ふたはありますか。
+    romaji: Futa wa arimasu ka?
+    translation_zh_tw: 有蓋子嗎？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: はい、あります。
+    romaji: Hai, arimasu.
+    translation_zh_tw: 有。
+- id: s05
+  image: images/S0187/s05.webp
+  visual_zh_tw: 木蓋裝在玻璃罐上，從側面可看見玻璃輪廓。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional useful household goods shop, unbranded,
+    light oak shelves, quiet paper lamps and cream signs without lettering. Glass storage jar completely visible, round light wood
+    lid properly fitted on top.
+  continuity:
+    characters: []
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: びん
+      romaji: Bin
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: びんです。
+    romaji: Bin desu.
+    translation_zh_tw: 這是玻璃罐。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ふた
+      romaji: Futa
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ふたもあります。
+    romaji: Futa mo arimasu.
+    translation_zh_tw: 也有蓋子。
+- id: s06
+  image: images/S0187/s06.webp
+  visual_zh_tw: 米娜在櫃檯另一邊拿長盒問，健用手指向盒旁的蓋片。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese shop assistant in muted indigo cardigan and white shirt, short dark
+    hair. Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+    Mina asks over pale gray rectangular box; Ken points to matching rectangular separate lid lying flat beside.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese shop assistant in muted indigo cardigan and white shirt, short dark hair.
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: ふた
+      romaji: Futa
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: ふたはありますか。
+    romaji: Futa wa arimasu ka?
+    translation_zh_tw: 有蓋子嗎？
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: はい、あります。
+    romaji: Hai, arimasu.
+    translation_zh_tw: 有。
+- id: s07
+  image: images/S0187/s07.webp
+  visual_zh_tw: 長盒與蓋片尺寸吻合，平放在同一塊木架上。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional useful household goods shop, unbranded,
+    light oak shelves, quiet paper lamps and cream signs without lettering. Top view pale rectangular storage box and matching
+    fitted loose lid next to one another on shelf.
+  continuity:
+    characters: []
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: はこ
+      romaji: Hako
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はこです。
+    romaji: Hako desu.
+    translation_zh_tw: 這是盒子。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ふた
+      romaji: Futa
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ふたもあります。
+    romaji: Futa mo arimasu.
+    translation_zh_tw: 也有蓋子。
+- id: s08
+  image: images/S0187/s08.webp
+  visual_zh_tw: 最後優希拿一個普通的開口杯問，健微微搖頭。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese shop assistant in muted indigo cardigan and white shirt, short
+    dark hair. Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+    Yuki holds a basic open drinking cup with no lid on final display, clerk makes a small no gesture.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese shop assistant in muted indigo cardigan and white shirt, short dark hair.
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s08-l01
+    speaker: yuki
+    spans:
+    - text: ふた
+      romaji: Futa
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: ふたはありますか。
+    romaji: Futa wa arimasu ka?
+    translation_zh_tw: 有蓋子嗎？
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: いいえ、
+      romaji: Iie,
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+      space_after: false
+    spoken: いいえ、ありません。
+    romaji: Iie, arimasen.
+    translation_zh_tw: 沒有。
+- id: s09
+  image: images/S0187/s09.webp
+  visual_zh_tw: 開口杯獨自放在桌上，旁邊完全沒有蓋片。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional useful household goods shop, unbranded,
+    light oak shelves, quiet paper lamps and cream signs without lettering. A regular open ceramic cup alone on oak table, no lid,
+    quiet closing.
+  continuity:
+    characters: []
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: ふた
+      romaji: Futa
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+      space_after: false
+    spoken: ふたはありません。
+    romaji: Futa wa arimasen.
+    translation_zh_tw: 沒有蓋子。
+  - id: s09-l02
+    speaker: narrator
+    spans:
+    - text: コップ
+      romaji: Koppu
+      space_after: true
+      reading: こっぷ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: こっぷです。
+    romaji: Koppu desu.
+    translation_zh_tw: 這是杯子。

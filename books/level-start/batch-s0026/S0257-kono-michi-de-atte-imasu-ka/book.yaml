@@ -1,0 +1,470 @@
+schema_version: 3
+id: S0257
+batch: batch-s0026
+level: Start
+slug: kono-michi-de-atte-imasu-ka
+title: この みちで あっていますか
+summary_zh_tw: 米娜拿著風車照片在小鎮問路，分辨去風車的步道和走向池塘的路。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: この
+  reading: この
+  romaji: kono
+  lemma: 此の
+  translation_zh_tw: 這個、這條
+  scene_id: s02
+  spans:
+  - text: この
+    romaji: kono
+- surface: みち
+  reading: みち
+  romaji: michi
+  lemma: 道
+  translation_zh_tw: 道路、步道
+  scene_id: s02
+  spans:
+  - text: みち
+    romaji: michi
+- surface: あって
+  reading: あって
+  romaji: atte
+  lemma: 合う
+  translation_zh_tw: 對、符合
+  scene_id: s02
+  spans:
+  - text: あって
+    romaji: atte
+- surface: あちら
+  reading: あちら
+  romaji: achira
+  lemma: あちら
+  translation_zh_tw: 那邊
+  scene_id: s03
+  spans:
+  - text: あちら
+    romaji: achira
+- surface: おなじ
+  reading: おなじ
+  romaji: onaji
+  lemma: 同じ
+  translation_zh_tw: 一樣
+  scene_id: s04
+  spans:
+  - text: おなじ
+    romaji: onaji
+lexical_exceptions:
+- lemma: いく
+  reason: 風車照片支持要去的地方。
+  supporting_scene_ids:
+  - s01
+- lemma: あって
+  reason: 風車標牌與照片相符，對照池塘另一條路。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s05
+  - s07
+- lemma: あちら
+  reason: 路口右邊有正確的風車圖案。
+  supporting_scene_ids:
+  - s03
+- lemma: みえる
+  reason: 紅磚路的前方看得見風車。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/S0257/s01.webp
+  visual_zh_tw: 米娜在停車區外拿出風車照片，健在她旁邊看。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary pedestrian country lanes. Windmill
+    destination icon dark green, pond icon round blue water. Any rental crossover parked well back, all people discuss
+    on foot only. Path to windmill warm terracotta brick, pond boardwalk plain gray. No real route or maps. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Quiet fictional country parking
+    entrance with stationary sage rental far behind, close Mina’s hand holding mock image of green slender windmill
+    on cream card, Ken looks from safe pedestrian path.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Imaginary pedestrian country lanes. Windmill destination icon dark green, pond icon round blue water.
+      Any rental crossover parked well back, all people discuss on foot only. Path to windmill warm terracotta brick,
+      pond boardwalk plain gray. No real route or maps.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: ここにいきます。
+    romaji: koko ni ikimasu.
+    translation_zh_tw: 我們要去這裡。
+- id: s02
+  image: images/S0257/s02.webp
+  visual_zh_tw: 她先在灰色木棧道旁問，工作人員指著水藍色的池塘圖案。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary pedestrian country lanes. Windmill
+    destination icon dark green, pond icon round blue water. Any rental crossover parked well back, all people discuss
+    on foot only. Path to windmill warm terracotta brick, pond boardwalk plain gray. No real route or maps. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Distinct
+    raised wooden public boardwalk entry in gray, explicit blue pond icon, Yuki as village worker points at pond
+    sign while Mina asks holding green windmill photo.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Imaginary pedestrian country lanes. Windmill destination icon dark green, pond icon round blue water.
+      Any rental crossover parked well back, all people discuss on foot only. Path to windmill warm terracotta brick,
+      pond boardwalk plain gray. No real route or maps.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: みち
+      romaji: michi
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: あって
+      romaji: atte
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このみちであっていますか。
+    romaji: kono michi de atte imasu ka.
+    translation_zh_tw: 這條路對嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: いいえ。
+      romaji: iie.
+    spoken: いいえ。
+    romaji: iie.
+    translation_zh_tw: 不對。
+- id: s03
+  image: images/S0257/s03.webp
+  visual_zh_tw: 走到岔路口時，前方有紅磚步道和灰色木棧道，健拿著風車照片。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary pedestrian country lanes. Windmill
+    destination icon dark green, pond icon round blue water. Any rental crossover parked well back, all people discuss
+    on foot only. Path to windmill warm terracotta brick, pond boardwalk plain gray. No real route or maps. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Wide safe path split, left gray
+    boardwalk leads to visible pale pond and blue sign, right red-brick walk leads toward green windmill board and
+    distant windmill, Ken beside Mina holding photo.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Imaginary pedestrian country lanes. Windmill destination icon dark green, pond icon round blue water.
+      Any rental crossover parked well back, all people discuss on foot only. Path to windmill warm terracotta brick,
+      pond boardwalk plain gray. No real route or maps.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: みち
+      romaji: michi
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: あって
+      romaji: atte
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このみちであっていますか。
+    romaji: kono michi de atte imasu ka.
+    translation_zh_tw: 這條路對嗎？
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: あちら
+      romaji: achira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あちらです。
+    romaji: achira desu.
+    translation_zh_tw: 是那邊。
+- id: s04
+  image: images/S0257/s04.webp
+  visual_zh_tw: 米娜把照片靠近步道旁的綠色風車牌，兩個圖案相符。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary pedestrian country lanes. Windmill
+    destination icon dark green, pond icon round blue water. Any rental crossover parked well back, all people discuss
+    on foot only. Path to windmill warm terracotta brick, pond boardwalk plain gray. No real route or maps. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Close of one cream card green windmill icon beside larger matching standalone green windmill badge fixed to
+    wooden post and terracotta brick foreground, natural hand.
+  continuity:
+    characters:
+    - mina
+    location: Imaginary pedestrian country lanes. Windmill destination icon dark green, pond icon round blue water.
+      Any rental crossover parked well back, all people discuss on foot only. Path to windmill warm terracotta brick,
+      pond boardwalk plain gray. No real route or maps.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: おなじ
+      romaji: onaji
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おなじです。
+    romaji: onaji desu.
+    translation_zh_tw: 是一樣的。
+- id: s05
+  image: images/S0257/s05.webp
+  visual_zh_tw: 走到紅磚步道上，米娜向另一位工作人員確認了方向。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary pedestrian country lanes. Windmill
+    destination icon dark green, pond icon round blue water. Any rental crossover parked well back, all people discuss
+    on foot only. Path to windmill warm terracotta brick, pond boardwalk plain gray. No real route or maps. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Walkway-level
+    reverse view, Yuki stands on same pedestrian red brick path angled to green windmill sign nearby, gray boardwalk
+    and blue icon distant behind, Mina asks.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Imaginary pedestrian country lanes. Windmill destination icon dark green, pond icon round blue water.
+      Any rental crossover parked well back, all people discuss on foot only. Path to windmill warm terracotta brick,
+      pond boardwalk plain gray. No real route or maps.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: みち
+      romaji: michi
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: あって
+      romaji: atte
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このみちであっていますか。
+    romaji: kono michi de atte imasu ka.
+    translation_zh_tw: 這條路對嗎？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 對。
+- id: s06
+  image: images/S0257/s06.webp
+  visual_zh_tw: 兩人沿著紅磚步道走，風車漸漸變大。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary pedestrian country lanes. Windmill
+    destination icon dark green, pond icon round blue water. Any rental crossover parked well back, all people discuss
+    on foot only. Path to windmill warm terracotta brick, pond boardwalk plain gray. No real route or maps. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Wide country pedestrian scene,
+    red brick warm path curving gently, adult travelers walk away comfortably toward larger actual dark green windmill,
+    few meadow flowers.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Imaginary pedestrian country lanes. Windmill destination icon dark green, pond icon round blue water.
+      Any rental crossover parked well back, all people discuss on foot only. Path to windmill warm terracotta brick,
+      pond boardwalk plain gray. No real route or maps.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: みえます。
+      romaji: miemasu.
+    spoken: みえます。
+    romaji: miemasu.
+    translation_zh_tw: 看得見了。
+- id: s07
+  image: images/S0257/s07.webp
+  visual_zh_tw: 健回頭看走過來的紅磚步道，也把問題說一次。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary pedestrian country lanes. Windmill
+    destination icon dark green, pond icon round blue water. Any rental crossover parked well back, all people discuss
+    on foot only. Path to windmill warm terracotta brick, pond boardwalk plain gray. No real route or maps. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Reverse low walking shot, Ken
+    gestures along same red brick lane, Mina with windmill picture and actual large windmill near, no blue pond
+    icon inside this view.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Imaginary pedestrian country lanes. Windmill destination icon dark green, pond icon round blue water.
+      Any rental crossover parked well back, all people discuss on foot only. Path to windmill warm terracotta brick,
+      pond boardwalk plain gray. No real route or maps.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: みち
+      romaji: michi
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: あって
+      romaji: atte
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このみちであっていますか。
+    romaji: kono michi de atte imasu ka.
+    translation_zh_tw: 這條路對嗎？
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 對。
+- id: s08
+  image: images/S0257/s08.webp
+  visual_zh_tw: 兩人走到風車下，米娜用照片再看一次。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary pedestrian country lanes. Windmill
+    destination icon dark green, pond icon round blue water. Any rental crossover parked well back, all people discuss
+    on foot only. Path to windmill warm terracotta brick, pond boardwalk plain gray. No real route or maps. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Close broad exterior near original
+    recreation windmill, one little windmill picture held by Mina and real green windmill obvious in background,
+    Ken next to pale fence.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Imaginary pedestrian country lanes. Windmill destination icon dark green, pond icon round blue water.
+      Any rental crossover parked well back, all people discuss on foot only. Path to windmill warm terracotta brick,
+      pond boardwalk plain gray. No real route or maps.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: これですね。
+    romaji: kore desune.
+    translation_zh_tw: 就是這個吧。
+- id: s09
+  image: images/S0257/s09.webp
+  visual_zh_tw: 米娜和健在風車前休息，走過來的紅磚步道還看得到。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary pedestrian country lanes. Windmill
+    destination icon dark green, pond icon round blue water. Any rental crossover parked well back, all people discuss
+    on foot only. Path to windmill warm terracotta brick, pond boardwalk plain gray. No real route or maps. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Warm concluding meadow, adults
+    seated on broad wood bench beside distinct green windmill and terracotta pedestrian path, quiet foliage no extra
+    visitors.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Imaginary pedestrian country lanes. Windmill destination icon dark green, pond icon round blue water.
+      Any rental crossover parked well back, all people discuss on foot only. Path to windmill warm terracotta brick,
+      pond boardwalk plain gray. No real route or maps.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

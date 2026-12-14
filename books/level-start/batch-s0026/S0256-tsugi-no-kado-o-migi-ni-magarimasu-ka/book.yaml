@@ -1,0 +1,523 @@
+schema_version: 3
+id: S0256
+batch: batch-s0026
+level: Start
+slug: tsugi-no-kado-o-migi-ni-magarimasu-ka
+title: つぎの かどを みぎに まがりますか
+summary_zh_tw: 米娜在虛構小鎮的路口旁確認方向，看看下一個轉角是不是往右。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: つぎ
+  reading: つぎ
+  romaji: tsugi
+  lemma: 次
+  translation_zh_tw: 下一個
+  scene_id: s02
+  spans:
+  - text: つぎ
+    romaji: tsugi
+- surface: かど
+  reading: かど
+  romaji: kado
+  lemma: 角
+  translation_zh_tw: 轉角
+  scene_id: s01
+  spans:
+  - text: かど
+    romaji: kado
+- surface: みぎ
+  reading: みぎ
+  romaji: migi
+  lemma: 右
+  translation_zh_tw: 右邊
+  scene_id: s02
+  spans:
+  - text: みぎ
+    romaji: migi
+- surface: まがります
+  reading: まがります
+  romaji: magarimasu
+  lemma: 曲がる
+  translation_zh_tw: 轉彎
+  scene_id: s02
+  spans:
+  - text: まがります
+    romaji: magarimasu
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: 此処
+  translation_zh_tw: 這裡
+  scene_id: s05
+  spans:
+  - text: ここ
+    romaji: koko
+lexical_exceptions:
+- lemma: つぎ
+  reason: 走過目前位置，前方另有紅磚牆轉角。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+- lemma: かど
+  reason: 紅磚牆與左右道路交接的位置。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s06
+  - s07
+- lemma: まがる
+  reason: 角色問清楚方向，再沿人行道在轉角右轉。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+scenes:
+- id: s01
+  image: images/S0256/s01.webp
+  visual_zh_tw: 米娜走出詢問亭，看見前方有一個紅磚牆轉角。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented quiet town, pedestrians ask directions
+    on sidewalk beside a stationary slate rental car when relevant. Key landmark a florist with mint green striped
+    awning, next corner bends viewer’s right at red brick wall. Simple right arrow only when stated, never roadway
+    instructions. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Wide fictional pedestrian street outside visitor booth, from behind Mina a clear red brick
+    corner ahead with sidewalk turning right, green striped flower shop awning visible in distance right.
+  continuity:
+    characters:
+    - mina
+    location: Invented quiet town, pedestrians ask directions on sidewalk beside a stationary slate rental car when
+      relevant. Key landmark a florist with mint green striped awning, next corner bends viewer’s right at red brick
+      wall. Simple right arrow only when stated, never roadway instructions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: あの
+      romaji: ano
+      space_after: true
+    - text: かど
+      romaji: kado
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: あのかどですか。
+    romaji: ano kado desu ka.
+    translation_zh_tw: 是那個轉角嗎？
+- id: s02
+  image: images/S0256/s02.webp
+  visual_zh_tw: 米娜向站在亭外的工作人員問，對方伸手指出右邊的轉角。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented quiet town, pedestrians ask directions
+    on sidewalk beside a stationary slate rental car when relevant. Key landmark a florist with mint green striped
+    awning, next corner bends viewer’s right at red brick wall. Simple right arrow only when stated, never roadway
+    instructions. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Curb-space viewpoint from pedestrian area, Yuki gestures distinctly toward actual right-hand corner as
+    Mina asks, one natural hand, red brick wall visible.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented quiet town, pedestrians ask directions on sidewalk beside a stationary slate rental car when
+      relevant. Key landmark a florist with mint green striped awning, next corner bends viewer’s right at red brick
+      wall. Simple right arrow only when stated, never roadway instructions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: つぎ
+      romaji: tsugi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: かど
+      romaji: kado
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: まがります
+      romaji: magarimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: つぎのかどをみぎにまがりますか。
+    romaji: tsugi no kado o migi ni magarimasu ka.
+    translation_zh_tw: 下一個轉角向右轉嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、みぎです。
+    romaji: hai, migi desu.
+    translation_zh_tw: 對，往右。
+- id: s03
+  image: images/S0256/s03.webp
+  visual_zh_tw: 健拿出一張練習小圖，顯示前面的轉角向右彎。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented quiet town, pedestrians ask directions
+    on sidewalk beside a stationary slate rental car when relevant. Key landmark a florist with mint green striped
+    awning, next corner bends viewer’s right at red brick wall. Simple right arrow only when stated, never roadway
+    instructions. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Quiet top-front
+    small fake picture card, hand holds line bending right at tiny red brick block, flower shop icon at end and
+    no other copy, Mina and Ken face same direction behind.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented quiet town, pedestrians ask directions on sidewalk beside a stationary slate rental car when
+      relevant. Key landmark a florist with mint green striped awning, next corner bends viewer’s right at red brick
+      wall. Simple right arrow only when stated, never roadway instructions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: かど
+      romaji: kado
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このかどです。
+    romaji: kono kado desu.
+    translation_zh_tw: 是這個轉角。
+- id: s04
+  image: images/S0256/s04.webp
+  visual_zh_tw: 紅磚牆前，右邊可看到綠色遮雨棚，左邊是較短的灰色小巷。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented quiet town, pedestrians ask directions
+    on sidewalk beside a stationary slate rental car when relevant. Key landmark a florist with mint green striped
+    awning, next corner bends viewer’s right at red brick wall. Simple right arrow only when stated, never roadway
+    instructions. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. From behind shoulders,
+    left has narrow gray dead-end alley, right around red brick corner has mint-green striped awning in broad safe
+    street, Ken faces pointer right.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented quiet town, pedestrians ask directions on sidewalk beside a stationary slate rental car when
+      relevant. Key landmark a florist with mint green striped awning, next corner bends viewer’s right at red brick
+      wall. Simple right arrow only when stated, never roadway instructions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: つぎ
+      romaji: tsugi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: かど
+      romaji: kado
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: まがります
+      romaji: magarimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: つぎのかどをみぎにまがりますか。
+    romaji: tsugi no kado o migi ni magarimasu ka.
+    translation_zh_tw: 下一個轉角向右轉嗎？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、みぎです。
+    romaji: hai, migi desu.
+    translation_zh_tw: 對，往右。
+- id: s05
+  image: images/S0256/s05.webp
+  visual_zh_tw: 米娜和健先沿著人行道向前走，紅磚牆轉角還在前面。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented quiet town, pedestrians ask directions
+    on sidewalk beside a stationary slate rental car when relevant. Key landmark a florist with mint green striped
+    awning, next corner bends viewer’s right at red brick wall. Simple right arrow only when stated, never roadway
+    instructions. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Broad side mug
+    view showing adults walking comfortably on wide sidewalks to red brick corner, parked slate rental reflected
+    far left, no busy road or maneuver.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented quiet town, pedestrians ask directions on sidewalk beside a stationary slate rental car when
+      relevant. Key landmark a florist with mint green striped awning, next corner bends viewer’s right at red brick
+      wall. Simple right arrow only when stated, never roadway instructions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: では
+      romaji: dewa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ここではありません。
+    romaji: koko dewa arimasen.
+    translation_zh_tw: 還不是這裡。
+- id: s06
+  image: images/S0256/s06.webp
+  visual_zh_tw: 到了磚牆邊，米娜再問一次，店員從門口指向同一條街。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented quiet town, pedestrians ask directions
+    on sidewalk beside a stationary slate rental car when relevant. Key landmark a florist with mint green striped
+    awning, next corner bends viewer’s right at red brick wall. Simple right arrow only when stated, never roadway
+    instructions. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Warm near red brick corner from slightly different perspective, Yuki florist attendant in natural apron
+    stands near her shop way and directs Mina toward actual right of their facing orientation. Mint striped awning
+    visible right.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented quiet town, pedestrians ask directions on sidewalk beside a stationary slate rental car when
+      relevant. Key landmark a florist with mint green striped awning, next corner bends viewer’s right at red brick
+      wall. Simple right arrow only when stated, never roadway instructions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: つぎ
+      romaji: tsugi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: かど
+      romaji: kado
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: まがります
+      romaji: magarimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: つぎのかどをみぎにまがりますか。
+    romaji: tsugi no kado o migi ni magarimasu ka.
+    translation_zh_tw: 下一個轉角向右轉嗎？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 對。
+- id: s07
+  image: images/S0256/s07.webp
+  visual_zh_tw: 健在轉角前停下，拿著圖卡再問一次，米娜指向右邊的人行道。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented quiet town, pedestrians ask directions
+    on sidewalk beside a stationary slate rental car when relevant. Key landmark a florist with mint green striped
+    awning, next corner bends viewer’s right at red brick wall. Simple right arrow only when stated, never roadway
+    instructions. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Before reaching
+    the red-brick corner, Ken holds the simple right-turn practice card, Mina points to the right-hand sidewalk
+    continuing past the corner. Green florist awning is still ahead, not behind them.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented quiet town, pedestrians ask directions on sidewalk beside a stationary slate rental car when
+      relevant. Key landmark a florist with mint green striped awning, next corner bends viewer’s right at red brick
+      wall. Simple right arrow only when stated, never roadway instructions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: つぎ
+      romaji: tsugi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: かど
+      romaji: kado
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: まがります
+      romaji: magarimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: つぎのかどをみぎにまがりますか。
+    romaji: tsugi no kado o migi ni magarimasu ka.
+    translation_zh_tw: 下一個轉角向右轉嗎？
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 對。
+- id: s08
+  image: images/S0256/s08.webp
+  visual_zh_tw: 兩人轉過紅磚牆，從人行道看得到綠色遮雨棚。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented quiet town, pedestrians ask directions
+    on sidewalk beside a stationary slate rental car when relevant. Key landmark a florist with mint green striped
+    awning, next corner bends viewer’s right at red brick wall. Simple right arrow only when stated, never roadway
+    instructions. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. From farther
+    inside turned street, two adults walk right around red-brick corner into flower-shop lane, mint-striped awning
+    above colorful blooms, unobstructed and original.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented quiet town, pedestrians ask directions on sidewalk beside a stationary slate rental car when
+      relevant. Key landmark a florist with mint green striped awning, next corner bends viewer’s right at red brick
+      wall. Simple right arrow only when stated, never roadway instructions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: でした。
+      romaji: deshita.
+    spoken: みぎでした。
+    romaji: migi deshita.
+    translation_zh_tw: 剛才是往右。
+- id: s09
+  image: images/S0256/s09.webp
+  visual_zh_tw: 走到綠色遮雨棚前，米娜向幫忙的人道謝。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented quiet town, pedestrians ask directions
+    on sidewalk beside a stationary slate rental car when relevant. Key landmark a florist with mint green striped
+    awning, next corner bends viewer’s right at red brick wall. Simple right arrow only when stated, never roadway
+    instructions. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Yuki, adult Japanese
+    café or shop employee with short black hair, dark teal apron and ivory shirt. Friendly closing full figure looking
+    at original florist shop, Yuki smiles from doorway under mint stripes, Mina and Ken stop on broad walk by blooms,
+    no road use.
+  continuity:
+    characters:
+    - mina
+    - ken
+    - yuki
+    location: Invented quiet town, pedestrians ask directions on sidewalk beside a stationary slate rental car when
+      relevant. Key landmark a florist with mint green striped awning, next corner bends viewer’s right at red brick
+      wall. Simple right arrow only when stated, never roadway instructions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

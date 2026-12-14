@@ -1,0 +1,531 @@
+schema_version: 3
+id: S0183
+level: Start
+batch: batch-s0019
+slug: kono-iro-wa-arimasu-ka
+title: この いろは ありますか
+summary_zh_tw: 客人拿樣品或色票問有沒有這個顏色。杯子、毛巾、筆記本和籃子各換一次，包含一次現場沒有的回答。
+speakers:
+- narrator
+- mina
+- ken
+- yuki
+vocabulary:
+- surface: いろ
+  reading: いろ
+  romaji: iro
+  lemma: 色
+  translation_zh_tw: 顏色
+  scene_id: s02
+  spans:
+  - text: いろ
+    romaji: iro
+    space_after: false
+- surface: 青い
+  reading: あおい
+  romaji: aoi
+  lemma: 青い
+  translation_zh_tw: 藍色的
+  scene_id: s03
+  spans:
+  - text: 青い
+    romaji: aoi
+    space_after: false
+    reading: あおい
+- surface: タオル
+  reading: たおる
+  romaji: taoru
+  lemma: タオル
+  translation_zh_tw: 毛巾
+  scene_id: s04
+  spans:
+  - text: タオル
+    romaji: taoru
+    space_after: false
+    reading: たおる
+- surface: みどり
+  reading: みどり
+  romaji: midori
+  lemma: 緑
+  translation_zh_tw: 綠色
+  scene_id: s06
+  spans:
+  - text: みどり
+    romaji: midori
+    space_after: false
+- surface: ありません
+  reading: ありません
+  romaji: arimasen
+  lemma: 無い
+  translation_zh_tw: 沒有
+  scene_id: s04
+  spans:
+  - text: ありません
+    romaji: arimasen
+    space_after: false
+lexical_exceptions:
+- lemma: いろ
+  reason: 客人拿具體色票核對。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: タオル
+  reason: 架上只有米白色毛巾。
+  supporting_scene_ids:
+  - s04
+  - s05
+- lemma: みどり
+  reason: 綠色筆記本和色票並排。
+  supporting_scene_ids:
+  - s06
+  - s07
+- lemma: ノート
+  reason: 綠色筆記本樣品。
+  supporting_scene_ids:
+  - s06
+  - s07
+scenes:
+- id: s01
+  image: images/S0183/s01.webp
+  visual_zh_tw: 一排白杯、藍杯和薄色票擺在橡木架。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional useful household goods shop, unbranded,
+    light oak shelves, quiet paper lamps and cream signs without lettering. Store display of white and blue mugs on low oak shelf,
+    separate blank blue swatch nearby.
+  continuity:
+    characters: []
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: コップ
+      romaji: Koppu
+      space_after: true
+      reading: こっぷ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: こっぷです。
+    romaji: Koppu desu.
+    translation_zh_tw: 是杯子。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ここにあります。
+    romaji: Koko ni arimasu.
+    translation_zh_tw: 杯子在這裡。
+- id: s02
+  image: images/S0183/s02.webp
+  visual_zh_tw: 米娜拿藍色票給健看，健看向杯架。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese shop assistant in muted indigo cardigan and white shirt, short dark
+    hair. Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+    Mina holds a flat solid blue swatch at chest height next to blue mug on shelf, Ken looking to shelf.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese shop assistant in muted indigo cardigan and white shirt, short dark hair.
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: いろ
+      romaji: iro
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: このいろはありますか。
+    romaji: Kono iro wa arimasu ka?
+    translation_zh_tw: 有這個顏色嗎？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: はい、あります。
+    romaji: Hai, arimasu.
+    translation_zh_tw: 有。
+- id: s03
+  image: images/S0183/s03.webp
+  visual_zh_tw: 近處看，同色藍杯與藍色票已並排在檯面。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional useful household goods shop, unbranded,
+    light oak shelves, quiet paper lamps and cream signs without lettering. Blue mug and same blue color swatch side-by-side on
+    shop table, no other color competition.
+  continuity:
+    characters: []
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      space_after: true
+      reading: あおい
+    - text: コップ
+      romaji: koppu
+      space_after: true
+      reading: こっぷ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あおいこっぷです。
+    romaji: Aoi koppu desu.
+    translation_zh_tw: 是藍杯。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 在這裡。
+- id: s04
+  image: images/S0183/s04.webp
+  visual_zh_tw: 優希拿灰色票問健，架上只有淡米色毛巾。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese shop assistant in muted indigo cardigan and white shirt, short
+    dark hair. Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+    Yuki holds clearly gray swatch, contrasted with warm ivory towels only on display, Ken shakes his head slightly.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese shop assistant in muted indigo cardigan and white shirt, short dark hair.
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: いろ
+      romaji: iro
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: このいろはありますか。
+    romaji: Kono iro wa arimasu ka?
+    translation_zh_tw: 有這個顏色嗎？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: いいえ、
+      romaji: Iie,
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+      space_after: false
+    spoken: いいえ、ありません。
+    romaji: Iie, arimasen.
+    translation_zh_tw: 沒有。
+- id: s05
+  image: images/S0183/s05.webp
+  visual_zh_tw: 米白毛巾和留空的一格並排，灰色票仍在前面。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional useful household goods shop, unbranded,
+    light oak shelves, quiet paper lamps and cream signs without lettering. Only ivory towels on shelf and one empty slot, solid
+    gray swatch lies separately, no matching gray towel.
+  continuity:
+    characters: []
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: タオル
+      romaji: Taoru
+      space_after: true
+      reading: たおる
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: たおるです。
+    romaji: Taoru desu.
+    translation_zh_tw: 是毛巾。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      space_after: true
+      reading: しろい
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: しろいです。
+    romaji: Shiroi desu.
+    translation_zh_tw: 這些是白色的。
+- id: s06
+  image: images/S0183/s06.webp
+  visual_zh_tw: 米娜拿綠色票到文具檯，健朝綠色筆記本伸手。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese shop assistant in muted indigo cardigan and white shirt, short dark
+    hair. Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+    Mina asks holding green sample next to a matching notebook on stationery table, Ken reaches to show it.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese shop assistant in muted indigo cardigan and white shirt, short dark hair.
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: いろ
+      romaji: iro
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: このいろはありますか。
+    romaji: Kono iro wa arimasu ka?
+    translation_zh_tw: 有這個顏色嗎？
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: みどり
+      romaji: midori
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はい、みどりです。
+    romaji: Hai, midori desu.
+    translation_zh_tw: 有，是綠色的。
+- id: s07
+  image: images/S0183/s07.webp
+  visual_zh_tw: 綠封面的筆記本和小綠色票直接相鄰。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional useful household goods shop, unbranded,
+    light oak shelves, quiet paper lamps and cream signs without lettering. Muted green cover notebook focus and a same-colored
+    flat swatch, no text on either.
+  continuity:
+    characters: []
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: みどり
+      romaji: Midori
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ノート
+      romaji: nōto
+      space_after: true
+      reading: のーと
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: みどりののーとです。
+    romaji: Midori no nōto desu.
+    translation_zh_tw: 是綠色筆記本。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ここにあります。
+    romaji: Koko ni arimasu.
+    translation_zh_tw: 就在這裡。
+- id: s08
+  image: images/S0183/s08.webp
+  visual_zh_tw: 優希在藤籃架前拿米色樣片問，健拿出同色小籃。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese shop assistant in muted indigo cardigan and white shirt, short
+    dark hair. Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+    Yuki shows sand-beige fabric swatch and Ken holds a matching woven beige basket, full object visible.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese shop assistant in muted indigo cardigan and white shirt, short dark hair.
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s08-l01
+    speaker: yuki
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: いろ
+      romaji: iro
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: このいろはありますか。
+    romaji: Kono iro wa arimasu ka?
+    translation_zh_tw: 有這個顏色嗎？
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: はい、あります。
+    romaji: Hai, arimasu.
+    translation_zh_tw: 有。
+- id: s09
+  image: images/S0183/s09.webp
+  visual_zh_tw: 優希把米色小籃拿近色樣，兩者顏色接近。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps
+    and cream signs without lettering. Yuki compares small beige wicker basket and one square matching sand-beige swatch at checkout.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional neighborhood household goods shop
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - Fictional useful household goods shop, unbranded, light oak shelves, quiet paper lamps and cream signs without lettering.
+  lines:
+  - id: s09-l01
+    speaker: yuki
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: いろ
+      romaji: iro
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: このいろです。
+    romaji: Kono iro desu.
+    translation_zh_tw: 就是這個顏色。
+  - id: s09-l02
+    speaker: yuki
+    spans:
+    - text: ありがとう。
+      romaji: Arigatō.
+      space_after: false
+    spoken: ありがとう。
+    romaji: Arigatō.
+    translation_zh_tw: 謝謝。
