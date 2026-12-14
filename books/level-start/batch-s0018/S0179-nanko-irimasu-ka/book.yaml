@@ -1,0 +1,524 @@
+schema_version: 3
+id: S0179
+level: Start
+batch: batch-s0018
+slug: nanko-irimasu-ka
+title: なんこ いりますか
+summary_zh_tw: 店員分別問要幾個蘋果、馬鈴薯、番茄和檸檬。每輪的手勢和裝好的數量都能重新數一次。
+speakers:
+- mina
+- narrator
+- ken
+- yuki
+vocabulary:
+- surface: なんこ
+  reading: なんこ
+  romaji: nanko
+  lemma: 何個
+  translation_zh_tw: 幾個
+  scene_id: s02
+  spans:
+  - text: なんこ
+    romaji: nanko
+    space_after: false
+- surface: 1こ
+  reading: いっこ
+  romaji: ikko
+  lemma: 一個
+  translation_zh_tw: 一個
+  scene_id: s02
+  spans:
+  - text: 1こ
+    romaji: ikko
+    space_after: false
+    reading: いっこ
+- surface: 2こ
+  reading: にこ
+  romaji: niko
+  lemma: 二個
+  translation_zh_tw: 兩個
+  scene_id: s04
+  spans:
+  - text: 2こ
+    romaji: niko
+    space_after: false
+    reading: にこ
+- surface: 3こ
+  reading: さんこ
+  romaji: sanko
+  lemma: 三個
+  translation_zh_tw: 三個
+  scene_id: s06
+  spans:
+  - text: 3こ
+    romaji: sanko
+    space_after: false
+    reading: さんこ
+- surface: 4こ
+  reading: よんこ
+  romaji: yonko
+  lemma: 四個
+  translation_zh_tw: 四個
+  scene_id: s08
+  spans:
+  - text: 4こ
+    romaji: yonko
+    space_after: false
+    reading: よんこ
+lexical_exceptions:
+- lemma: なんこ
+  reason: 四次由店員問要多少。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: いる
+  reason: 店員問需要的件數。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: こ
+  reason: 每次有可直接計數的物件。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+  - s09
+- lemma: じゃがいも
+  reason: 兩顆馬鈴薯臺面辨識。
+  supporting_scene_ids:
+  - s04
+  - s05
+- lemma: トマト
+  reason: 三顆番茄。
+  supporting_scene_ids:
+  - s06
+  - s07
+- lemma: レモン
+  reason: 四顆黃檸檬。
+  supporting_scene_ids:
+  - s08
+  - s09
+scenes:
+- id: s01
+  image: images/S0179/s01.webp
+  visual_zh_tw: 米娜停在木櫃前，有蘋果和不同蔬果分開放。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Fictional neighborhood greengrocer stall with pale oak crates and simple cloth canopy,
+    no visible real address, brand, prices or claims. Mina steps to bright produce counter. Distinct fruit and vegetable bins,
+    all unspecific before ordering.
+  continuity:
+    characters:
+    - mina
+    location: Fictional neighborhood produce stall
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - Fictional neighborhood greengrocer stall with pale oak crates and simple cloth canopy, no visible real address, brand, prices
+      or claims.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: りんご
+      romaji: Ringo
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: りんごです。
+    romaji: Ringo desu.
+    translation_zh_tw: 我想買蘋果。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      space_after: true
+      reading: あかい
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あかいです。
+    romaji: Akai desu.
+    translation_zh_tw: 是紅色的。
+- id: s02
+  image: images/S0179/s02.webp
+  visual_zh_tw: 健拿著一顆紅蘋果問米娜要幾個。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, Japanese adult man in warm ochre produce apron, short black hair, plain ivory shirt.
+    Fictional neighborhood greengrocer stall with pale oak crates and simple cloth canopy, no visible real address, brand, prices
+    or claims. Ken asks Mina holding exactly one red apple, blank empty weighing tray behind.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood produce stall
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, Japanese adult man in warm ochre produce apron, short black hair, plain ivory shirt.
+    location_details:
+    - Fictional neighborhood greengrocer stall with pale oak crates and simple cloth canopy, no visible real address, brand, prices
+      or claims.
+  lines:
+  - id: s02-l01
+    speaker: ken
+    spans:
+    - text: なんこ
+      romaji: Nanko
+      space_after: true
+    - text: いります
+      romaji: irimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: なんこいりますか。
+    romaji: Nanko irimasu ka?
+    translation_zh_tw: 您要幾個？
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: 1こ
+      romaji: Ikko
+      space_after: true
+      reading: いっこ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: いっこです。
+    romaji: Ikko desu.
+    translation_zh_tw: 一個。
+- id: s03
+  image: images/S0179/s03.webp
+  visual_zh_tw: 白盤只放一顆紅蘋果，沒有其他水果。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional neighborhood greengrocer stall with pale
+    oak crates and simple cloth canopy, no visible real address, brand, prices or claims. Single apple on neutral light plate,
+    uncluttered and one only.
+  continuity:
+    characters: []
+    location: Fictional neighborhood produce stall
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional neighborhood greengrocer stall with pale oak crates and simple cloth canopy, no visible real address, brand, prices
+      or claims.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 1こ
+      romaji: Ikko
+      space_after: true
+      reading: いっこ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: いっこです。
+    romaji: Ikko desu.
+    translation_zh_tw: 一個。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: りんご
+      romaji: Ringo
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: りんごです。
+    romaji: Ringo desu.
+    translation_zh_tw: 是蘋果。
+- id: s04
+  image: images/S0179/s04.webp
+  visual_zh_tw: 店員下一輪面向優希，盤裡是兩顆馬鈴薯。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, Japanese adult man in warm ochre produce apron, short black hair, plain ivory
+    shirt. Fictional neighborhood greengrocer stall with pale oak crates and simple cloth canopy, no visible real address, brand,
+    prices or claims. Yuki and Ken at low display with exactly two potatoes on a cream tray, no overlapping potatoes.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional neighborhood produce stall
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, Japanese adult man in warm ochre produce apron, short black hair, plain ivory shirt.
+    location_details:
+    - Fictional neighborhood greengrocer stall with pale oak crates and simple cloth canopy, no visible real address, brand, prices
+      or claims.
+  lines:
+  - id: s04-l01
+    speaker: ken
+    spans:
+    - text: なんこ
+      romaji: Nanko
+      space_after: true
+    - text: いります
+      romaji: irimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: なんこいりますか。
+    romaji: Nanko irimasu ka?
+    translation_zh_tw: 您要幾個？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: 2こ
+      romaji: Niko
+      space_after: true
+      reading: にこ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: にこです。
+    romaji: Niko desu.
+    translation_zh_tw: 兩個。
+- id: s05
+  image: images/S0179/s05.webp
+  visual_zh_tw: 兩顆馬鈴薯在無字紙袋口旁並排。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional neighborhood greengrocer stall with pale
+    oak crates and simple cloth canopy, no visible real address, brand, prices or claims. Two distinct potatoes next to open empty
+    kraft bag, no other objects to count.
+  continuity:
+    characters: []
+    location: Fictional neighborhood produce stall
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional neighborhood greengrocer stall with pale oak crates and simple cloth canopy, no visible real address, brand, prices
+      or claims.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 2こ
+      romaji: Niko
+      space_after: true
+      reading: にこ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: にこです。
+    romaji: Niko desu.
+    translation_zh_tw: 兩個。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: じゃがいも
+      romaji: Jagaimo
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: じゃがいもです。
+    romaji: Jagaimo desu.
+    translation_zh_tw: 是馬鈴薯。
+- id: s06
+  image: images/S0179/s06.webp
+  visual_zh_tw: 番茄區旁，健在米娜面前數出三顆番茄。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, Japanese adult man in warm ochre produce apron, short black hair, plain ivory shirt.
+    Fictional neighborhood greengrocer stall with pale oak crates and simple cloth canopy, no visible real address, brand, prices
+    or claims. Ken asks Mina about quantity, exactly three tomatoes in one line on small blue tray, no extra visible tomato.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood produce stall
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, Japanese adult man in warm ochre produce apron, short black hair, plain ivory shirt.
+    location_details:
+    - Fictional neighborhood greengrocer stall with pale oak crates and simple cloth canopy, no visible real address, brand, prices
+      or claims.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: なんこ
+      romaji: Nanko
+      space_after: true
+    - text: いります
+      romaji: irimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: なんこいりますか。
+    romaji: Nanko irimasu ka?
+    translation_zh_tw: 您要幾個？
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: 3こ
+      romaji: Sanko
+      space_after: true
+      reading: さんこ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: さんこです。
+    romaji: Sanko desu.
+    translation_zh_tw: 三個。
+- id: s07
+  image: images/S0179/s07.webp
+  visual_zh_tw: 從上面看，三顆番茄彼此分開。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional neighborhood greengrocer stall with pale
+    oak crates and simple cloth canopy, no visible real address, brand, prices or claims. Exactly three red tomatoes clearly separated
+    in pale blue tray, top view.
+  continuity:
+    characters: []
+    location: Fictional neighborhood produce stall
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional neighborhood greengrocer stall with pale oak crates and simple cloth canopy, no visible real address, brand, prices
+      or claims.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 3こ
+      romaji: Sanko
+      space_after: true
+      reading: さんこ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: さんこです。
+    romaji: Sanko desu.
+    translation_zh_tw: 三個。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: トマト
+      romaji: Tomato
+      space_after: true
+      reading: とまと
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: とまとです。
+    romaji: Tomato desu.
+    translation_zh_tw: 是番茄。
+- id: s08
+  image: images/S0179/s08.webp
+  visual_zh_tw: 最後健準備檸檬，優希看著白布上四顆檸檬。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, Japanese adult man in warm ochre produce apron, short black hair, plain ivory
+    shirt. Fictional neighborhood greengrocer stall with pale oak crates and simple cloth canopy, no visible real address, brand,
+    prices or claims. Ken checks need at another counter, Yuki nearby, exactly four isolated lemons on a white square cloth.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional neighborhood produce stall
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, Japanese adult man in warm ochre produce apron, short black hair, plain ivory shirt.
+    location_details:
+    - Fictional neighborhood greengrocer stall with pale oak crates and simple cloth canopy, no visible real address, brand, prices
+      or claims.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: なんこ
+      romaji: Nanko
+      space_after: true
+    - text: いります
+      romaji: irimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: なんこいりますか。
+    romaji: Nanko irimasu ka?
+    translation_zh_tw: 您要幾個？
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: 4こ
+      romaji: Yonko
+      space_after: true
+      reading: よんこ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: よんこです。
+    romaji: Yonko desu.
+    translation_zh_tw: 四個。
+- id: s09
+  image: images/S0179/s09.webp
+  visual_zh_tw: 四顆檸檬在托盤上排成兩列，每列兩顆。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional neighborhood greengrocer stall with pale
+    oak crates and simple cloth canopy, no visible real address, brand, prices or claims. Precisely four lemons in a clean two-by-two
+    pattern on dark wood, nothing competing.
+  continuity:
+    characters: []
+    location: Fictional neighborhood produce stall
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional neighborhood greengrocer stall with pale oak crates and simple cloth canopy, no visible real address, brand, prices
+      or claims.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: 4こ
+      romaji: Yonko
+      space_after: true
+      reading: よんこ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: よんこです。
+    romaji: Yonko desu.
+    translation_zh_tw: 四個。
+  - id: s09-l02
+    speaker: narrator
+    spans:
+    - text: レモン
+      romaji: Remon
+      space_after: true
+      reading: れもん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: れもんです。
+    romaji: Remon desu.
+    translation_zh_tw: 是檸檬。

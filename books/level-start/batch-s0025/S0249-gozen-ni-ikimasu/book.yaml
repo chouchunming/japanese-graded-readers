@@ -1,0 +1,455 @@
+schema_version: 3
+id: S0249
+batch: batch-s0025
+level: Start
+slug: gozen-ni-ikimasu
+title: ごぜんに いきます
+summary_zh_tw: 米娜比較早晨和下午的行程圖卡，決定上午去展館。時間是虛構練習。
+speakers:
+- mina
+- ken
+- yuki
+vocabulary:
+- surface: ごぜん
+  reading: ごぜん
+  romaji: gozen
+  lemma: 午前
+  translation_zh_tw: 上午
+  scene_id: s02
+  spans:
+  - text: ごぜん
+    romaji: gozen
+- surface: いつ
+  reading: いつ
+  romaji: itsu
+  lemma: 何時
+  translation_zh_tw: 什麼時候
+  scene_id: s02
+  spans:
+  - text: いつ
+    romaji: itsu
+- surface: いきます
+  reading: いきます
+  romaji: ikimasu
+  lemma: 行く
+  translation_zh_tw: 去
+  scene_id: s02
+  spans:
+  - text: いきます
+    romaji: ikimasu
+- surface: カード
+  reading: カード
+  romaji: kādo
+  lemma: カード
+  translation_zh_tw: 卡片
+  scene_id: s04
+  spans:
+  - text: カード
+    romaji: kādo
+- surface: あちら
+  reading: あちら
+  romaji: achira
+  lemma: あちら
+  translation_zh_tw: 那邊
+  scene_id: s06
+  spans:
+  - text: あちら
+    romaji: achira
+lexical_exceptions:
+- lemma: ごぜん
+  reason: 晨光、太陽剛升起的圖及09:00虛構卡支持上午。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s05
+  - s07
+- lemma: いく
+  reason: 角色選好圖卡並朝展館步行。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s05
+  - s07
+  - s09
+- lemma: カード
+  reason: 把兩張行程卡按照選擇分開。
+  supporting_scene_ids:
+  - s04
+- lemma: あちら
+  reason: 米娜指向街道一側的展館。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/S0249/s01.webp
+  visual_zh_tw: 米娜在早餐桌旁，用一張太陽剛升起的小卡代表上午。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional town without a real schedule.
+    Ochre sunrise card for morning with exact 09:00 only when requested, blue afternoon card with soft afternoon
+    sun no numbers. Destination gallery with simple round green wreath icon. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Warm homey hotel breakfast table,
+    morning light near curtains, Mina holding yellow cream card with clear low sunrise semicircle over horizon,
+    toast and cup nearby.
+  continuity:
+    characters:
+    - mina
+    location: Wholly fictional town without a real schedule. Ochre sunrise card for morning with exact 09:00 only
+      when requested, blue afternoon card with soft afternoon sun no numbers. Destination gallery with simple round
+      green wreath icon.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: きょう
+      romaji: kyō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: きょうはいきます。
+    romaji: kyō wa ikimasu.
+    translation_zh_tw: 今天要去。
+- id: s02
+  image: images/S0249/s02.webp
+  visual_zh_tw: 健在桌上放著早晨和下午兩張卡，米娜指選上午的圖。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional town without a real schedule.
+    Ochre sunrise card for morning with exact 09:00 only when requested, blue afternoon card with soft afternoon
+    sun no numbers. Destination gallery with simple round green wreath icon. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Top-down two distinct cards, left cream with low sunrise and
+    clear simple exact 09:00, right pale blue with afternoon high sun over park silhouette no written times. Mina
+    indicated left through one realistic hand.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Wholly fictional town without a real schedule. Ochre sunrise card for morning with exact 09:00 only
+      when requested, blue afternoon card with soft afternoon sun no numbers. Destination gallery with simple round
+      green wreath icon.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s02-l01
+    speaker: ken
+    spans:
+    - text: いつ
+      romaji: itsu
+      space_after: true
+    - text: いきます
+      romaji: ikimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: いついきますか。
+    romaji: itsu ikimasu ka.
+    translation_zh_tw: 你什麼時候去？
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: ごぜん
+      romaji: gozen
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: ごぜんにいきます。
+    romaji: gozen ni ikimasu.
+    translation_zh_tw: 我上午去。
+- id: s03
+  image: images/S0249/s03.webp
+  visual_zh_tw: 在旅館櫃檯，工作人員問何時出發，米娜拿出上午的小卡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional town without a real schedule.
+    Ochre sunrise card for morning with exact 09:00 only when requested, blue afternoon card with soft afternoon
+    sun no numbers. Destination gallery with simple round green wreath icon. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop
+    employee with short black hair, dark teal apron and ivory shirt. Medium brown wood counter with adult Yuki,
+    Mina faces staff in sunny foyer and shows cream sunrise card, the blue afternoon card is resting faint on counter
+    far away.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Wholly fictional town without a real schedule. Ochre sunrise card for morning with exact 09:00 only
+      when requested, blue afternoon card with soft afternoon sun no numbers. Destination gallery with simple round
+      green wreath icon.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s03-l01
+    speaker: yuki
+    spans:
+    - text: いつ
+      romaji: itsu
+      space_after: true
+    - text: いきます
+      romaji: ikimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: いついきますか。
+    romaji: itsu ikimasu ka.
+    translation_zh_tw: 什麼時候出發？
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: ごぜん
+      romaji: gozen
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: ごぜんにいきます。
+    romaji: gozen ni ikimasu.
+    translation_zh_tw: 我上午去。
+- id: s04
+  image: images/S0249/s04.webp
+  visual_zh_tw: 米娜把下午圖卡收進袋裡，把上午圖卡留在桌上。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional town without a real schedule.
+    Ochre sunrise card for morning with exact 09:00 only when requested, blue afternoon card with soft afternoon
+    sun no numbers. Destination gallery with simple round green wreath icon. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Warm still life with Mina hands
+    separated, one slides blue afternoon card into canvas pouch, one cream sunrise 09:00 card remains untouched
+    beside quiet table and start bag.
+  continuity:
+    characters:
+    - mina
+    location: Wholly fictional town without a real schedule. Ochre sunrise card for morning with exact 09:00 only
+      when requested, blue afternoon card with soft afternoon sun no numbers. Destination gallery with simple round
+      green wreath icon.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このカードです。
+    romaji: kono kādo desu.
+    translation_zh_tw: 是這張卡。
+- id: s05
+  image: images/S0249/s05.webp
+  visual_zh_tw: 走到玻璃門前，健抬頭看早晨的光，向米娜確認今天的安排。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional town without a real schedule.
+    Ochre sunrise card for morning with exact 09:00 only when requested, blue afternoon card with soft afternoon
+    sun no numbers. Destination gallery with simple round green wreath icon. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Wide airport-hotel style lobby, gentle morning rays through
+    windows, travel pair hold small sunrise card, gallery icon miniature on card-edge practice brochure only, no
+    other text.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Wholly fictional town without a real schedule. Ochre sunrise card for morning with exact 09:00 only
+      when requested, blue afternoon card with soft afternoon sun no numbers. Destination gallery with simple round
+      green wreath icon.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s05-l01
+    speaker: ken
+    spans:
+    - text: いつ
+      romaji: itsu
+      space_after: true
+    - text: いきます
+      romaji: ikimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: いついきますか。
+    romaji: itsu ikimasu ka.
+    translation_zh_tw: 你什麼時候去？
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: ごぜん
+      romaji: gozen
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: ごぜんにいきます。
+    romaji: gozen ni ikimasu.
+    translation_zh_tw: 我上午去。
+- id: s06
+  image: images/S0249/s06.webp
+  visual_zh_tw: 米娜已走出旅館，用手指出街道一側的小展館。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional town without a real schedule.
+    Ochre sunrise card for morning with exact 09:00 only when requested, blue afternoon card with soft afternoon
+    sun no numbers. Destination gallery with simple round green wreath icon. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Low side outdoor travel-oriented
+    shot, bright quiet morning and low shadows, Mina walking at safe pedestrian pace toward a small accessible cream
+    gallery with green wreath icon, no contact.
+  continuity:
+    characters:
+    - mina
+    location: Wholly fictional town without a real schedule. Ochre sunrise card for morning with exact 09:00 only
+      when requested, blue afternoon card with soft afternoon sun no numbers. Destination gallery with simple round
+      green wreath icon.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: あちら
+      romaji: achira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あちらです。
+    romaji: achira desu.
+    translation_zh_tw: 在那邊。
+- id: s07
+  image: images/S0249/s07.webp
+  visual_zh_tw: 健在街角拿著她的上午圖卡，讓米娜再回答一次。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional town without a real schedule.
+    Ochre sunrise card for morning with exact 09:00 only when requested, blue afternoon card with soft afternoon
+    sun no numbers. Destination gallery with simple round green wreath icon. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Different broad street corner in warm morning, Ken holds sunrise
+    card near his body, Mina indicates gallery approachable in background, no letters.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Wholly fictional town without a real schedule. Ochre sunrise card for morning with exact 09:00 only
+      when requested, blue afternoon card with soft afternoon sun no numbers. Destination gallery with simple round
+      green wreath icon.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: いつ
+      romaji: itsu
+      space_after: true
+    - text: いきます
+      romaji: ikimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: いついきますか。
+    romaji: itsu ikimasu ka.
+    translation_zh_tw: 你什麼時候去？
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: ごぜん
+      romaji: gozen
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: ごぜんにいきます。
+    romaji: gozen ni ikimasu.
+    translation_zh_tw: 我上午去。
+- id: s08
+  image: images/S0249/s08.webp
+  visual_zh_tw: 抵達展館時，米娜在綠色花環圖案下停住。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional town without a real schedule.
+    Ochre sunrise card for morning with exact 09:00 only when requested, blue afternoon card with soft afternoon
+    sun no numbers. Destination gallery with simple round green wreath icon. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Unbranded approachable gallery
+    entrance, acrylic-like green loop wreath emblem above glass doors and calm Mina pointing to it with small bag,
+    visitor area empty.
+  continuity:
+    characters:
+    - mina
+    location: Wholly fictional town without a real schedule. Ochre sunrise card for morning with exact 09:00 only
+      when requested, blue afternoon card with soft afternoon sun no numbers. Destination gallery with simple round
+      green wreath icon.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 到了，就是這裡。
+- id: s09
+  image: images/S0249/s09.webp
+  visual_zh_tw: 兩人把上午小卡放在包裡，走進展館。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional town without a real schedule.
+    Ochre sunrise card for morning with exact 09:00 only when requested, blue afternoon card with soft afternoon
+    sun no numbers. Destination gallery with simple round green wreath icon. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Wide welcoming closing from gallery entry inside, Mina and Ken
+    enter together through unbranded door, warm morning outside with wreath graphic in background.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Wholly fictional town without a real schedule. Ochre sunrise card for morning with exact 09:00 only
+      when requested, blue afternoon card with soft afternoon sun no numbers. Destination gallery with simple round
+      green wreath icon.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: いきましょう。
+      romaji: ikimashō.
+    spoken: いきましょう。
+    romaji: ikimashō.
+    translation_zh_tw: 走吧。

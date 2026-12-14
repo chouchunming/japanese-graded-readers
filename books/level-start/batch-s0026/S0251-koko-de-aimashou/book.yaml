@@ -1,0 +1,439 @@
+schema_version: 3
+id: S0251
+batch: batch-s0026
+level: Start
+slug: koko-de-aimashou
+title: ここで あいましょう
+summary_zh_tw: 米娜和健先選好鐘樓前的長椅，再各自散步，最後在同一張長椅會合。
+speakers:
+- mina
+- ken
+vocabulary:
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: 此処
+  translation_zh_tw: 這裡
+  scene_id: s02
+  spans:
+  - text: ここ
+    romaji: koko
+- surface: あいましょう
+  reading: あいましょう
+  romaji: aimashō
+  lemma: 会う
+  translation_zh_tw: 見面、碰面吧
+  scene_id: s02
+  spans:
+  - text: あいましょう
+    romaji: aimashō
+- surface: いす
+  reading: いす
+  romaji: isu
+  lemma: 椅子
+  translation_zh_tw: 椅子
+  scene_id: s03
+  spans:
+  - text: いす
+    romaji: isu
+- surface: あちら
+  reading: あちら
+  romaji: achira
+  lemma: あちら
+  translation_zh_tw: 那邊
+  scene_id: s06
+  spans:
+  - text: あちら
+    romaji: achira
+- surface: また
+  reading: また
+  romaji: mata
+  lemma: 又
+  translation_zh_tw: 再、下次
+  scene_id: s04
+  spans:
+  - text: また
+    romaji: mata
+lexical_exceptions:
+- lemma: ふたつ
+  reason: 廣場分成鐘樓長椅與噴泉兩個位置。
+  supporting_scene_ids:
+  - s01
+- lemma: あう
+  reason: 比對鐘樓圖與同一張長椅，角色最後碰面。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s05
+  - s08
+- lemma: また
+  reason: 同行人各自散步後碰面，並約好下次地點。
+  supporting_scene_ids:
+  - s04
+  - s08
+- lemma: あちら
+  reason: 健從噴泉看向鐘樓和長椅。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/S0251/s01.webp
+  visual_zh_tw: 米娜看著廣場兩端：一邊是鐘樓和長椅，另一邊是圓噴泉。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional walkable town plaza with
+    copper clock tower, curved olive wooden bench below from most angles, low round fountain with silver rim at
+    opposite end. Visuals distinguish locations without written signs or significant time. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Wide original plaza at mild afternoon, salient copper clock
+    tower with olive curved bench immediately below on left, low circular silver fountain right; Mina and Ken compare,
+    warm watercolor.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Original fictional walkable town plaza with copper clock tower, curved olive wooden bench below from
+      most angles, low round fountain with silver rim at opposite end. Visuals distinguish locations without written
+      signs or significant time.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: ふたつ
+      romaji: futatsu
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふたつあります。
+    romaji: futatsu arimasu.
+    translation_zh_tw: 有兩個地方。
+- id: s02
+  image: images/S0251/s02.webp
+  visual_zh_tw: 米娜把有鐘樓的照片放在中間，指給健看。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional walkable town plaza with
+    copper clock tower, curved olive wooden bench below from most angles, low round fountain with silver rim at
+    opposite end. Visuals distinguish locations without written signs or significant time. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Top-down around outdoor table, two fictional location photos
+    separated, one copper clock tower and green bench held centered by Mina’s natural fingertips, other silver fountain
+    at left; Ken looks to tower.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Original fictional walkable town plaza with copper clock tower, curved olive wooden bench below from
+      most angles, low round fountain with silver rim at opposite end. Visuals distinguish locations without written
+      signs or significant time.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: あいましょう。
+      romaji: aimashō.
+    spoken: ここであいましょう。
+    romaji: koko de aimashō.
+    translation_zh_tw: 我們在這裡碰面吧。
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s03
+  image: images/S0251/s03.webp
+  visual_zh_tw: 兩人走到鐘樓下，健用手指出事先看到的長椅。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional walkable town plaza with
+    copper clock tower, curved olive wooden bench below from most angles, low round fountain with silver rim at
+    opposite end. Visuals distinguish locations without written signs or significant time. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Medium profile under copper clock tower edge, low olive bench
+    visible center, Ken’s single hand gesture clearly toward bench, Mina in mustard cardigan nearby.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Original fictional walkable town plaza with copper clock tower, curved olive wooden bench below from
+      most angles, low round fountain with silver rim at opposite end. Visuals distinguish locations without written
+      signs or significant time.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このいすですか。
+    romaji: kono isu desu ka.
+    translation_zh_tw: 是這張椅子嗎？
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: あいましょう。
+      romaji: aimashō.
+    spoken: ここであいましょう。
+    romaji: koko de aimashō.
+    translation_zh_tw: 我們在這裡碰面吧。
+- id: s04
+  image: images/S0251/s04.webp
+  visual_zh_tw: 米娜從小路走向花攤，健轉去噴泉一側，中間還看得到鐘樓。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional walkable town plaza with
+    copper clock tower, curved olive wooden bench below from most angles, low round fountain with silver rim at
+    opposite end. Visuals distinguish locations without written signs or significant time. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Wide elevated gentle split, Mina heads toward green foliage
+    stand safely on left path, Ken walks toward fountain on right path, quiet tower in central distance and olive
+    bench below.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Original fictional walkable town plaza with copper clock tower, curved olive wooden bench below from
+      most angles, low round fountain with silver rim at opposite end. Visuals distinguish locations without written
+      signs or significant time.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s04-l01
+    speaker: ken
+    spans:
+    - text: じゃあ、
+      romaji: jā,
+      space_after: true
+    - text: また。
+      romaji: mata.
+    spoken: じゃあ、また。
+    romaji: jā, mata.
+    translation_zh_tw: 那晚點見。
+- id: s05
+  image: images/S0251/s05.webp
+  visual_zh_tw: 在花攤旁，米娜拿出鐘樓照片，用手機和健確認會合地點。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional walkable town plaza with
+    copper clock tower, curved olive wooden bench below from most angles, low round fountain with silver rim at
+    opposite end. Visuals distinguish locations without written signs or significant time. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Detailed sidewalk stall
+    with light flowers under pale wrap paper, Mina seated on nearby bench holding a small dark phone to ear in one
+    ordinary hand, the other holds picture of copper clock tower with olive bench, no screen details.
+  continuity:
+    characters:
+    - mina
+    location: Original fictional walkable town plaza with copper clock tower, curved olive wooden bench below from
+      most angles, low round fountain with silver rim at opposite end. Visuals distinguish locations without written
+      signs or significant time.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: あいましょう。
+      romaji: aimashō.
+    spoken: ここであいましょう。
+    romaji: koko de aimashō.
+    translation_zh_tw: 我們在這裡碰面吧。
+- id: s06
+  image: images/S0251/s06.webp
+  visual_zh_tw: 健看見噴泉旁的告示圖，再看一眼鐘樓的小圖，知道要走回鐘樓。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional walkable town plaza with
+    copper clock tower, curved olive wooden bench below from most angles, low round fountain with silver rim at
+    opposite end. Visuals distinguish locations without written signs or significant time. Soft daylight in a fictional
+    story. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Near fountain corner with
+    flowing water and crisp silver edge, Ken reading handheld copper tower photo and looks up at real tower beyond
+    plaza, not walking backward.
+  continuity:
+    characters:
+    - ken
+    location: Original fictional walkable town plaza with copper clock tower, curved olive wooden bench below from
+      most angles, low round fountain with silver rim at opposite end. Visuals distinguish locations without written
+      signs or significant time.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: あちら
+      romaji: achira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あちらです。
+    romaji: achira desu.
+    translation_zh_tw: 在那邊。
+- id: s07
+  image: images/S0251/s07.webp
+  visual_zh_tw: 兩人從不同方向走來，在鐘樓下的長椅前要碰面。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional walkable town plaza with
+    copper clock tower, curved olive wooden bench below from most angles, low round fountain with silver rim at
+    opposite end. Visuals distinguish locations without written signs or significant time. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Wide view from opposite side of dreamy plaza, both adult companions
+    arriving from clear separate pathways toward same olive bench underneath copper clock tower, fountain off at
+    edge.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Original fictional walkable town plaza with copper clock tower, curved olive wooden bench below from
+      most angles, low round fountain with silver rim at opposite end. Visuals distinguish locations without written
+      signs or significant time.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: ここですね。
+    romaji: koko desune.
+    translation_zh_tw: 就是這裡吧。
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 對。
+- id: s08
+  image: images/S0251/s08.webp
+  visual_zh_tw: 兩人坐在綠色長椅上，健提議下次還在這裡碰面。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional walkable town plaza with
+    copper clock tower, curved olive wooden bench below from most angles, low round fountain with silver rim at
+    opposite end. Visuals distinguish locations without written signs or significant time. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Warm still bench-side close, Ken and Mina seated together by
+    wood plaque and copper tower behind soft focus, Ken gestures at exact bench while holding little photo, calm
+    adult smiles.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Original fictional walkable town plaza with copper clock tower, curved olive wooden bench below from
+      most angles, low round fountain with silver rim at opposite end. Visuals distinguish locations without written
+      signs or significant time.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: また、
+      romaji: mata,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: あいましょう。
+      romaji: aimashō.
+    spoken: また、ここであいましょう。
+    romaji: mata, koko de aimashō.
+    translation_zh_tw: 下次也在這裡碰面吧。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s09
+  image: images/S0251/s09.webp
+  visual_zh_tw: 米娜把鐘樓的小照片收到包包裡，兩人一起離開廣場。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original fictional walkable town plaza with
+    copper clock tower, curved olive wooden bench below from most angles, low round fountain with silver rim at
+    opposite end. Visuals distinguish locations without written signs or significant time. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Late soft sun, olive bench and copper tower recede behind two
+    travelers walking away, Mina holds shuttered canvas pouch with small photo partially visible, original paper-grain
+    art.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Original fictional walkable town plaza with copper clock tower, curved olive wooden bench below from
+      most angles, low round fountain with silver rim at opposite end. Visuals distinguish locations without written
+      signs or significant time.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
