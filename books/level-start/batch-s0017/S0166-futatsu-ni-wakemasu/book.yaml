@@ -1,0 +1,515 @@
+schema_version: 3
+id: S0166
+level: Start
+batch: batch-s0017
+slug: futatsu-ni-wakemasu
+title: ふたつに わけます
+summary_zh_tw: 一堆物品分成兩組：紙張、餐具、襪子和彩色鉛筆。每張分好的畫面都確實只有兩組，顏色或形狀能讓人辨認。
+speakers:
+- mina
+- narrator
+- yuki
+- ken
+vocabulary:
+- surface: 2つ
+  reading: ふたつ
+  romaji: futatsu
+  lemma: 二つ
+  translation_zh_tw: 兩個、兩組
+  scene_id: s02
+  spans:
+  - text: 2つ
+    romaji: futatsu
+    space_after: false
+    reading: ふたつ
+- surface: 分けます
+  reading: わけます
+  romaji: wakemasu
+  lemma: 分ける
+  translation_zh_tw: 分開
+  scene_id: s02
+  spans:
+  - text: 分けます
+    romaji: wakemasu
+    space_after: false
+    reading: わけます
+- surface: かみ
+  reading: かみ
+  romaji: kami
+  lemma: 紙
+  translation_zh_tw: 紙
+  scene_id: s01
+  spans:
+  - text: かみ
+    romaji: kami
+    space_after: false
+- surface: くつした
+  reading: くつした
+  romaji: kutsushita
+  lemma: 靴下
+  translation_zh_tw: 襪子
+  scene_id: s06
+  spans:
+  - text: くつした
+    romaji: kutsushita
+    space_after: false
+- surface: いろ
+  reading: いろ
+  romaji: iro
+  lemma: 色
+  translation_zh_tw: 顏色
+  scene_id: s08
+  spans:
+  - text: いろ
+    romaji: iro
+    space_after: false
+lexical_exceptions:
+- lemma: 分ける
+  reason: 物件組數由一組變兩組。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: つ
+  reason: 畫面清楚兩組。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+  - s09
+- lemma: くつした
+  reason: 三長三短分到兩側。
+  supporting_scene_ids:
+  - s05
+  - s06
+- lemma: スプーン
+  reason: 湯匙收成一組。
+  supporting_scene_ids:
+  - s03
+  - s04
+- lemma: えんぴつ
+  reason: 按藍橘兩色放成兩組。
+  supporting_scene_ids:
+  - s07
+  - s08
+  - s09
+scenes:
+- id: s01
+  image: images/S0166/s01.webp
+  visual_zh_tw: 桌中央混著白紙和木色紙，米娜把手放在桌邊準備整理。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Mixed pile of white and brown kraft papers centered on desk with Mina looking down.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: かみ
+      romaji: Kami
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: かみです。
+    romaji: Kami desu.
+    translation_zh_tw: 是紙。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ここにあります。
+    romaji: Koko ni arimasu.
+    translation_zh_tw: 紙在這裡。
+- id: s02
+  image: images/S0166/s02.webp
+  visual_zh_tw: 米娜把白紙推向左，木色紙推向右，兩疊之間留空。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Mina separates original papers into exactly two stacks with clear void between, white and kraft brown.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: 2つ
+      romaji: Futatsu
+      space_after: true
+      reading: ふたつ
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 分けます。
+      romaji: wakemasu.
+      space_after: false
+      reading: わけます
+    spoken: ふたつにわけます。
+    romaji: Futatsu ni wakemasu.
+    translation_zh_tw: 我分成兩組。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      space_after: true
+      reading: しろい
+    - text: かみ
+      romaji: kami
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: しろいかみです。
+    romaji: Shiroi kami desu.
+    translation_zh_tw: 這組是白紙。
+- id: s03
+  image: images/S0166/s03.webp
+  visual_zh_tw: 廚房桌上一把木湯匙和筷子與同類餐具散放在一起。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Mix of wooden spoons and several chopstick pairs on counter, two
+    empty trays beside.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: スプーン
+      romaji: Supūn
+      space_after: true
+      reading: すぷーん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: すぷーんです。
+    romaji: Supūn desu.
+    translation_zh_tw: 有湯匙。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: はし
+      romaji: Hashi
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: はしもあります。
+    romaji: Hashi mo arimasu.
+    translation_zh_tw: 也有筷子。
+- id: s04
+  image: images/S0166/s04.webp
+  visual_zh_tw: 優希將湯匙與筷子分進兩個木槽，同類在一起。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue
+    and warm natural light. Yuki sorting spoons and chopsticks into two distinctly separated shallow trays, one action hand.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: 2つ
+      romaji: Futatsu
+      space_after: true
+      reading: ふたつ
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 分けます。
+      romaji: wakemasu.
+      space_after: false
+      reading: わけます
+    spoken: ふたつにわけます。
+    romaji: Futatsu ni wakemasu.
+    translation_zh_tw: 我分成兩組。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: スプーン
+      romaji: Supūn
+      space_after: true
+      reading: すぷーん
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: すぷーんはここです。
+    romaji: Supūn wa koko desu.
+    translation_zh_tw: 湯匙在這一組。
+- id: s05
+  image: images/S0166/s05.webp
+  visual_zh_tw: 兩種長度的襪子混放在長椅上。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. One mixed pile of long and short socks on a bench, lengths clear,
+    no person.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: くつした
+      romaji: Kutsushita
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: くつしたです。
+    romaji: Kutsushita desu.
+    translation_zh_tw: 是襪子。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ここにあります。
+    romaji: Koko ni arimasu.
+    translation_zh_tw: 都在這裡。
+- id: s06
+  image: images/S0166/s06.webp
+  visual_zh_tw: 健把長襪靠一起，把短襪往長凳另一端移。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Ken, adult Japanese man, short black hair, dark blue
+    knit top and calm expression. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm
+    natural light. Ken at bench sorts socks into two clearly separate piles based on length.
+  continuity:
+    characters:
+    - ken
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Ken, adult Japanese man, short black hair, dark blue knit top and calm expression.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: 2つ
+      romaji: Futatsu
+      space_after: true
+      reading: ふたつ
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 分けます。
+      romaji: wakemasu.
+      space_after: false
+      reading: わけます
+    spoken: ふたつにわけます。
+    romaji: Futatsu ni wakemasu.
+    translation_zh_tw: 我分成兩組。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: くつした
+      romaji: Kutsushita
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: くつしたです。
+    romaji: Kutsushita desu.
+    translation_zh_tw: 這些是襪子。
+- id: s07
+  image: images/S0166/s07.webp
+  visual_zh_tw: 窗邊桌上，藍色和橘色的鉛筆混在一塊。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Blue and orange colored pencils loosely mixed on desk in morning
+    light.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: えんぴつ
+      romaji: Enpitsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: えんぴつです。
+    romaji: Enpitsu desu.
+    translation_zh_tw: 這些是鉛筆。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      space_after: true
+      reading: あおい
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あおいです。
+    romaji: Aoi desu.
+    translation_zh_tw: 有藍色的。
+- id: s08
+  image: images/S0166/s08.webp
+  visual_zh_tw: 米娜按顏色把藍鉛筆和橘鉛筆放到兩塊布墊上。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Mina separates pencils by color, blue at left and orange at right, exactly two fabric pads.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: 2つ
+      romaji: Futatsu
+      space_after: true
+      reading: ふたつ
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 分けます。
+      romaji: wakemasu.
+      space_after: false
+      reading: わけます
+    spoken: ふたつにわけます。
+    romaji: Futatsu ni wakemasu.
+    translation_zh_tw: 我分成兩組。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: いろ
+      romaji: Iro
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 分けます。
+      romaji: wakemasu.
+      space_after: false
+      reading: わけます
+    spoken: いろでわけます。
+    romaji: Iro de wakemasu.
+    translation_zh_tw: 我照顏色分。
+- id: s09
+  image: images/S0166/s09.webp
+  visual_zh_tw: 從上方看，藍色鉛筆是一組，橘色鉛筆是一組。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Final overhead two separated even groups, blue pencils on left pad
+    and orange on right, no redundant objects.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: えんぴつ
+      romaji: Enpitsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: えんぴつです。
+    romaji: Enpitsu desu.
+    translation_zh_tw: 是鉛筆。
+  - id: s09-l02
+    speaker: narrator
+    spans:
+    - text: 2つ
+      romaji: Futatsu
+      space_after: true
+      reading: ふたつ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ふたつです。
+    romaji: Futatsu desu.
+    translation_zh_tw: 有兩組。

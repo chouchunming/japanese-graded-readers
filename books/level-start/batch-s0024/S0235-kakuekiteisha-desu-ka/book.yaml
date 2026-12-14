@@ -1,0 +1,477 @@
+schema_version: 3
+id: S0235
+batch: batch-s0024
+level: Start
+slug: kakuekiteisha-desu-ka
+title: かくえきていしゃですか
+summary_zh_tw: 米娜要到有樹圖案的小站，靠一張練習路線卡看出哪班車每站都停。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: かくえき
+  reading: かくえき
+  romaji: kakueki
+  lemma: 各駅
+  translation_zh_tw: 每一站
+  scene_id: s02
+  spans:
+  - text: かくえき
+    romaji: kakueki
+- surface: ていしゃ
+  reading: ていしゃ
+  romaji: teisha
+  lemma: 停車
+  translation_zh_tw: 停車、停靠
+  scene_id: s02
+  spans:
+  - text: ていしゃ
+    romaji: teisha
+- surface: えき
+  reading: えき
+  romaji: eki
+  lemma: 駅
+  translation_zh_tw: 車站
+  scene_id: s01
+  spans:
+  - text: えき
+    romaji: eki
+- surface: どっち
+  reading: どっち
+  romaji: docchi
+  lemma: どっち
+  translation_zh_tw: 哪一個
+  scene_id: s04
+  spans:
+  - text: どっち
+    romaji: docchi
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: 此処
+  translation_zh_tw: 這裡
+  scene_id: s06
+  spans:
+  - text: ここ
+    romaji: koko
+lexical_exceptions:
+- lemma: かくえきていしゃ
+  reason: 三個實心圓呈現每站都停，對照中站空心圖。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s05
+  - s07
+- lemma: どっち
+  reason: 兩種練習路線卡並排呈現。
+  supporting_scene_ids:
+  - s04
+scenes:
+- id: s01
+  image: images/S0235/s01.webp
+  visual_zh_tw: 米娜在候車區，看一張印有綠樹的目的地卡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe rural train with illustrations
+    of model, route teaching cards and scenery. Local teaching service warm orange; through service slate. Local
+    practice diagram is three evenly spaced FILLED CIRCLES colored orange with an evergreen icon at center. Through
+    diagram has only both solid orange endpoints and clearly hollow empty center with small evergreen icon below.
+    Draw no route names, numbers or signage from any real system. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Wide quiet timber station public waiting area, Mina holding cream card with large
+    standalone green evergreen icon, Ken directly nearby looking gently at destination card.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Make-believe rural train with illustrations of model, route teaching cards and scenery. Local teaching
+      service warm orange; through service slate. Local practice diagram is three evenly spaced FILLED CIRCLES colored
+      orange with an evergreen icon at center. Through diagram has only both solid orange endpoints and clearly
+      hollow empty center with small evergreen icon below. Draw no route names, numbers or signage from any real
+      system.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: えき
+      romaji: eki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このえきです。
+    romaji: kono eki desu.
+    translation_zh_tw: 我要去這個車站。
+- id: s02
+  image: images/S0235/s02.webp
+  visual_zh_tw: 桌上有一張灰色車的圖，中間的樹站空心。米娜問工作人員。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe rural train with illustrations
+    of model, route teaching cards and scenery. Local teaching service warm orange; through service slate. Local
+    practice diagram is three evenly spaced FILLED CIRCLES colored orange with an evergreen icon at center. Through
+    diagram has only both solid orange endpoints and clearly hollow empty center with small evergreen icon below.
+    Draw no route names, numbers or signage from any real system. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with
+    short black hair, dark teal apron and ivory shirt. Angled close at staffed visitor table, Yuki teal blazer shows
+    board with only a small slate-gray train icon beside three circles, both ends filled orange and center hollow
+    with an evergreen just below; Mina points to diagram's center.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Make-believe rural train with illustrations of model, route teaching cards and scenery. Local teaching
+      service warm orange; through service slate. Local practice diagram is three evenly spaced FILLED CIRCLES colored
+      orange with an evergreen icon at center. Through diagram has only both solid orange endpoints and clearly
+      hollow empty center with small evergreen icon below. Draw no route names, numbers or signage from any real
+      system.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: かくえきていしゃ
+      romaji: kakuekiteisha
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: かくえきていしゃですか。
+    romaji: kakuekiteisha desu ka.
+    translation_zh_tw: 是每站都停的電車嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: いいえ。
+      romaji: iie.
+    spoken: いいえ。
+    romaji: iie.
+    translation_zh_tw: 不是。
+- id: s03
+  image: images/S0235/s03.webp
+  visual_zh_tw: 接著工作人員拿出橘色車圖，三個圓都塗滿，樹站也會停。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe rural train with illustrations
+    of model, route teaching cards and scenery. Local teaching service warm orange; through service slate. Local
+    practice diagram is three evenly spaced FILLED CIRCLES colored orange with an evergreen icon at center. Through
+    diagram has only both solid orange endpoints and clearly hollow empty center with small evergreen icon below.
+    Draw no route names, numbers or signage from any real system. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with
+    short black hair, dark teal apron and ivory shirt. Clear top down teaching picture, one card at center with
+    exactly three solid orange dots and small green tree below middle dot, small warm orange train icon separately
+    left, one Yuki hand and Mina’s wrists resting.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Make-believe rural train with illustrations of model, route teaching cards and scenery. Local teaching
+      service warm orange; through service slate. Local practice diagram is three evenly spaced FILLED CIRCLES colored
+      orange with an evergreen icon at center. Through diagram has only both solid orange endpoints and clearly
+      hollow empty center with small evergreen icon below. Draw no route names, numbers or signage from any real
+      system.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: かくえきていしゃ
+      romaji: kakuekiteisha
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: かくえきていしゃですか。
+    romaji: kakuekiteisha desu ka.
+    translation_zh_tw: 是每站都停的電車嗎？
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 是的。
+- id: s04
+  image: images/S0235/s04.webp
+  visual_zh_tw: 兩張圖一起放在桌上，米娜和健找到中間有實心圓的那張。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe rural train with illustrations
+    of model, route teaching cards and scenery. Local teaching service warm orange; through service slate. Local
+    practice diagram is three evenly spaced FILLED CIRCLES colored orange with an evergreen icon at center. Through
+    diagram has only both solid orange endpoints and clearly hollow empty center with small evergreen icon below.
+    Draw no route names, numbers or signage from any real system. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Top view with two widely separated simple physical teaching cards, both have
+    identical three horizontal positions, left gray train with hollow center and green tree icon below, right warm
+    orange train with three solid orange dots and green tree icon center. Mina’s one natural finger indicates solid-center
+    orange route.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Make-believe rural train with illustrations of model, route teaching cards and scenery. Local teaching
+      service warm orange; through service slate. Local practice diagram is three evenly spaced FILLED CIRCLES colored
+      orange with an evergreen icon at center. Through diagram has only both solid orange endpoints and clearly
+      hollow empty center with small evergreen icon below. Draw no route names, numbers or signage from any real
+      system.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s04-l01
+    speaker: ken
+    spans:
+    - text: どっち
+      romaji: docchi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どっちですか。
+    romaji: docchi desu ka.
+    translation_zh_tw: 是哪一班？
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: これです。
+    romaji: kore desu.
+    translation_zh_tw: 是這班。
+- id: s05
+  image: images/S0235/s05.webp
+  visual_zh_tw: 到了候車區，橘色電車停妥，站務人員在遠離軌道的走道旁。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe rural train with illustrations
+    of model, route teaching cards and scenery. Local teaching service warm orange; through service slate. Local
+    practice diagram is three evenly spaced FILLED CIRCLES colored orange with an evergreen icon at center. Through
+    diagram has only both solid orange endpoints and clearly hollow empty center with small evergreen icon below.
+    Draw no route names, numbers or signage from any real system. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with
+    short black hair, dark teal apron and ivory shirt. Medium warm public platform view from behind tactile barrier,
+    stopped unbranded orange regional car filling background, Mina talks with Yuki while holding small picture card.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Make-believe rural train with illustrations of model, route teaching cards and scenery. Local teaching
+      service warm orange; through service slate. Local practice diagram is three evenly spaced FILLED CIRCLES colored
+      orange with an evergreen icon at center. Through diagram has only both solid orange endpoints and clearly
+      hollow empty center with small evergreen icon below. Draw no route names, numbers or signage from any real
+      system.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: かくえきていしゃ
+      romaji: kakuekiteisha
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: かくえきていしゃですか。
+    romaji: kakuekiteisha desu ka.
+    translation_zh_tw: 是每站都停的電車嗎？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 是的。
+- id: s06
+  image: images/S0235/s06.webp
+  visual_zh_tw: 米娜已坐在電車上，透過窗戶看到另一個沒有綠樹圖案的車站。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe rural train with illustrations
+    of model, route teaching cards and scenery. Local teaching service warm orange; through service slate. Local
+    practice diagram is three evenly spaced FILLED CIRCLES colored orange with an evergreen icon at center. Through
+    diagram has only both solid orange endpoints and clearly hollow empty center with small evergreen icon below.
+    Draw no route names, numbers or signage from any real system. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Inside calm orange-trim railcar, Mina seated
+    looks out window to a first practice station platform with one plain burnt-orange unlettered circular board
+    without a tree, blue-ish benches, train stationary.
+  continuity:
+    characters:
+    - mina
+    location: Make-believe rural train with illustrations of model, route teaching cards and scenery. Local teaching
+      service warm orange; through service slate. Local practice diagram is three evenly spaced FILLED CIRCLES colored
+      orange with an evergreen icon at center. Through diagram has only both solid orange endpoints and clearly
+      hollow empty center with small evergreen icon below. Draw no route names, numbers or signage from any real
+      system.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: では
+      romaji: dewa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ここではありません。
+    romaji: koko dewa arimasen.
+    translation_zh_tw: 不是這一站。
+- id: s07
+  image: images/S0235/s07.webp
+  visual_zh_tw: 健拿著三個實心圓的小卡，跟米娜再練習問一次。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe rural train with illustrations
+    of model, route teaching cards and scenery. Local teaching service warm orange; through service slate. Local
+    practice diagram is three evenly spaced FILLED CIRCLES colored orange with an evergreen icon at center. Through
+    diagram has only both solid orange endpoints and clearly hollow empty center with small evergreen icon below.
+    Draw no route names, numbers or signage from any real system. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Rail seat table close, Ken in slate sweater holding cream practice card with
+    exactly three solid orange circles and one green evergreen icon below center, light through window, Mina attends.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Make-believe rural train with illustrations of model, route teaching cards and scenery. Local teaching
+      service warm orange; through service slate. Local practice diagram is three evenly spaced FILLED CIRCLES colored
+      orange with an evergreen icon at center. Through diagram has only both solid orange endpoints and clearly
+      hollow empty center with small evergreen icon below. Draw no route names, numbers or signage from any real
+      system.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: かくえきていしゃ
+      romaji: kakuekiteisha
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: かくえきていしゃですか。
+    romaji: kakuekiteisha desu ka.
+    translation_zh_tw: 是每站都停的電車嗎？
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 是的。
+- id: s08
+  image: images/S0235/s08.webp
+  visual_zh_tw: 下一個車站的玻璃外有一棵大樹，月台牌也畫有綠樹。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe rural train with illustrations
+    of model, route teaching cards and scenery. Local teaching service warm orange; through service slate. Local
+    practice diagram is three evenly spaced FILLED CIRCLES colored orange with an evergreen icon at center. Through
+    diagram has only both solid orange endpoints and clearly hollow empty center with small evergreen icon below.
+    Draw no route names, numbers or signage from any real system. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Train stopped at small wooded platform, safe
+    window view through glass of one actual evergreen beyond a clear green evergreen pictogram fixed to wood station
+    post, Mina recognizes it.
+  continuity:
+    characters:
+    - mina
+    location: Make-believe rural train with illustrations of model, route teaching cards and scenery. Local teaching
+      service warm orange; through service slate. Local practice diagram is three evenly spaced FILLED CIRCLES colored
+      orange with an evergreen icon at center. Through diagram has only both solid orange endpoints and clearly
+      hollow empty center with small evergreen icon below. Draw no route names, numbers or signage from any real
+      system.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: えき
+      romaji: eki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このえきです。
+    romaji: kono eki desu.
+    translation_zh_tw: 就是這一站。
+- id: s09
+  image: images/S0235/s09.webp
+  visual_zh_tw: 米娜和健在小站的候車亭外，看見剛搭乘的橘色電車。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe rural train with illustrations
+    of model, route teaching cards and scenery. Local teaching service warm orange; through service slate. Local
+    practice diagram is three evenly spaced FILLED CIRCLES colored orange with an evergreen icon at center. Through
+    diagram has only both solid orange endpoints and clearly hollow empty center with small evergreen icon below.
+    Draw no route names, numbers or signage from any real system. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Wide calm finish on public area behind rail safety boundary, Mina and Ken with
+    small bags under tree, orange train stationary beyond low inaccessible verge, evergreen pictogram on shelter
+    clear.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Make-believe rural train with illustrations of model, route teaching cards and scenery. Local teaching
+      service warm orange; through service slate. Local practice diagram is three evenly spaced FILLED CIRCLES colored
+      orange with an evergreen icon at center. Through diagram has only both solid orange endpoints and clearly
+      hollow empty center with small evergreen icon below. Draw no route names, numbers or signage from any real
+      system.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

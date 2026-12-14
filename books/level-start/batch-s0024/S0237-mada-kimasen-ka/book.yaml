@@ -1,0 +1,467 @@
+schema_version: 3
+id: S0237
+batch: batch-s0024
+level: Start
+slug: mada-kimasen-ka
+title: まだ きませんか
+summary_zh_tw: 米娜看著空月台，詢問電車是不是還沒到，直到看見列車停妥。
+speakers:
+- mina
+- ken
+- yuki
+vocabulary:
+- surface: まだ
+  reading: まだ
+  romaji: mada
+  lemma: まだ
+  translation_zh_tw: 還沒
+  scene_id: s01
+  spans:
+  - text: まだ
+    romaji: mada
+- surface: きます
+  reading: きます
+  romaji: kimasu
+  lemma: 来る
+  translation_zh_tw: 來、到
+  scene_id: s01
+  spans:
+  - text: きます
+    romaji: kimasu
+- surface: でんしゃ
+  reading: でんしゃ
+  romaji: densha
+  lemma: 電車
+  translation_zh_tw: 電車
+  scene_id: s06
+  spans:
+  - text: でんしゃ
+    romaji: densha
+- surface: まちます
+  reading: まちます
+  romaji: machimasu
+  lemma: 待つ
+  translation_zh_tw: 等候
+  scene_id: s02
+  spans:
+  - text: まちます
+    romaji: machimasu
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: 此処
+  translation_zh_tw: 這裡
+  scene_id: s02
+  spans:
+  - text: ここ
+    romaji: koko
+lexical_exceptions:
+- lemma: くる
+  reason: 從空月台到綠色電車停妥的明確變化。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s05
+  - s07
+  - s09
+- lemma: まつ
+  reason: 在候車亭的長椅旁等電車。
+  supporting_scene_ids:
+  - s02
+  - s04
+- lemma: みえる
+  reason: 可看見綠色電車在遠處。
+  supporting_scene_ids:
+  - s06
+- lemma: どうぞ
+  reason: 電車停妥開門，工作人員請旅客入內。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/S0237/s01.webp
+  visual_zh_tw: 米娜站在候車亭裡，前方完全看不到電車。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional small commuter station, waiting
+    for unbranded sage-green regional electric train. Station has simple wood and stone shelter. Wait behind marked
+    boundary or inside shelter. No real timetable, route text or anxious expressions. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Warm early sunlight entering regional wooden train shelter,
+    Mina looks along clearly empty rails at safe distance behind boundary, Ken nearby bench.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional small commuter station, waiting for unbranded sage-green regional electric train.
+      Station has simple wood and stone shelter. Wait behind marked boundary or inside shelter. No real timetable,
+      route text or anxious expressions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: きません
+      romaji: kimasen
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: まだきませんか。
+    romaji: mada kimasen ka.
+    translation_zh_tw: 還沒來嗎？
+  - id: s01-l02
+    speaker: ken
+    spans:
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まだです。
+    romaji: mada desu.
+    translation_zh_tw: 還沒。
+- id: s02
+  image: images/S0237/s02.webp
+  visual_zh_tw: 長椅旁有個小電車圖案，米娜看著它知道在這裡等。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional small commuter station, waiting
+    for unbranded sage-green regional electric train. Station has simple wood and stone shelter. Wait behind marked
+    boundary or inside shelter. No real timetable, route text or anxious expressions. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Side composition at pale
+    wood bench with one generic blue train icon on quiet empty porch post, Mina sits behind yellow line in protected
+    shelter, tracks out of focus.
+  continuity:
+    characters:
+    - mina
+    location: Quiet fictional small commuter station, waiting for unbranded sage-green regional electric train.
+      Station has simple wood and stone shelter. Wait behind marked boundary or inside shelter. No real timetable,
+      route text or anxious expressions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まちます。
+      romaji: machimasu.
+    spoken: ここでまちます。
+    romaji: koko de machimasu.
+    translation_zh_tw: 在這裡等。
+- id: s03
+  image: images/S0237/s03.webp
+  visual_zh_tw: 健也走到候車亭，和米娜一起看還空著的月台。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional small commuter station, waiting
+    for unbranded sage-green regional electric train. Station has simple wood and stone shelter. Wait behind marked
+    boundary or inside shelter. No real timetable, route text or anxious expressions. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Shot from safe inside hall glass, two travelers seen behind,
+    wide unoccupied rail platform and distant hill, no train inside image.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional small commuter station, waiting for unbranded sage-green regional electric train.
+      Station has simple wood and stone shelter. Wait behind marked boundary or inside shelter. No real timetable,
+      route text or anxious expressions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: きません
+      romaji: kimasen
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: まだきませんか。
+    romaji: mada kimasen ka.
+    translation_zh_tw: 還沒來嗎？
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、まだです。
+    romaji: hai, mada desu.
+    translation_zh_tw: 對，還沒。
+- id: s04
+  image: images/S0237/s04.webp
+  visual_zh_tw: 遠處有一個小綠點，看不清是什麼，健和米娜繼續在椅子旁等。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional small commuter station, waiting
+    for unbranded sage-green regional electric train. Station has simple wood and stone shelter. Wait behind marked
+    boundary or inside shelter. No real timetable, route text or anxious expressions. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Mid scene side view of both adults remaining inside stately
+    station bay, one very small unbranded sage motorcar silhouette beyond greenery in far distance, long clear rails
+    empty at platform.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional small commuter station, waiting for unbranded sage-green regional electric train.
+      Station has simple wood and stone shelter. Wait behind marked boundary or inside shelter. No real timetable,
+      route text or anxious expressions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s04-l01
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まちます。
+      romaji: machimasu.
+    spoken: ここでまちます。
+    romaji: koko de machimasu.
+    translation_zh_tw: 在這裡等。
+- id: s05
+  image: images/S0237/s05.webp
+  visual_zh_tw: 米娜到月台旁的詢問桌，工作人員望向還空著的停車位置。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional small commuter station, waiting
+    for unbranded sage-green regional electric train. Station has simple wood and stone shelter. Wait behind marked
+    boundary or inside shelter. No real timetable, route text or anxious expressions. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café
+    or shop employee with short black hair, dark teal apron and ivory shirt. Low eye level from sheltered staffed
+    podium, adult Yuki in neutral teal stands between Mina and clear currently empty tracks behind glazed portion,
+    her body gestures forward calmly.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Quiet fictional small commuter station, waiting for unbranded sage-green regional electric train.
+      Station has simple wood and stone shelter. Wait behind marked boundary or inside shelter. No real timetable,
+      route text or anxious expressions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: きません
+      romaji: kimasen
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: まだきませんか。
+    romaji: mada kimasen ka.
+    translation_zh_tw: 還沒來嗎？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まだです。
+    romaji: mada desu.
+    translation_zh_tw: 還沒。
+- id: s06
+  image: images/S0237/s06.webp
+  visual_zh_tw: 綠色列車已靠近，兩人還站在安全的長椅旁。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional small commuter station, waiting
+    for unbranded sage-green regional electric train. Station has simple wood and stone shelter. Wait behind marked
+    boundary or inside shelter. No real timetable, route text or anxious expressions. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Warm compressed wide view from behind low public glass, leading
+    green regional train approaching slowly in middle distance with ample gap, Mina shoulders easy, Ken behind boundary.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional small commuter station, waiting for unbranded sage-green regional electric train.
+      Station has simple wood and stone shelter. Wait behind marked boundary or inside shelter. No real timetable,
+      route text or anxious expressions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: でんしゃ
+      romaji: densha
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: みえます。
+      romaji: miemasu.
+    spoken: でんしゃがみえます。
+    romaji: densha ga miemasu.
+    translation_zh_tw: 看得到電車了。
+- id: s07
+  image: images/S0237/s07.webp
+  visual_zh_tw: 列車停在月台前方，站台上其他人仍留在候車線內，米娜向健確認。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional small commuter station, waiting
+    for unbranded sage-green regional electric train. Station has simple wood and stone shelter. Wait behind marked
+    boundary or inside shelter. No real timetable, route text or anxious expressions. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Different wider perspective, sage train now visibly present
+    just beyond platform but doors CLOSED, Mina and Ken physically behind cream line beside benches in public waiting
+    zone, staff distant.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional small commuter station, waiting for unbranded sage-green regional electric train.
+      Station has simple wood and stone shelter. Wait behind marked boundary or inside shelter. No real timetable,
+      route text or anxious expressions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: きません
+      romaji: kimasen
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: まだきませんか。
+    romaji: mada kimasen ka.
+    translation_zh_tw: 還沒來嗎？
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: いいえ、
+      romaji: iie,
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: きました。
+      romaji: kimashita.
+    spoken: いいえ、もうきました。
+    romaji: iie, mō kimashita.
+    translation_zh_tw: 已經到了。
+- id: s08
+  image: images/S0237/s08.webp
+  visual_zh_tw: 車門打開後，工作人員站在入口附近伸手請旅客上車。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional small commuter station, waiting
+    for unbranded sage-green regional electric train. Station has simple wood and stone shelter. Wait behind marked
+    boundary or inside shelter. No real timetable, route text or anxious expressions. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café
+    or shop employee with short black hair, dark teal apron and ivory shirt. Wide stationary side train view with
+    only two open sage doors and adult worker Yuki making one open-hand greeting; waiters safely back until door
+    open, no signs or odd fingers.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Quiet fictional small commuter station, waiting for unbranded sage-green regional electric train.
+      Station has simple wood and stone shelter. Wait behind marked boundary or inside shelter. No real timetable,
+      route text or anxious expressions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s08-l01
+    speaker: yuki
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 請上車。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
+- id: s09
+  image: images/S0237/s09.webp
+  visual_zh_tw: 坐在車上，米娜和健透過窗戶看著剛才等車的候車亭。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional small commuter station, waiting
+    for unbranded sage-green regional electric train. Station has simple wood and stone shelter. Wait behind marked
+    boundary or inside shelter. No real timetable, route text or anxious expressions. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Closing carriage profile two friends seated in warm window light,
+    trees and empty wood bench outside clearly same shelter, quiet sage seats and open view.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional small commuter station, waiting for unbranded sage-green regional electric train.
+      Station has simple wood and stone shelter. Wait behind marked boundary or inside shelter. No real timetable,
+      route text or anxious expressions.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: でんしゃ
+      romaji: densha
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: きました。
+      romaji: kimashita.
+    spoken: でんしゃがきました。
+    romaji: densha ga kimashita.
+    translation_zh_tw: 電車到了。

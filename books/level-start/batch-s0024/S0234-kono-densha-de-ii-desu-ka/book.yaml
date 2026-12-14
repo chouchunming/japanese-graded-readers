@@ -1,0 +1,489 @@
+schema_version: 3
+id: S0234
+batch: batch-s0024
+level: Start
+slug: kono-densha-de-ii-desu-ka
+title: この でんしゃで いいですか
+summary_zh_tw: 米娜要去湖邊，向站務人員確認有湖水圖案的電車。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: この
+  reading: この
+  romaji: kono
+  lemma: 此の
+  translation_zh_tw: 這一班、這個
+  scene_id: s02
+  spans:
+  - text: この
+    romaji: kono
+- surface: でんしゃ
+  reading: でんしゃ
+  romaji: densha
+  lemma: 電車
+  translation_zh_tw: 電車
+  scene_id: s02
+  spans:
+  - text: でんしゃ
+    romaji: densha
+- surface: みずうみ
+  reading: みずうみ
+  romaji: mizuumi
+  lemma: 湖
+  translation_zh_tw: 湖
+  scene_id: s01
+  spans:
+  - text: みずうみ
+    romaji: mizuumi
+- surface: おなじ
+  reading: おなじ
+  romaji: onaji
+  lemma: 同じ
+  translation_zh_tw: 一樣
+  scene_id: s05
+  spans:
+  - text: おなじ
+    romaji: onaji
+- surface: いい
+  reading: いい
+  romaji: ii
+  lemma: 良い
+  translation_zh_tw: 可以、好
+  scene_id: s04
+  spans:
+  - text: いい
+    romaji: ii
+lexical_exceptions:
+- lemma: みずうみ
+  reason: 湖水和蘆葦圖案以及實際風景。
+  supporting_scene_ids:
+  - s01
+  - s07
+- lemma: あちら
+  reason: 健由兩列電車中指出藍色電車。
+  supporting_scene_ids:
+  - s03
+- lemma: みえる
+  reason: 米娜從車窗看得到湖。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/S0234/s01.webp
+  visual_zh_tw: 米娜在車站座位旁看一張湖邊照片，照片上有蘆葦和藍色湖面。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional regional station with two stationary
+    trains in public bays. Bright cobalt train always has simple cyan lake-and-reed icon on window plaque, beige
+    train has distinct red hill/mountain icon. No timetables, copies, or real station names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese
+    companion with short black hair and a slate-blue sweater. Close quiet waiting corner, Mina shows small ordinary
+    image card of sky-blue lake with single stroke green reed, no letter anywhere, Ken sits nearby.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional regional station with two stationary trains in public bays. Bright cobalt train always has
+      simple cyan lake-and-reed icon on window plaque, beige train has distinct red hill/mountain icon. No timetables,
+      copies, or real station names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: みずうみ
+      romaji: mizuumi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みずうみです。
+    romaji: mizuumi desu.
+    translation_zh_tw: 是湖。
+- id: s02
+  image: images/S0234/s02.webp
+  visual_zh_tw: 前方停了一列米色電車，壓在窗上的圖案是紅色山丘。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional regional station with two stationary
+    trains in public bays. Bright cobalt train always has simple cyan lake-and-reed icon on window plaque, beige
+    train has distinct red hill/mountain icon. No timetables, copies, or real station names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese
+    café or shop employee with short black hair, dark teal apron and ivory shirt. Wide station west bay from a safe
+    bench, stopped beige train bears large red mountain icon next to open door, Yuki in petrol uniform by boarding
+    area, Mina asks from a good distance.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional regional station with two stationary trains in public bays. Bright cobalt train always has
+      simple cyan lake-and-reed icon on window plaque, beige train has distinct red hill/mountain icon. No timetables,
+      copies, or real station names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: でんしゃ
+      romaji: densha
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このでんしゃでいいですか。
+    romaji: kono densha de ii desu ka.
+    translation_zh_tw: 搭這班電車可以嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: いいえ。
+      romaji: iie.
+    spoken: いいえ。
+    romaji: iie.
+    translation_zh_tw: 不可以。
+- id: s03
+  image: images/S0234/s03.webp
+  visual_zh_tw: 兩個方向都看得到電車的圖案，健指著淡藍湖水圖案。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional regional station with two stationary
+    trains in public bays. Bright cobalt train always has simple cyan lake-and-reed icon on window plaque, beige
+    train has distinct red hill/mountain icon. No timetables, copies, or real station names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese
+    companion with short black hair and a slate-blue sweater. Large simple two-direction choice, foreground Ken
+    and Mina side by side, beige red mountain train left, cobalt train with cyan lake-and-reed icon right in separated
+    stationary bays.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional regional station with two stationary trains in public bays. Bright cobalt train always has
+      simple cyan lake-and-reed icon on window plaque, beige train has distinct red hill/mountain icon. No timetables,
+      copies, or real station names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: あちら
+      romaji: achira
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: でんしゃ
+      romaji: densha
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あちらのでんしゃです。
+    romaji: achira no densha desu.
+    translation_zh_tw: 是那邊的電車。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s04
+  image: images/S0234/s04.webp
+  visual_zh_tw: 米娜來到藍色電車旁，伸手指出和照片相似的圖案。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional regional station with two stationary
+    trains in public bays. Bright cobalt train always has simple cyan lake-and-reed icon on window plaque, beige
+    train has distinct red hill/mountain icon. No timetables, copies, or real station names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese
+    café or shop employee with short black hair, dark teal apron and ivory shirt. Crop from inside public portal
+    with fictional cobalt train stopped, visible blue lake-and-reed logo on detached onboard plaque, Mina directs
+    own open palm to icon, friendly staff Yuki attentive.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional regional station with two stationary trains in public bays. Bright cobalt train always has
+      simple cyan lake-and-reed icon on window plaque, beige train has distinct red hill/mountain icon. No timetables,
+      copies, or real station names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: でんしゃ
+      romaji: densha
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このでんしゃでいいですか。
+    romaji: kono densha de ii desu ka.
+    translation_zh_tw: 搭這班電車可以嗎？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、いいです。
+    romaji: hai, ii desu.
+    translation_zh_tw: 對，可以。
+- id: s05
+  image: images/S0234/s05.webp
+  visual_zh_tw: 手上的湖邊圖片與電車標牌都是湖水和蘆葦。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional regional station with two stationary
+    trains in public bays. Bright cobalt train always has simple cyan lake-and-reed icon on window plaque, beige
+    train has distinct red hill/mountain icon. No timetables, copies, or real station names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Close composition
+    of Mina’s one hand matching cream lake and reed picture next to an oversize cyan reedy-lake icon printed in
+    vehicle-side window, matched abstract illustration, no typography.
+  continuity:
+    characters:
+    - mina
+    location: Fictional regional station with two stationary trains in public bays. Bright cobalt train always has
+      simple cyan lake-and-reed icon on window plaque, beige train has distinct red hill/mountain icon. No timetables,
+      copies, or real station names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: おなじ
+      romaji: onaji
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おなじです。
+    romaji: onaji desu.
+    translation_zh_tw: 是一樣的。
+- id: s06
+  image: images/S0234/s06.webp
+  visual_zh_tw: 健上車前也問了一次，米娜在藍色車門旁點頭。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional regional station with two stationary
+    trains in public bays. Bright cobalt train always has simple cyan lake-and-reed icon on window plaque, beige
+    train has distinct red hill/mountain icon. No timetables, copies, or real station names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese
+    companion with short black hair and a slate-blue sweater. Reverse outside angle with stopped blue train and
+    inviting open door, Ken poses on safe wide platform area with suitcase, Mina nods beside lake plaque; separate
+    hands.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional regional station with two stationary trains in public bays. Bright cobalt train always has
+      simple cyan lake-and-reed icon on window plaque, beige train has distinct red hill/mountain icon. No timetables,
+      copies, or real station names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: でんしゃ
+      romaji: densha
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このでんしゃでいいですか。
+    romaji: kono densha de ii desu ka.
+    translation_zh_tw: 搭這班電車可以嗎？
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 可以。
+- id: s07
+  image: images/S0234/s07.webp
+  visual_zh_tw: 米娜已經坐下，透過車窗看見遠處湖邊的蘆葦。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional regional station with two stationary
+    trains in public bays. Bright cobalt train always has simple cyan lake-and-reed icon on window plaque, beige
+    train has distinct red hill/mountain icon. No timetables, copies, or real station names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Calm rail interior,
+    Mina by broad side window, outside clear distant blue lake with green reeds at shoreline, single passenger,
+    sunlight on empty adjacent cream seat.
+  continuity:
+    characters:
+    - mina
+    location: Fictional regional station with two stationary trains in public bays. Bright cobalt train always has
+      simple cyan lake-and-reed icon on window plaque, beige train has distinct red hill/mountain icon. No timetables,
+      copies, or real station names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: みずうみ
+      romaji: mizuumi
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: みえます。
+      romaji: miemasu.
+    spoken: みずうみがみえます。
+    romaji: mizuumi ga miemasu.
+    translation_zh_tw: 看得到湖。
+- id: s08
+  image: images/S0234/s08.webp
+  visual_zh_tw: 到了湖邊站，米娜看見玻璃走廊外有同一個湖水圖案。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional regional station with two stationary
+    trains in public bays. Bright cobalt train always has simple cyan lake-and-reed icon on window plaque, beige
+    train has distinct red hill/mountain icon. No timetables, copies, or real station names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese
+    companion with short black hair and a slate-blue sweater. Stopped at destination, lake-and-reed icon overhead
+    on pale station wall beyond open glass barrier, Mina and Ken inside train set along windows looking through,
+    no train leaps or text.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional regional station with two stationary trains in public bays. Bright cobalt train always has
+      simple cyan lake-and-reed icon on window plaque, beige train has distinct red hill/mountain icon. No timetables,
+      copies, or real station names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 就是這裡。
+- id: s09
+  image: images/S0234/s09.webp
+  visual_zh_tw: 健拿著原來的湖邊圖卡，米娜用同一句練習確認要搭的藍車。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional regional station with two stationary
+    trains in public bays. Bright cobalt train always has simple cyan lake-and-reed icon on window plaque, beige
+    train has distinct red hill/mountain icon. No timetables, copies, or real station names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese
+    companion with short black hair and a slate-blue sweater. At outer sheltered walkway after disembarking, cobalt
+    train parked in distance with visible cyan reed-and-lake symbol, Ken and Mina glance at cream cyan photo and
+    rehearse boarding phrase, casual adults.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional regional station with two stationary trains in public bays. Bright cobalt train always has
+      simple cyan lake-and-reed icon on window plaque, beige train has distinct red hill/mountain icon. No timetables,
+      copies, or real station names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: でんしゃ
+      romaji: densha
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このでんしゃでいいですか。
+    romaji: kono densha de ii desu ka.
+    translation_zh_tw: 搭這班電車可以嗎？
+  - id: s09-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、いいです。
+    romaji: hai, ii desu.
+    translation_zh_tw: 對，可以。

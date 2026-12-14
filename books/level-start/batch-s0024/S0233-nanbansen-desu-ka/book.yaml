@@ -1,0 +1,434 @@
+schema_version: 3
+id: S0233
+batch: batch-s0024
+level: Start
+slug: nanbansen-desu-ka
+title: なんばんせんですか
+summary_zh_tw: 米娜跟著三號線的標牌到月台，知道四號線是在另一邊。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: なんばんせん
+  reading: なんばんせん
+  romaji: nanbansen
+  lemma: 何番線
+  translation_zh_tw: 第幾號月台
+  scene_id: s02
+  spans:
+  - text: なんばんせん
+    romaji: nanbansen
+- surface: でんしゃ
+  reading: でんしゃ
+  romaji: densha
+  lemma: 電車
+  translation_zh_tw: 電車
+  scene_id: s01
+  spans:
+  - text: でんしゃ
+    romaji: densha
+- surface: みぎ
+  reading: みぎ
+  romaji: migi
+  lemma: 右
+  translation_zh_tw: 右邊
+  scene_id: s04
+  spans:
+  - text: みぎ
+    romaji: migi
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: 此処
+  translation_zh_tw: 這裡
+  scene_id: s06
+  spans:
+  - text: ここ
+    romaji: koko
+- surface: 3ばんせん
+  reading: さんばんせん
+  romaji: sanbansen
+  lemma: 三番線
+  translation_zh_tw: 三號月台
+  scene_id: s02
+  spans:
+  - text: 3ばんせん
+    romaji: sanbansen
+    reading: さんばんせん
+lexical_exceptions:
+- lemma: なんばんせん
+  reason: 標牌和角色回答呈現幾號月台。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s05
+  - s08
+- lemma: ばんせん
+  reason: 站內找出紫色的三號月台。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s05
+  - s08
+scenes:
+- id: s01
+  image: images/S0233/s01.webp
+  visual_zh_tw: 米娜在車站大廳，看見並排的兩個月台號碼3和4。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional rail station: exact platform 3 in
+    violet, 4 in olive. Train at platform 3 is pale silver with a violet stripe. No real station or prints. Adults
+    in public walk areas well back from track. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue
+    sweater. Wide calm wooden station concourse, side-by-side hanging practice signs clearly display exact 3 on
+    violet background left and 4 on olive right; two open concourse routes below, Mina and Ken in between.'
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: 'Fictional rail station: exact platform 3 in violet, 4 in olive. Train at platform 3 is pale silver
+      with a violet stripe. No real station or prints. Adults in public walk areas well back from track.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: でんしゃ
+      romaji: densha
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: でんしゃはどこですか。
+    romaji: densha wa doko desu ka.
+    translation_zh_tw: 電車在哪裡？
+- id: s02
+  image: images/S0233/s02.webp
+  visual_zh_tw: 櫃檯上放著一張紫色的3號圖示卡，米娜向工作人員問。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional rail station: exact platform 3 in
+    violet, 4 in olive. Train at platform 3 is pale silver with a violet stripe. No real station or prints. Adults
+    in public walk areas well back from track. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair,
+    dark teal apron and ivory shirt. Close wood information desk, adjacent empty violet rectangle on tabletop showing
+    dark exact 3, help staff Yuki in main teal blazer and Mina face each other.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: 'Fictional rail station: exact platform 3 in violet, 4 in olive. Train at platform 3 is pale silver
+      with a violet stripe. No real station or prints. Adults in public walk areas well back from track.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: なんばんせん
+      romaji: nanbansen
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんばんせんですか。
+    romaji: nanbansen desu ka.
+    translation_zh_tw: 是第幾號月台？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: 3ばんせん
+      romaji: sanbansen
+      reading: さんばんせん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: さんばんせんです。
+    romaji: sanbansen desu.
+    translation_zh_tw: 是三號月台。
+- id: s03
+  image: images/S0233/s03.webp
+  visual_zh_tw: 手扶梯旁再看到紫色的3，健指給米娜看。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional rail station: exact platform 3 in
+    violet, 4 in olive. Train at platform 3 is pale silver with a violet stripe. No real station or prints. Adults
+    in public walk areas well back from track. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue
+    sweater. Angle from broad interior ramp, violet overhead directional board with exact white 3 within generous
+    frame, Ken points up naturally, Mina alongside with purse.'
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: 'Fictional rail station: exact platform 3 in violet, 4 in olive. Train at platform 3 is pale silver
+      with a violet stripe. No real station or prints. Adults in public walk areas well back from track.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: なんばんせん
+      romaji: nanbansen
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんばんせんですか。
+    romaji: nanbansen desu ka.
+    translation_zh_tw: 是第幾號月台？
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: 3ばんせん
+      romaji: sanbansen
+      reading: さんばんせん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: さんばんせんです。
+    romaji: sanbansen desu.
+    translation_zh_tw: 是三號月台。
+- id: s04
+  image: images/S0233/s04.webp
+  visual_zh_tw: 站內轉角，橄欖色的4在左邊，紫色的3朝右。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional rail station: exact platform 3 in
+    violet, 4 in olive. Train at platform 3 is pale silver with a violet stripe. No real station or prints. Adults
+    in public walk areas well back from track. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Large visual choice split on tile wall: exact 4 inside olive square
+    plus left arrow, exact 3 inside violet square plus right arrow, Mina stands in between facing right.'
+  continuity:
+    characters:
+    - mina
+    location: 'Fictional rail station: exact platform 3 in violet, 4 in olive. Train at platform 3 is pale silver
+      with a violet stripe. No real station or prints. Adults in public walk areas well back from track.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みぎです。
+    romaji: migi desu.
+    translation_zh_tw: 在右邊。
+- id: s05
+  image: images/S0233/s05.webp
+  visual_zh_tw: 從公共走道往前看，工作人員站在紫色3的標牌底下。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional rail station: exact platform 3 in
+    violet, 4 in olive. Train at platform 3 is pale silver with a violet stripe. No real station or prints. Adults
+    in public walk areas well back from track. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair,
+    dark teal apron and ivory shirt. Midshot at waiting area behind glass partition, Yuki near support column with
+    exact violet 3 on broad hanging plate, Mina asks in safe public walkway.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: 'Fictional rail station: exact platform 3 in violet, 4 in olive. Train at platform 3 is pale silver
+      with a violet stripe. No real station or prints. Adults in public walk areas well back from track.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: なんばんせん
+      romaji: nanbansen
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんばんせんですか。
+    romaji: nanbansen desu ka.
+    translation_zh_tw: 是第幾號月台？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: 3ばんせん
+      romaji: sanbansen
+      reading: さんばんせん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、さんばんせんです。
+    romaji: hai, sanbansen desu.
+    translation_zh_tw: 對，是三號月台。
+- id: s06
+  image: images/S0233/s06.webp
+  visual_zh_tw: 米娜看到站台上的大號碼3，然後停在稍遠的座位旁。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional rail station: exact platform 3 in
+    violet, 4 in olive. Train at platform 3 is pale silver with a violet stripe. No real station or prints. Adults
+    in public walk areas well back from track. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Platform overview from behind row of safe waiting seats; exact 3
+    on clear violet pillar above empty cream bench, Mina standing in public area far from rails, train not yet visible.'
+  continuity:
+    characters:
+    - mina
+    location: 'Fictional rail station: exact platform 3 in violet, 4 in olive. Train at platform 3 is pale silver
+      with a violet stripe. No real station or prints. Adults in public walk areas well back from track.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s07
+  image: images/S0233/s07.webp
+  visual_zh_tw: 列車停在三號月台，兩人從候車區看得到紫色車身線條。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional rail station: exact platform 3 in
+    violet, 4 in olive. Train at platform 3 is pale silver with a violet stripe. No real station or prints. Adults
+    in public walk areas well back from track. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue
+    sweater. From safe passenger seating area, stopped silver train with violet stripe along safe separated platform,
+    sign exact 3 and segment of violet stripe both clear, Ken and Mina remain well back.'
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: 'Fictional rail station: exact platform 3 in violet, 4 in olive. Train at platform 3 is pale silver
+      with a violet stripe. No real station or prints. Adults in public walk areas well back from track.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: でんしゃ
+      romaji: densha
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: でんしゃです。
+    romaji: densha desu.
+    translation_zh_tw: 是電車。
+- id: s08
+  image: images/S0233/s08.webp
+  visual_zh_tw: 健問同一個問題，米娜望向上方的紫色3回答。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional rail station: exact platform 3 in
+    violet, 4 in olive. Train at platform 3 is pale silver with a violet stripe. No real station or prints. Adults
+    in public walk areas well back from track. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue
+    sweater. Reverse frame at quiet public end of platform with overhead exact 3 centered on violet sign, Mina’s
+    one open palm toward sign, Ken looks up politely.'
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: 'Fictional rail station: exact platform 3 in violet, 4 in olive. Train at platform 3 is pale silver
+      with a violet stripe. No real station or prints. Adults in public walk areas well back from track.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: なんばんせん
+      romaji: nanbansen
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんばんせんですか。
+    romaji: nanbansen desu ka.
+    translation_zh_tw: 是第幾號月台？
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: 3ばんせん
+      romaji: sanbansen
+      reading: さんばんせん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: さんばんせんです。
+    romaji: sanbansen desu.
+    translation_zh_tw: 是三號月台。
+- id: s09
+  image: images/S0233/s09.webp
+  visual_zh_tw: 列車門已打開，兩人跟著前一位旅客走向車門。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional rail station: exact platform 3 in
+    violet, 4 in olive. Train at platform 3 is pale silver with a violet stripe. No real station or prints. Adults
+    in public walk areas well back from track. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue
+    sweater. Gentle closing safe platform, train stationary and open door, scene dominated by violet stripe and
+    exact platform 3 visible above to preserve visual cue, no other digits.'
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: 'Fictional rail station: exact platform 3 in violet, 4 in olive. Train at platform 3 is pale silver
+      with a violet stripe. No real station or prints. Adults in public walk areas well back from track.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

@@ -1,0 +1,577 @@
+schema_version: 3
+id: S0165
+level: Start
+batch: batch-s0017
+slug: kore-wa-doko-ni-okimasu-ka
+title: これは どこに おきますか
+summary_zh_tw: 拿著杯子、書、相機和鑰匙時問放在哪。回答的層架、桌面、盒子和淺碟都緊接著出現。
+speakers:
+- mina
+- narrator
+- yuki
+- ken
+vocabulary:
+- surface: どこ
+  reading: どこ
+  romaji: doko
+  lemma: 何処
+  translation_zh_tw: 哪裡
+  scene_id: s02
+  spans:
+  - text: どこ
+    romaji: doko
+    space_after: false
+- surface: おきます
+  reading: おきます
+  romaji: okimasu
+  lemma: 置く
+  translation_zh_tw: 放
+  scene_id: s02
+  spans:
+  - text: おきます
+    romaji: okimasu
+    space_after: false
+- surface: コップ
+  reading: こっぷ
+  romaji: koppu
+  lemma: コップ
+  translation_zh_tw: 杯子
+  scene_id: s01
+  spans:
+  - text: コップ
+    romaji: koppu
+    space_after: false
+    reading: こっぷ
+- surface: はこ
+  reading: はこ
+  romaji: hako
+  lemma: 箱
+  translation_zh_tw: 盒子
+  scene_id: s06
+  spans:
+  - text: はこ
+    romaji: hako
+    space_after: false
+- surface: かぎ
+  reading: かぎ
+  romaji: kagi
+  lemma: 鍵
+  translation_zh_tw: 鑰匙
+  scene_id: s08
+  spans:
+  - text: かぎ
+    romaji: kagi
+    space_after: false
+lexical_exceptions:
+- lemma: おく
+  reason: 四次物品放在哪裡的問句。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: たな
+  reason: 杯子實際移向架板。
+  supporting_scene_ids:
+  - s02
+  - s03
+- lemma: つくえ
+  reason: 書放在書桌上。
+  supporting_scene_ids:
+  - s04
+  - s05
+- lemma: カメラ
+  reason: 一部小相機在盒子裡。
+  supporting_scene_ids:
+  - s06
+  - s07
+- lemma: はこ
+  reason: 有能放相機的木盒。
+  supporting_scene_ids:
+  - s06
+  - s07
+- lemma: かぎ
+  reason: 門邊淺碟裡一串鑰匙。
+  supporting_scene_ids:
+  - s08
+  - s09
+scenes:
+- id: s01
+  image: images/S0165/s01.webp
+  visual_zh_tw: 廚房長桌旁，米娜手上只拿一只乾淨的藍杯。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Mina holding one blue cup above waist near oak countertop, prop large and clear.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: コップ
+      romaji: Koppu
+      space_after: true
+      reading: こっぷ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: こっぷです。
+    romaji: Koppu desu.
+    translation_zh_tw: 是杯子。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      space_after: true
+      reading: あおい
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あおいです。
+    romaji: Aoi desu.
+    translation_zh_tw: 是藍色的。
+- id: s02
+  image: images/S0165/s02.webp
+  visual_zh_tw: 米娜拿藍杯問優希，優希朝空的杯架指。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers
+    at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light. Mina
+    asks holding exact same blue cup, Yuki gestures to open cup shelf at face height.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: おきます
+      romaji: okimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: これはどこにおきますか。
+    romaji: Kore wa doko ni okimasu ka?
+    translation_zh_tw: 這個要放哪裡？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: たな
+      romaji: Tana
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: たなです。
+    romaji: Tana desu.
+    translation_zh_tw: 放層架上。
+- id: s03
+  image: images/S0165/s03.webp
+  visual_zh_tw: 藍杯現在放在架板上，旁邊還有淡黃杯。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. One blue cup now upright on shelf beside a small pale yellow cup,
+    no people.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: コップ
+      romaji: Koppu
+      space_after: true
+      reading: こっぷ
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: たな
+      romaji: tana
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: こっぷはたなです。
+    romaji: Koppu wa tana desu.
+    translation_zh_tw: 杯子在層架上。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s04
+  image: images/S0165/s04.webp
+  visual_zh_tw: 優希在書房拿一本紅書問健，健朝木書桌看。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese man, short black hair, dark blue knit top and calm expression.
+    A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light. Yuki holds closed
+    red book and asks Ken in study, clear desk in frame.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese man, short black hair, dark blue knit top and calm expression.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: おきます
+      romaji: okimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: これはどこにおきますか。
+    romaji: Kore wa doko ni okimasu ka?
+    translation_zh_tw: 這個要放哪裡？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: つくえ
+      romaji: Tsukue
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: うえ
+      romaji: ue
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: つくえのうえです。
+    romaji: Tsukue no ue desu.
+    translation_zh_tw: 放在書桌上。
+- id: s05
+  image: images/S0165/s05.webp
+  visual_zh_tw: 書已平放到書桌上，封面朝上。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Closed red book lying flat atop oak desk, no writing, recognizable
+    muted red.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ほん
+      romaji: Hon
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: つくえ
+      romaji: tsukue
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: うえ
+      romaji: ue
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ほんはつくえのうえです。
+    romaji: Hon wa tsukue no ue desu.
+    translation_zh_tw: 書在書桌上。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s06
+  image: images/S0165/s06.webp
+  visual_zh_tw: 健拿一部小相機問米娜，米娜面前有打開的木盒。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese man, short black hair, dark blue knit top and calm expression. A fictional
+    modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light. Ken holds one compact camera
+    next to a plain open storage box, Mina indicates its empty interior.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese man, short black hair, dark blue knit top and calm expression.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: おきます
+      romaji: okimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: これはどこにおきますか。
+    romaji: Kore wa doko ni okimasu ka?
+    translation_zh_tw: 這個要放哪裡？
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: はこ
+      romaji: Hako
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: なか
+      romaji: naka
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はこのなかです。
+    romaji: Hako no naka desu.
+    translation_zh_tw: 放在盒子裡。
+- id: s07
+  image: images/S0165/s07.webp
+  visual_zh_tw: 近看木盒，小相機已平放在軟墊上。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Open storage box with small black camera settled inside on soft felt
+    lining.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: カメラ
+      romaji: Kamera
+      space_after: true
+      reading: かめら
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: はこ
+      romaji: hako
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: なか
+      romaji: naka
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: かめらははこのなかです。
+    romaji: Kamera wa hako no naka desu.
+    translation_zh_tw: 相機放在盒子裡。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s08
+  image: images/S0165/s08.webp
+  visual_zh_tw: 玄關門邊，米娜拿著一串鑰匙問優希，桌上有小淺碟。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers
+    at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light. Greige
+    entryway, Mina holds one ring with two house keys, Yuki points to white shallow dish on table.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: おきます
+      romaji: okimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: これはどこにおきますか。
+    romaji: Kore wa doko ni okimasu ka?
+    translation_zh_tw: 這個要放哪裡？
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 放這裡。
+- id: s09
+  image: images/S0165/s09.webp
+  visual_zh_tw: 淺碟裡是一串鑰匙，門在一旁。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Close white shallow ceramic catch-all with one key ring placed inside
+    and oak doorway beyond.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: かぎ
+      romaji: Kagi
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: かぎがあります。
+    romaji: Kagi ga arimasu.
+    translation_zh_tw: 鑰匙在這裡。
+  - id: s09-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 就在淺碟裡。
