@@ -1,0 +1,480 @@
+schema_version: 3
+id: S0245
+batch: batch-s0025
+level: Start
+slug: noriba-ga-kawarimashita-ka
+title: のりばが かわりましたか
+summary_zh_tw: 原本在一號處候車，米娜看到臨時告示後，向工作人員確認改到二號。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: のりば
+  reading: のりば
+  romaji: noriba
+  lemma: 乗り場
+  translation_zh_tw: 乘車處
+  scene_id: s02
+  spans:
+  - text: のりば
+    romaji: noriba
+- surface: かわりました
+  reading: かわりました
+  romaji: kawarimashita
+  lemma: 変わる
+  translation_zh_tw: 改了
+  scene_id: s02
+  spans:
+  - text: かわりました
+    romaji: kawarimashita
+- surface: 2ばん
+  reading: にばん
+  romaji: niban
+  lemma: 二番
+  translation_zh_tw: 二號
+  scene_id: s02
+  spans:
+  - text: 2ばん
+    romaji: niban
+    reading: にばん
+- surface: みぎ
+  reading: みぎ
+  romaji: migi
+  lemma: 右
+  translation_zh_tw: 右邊
+  scene_id: s03
+  spans:
+  - text: みぎ
+    romaji: migi
+- surface: おなじ
+  reading: おなじ
+  romaji: onaji
+  lemma: 同じ
+  translation_zh_tw: 一樣
+  scene_id: s07
+  spans:
+  - text: おなじ
+    romaji: onaji
+lexical_exceptions:
+- lemma: のりば
+  reason: 標牌標示不同乘車處，工作人員指向新位置。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s05
+  - s08
+- lemma: かわる
+  reason: 臨時告示與新舊候車處直接對照。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s05
+  - s08
+- lemma: ばん
+  reason: 虛構一號及二號牌。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s07
+  - s08
+- lemma: くる
+  reason: 巴士安全停在二號牌指定的乘車處。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/S0245/s01.webp
+  visual_zh_tw: 米娜一開始站在橄欖色的一號乘車處。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small shuttle park, station 1 olive
+    color and station 2 sky-blue color, digits exact simple ones only. A temporary cream direction card shows exact
+    2 and a right arrow, no actual posted routes. Navy bus boards only at 2. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Bright wide fictional outdoor plaza one olive marker with exact
+    digit 1 above pale bench, empty bus stop bay, Mina holds navy fabric tote, Ken beside with jacket.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional small shuttle park, station 1 olive color and station 2 sky-blue color, digits exact simple
+      ones only. A temporary cream direction card shows exact 2 and a right arrow, no actual posted routes. Navy
+      bus boards only at 2.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: 1ばん
+      romaji: ichiban
+      reading: いちばん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いちばんです。
+    romaji: ichiban desu.
+    translation_zh_tw: 是一號。
+- id: s02
+  image: images/S0245/s02.webp
+  visual_zh_tw: 在詢問桌旁，工作人員伸手掛上一張寫著2並有右箭頭的臨時卡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small shuttle park, station 1 olive
+    color and station 2 sky-blue color, digits exact simple ones only. A temporary cream direction card shows exact
+    2 and a right arrow, no actual posted routes. Navy bus boards only at 2. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop
+    employee with short black hair, dark teal apron and ivory shirt. Eye-level beside desk, Yuki in teal has cream
+    temporary note with exact bold numeral 2 and thick right arrow attached to pale wood notice holder, Mina asks
+    from just beside.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional small shuttle park, station 1 olive color and station 2 sky-blue color, digits exact simple
+      ones only. A temporary cream direction card shows exact 2 and a right arrow, no actual posted routes. Navy
+      bus boards only at 2.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: のりば
+      romaji: noriba
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: かわりました
+      romaji: kawarimashita
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: のりばがかわりましたか。
+    romaji: noriba ga kawarimashita ka.
+    translation_zh_tw: 乘車處改了嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: 2ばん
+      romaji: niban
+      reading: にばん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、にばんです。
+    romaji: hai, niban desu.
+    translation_zh_tw: 對，改成二號。
+- id: s03
+  image: images/S0245/s03.webp
+  visual_zh_tw: 米娜和健看見左側一號和右側二號，工作人員請他們往藍色二號站。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small shuttle park, station 1 olive
+    color and station 2 sky-blue color, digits exact simple ones only. A temporary cream direction card shows exact
+    2 and a right arrow, no actual posted routes. Navy bus boards only at 2. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Yuki, adult Japanese café or shop employee with short black
+    hair, dark teal apron and ivory shirt. Clear architectural fork with exact olive 1 sign far left and exact airy
+    blue 2 on far right, Ken follows Yuki's single gesture toward correct blue bay.
+  continuity:
+    characters:
+    - mina
+    - ken
+    - yuki
+    location: Fictional small shuttle park, station 1 olive color and station 2 sky-blue color, digits exact simple
+      ones only. A temporary cream direction card shows exact 2 and a right arrow, no actual posted routes. Navy
+      bus boards only at 2.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: のりば
+      romaji: noriba
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: かわりました
+      romaji: kawarimashita
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: のりばがかわりましたか。
+    romaji: noriba ga kawarimashita ka.
+    translation_zh_tw: 乘車處改了嗎？
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、みぎです。
+    romaji: hai, migi desu.
+    translation_zh_tw: 對，在右邊。
+- id: s04
+  image: images/S0245/s04.webp
+  visual_zh_tw: 兩人經過藍牌箭頭旁，在二號候車處停下。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small shuttle park, station 1 olive
+    color and station 2 sky-blue color, digits exact simple ones only. A temporary cream direction card shows exact
+    2 and a right arrow, no actual posted routes. Navy bus boards only at 2. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Medium standing safely below blue 2 plate, glass shelter empty
+    except future passengers Mina and Ken, arrow on cream temporary card points the same direction, curbs clear.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional small shuttle park, station 1 olive color and station 2 sky-blue color, digits exact simple
+      ones only. A temporary cream direction card shows exact 2 and a right arrow, no actual posted routes. Navy
+      bus boards only at 2.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: 2ばん
+      romaji: niban
+      reading: にばん
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: にばんですね。
+    romaji: niban desune.
+    translation_zh_tw: 是二號吧。
+- id: s05
+  image: images/S0245/s05.webp
+  visual_zh_tw: 空的候車處另一頭，工作人員站在二號牌下，和米娜確認。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small shuttle park, station 1 olive
+    color and station 2 sky-blue color, digits exact simple ones only. A temporary cream direction card shows exact
+    2 and a right arrow, no actual posted routes. Navy bus boards only at 2. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop
+    employee with short black hair, dark teal apron and ivory shirt. Reverse close focus under exact blue numeral
+    2 panel, Yuki friendly in teal blazer speaks with Mina, no vehicle at curb, bench and post if in background.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional small shuttle park, station 1 olive color and station 2 sky-blue color, digits exact simple
+      ones only. A temporary cream direction card shows exact 2 and a right arrow, no actual posted routes. Navy
+      bus boards only at 2.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: のりば
+      romaji: noriba
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: かわりました
+      romaji: kawarimashita
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: のりばがかわりましたか。
+    romaji: noriba ga kawarimashita ka.
+    translation_zh_tw: 乘車處改了嗎？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、ここです。
+    romaji: hai, koko desu.
+    translation_zh_tw: 對，就是這裡。
+- id: s06
+  image: images/S0245/s06.webp
+  visual_zh_tw: 巴士停在藍色二號牌前，遠處橄欖色一號處仍是空的。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small shuttle park, station 1 olive
+    color and station 2 sky-blue color, digits exact simple ones only. A temporary cream direction card shows exact
+    2 and a right arrow, no actual posted routes. Navy bus boards only at 2. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Panoramic exterior of one dark navy shuttle stopped next to
+    blue station marker exact 2, far separated empty olive 1 at left bay, Mina and Ken remain safely far back on
+    cream sidewalk.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional small shuttle park, station 1 olive color and station 2 sky-blue color, digits exact simple
+      ones only. A temporary cream direction card shows exact 2 and a right arrow, no actual posted routes. Navy
+      bus boards only at 2.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: きました。
+      romaji: kimashita.
+    spoken: バスがきました。
+    romaji: basu ga kimashita.
+    translation_zh_tw: 巴士到了。
+- id: s07
+  image: images/S0245/s07.webp
+  visual_zh_tw: 健用手上的臨時卡跟二號藍牌比，兩張都有2。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small shuttle park, station 1 olive
+    color and station 2 sky-blue color, digits exact simple ones only. A temporary cream direction card shows exact
+    2 and a right arrow, no actual posted routes. Navy bus boards only at 2. Soft daylight in a fictional story.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Close perspective with Ken in
+    slate sweater holding city-issued-looking but unbranded paper exact 2 beside exact 2 blue exterior sign, comparing
+    no photos or QR.
+  continuity:
+    characters:
+    - ken
+    location: Fictional small shuttle park, station 1 olive color and station 2 sky-blue color, digits exact simple
+      ones only. A temporary cream direction card shows exact 2 and a right arrow, no actual posted routes. Navy
+      bus boards only at 2.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: おなじ
+      romaji: onaji
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おなじです。
+    romaji: onaji desu.
+    translation_zh_tw: 一樣。
+- id: s08
+  image: images/S0245/s08.webp
+  visual_zh_tw: 健站在藍色乘車處再問一次，米娜確認就是二號。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small shuttle park, station 1 olive
+    color and station 2 sky-blue color, digits exact simple ones only. A temporary cream direction card shows exact
+    2 and a right arrow, no actual posted routes. Navy bus boards only at 2. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Medium from bench side, Ken and Mina talk in front of exact
+    standalone blue 2 at stopped shuttle door, no olive 1 visible, good natural fingers.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional small shuttle park, station 1 olive color and station 2 sky-blue color, digits exact simple
+      ones only. A temporary cream direction card shows exact 2 and a right arrow, no actual posted routes. Navy
+      bus boards only at 2.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: のりば
+      romaji: noriba
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: かわりました
+      romaji: kawarimashita
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: のりばがかわりましたか。
+    romaji: noriba ga kawarimashita ka.
+    translation_zh_tw: 乘車處改了嗎？
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: 2ばん
+      romaji: niban
+      reading: にばん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、にばんです。
+    romaji: hai, niban desu.
+    translation_zh_tw: 對，改成二號。
+- id: s09
+  image: images/S0245/s09.webp
+  visual_zh_tw: 車門已打開，兩人從二號藍牌旁上車。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small shuttle park, station 1 olive
+    color and station 2 sky-blue color, digits exact simple ones only. A temporary cream direction card shows exact
+    2 and a right arrow, no actual posted routes. Navy bus boards only at 2. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Relaxed closing under clearly readable blue 2 by open doors
+    of completely parked navy shuttle, Mina and Ken walk forward behind ordinary silhouette, safe level curb.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional small shuttle park, station 1 olive color and station 2 sky-blue color, digits exact simple
+      ones only. A temporary cream direction card shows exact 2 and a right arrow, no actual posted routes. Navy
+      bus boards only at 2.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

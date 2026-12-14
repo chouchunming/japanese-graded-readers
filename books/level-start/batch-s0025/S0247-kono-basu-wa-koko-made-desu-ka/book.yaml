@@ -1,0 +1,515 @@
+schema_version: 3
+id: S0247
+batch: batch-s0025
+level: Start
+slug: kono-basu-wa-koko-made-desu-ka
+title: この バスは ここまでですか
+summary_zh_tw: 米娜確認老巴士到這裡就終點，照工作人員指的方向換到繼續開的車。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: この
+  reading: この
+  romaji: kono
+  lemma: 此の
+  translation_zh_tw: 這班、這個
+  scene_id: s02
+  spans:
+  - text: この
+    romaji: kono
+- surface: バス
+  reading: バス
+  romaji: basu
+  lemma: バス
+  translation_zh_tw: 巴士
+  scene_id: s02
+  spans:
+  - text: バス
+    romaji: basu
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: 此処
+  translation_zh_tw: 這裡
+  scene_id: s01
+  spans:
+  - text: ここ
+    romaji: koko
+- surface: まで
+  reading: まで
+  romaji: made
+  lemma: まで
+  translation_zh_tw: 到、直到
+  scene_id: s02
+  spans:
+  - text: まで
+    romaji: made
+- surface: あちら
+  reading: あちら
+  romaji: achira
+  lemma: あちら
+  translation_zh_tw: 那邊
+  scene_id: s05
+  spans:
+  - text: あちら
+    romaji: achira
+lexical_exceptions:
+- lemma: あちら
+  reason: 箭頭和另一邊的綠色巴士支持方向。
+  supporting_scene_ids:
+  - s05
+- lemma: どうぞ
+  reason: 工作人員在已打開的車門旁示意上車。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/S0247/s01.webp
+  visual_zh_tw: 橘黃色巴士開進小站，在有深色方形標牌的位置停下。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Small fictional regional bus terminal. Ochre
+    bus arrives at final terminal, its cream practice sign pairs small bus icon with large dark SQUARE stop symbol.
+    Continuing green shuttle has an ARROW pointing forward. No text, digits or real vehicle details; stopped until
+    public trip resumes. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Bright side window profile, Mina sits inside an ochre shuttle looking at open station architecture
+    and stark standalone square sign at end of driveway, bus stopped at stop, no other signs.
+  continuity:
+    characters:
+    - mina
+    location: Small fictional regional bus terminal. Ochre bus arrives at final terminal, its cream practice sign
+      pairs small bus icon with large dark SQUARE stop symbol. Continuing green shuttle has an ARROW pointing forward.
+      No text, digits or real vehicle details; stopped until public trip resumes.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: ここですね。
+    romaji: koko desune.
+    translation_zh_tw: 就是這裡吧。
+- id: s02
+  image: images/S0247/s02.webp
+  visual_zh_tw: 米娜在停妥的橘黃色巴士門邊問司機，司機指著方形標牌。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Small fictional regional bus terminal. Ochre
+    bus arrives at final terminal, its cream practice sign pairs small bus icon with large dark SQUARE stop symbol.
+    Continuing green shuttle has an ARROW pointing forward. No text, digits or real vehicle details; stopped until
+    public trip resumes. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Stopped ochre shuttle curbside, female driver Yuki in teal uniform shows square sign, Mina asks while
+    standing by door out of traffic. Single square symbol, nothing else.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Small fictional regional bus terminal. Ochre bus arrives at final terminal, its cream practice sign
+      pairs small bus icon with large dark SQUARE stop symbol. Continuing green shuttle has an ARROW pointing forward.
+      No text, digits or real vehicle details; stopped until public trip resumes.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このバスはここまでですか。
+    romaji: kono basu wa koko made desu ka.
+    translation_zh_tw: 這班巴士只到這裡嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、ここまでです。
+    romaji: hai, koko made desu.
+    translation_zh_tw: 對，只到這裡。
+- id: s03
+  image: images/S0247/s03.webp
+  visual_zh_tw: 健先下車，從人行道看見那輛巴士前面沒有再開的方向箭頭。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Small fictional regional bus terminal. Ochre
+    bus arrives at final terminal, its cream practice sign pairs small bus icon with large dark SQUARE stop symbol.
+    Continuing green shuttle has an ARROW pointing forward. No text, digits or real vehicle details; stopped until
+    public trip resumes. Soft daylight in a fictional story. Ken, adult Japanese companion with short black hair
+    and a slate-blue sweater. Reverse public path from end of ochre bus, huge dark square sign on post directly
+    above pale front corner, terminal curb concrete ends in green planting safely apart, Ken looking at final marker.
+  continuity:
+    characters:
+    - ken
+    location: Small fictional regional bus terminal. Ochre bus arrives at final terminal, its cream practice sign
+      pairs small bus icon with large dark SQUARE stop symbol. Continuing green shuttle has an ARROW pointing forward.
+      No text, digits or real vehicle details; stopped until public trip resumes.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: ここまでですね。
+    romaji: koko made desune.
+    translation_zh_tw: 只到這裡吧。
+- id: s04
+  image: images/S0247/s04.webp
+  visual_zh_tw: 在詢問桌旁有兩幅小圖：黑方塊對應橘黃車，箭頭對應繼續走的綠車。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Small fictional regional bus terminal. Ochre
+    bus arrives at final terminal, its cream practice sign pairs small bus icon with large dark SQUARE stop symbol.
+    Continuing green shuttle has an ARROW pointing forward. No text, digits or real vehicle details; stopped until
+    public trip resumes. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Side high close of two distinct practice cards: ochre bus with dark square at right end on left card,
+    green bus with forward arrow on right card, Mina and Yuki study.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Small fictional regional bus terminal. Ochre bus arrives at final terminal, its cream practice sign
+      pairs small bus icon with large dark SQUARE stop symbol. Continuing green shuttle has an ARROW pointing forward.
+      No text, digits or real vehicle details; stopped until public trip resumes.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このバスはここまでですか。
+    romaji: kono basu wa koko made desu ka.
+    translation_zh_tw: 這班巴士只到這裡嗎？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、ここまでです。
+    romaji: hai, koko made desu.
+    translation_zh_tw: 對，只到這裡。
+- id: s05
+  image: images/S0247/s05.webp
+  visual_zh_tw: 從小站中間，米娜看到另一邊已停著一輛有箭頭的綠色巴士。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Small fictional regional bus terminal. Ochre
+    bus arrives at final terminal, its cream practice sign pairs small bus icon with large dark SQUARE stop symbol.
+    Continuing green shuttle has an ARROW pointing forward. No text, digits or real vehicle details; stopped until
+    public trip resumes. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Wide terminal
+    turnaround with ochre bus and square marker left, green parked shuttle with white forward arrow right, clear
+    separation enclosures and safe plaza in front.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Small fictional regional bus terminal. Ochre bus arrives at final terminal, its cream practice sign
+      pairs small bus icon with large dark SQUARE stop symbol. Continuing green shuttle has an ARROW pointing forward.
+      No text, digits or real vehicle details; stopped until public trip resumes.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: あちら
+      romaji: achira
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あちらのバスです。
+    romaji: achira no basu desu.
+    translation_zh_tw: 是那邊那班巴士。
+- id: s06
+  image: images/S0247/s06.webp
+  visual_zh_tw: 健手上的卡只畫著橘黃巴士和方塊，米娜問完再看綠車。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Small fictional regional bus terminal. Ochre
+    bus arrives at final terminal, its cream practice sign pairs small bus icon with large dark SQUARE stop symbol.
+    Continuing green shuttle has an ARROW pointing forward. No text, digits or real vehicle details; stopped until
+    public trip resumes. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Tight waist-to-head
+    angle, Ken holds actual printed square with ochre shuttle pictogram on cream card, Mina gestures low toward
+    old ochre bus parked behind him, green new bus off at opposite end.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Small fictional regional bus terminal. Ochre bus arrives at final terminal, its cream practice sign
+      pairs small bus icon with large dark SQUARE stop symbol. Continuing green shuttle has an ARROW pointing forward.
+      No text, digits or real vehicle details; stopped until public trip resumes.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このバスはここまでですか。
+    romaji: kono basu wa koko made desu ka.
+    translation_zh_tw: 這班巴士只到這裡嗎？
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、ここまでです。
+    romaji: hai, koko made desu.
+    translation_zh_tw: 對，只到這裡。
+- id: s07
+  image: images/S0247/s07.webp
+  visual_zh_tw: 米娜和健走到綠色巴士旁，向司機問是不是停在這裡就結束。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Small fictional regional bus terminal. Ochre
+    bus arrives at final terminal, its cream practice sign pairs small bus icon with large dark SQUARE stop symbol.
+    Continuing green shuttle has an ARROW pointing forward. No text, digits or real vehicle details; stopped until
+    public trip resumes. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Yuki, adult
+    Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Gentle side perspective
+    beside parked green shuttle, crisp forward arrow above entrance, Yuki as generic station attendant on sidewalk
+    says no, Mina and Ken ask from safe pavement.
+  continuity:
+    characters:
+    - mina
+    - ken
+    - yuki
+    location: Small fictional regional bus terminal. Ochre bus arrives at final terminal, its cream practice sign
+      pairs small bus icon with large dark SQUARE stop symbol. Continuing green shuttle has an ARROW pointing forward.
+      No text, digits or real vehicle details; stopped until public trip resumes.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このバスはここまでですか。
+    romaji: kono basu wa koko made desu ka.
+    translation_zh_tw: 這班巴士只到這裡嗎？
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: いいえ。
+      romaji: iie.
+    spoken: いいえ。
+    romaji: iie.
+    translation_zh_tw: 不是。
+- id: s08
+  image: images/S0247/s08.webp
+  visual_zh_tw: 等綠色巴士開門後，工作人員請他們上車。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Small fictional regional bus terminal. Ochre
+    bus arrives at final terminal, its cream practice sign pairs small bus icon with large dark SQUARE stop symbol.
+    Continuing green shuttle has an ARROW pointing forward. No text, digits or real vehicle details; stopped until
+    public trip resumes. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Distinct low angle of safely
+    stationary green shuttle with its forward arrow and doors open invitingly, Yuki directs group from clear sidewalk,
+    couple approaches calmly.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    - ken
+    location: Small fictional regional bus terminal. Ochre bus arrives at final terminal, its cream practice sign
+      pairs small bus icon with large dark SQUARE stop symbol. Continuing green shuttle has an ARROW pointing forward.
+      No text, digits or real vehicle details; stopped until public trip resumes.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: yuki
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 請上車。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
+- id: s09
+  image: images/S0247/s09.webp
+  visual_zh_tw: 坐到綠色巴士上後，米娜從窗戶看見原來的橘黃色巴士還在終點站。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Small fictional regional bus terminal. Ochre
+    bus arrives at final terminal, its cream practice sign pairs small bus icon with large dark SQUARE stop symbol.
+    Continuing green shuttle has an ARROW pointing forward. No text, digits or real vehicle details; stopped until
+    public trip resumes. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Last gentle passenger view Mina in green shuttle seat belted where present, through glass
+    a separate ochre parked bus with dark square stop sign stays behind terminal, high enough contrast.
+  continuity:
+    characters:
+    - mina
+    location: Small fictional regional bus terminal. Ochre bus arrives at final terminal, its cream practice sign
+      pairs small bus icon with large dark SQUARE stop symbol. Continuing green shuttle has an ARROW pointing forward.
+      No text, digits or real vehicle details; stopped until public trip resumes.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: でした。
+      romaji: deshita.
+    spoken: ここまででした。
+    romaji: koko made deshita.
+    translation_zh_tw: 剛才那班只到這裡。
