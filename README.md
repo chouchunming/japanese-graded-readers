@@ -1,9 +1,11 @@
 # Japanese Graded Readers
 
-This private pilot builds an original, reproducible Japanese graded-reader audiobook library.
-The first production unit is `batch-0001`: ten adult-friendly Level 0A books designed for complete
-beginners. The longer program is designed to grow toward thousands of original graded readers and
-eventually bridge books and short novels.
+This project builds an original, reproducible Japanese graded-reader audiobook library. It started
+with ten Level 0A books for adult beginners in `batch-0001`. The library also includes Level Start
+and Level 0B books, plus travel and skiing specials.
+
+To build your own series, give your AI agent the [graded-reader handoff](docs/handoff.md). It covers
+the first book, the review and production process, and what to adapt for another language.
 
 ## Library
 
@@ -188,12 +190,17 @@ state.
 | `audio_qc_passed` | VOICEVOX technical audio, pacing, role, and provenance checks passed; pronunciation correctness is not implied. |
 | `preview_rendered` | A complete preview video exists for review. |
 | `final_qc_passed` | Final audio/video/subtitle and rights checks passed. |
-| `github_recorded` | The private GitHub checkpoint and metadata were read back successfully. |
+| `github_recorded` | The GitHub checkpoint and metadata were read back successfully. |
 | `youtube_unlisted` | YouTube confirmed the uploaded item is unlisted by remote read-back. |
 | `youtube_public` | YouTube confirmed the uploaded item is public by remote read-back. |
 
 State transitions are sequential and evidence-backed through `github_recorded`, then branch to
 either `youtube_unlisted` or `youtube_public` according to the owner-authorized visibility. A
-changed canonical input invalidates every dependent downstream state. GitHub must remain private,
-and the selected YouTube state must be confirmed by remote read-back. If either setting cannot be
-confirmed from the remote service, publication fails closed.
+changed canonical input invalidates every dependent downstream state. Verify the authorized GitHub
+repository and the selected YouTube state by remote read-back before recording publication.
+
+## License
+
+The repository's original code and materials are available under the [MIT License](LICENSE),
+copyright 2026 Vincent Chou. Bundled third-party materials and external tools follow the terms
+listed in [Third-party notices](THIRD_PARTY_NOTICES.md).

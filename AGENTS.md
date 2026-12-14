@@ -1,5 +1,8 @@
 # Repository working agreement
 
+Use the [graded-reader handoff](docs/handoff.md) when starting a new series or adapting the workflow
+to another language.
+
 ## Power protection on macOS
 
 - Run every test, evaluation, build, schema export, lock, lint, typecheck, render, or other task
@@ -24,9 +27,10 @@
 
 - Never commit MP4, WAV, OAuth tokens, client secrets, engine binaries, or uncompressed source
   imagery. Record external assets by stable logical name, relative URI, and SHA-256.
-- GitHub must remain private. YouTube items must remain unlisted unless the owner explicitly
-  authorizes another visibility. Fail closed if either privacy setting cannot be verified by
-  remote read-back.
+- The public GitHub repository is licensed under MIT. Verify the repository and its visibility
+  before pushing owner-authorized changes, and get explicit authorization before changing visibility.
+- YouTube uploads use unlisted visibility unless the owner explicitly authorizes another setting.
+  Verify the target channel and the authorized visibility by remote read-back.
 - Preserve unrelated user changes. Never overwrite a different-hash artifact or use destructive
   Git commands to clear work that is not yours.
 
