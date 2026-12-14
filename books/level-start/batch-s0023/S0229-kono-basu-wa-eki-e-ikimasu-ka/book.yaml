@@ -1,0 +1,510 @@
+schema_version: 3
+id: S0229
+batch: batch-s0023
+level: Start
+slug: kono-basu-wa-eki-e-ikimasu-ka
+title: この バスは えきへ いきますか
+summary_zh_tw: 米娜要去電車站，先向司機確認有紫色電車圖案的巴士。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: バス
+  reading: バス
+  romaji: basu
+  lemma: バス
+  translation_zh_tw: 巴士
+  scene_id: s02
+  spans:
+  - text: バス
+    romaji: basu
+- surface: えき
+  reading: えき
+  romaji: eki
+  lemma: 駅
+  translation_zh_tw: 車站
+  scene_id: s01
+  spans:
+  - text: えき
+    romaji: eki
+- surface: この
+  reading: この
+  romaji: kono
+  lemma: 此の
+  translation_zh_tw: 這班、這個
+  scene_id: s02
+  spans:
+  - text: この
+    romaji: kono
+- surface: いきます
+  reading: いきます
+  romaji: ikimasu
+  lemma: 行く
+  translation_zh_tw: 前往、有到
+  scene_id: s04
+  spans:
+  - text: いきます
+    romaji: ikimasu
+- surface: おなじ
+  reading: おなじ
+  romaji: onaji
+  lemma: 同じ
+  translation_zh_tw: 一樣
+  scene_id: s05
+  spans:
+  - text: おなじ
+    romaji: onaji
+lexical_exceptions:
+- lemma: いく
+  reason: 旅客根據目的地或巴士圖案確認去向。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: あちら
+  reason: 健指著有電車圖案的淡紫色巴士。
+  supporting_scene_ids:
+  - s03
+- lemma: みえる
+  reason: 從巴士車窗能看到車站旁的電車。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/S0229/s01.webp
+  visual_zh_tw: 米娜在廣場的小桌看兩種圖案，手裡拿著有電車圖案的旅行卡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. A fictional town shuttle square. Station shuttle
+    always muted lavender with a simple white train pictogram on windshield board. River shuttle always butter yellow
+    with blue wave pictogram. All buses parked for boarding and conversation, no readable marks. Soft daylight in
+    a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult
+    Japanese companion with short black hair and a slate-blue sweater. Small traveler shelter beside city shuttle
+    plaza, Mina studies card with white train pictogram on a purple block; pair of destination stickers station
+    train and river wave on desk, Ken beside.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: A fictional town shuttle square. Station shuttle always muted lavender with a simple white train pictogram
+      on windshield board. River shuttle always butter yellow with blue wave pictogram. All buses parked for boarding
+      and conversation, no readable marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: えき
+      romaji: eki
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: えきへいきます。
+    romaji: eki e ikimasu.
+    translation_zh_tw: 我要去車站。
+- id: s02
+  image: images/S0229/s02.webp
+  visual_zh_tw: 黃色巴士先停在廣場，擋風玻璃上貼著藍色水波圖案。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. A fictional town shuttle square. Station shuttle
+    always muted lavender with a simple white train pictogram on windshield board. River shuttle always butter yellow
+    with blue wave pictogram. All buses parked for boarding and conversation, no readable marks. Soft daylight in
+    a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult
+    Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Macro street-level, stationary
+    cream/yellow shuttle with large clean blue river wave icon on windshield, its driver Yuki in teal blazer beside
+    open door, Mina asks from sidewalk.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: A fictional town shuttle square. Station shuttle always muted lavender with a simple white train pictogram
+      on windshield board. River shuttle always butter yellow with blue wave pictogram. All buses parked for boarding
+      and conversation, no readable marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: えき
+      romaji: eki
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: いきます
+      romaji: ikimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このバスはえきへいきますか。
+    romaji: kono basu wa eki e ikimasu ka.
+    translation_zh_tw: 這班巴士有到車站嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: いいえ。
+      romaji: iie.
+    spoken: いいえ。
+    romaji: iie.
+    translation_zh_tw: 沒有。
+- id: s03
+  image: images/S0229/s03.webp
+  visual_zh_tw: 黃色和淡紫色巴士並排，健指向淡紫色巴士的電車圖案。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. A fictional town shuttle square. Station shuttle
+    always muted lavender with a simple white train pictogram on windshield board. River shuttle always butter yellow
+    with blue wave pictogram. All buses parked for boarding and conversation, no readable marks. Soft daylight in
+    a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult
+    Japanese companion with short black hair and a slate-blue sweater. Clear wide line up, yellow river bus on left
+    with wave, lavender station bus on right with white train sign; Ken’s single gesture points right to exact station
+    bus, Mina beside with card.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: A fictional town shuttle square. Station shuttle always muted lavender with a simple white train pictogram
+      on windshield board. River shuttle always butter yellow with blue wave pictogram. All buses parked for boarding
+      and conversation, no readable marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: あちら
+      romaji: achira
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あちらのバスです。
+    romaji: achira no basu desu.
+    translation_zh_tw: 是那邊那班巴士。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s04
+  image: images/S0229/s04.webp
+  visual_zh_tw: 淡紫色巴士已停好，米娜拿著卡片和司機確認。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. A fictional town shuttle square. Station shuttle
+    always muted lavender with a simple white train pictogram on windshield board. River shuttle always butter yellow
+    with blue wave pictogram. All buses parked for boarding and conversation, no readable marks. Soft daylight in
+    a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult
+    Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Close standing sideways
+    stationary lavender shuttle entry, crisp white train icon displayed in window at shoulder height, Yuki with
+    open palm and Mina shows purple train card in one hand.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: A fictional town shuttle square. Station shuttle always muted lavender with a simple white train pictogram
+      on windshield board. River shuttle always butter yellow with blue wave pictogram. All buses parked for boarding
+      and conversation, no readable marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: えき
+      romaji: eki
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: いきます
+      romaji: ikimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このバスはえきへいきますか。
+    romaji: kono basu wa eki e ikimasu ka.
+    translation_zh_tw: 這班巴士有到車站嗎？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: はい、いきます。
+    romaji: hai, ikimasu.
+    translation_zh_tw: 有到。
+- id: s05
+  image: images/S0229/s05.webp
+  visual_zh_tw: 米娜手上的小卡和車上的圖案一致，健也走近看。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. A fictional town shuttle square. Station shuttle
+    always muted lavender with a simple white train pictogram on windshield board. River shuttle always butter yellow
+    with blue wave pictogram. All buses parked for boarding and conversation, no readable marks. Soft daylight in
+    a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult
+    Japanese companion with short black hair and a slate-blue sweater. Side detail showing isolated hand holding
+    pale purple train pictogram card against near identical exact train icon in lavender shuttle fixed window; Ken's
+    profile in left border, no driver.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: A fictional town shuttle square. Station shuttle always muted lavender with a simple white train pictogram
+      on windshield board. River shuttle always butter yellow with blue wave pictogram. All buses parked for boarding
+      and conversation, no readable marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: おなじ
+      romaji: onaji
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おなじです。
+    romaji: onaji desu.
+    translation_zh_tw: 圖案一樣。
+- id: s06
+  image: images/S0229/s06.webp
+  visual_zh_tw: 在淡紫色巴士的車門旁，健站在人行道上向工作人員確認。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. A fictional town shuttle square. Station shuttle
+    always muted lavender with a simple white train pictogram on windshield board. River shuttle always butter yellow
+    with blue wave pictogram. All buses parked for boarding and conversation, no readable marks. Soft daylight in
+    a fictional story. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with
+    short black hair, dark teal apron and ivory shirt. Fresh view from platform facing parked lavender bus head
+    on, train pictogram in central cream window panel; Ken addresses teal blazer worker from safe low curb while
+    Mina stands left.
+  continuity:
+    characters:
+    - ken
+    - mina
+    - yuki
+    location: A fictional town shuttle square. Station shuttle always muted lavender with a simple white train pictogram
+      on windshield board. River shuttle always butter yellow with blue wave pictogram. All buses parked for boarding
+      and conversation, no readable marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: えき
+      romaji: eki
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: いきます
+      romaji: ikimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このバスはえきへいきますか。
+    romaji: kono basu wa eki e ikimasu ka.
+    translation_zh_tw: 這班巴士有到車站嗎？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 有。
+- id: s07
+  image: images/S0229/s07.webp
+  visual_zh_tw: 坐在淡紫色巴士內，能從車窗看到車站外停著的電車。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. A fictional town shuttle square. Station shuttle
+    always muted lavender with a simple white train pictogram on windshield board. River shuttle always butter yellow
+    with blue wave pictogram. All buses parked for boarding and conversation, no readable marks. Soft daylight in
+    a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Sunlit interior
+    facing out from Mina’s row, through clean wide side window a green train is visibly parked beyond lights, no
+    extra road signs.
+  continuity:
+    characters:
+    - mina
+    location: A fictional town shuttle square. Station shuttle always muted lavender with a simple white train pictogram
+      on windshield board. River shuttle always butter yellow with blue wave pictogram. All buses parked for boarding
+      and conversation, no readable marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: でんしゃ
+      romaji: densha
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: みえます。
+      romaji: miemasu.
+    spoken: でんしゃがみえます。
+    romaji: densha ga miemasu.
+    translation_zh_tw: 看得到電車。
+- id: s08
+  image: images/S0229/s08.webp
+  visual_zh_tw: 抵達車站時，米娜在車門旁再確認一次，司機指著玻璃後方的電車。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. A fictional town shuttle square. Station shuttle
+    always muted lavender with a simple white train pictogram on windshield board. River shuttle always butter yellow
+    with blue wave pictogram. All buses parked for boarding and conversation, no readable marks. Soft daylight in
+    a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult
+    Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. At destination stop, lavender bus parked with open doors, Yuki
+    stands in doorway indicating train roof behind station glass, Mina on safe sidewalk with bag, Ken farther back.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    - ken
+    location: A fictional town shuttle square. Station shuttle always muted lavender with a simple white train pictogram
+      on windshield board. River shuttle always butter yellow with blue wave pictogram. All buses parked for boarding
+      and conversation, no readable marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: えき
+      romaji: eki
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: いきます
+      romaji: ikimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このバスはえきへいきますか。
+    romaji: kono basu wa eki e ikimasu ka.
+    translation_zh_tw: 這班巴士有到車站嗎？
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: えき
+      romaji: eki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、えきです。
+    romaji: hai, eki desu.
+    translation_zh_tw: 對，這裡是車站。
+- id: s09
+  image: images/S0229/s09.webp
+  visual_zh_tw: 兩人走進車站，在玻璃後看著淡紫色巴士。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. A fictional town shuttle square. Station shuttle
+    always muted lavender with a simple white train pictogram on windshield board. River shuttle always butter yellow
+    with blue wave pictogram. All buses parked for boarding and conversation, no readable marks. Soft daylight in
+    a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult
+    Japanese companion with short black hair and a slate-blue sweater. Bright closing inside fictional station,
+    Mina and Ken walk under quiet entry overhang, lavender shuttle can be seen parked in plaza outside over one
+    shoulder, no other logos.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: A fictional town shuttle square. Station shuttle always muted lavender with a simple white train pictogram
+      on windshield board. River shuttle always butter yellow with blue wave pictogram. All buses parked for boarding
+      and conversation, no readable marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

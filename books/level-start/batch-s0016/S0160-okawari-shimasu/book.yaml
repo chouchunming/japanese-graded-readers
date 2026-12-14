@@ -1,0 +1,494 @@
+schema_version: 3
+id: S0160
+level: Start
+batch: batch-s0016
+slug: okawari-shimasu
+title: おかわり します
+summary_zh_tw: 吃完一份後想再來一點，先看空碗或空杯，再看重新盛進來的飯、湯、茶和優格。
+speakers:
+- narrator
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: おかわり
+  reading: おかわり
+  romaji: okawari
+  lemma: お代わり
+  translation_zh_tw: 再來一份
+  scene_id: s02
+  spans:
+  - text: おかわり
+    romaji: okawari
+    space_after: false
+- surface: します
+  reading: します
+  romaji: shimasu
+  lemma: する
+  translation_zh_tw: 做
+  scene_id: s02
+  spans:
+  - text: します
+    romaji: shimasu
+    space_after: false
+- surface: ごはん
+  reading: ごはん
+  romaji: gohan
+  lemma: ご飯
+  translation_zh_tw: 飯
+  scene_id: s02
+  spans:
+  - text: ごはん
+    romaji: gohan
+    space_after: false
+- surface: お茶
+  reading: おちゃ
+  romaji: ocha
+  lemma: お茶
+  translation_zh_tw: 茶
+  scene_id: s06
+  spans:
+  - text: お茶
+    romaji: ocha
+    space_after: false
+    reading: おちゃ
+- surface: もうすこし
+  reading: もうすこし
+  romaji: mō sukoshi
+  lemma: もう少し
+  translation_zh_tw: 再一點
+  scene_id: s08
+  spans:
+  - text: もう
+    romaji: mō
+    space_after: true
+  - text: すこし
+    romaji: sukoshi
+    space_after: false
+lexical_exceptions:
+- lemma: おかわり
+  reason: 四次吃到剩空盤後的追加。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: スープ
+  reason: 先空湯碗、後補湯。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+- lemma: お茶
+  reason: 前後同一小杯。
+  supporting_scene_ids:
+  - s06
+  - s07
+- lemma: ヨーグルト
+  reason: 添一匙在用過的小碗裡。
+  supporting_scene_ids:
+  - s08
+  - s09
+- lemma: すこし
+  reason: 最後再加一小份。
+  supporting_scene_ids:
+  - s08
+  - s09
+scenes:
+- id: s01
+  image: images/S0160/s01.webp
+  visual_zh_tw: 米娜的白飯碗快空了，米飯鍋在桌邊。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics,
+    oak, warm paper lighting. Near-empty rice bowl in front of Mina at lunch, clean small serving pot on center of table.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ごはん
+      romaji: Gohan
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ごはんです。
+    romaji: Gohan desu.
+    translation_zh_tw: 是飯。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: すこし
+      romaji: sukoshi
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: もうすこしです。
+    romaji: Mō sukoshi desu.
+    translation_zh_tw: 只剩一點了。
+- id: s02
+  image: images/S0160/s02.webp
+  visual_zh_tw: 米娜把空飯碗放到飯鍋旁，用飯匙再盛一點。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics,
+    oak, warm paper lighting. Mina scoops a second small serving of rice into the same bowl, relaxed normal hand proportions.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: おかわり
+      romaji: Okawari
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+      space_after: false
+    spoken: おかわりします。
+    romaji: Okawari shimasu.
+    translation_zh_tw: 我再添一點。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: ごはん
+      romaji: Gohan
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ごはんです。
+    romaji: Gohan desu.
+    translation_zh_tw: 是飯。
+- id: s03
+  image: images/S0160/s03.webp
+  visual_zh_tw: 優希的湯碗已空，旁邊還有盛湯的小壺。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics,
+    oak, warm paper lighting. A different used soup bowl and small nearly full soup pot, Yuki sitting at left.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: スープ
+      romaji: Sūpu
+      space_after: true
+      reading: すーぷ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: すーぷです。
+    romaji: Sūpu desu.
+    translation_zh_tw: 這是湯。
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: まだ
+      romaji: Mada
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: まだあります。
+    romaji: Mada arimasu.
+    translation_zh_tw: 還有。
+- id: s04
+  image: images/S0160/s04.webp
+  visual_zh_tw: 優希捧著空湯碗，健在桌子另一側替她盛湯。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese man, short black hair, dark blue knit top and calm expression.
+    A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting. At mid angle
+    Ken adds a ladle of soup to Yuki's original used bowl, attached hands clearly separated.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese man, short black hair, dark blue knit top and calm expression.
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: おかわり
+      romaji: Okawari
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+      space_after: false
+    spoken: おかわりします。
+    romaji: Okawari shimasu.
+    translation_zh_tw: 我再來一點。
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 好。
+- id: s05
+  image: images/S0160/s05.webp
+  visual_zh_tw: 鏡頭靠近，原來的湯碗又盛了一點湯。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional Japanese apartment kitchen and casual
+    communal dining nook; cream ceramics, oak, warm paper lighting. Same soup bowl now with shallow refill and spoon beside it,
+    no figures.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: スープ
+      romaji: Sūpu
+      space_after: true
+      reading: すーぷ
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: すーぷがあります。
+    romaji: Sūpu ga arimasu.
+    translation_zh_tw: 碗裡又有湯了。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: あたたかい
+      romaji: Atatakai
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あたたかいです。
+    romaji: Atatakai desu.
+    translation_zh_tw: 是熱的。
+- id: s06
+  image: images/S0160/s06.webp
+  visual_zh_tw: 午後健把空茶杯放回木托盤，優希提起茶壺。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Ken, adult Japanese man, short black hair, dark blue
+    knit top and calm expression. Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting. Afternoon
+    Ken with his used empty tea cup, Yuki lifts ceramic teapot ready for another pour.
+  continuity:
+    characters:
+    - ken
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Ken, adult Japanese man, short black hair, dark blue knit top and calm expression.
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: おかわり
+      romaji: Okawari
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+      space_after: false
+    spoken: おかわりします。
+    romaji: Okawari shimasu.
+    translation_zh_tw: 我再來一杯。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: お茶
+      romaji: Ocha
+      space_after: true
+      reading: おちゃ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: おちゃです。
+    romaji: Ocha desu.
+    translation_zh_tw: 我再喝茶。
+- id: s07
+  image: images/S0160/s07.webp
+  visual_zh_tw: 從桌側看，同一小杯裡已有半杯茶。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional Japanese apartment kitchen and casual
+    communal dining nook; cream ceramics, oak, warm paper lighting. Close same teacup half filled with amber tea, ceramic teapot
+    remains behind.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: お茶
+      romaji: Ocha
+      space_after: true
+      reading: おちゃ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: おちゃです。
+    romaji: Ocha desu.
+    translation_zh_tw: 是茶。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ここにあります。
+    romaji: Koko ni arimasu.
+    translation_zh_tw: 茶在杯裡。
+- id: s08
+  image: images/S0160/s08.webp
+  visual_zh_tw: 傍晚米娜拿著用過的小碗，再添一匙白優格。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics,
+    oak, warm paper lighting. Mina adds one small spoon of white yogurt to her used dessert bowl, plain table and clear action.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: おかわり
+      romaji: Okawari
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+      space_after: false
+    spoken: おかわりします。
+    romaji: Okawari shimasu.
+    translation_zh_tw: 我再來一點。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: すこし
+      romaji: sukoshi
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: もうすこしです。
+    romaji: Mō sukoshi desu.
+    translation_zh_tw: 再多一點就好。
+- id: s09
+  image: images/S0160/s09.webp
+  visual_zh_tw: 白優格只添了小小一份，米娜把湯匙放到碗邊。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics,
+    oak, warm paper lighting. Final close of small second serving of white yogurt in used dessert bowl, spoon to one side.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ヨーグルト
+      romaji: Yōguruto
+      space_after: true
+      reading: よーぐると
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: よーぐるとです。
+    romaji: Yōguruto desu.
+    translation_zh_tw: 是優格。
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: すこし
+      romaji: sukoshi
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: もうすこしです。
+    romaji: Mō sukoshi desu.
+    translation_zh_tw: 我只再添一點。

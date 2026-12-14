@@ -1,0 +1,472 @@
+schema_version: 3
+id: S0232
+batch: batch-s0024
+level: Start
+slug: hoteru-made-onegaishimasu
+title: ホテルまで おねがいします
+summary_zh_tw: 米娜向司機說想去旅館，並用印著藍色遮雨棚的照片確認目的地。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: ホテル
+  reading: ホテル
+  romaji: hoteru
+  lemma: ホテル
+  translation_zh_tw: 旅館
+  scene_id: s01
+  spans:
+  - text: ホテル
+    romaji: hoteru
+- surface: まで
+  reading: まで
+  romaji: made
+  lemma: まで
+  translation_zh_tw: 到、直到
+  scene_id: s02
+  spans:
+  - text: まで
+    romaji: made
+- surface: おねがい
+  reading: おねがい
+  romaji: onegai
+  lemma: お願い
+  translation_zh_tw: 請求
+  scene_id: s02
+  spans:
+  - text: おねがい
+    romaji: onegai
+- surface: どっち
+  reading: どっち
+  romaji: docchi
+  lemma: どっち
+  translation_zh_tw: 哪一個
+  scene_id: s03
+  spans:
+  - text: どっち
+    romaji: docchi
+- surface: おなじ
+  reading: おなじ
+  romaji: onaji
+  lemma: 同じ
+  translation_zh_tw: 一樣
+  scene_id: s08
+  spans:
+  - text: おなじ
+    romaji: onaji
+lexical_exceptions:
+- lemma: おねがいします
+  reason: 旅客和同伴練習或把旅館照片出示給停車中的司機。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+- lemma: ホテル
+  reason: 有藍色遮雨棚和床形標誌的虛構旅館。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s06
+  - s07
+- lemma: どっち
+  reason: 在兩張地點照中選擇旅館。
+  supporting_scene_ids:
+  - s03
+scenes:
+- id: s01
+  image: images/S0232/s01.webp
+  visual_zh_tw: 在計程車候車亭，米娜從包包拿出有藍色遮雨棚的旅館照片，和健先練習怎麼說。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with cobalt-blue
+    awning and stylized golden bed pictogram at entry. Taxi orange brown with cream roof lamp, authentic adult perspective
+    and no signage or personal data. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob,
+    mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    Curb shelter close shot, Mina shows a square invented hotel façade photo with clearly cobalt awning and small
+    golden bed pictogram, blank margins, never real address. Ken beside her.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese hotel with cobalt-blue awning and stylized golden bed pictogram at entry. Taxi
+      orange brown with cream roof lamp, authentic adult perspective and no signage or personal data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: え
+      romaji: e
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ホテルのえです。
+    romaji: hoteru no e desu.
+    translation_zh_tw: 這是旅館的圖片。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: ホテルまでおねがいします。
+    romaji: hoteru made onegaishimasu.
+    translation_zh_tw: 麻煩送我到旅館。
+- id: s02
+  image: images/S0232/s02.webp
+  visual_zh_tw: 停好的計程車旁，司機把車門打開，米娜說明目的地。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with cobalt-blue
+    awning and stylized golden bed pictogram at entry. Taxi orange brown with cream roof lamp, authentic adult perspective
+    and no signage or personal data. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob,
+    mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark
+    teal apron and ivory shirt. Sunny curb at city square, parked rust-colored taxi with small cream roof lamp and
+    rear door already open, Yuki female taxi driver in petrol jacket beside door, Mina shows photo politely from
+    sidewalk.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese hotel with cobalt-blue awning and stylized golden bed pictogram at entry. Taxi
+      orange brown with cream roof lamp, authentic adult perspective and no signage or personal data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: ホテルまでおねがいします。
+    romaji: hoteru made onegaishimasu.
+    translation_zh_tw: 麻煩送我到旅館。
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s03
+  image: images/S0232/s03.webp
+  visual_zh_tw: 在停著的車門旁，司機手上拿著兩張照片，米娜指著有藍棚的旅館。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with cobalt-blue
+    awning and stylized golden bed pictogram at entry. Taxi orange brown with cream roof lamp, authentic adult perspective
+    and no signage or personal data. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob,
+    mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark
+    teal apron and ivory shirt. Top view from outside parked open taxi, driver Yuki’s one palm holds two rectangular
+    small photos separated clearly, hotel cobalt awning and golden bed icon on left, plain stream and tree park
+    on right, Mina’s single fingertip indicates hotel.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese hotel with cobalt-blue awning and stylized golden bed pictogram at entry. Taxi
+      orange brown with cream roof lamp, authentic adult perspective and no signage or personal data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s03-l01
+    speaker: yuki
+    spans:
+    - text: どっち
+      romaji: docchi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どっちですか。
+    romaji: docchi desu ka.
+    translation_zh_tw: 要去哪一個地方？
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: ホテルまでおねがいします。
+    romaji: hoteru made onegaishimasu.
+    translation_zh_tw: 麻煩送我到旅館。
+- id: s04
+  image: images/S0232/s04.webp
+  visual_zh_tw: 健坐進後座，替米娜把旅館照片交給司機。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with cobalt-blue
+    awning and stylized golden bed pictogram at entry. Taxi orange brown with cream roof lamp, authentic adult perspective
+    and no signage or personal data. Soft daylight in a fictional story. Ken, adult Japanese companion with short
+    black hair and a slate-blue sweater. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Still parked
+    taxi interior across quiet backseat, Ken gently offers same cobalt-awning photo, Mina seated upright beside
+    him, driver Yuki turned slightly back only while stopped, relaxed anatomy.
+  continuity:
+    characters:
+    - ken
+    - mina
+    - yuki
+    location: Fictional Japanese hotel with cobalt-blue awning and stylized golden bed pictogram at entry. Taxi
+      orange brown with cream roof lamp, authentic adult perspective and no signage or personal data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: ken
+    spans:
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: ホテルまでおねがいします。
+    romaji: hoteru made onegaishimasu.
+    translation_zh_tw: 麻煩送我們到旅館。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s05
+  image: images/S0232/s05.webp
+  visual_zh_tw: 車子在路上，米娜從車窗看到剛才照片裡的河流和公園經過。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with cobalt-blue
+    awning and stylized golden bed pictogram at entry. Taxi orange brown with cream roof lamp, authentic adult perspective
+    and no signage or personal data. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob,
+    mustard cardigan and charcoal slacks. In calm backseat, Mina belted looking through side window at distant park
+    with small pond and two trees, her closed travel pouch beside her, parked-car request no longer happening.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel with cobalt-blue awning and stylized golden bed pictogram at entry. Taxi
+      orange brown with cream roof lamp, authentic adult perspective and no signage or personal data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: では
+      romaji: dewa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ここではありません。
+    romaji: koko dewa arimasen.
+    translation_zh_tw: 不是這裡。
+- id: s06
+  image: images/S0232/s06.webp
+  visual_zh_tw: 在車內，米娜用手指著照片上的藍色遮雨棚，給坐在旁邊的健看。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with cobalt-blue
+    awning and stylized golden bed pictogram at entry. Taxi orange brown with cream roof lamp, authentic adult perspective
+    and no signage or personal data. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob,
+    mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    Tight warm view of two adult seated travelers' hands with small cream picture of cobalt awning and bed icon,
+    no eye contact with driver, driver not actively engaged.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese hotel with cobalt-blue awning and stylized golden bed pictogram at entry. Taxi
+      orange brown with cream roof lamp, authentic adult perspective and no signage or personal data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このホテルです。
+    romaji: kono hoteru desu.
+    translation_zh_tw: 是這間旅館。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 對。
+- id: s07
+  image: images/S0232/s07.webp
+  visual_zh_tw: 到了藍色遮雨棚前，司機指著門旁的床形圖案，完成最後一次確認。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with cobalt-blue
+    awning and stylized golden bed pictogram at entry. Taxi orange brown with cream roof lamp, authentic adult perspective
+    and no signage or personal data. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob,
+    mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark
+    teal apron and ivory shirt. At safely parked taxi curb by hotel with blue awning clearly matching image and
+    golden bed pictogram, Yuki driver steps onto safe curb and gestures gently to door, Mina holding photo leaves
+    from sidewalk side only.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese hotel with cobalt-blue awning and stylized golden bed pictogram at entry. Taxi
+      orange brown with cream roof lamp, authentic adult perspective and no signage or personal data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s07-l01
+    speaker: yuki
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このホテルですか。
+    romaji: kono hoteru desu ka.
+    translation_zh_tw: 是這間旅館嗎？
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、このホテルです。
+    romaji: hai, kono hoteru desu.
+    translation_zh_tw: 對，是這間旅館。
+- id: s08
+  image: images/S0232/s08.webp
+  visual_zh_tw: 下車後，米娜把旅館照片和入口比在一起，兩邊都有同樣的藍棚。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with cobalt-blue
+    awning and stylized golden bed pictogram at entry. Taxi orange brown with cream roof lamp, authentic adult perspective
+    and no signage or personal data. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob,
+    mustard cardigan and charcoal slacks. Mina on safe hotel steps, wide blue awning above and same blue roof visible
+    in little held photo, no numbers, rust taxi softly in distance with door closed.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel with cobalt-blue awning and stylized golden bed pictogram at entry. Taxi
+      orange brown with cream roof lamp, authentic adult perspective and no signage or personal data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: おなじ
+      romaji: onaji
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おなじです。
+    romaji: onaji desu.
+    translation_zh_tw: 是一樣的。
+- id: s09
+  image: images/S0232/s09.webp
+  visual_zh_tw: 兩人拉著箱子走到藍色旅館門前，回頭向司機道謝。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with cobalt-blue
+    awning and stylized golden bed pictogram at entry. Taxi orange brown with cream roof lamp, authentic adult perspective
+    and no signage or personal data. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob,
+    mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark
+    teal apron and ivory shirt. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Warm
+    wide closing view, Mina and Ken at quiet hotel under cobalt awning and small golden bed icon, one navy suitcase
+    close, rust taxi driver acknowledges at curb in distance.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    - ken
+    location: Fictional Japanese hotel with cobalt-blue awning and stylized golden bed pictogram at entry. Taxi
+      orange brown with cream roof lamp, authentic adult perspective and no signage or personal data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

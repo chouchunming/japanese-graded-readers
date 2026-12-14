@@ -1,0 +1,475 @@
+schema_version: 3
+id: S0158
+level: Start
+batch: batch-s0016
+slug: itadakimasu
+title: いただきます
+summary_zh_tw: 早點、便當、點心與晚餐開始前，三位熟人用「いただきます」說明何時要開始吃。看得到完整的食物和接下來拿起的餐具。
+speakers:
+- narrator
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: いただきます
+  reading: いただきます
+  romaji: itadakimasu
+  lemma: いただきます
+  translation_zh_tw: 我要開動了
+  scene_id: s02
+  spans:
+  - text: いただきます
+    romaji: itadakimasu
+    space_after: false
+- surface: あさ
+  reading: あさ
+  romaji: asa
+  lemma: 朝
+  translation_zh_tw: 早上
+  scene_id: s01
+  spans:
+  - text: あさ
+    romaji: asa
+    space_after: false
+- surface: パン
+  reading: ぱん
+  romaji: pan
+  lemma: パン
+  translation_zh_tw: 麵包
+  scene_id: s01
+  spans:
+  - text: パン
+    romaji: pan
+    space_after: false
+    reading: ぱん
+- surface: おべんとう
+  reading: おべんとう
+  romaji: obentō
+  lemma: お弁当
+  translation_zh_tw: 便當
+  scene_id: s04
+  spans:
+  - text: おべんとう
+    romaji: obentō
+    space_after: false
+- surface: ごはん
+  reading: ごはん
+  romaji: gohan
+  lemma: ご飯
+  translation_zh_tw: 飯
+  scene_id: s08
+  spans:
+  - text: ごはん
+    romaji: gohan
+    space_after: false
+lexical_exceptions:
+- lemma: いただきます
+  reason: 四次食物尚完整或剛要入口時說。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: おべんとう
+  reason: 木便當盒由掀蓋到開始用餐。
+  supporting_scene_ids:
+  - s04
+  - s05
+- lemma: おやつ
+  reason: 午後點心與茶杯同桌。
+  supporting_scene_ids:
+  - s06
+  - s07
+- lemma: スープ
+  reason: 與晚餐白飯同時出現。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/S0158/s01.webp
+  visual_zh_tw: 清早的小木桌已有麵包與藍杯，米娜剛端來白盤。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics,
+    oak, warm paper lighting. Morning oak table, bread and blue cup, Mina brings white plate before first bite.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: あさ
+      romaji: Asa
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あさです。
+    romaji: Asa desu.
+    translation_zh_tw: 早上了。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+      reading: ぱん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ぱんです。
+    romaji: Pan desu.
+    translation_zh_tw: 是麵包。
+- id: s02
+  image: images/S0158/s02.webp
+  visual_zh_tw: 米娜在窗前坐好，完整麵包還放在白盤。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics,
+    oak, warm paper lighting. Mina ready to begin breakfast, chair seated, intact toast on plate, relaxed recorded moment before
+    eating.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: いただきます。
+      romaji: Itadakimasu.
+      space_after: false
+    spoken: いただきます。
+    romaji: Itadakimasu.
+    translation_zh_tw: 我要開動了。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+      reading: ぱん
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ぱんがあります。
+    romaji: Pan ga arimasu.
+    translation_zh_tw: 桌上有麵包。
+- id: s03
+  image: images/S0158/s03.webp
+  visual_zh_tw: 從桌側看，米娜拿起一片有小缺口的麵包。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics,
+    oak, warm paper lighting. Side view breakfast now started, Mina holding bread with one small bite taken, face above.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: おいしい
+      romaji: Oishii
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: おいしいです。
+    romaji: Oishii desu.
+    translation_zh_tw: 好吃。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+      reading: ぱん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ぱんです。
+    romaji: Pan desu.
+    translation_zh_tw: 是麵包。
+- id: s04
+  image: images/S0158/s04.webp
+  visual_zh_tw: 中午優希在靠牆長椅旁，打開木便當盒準備吃。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics,
+    oak, warm paper lighting. Yuki at communal bench before lunch, open fresh bento with rice and green side, utensil still on
+    table.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: いただきます。
+      romaji: Itadakimasu.
+      space_after: false
+    spoken: いただきます。
+    romaji: Itadakimasu.
+    translation_zh_tw: 我要開動了。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: おべんとう
+      romaji: Obentō
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: おべんとうです。
+    romaji: Obentō desu.
+    translation_zh_tw: 是便當。
+- id: s05
+  image: images/S0158/s05.webp
+  visual_zh_tw: 近看便當，已吃掉一小口飯，筷子在便當盒旁。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional Japanese apartment kitchen and casual
+    communal dining nook; cream ceramics, oak, warm paper lighting. Later overhead bento with small portion missing and chopsticks
+    set beside it, no people.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: おべんとう
+      romaji: Obentō
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: おべんとうです。
+    romaji: Obentō desu.
+    translation_zh_tw: 這是便當。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ごはん
+      romaji: Gohan
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ごはんがあります。
+    romaji: Gohan ga arimasu.
+    translation_zh_tw: 裡面有飯。
+- id: s06
+  image: images/S0158/s06.webp
+  visual_zh_tw: 午後健坐到小圓桌旁，一塊點心和兩杯茶已擺好。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Ken, adult Japanese man, short black hair, dark blue
+    knit top and calm expression. A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak,
+    warm paper lighting. Ken sits before one intact snack and tea on small round table, soft afternoon daylight.
+  continuity:
+    characters:
+    - ken
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Ken, adult Japanese man, short black hair, dark blue knit top and calm expression.
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: いただきます。
+      romaji: Itadakimasu.
+      space_after: false
+    spoken: いただきます。
+    romaji: Itadakimasu.
+    translation_zh_tw: 我要開動了。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: おやつ
+      romaji: Oyatsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: おやつです。
+    romaji: Oyatsu desu.
+    translation_zh_tw: 是點心。
+- id: s07
+  image: images/S0158/s07.webp
+  visual_zh_tw: 健拿起小叉子，點心已少了一角。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Ken, adult Japanese man, short black hair, dark blue
+    knit top and calm expression. A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak,
+    warm paper lighting. Ken takes a simple fork with small bite of snack, tea nearby in late afternoon.
+  continuity:
+    characters:
+    - ken
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Ken, adult Japanese man, short black hair, dark blue knit top and calm expression.
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: おやつ
+      romaji: Oyatsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: おやつです。
+    romaji: Oyatsu desu.
+    translation_zh_tw: 是點心。
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: おいしい
+      romaji: Oishii
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: おいしいです。
+    romaji: Oishii desu.
+    translation_zh_tw: 好吃。
+- id: s08
+  image: images/S0158/s08.webp
+  visual_zh_tw: 晚餐端上白飯和湯，米娜和優希面朝彼此坐下。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers
+    at home. A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+    Two adult women about to begin simple dinner, full rice bowls and soup, warm light.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: いただきます。
+      romaji: Itadakimasu.
+      space_after: false
+    spoken: いただきます。
+    romaji: Itadakimasu.
+    translation_zh_tw: 我要開動了。
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: ごはん
+      romaji: Gohan
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: スープ
+      romaji: sūpu
+      space_after: true
+      reading: すーぷ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ごはんとすーぷです。
+    romaji: Gohan to sūpu desu.
+    translation_zh_tw: 是飯和湯。
+- id: s09
+  image: images/S0158/s09.webp
+  visual_zh_tw: 暖燈下兩人拿起筷子吃起來，桌上還看得到湯。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers
+    at home. A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+    Same dinner, women eating now, bowls at top of table and warm ceiling light.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional Japanese apartment kitchen and casual communal dining nook; cream ceramics, oak, warm paper lighting.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: ごはん
+      romaji: Gohan
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ごはんです。
+    romaji: Gohan desu.
+    translation_zh_tw: 是飯。
+  - id: s09-l02
+    speaker: yuki
+    spans:
+    - text: おいしい
+      romaji: Oishii
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: おいしいです。
+    romaji: Oishii desu.
+    translation_zh_tw: 好吃。
