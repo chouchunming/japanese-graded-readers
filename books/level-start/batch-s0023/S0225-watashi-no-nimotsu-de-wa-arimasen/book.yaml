@@ -1,0 +1,507 @@
+schema_version: 3
+id: S0225
+batch: batch-s0023
+level: Start
+slug: watashi-no-nimotsu-de-wa-arimasen
+title: わたしの にもつでは ありません
+summary_zh_tw: 兩個行李箱顏色相近，米娜用行李牌上的星形分清楚哪一件才是她的。
+speakers:
+- mina
+- ken
+- yuki
+vocabulary:
+- surface: わたし
+  reading: わたし
+  romaji: watashi
+  lemma: 私
+  translation_zh_tw: 我
+  scene_id: s01
+  spans:
+  - text: わたし
+    romaji: watashi
+- surface: にもつ
+  reading: にもつ
+  romaji: nimotsu
+  lemma: 荷物
+  translation_zh_tw: 行李
+  scene_id: s02
+  spans:
+  - text: にもつ
+    romaji: nimotsu
+- surface: これ
+  reading: これ
+  romaji: kore
+  lemma: 此れ
+  translation_zh_tw: 這個
+  scene_id: s02
+  spans:
+  - text: これ
+    romaji: kore
+- surface: ちがいます
+  reading: ちがいます
+  romaji: chigaimasu
+  lemma: 違う
+  translation_zh_tw: 不同
+  scene_id: s03
+  spans:
+  - text: ちがいます
+    romaji: chigaimasu
+- surface: どっち
+  reading: どっち
+  romaji: docchi
+  lemma: どっち
+  translation_zh_tw: 哪一個
+  scene_id: s05
+  spans:
+  - text: どっち
+    romaji: docchi
+lexical_exceptions:
+- lemma: カード
+  reason: 米娜手上清楚可見行李配對卡。
+  supporting_scene_ids:
+  - s01
+- lemma: にもつ
+  reason: 同色箱用不同掛牌判別。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: ちがう
+  reason: 圓形行李牌與星形卡並列。
+  supporting_scene_ids:
+  - s03
+- lemma: どっち
+  reason: 兩件相似行李各有不同標牌。
+  supporting_scene_ids:
+  - s05
+- lemma: あれ
+  reason: 工作人員與健輪流指向較遠的箱子。
+  supporting_scene_ids:
+  - s06
+  - s08
+scenes:
+- id: s01
+  image: images/S0225/s01.webp
+  visual_zh_tw: 米娜在轉盤外，先拿出畫著黃色星星的行李卡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional baggage-claim edge, Mina’s
+    navy suitcase always has a large ochre star tag and flat dark handle. The similar case always has a large ivory
+    circle tag and rounded handle. No personal details on either case. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Framed medium close, Mina shows cream
+    luggage matching card with one large clean ochre five-point star. Visible empty distant baggage belt adds context
+    without written signage.
+  continuity:
+    characters:
+    - mina
+    location: Quiet fictional baggage-claim edge, Mina’s navy suitcase always has a large ochre star tag and flat
+      dark handle. The similar case always has a large ivory circle tag and rounded handle. No personal details
+      on either case.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: わたしのカードです。
+    romaji: watashi no kādo desu.
+    translation_zh_tw: 這是我的卡片。
+- id: s02
+  image: images/S0225/s02.webp
+  visual_zh_tw: 健看見一件有圓牌的深藍行李，先問米娜。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional baggage-claim edge, Mina’s
+    navy suitcase always has a large ochre star tag and flat dark handle. The similar case always has a large ivory
+    circle tag and rounded handle. No personal details on either case. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short
+    black hair and a slate-blue sweater. Baggage carousel side view, one navy case with large cream circle tag and
+    rounded handle, Ken’s natural open hand indicates it while Mina holds tiny star card.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional baggage-claim edge, Mina’s navy suitcase always has a large ochre star tag and flat
+      dark handle. The similar case always has a large ivory circle tag and rounded handle. No personal details
+      on either case.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s02-l01
+    speaker: ken
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これですか。
+    romaji: kore desu ka.
+    translation_zh_tw: 是這個嗎？
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: では
+      romaji: dewa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: わたしのにもつではありません。
+    romaji: watashi no nimotsu dewa arimasen.
+    translation_zh_tw: 這不是我的行李。
+- id: s03
+  image: images/S0225/s03.webp
+  visual_zh_tw: 近看圓牌和星星卡，兩個圖案不同。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional baggage-claim edge, Mina’s
+    navy suitcase always has a large ochre star tag and flat dark handle. The similar case always has a large ivory
+    circle tag and rounded handle. No personal details on either case. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Top view with rounded case handle and
+    plain cream circular tag beside one hand holding cream rectangle marked one ochre star; contrast clear, no body
+    confusion and no biometric details.
+  continuity:
+    characters:
+    - mina
+    location: Quiet fictional baggage-claim edge, Mina’s navy suitcase always has a large ochre star tag and flat
+      dark handle. The similar case always has a large ivory circle tag and rounded handle. No personal details
+      on either case.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: え
+      romaji: e
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ちがいます。
+      romaji: chigaimasu.
+    spoken: このえはちがいます。
+    romaji: kono e wa chigaimasu.
+    translation_zh_tw: 這個圖案不一樣。
+- id: s04
+  image: images/S0225/s04.webp
+  visual_zh_tw: 工作人員在服務桌旁指著圓牌箱，米娜確認那不是她的。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional baggage-claim edge, Mina’s
+    navy suitcase always has a large ochre star tag and flat dark handle. The similar case always has a large ivory
+    circle tag and rounded handle. No personal details on either case. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee
+    with short black hair, dark teal apron and ivory shirt. Warm help desk, Yuki indicates navy case with enlarged
+    cream circle tag upright beyond wood counter, Mina gently gestures open hands to politely decline while star
+    card lies on counter by Mina.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Quiet fictional baggage-claim edge, Mina’s navy suitcase always has a large ochre star tag and flat
+      dark handle. The similar case always has a large ivory circle tag and rounded handle. No personal details
+      on either case.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: これですか。
+    romaji: kore desu ka.
+    translation_zh_tw: 是這個嗎？
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: では
+      romaji: dewa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: わたしのにもつではありません。
+    romaji: watashi no nimotsu dewa arimasen.
+    translation_zh_tw: 這不是我的行李。
+- id: s05
+  image: images/S0225/s05.webp
+  visual_zh_tw: 健看見兩個深藍箱子，一個圓牌、一個星形牌，請米娜選。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional baggage-claim edge, Mina’s
+    navy suitcase always has a large ochre star tag and flat dark handle. The similar case always has a large ivory
+    circle tag and rounded handle. No personal details on either case. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short
+    black hair and a slate-blue sweater. Wide case comparison exact two similar navy cases with separate handles,
+    left with prominent cream circle tag and rounded handle, right with clear ochre star tag and flat dark handle,
+    Mina reaches toward star without touching.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional baggage-claim edge, Mina’s navy suitcase always has a large ochre star tag and flat
+      dark handle. The similar case always has a large ivory circle tag and rounded handle. No personal details
+      on either case.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s05-l01
+    speaker: ken
+    spans:
+    - text: どっち
+      romaji: docchi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どっちですか。
+    romaji: docchi desu ka.
+    translation_zh_tw: 是哪一個？
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: これです。
+    romaji: kore desu.
+    translation_zh_tw: 是這個。
+- id: s06
+  image: images/S0225/s06.webp
+  visual_zh_tw: 在箱子同樣高的角度，米娜站在轉盤外，把自己星形牌的箱子拉近，圓牌的箱子還留在另一邊。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional baggage-claim edge, Mina’s
+    navy suitcase always has a large ochre star tag and flat dark handle. The similar case always has a large ivory
+    circle tag and rounded handle. No personal details on either case. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee
+    with short black hair, dark teal apron and ivory shirt. Waist-level as Mina pulls right wheelie case bearing
+    an ochre star toward her while left cream circle case stands separated near Yuki at staff counter.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Quiet fictional baggage-claim edge, Mina’s navy suitcase always has a large ochre star tag and flat
+      dark handle. The similar case always has a large ivory circle tag and rounded handle. No personal details
+      on either case.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: yuki
+    spans:
+    - text: あれ
+      romaji: are
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: あれですか。
+    romaji: are desu ka.
+    translation_zh_tw: 是那個嗎？
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: では
+      romaji: dewa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: わたしのにもつではありません。
+    romaji: watashi no nimotsu dewa arimasen.
+    translation_zh_tw: 這不是我的行李。
+- id: s07
+  image: images/S0225/s07.webp
+  visual_zh_tw: 米娜手邊真正的行李是星形牌，她把卡片與箱子上的星形牌放在一起看。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional baggage-claim edge, Mina’s
+    navy suitcase always has a large ochre star tag and flat dark handle. The similar case always has a large ivory
+    circle tag and rounded handle. No personal details on either case. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Close detail, Mina’s hand holds cream
+    matching rectangle with bold ochre star near large ochre star luggage tag fixed to flat navy suitcase handle;
+    clean source of truth single case, two matching stars.
+  continuity:
+    characters:
+    - mina
+    location: Quiet fictional baggage-claim edge, Mina’s navy suitcase always has a large ochre star tag and flat
+      dark handle. The similar case always has a large ivory circle tag and rounded handle. No personal details
+      on either case.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: わたしのにもつです。
+    romaji: watashi no nimotsu desu.
+    translation_zh_tw: 是我的行李。
+- id: s08
+  image: images/S0225/s08.webp
+  visual_zh_tw: 健確認左邊圓牌的箱子，米娜站在自己的星形牌箱旁，顯示兩件不同。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional baggage-claim edge, Mina’s
+    navy suitcase always has a large ochre star tag and flat dark handle. The similar case always has a large ivory
+    circle tag and rounded handle. No personal details on either case. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short
+    black hair and a slate-blue sweater. Bright reverse wide view, Ken lightly indicates distant cream circle tag
+    case on left, Mina stands next to her clearly separated ochre star tag case at right, calm clean hands.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional baggage-claim edge, Mina’s navy suitcase always has a large ochre star tag and flat
+      dark handle. The similar case always has a large ivory circle tag and rounded handle. No personal details
+      on either case.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: あれ
+      romaji: are
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: あれですか。
+    romaji: are desu ka.
+    translation_zh_tw: 是那一個嗎？
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: では
+      romaji: dewa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: わたしのにもつではありません。
+    romaji: watashi no nimotsu dewa arimasen.
+    translation_zh_tw: 這不是我的行李。
+- id: s09
+  image: images/S0225/s09.webp
+  visual_zh_tw: 最後，米娜帶著星形牌的箱子離開，向幫她確認的工作人員道謝。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional baggage-claim edge, Mina’s
+    navy suitcase always has a large ochre star tag and flat dark handle. The similar case always has a large ivory
+    circle tag and rounded handle. No personal details on either case. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee
+    with short black hair, dark teal apron and ivory shirt. Warm wide closing near glass exit, Mina rolls one navy
+    case with prominent ochre star tag, Yuki in teal at background desk gives small nod, no other case.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Quiet fictional baggage-claim edge, Mina’s navy suitcase always has a large ochre star tag and flat
+      dark handle. The similar case always has a large ivory circle tag and rounded handle. No personal details
+      on either case.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

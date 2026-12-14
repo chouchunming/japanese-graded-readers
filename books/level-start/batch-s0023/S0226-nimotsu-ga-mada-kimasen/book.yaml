@@ -1,0 +1,495 @@
+schema_version: 3
+id: S0226
+batch: batch-s0023
+level: Start
+slug: nimotsu-ga-mada-kimasen
+title: にもつが まだ きません
+summary_zh_tw: 米娜看到轉盤沒有自己的行李，拿著小卡到服務桌請工作人員查看。
+speakers:
+- mina
+- ken
+- yuki
+vocabulary:
+- surface: にもつ
+  reading: にもつ
+  romaji: nimotsu
+  lemma: 荷物
+  translation_zh_tw: 行李
+  scene_id: s01
+  spans:
+  - text: にもつ
+    romaji: nimotsu
+- surface: まだ
+  reading: まだ
+  romaji: mada
+  lemma: まだ
+  translation_zh_tw: 還沒
+  scene_id: s01
+  spans:
+  - text: まだ
+    romaji: mada
+- surface: きません
+  reading: きません
+  romaji: kimasen
+  lemma: 来る
+  translation_zh_tw: 還沒來、沒到
+  scene_id: s01
+  spans:
+  - text: きません
+    romaji: kimasen
+- surface: カード
+  reading: カード
+  romaji: kādo
+  lemma: カード
+  translation_zh_tw: 卡片
+  scene_id: s03
+  spans:
+  - text: カード
+    romaji: kādo
+- surface: まちます
+  reading: まちます
+  romaji: machimasu
+  lemma: 待つ
+  translation_zh_tw: 等候
+  scene_id: s08
+  spans:
+  - text: まちます
+    romaji: machimasu
+lexical_exceptions:
+- lemma: にもつ
+  reason: 空轉盤、其他箱子和米娜的行李圖案可比對。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s05
+  - s07
+- lemma: くる
+  reason: 米娜持續尋找，指定行李尚未出現。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s05
+  - s07
+- lemma: カード
+  reason: 虛構行李圖案小卡可以拿給工作人員看。
+  supporting_scene_ids:
+  - s03
+- lemma: 見せる
+  reason: 把卡片舉給服務人員看。
+  supporting_scene_ids:
+  - s03
+- lemma: どうぞ
+  reason: 米娜把卡片交給工作人員。
+  supporting_scene_ids:
+  - s04
+- lemma: まつ
+  reason: 候機旅客在服務桌附近坐著等。
+  supporting_scene_ids:
+  - s06
+  - s08
+scenes:
+- id: s01
+  image: images/S0226/s01.webp
+  visual_zh_tw: 米娜站在轉盤外，眼前只有一個深藍箱子，沒有她的橘色行李。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional quiet airport baggage arrival area.
+    Mina’s one suitcase is BRICK ORANGE with a clear sage ribbon. Other luggage may temporarily be navy only where
+    specified. The staff review stays in progress, with no real policy, resolution promise or personal information.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Mina in front of slow baggage carousel, exactly one navy suitcase on belt, no other cases or orange bags, quiet
+    fiction hall in warm daylight.
+  continuity:
+    characters:
+    - mina
+    location: Fictional quiet airport baggage arrival area. Mina’s one suitcase is BRICK ORANGE with a clear sage
+      ribbon. Other luggage may temporarily be navy only where specified. The staff review stays in progress, with
+      no real policy, resolution promise or personal information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: きません。
+      romaji: kimasen.
+    spoken: にもつがまだきません。
+    romaji: nimotsu ga mada kimasen.
+    translation_zh_tw: 我的行李還沒到。
+- id: s02
+  image: images/S0226/s02.webp
+  visual_zh_tw: 健給她看一張小卡，上面只畫著磚橘色、綁綠絲帶的行李。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional quiet airport baggage arrival area.
+    Mina’s one suitcase is BRICK ORANGE with a clear sage ribbon. Other luggage may temporarily be navy only where
+    specified. The staff review stays in progress, with no real policy, resolution promise or personal information.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Close wood shelf, Ken shows cream
+    card depicting profile of one brick-orange luggage case tied with sage ribbon; Mina seated at bench beside him,
+    no real data.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional quiet airport baggage arrival area. Mina’s one suitcase is BRICK ORANGE with a clear sage
+      ribbon. Other luggage may temporarily be navy only where specified. The staff review stays in progress, with
+      no real policy, resolution promise or personal information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s02-l01
+    speaker: ken
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このにもつですか。
+    romaji: kono nimotsu desu ka.
+    translation_zh_tw: 是這件行李嗎？
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 對。
+- id: s03
+  image: images/S0226/s03.webp
+  visual_zh_tw: 米娜到旁邊的服務桌，把有行李圖案的卡交給工作人員。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional quiet airport baggage arrival area.
+    Mina’s one suitcase is BRICK ORANGE with a clear sage ribbon. Other luggage may temporarily be navy only where
+    specified. The staff review stays in progress, with no real policy, resolution promise or personal information.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Warm medium
+    counter front, Mina offers cream card picturing a distinct brick-orange case with sage ribbon to attentive Yuki
+    in teal blazer, no codes or logos around.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional quiet airport baggage arrival area. Mina’s one suitcase is BRICK ORANGE with a clear sage
+      ribbon. Other luggage may temporarily be navy only where specified. The staff review stays in progress, with
+      no real policy, resolution promise or personal information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: きません。
+      romaji: kimasen.
+    spoken: にもつがまだきません。
+    romaji: nimotsu ga mada kimasen.
+    translation_zh_tw: 我的行李還沒到。
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みせて
+      romaji: misete
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: カードをみせてください。
+    romaji: kādo o misete kudasai.
+    translation_zh_tw: 請給我看卡片。
+- id: s04
+  image: images/S0226/s04.webp
+  visual_zh_tw: 工作人員把有行李圖案的小卡放在桌上查看，米娜站在桌前等。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional quiet airport baggage arrival area.
+    Mina’s one suitcase is BRICK ORANGE with a clear sage ribbon. Other luggage may temporarily be navy only where
+    specified. The staff review stays in progress, with no real policy, resolution promise or personal information.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Over Yuki
+    shoulder, lone cream card on wood desk with centered orange case and sage ribbon icon, Yuki looks down with
+    elbows relaxed, Mina opposite without luggage.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional quiet airport baggage arrival area. Mina’s one suitcase is BRICK ORANGE with a clear sage
+      ribbon. Other luggage may temporarily be navy only where specified. The staff review stays in progress, with
+      no real policy, resolution promise or personal information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: はい、どうぞ。
+    romaji: hai, dōzo.
+    translation_zh_tw: 好的，給您。
+- id: s05
+  image: images/S0226/s05.webp
+  visual_zh_tw: 米娜從很近的座位重新看轉盤，這次轉盤已經空了。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional quiet airport baggage arrival area.
+    Mina’s one suitcase is BRICK ORANGE with a clear sage ribbon. Other luggage may temporarily be navy only where
+    specified. The staff review stays in progress, with no real policy, resolution promise or personal information.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. High reverse of empty baggage
+    carousel, no bags anywhere on belt surface, Mina and Ken beside navy bench safely away from belt.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional quiet airport baggage arrival area. Mina’s one suitcase is BRICK ORANGE with a clear sage
+      ribbon. Other luggage may temporarily be navy only where specified. The staff review stays in progress, with
+      no real policy, resolution promise or personal information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: きません。
+      romaji: kimasen.
+    spoken: にもつがまだきません。
+    romaji: nimotsu ga mada kimasen.
+    translation_zh_tw: 我的行李還沒到。
+  - id: s05-l02
+    speaker: ken
+    spans:
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: まだですね。
+    romaji: mada desune.
+    translation_zh_tw: 還沒到啊。
+- id: s06
+  image: images/S0226/s06.webp
+  visual_zh_tw: 健把小卡放在兩人之間，請米娜坐著等。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional quiet airport baggage arrival area.
+    Mina’s one suitcase is BRICK ORANGE with a clear sage ribbon. Other luggage may temporarily be navy only where
+    specified. The staff review stays in progress, with no real policy, resolution promise or personal information.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Close on seat area, Ken gestures
+    to empty upholstered neighboring bench place, tiny orange-and-sage suitcase card left on table edge, no actual
+    orange case.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional quiet airport baggage arrival area. Mina’s one suitcase is BRICK ORANGE with a clear sage
+      ribbon. Other luggage may temporarily be navy only where specified. The staff review stays in progress, with
+      no real policy, resolution promise or personal information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まちます
+      romaji: machimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ここでまちますか。
+    romaji: koko de machimasu ka.
+    translation_zh_tw: 在這裡等嗎？
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s07
+  image: images/S0226/s07.webp
+  visual_zh_tw: 工作人員來到座位旁，米娜把看行李的卡片再次舉給她看。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional quiet airport baggage arrival area.
+    Mina’s one suitcase is BRICK ORANGE with a clear sage ribbon. Other luggage may temporarily be navy only where
+    specified. The staff review stays in progress, with no real policy, resolution promise or personal information.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Ken, adult
+    Japanese companion with short black hair and a slate-blue sweater. Side window seat view, Mina and Yuki talk,
+    clearly visible cream small card with brick-orange case and ring of sage tied ribbon, real floor space empty
+    by Mina, Ken in background.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    - ken
+    location: Fictional quiet airport baggage arrival area. Mina’s one suitcase is BRICK ORANGE with a clear sage
+      ribbon. Other luggage may temporarily be navy only where specified. The staff review stays in progress, with
+      no real policy, resolution promise or personal information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: きません。
+      romaji: kimasen.
+    spoken: にもつがまだきません。
+    romaji: nimotsu ga mada kimasen.
+    translation_zh_tw: 我的行李還沒到。
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s08
+  image: images/S0226/s08.webp
+  visual_zh_tw: 服務桌旁，工作人員看卡片，米娜在那裡繼續等候。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional quiet airport baggage arrival area.
+    Mina’s one suitcase is BRICK ORANGE with a clear sage ribbon. Other luggage may temporarily be navy only where
+    specified. The staff review stays in progress, with no real policy, resolution promise or personal information.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Quiet different
+    angle behind simple desk, Yuki studies the small orange-case card, Mina sitting in nearby thoughtfully lit chair
+    empty-handed, no promise or recovery implied.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional quiet airport baggage arrival area. Mina’s one suitcase is BRICK ORANGE with a clear sage
+      ribbon. Other luggage may temporarily be navy only where specified. The staff review stays in progress, with
+      no real policy, resolution promise or personal information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まちます。
+      romaji: machimasu.
+    spoken: ここでまちます。
+    romaji: koko de machimasu.
+    translation_zh_tw: 我在這裡等。
+- id: s09
+  image: images/S0226/s09.webp
+  visual_zh_tw: 沒有新的行李出現。米娜向拿著小卡的工作人員道謝，仍然和健一起等。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional quiet airport baggage arrival area.
+    Mina’s one suitcase is BRICK ORANGE with a clear sage ribbon. Other luggage may temporarily be navy only where
+    specified. The staff review stays in progress, with no real policy, resolution promise or personal information.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Yuki, adult Japanese café or shop
+    employee with short black hair, dark teal apron and ivory shirt. Warm resolved conversational ending, side-by-side
+    Mina and Ken seated near staff desk with no baggage nearby, distant empty belt. Yuki holds card still checking.
+  continuity:
+    characters:
+    - mina
+    - ken
+    - yuki
+    location: Fictional quiet airport baggage arrival area. Mina’s one suitcase is BRICK ORANGE with a clear sage
+      ribbon. Other luggage may temporarily be navy only where specified. The staff review stays in progress, with
+      no real policy, resolution promise or personal information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

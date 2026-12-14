@@ -1,0 +1,480 @@
+schema_version: 3
+id: S0227
+batch: batch-s0023
+level: Start
+slug: deguchi-wa-doko-desu-ka
+title: でぐちは どこですか
+summary_zh_tw: 米娜在抵達大廳找出口，學會分清手提箱標誌和出門的方向。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: でぐち
+  reading: でぐち
+  romaji: deguchi
+  lemma: 出口
+  translation_zh_tw: 出口
+  scene_id: s02
+  spans:
+  - text: でぐち
+    romaji: deguchi
+- surface: どこ
+  reading: どこ
+  romaji: doko
+  lemma: 何処
+  translation_zh_tw: 哪裡
+  scene_id: s02
+  spans:
+  - text: どこ
+    romaji: doko
+- surface: あちら
+  reading: あちら
+  romaji: achira
+  lemma: あちら
+  translation_zh_tw: 那邊
+  scene_id: s03
+  spans:
+  - text: あちら
+    romaji: achira
+- surface: みぎ
+  reading: みぎ
+  romaji: migi
+  lemma: 右
+  translation_zh_tw: 右邊
+  scene_id: s04
+  spans:
+  - text: みぎ
+    romaji: migi
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: 此処
+  translation_zh_tw: 這裡
+  scene_id: s06
+  spans:
+  - text: ここ
+    romaji: koko
+lexical_exceptions:
+- lemma: にもつ
+  reason: 米娜拉著自己的深藍行李箱。
+  supporting_scene_ids:
+  - s01
+- lemma: でぐち
+  reason: 橘色出門圖案及實際玻璃出口。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: あちら
+  reason: 指出有橘色圖案的走廊。
+  supporting_scene_ids:
+  - s02
+  - s03
+- lemma: どっち
+  reason: 同時看見行李與出口圖案。
+  supporting_scene_ids:
+  - s03
+scenes:
+- id: s01
+  image: images/S0227/s01.webp
+  visual_zh_tw: 米娜拉著行李箱，走到貼有行李箱圖案的柱子旁。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional arrivals hall with burnt-orange
+    EXIT symbol of a person walking through a doorway and a simple arrow. Distinguish the green baggage-case pictogram.
+    No words or borrowed signage. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    Warm wide quiet fictional terminal, Mina walks with navy case beside nearest pillar displaying green suitcase
+    pictogram, Ken follows carrying navy tote only, orange walking-person doorway sign faint at deeper hall.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional arrivals hall with burnt-orange EXIT symbol of a person walking through a doorway
+      and a simple arrow. Distinguish the green baggage-case pictogram. No words or borrowed signage.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: わたしのにもつです。
+    romaji: watashi no nimotsu desu.
+    translation_zh_tw: 這是我的行李。
+- id: s02
+  image: images/S0227/s02.webp
+  visual_zh_tw: 米娜在第一個詢問桌問路，工作人員指向有橘色行人圖案的走廊。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional arrivals hall with burnt-orange
+    EXIT symbol of a person walking through a doorway and a simple arrow. Distinguish the green baggage-case pictogram.
+    No words or borrowed signage. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron
+    and ivory shirt. Medium staffed information podium, Yuki in teal blazer extends open palm toward hall with burnt-orange
+    sign of walking person heading through white doorway, Mina follows gaze, green suitcase sign elsewhere.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Quiet fictional arrivals hall with burnt-orange EXIT symbol of a person walking through a doorway
+      and a simple arrow. Distinguish the green baggage-case pictogram. No words or borrowed signage.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: でぐち
+      romaji: deguchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: でぐちはどこですか。
+    romaji: deguchi wa doko desu ka.
+    translation_zh_tw: 出口在哪裡？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: あちら
+      romaji: achira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あちらです。
+    romaji: achira desu.
+    translation_zh_tw: 在那邊。
+- id: s03
+  image: images/S0227/s03.webp
+  visual_zh_tw: 兩個圖案在走廊分岔處，左邊是行李箱，右邊的人正要走出一扇門。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional arrivals hall with burnt-orange
+    EXIT symbol of a person walking through a doorway and a simple arrow. Distinguish the green baggage-case pictogram.
+    No words or borrowed signage. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    Wide concourse fork, left under mint suitcase pictogram and short hall, right under burnt-orange pedestrian
+    leaving through doorway symbol and broad bright hall, Mina sees both equally clear.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional arrivals hall with burnt-orange EXIT symbol of a person walking through a doorway
+      and a simple arrow. Distinguish the green baggage-case pictogram. No words or borrowed signage.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: どっち
+      romaji: docchi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どっちですか。
+    romaji: docchi desu ka.
+    translation_zh_tw: 是哪邊？
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: あちら
+      romaji: achira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あちらです。
+    romaji: achira desu.
+    translation_zh_tw: 在那邊。
+- id: s04
+  image: images/S0227/s04.webp
+  visual_zh_tw: 米娜在橘色標牌下問健，健指著標牌下面向右的箭頭。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional arrivals hall with burnt-orange
+    EXIT symbol of a person walking through a doorway and a simple arrow. Distinguish the green baggage-case pictogram.
+    No words or borrowed signage. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    Reverse midshot under clear orange pedestrian-through-door icon with one right arrow immediately below, Ken’s
+    single open-hand gesture clearly goes right and Mina holds navy suitcase handle.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional arrivals hall with burnt-orange EXIT symbol of a person walking through a doorway
+      and a simple arrow. Distinguish the green baggage-case pictogram. No words or borrowed signage.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: でぐち
+      romaji: deguchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: でぐちはどこですか。
+    romaji: deguchi wa doko desu ka.
+    translation_zh_tw: 出口在哪裡？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みぎです。
+    romaji: migi desu.
+    translation_zh_tw: 在右邊。
+- id: s05
+  image: images/S0227/s05.webp
+  visual_zh_tw: 兩人轉到右邊，玻璃門外看得到一株樹。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional arrivals hall with burnt-orange
+    EXIT symbol of a person walking through a doorway and a simple arrow. Distinguish the green baggage-case pictogram.
+    No words or borrowed signage. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    Three-quarter walkway view, Mina and Ken turn right and face broad closed transparent doors with one bright
+    green tree clearly visible outdoors, orange abstract exit mark above, no green suitcase icon here.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional arrivals hall with burnt-orange EXIT symbol of a person walking through a doorway
+      and a simple arrow. Distinguish the green baggage-case pictogram. No words or borrowed signage.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: みぎ
+      romaji: migi
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: みぎですね。
+    romaji: migi desune.
+    translation_zh_tw: 是右邊吧。
+- id: s06
+  image: images/S0227/s06.webp
+  visual_zh_tw: 門旁有一張休息椅，米娜向站在那裡的工作人員確認。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional arrivals hall with burnt-orange
+    EXIT symbol of a person walking through a doorway and a simple arrow. Distinguish the green baggage-case pictogram.
+    No words or borrowed signage. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron
+    and ivory shirt. Low welcoming door-side vignette, an orange pedestrian doorway mark sits above automatic glass
+    panels, Yuki stands to one side with gentle open palm toward actual exit, Mina near quiet bench.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Quiet fictional arrivals hall with burnt-orange EXIT symbol of a person walking through a doorway
+      and a simple arrow. Distinguish the green baggage-case pictogram. No words or borrowed signage.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: でぐち
+      romaji: deguchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: でぐちはどこですか。
+    romaji: deguchi wa doko desu ka.
+    translation_zh_tw: 出口在哪裡？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、ここです。
+    romaji: hai, koko desu.
+    translation_zh_tw: 對，就在這裡。
+- id: s07
+  image: images/S0227/s07.webp
+  visual_zh_tw: 玻璃門打開，米娜從裡面看到戶外的陽光和樹。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional arrivals hall with burnt-orange
+    EXIT symbol of a person walking through a doorway and a simple arrow. Distinguish the green baggage-case pictogram.
+    No words or borrowed signage. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. View from behind adult shoulders, automatic glass entrance panels fully slid open
+    to broad quiet sidewalk and one shaded tree, Mina looks from inside toward sun.
+  continuity:
+    characters:
+    - mina
+    location: Quiet fictional arrivals hall with burnt-orange EXIT symbol of a person walking through a doorway
+      and a simple arrow. Distinguish the green baggage-case pictogram. No words or borrowed signage.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: でぐち
+      romaji: deguchi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここがでぐちです。
+    romaji: koko ga deguchi desu.
+    translation_zh_tw: 這裡就是出口。
+- id: s08
+  image: images/S0227/s08.webp
+  visual_zh_tw: 輪到健自己指路，他問完後，米娜用手朝戶外的門一指。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional arrivals hall with burnt-orange
+    EXIT symbol of a person walking through a doorway and a simple arrow. Distinguish the green baggage-case pictogram.
+    No words or borrowed signage. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    Reverse low shot with Ken near orange door pictogram, Mina’s natural single gesture open palm directs him to
+    fully open glass exit and same tree, green suitcase sign out of frame.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional arrivals hall with burnt-orange EXIT symbol of a person walking through a doorway
+      and a simple arrow. Distinguish the green baggage-case pictogram. No words or borrowed signage.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: でぐち
+      romaji: deguchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: でぐちはどこですか。
+    romaji: deguchi wa doko desu ka.
+    translation_zh_tw: 出口在哪裡？
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s09
+  image: images/S0227/s09.webp
+  visual_zh_tw: 兩人走到外面，從樹下回頭看見剛走出的那扇門。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional arrivals hall with burnt-orange
+    EXIT symbol of a person walking through a doorway and a simple arrow. Distinguish the green baggage-case pictogram.
+    No words or borrowed signage. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    Outside closing broad sidewalk, Mina with navy case and Ken paused in shade near tree trunk, glance toward glass
+    terminal door with simple matching burnt-orange pictogram inside, warm sun.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional arrivals hall with burnt-orange EXIT symbol of a person walking through a doorway
+      and a simple arrow. Distinguish the green baggage-case pictogram. No words or borrowed signage.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

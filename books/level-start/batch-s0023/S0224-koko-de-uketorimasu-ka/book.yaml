@@ -1,0 +1,482 @@
+schema_version: 3
+id: S0224
+batch: batch-s0023
+level: Start
+slug: koko-de-uketorimasu-ka
+title: ここで うけとりますか
+summary_zh_tw: 米娜比對橘色三角和藍色圓形，確認該在哪個行李轉盤等。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: この
+  reading: この
+  romaji: kono
+  lemma: 此の
+  translation_zh_tw: 這個
+  scene_id: s01
+  spans:
+  - text: この
+    romaji: kono
+- surface: ベルト
+  reading: ベルト
+  romaji: beruto
+  lemma: ベルト
+  translation_zh_tw: 行李轉盤
+  scene_id: s05
+  spans:
+  - text: ベルト
+    romaji: beruto
+- surface: カード
+  reading: カード
+  romaji: kādo
+  lemma: カード
+  translation_zh_tw: 卡片
+  scene_id: s01
+  spans:
+  - text: カード
+    romaji: kādo
+- surface: おなじ
+  reading: おなじ
+  romaji: onaji
+  lemma: 同じ
+  translation_zh_tw: 一樣
+  scene_id: s04
+  spans:
+  - text: おなじ
+    romaji: onaji
+- surface: あちら
+  reading: あちら
+  romaji: achira
+  lemma: あちら
+  translation_zh_tw: 那邊
+  scene_id: s03
+  spans:
+  - text: あちら
+    romaji: achira
+lexical_exceptions:
+- lemma: ベルト
+  reason: 兩個虛構行李轉盤造型清楚。
+  supporting_scene_ids:
+  - s05
+- lemma: うけとる
+  reason: 橘色三角形確認領取處。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s05
+  - s08
+- lemma: カード
+  reason: 只畫橘色三角形的卡片在手中。
+  supporting_scene_ids:
+  - s01
+- lemma: あちら
+  reason: 健指向圖案相符的轉盤。
+  supporting_scene_ids:
+  - s03
+- lemma: まつ
+  reason: 旅客站在行李轉盤外側等候。
+  supporting_scene_ids:
+  - s06
+- lemma: にもつ
+  reason: 辨認帶蜜桃色綁帶的深藍箱子。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/S0224/s01.webp
+  visual_zh_tw: 米娜坐在門邊，把畫有橘色三角形的卡片放在膝上。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional luggage hall with two baggage carousels;
+    one orange TRIANGLE symbol, one blue CIRCLE symbol. Mina has the tiny orange triangle practice card and a navy
+    suitcase with a peach strap; no real routes, no letters or digits. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Close quiet concourse side seat, Mina
+    holds a plain pocket-sized card showing one large orange triangle, no other symbols or text, her focus on card.
+  continuity:
+    characters:
+    - mina
+    location: Fictional luggage hall with two baggage carousels; one orange TRIANGLE symbol, one blue CIRCLE symbol.
+      Mina has the tiny orange triangle practice card and a navy suitcase with a peach strap; no real routes, no
+      letters or digits.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このカードです。
+    romaji: kono kādo desu.
+    translation_zh_tw: 是這張卡。
+- id: s02
+  image: images/S0224/s02.webp
+  visual_zh_tw: 她在深藍色圓形標牌旁停下，問工作人員是不是這個。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional luggage hall with two baggage carousels;
+    one orange TRIANGLE symbol, one blue CIRCLE symbol. Mina has the tiny orange triangle practice card and a navy
+    suitcase with a peach strap; no real routes, no letters or digits. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee
+    with short black hair, dark teal apron and ivory shirt. Side view of idle luggage carousel and giant blue circle
+    plaque on stand over it. Mina indicates round marker, orange triangle card in her other hand, Yuki in teal blazer
+    gently answers from opposite side.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional luggage hall with two baggage carousels; one orange TRIANGLE symbol, one blue CIRCLE symbol.
+      Mina has the tiny orange triangle practice card and a navy suitcase with a peach strap; no real routes, no
+      letters or digits.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: うけとります
+      romaji: uketorimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ここでうけとりますか。
+    romaji: koko de uketorimasu ka.
+    translation_zh_tw: 在這裡領取嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: いいえ。
+      romaji: iie.
+    spoken: いいえ。
+    romaji: iie.
+    translation_zh_tw: 不是。
+- id: s03
+  image: images/S0224/s03.webp
+  visual_zh_tw: 從柱子旁能同時看到兩個轉盤的標牌，健指向橘色三角形。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional luggage hall with two baggage carousels;
+    one orange TRIANGLE symbol, one blue CIRCLE symbol. Mina has the tiny orange triangle practice card and a navy
+    suitcase with a peach strap; no real routes, no letters or digits. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short
+    black hair and a slate-blue sweater. Wide left-versus-right at baggage hall, blue circle over nearer carousel
+    at right, orange triangle over farther carousel left, no bags on either; Ken hand clearly points left toward
+    orange triangle, Mina holds visible triangle card.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional luggage hall with two baggage carousels; one orange TRIANGLE symbol, one blue CIRCLE symbol.
+      Mina has the tiny orange triangle practice card and a navy suitcase with a peach strap; no real routes, no
+      letters or digits.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: うけとります
+      romaji: uketorimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ここでうけとりますか。
+    romaji: koko de uketorimasu ka.
+    translation_zh_tw: 在這裡領取嗎？
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: あちら
+      romaji: achira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あちらです。
+    romaji: achira desu.
+    translation_zh_tw: 在那邊。
+- id: s04
+  image: images/S0224/s04.webp
+  visual_zh_tw: 近看橘色三角形卡和轉盤標牌，兩個圖案相同。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional luggage hall with two baggage carousels;
+    one orange TRIANGLE symbol, one blue CIRCLE symbol. Mina has the tiny orange triangle practice card and a navy
+    suitcase with a peach strap; no real routes, no letters or digits. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Detail, hand with simple card containing
+    big orange triangle beside large orange triangle badge fixed to support above an empty carousel; exact shape
+    repeated, no blue circle inside crop.
+  continuity:
+    characters:
+    - mina
+    location: Fictional luggage hall with two baggage carousels; one orange TRIANGLE symbol, one blue CIRCLE symbol.
+      Mina has the tiny orange triangle practice card and a navy suitcase with a peach strap; no real routes, no
+      letters or digits.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: おなじ
+      romaji: onaji
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おなじです。
+    romaji: onaji desu.
+    translation_zh_tw: 一樣。
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: ここですね。
+    romaji: koko desune.
+    translation_zh_tw: 是這裡吧。
+- id: s05
+  image: images/S0224/s05.webp
+  visual_zh_tw: 工作人員站在三角形轉盤外側，朝米娜點頭。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional luggage hall with two baggage carousels;
+    one orange TRIANGLE symbol, one blue CIRCLE symbol. Mina has the tiny orange triangle practice card and a navy
+    suitcase with a peach strap; no real routes, no letters or digits. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee
+    with short black hair, dark teal apron and ivory shirt. Fresh frontal view of luggage carousel island, Yuki
+    standing by orange triangle head sign, Mina asking near floor marker across clear aisle, no luggage obscures
+    triangle.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional luggage hall with two baggage carousels; one orange TRIANGLE symbol, one blue CIRCLE symbol.
+      Mina has the tiny orange triangle practice card and a navy suitcase with a peach strap; no real routes, no
+      letters or digits.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: うけとります
+      romaji: uketorimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ここでうけとりますか。
+    romaji: koko de uketorimasu ka.
+    translation_zh_tw: 在這裡領取嗎？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ベルト
+      romaji: beruto
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、このベルトです。
+    romaji: hai, kono beruto desu.
+    translation_zh_tw: 對，就是這個行李轉盤。
+- id: s06
+  image: images/S0224/s06.webp
+  visual_zh_tw: 米娜停在離轉盤稍遠的地方，健在她旁邊等。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional luggage hall with two baggage carousels;
+    one orange TRIANGLE symbol, one blue CIRCLE symbol. Mina has the tiny orange triangle practice card and a navy
+    suitcase with a peach strap; no real routes, no letters or digits. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short
+    black hair and a slate-blue sweater. Side elevation, Mina and Ken safely standing well back near two discrete
+    low waiting places, orange triangle overhead, empty motionless belt stage before bags.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional luggage hall with two baggage carousels; one orange TRIANGLE symbol, one blue CIRCLE symbol.
+      Mina has the tiny orange triangle practice card and a navy suitcase with a peach strap; no real routes, no
+      letters or digits.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まちます。
+      romaji: machimasu.
+    spoken: ここでまちます。
+    romaji: koko de machimasu.
+    translation_zh_tw: 我們在這裡等。
+- id: s07
+  image: images/S0224/s07.webp
+  visual_zh_tw: 一個有蜜桃色綁帶的深藍箱子來到眼前，米娜認出它。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional luggage hall with two baggage carousels;
+    one orange TRIANGLE symbol, one blue CIRCLE symbol. Mina has the tiny orange triangle practice card and a navy
+    suitcase with a peach strap; no real routes, no letters or digits. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Tight luggage-belt view from safe traveler
+    side, one navy suitcase prominent with one peach luggage strap, peach triangle marker in upper opposite background,
+    Mina watches.
+  continuity:
+    characters:
+    - mina
+    location: Fictional luggage hall with two baggage carousels; one orange TRIANGLE symbol, one blue CIRCLE symbol.
+      Mina has the tiny orange triangle practice card and a navy suitcase with a peach strap; no real routes, no
+      letters or digits.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: わたしのにもつです。
+    romaji: watashi no nimotsu desu.
+    translation_zh_tw: 是我的行李。
+- id: s08
+  image: images/S0224/s08.webp
+  visual_zh_tw: 看著橘色三角形標牌，健也說一次同樣的問題。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional luggage hall with two baggage carousels;
+    one orange TRIANGLE symbol, one blue CIRCLE symbol. Mina has the tiny orange triangle practice card and a navy
+    suitcase with a peach strap; no real routes, no letters or digits. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short
+    black hair and a slate-blue sweater. Reverse angle near triangle carousel leaving path, Ken with open hand gestures
+    at correct orange triangle marker, Mina beside navy suitcase now standing on floor, tells him yes.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional luggage hall with two baggage carousels; one orange TRIANGLE symbol, one blue CIRCLE symbol.
+      Mina has the tiny orange triangle practice card and a navy suitcase with a peach strap; no real routes, no
+      letters or digits.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: うけとります
+      romaji: uketorimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ここでうけとりますか。
+    romaji: koko de uketorimasu ka.
+    translation_zh_tw: 在這裡領取嗎？
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、ここです。
+    romaji: hai, koko desu.
+    translation_zh_tw: 對，是這裡。
+- id: s09
+  image: images/S0224/s09.webp
+  visual_zh_tw: 米娜和健拉著箱子離開，橘色三角形還在後面。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional luggage hall with two baggage carousels;
+    one orange TRIANGLE symbol, one blue CIRCLE symbol. Mina has the tiny orange triangle practice card and a navy
+    suitcase with a peach strap; no real routes, no letters or digits. Soft daylight in a fictional story. Mina,
+    Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short
+    black hair and a slate-blue sweater. Wide calm closing angle of two friends leaving baggage island with exactly
+    one navy case, orange triangle still clearly visible in background, no other text.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional luggage hall with two baggage carousels; one orange TRIANGLE symbol, one blue CIRCLE symbol.
+      Mina has the tiny orange triangle practice card and a navy suitcase with a peach strap; no real routes, no
+      letters or digits.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
