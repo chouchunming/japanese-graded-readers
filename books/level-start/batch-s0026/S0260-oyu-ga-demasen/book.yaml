@@ -1,0 +1,475 @@
+schema_version: 3
+id: S0260
+batch: batch-s0026
+level: Start
+slug: oyu-ga-demasen
+title: おゆが でません
+summary_zh_tw: 米娜說房間的水龍頭沒有熱水，工作人員聽後到房間查看。
+speakers:
+- mina
+- ken
+- yuki
+vocabulary:
+- surface: おゆ
+  reading: おゆ
+  romaji: oyu
+  lemma: お湯
+  translation_zh_tw: 熱水
+  scene_id: s02
+  spans:
+  - text: おゆ
+    romaji: oyu
+- surface: でません
+  reading: でません
+  romaji: demasen
+  lemma: 出る
+  translation_zh_tw: 沒有出來
+  scene_id: s02
+  spans:
+  - text: でません
+    romaji: demasen
+- surface: みず
+  reading: みず
+  romaji: mizu
+  lemma: 水
+  translation_zh_tw: 水
+  scene_id: s01
+  spans:
+  - text: みず
+    romaji: mizu
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: 此処
+  translation_zh_tw: 這裡
+  scene_id: s05
+  spans:
+  - text: ここ
+    romaji: koko
+- surface: まって
+  reading: まって
+  romaji: matte
+  lemma: 待つ
+  translation_zh_tw: 等候
+  scene_id: s06
+  spans:
+  - text: まって
+    romaji: matte
+lexical_exceptions:
+- lemma: おゆ
+  reason: 熱氣圖卡對照藍色水滴以及洗手台。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s06
+  - s08
+- lemma: でる
+  reason: 流出的是普通可見的水，米娜報告沒有熱水。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s06
+  - s08
+- lemma: ちょっと
+  reason: 工作人員示意稍等。
+  supporting_scene_ids:
+  - s06
+- lemma: まつ
+  reason: 等待工作人員查看。
+  supporting_scene_ids:
+  - s06
+  - s07
+- lemma: わかる
+  reason: 同行人聽後了解狀況。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/S0260/s01.webp
+  visual_zh_tw: 米娜站在洗手台前，看著從水龍頭流出的清水。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel housekeeping checks an ordinary
+    guest-room washbasin. Warm water represented by small cream steam pictogram practice card only and cool water
+    by pale blue droplet. Depict passive observation and calm reporting, no repair or technical controls beyond
+    ordinary visible sink. Fully clothed adults in every shot. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Wide hotel wash nook and fully dressed Mina,
+    looking down at small ordinary sink and thin clean visible water stream, blue cool-color reflection, no steam.
+    No control operation detail.
+  continuity:
+    characters:
+    - mina
+    location: Fictional hotel housekeeping checks an ordinary guest-room washbasin. Warm water represented by small
+      cream steam pictogram practice card only and cool water by pale blue droplet. Depict passive observation and
+      calm reporting, no repair or technical controls beyond ordinary visible sink. Fully clothed adults in every
+      shot.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: みず
+      romaji: mizu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: でます。
+      romaji: demasu.
+    spoken: みずがでます。
+    romaji: mizu ga demasu.
+    translation_zh_tw: 有水流出來。
+- id: s02
+  image: images/S0260/s02.webp
+  visual_zh_tw: 米娜拿小圖卡，上面有水滴和熱氣，指著熱氣圖案向健說明。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel housekeeping checks an ordinary
+    guest-room washbasin. Warm water represented by small cream steam pictogram practice card only and cool water
+    by pale blue droplet. Depict passive observation and calm reporting, no repair or technical controls beyond
+    ordinary visible sink. Fully clothed adults in every shot. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Near table opposite quiet sink cabinet, Mina indicates warm steam icon on cream
+    practice card, blue droplet image separately beside it, Ken considers.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional hotel housekeeping checks an ordinary guest-room washbasin. Warm water represented by small
+      cream steam pictogram practice card only and cool water by pale blue droplet. Depict passive observation and
+      calm reporting, no repair or technical controls beyond ordinary visible sink. Fully clothed adults in every
+      shot.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: おゆ
+      romaji: oyu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: でません。
+      romaji: demasen.
+    spoken: おゆがでません。
+    romaji: oyu ga demasen.
+    translation_zh_tw: 沒有熱水出來。
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s03
+  image: images/S0260/s03.webp
+  visual_zh_tw: 在旅館櫃檯，米娜用同一句話告訴工作人員，並指著熱氣圖。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel housekeeping checks an ordinary
+    guest-room washbasin. Warm water represented by small cream steam pictogram practice card only and cool water
+    by pale blue droplet. Depict passive observation and calm reporting, no repair or technical controls beyond
+    ordinary visible sink. Fully clothed adults in every shot. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with
+    short black hair, dark teal apron and ivory shirt. Worker Yuki listens at warm guest desk with small steam icon
+    card held plainly by Mina, no diagrams or procedural elements.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional hotel housekeeping checks an ordinary guest-room washbasin. Warm water represented by small
+      cream steam pictogram practice card only and cool water by pale blue droplet. Depict passive observation and
+      calm reporting, no repair or technical controls beyond ordinary visible sink. Fully clothed adults in every
+      shot.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: おゆ
+      romaji: oyu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: でません。
+      romaji: demasen.
+    spoken: おゆがでません。
+    romaji: oyu ga demasen.
+    translation_zh_tw: 沒有熱水出來。
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s04
+  image: images/S0260/s04.webp
+  visual_zh_tw: 在櫃檯上，員工把熱水圖卡和藍色水滴卡分開，伸手指著熱氣圖向米娜確認。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel housekeeping checks an ordinary
+    guest-room washbasin. Warm water represented by small cream steam pictogram practice card only and cool water
+    by pale blue droplet. Depict passive observation and calm reporting, no repair or technical controls beyond
+    ordinary visible sink. Fully clothed adults in every shot. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with
+    short black hair, dark teal apron and ivory shirt. Tight quiet tabletop, two clean illustrated cards spaced
+    left-right: cream steam and sky-blue water drop. Yuki finger indicating steam only, Mina’s fingertips resting.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional hotel housekeeping checks an ordinary guest-room washbasin. Warm water represented by small
+      cream steam pictogram practice card only and cool water by pale blue droplet. Depict passive observation and
+      calm reporting, no repair or technical controls beyond ordinary visible sink. Fully clothed adults in every
+      shot.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: おゆ
+      romaji: oyu
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: おゆですか。
+    romaji: oyu desu ka.
+    translation_zh_tw: 是熱水嗎？
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 對。
+- id: s05
+  image: images/S0260/s05.webp
+  visual_zh_tw: 員工到了房門外，米娜伸手指洗手台，讓她看清楚位置。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel housekeeping checks an ordinary
+    guest-room washbasin. Warm water represented by small cream steam pictogram practice card only and cool water
+    by pale blue droplet. Depict passive observation and calm reporting, no repair or technical controls beyond
+    ordinary visible sink. Fully clothed adults in every shot. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with
+    short black hair, dark teal apron and ivory shirt. Warm hotel room doorway from inside, Mina gestures with one
+    hand to visible small normal basin and unmarked small faucet, staff stays conversational two steps aside.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional hotel housekeeping checks an ordinary guest-room washbasin. Warm water represented by small
+      cream steam pictogram practice card only and cool water by pale blue droplet. Depict passive observation and
+      calm reporting, no repair or technical controls beyond ordinary visible sink. Fully clothed adults in every
+      shot.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 是這裡。
+- id: s06
+  image: images/S0260/s06.webp
+  visual_zh_tw: 洗手台旁，工作人員看了流出的水，米娜再次表達沒有熱水。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel housekeeping checks an ordinary
+    guest-room washbasin. Warm water represented by small cream steam pictogram practice card only and cool water
+    by pale blue droplet. Depict passive observation and calm reporting, no repair or technical controls beyond
+    ordinary visible sink. Fully clothed adults in every shot. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with
+    short black hair, dark teal apron and ivory shirt. Medium from above side of ordinary hotel basin, calm Yuki
+    looks into sink with tiny clear stream, Mina respectfully indicates steam card in hand, no wires or equipment.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional hotel housekeeping checks an ordinary guest-room washbasin. Warm water represented by small
+      cream steam pictogram practice card only and cool water by pale blue droplet. Depict passive observation and
+      calm reporting, no repair or technical controls beyond ordinary visible sink. Fully clothed adults in every
+      shot.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: おゆ
+      romaji: oyu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: でません。
+      romaji: demasen.
+    spoken: おゆがでません。
+    romaji: oyu ga demasen.
+    translation_zh_tw: 沒有熱水出來。
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: ちょっと
+      romaji: chotto
+      space_after: true
+    - text: まって
+      romaji: matte
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ちょっとまってください。
+    romaji: chotto matte kudasai.
+    translation_zh_tw: 請稍等一下。
+- id: s07
+  image: images/S0260/s07.webp
+  visual_zh_tw: 米娜在房內桌旁坐著等，員工在桌邊看著兩張圖卡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel housekeeping checks an ordinary
+    guest-room washbasin. Warm water represented by small cream steam pictogram practice card only and cool water
+    by pale blue droplet. Depict passive observation and calm reporting, no repair or technical controls beyond
+    ordinary visible sink. Fully clothed adults in every shot. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with
+    short black hair, dark teal apron and ivory shirt. Side low light, Mina seated with small fabric bag on lap
+    at ordinary hotel chair. Yuki keeps blue-drop and cream steam cards on wood table, no clinical or technical
+    equipment.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional hotel housekeeping checks an ordinary guest-room washbasin. Warm water represented by small
+      cream steam pictogram practice card only and cool water by pale blue droplet. Depict passive observation and
+      calm reporting, no repair or technical controls beyond ordinary visible sink. Fully clothed adults in every
+      shot.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まちます。
+      romaji: machimasu.
+    spoken: ここでまちます。
+    romaji: koko de machimasu.
+    translation_zh_tw: 我在這裡等。
+- id: s08
+  image: images/S0260/s08.webp
+  visual_zh_tw: 在房門旁，健站在米娜身旁看洗手台，米娜拿起熱氣圖，說還沒有熱水。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel housekeeping checks an ordinary
+    guest-room washbasin. Warm water represented by small cream steam pictogram practice card only and cool water
+    by pale blue droplet. Depict passive observation and calm reporting, no repair or technical controls beyond
+    ordinary visible sink. Fully clothed adults in every shot. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Reverse comfortable entry frame, Mina and Ken fully dressed and calm by unheated
+    wash area. Ken glances at ordinary washbasin, Mina holds cream steam card.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional hotel housekeeping checks an ordinary guest-room washbasin. Warm water represented by small
+      cream steam pictogram practice card only and cool water by pale blue droplet. Depict passive observation and
+      calm reporting, no repair or technical controls beyond ordinary visible sink. Fully clothed adults in every
+      shot.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: おゆ
+      romaji: oyu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: でません。
+      romaji: demasen.
+    spoken: おゆがでません。
+    romaji: oyu ga demasen.
+    translation_zh_tw: 沒有熱水出來。
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: わかりました。
+      romaji: wakarimashita.
+    spoken: わかりました。
+    romaji: wakarimashita.
+    translation_zh_tw: 我知道了。
+- id: s09
+  image: images/S0260/s09.webp
+  visual_zh_tw: 米娜向還在查看的工作人員道謝，繼續坐在椅子上等。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel housekeeping checks an ordinary
+    guest-room washbasin. Warm water represented by small cream steam pictogram practice card only and cool water
+    by pale blue droplet. Depict passive observation and calm reporting, no repair or technical controls beyond
+    ordinary visible sink. Fully clothed adults in every shot. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with
+    short black hair, dark teal apron and ivory shirt. Gentle closing, well-lit bedroom separate from small wash
+    area, Mina seated, Yuki still nearby looking at ordinary guest sink from outside, safe routine check.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional hotel housekeeping checks an ordinary guest-room washbasin. Warm water represented by small
+      cream steam pictogram practice card only and cool water by pale blue droplet. Depict passive observation and
+      calm reporting, no repair or technical controls beyond ordinary visible sink. Fully clothed adults in every
+      shot.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

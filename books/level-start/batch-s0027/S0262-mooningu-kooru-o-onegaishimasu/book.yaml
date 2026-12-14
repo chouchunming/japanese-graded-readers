@@ -1,0 +1,475 @@
+schema_version: 3
+id: S0262
+batch: batch-s0027
+level: Start
+slug: mooningu-kooru-o-onegaishimasu
+title: モーニングコールを おねがいします
+summary_zh_tw: 米娜向旅館櫃檯請求早上打電話叫她起床，並確認虛構練習時間是七點。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: あさ
+  reading: あさ
+  romaji: asa
+  lemma: 朝
+  translation_zh_tw: 早上
+  scene_id: s07
+  spans:
+  - text: あさ
+    romaji: asa
+- surface: でんわ
+  reading: でんわ
+  romaji: denwa
+  lemma: 電話
+  translation_zh_tw: 電話
+  scene_id: s01
+  spans:
+  - text: でんわ
+    romaji: denwa
+- surface: なんじ
+  reading: なんじ
+  romaji: nanji
+  lemma: 何時
+  translation_zh_tw: 幾點
+  scene_id: s03
+  spans:
+  - text: なんじ
+    romaji: nanji
+- surface: 7じ
+  reading: しちじ
+  romaji: shichiji
+  lemma: 七時
+  translation_zh_tw: 七點
+  scene_id: s03
+  spans:
+  - text: 7じ
+    romaji: shichiji
+    reading: しちじ
+- surface: コール
+  reading: コール
+  romaji: kōru
+  lemma: コール
+  translation_zh_tw: 通話、來電
+  scene_id: s02
+  spans:
+  - text: コール
+    romaji: kōru
+lexical_exceptions:
+- lemma: モーニングコール
+  reason: 日出與話筒圖案、早晨時間卡、和實際床邊電話。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: おねがいします
+  reason: 旅客向櫃檯或同伴有禮貌提出請求。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: わかる
+  reason: 員工看著時間卡確認。
+  supporting_scene_ids:
+  - s04
+scenes:
+- id: s01
+  image: images/S0262/s01.webp
+  visual_zh_tw: 米娜在自己的房間裡，看到床邊有一部電話。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with quietly staffed
+    desk, simple corded telephone and cream clock practice cards. Main morning time exactly 07:00, comparison exactly
+    08:00. Only specified digits on cards or simple digital bedside clock, no real room numbers or actual scheduling
+    information. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Warm wide quiet hotel room with simple cream landline handset neatly on low bedside table,
+    Mina looks at it among cozy blankets, no dense numbers or brand.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel with quietly staffed desk, simple corded telephone and cream clock practice
+      cards. Main morning time exactly 07:00, comparison exactly 08:00. Only specified digits on cards or simple
+      digital bedside clock, no real room numbers or actual scheduling information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: でんわ
+      romaji: denwa
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: でんわがあります。
+    romaji: denwa ga arimasu.
+    translation_zh_tw: 有電話。
+- id: s02
+  image: images/S0262/s02.webp
+  visual_zh_tw: 米娜站在旅館服務桌前，伸手拿起有日出和電話的小卡，提出早晨叫醒的需求。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with quietly staffed
+    desk, simple corded telephone and cream clock practice cards. Main morning time exactly 07:00, comparison exactly
+    08:00. Only specified digits on cards or simple digital bedside clock, no real room numbers or actual scheduling
+    information. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Three-quarter staffed desk, Mina shows invented picture cue with sunrise above outline of telephone receiver,
+    Yuki teal uniform listening and a simple actual desk landline to back.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese hotel with quietly staffed desk, simple corded telephone and cream clock practice
+      cards. Main morning time exactly 07:00, comparison exactly 08:00. Only specified digits on cards or simple
+      digital bedside clock, no real room numbers or actual scheduling information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: モーニング
+      romaji: mōningu
+      space_after: true
+    - text: コール
+      romaji: kōru
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: モーニングコールをおねがいします。
+    romaji: mōningu kōru o onegaishimasu.
+    translation_zh_tw: 麻煩安排早晨叫醒服務。
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s03
+  image: images/S0262/s03.webp
+  visual_zh_tw: 桌上有印著07:00及08:00的兩張小卡，工作人員問米娜要哪一張。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with quietly staffed
+    desk, simple corded telephone and cream clock practice cards. Main morning time exactly 07:00, comparison exactly
+    08:00. Only specified digits on cards or simple digital bedside clock, no real room numbers or actual scheduling
+    information. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Clear tabletop deliberately only two cards: golden sunrise and text exact 07:00 left, pale slate sunrise
+    and text exact 08:00 right. Mina’s fingertip points exactly left, hands natural.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese hotel with quietly staffed desk, simple corded telephone and cream clock practice
+      cards. Main morning time exactly 07:00, comparison exactly 08:00. Only specified digits on cards or simple
+      digital bedside clock, no real room numbers or actual scheduling information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s03-l01
+    speaker: yuki
+    spans:
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんじですか。
+    romaji: nanji desu ka.
+    translation_zh_tw: 要幾點？
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: 7じ
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: しちじです。
+    romaji: shichiji desu.
+    translation_zh_tw: 七點。
+- id: s04
+  image: images/S0262/s04.webp
+  visual_zh_tw: 工作人員讓米娜把07:00的確認卡拿好，米娜用日文再請一次。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with quietly staffed
+    desk, simple corded telephone and cream clock practice cards. Main morning time exactly 07:00, comparison exactly
+    08:00. Only specified digits on cards or simple digital bedside clock, no real room numbers or actual scheduling
+    information. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Side counter view cream exact 07:00 card held by Mina facing staff, 08:00 card now mostly out of frame,
+    cream landline telephone on attendant side and no other digits.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese hotel with quietly staffed desk, simple corded telephone and cream clock practice
+      cards. Main morning time exactly 07:00, comparison exactly 08:00. Only specified digits on cards or simple
+      digital bedside clock, no real room numbers or actual scheduling information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: モーニング
+      romaji: mōningu
+      space_after: true
+    - text: コール
+      romaji: kōru
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: モーニングコールをおねがいします。
+    romaji: mōningu kōru o onegaishimasu.
+    translation_zh_tw: 麻煩安排早晨叫醒服務。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: わかりました。
+      romaji: wakarimashita.
+    spoken: はい、わかりました。
+    romaji: hai, wakarimashita.
+    translation_zh_tw: 好的，我知道了。
+- id: s05
+  image: images/S0262/s05.webp
+  visual_zh_tw: 走回房間，米娜把07:00的確認卡放在床邊電話旁。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with quietly staffed
+    desk, simple corded telephone and cream clock practice cards. Main morning time exactly 07:00, comparison exactly
+    08:00. Only specified digits on cards or simple digital bedside clock, no real room numbers or actual scheduling
+    information. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Close medium low wood nightstand, unbranded cream cradle phone next to clearly legible small
+    exact 07:00 practice card and no clock otherwise, Mina gently sets it down.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel with quietly staffed desk, simple corded telephone and cream clock practice
+      cards. Main morning time exactly 07:00, comparison exactly 08:00. Only specified digits on cards or simple
+      digital bedside clock, no real room numbers or actual scheduling information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: 7じ
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: しちじですね。
+    romaji: shichiji desune.
+    translation_zh_tw: 是七點吧。
+- id: s06
+  image: images/S0262/s06.webp
+  visual_zh_tw: 健在門邊看到電話圖和時間卡，米娜向他練習這句請求。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with quietly staffed
+    desk, simple corded telephone and cream clock practice cards. Main morning time exactly 07:00, comparison exactly
+    08:00. Only specified digits on cards or simple digital bedside clock, no real room numbers or actual scheduling
+    information. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Hotel doorway
+    daylight fading warm, Ken by Mina points lightly to nightstand where simple cream phone and 07:00 card can be
+    seen, no privacy detail.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese hotel with quietly staffed desk, simple corded telephone and cream clock practice
+      cards. Main morning time exactly 07:00, comparison exactly 08:00. Only specified digits on cards or simple
+      digital bedside clock, no real room numbers or actual scheduling information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: モーニング
+      romaji: mōningu
+      space_after: true
+    - text: コール
+      romaji: kōru
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: モーニングコールをおねがいします。
+    romaji: mōningu kōru o onegaishimasu.
+    translation_zh_tw: 麻煩安排早晨叫醒服務。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s07
+  image: images/S0262/s07.webp
+  visual_zh_tw: 隔天早上，數位鐘顯示07:00，床邊電話響了。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with quietly staffed
+    desk, simple corded telephone and cream clock practice cards. Main morning time exactly 07:00, comparison exactly
+    08:00. Only specified digits on cards or simple digital bedside clock, no real room numbers or actual scheduling
+    information. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Original dawn scene adult Mina sits awake and fully clothed in mustard robe over light trousers
+    beside nightstand, digital clock prominently exact 07:00, reachable landline receiver still in cradle, generic
+    ringing indicated by small simple line vibrations with no text.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese hotel with quietly staffed desk, simple corded telephone and cream clock practice
+      cards. Main morning time exactly 07:00, comparison exactly 08:00. Only specified digits on cards or simple
+      digital bedside clock, no real room numbers or actual scheduling information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: 7じ
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: しちじです。
+    romaji: shichiji desu.
+    translation_zh_tw: 七點了。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: あさ
+      romaji: asa
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あさです。
+    romaji: asa desu.
+    translation_zh_tw: 早上了。
+- id: s08
+  image: images/S0262/s08.webp
+  visual_zh_tw: 兩人清晨到旅館大廳，米娜看到日出電話圖卡，又和健練習一次。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with quietly staffed
+    desk, simple corded telephone and cream clock practice cards. Main morning time exactly 07:00, comparison exactly
+    08:00. Only specified digits on cards or simple digital bedside clock, no real room numbers or actual scheduling
+    information. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Morning lobby
+    soft light, Mina shows one sunrise plus telephone icon card to Ken near staffed reception only in background,
+    ordinary quiet figures.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese hotel with quietly staffed desk, simple corded telephone and cream clock practice
+      cards. Main morning time exactly 07:00, comparison exactly 08:00. Only specified digits on cards or simple
+      digital bedside clock, no real room numbers or actual scheduling information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: モーニング
+      romaji: mōningu
+      space_after: true
+    - text: コール
+      romaji: kōru
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: モーニングコールをおねがいします。
+    romaji: mōningu kōru o onegaishimasu.
+    translation_zh_tw: 麻煩安排早晨叫醒服務。
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s09
+  image: images/S0262/s09.webp
+  visual_zh_tw: 米娜出門前把小卡放回桌上，向工作人員道謝。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese hotel with quietly staffed
+    desk, simple corded telephone and cream clock practice cards. Main morning time exactly 07:00, comparison exactly
+    08:00. Only specified digits on cards or simple digital bedside clock, no real room numbers or actual scheduling
+    information. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and
+    charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Wide symbolic ending quiet
+    Japanese fictional inn, warm sunshine by table and cream phone practice card, Mina thanks staff Yuki at exit,
+    Ken behind.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    - ken
+    location: Fictional Japanese hotel with quietly staffed desk, simple corded telephone and cream clock practice
+      cards. Main morning time exactly 07:00, comparison exactly 08:00. Only specified digits on cards or simple
+      digital bedside clock, no real room numbers or actual scheduling information.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

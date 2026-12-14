@@ -1,0 +1,485 @@
+schema_version: 3
+id: S0261
+batch: batch-s0027
+level: Start
+slug: kono-ranpu-ga-tsukimasen
+title: この ランプが つきません
+summary_zh_tw: 米娜說床旁的那盞燈不亮，工作人員讓她指出是哪一盞。
+speakers:
+- mina
+- ken
+- yuki
+vocabulary:
+- surface: ランプ
+  reading: ランプ
+  romaji: ranpu
+  lemma: ランプ
+  translation_zh_tw: 燈
+  scene_id: s02
+  spans:
+  - text: ランプ
+    romaji: ranpu
+- surface: つきません
+  reading: つきません
+  romaji: tsukimasen
+  lemma: 点く
+  translation_zh_tw: 不亮、打不開
+  scene_id: s02
+  spans:
+  - text: つきません
+    romaji: tsukimasen
+- surface: この
+  reading: この
+  romaji: kono
+  lemma: 此の
+  translation_zh_tw: 這個、這盞
+  scene_id: s02
+  spans:
+  - text: この
+    romaji: kono
+- surface: どっち
+  reading: どっち
+  romaji: docchi
+  lemma: どっち
+  translation_zh_tw: 哪一個
+  scene_id: s04
+  spans:
+  - text: どっち
+    romaji: docchi
+- surface: まちます
+  reading: まちます
+  romaji: machimasu
+  lemma: 待つ
+  translation_zh_tw: 等候
+  scene_id: s08
+  spans:
+  - text: まちます
+    romaji: machimasu
+lexical_exceptions:
+- lemma: ランプ
+  reason: 圓形床頭燈和窄長桌燈容易分辨。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+- lemma: つく
+  reason: 兩盞燈一暗一亮，可對照報告哪盞沒有亮。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s05
+  - s06
+  - s07
+- lemma: こちら
+  reason: 只有較高的桌燈亮著。
+  supporting_scene_ids:
+  - s01
+- lemma: どっち
+  reason: 桌上的兩張燈圖外形不同。
+  supporting_scene_ids:
+  - s04
+- lemma: わかる
+  reason: 工作人員指出並看向關著的床頭燈。
+  supporting_scene_ids:
+  - s05
+- lemma: まつ
+  reason: 米娜坐在椅子上等待。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/S0261/s01.webp
+  visual_zh_tw: 米娜看到書桌的燈亮著，床旁的圓燈沒有亮。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Simple original hotel room with two visibly
+    distinct table lamps: dark sage lamp with round cream shade on bedside left, working rust lamp with taller tapered
+    shade on desk right. One dark, one warmly glowing. No wiring, outlets, repairs or threatening darkness, only
+    polite reporting. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Comfortable warm wide hotel room, dark cream round lamp on small sage bedside furniture
+    left, bright softly glowing rust tall tapered desk lamp right, easily distinct styles separated by chair, Mina
+    between.'
+  continuity:
+    characters:
+    - mina
+    location: 'Simple original hotel room with two visibly distinct table lamps: dark sage lamp with round cream
+      shade on bedside left, working rust lamp with taller tapered shade on desk right. One dark, one warmly glowing.
+      No wiring, outlets, repairs or threatening darkness, only polite reporting.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: こちら
+      romaji: kochira
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: つきます。
+      romaji: tsukimasu.
+    spoken: こちらはつきます。
+    romaji: kochira wa tsukimasu.
+    translation_zh_tw: 這一盞會亮。
+- id: s02
+  image: images/S0261/s02.webp
+  visual_zh_tw: 健來到入口，米娜指著床旁那盞沒亮的燈。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Simple original hotel room with two visibly
+    distinct table lamps: dark sage lamp with round cream shade on bedside left, working rust lamp with taller tapered
+    shade on desk right. One dark, one warmly glowing. No wiring, outlets, repairs or threatening darkness, only
+    polite reporting. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Side conversation
+    from doorway, right Mina points exactly at bedside left rounded cream shade visibly dark, working rust tapered
+    desk lamp further away visibly lit, two adults keep hands relaxed.'
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: 'Simple original hotel room with two visibly distinct table lamps: dark sage lamp with round cream
+      shade on bedside left, working rust lamp with taller tapered shade on desk right. One dark, one warmly glowing.
+      No wiring, outlets, repairs or threatening darkness, only polite reporting.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ランプ
+      romaji: ranpu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: つきません。
+      romaji: tsukimasen.
+    spoken: このランプがつきません。
+    romaji: kono ranpu ga tsukimasen.
+    translation_zh_tw: 這盞燈不亮。
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s03
+  image: images/S0261/s03.webp
+  visual_zh_tw: 到服務桌時，米娜拿著圓燈小圖，報告那盞燈不亮。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Simple original hotel room with two visibly
+    distinct table lamps: dark sage lamp with round cream shade on bedside left, working rust lamp with taller tapered
+    shade on desk right. One dark, one warmly glowing. No wiring, outlets, repairs or threatening darkness, only
+    polite reporting. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. At softly lit hotel guest counter, Mina conveys concern by showing cream small picture of unmistakable
+    round cream lamp with green base, Yuki petrol uniform listens.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: 'Simple original hotel room with two visibly distinct table lamps: dark sage lamp with round cream
+      shade on bedside left, working rust lamp with taller tapered shade on desk right. One dark, one warmly glowing.
+      No wiring, outlets, repairs or threatening darkness, only polite reporting.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ランプ
+      romaji: ranpu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: つきません。
+      romaji: tsukimasen.
+    spoken: このランプがつきません。
+    romaji: kono ranpu ga tsukimasen.
+    translation_zh_tw: 這盞燈不亮。
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s04
+  image: images/S0261/s04.webp
+  visual_zh_tw: 工作人員拿出兩張燈的圖，米娜伸手指著圓燈，不是長燈。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Simple original hotel room with two visibly
+    distinct table lamps: dark sage lamp with round cream shade on bedside left, working rust lamp with taller tapered
+    shade on desk right. One dark, one warmly glowing. No wiring, outlets, repairs or threatening darkness, only
+    polite reporting. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Distinct top-down on wood, one picture round lamp with sage base at left and one taller taper glowing
+    lamp with rust base at right. Mina’s natural single finger identifies left round lamp.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: 'Simple original hotel room with two visibly distinct table lamps: dark sage lamp with round cream
+      shade on bedside left, working rust lamp with taller tapered shade on desk right. One dark, one warmly glowing.
+      No wiring, outlets, repairs or threatening darkness, only polite reporting.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: どっち
+      romaji: docchi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どっちですか。
+    romaji: docchi desu ka.
+    translation_zh_tw: 是哪一盞？
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ランプ
+      romaji: ranpu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このランプです。
+    romaji: kono ranpu desu.
+    translation_zh_tw: 是這盞燈。
+- id: s05
+  image: images/S0261/s05.webp
+  visual_zh_tw: 米娜帶工作人員回房間，在床邊指著沒有亮的圓燈。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Simple original hotel room with two visibly
+    distinct table lamps: dark sage lamp with round cream shade on bedside left, working rust lamp with taller tapered
+    shade on desk right. One dark, one warmly glowing. No wiring, outlets, repairs or threatening darkness, only
+    polite reporting. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Medium eye-height by bedside, Yuki looks at dark cream globe shade, Mina open palm indicating exact shade,
+    glowing tall desk light visibly far and separate.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: 'Simple original hotel room with two visibly distinct table lamps: dark sage lamp with round cream
+      shade on bedside left, working rust lamp with taller tapered shade on desk right. One dark, one warmly glowing.
+      No wiring, outlets, repairs or threatening darkness, only polite reporting.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ランプ
+      romaji: ranpu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: つきません。
+      romaji: tsukimasen.
+    spoken: このランプがつきません。
+    romaji: kono ranpu ga tsukimasen.
+    translation_zh_tw: 這盞燈不亮。
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: わかりました。
+      romaji: wakarimashita.
+    spoken: わかりました。
+    romaji: wakarimashita.
+    translation_zh_tw: 我知道了。
+- id: s06
+  image: images/S0261/s06.webp
+  visual_zh_tw: 米娜走到書桌旁，手放在桌面亮光處，表示這一盞會亮。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Simple original hotel room with two visibly
+    distinct table lamps: dark sage lamp with round cream shade on bedside left, working rust lamp with taller tapered
+    shade on desk right. One dark, one warmly glowing. No wiring, outlets, repairs or threatening darkness, only
+    polite reporting. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Close amber-lit desk with tall rust tapered lamp casting bright circle, Mina’s hand rests
+    flat gently on patch of light, shadowed bedside round lamp far rear.'
+  continuity:
+    characters:
+    - mina
+    location: 'Simple original hotel room with two visibly distinct table lamps: dark sage lamp with round cream
+      shade on bedside left, working rust lamp with taller tapered shade on desk right. One dark, one warmly glowing.
+      No wiring, outlets, repairs or threatening darkness, only polite reporting.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ランプ
+      romaji: ranpu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: つきます。
+      romaji: tsukimasu.
+    spoken: このランプはつきます。
+    romaji: kono ranpu wa tsukimasu.
+    translation_zh_tw: 這盞燈會亮。
+- id: s07
+  image: images/S0261/s07.webp
+  visual_zh_tw: 健回到房間，看了兩種燈，米娜再說一次是床邊那盞不亮。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Simple original hotel room with two visibly
+    distinct table lamps: dark sage lamp with round cream shade on bedside left, working rust lamp with taller tapered
+    shade on desk right. One dark, one warmly glowing. No wiring, outlets, repairs or threatening darkness, only
+    polite reporting. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Reverse three-quarter
+    hotel interior, Ken by chair opposite Mina, Mina indicates dark left round lamp, right lamp glows amber; both
+    use one natural small gesture.'
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: 'Simple original hotel room with two visibly distinct table lamps: dark sage lamp with round cream
+      shade on bedside left, working rust lamp with taller tapered shade on desk right. One dark, one warmly glowing.
+      No wiring, outlets, repairs or threatening darkness, only polite reporting.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ランプ
+      romaji: ranpu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: つきません。
+      romaji: tsukimasen.
+    spoken: このランプがつきません。
+    romaji: kono ranpu ga tsukimasen.
+    translation_zh_tw: 這盞燈不亮。
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s08
+  image: images/S0261/s08.webp
+  visual_zh_tw: 工作人員在小桌前比對兩張燈的圖，米娜回到椅子上等待。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Simple original hotel room with two visibly
+    distinct table lamps: dark sage lamp with round cream shade on bedside left, working rust lamp with taller tapered
+    shade on desk right. One dark, one warmly glowing. No wiring, outlets, repairs or threatening darkness, only
+    polite reporting. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Friendly relaxed short waiting interval in room, Yuki standing with two separate little lamp pictures,
+    Mina seated with closed purse on chair next to lit desk lamp, dark bedside lamp remains.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: 'Simple original hotel room with two visibly distinct table lamps: dark sage lamp with round cream
+      shade on bedside left, working rust lamp with taller tapered shade on desk right. One dark, one warmly glowing.
+      No wiring, outlets, repairs or threatening darkness, only polite reporting.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まちます。
+      romaji: machimasu.
+    spoken: ここでまちます。
+    romaji: koko de machimasu.
+    translation_zh_tw: 我在這裡等。
+- id: s09
+  image: images/S0261/s09.webp
+  visual_zh_tw: 米娜用書桌亮著的燈看書，並向工作人員道謝。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Simple original hotel room with two visibly
+    distinct table lamps: dark sage lamp with round cream shade on bedside left, working rust lamp with taller tapered
+    shade on desk right. One dark, one warmly glowing. No wiring, outlets, repairs or threatening darkness, only
+    polite reporting. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Quiet final profile, Mina reading a blank-edged book in warm desk lamp glow, Yuki smiles from nearby
+    in foreground and dark round lamp still visually separated behind.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: 'Simple original hotel room with two visibly distinct table lamps: dark sage lamp with round cream
+      shade on bedside left, working rust lamp with taller tapered shade on desk right. One dark, one warmly glowing.
+      No wiring, outlets, repairs or threatening darkness, only polite reporting.'
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
