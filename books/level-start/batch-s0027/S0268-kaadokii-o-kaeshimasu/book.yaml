@@ -1,0 +1,477 @@
+schema_version: 3
+id: S0268
+batch: batch-s0027
+level: Start
+slug: kaadokii-o-kaeshimasu
+title: カードキーを かえします
+summary_zh_tw: 米娜離店前把有草葉圖案的房卡交回櫃檯，分清楚房卡和自己的卡。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: カード
+  reading: カード
+  romaji: kādo
+  lemma: カード
+  translation_zh_tw: 卡片
+  scene_id: s07
+  spans:
+  - text: カード
+    romaji: kādo
+- surface: キー
+  reading: キー
+  romaji: kī
+  lemma: キー
+  translation_zh_tw: 鑰匙
+  scene_id: s01
+  spans:
+  - text: キー
+    romaji: kī
+- surface: かえします
+  reading: かえします
+  romaji: kaeshimasu
+  lemma: 返す
+  translation_zh_tw: 歸還
+  scene_id: s02
+  spans:
+  - text: かえします
+    romaji: kaeshimasu
+- surface: どっち
+  reading: どっち
+  romaji: docchi
+  lemma: どっち
+  translation_zh_tw: 哪一個
+  scene_id: s03
+  spans:
+  - text: どっち
+    romaji: docchi
+- surface: わたし
+  reading: わたし
+  romaji: watashi
+  lemma: 私
+  translation_zh_tw: 我
+  scene_id: s07
+  spans:
+  - text: わたし
+    romaji: watashi
+lexical_exceptions:
+- lemma: カードキー
+  reason: 房卡用白葉形鑰匙圖案與其他卡區分。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s06
+  - s08
+- lemma: カード
+  reason: 保留自己的旅行卡。
+  supporting_scene_ids:
+  - s07
+- lemma: かえす
+  reason: 在櫃檯把房卡交給工作人員。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: どっち
+  reason: 兩張不同的卡並排。
+  supporting_scene_ids:
+  - s03
+scenes:
+- id: s01
+  image: images/S0268/s01.webp
+  visual_zh_tw: 米娜在窗邊關好旅行袋，把有白色葉形鑰匙圖案的灰綠色卡放在桌上。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe Japanese inn departure and staffed
+    front desk. Room card pale sage with large WHITE leaf-shaped key pictogram. Visitor card pale terra-cotta with
+    simple awning-and-star illustration; blank back, no hotel/door numbers, money or data. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Morning room light, Mina
+    packs small tan bag, clearly visible sage key card with white leaf-key pictogram beside closed carry-on, no
+    marks.
+  continuity:
+    characters:
+    - mina
+    location: Make-believe Japanese inn departure and staffed front desk. Room card pale sage with large WHITE leaf-shaped
+      key pictogram. Visitor card pale terra-cotta with simple awning-and-star illustration; blank back, no hotel/door
+      numbers, money or data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: キー
+      romaji: kī
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: カードキーです。
+    romaji: kādo kī desu.
+    translation_zh_tw: 是房卡。
+- id: s02
+  image: images/S0268/s02.webp
+  visual_zh_tw: 米娜站在旅館櫃檯前，伸手把灰綠色房卡遞向工作人員。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe Japanese inn departure and staffed
+    front desk. Room card pale sage with large WHITE leaf-shaped key pictogram. Visitor card pale terra-cotta with
+    simple awning-and-star illustration; blank back, no hotel/door numbers, money or data. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café
+    or shop employee with short black hair, dark teal apron and ivory shirt. Warm front desk with Yuki in teal blazer
+    shows open hand to receive, Mina holds one distinct sage key card above wood counter, bag resting at side.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Make-believe Japanese inn departure and staffed front desk. Room card pale sage with large WHITE leaf-shaped
+      key pictogram. Visitor card pale terra-cotta with simple awning-and-star illustration; blank back, no hotel/door
+      numbers, money or data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: キー
+      romaji: kī
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かえします。
+      romaji: kaeshimasu.
+    spoken: カードキーをかえします。
+    romaji: kādo kī o kaeshimasu.
+    translation_zh_tw: 我要歸還房卡。
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s03
+  image: images/S0268/s03.webp
+  visual_zh_tw: 健在櫃檯前把淡橘色旅遊卡和灰綠色房卡分開擺放，米娜伸手指房卡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe Japanese inn departure and staffed
+    front desk. Room card pale sage with large WHITE leaf-shaped key pictogram. Visitor card pale terra-cotta with
+    simple awning-and-star illustration; blank back, no hotel/door numbers, money or data. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Top-down two large unbranded mock cards spaced apart, sage key-leaf
+    icon and terracotta awning plus little star, Ken indicates between them, Mina points to sage with natural fingers.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Make-believe Japanese inn departure and staffed front desk. Room card pale sage with large WHITE leaf-shaped
+      key pictogram. Visitor card pale terra-cotta with simple awning-and-star illustration; blank back, no hotel/door
+      numbers, money or data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: どっち
+      romaji: docchi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どっちですか。
+    romaji: docchi desu ka.
+    translation_zh_tw: 要還哪一張？
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: キー
+      romaji: kī
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このカードキーです。
+    romaji: kono kādo kī desu.
+    translation_zh_tw: 是這張房卡。
+- id: s04
+  image: images/S0268/s04.webp
+  visual_zh_tw: 米娜站在側邊小桌，把灰綠色卡放在工作人員面前確認。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe Japanese inn departure and staffed
+    front desk. Room card pale sage with large WHITE leaf-shaped key pictogram. Visitor card pale terra-cotta with
+    simple awning-and-star illustration; blank back, no hotel/door numbers, money or data. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café
+    or shop employee with short black hair, dark teal apron and ivory shirt. Side profile opposite viewpoint, sage
+    card on pale wood right near staff, terracotta card remains in Mina’s other hand, staff looking at sage.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Make-believe Japanese inn departure and staffed front desk. Room card pale sage with large WHITE leaf-shaped
+      key pictogram. Visitor card pale terra-cotta with simple awning-and-star illustration; blank back, no hotel/door
+      numbers, money or data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: キー
+      romaji: kī
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かえします。
+      romaji: kaeshimasu.
+    spoken: カードキーをかえします。
+    romaji: kādo kī o kaeshimasu.
+    translation_zh_tw: 我要歸還房卡。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s05
+  image: images/S0268/s05.webp
+  visual_zh_tw: 工作人員把房卡放進櫃檯上的淺木盤，淡橘色卡還留在米娜手上。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe Japanese inn departure and staffed
+    front desk. Room card pale sage with large WHITE leaf-shaped key pictogram. Visitor card pale terra-cotta with
+    simple awning-and-star illustration; blank back, no hotel/door numbers, money or data. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café
+    or shop employee with short black hair, dark teal apron and ivory shirt. Detail of pale shallow receipt tray
+    with single sage key-icon card inside, Yuki’s hand withdrawing naturally, Mina’s hand with terracotta postcard
+    opposite side.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Make-believe Japanese inn departure and staffed front desk. Room card pale sage with large WHITE leaf-shaped
+      key pictogram. Visitor card pale terra-cotta with simple awning-and-star illustration; blank back, no hotel/door
+      numbers, money or data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
+- id: s06
+  image: images/S0268/s06.webp
+  visual_zh_tw: 健也拿著另一張相同房卡，在櫃檯前請工作人員收回。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe Japanese inn departure and staffed
+    front desk. Room card pale sage with large WHITE leaf-shaped key pictogram. Visitor card pale terra-cotta with
+    simple awning-and-star illustration; blank back, no hotel/door numbers, money or data. Soft daylight in a fictional
+    story. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Yuki, adult Japanese café
+    or shop employee with short black hair, dark teal apron and ivory shirt. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Distinct standing public desk with Ken alone foreground holding second
+    sage leaf-key card, Yuki behind neat station, Mina toward lobby with bags.
+  continuity:
+    characters:
+    - ken
+    - yuki
+    - mina
+    location: Make-believe Japanese inn departure and staffed front desk. Room card pale sage with large WHITE leaf-shaped
+      key pictogram. Visitor card pale terra-cotta with simple awning-and-star illustration; blank back, no hotel/door
+      numbers, money or data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: キー
+      romaji: kī
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かえします。
+      romaji: kaeshimasu.
+    spoken: カードキーをかえします。
+    romaji: kādo kī o kaeshimasu.
+    translation_zh_tw: 我要歸還房卡。
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s07
+  image: images/S0268/s07.webp
+  visual_zh_tw: 米娜在沙發旁翻開袋子，自己的淡橘色旅行卡還在裡面。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe Japanese inn departure and staffed
+    front desk. Room card pale sage with large WHITE leaf-shaped key pictogram. Visitor card pale terra-cotta with
+    simple awning-and-star illustration; blank back, no hotel/door numbers, money or data. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Quiet waiting sofa near
+    large plant, Mina puts retained terra-cotta awning-and-star card into plain shoulder pouch, no sage card visible.
+  continuity:
+    characters:
+    - mina
+    location: Make-believe Japanese inn departure and staffed front desk. Room card pale sage with large WHITE leaf-shaped
+      key pictogram. Visitor card pale terra-cotta with simple awning-and-star illustration; blank back, no hotel/door
+      numbers, money or data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: これはわたしのカードです。
+    romaji: kore wa watashi no kādo desu.
+    translation_zh_tw: 這是我自己的卡。
+- id: s08
+  image: images/S0268/s08.webp
+  visual_zh_tw: 在旅館出口旁，米娜指著畫有灰綠房卡的練習圖片，向健重說一次。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe Japanese inn departure and staffed
+    front desk. Room card pale sage with large WHITE leaf-shaped key pictogram. Visitor card pale terra-cotta with
+    simple awning-and-star illustration; blank back, no hotel/door numbers, money or data. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Friendly rehearsal by entrance small table, one large illustrated
+    practice sheet depicts sage key card with white leaf key icon, distinguish drawn reference from physical room
+    cards already returned. Mina shows how to phrase it to Ken.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Make-believe Japanese inn departure and staffed front desk. Room card pale sage with large WHITE leaf-shaped
+      key pictogram. Visitor card pale terra-cotta with simple awning-and-star illustration; blank back, no hotel/door
+      numbers, money or data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: キー
+      romaji: kī
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かえします。
+      romaji: kaeshimasu.
+    spoken: カードキーをかえします。
+    romaji: kādo kī o kaeshimasu.
+    translation_zh_tw: 我要歸還房卡。
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s09
+  image: images/S0268/s09.webp
+  visual_zh_tw: 米娜和健拉著行李離開，兩張歸還的灰綠色房卡在木盤裡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe Japanese inn departure and staffed
+    front desk. Room card pale sage with large WHITE leaf-shaped key pictogram. Visitor card pale terra-cotta with
+    simple awning-and-star illustration; blank back, no hotel/door numbers, money or data. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Yuki, adult Japanese café or shop employee with short black
+    hair, dark teal apron and ivory shirt. Warm closing from entrance, two travelers heading out through glass and
+    one shallow wood tray holds exactly two sage leaf-shaped key icon cards near staff foreground.
+  continuity:
+    characters:
+    - mina
+    - ken
+    - yuki
+    location: Make-believe Japanese inn departure and staffed front desk. Room card pale sage with large WHITE leaf-shaped
+      key pictogram. Visitor card pale terra-cotta with simple awning-and-star illustration; blank back, no hotel/door
+      numbers, money or data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

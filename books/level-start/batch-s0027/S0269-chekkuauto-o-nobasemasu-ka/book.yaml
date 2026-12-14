@@ -1,0 +1,477 @@
+schema_version: 3
+id: S0269
+batch: batch-s0027
+level: Start
+slug: chekkuauto-o-nobasemasu-ka
+title: チェックアウトを のばせますか
+summary_zh_tw: 米娜到櫃檯問能不能晚一點退房，分清楚原本十點和後來十一點。時間是虛構練習。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: チェックアウト
+  reading: チェックアウト
+  romaji: chekku auto
+  lemma: チェックアウト
+  translation_zh_tw: 退房
+  scene_id: s02
+  spans:
+  - text: チェック
+    romaji: chekku
+    space_after: true
+  - text: アウト
+    romaji: auto
+- surface: のばす
+  reading: のばす
+  romaji: nobasu
+  lemma: 延ばす
+  translation_zh_tw: 延後
+  scene_id: s02
+  spans:
+  - text: のばす
+    romaji: nobasu
+- surface: なんじ
+  reading: なんじ
+  romaji: nanji
+  lemma: 何時
+  translation_zh_tw: 幾點
+  scene_id: s03
+  spans:
+  - text: なんじ
+    romaji: nanji
+- surface: 10じ
+  reading: じゅうじ
+  romaji: jūji
+  lemma: 十時
+  translation_zh_tw: 十點
+  scene_id: s01
+  spans:
+  - text: 10じ
+    romaji: jūji
+    reading: じゅうじ
+- surface: 11じ
+  reading: じゅういちじ
+  romaji: jūichiji
+  lemma: 十一時
+  translation_zh_tw: 十一點
+  scene_id: s03
+  spans:
+  - text: 11じ
+    romaji: jūichiji
+    reading: じゅういちじ
+lexical_exceptions:
+- lemma: チェックアウト
+  reason: 房卡、櫃檯和出門的行李呈現退房情境。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+- lemma: のばせる
+  reason: 同一地點由十點改為十一點。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+scenes:
+- id: s01
+  image: images/S0269/s01.webp
+  visual_zh_tw: 米娜在小桌看到印著10:00的退房練習卡，行李仍在房間。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional original small hotel sample
+    times. Initial cream checkout card exact 10:00 paired with small room-key symbol; revised golden card exact
+    11:00. All in-image digits only 10:00 or 11:00 specified, no actual policy or venue. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Quiet fictional guest room,
+    large cream example card exact 10:00 with small plain room key glyph on table, Mina beside unzipped small navy
+    suitcase, no other clock.
+  continuity:
+    characters:
+    - mina
+    location: Wholly fictional original small hotel sample times. Initial cream checkout card exact 10:00 paired
+      with small room-key symbol; revised golden card exact 11:00. All in-image digits only 10:00 or 11:00 specified,
+      no actual policy or venue.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: 10じ
+      romaji: jūji
+      reading: じゅうじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じゅうじです。
+    romaji: jūji desu.
+    translation_zh_tw: 是十點。
+- id: s02
+  image: images/S0269/s02.webp
+  visual_zh_tw: 米娜把10:00的卡放到櫃檯，向工作人員問能不能延後。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional original small hotel sample
+    times. Initial cream checkout card exact 10:00 paired with small room-key symbol; revised golden card exact
+    11:00. All in-image digits only 10:00 or 11:00 specified, no actual policy or venue. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café
+    or shop employee with short black hair, dark teal apron and ivory shirt. Front view from lower wood desk, Mina
+    lays down small exact 10:00 cream card, staff Yuki in teal near separate small room-key pictogram listens, no
+    more times yet.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Wholly fictional original small hotel sample times. Initial cream checkout card exact 10:00 paired
+      with small room-key symbol; revised golden card exact 11:00. All in-image digits only 10:00 or 11:00 specified,
+      no actual policy or venue.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: チェック
+      romaji: chekku
+      space_after: true
+    - text: アウト
+      romaji: auto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: のばせます
+      romaji: nobasemasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: チェックアウトをのばせますか。
+    romaji: chekku auto o nobasemasu ka.
+    translation_zh_tw: 可以延後退房嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 可以。
+- id: s03
+  image: images/S0269/s03.webp
+  visual_zh_tw: 桌上兩張卡分開，米娜用手指向黃色的11:00。
+  image_prompt_en: 'Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional original small hotel sample
+    times. Initial cream checkout card exact 10:00 paired with small room-key symbol; revised golden card exact
+    11:00. All in-image digits only 10:00 or 11:00 specified, no actual policy or venue. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café
+    or shop employee with short black hair, dark teal apron and ivory shirt. Overhead cropped tabletop two distinct
+    example cards: left 10:00 in cream and right 11:00 on gold, one hand chooses right, Yuki hand at edge.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Wholly fictional original small hotel sample times. Initial cream checkout card exact 10:00 paired
+      with small room-key symbol; revised golden card exact 11:00. All in-image digits only 10:00 or 11:00 specified,
+      no actual policy or venue.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s03-l01
+    speaker: yuki
+    spans:
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: なんじですか。
+    romaji: nanji desu ka.
+    translation_zh_tw: 要幾點？
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: 11じ
+      romaji: jūichiji
+      reading: じゅういちじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じゅういちじです。
+    romaji: jūichiji desu.
+    translation_zh_tw: 十一點。
+- id: s04
+  image: images/S0269/s04.webp
+  visual_zh_tw: 工作人員把黃色11:00卡拿在手上，米娜再確認延後的請求。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional original small hotel sample
+    times. Initial cream checkout card exact 10:00 paired with small room-key symbol; revised golden card exact
+    11:00. All in-image digits only 10:00 or 11:00 specified, no actual policy or venue. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café
+    or shop employee with short black hair, dark teal apron and ivory shirt. Reverse counter shot adult worker holds
+    newly confirmed gold card exact 11:00, old cream card flat offside, Mina indicates no active changing clock.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Wholly fictional original small hotel sample times. Initial cream checkout card exact 10:00 paired
+      with small room-key symbol; revised golden card exact 11:00. All in-image digits only 10:00 or 11:00 specified,
+      no actual policy or venue.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: チェック
+      romaji: chekku
+      space_after: true
+    - text: アウト
+      romaji: auto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: のばせます
+      romaji: nobasemasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: チェックアウトをのばせますか。
+    romaji: chekku auto o nobasemasu ka.
+    translation_zh_tw: 可以延後退房嗎？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: 11じ
+      romaji: jūichiji
+      reading: じゅういちじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、じゅういちじです。
+    romaji: hai, jūichiji desu.
+    translation_zh_tw: 可以，改為十一點。
+- id: s05
+  image: images/S0269/s05.webp
+  visual_zh_tw: 米娜把黃色的練習卡放在旅行袋旁，健走到她的房門口。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional original small hotel sample
+    times. Initial cream checkout card exact 10:00 paired with small room-key symbol; revised golden card exact
+    11:00. All in-image digits only 10:00 or 11:00 specified, no actual policy or venue. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Side view with visible quiet room table near closed case, one
+    bold gold 11:00 card in Mina’s hand lowered toward table, Ken appears from open hotel room door, no copy.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Wholly fictional original small hotel sample times. Initial cream checkout card exact 10:00 paired
+      with small room-key symbol; revised golden card exact 11:00. All in-image digits only 10:00 or 11:00 specified,
+      no actual policy or venue.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: 11じ
+      romaji: jūichiji
+      reading: じゅういちじ
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: じゅういちじですね。
+    romaji: jūichiji desune.
+    translation_zh_tw: 是十一點吧。
+- id: s06
+  image: images/S0269/s06.webp
+  visual_zh_tw: 健坐在大廳的小桌旁，伸手指向兩張不同顏色的時間卡，向米娜練習問一次。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional original small hotel sample
+    times. Initial cream checkout card exact 10:00 paired with small room-key symbol; revised golden card exact
+    11:00. All in-image digits only 10:00 or 11:00 specified, no actual policy or venue. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Two adults at lobby side table with clear practice cards 10:00
+    cream and 11:00 golden, Ken with one hand held close to 11, Mina attentively repeats.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Wholly fictional original small hotel sample times. Initial cream checkout card exact 10:00 paired
+      with small room-key symbol; revised golden card exact 11:00. All in-image digits only 10:00 or 11:00 specified,
+      no actual policy or venue.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: チェック
+      romaji: chekku
+      space_after: true
+    - text: アウト
+      romaji: auto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: のばせます
+      romaji: nobasemasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: チェックアウトをのばせますか。
+    romaji: chekku auto o nobasemasu ka.
+    translation_zh_tw: 可以延後退房嗎？
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 可以。
+- id: s07
+  image: images/S0269/s07.webp
+  visual_zh_tw: 回到櫃檯旁，米娜拿著新的11:00卡，再向工作人員完整問一次。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional original small hotel sample
+    times. Initial cream checkout card exact 10:00 paired with small room-key symbol; revised golden card exact
+    11:00. All in-image digits only 10:00 or 11:00 specified, no actual policy or venue. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café
+    or shop employee with short black hair, dark teal apron and ivory shirt. Window-side guest help podium, Yuki
+    keeps fingertip beside single exact 11:00 gold card already laid out, Mina asks while she stands with plain
+    tan bag, soft morning.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Wholly fictional original small hotel sample times. Initial cream checkout card exact 10:00 paired
+      with small room-key symbol; revised golden card exact 11:00. All in-image digits only 10:00 or 11:00 specified,
+      no actual policy or venue.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: チェック
+      romaji: chekku
+      space_after: true
+    - text: アウト
+      romaji: auto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: のばせます
+      romaji: nobasemasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: チェックアウトをのばせますか。
+    romaji: chekku auto o nobasemasu ka.
+    translation_zh_tw: 可以延後退房嗎？
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 可以。
+- id: s08
+  image: images/S0269/s08.webp
+  visual_zh_tw: 兩人最後把行李袋拉好，走到有11:00卡的小桌前。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional original small hotel sample
+    times. Initial cream checkout card exact 10:00 paired with small room-key symbol; revised golden card exact
+    11:00. All in-image digits only 10:00 or 11:00 specified, no actual policy or venue. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Wide original room near door, both carry light travel cases,
+    table with exact 11:00 gold checkout practice card clearly visible at front, no clocks or actual hotel notes.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Wholly fictional original small hotel sample times. Initial cream checkout card exact 10:00 paired
+      with small room-key symbol; revised golden card exact 11:00. All in-image digits only 10:00 or 11:00 specified,
+      no actual policy or venue.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: 11じ
+      romaji: jūichiji
+      reading: じゅういちじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じゅういちじです。
+    romaji: jūichiji desu.
+    translation_zh_tw: 是十一點。
+- id: s09
+  image: images/S0269/s09.webp
+  visual_zh_tw: 米娜把房卡交給工作人員，指著黃色的十一點練習卡，向她道謝。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Wholly fictional original small hotel sample
+    times. Initial cream checkout card exact 10:00 paired with small room-key symbol; revised golden card exact
+    11:00. All in-image digits only 10:00 or 11:00 specified, no actual policy or venue. Soft daylight in a fictional
+    story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café
+    or shop employee with short black hair, dark teal apron and ivory shirt. Ken, adult Japanese companion with
+    short black hair and a slate-blue sweater. Warm finishing departure desk, simple room key card in Mina’s hand
+    and gold 11:00 on counter separated, Yuki's palm relaxed and Ken walking beside.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    - ken
+    location: Wholly fictional original small hotel sample times. Initial cream checkout card exact 10:00 paired
+      with small room-key symbol; revised golden card exact 11:00. All in-image digits only 10:00 or 11:00 specified,
+      no actual policy or venue.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

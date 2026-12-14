@@ -1,0 +1,523 @@
+schema_version: 3
+id: S0202
+level: Start
+batch: batch-s0021
+slug: fuutou-wa-arimasu-ka
+title: ふうとうは ありますか
+summary_zh_tw: 用便條、照片、長信紙和大卡片試著找信封。三次看見拿出合尺寸的信封，最後一輪則看見櫃檯長盒已空。
+speakers:
+- mina
+- narrator
+- ken
+- yuki
+vocabulary:
+- surface: ふうとう
+  reading: ふうとう
+  romaji: fūtō
+  lemma: 封筒
+  translation_zh_tw: 信封
+  scene_id: s02
+  spans:
+  - text: ふうとう
+    romaji: fūtō
+    space_after: false
+- surface: あります
+  reading: あります
+  romaji: arimasu
+  lemma: 有る
+  translation_zh_tw: 有
+  scene_id: s02
+  spans:
+  - text: あります
+    romaji: arimasu
+    space_after: false
+- surface: 小さい
+  reading: ちいさい
+  romaji: chiisai
+  lemma: 小さい
+  translation_zh_tw: 小的
+  scene_id: s03
+  spans:
+  - text: 小さい
+    romaji: chiisai
+    space_after: false
+    reading: ちいさい
+- surface: ながい
+  reading: ながい
+  romaji: nagai
+  lemma: 長い
+  translation_zh_tw: 長的
+  scene_id: s07
+  spans:
+  - text: ながい
+    romaji: nagai
+    space_after: false
+- surface: ありません
+  reading: ありません
+  romaji: arimasen
+  lemma: 無い
+  translation_zh_tw: 沒有
+  scene_id: s08
+  spans:
+  - text: ありません
+    romaji: arimasen
+    space_after: false
+lexical_exceptions:
+- lemma: ふうとう
+  reason: 三種尺寸不同的信封；最後一格沒有。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+  - s09
+- lemma: しゃしん
+  reason: 畫在卡紙上的虛構風景照片。
+  supporting_scene_ids:
+  - s04
+  - s05
+- lemma: ながい
+  reason: 長信封配長摺好的紙。
+  supporting_scene_ids:
+  - s07
+- lemma: はこ
+  reason: 最後只剩空櫃格。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0202/s01.webp
+  visual_zh_tw: 米娜拿一張摺起的白便條，往故事櫃檯走。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Fictional neighborhood post-office practice set with warm oak counter and muted rust-red
+    accents. No real postal branding, addresses, prices, rates or service guidance. Mina holds a small folded blank white note
+    on way to practice service desk, no addressing marks.
+  continuity:
+    characters:
+    - mina
+    location: Fictional postal counter
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - Fictional neighborhood post-office practice set with warm oak counter and muted rust-red accents. No real postal branding,
+      addresses, prices, rates or service guidance.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: かみ
+      romaji: Kami
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: かみです。
+    romaji: Kami desu.
+    translation_zh_tw: 是紙。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 就是這裡。
+- id: s02
+  image: images/S0202/s02.webp
+  visual_zh_tw: 米娜展示那張小便條向健問，健拿出白色小信封。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese counter clerk, navy cardigan with muted brick trim and blank badge.
+    Fictional neighborhood post-office practice set with warm oak counter and muted rust-red accents. No real postal branding,
+    addresses, prices, rates or service guidance. Mina asks about envelope while holding small note, Ken offers a small plain white
+    envelope, note and envelope separate.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional postal counter
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese counter clerk, navy cardigan with muted brick trim and blank badge.
+    location_details:
+    - Fictional neighborhood post-office practice set with warm oak counter and muted rust-red accents. No real postal branding,
+      addresses, prices, rates or service guidance.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: ふうとう
+      romaji: Fūtō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: ふうとうはありますか。
+    romaji: Fūtō wa arimasu ka?
+    translation_zh_tw: 有信封嗎？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: はい、あります。
+    romaji: Hai, arimasu.
+    translation_zh_tw: 有。
+- id: s03
+  image: images/S0202/s03.webp
+  visual_zh_tw: 白色小信封和白便條並排，尺寸相配。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional neighborhood post-office practice set with
+    warm oak counter and muted rust-red accents. No real postal branding, addresses, prices, rates or service guidance. Small white
+    envelope accompanied by exact folded note on oak counter, only two props.
+  continuity:
+    characters: []
+    location: Fictional postal counter
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional neighborhood post-office practice set with warm oak counter and muted rust-red accents. No real postal branding,
+      addresses, prices, rates or service guidance.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 小さい
+      romaji: Chiisai
+      space_after: true
+      reading: ちいさい
+    - text: ふうとう
+      romaji: fūtō
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ちいさいふうとうです。
+    romaji: Chiisai fūtō desu.
+    translation_zh_tw: 是小信封。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s04
+  image: images/S0202/s04.webp
+  visual_zh_tw: 優希拿著一張風景照片問，健從下格拿奶油方信封。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese counter clerk, navy cardigan with muted brick trim and blank badge.
+    Fictional neighborhood post-office practice set with warm oak counter and muted rust-red accents. No real postal branding,
+    addresses, prices, rates or service guidance. Yuki holds tiny landscape photo containing no people, Ken retrieves one square
+    creamy envelope in second nook.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional postal counter
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese counter clerk, navy cardigan with muted brick trim and blank badge.
+    location_details:
+    - Fictional neighborhood post-office practice set with warm oak counter and muted rust-red accents. No real postal branding,
+      addresses, prices, rates or service guidance.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: ふうとう
+      romaji: Fūtō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: ふうとうはありますか。
+    romaji: Fūtō wa arimasu ka?
+    translation_zh_tw: 有信封嗎？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: はい、あります。
+    romaji: Hai, arimasu.
+    translation_zh_tw: 有。
+- id: s05
+  image: images/S0202/s05.webp
+  visual_zh_tw: 方信封打開，照片一半在裡面、一半露出。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional neighborhood post-office practice set with
+    warm oak counter and muted rust-red accents. No real postal branding, addresses, prices, rates or service guidance. Square
+    cream envelope with partly inserted postcard-size photo of trees, no human faces.
+  continuity:
+    characters: []
+    location: Fictional postal counter
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional neighborhood post-office practice set with warm oak counter and muted rust-red accents. No real postal branding,
+      addresses, prices, rates or service guidance.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: しゃしん
+      romaji: Shashin
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: しゃしんです。
+    romaji: Shashin desu.
+    translation_zh_tw: 露出來的是照片。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ここにあります。
+    romaji: Koko ni arimasu.
+    translation_zh_tw: 照片就在這裡。
+- id: s06
+  image: images/S0202/s06.webp
+  visual_zh_tw: 米娜拿長長的摺好信紙問，健查看長紙格。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese counter clerk, navy cardigan with muted brick trim and blank badge.
+    Fictional neighborhood post-office practice set with warm oak counter and muted rust-red accents. No real postal branding,
+    addresses, prices, rates or service guidance. Mina asks holding long folded sheet at another counter, Ken selects one long
+    pale blue envelope.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional postal counter
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese counter clerk, navy cardigan with muted brick trim and blank badge.
+    location_details:
+    - Fictional neighborhood post-office practice set with warm oak counter and muted rust-red accents. No real postal branding,
+      addresses, prices, rates or service guidance.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: ふうとう
+      romaji: Fūtō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: ふうとうはありますか。
+    romaji: Fūtō wa arimasu ka?
+    translation_zh_tw: 有信封嗎？
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: はい、あります。
+    romaji: Hai, arimasu.
+    translation_zh_tw: 有。
+- id: s07
+  image: images/S0202/s07.webp
+  visual_zh_tw: 淺藍長信封在桌上，長摺紙放旁邊做比較。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional neighborhood post-office practice set with
+    warm oak counter and muted rust-red accents. No real postal branding, addresses, prices, rates or service guidance. Long narrow
+    pale blue envelope next to its long folded plain writing sheet, top-down detail.
+  continuity:
+    characters: []
+    location: Fictional postal counter
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional neighborhood post-office practice set with warm oak counter and muted rust-red accents. No real postal branding,
+      addresses, prices, rates or service guidance.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ながい
+      romaji: Nagai
+      space_after: true
+    - text: ふうとう
+      romaji: fūtō
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ながいふうとうです。
+    romaji: Nagai fūtō desu.
+    translation_zh_tw: 是長信封。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s08
+  image: images/S0202/s08.webp
+  visual_zh_tw: 優希拿很大的方卡片來問，眼前的補貨盒已空。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese counter clerk, navy cardigan with muted brick trim and blank badge.
+    Fictional neighborhood post-office practice set with warm oak counter and muted rust-red accents. No real postal branding,
+    addresses, prices, rates or service guidance. Yuki holds noticeably large square cream card, Ken shakes head slightly beside
+    empty oversize envelope shelf bin.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional postal counter
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese counter clerk, navy cardigan with muted brick trim and blank badge.
+    location_details:
+    - Fictional neighborhood post-office practice set with warm oak counter and muted rust-red accents. No real postal branding,
+      addresses, prices, rates or service guidance.
+  lines:
+  - id: s08-l01
+    speaker: yuki
+    spans:
+    - text: ふうとう
+      romaji: Fūtō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: ふうとうはありますか。
+    romaji: Fūtō wa arimasu ka?
+    translation_zh_tw: 有信封嗎？
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: いいえ、
+      romaji: Iie,
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+      space_after: false
+    spoken: いいえ、ありません。
+    romaji: Iie, arimasen.
+    translation_zh_tw: 沒有。
+- id: s09
+  image: images/S0202/s09.webp
+  visual_zh_tw: 只剩一個空的紙盒，大卡片暫時沒有信封可裝。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional neighborhood post-office practice set with
+    warm oak counter and muted rust-red accents. No real postal branding, addresses, prices, rates or service guidance. Closing
+    close of empty large envelope compartment and one separate oversize square card, no envelope at all.
+  continuity:
+    characters: []
+    location: Fictional postal counter
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional neighborhood post-office practice set with warm oak counter and muted rust-red accents. No real postal branding,
+      addresses, prices, rates or service guidance.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: はこ
+      romaji: Hako
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はこです。
+    romaji: Hako desu.
+    translation_zh_tw: 這是盒子。
+  - id: s09-l02
+    speaker: narrator
+    spans:
+    - text: ふうとう
+      romaji: Fūtō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+      space_after: false
+    spoken: ふうとうはありません。
+    romaji: Fūtō wa arimasen.
+    translation_zh_tw: 沒有信封。

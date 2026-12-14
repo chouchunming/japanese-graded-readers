@@ -1,0 +1,529 @@
+schema_version: 3
+id: S0193
+level: Start
+batch: batch-s0020
+slug: kono-hon-o-karitai-desu
+title: この ほんを かりたいです
+summary_zh_tw: 拿著四本不同書去借：花草圖集、料理書、城鎮圖集和薄故事書。當事人先從架上拿到，說想借，再從服務台拿書離開。
+speakers:
+- narrator
+- mina
+- ken
+- yuki
+vocabulary:
+- surface: ほん
+  reading: ほん
+  romaji: hon
+  lemma: 本
+  translation_zh_tw: 書
+  scene_id: s01
+  spans:
+  - text: ほん
+    romaji: hon
+    space_after: false
+- surface: かりたい
+  reading: かりたい
+  romaji: karitai
+  lemma: 借りる
+  translation_zh_tw: 想借
+  scene_id: s02
+  spans:
+  - text: かりたい
+    romaji: karitai
+    space_after: false
+- surface: としょかん
+  reading: としょかん
+  romaji: toshokan
+  lemma: 図書館
+  translation_zh_tw: 圖書館
+  scene_id: s01
+  spans:
+  - text: としょかん
+    romaji: toshokan
+    space_after: false
+- surface: カード
+  reading: かーど
+  romaji: kādo
+  lemma: カード
+  translation_zh_tw: 卡片
+  scene_id: s03
+  spans:
+  - text: カード
+    romaji: kādo
+    space_after: false
+    reading: かーど
+- surface: どうぞ
+  reading: どうぞ
+  romaji: dōzo
+  lemma: どうぞ
+  translation_zh_tw: 請
+  scene_id: s04
+  spans:
+  - text: どうぞ
+    romaji: dōzo
+    space_after: false
+lexical_exceptions:
+- lemma: かりる
+  reason: 四次到圖書櫃檯提出借一本。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: としょかん
+  reason: 書架與借閱櫃檯。
+  supporting_scene_ids:
+  - s01
+- lemma: カード
+  reason: 圖書卡面空白。
+  supporting_scene_ids:
+  - s03
+  - s05
+- lemma: どうぞ
+  reason: 職員把書交給客人。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+scenes:
+- id: s01
+  image: images/S0193/s01.webp
+  visual_zh_tw: 米娜從圖書館低架拿一本封面畫黃花的書。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Fictional Japanese public library reading room, warm oak shelves and plain linen seating.
+    Visible book covers are original untitled illustrations. Rules, due dates and records are story examples. Mina chooses original
+    untitled yellow flower book at low library shelf.
+  continuity:
+    characters:
+    - mina
+    location: Fictional neighborhood library
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: としょかん
+      romaji: Toshokan
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: としょかんです。
+    romaji: Toshokan desu.
+    translation_zh_tw: 是圖書館。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: ほん
+      romaji: Hon
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ほんです。
+    romaji: Hon desu.
+    translation_zh_tw: 是書。
+- id: s02
+  image: images/S0193/s02.webp
+  visual_zh_tw: 米娜把黃花封面的書朝健放到櫃檯。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese library staffer, short dark hair and muted brown cardigan over ivory,
+    plain badge without text. Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible
+    book covers are original untitled illustrations. Rules, due dates and records are story examples. Mina shows yellow flower
+    book to Ken at front library desk, title absent.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood library
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese library staffer, short dark hair and muted brown cardigan over ivory, plain badge without text.
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: ほん
+      romaji: hon
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かりたい
+      romaji: karitai
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: このほんをかりたいです。
+    romaji: Kono hon o karitai desu.
+    translation_zh_tw: 我想借這本書。
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+      space_after: false
+    spoken: はい、どうぞ。
+    romaji: Hai, dōzo.
+    translation_zh_tw: 好，請拿。
+- id: s03
+  image: images/S0193/s03.webp
+  visual_zh_tw: 黃花的書和一張空白練習借書卡並排。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional Japanese public library reading room, warm
+    oak shelves and plain linen seating. Visible book covers are original untitled illustrations. Rules, due dates and records
+    are story examples. Close original yellow flower book and one plain blank library practice card at oak desk.
+  continuity:
+    characters: []
+    location: Fictional neighborhood library
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: カード
+      romaji: Kādo
+      space_after: true
+      reading: かーど
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: かーどです。
+    romaji: Kādo desu.
+    translation_zh_tw: 這是卡片。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ほん
+      romaji: Hon
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ほんもあります。
+    romaji: Hon mo arimasu.
+    translation_zh_tw: 也有書。
+- id: s04
+  image: images/S0193/s04.webp
+  visual_zh_tw: 優希在另一側拿一本有三角飯糰插畫的白封面書。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese library staffer, short dark hair and muted brown cardigan over
+    ivory, plain badge without text. Fictional Japanese public library reading room, warm oak shelves and plain linen seating.
+    Visible book covers are original untitled illustrations. Rules, due dates and records are story examples. Yuki asks to borrow
+    cookbook with original triangular rice ball cover illustration, no text, Ken listening.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional neighborhood library
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese library staffer, short dark hair and muted brown cardigan over ivory, plain badge without text.
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: ほん
+      romaji: hon
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かりたい
+      romaji: karitai
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: このほんをかりたいです。
+    romaji: Kono hon o karitai desu.
+    translation_zh_tw: 我想借這本書。
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+      space_after: false
+    spoken: はい、どうぞ。
+    romaji: Hai, dōzo.
+    translation_zh_tw: 好，請拿。
+- id: s05
+  image: images/S0193/s05.webp
+  visual_zh_tw: 離開櫃檯前，優希把空白卡收進包，飯糰封面書在桌上。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Fictional Japanese public library reading room, warm oak shelves and plain linen seating.
+    Visible book covers are original untitled illustrations. Rules, due dates and records are story examples. Yuki keeps her blank
+    card, onigiri cover book still on desk edge next to blue bag.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional neighborhood library
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: カード
+      romaji: Kādo
+      space_after: true
+      reading: かーど
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: かーどです。
+    romaji: Kādo desu.
+    translation_zh_tw: 是卡片。
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: ありがとう。
+      romaji: Arigatō.
+      space_after: false
+    spoken: ありがとう。
+    romaji: Arigatō.
+    translation_zh_tw: 謝謝。
+- id: s06
+  image: images/S0193/s06.webp
+  visual_zh_tw: 米娜拿一本封面畫石屋的小圖集，向健走到矮檯旁。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese library staffer, short dark hair and muted brown cardigan over ivory,
+    plain badge without text. Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible
+    book covers are original untitled illustrations. Rules, due dates and records are story examples. Mina now asks to borrow a
+    small picture atlas with unique blank illustrated stone cottage cover, lower service counter.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood library
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese library staffer, short dark hair and muted brown cardigan over ivory, plain badge without text.
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: ほん
+      romaji: hon
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かりたい
+      romaji: karitai
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: このほんをかりたいです。
+    romaji: Kono hon o karitai desu.
+    translation_zh_tw: 我想借這本書。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+      space_after: false
+    spoken: はい、どうぞ。
+    romaji: Hai, dōzo.
+    translation_zh_tw: 好，請拿。
+- id: s07
+  image: images/S0193/s07.webp
+  visual_zh_tw: 石屋封面朝上，米娜手裡已經抱起這本書。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Fictional Japanese public library reading room, warm oak shelves and plain linen seating.
+    Visible book covers are original untitled illustrations. Rules, due dates and records are story examples. Mina holding same
+    stone-cottage cover book in front of shelves, broad open visual.
+  continuity:
+    characters:
+    - mina
+    location: Fictional neighborhood library
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ほん
+      romaji: Hon
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ほんがあります。
+    romaji: Hon ga arimasu.
+    translation_zh_tw: 手上有書。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: Arigatō.
+      space_after: false
+    spoken: ありがとう。
+    romaji: Arigatō.
+    translation_zh_tw: 謝謝。
+- id: s08
+  image: images/S0193/s08.webp
+  visual_zh_tw: 優希把紅色紙飛機封面的薄故事書給健看。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese library staffer, short dark hair and muted brown cardigan over
+    ivory, plain badge without text. Fictional Japanese public library reading room, warm oak shelves and plain linen seating.
+    Visible book covers are original untitled illustrations. Rules, due dates and records are story examples. At new angle from
+    behind desk, Yuki holds final book, cover marked only with one original red paper plane drawing.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional neighborhood library
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese library staffer, short dark hair and muted brown cardigan over ivory, plain badge without text.
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s08-l01
+    speaker: yuki
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: ほん
+      romaji: hon
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かりたい
+      romaji: karitai
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: このほんをかりたいです。
+    romaji: Kono hon o karitai desu.
+    translation_zh_tw: 我想借這本書。
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+      space_after: false
+    spoken: はい、どうぞ。
+    romaji: Hai, dōzo.
+    translation_zh_tw: 好，請拿。
+- id: s09
+  image: images/S0193/s09.webp
+  visual_zh_tw: 優希抱著紙飛機封面的故事書，從閱讀桌旁走向門口。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Fictional Japanese public library reading room, warm oak shelves and plain linen seating.
+    Visible book covers are original untitled illustrations. Rules, due dates and records are story examples. Yuki leaves past
+    reading table with unmistakable red paper plane original cover, warm afternoon library.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional neighborhood library
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: ほん
+      romaji: Hon
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ほんです。
+    romaji: Hon desu.
+    translation_zh_tw: 這是書。
+  - id: s09-l02
+    speaker: yuki
+    spans:
+    - text: ありがとう。
+      romaji: Arigatō.
+      space_after: false
+    spoken: ありがとう。
+    romaji: Arigatō.
+    translation_zh_tw: 謝謝。

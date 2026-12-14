@@ -1,0 +1,562 @@
+schema_version: 3
+id: S0197
+level: Start
+batch: batch-s0020
+slug: itsu-made-ni-kaeshimasu-ka
+title: いつまでに かえしますか
+summary_zh_tw: 四張故事還書卡，每一次都問最晚什麼時候還。卡上是火、金、水、日四種星期，和店員說的日期相符。所有日期都是練習。
+speakers:
+- narrator
+- mina
+- ken
+- yuki
+vocabulary:
+- surface: いつ
+  reading: いつ
+  romaji: itsu
+  lemma: 何時
+  translation_zh_tw: 何時
+  scene_id: s02
+  spans:
+  - text: いつ
+    romaji: itsu
+    space_after: false
+- surface: まで
+  reading: まで
+  romaji: made
+  lemma: まで
+  translation_zh_tw: 到……為止
+  scene_id: s02
+  spans:
+  - text: まで
+    romaji: made
+    space_after: false
+- surface: かえします
+  reading: かえします
+  romaji: kaeshimasu
+  lemma: 返す
+  translation_zh_tw: 歸還
+  scene_id: s02
+  spans:
+  - text: かえします
+    romaji: kaeshimasu
+    space_after: false
+- surface: 火曜日
+  reading: かようび
+  romaji: kayōbi
+  lemma: 火曜日
+  translation_zh_tw: 星期二
+  scene_id: s03
+  spans:
+  - text: 火曜日
+    romaji: kayōbi
+    space_after: false
+    reading: かようび
+- surface: 金曜日
+  reading: きんようび
+  romaji: kin'yōbi
+  lemma: 金曜日
+  translation_zh_tw: 星期五
+  scene_id: s05
+  spans:
+  - text: 金曜日
+    romaji: kin'yōbi
+    space_after: false
+    reading: きんようび
+lexical_exceptions:
+- lemma: かえす
+  reason: 四次詢問何時歸還。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: カード
+  reason: 練習卡記一個最晚還書星期。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s05
+  - s07
+  - s09
+- lemma: 火曜日
+  reason: 牌旁看得到星期二字樣。
+  supporting_scene_ids:
+  - s02
+  - s03
+- lemma: 金曜日
+  reason: 牌上是星期五。
+  supporting_scene_ids:
+  - s04
+  - s05
+- lemma: 水曜日
+  reason: 練習卡顯示星期三。
+  supporting_scene_ids:
+  - s06
+  - s07
+- lemma: 日曜日
+  reason: 練習卡顯示星期日。
+  supporting_scene_ids:
+  - s08
+  - s09
+scenes:
+- id: s01
+  image: images/S0197/s01.webp
+  visual_zh_tw: 米娜把一本深綠封面的書放到桌上，旁邊是小練習卡。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Fictional Japanese public library reading room, warm oak shelves and plain linen seating.
+    Visible book covers are original untitled illustrations. Rules, due dates and records are story examples. Mina brings original
+    unlettered forest-green book and unprinted pale due-day card to wood desk.
+  continuity:
+    characters:
+    - mina
+    location: Fictional neighborhood library
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ほん
+      romaji: Hon
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ほんです。
+    romaji: Hon desu.
+    translation_zh_tw: 這是書。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: カード
+      romaji: Kādo
+      space_after: true
+      reading: かーど
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: かーどもあります。
+    romaji: Kādo mo arimasu.
+    translation_zh_tw: 也有一張卡。
+- id: s02
+  image: images/S0197/s02.webp
+  visual_zh_tw: 米娜在主檯問健，健用手碰一張要寫星期二的卡。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese library staffer, short dark hair and muted brown cardigan over ivory,
+    plain badge without text. Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible
+    book covers are original untitled illustrations. Rules, due dates and records are story examples. Mina asks over one pale due-day
+    card on desk, staff points, card surface blank for exact 火曜日 in postproduction.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood library
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese library staffer, short dark hair and muted brown cardigan over ivory, plain badge without text.
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: いつ
+      romaji: Itsu
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: かえします
+      romaji: kaeshimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: いつまでにかえしますか。
+    romaji: Itsu made ni kaeshimasu ka?
+    translation_zh_tw: 最晚什麼時候要還？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: 火曜日
+      romaji: Kayōbi
+      space_after: true
+      reading: かようび
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: かようびまでです。
+    romaji: Kayōbi made desu.
+    translation_zh_tw: 最晚星期二。
+- id: s03
+  image: images/S0197/s03.webp
+  visual_zh_tw: 白色練習卡上是清楚的「火曜日」，綠書一角在旁。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional Japanese public library reading room, warm
+    oak shelves and plain linen seating. Visible book covers are original untitled illustrations. Rules, due dates and records
+    are story examples. Near frontal close one pale blank practice date card, large centered empty area for exact 火曜日 title and
+    green book partly beside it.
+  continuity:
+    characters: []
+    location: Fictional neighborhood library
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 火曜日
+      romaji: Kayōbi
+      space_after: true
+      reading: かようび
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: かようびです。
+    romaji: Kayōbi desu.
+    translation_zh_tw: 是星期二。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s04
+  image: images/S0197/s04.webp
+  visual_zh_tw: 優希帶橘色書到側檯問，健拿出另張小練習卡。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese library staffer, short dark hair and muted brown cardigan over
+    ivory, plain badge without text. Fictional Japanese public library reading room, warm oak shelves and plain linen seating.
+    Visible book covers are original untitled illustrations. Rules, due dates and records are story examples. Yuki asks from side
+    desk by orange-cover book, Ken holds blank card for exact 金曜日.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional neighborhood library
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese library staffer, short dark hair and muted brown cardigan over ivory, plain badge without text.
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: いつ
+      romaji: Itsu
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: かえします
+      romaji: kaeshimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: いつまでにかえしますか。
+    romaji: Itsu made ni kaeshimasu ka?
+    translation_zh_tw: 最晚什麼時候要還？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: 金曜日
+      romaji: Kin'yōbi
+      space_after: true
+      reading: きんようび
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: きんようびまでです。
+    romaji: Kin'yōbi made desu.
+    translation_zh_tw: 最晚星期五。
+- id: s05
+  image: images/S0197/s05.webp
+  visual_zh_tw: 橘書旁淺紙卡正面可見「金曜日」。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional Japanese public library reading room, warm
+    oak shelves and plain linen seating. Visible book covers are original untitled illustrations. Rules, due dates and records
+    are story examples. Close pale practice card prominently positioned face on for exact 金曜日 while orange-cover book is beside
+    it.
+  continuity:
+    characters: []
+    location: Fictional neighborhood library
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 金曜日
+      romaji: Kin'yōbi
+      space_after: true
+      reading: きんようび
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: きんようびです。
+    romaji: Kin'yōbi desu.
+    translation_zh_tw: 是星期五。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: カード
+      romaji: Kādo
+      space_after: true
+      reading: かーど
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: かーどです。
+    romaji: Kādo desu.
+    translation_zh_tw: 這是卡片。
+- id: s06
+  image: images/S0197/s06.webp
+  visual_zh_tw: 米娜帶淺藍書到窗邊矮檯，健用另一張卡回答。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese library staffer, short dark hair and muted brown cardigan over ivory,
+    plain badge without text. Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible
+    book covers are original untitled illustrations. Rules, due dates and records are story examples. Mina asks at window-side
+    low desk with light blue book and one pale blank card for 水曜日.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood library
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese library staffer, short dark hair and muted brown cardigan over ivory, plain badge without text.
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: いつ
+      romaji: Itsu
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: かえします
+      romaji: kaeshimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: いつまでにかえしますか。
+    romaji: Itsu made ni kaeshimasu ka?
+    translation_zh_tw: 最晚什麼時候要還？
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: 水曜日
+      romaji: Suiyōbi
+      space_after: true
+      reading: すいようび
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: すいようびまでです。
+    romaji: Suiyōbi made desu.
+    translation_zh_tw: 最晚星期三。
+- id: s07
+  image: images/S0197/s07.webp
+  visual_zh_tw: 淺藍書留在背景，近處白練習卡上是「水曜日」。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional Japanese public library reading room, warm
+    oak shelves and plain linen seating. Visible book covers are original untitled illustrations. Rules, due dates and records
+    are story examples. Close unprinted teaching card in foreground for exact 水曜日, loosely matching light blue book far behind.
+  continuity:
+    characters: []
+    location: Fictional neighborhood library
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 水曜日
+      romaji: Suiyōbi
+      space_after: true
+      reading: すいようび
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: すいようびです。
+    romaji: Suiyōbi desu.
+    translation_zh_tw: 是星期三。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s08
+  image: images/S0197/s08.webp
+  visual_zh_tw: 優希在門邊小櫃檯問，棗紅書旁有末輪練習卡。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese library staffer, short dark hair and muted brown cardigan over
+    ivory, plain badge without text. Fictional Japanese public library reading room, warm oak shelves and plain linen seating.
+    Visible book covers are original untitled illustrations. Rules, due dates and records are story examples. Yuki asks near exit
+    desk, dark rose book and blank pale card visible for precise 日曜日 lettering.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional neighborhood library
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese library staffer, short dark hair and muted brown cardigan over ivory, plain badge without text.
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s08-l01
+    speaker: yuki
+    spans:
+    - text: いつ
+      romaji: Itsu
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: かえします
+      romaji: kaeshimasu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: いつまでにかえしますか。
+    romaji: Itsu made ni kaeshimasu ka?
+    translation_zh_tw: 最晚什麼時候要還？
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: 日曜日
+      romaji: Nichiyōbi
+      space_after: true
+      reading: にちようび
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: にちようびまでです。
+    romaji: Nichiyōbi made desu.
+    translation_zh_tw: 最晚星期日。
+- id: s09
+  image: images/S0197/s09.webp
+  visual_zh_tw: 最後一張棗紅書旁的卡可見「日曜日」，只供故事練習。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional Japanese public library reading room, warm
+    oak shelves and plain linen seating. Visible book covers are original untitled illustrations. Rules, due dates and records
+    are story examples. Final precise close-up of one pale blank card with room for 日曜日 next to dark rose book, soft oak.
+  continuity:
+    characters: []
+    location: Fictional neighborhood library
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional Japanese public library reading room, warm oak shelves and plain linen seating. Visible book covers are original
+      untitled illustrations. Rules, due dates and records are story examples.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: 日曜日
+      romaji: Nichiyōbi
+      space_after: true
+      reading: にちようび
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: にちようびです。
+    romaji: Nichiyōbi desu.
+    translation_zh_tw: 是星期日。
+  - id: s09-l02
+    speaker: narrator
+    spans:
+    - text: カード
+      romaji: Kādo
+      space_after: true
+      reading: かーど
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: かーどです。
+    romaji: Kādo desu.
+    translation_zh_tw: 這是卡片。
