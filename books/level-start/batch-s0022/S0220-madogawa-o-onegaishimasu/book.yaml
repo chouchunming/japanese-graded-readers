@@ -1,0 +1,486 @@
+schema_version: 3
+id: S0220
+batch: batch-s0022
+level: Start
+slug: madogawa-o-onegaishimasu
+title: まどがわを おねがいします
+summary_zh_tw: 米娜在櫃檯提出靠窗的座位需求，從小圖一路認出真正的窗戶。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: まどがわ
+  reading: まどがわ
+  romaji: madogawa
+  lemma: 窓側
+  translation_zh_tw: 靠窗
+  scene_id: s02
+  spans:
+  - text: まどがわ
+    romaji: madogawa
+- surface: まど
+  reading: まど
+  romaji: mado
+  lemma: 窓
+  translation_zh_tw: 窗戶
+  scene_id: s01
+  spans:
+  - text: まど
+    romaji: mado
+- surface: どっち
+  reading: どっち
+  romaji: docchi
+  lemma: どっち
+  translation_zh_tw: 哪一邊
+  scene_id: s02
+  spans:
+  - text: どっち
+    romaji: docchi
+- surface: カード
+  reading: カード
+  romaji: kādo
+  lemma: カード
+  translation_zh_tw: 卡片
+  scene_id: s05
+  spans:
+  - text: カード
+    romaji: kādo
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: 此処
+  translation_zh_tw: 這裡
+  scene_id: s08
+  spans:
+  - text: ここ
+    romaji: koko
+lexical_exceptions:
+- lemma: まどがわ
+  reason: 米娜在兩種位置中選靠窗側。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s06
+  - s09
+- lemma: おねがいします
+  reason: 和同伴試說或有禮貌地表達座位需求。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s06
+- lemma: どっち
+  reason: 靠窗與走道座位一左一右。
+  supporting_scene_ids:
+  - s02
+  - s04
+- lemma: カード
+  reason: 座位與窗戶的小卡清楚可見。
+  supporting_scene_ids:
+  - s05
+- lemma: どうぞ
+  reason: 服務員示意旅客坐下。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/S0220/s01.webp
+  visual_zh_tw: 櫃檯前，米娜看著一排空椅，最外側的椅子緊靠玻璃窗。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport practice seat selection
+    and then calm aircraft cabin after boarding. Use only simple perspective seat silhouettes with one rounded aircraft
+    window, blank cards and no airline marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Establishing passenger service area in window light, Mina stands
+    next to row of three chair backs at a glass wall, one seat visibly against window and aisle at other end.
+  continuity:
+    characters:
+    - mina
+    location: Fictional airport practice seat selection and then calm aircraft cabin after boarding. Use only simple
+      perspective seat silhouettes with one rounded aircraft window, blank cards and no airline marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: まど
+      romaji: mado
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まどがあります。
+    romaji: mado ga arimasu.
+    translation_zh_tw: 有窗戶。
+- id: s02
+  image: images/S0220/s02.webp
+  visual_zh_tw: 工作人員用兩張小圖詢問靠窗還是靠走道，米娜指著有窗的小圖。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport practice seat selection
+    and then calm aircraft cabin after boarding. Use only simple perspective seat silhouettes with one rounded aircraft
+    window, blank cards and no airline marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair,
+    dark teal apron and ivory shirt. Top-down side at shared wood desk, two single simple seat cards spread out,
+    one with an aircraft oval window next to seat, one with blank aisle beside seat, Mina’s index clearly touches
+    window card, Yuki’s hands resting.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional airport practice seat selection and then calm aircraft cabin after boarding. Use only simple
+      perspective seat silhouettes with one rounded aircraft window, blank cards and no airline marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: yuki
+    spans:
+    - text: どっち
+      romaji: docchi
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: どっちですか。
+    romaji: docchi desuka.
+    translation_zh_tw: 您要哪一邊？
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: まどがわ
+      romaji: madogawa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: まどがわをおねがいします。
+    romaji: madogawa o onegaishimasu.
+    translation_zh_tw: 我想要靠窗的座位。
+- id: s03
+  image: images/S0220/s03.webp
+  visual_zh_tw: 工作人員轉過小屏幕，一排座位的最外側有飛機窗的圖示。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport practice seat selection
+    and then calm aircraft cabin after boarding. Use only simple perspective seat silhouettes with one rounded aircraft
+    window, blank cards and no airline marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair,
+    dark teal apron and ivory shirt. Close oblique no readable text; cream screen graphic shows three large navy
+    seat silhouettes beside one oval aircraft window outline on the left and open space on right, Yuki highlights
+    outer left seat with one finger.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional airport practice seat selection and then calm aircraft cabin after boarding. Use only simple
+      perspective seat silhouettes with one rounded aircraft window, blank cards and no airline marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s03-l01
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: ここですね。
+    romaji: koko desune.
+    translation_zh_tw: 是這裡吧？
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: まどがわ
+      romaji: madogawa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: まどがわをおねがいします。
+    romaji: madogawa o onegaishimasu.
+    translation_zh_tw: 我想要靠窗的座位。
+- id: s04
+  image: images/S0220/s04.webp
+  visual_zh_tw: 健在候機區望著玻璃窗旁的椅子，問米娜喜歡坐哪裡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport practice seat selection
+    and then calm aircraft cabin after boarding. Use only simple perspective seat silhouettes with one rounded aircraft
+    window, blank cards and no airline marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue
+    sweater. Wide profile two friends near terminal windows far from desk, lightly patterned seats, Ken at the aisle-side
+    end and Mina indicates the window-side end of a single row.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional airport practice seat selection and then calm aircraft cabin after boarding. Use only simple
+      perspective seat silhouettes with one rounded aircraft window, blank cards and no airline marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s04-l01
+    speaker: ken
+    spans:
+    - text: どっち
+      romaji: docchi
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: どっちですか。
+    romaji: docchi desuka.
+    translation_zh_tw: 你想坐哪一邊？
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: まどがわ
+      romaji: madogawa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: まどがわをおねがいします。
+    romaji: madogawa o onegaishimasu.
+    translation_zh_tw: 我想要靠窗的座位。
+- id: s05
+  image: images/S0220/s05.webp
+  visual_zh_tw: 在候機區，米娜伸手將座位卡放進包包，卡片上看得見椅子與窗戶的圖案。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport practice seat selection
+    and then calm aircraft cabin after boarding. Use only simple perspective seat silhouettes with one rounded aircraft
+    window, blank cards and no airline marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Warm close-up hand card with tiny simple seat and rounded window
+    icon, sliding into textile pocket, no other person, no thin numbers.
+  continuity:
+    characters:
+    - mina
+    location: Fictional airport practice seat selection and then calm aircraft cabin after boarding. Use only simple
+      perspective seat silhouettes with one rounded aircraft window, blank cards and no airline marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このカードです。
+    romaji: kono kādo desu.
+    translation_zh_tw: 是這張卡。
+- id: s06
+  image: images/S0220/s06.webp
+  visual_zh_tw: 米娜到了機艙，指著由走道看得見的靠窗座位。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport practice seat selection
+    and then calm aircraft cabin after boarding. Use only simple perspective seat silhouettes with one rounded aircraft
+    window, blank cards and no airline marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair,
+    dark teal apron and ivory shirt. Passenger aircraft row seen from aisle, exactly two visibly distinct seats,
+    the far one snug against an oval bright window. Mina gestures to far seat, Yuki acting as a flight attendant
+    in navy blazer listens.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional airport practice seat selection and then calm aircraft cabin after boarding. Use only simple
+      perspective seat silhouettes with one rounded aircraft window, blank cards and no airline marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: まどがわ
+      romaji: madogawa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: おねがいします。
+      romaji: onegaishimasu.
+    spoken: まどがわをおねがいします。
+    romaji: madogawa o onegaishimasu.
+    translation_zh_tw: 我想要靠窗的座位。
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: はい、どうぞ。
+    romaji: hai, dōzo.
+    translation_zh_tw: 好的，請坐。
+- id: s07
+  image: images/S0220/s07.webp
+  visual_zh_tw: 已坐好的米娜靠著窗，可以看見遠處的雲。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport practice seat selection
+    and then calm aircraft cabin after boarding. Use only simple perspective seat silhouettes with one rounded aircraft
+    window, blank cards and no airline marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Warm shoulder perspective, seated Mina wearing appropriate dark lap
+    belt and looking out one bright oval window; window frame unmistakably immediately beside her shoulder, only
+    her own seat, distant soft clouds.
+  continuity:
+    characters:
+    - mina
+    location: Fictional airport practice seat selection and then calm aircraft cabin after boarding. Use only simple
+      perspective seat silhouettes with one rounded aircraft window, blank cards and no airline marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: まど
+      romaji: mado
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まどがあります。
+    romaji: mado ga arimasu.
+    translation_zh_tw: 有窗戶。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: いいですね。
+    romaji: ii desune.
+    translation_zh_tw: 真好。
+- id: s08
+  image: images/S0220/s08.webp
+  visual_zh_tw: 健坐在靠走道的一側，米娜在另一側，兩個人的位置清楚分開。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport practice seat selection
+    and then calm aircraft cabin after boarding. Use only simple perspective seat silhouettes with one rounded aircraft
+    window, blank cards and no airline marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue
+    sweater. Opposite angle looking from in front of passenger row, Ken in aisle-adjacent seat and Mina in window-adjacent
+    seat, both seated resting hands, bright oval left window, clean clear spacing.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional airport practice seat selection and then calm aircraft cabin after boarding. Use only simple
+      perspective seat silhouettes with one rounded aircraft window, blank cards and no airline marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: わたしはここです。
+    romaji: watashi wa koko desu.
+    translation_zh_tw: 我坐這裡。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: わたしはここです。
+    romaji: watashi wa koko desu.
+    translation_zh_tw: 我坐這裡。
+- id: s09
+  image: images/S0220/s09.webp
+  visual_zh_tw: 兩人各坐各的位置，米娜輕鬆地從窗戶看出去。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport practice seat selection
+    and then calm aircraft cabin after boarding. Use only simple perspective seat silhouettes with one rounded aircraft
+    window, blank cards and no airline marks. Soft daylight in a fictional story. Mina, Japanese woman with chestnut
+    bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue
+    sweater. Peaceful closing from adult height, close profile Mina in window seat with brilliant oval window near
+    her, Ken at quiet aisle edge of frame, light coastal clouds, no gestures.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional airport practice seat selection and then calm aircraft cabin after boarding. Use only simple
+      perspective seat silhouettes with one rounded aircraft window, blank cards and no airline marks.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: まどがわ
+      romaji: madogawa
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まどがわです。
+    romaji: madogawa desu.
+    translation_zh_tw: 是靠窗的座位。
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

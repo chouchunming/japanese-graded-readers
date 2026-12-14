@@ -1,0 +1,484 @@
+schema_version: 3
+id: S0218
+batch: batch-s0022
+level: Start
+slug: toujou-wa-nanji-kara
+title: とうじょうは なんじからですか
+summary_zh_tw: 米娜在虛構機場問幾點開始登機，分清楚現在的時間和開始時間。故事時間為練習例。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: とうじょう
+  reading: とうじょう
+  romaji: tōjō
+  lemma: 搭乗
+  translation_zh_tw: 登機
+  scene_id: s02
+  spans:
+  - text: とうじょう
+    romaji: tōjō
+- surface: なんじ
+  reading: なんじ
+  romaji: nanji
+  lemma: 何時
+  translation_zh_tw: 幾點
+  scene_id: s02
+  spans:
+  - text: なんじ
+    romaji: nanji
+- surface: いま
+  reading: いま
+  romaji: ima
+  lemma: 今
+  translation_zh_tw: 現在
+  scene_id: s01
+  spans:
+  - text: いま
+    romaji: ima
+- surface: まちます
+  reading: まちます
+  romaji: machimasu
+  lemma: 待つ
+  translation_zh_tw: 等候
+  scene_id: s05
+  spans:
+  - text: まちます
+    romaji: machimasu
+- surface: どうぞ
+  reading: どうぞ
+  romaji: dōzo
+  lemma: どうぞ
+  translation_zh_tw: 請
+  scene_id: s07
+  spans:
+  - text: どうぞ
+    romaji: dōzo
+lexical_exceptions:
+- lemma: とうじょう
+  reason: 閘門、練習時間卡和候機旅客說明登機。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: まつ
+  reason: 米娜在候機的椅子上坐著。
+  supporting_scene_ids:
+  - s05
+- lemma: どうぞ
+  reason: 閘門已開，工作人員伸手迎接旅客。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/S0218/s01.webp
+  visual_zh_tw: 米娜在候機區看到閘門還關著，牆鐘顯示九點。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport quiet gate with sage trim.
+    Where requested draw exact plausible analog hands and no other clocks. No airline identities or schedules. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Wide gate view, arm barrier closed before sage-trimmed gate, adults at vacant-looking seating, clean large round
+    clock upper wall clearly reads 9:00 hour hand left at 9, minute hand straight upward at 12. Mina recognizes
+    closed state.
+  continuity:
+    characters:
+    - mina
+    location: Fictional airport quiet gate with sage trim. Where requested draw exact plausible analog hands and
+      no other clocks. No airline identities or schedules.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: いま
+      romaji: ima
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 9じ
+      romaji: kuji
+      reading: くじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いまはくじです。
+    romaji: ima wa kuji desu.
+    translation_zh_tw: 現在是九點。
+- id: s02
+  image: images/S0218/s02.webp
+  visual_zh_tw: 米娜在櫃檯問，工作人員把一張印有10:00的練習時間卡放在桌上。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport quiet gate with sage trim.
+    Where requested draw exact plausible analog hands and no other clocks. No airline identities or schedules. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Gentle frontal
+    view calm gate assistance counter, Yuki in teal blazer places one small but clear cream card marked exact 10:00
+    in plain dark numerals on desk facing Mina. No other clock.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional airport quiet gate with sage trim. Where requested draw exact plausible analog hands and
+      no other clocks. No airline identities or schedules.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: とうじょう
+      romaji: tōjō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: からですか。
+      romaji: karadesuka.
+    spoken: とうじょうはなんじからですか。
+    romaji: tōjō wa nanji karadesuka.
+    translation_zh_tw: 幾點開始登機？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: 10じ
+      romaji: jūji
+      reading: じゅうじ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じゅうじからです。
+    romaji: jūji kara desu.
+    translation_zh_tw: 十點開始。
+- id: s03
+  image: images/S0218/s03.webp
+  visual_zh_tw: 健走來，伸手指著九點的牆鐘。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport quiet gate with sage trim.
+    Where requested draw exact plausible analog hands and no other clocks. No airline identities or schedules. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Over Mina shoulder, Ken looks
+    at clock with clean distinct short hour hand left at nine and long minute hand up, closed sage gate visible
+    deep background. His pointing hand unobstructed.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional airport quiet gate with sage trim. Where requested draw exact plausible analog hands and
+      no other clocks. No airline identities or schedules.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: いま
+      romaji: ima
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 9じ
+      romaji: kuji
+      reading: くじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いまはくじです。
+    romaji: ima wa kuji desu.
+    translation_zh_tw: 現在是九點。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 對。
+- id: s04
+  image: images/S0218/s04.webp
+  visual_zh_tw: 兩人的小桌上，九點的小鐘和印有10:00的時間卡左右分開。米娜再問一次。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport quiet gate with sage trim.
+    Where requested draw exact plausible analog hands and no other clocks. No airline identities or schedules. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Tight diagonal shot, small tabletop
+    travel clock to left shows exactly 9:00 and cream sample card to right exact 10:00 with large dark numerals,
+    Mina and Ken compare them with hands relaxed.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional airport quiet gate with sage trim. Where requested draw exact plausible analog hands and
+      no other clocks. No airline identities or schedules.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: とうじょう
+      romaji: tōjō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: からですか。
+      romaji: karadesuka.
+    spoken: とうじょうはなんじからですか。
+    romaji: tōjō wa nanji karadesuka.
+    translation_zh_tw: 幾點開始登機？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: 10じ
+      romaji: jūji
+      reading: じゅうじ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じゅうじからです。
+    romaji: jūji kara desu.
+    translation_zh_tw: 十點開始。
+- id: s05
+  image: images/S0218/s05.webp
+  visual_zh_tw: 在候機區，米娜坐在椅子上，健伸手把時間卡放在旁邊的小桌。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport quiet gate with sage trim.
+    Where requested draw exact plausible analog hands and no other clocks. No airline identities or schedules. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Quiet side profile of seated friends,
+    Ken sets one exact 10:00 cream sample card on low shared side table; sage trim gate closed in background without
+    clock.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional airport quiet gate with sage trim. Where requested draw exact plausible analog hands and
+      no other clocks. No airline identities or schedules.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まちます。
+      romaji: machimasu.
+    spoken: ここでまちます。
+    romaji: koko de machimasu.
+    translation_zh_tw: 我在這裡等。
+- id: s06
+  image: images/S0218/s06.webp
+  visual_zh_tw: 窗邊的工作人員看著時間卡，跟米娜確認登機時間。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport quiet gate with sage trim.
+    Where requested draw exact plausible analog hands and no other clocks. No airline identities or schedules. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Bright window-side
+    gate podium, Yuki calmly points to bold exact 10:00 card in her hand while Mina asks, green gate rope remains
+    across aisle.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional airport quiet gate with sage trim. Where requested draw exact plausible analog hands and
+      no other clocks. No airline identities or schedules.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: とうじょう
+      romaji: tōjō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: からですか。
+      romaji: karadesuka.
+    spoken: とうじょうはなんじからですか。
+    romaji: tōjō wa nanji karadesuka.
+    translation_zh_tw: 幾點開始登機？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: 10じ
+      romaji: jūji
+      reading: じゅうじ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じゅうじからです。
+    romaji: jūji kara desu.
+    translation_zh_tw: 十點開始。
+- id: s07
+  image: images/S0218/s07.webp
+  visual_zh_tw: 牆鐘指向十點，入口的繩子已收起，工作人員在入口迎接旅客。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport quiet gate with sage trim.
+    Where requested draw exact plausible analog hands and no other clocks. No airline identities or schedules. Soft
+    daylight in a fictional story. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron
+    and ivory shirt. View from gate threshold back toward foyer, clearly open unobstructed sage entrance and visible
+    wall clock with short hour hand at 10 and long minute hand pointing 12. Yuki welcomes two background adults.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional airport quiet gate with sage trim. Where requested draw exact plausible analog hands and
+      no other clocks. No airline identities or schedules.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s07-l01
+    speaker: yuki
+    spans:
+    - text: 10じ
+      romaji: jūji
+      reading: じゅうじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じゅうじです。
+    romaji: jūji desu.
+    translation_zh_tw: 十點了。
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: どうぞ。
+    romaji: dōzo.
+    translation_zh_tw: 請進。
+- id: s08
+  image: images/S0218/s08.webp
+  visual_zh_tw: 健看見入口是打開的，和米娜看同一張十點時間卡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport quiet gate with sage trim.
+    Where requested draw exact plausible analog hands and no other clocks. No airline identities or schedules. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Dark green sage doorway ahead,
+    two friends approach at relaxed pace, tight framing at adult shoulders, Mina holds exact 10:00 practice card
+    readable.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional airport quiet gate with sage trim. Where requested draw exact plausible analog hands and
+      no other clocks. No airline identities or schedules.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: とうじょう
+      romaji: tōjō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: なんじ
+      romaji: nanji
+      space_after: true
+    - text: からですか。
+      romaji: karadesuka.
+    spoken: とうじょうはなんじからですか。
+    romaji: tōjō wa nanji karadesuka.
+    translation_zh_tw: 幾點開始登機？
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: 10じ
+      romaji: jūji
+      reading: じゅうじ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じゅうじからです。
+    romaji: jūji kara desu.
+    translation_zh_tw: 十點開始。
+- id: s09
+  image: images/S0218/s09.webp
+  visual_zh_tw: 走到打開的入口旁，米娜把時間卡放進包包，向站在一旁的工作人員道謝。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport quiet gate with sage trim.
+    Where requested draw exact plausible analog hands and no other clocks. No airline identities or schedules. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Ken, adult
+    Japanese companion with short black hair and a slate-blue sweater. Bright wide closing from oblique angle, sage
+    gate open, Mina tucks single cream schedule card into bag and nods to Yuki in teal blazer, Ken walking beside
+    open gate.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    - ken
+    location: Fictional airport quiet gate with sage trim. Where requested draw exact plausible analog hands and
+      no other clocks. No airline identities or schedules.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

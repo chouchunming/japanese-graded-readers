@@ -1,0 +1,477 @@
+schema_version: 3
+id: S0151
+level: Start
+batch: batch-s0016
+slug: shimaimasu
+title: しまいます
+summary_zh_tw: 乾毛巾、新摺好的上衣、襪子與床單有各自的位置。看見東西收進去，練習「しまいます」。
+speakers:
+- narrator
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: しまいます
+  reading: しまいます
+  romaji: shimaimasu
+  lemma: しまう
+  translation_zh_tw: 收起來
+  scene_id: s02
+  spans:
+  - text: しまいます
+    romaji: shimaimasu
+    space_after: false
+- surface: タオル
+  reading: たおる
+  romaji: taoru
+  lemma: タオル
+  translation_zh_tw: 毛巾
+  scene_id: s01
+  spans:
+  - text: タオル
+    romaji: taoru
+    space_after: false
+    reading: たおる
+- surface: はこ
+  reading: はこ
+  romaji: hako
+  lemma: 箱
+  translation_zh_tw: 盒子
+  scene_id: s04
+  spans:
+  - text: はこ
+    romaji: hako
+    space_after: false
+- surface: くつした
+  reading: くつした
+  romaji: kutsushita
+  lemma: 靴下
+  translation_zh_tw: 襪子
+  scene_id: s06
+  spans:
+  - text: くつした
+    romaji: kutsushita
+    space_after: false
+- surface: なか
+  reading: なか
+  romaji: naka
+  lemma: 中
+  translation_zh_tw: 裡面
+  scene_id: s07
+  spans:
+  - text: なか
+    romaji: naka
+    space_after: false
+lexical_exceptions:
+- lemma: しまう
+  reason: 四次將物品收進不同位置。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: タオル
+  reason: 用摺好的毛巾對應層架。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+- lemma: くつした
+  reason: 成雙的襪子放入小布格。
+  supporting_scene_ids:
+  - s06
+  - s07
+- lemma: はこ
+  reason: 灰布盒和盒蓋清楚。
+  supporting_scene_ids:
+  - s04
+  - s05
+- lemma: 入れる
+  reason: 上衣或床單移入容器。
+  supporting_scene_ids:
+  - s04
+  - s08
+scenes:
+- id: s01
+  image: images/S0151/s01.webp
+  visual_zh_tw: 米娜抱著幾條摺好的白毛巾，站在浴室高架前。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Mina approaches an open oak linen shelf with a tidy stack of white towels balanced naturally.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: タオル
+      romaji: Taoru
+      space_after: true
+      reading: たおる
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: たおるです。
+    romaji: Taoru desu.
+    translation_zh_tw: 是毛巾。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 放這裡。
+- id: s02
+  image: images/S0151/s02.webp
+  visual_zh_tw: 米娜把毛巾推進乾燥的木層架格。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Mina slides folded towels onto a dry open oak shelf with a single gesture.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: しまいます。
+      romaji: Shimaimasu.
+      space_after: false
+    spoken: しまいます。
+    romaji: Shimaimasu.
+    translation_zh_tw: 我把它收好。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: タオル
+      romaji: Taoru
+      space_after: true
+      reading: たおる
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: たおるです。
+    romaji: Taoru desu.
+    translation_zh_tw: 這是毛巾。
+- id: s03
+  image: images/S0151/s03.webp
+  visual_zh_tw: 從高架旁看，疊好的毛巾已經全部在架內。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Oblique still life from shelf level, a white towel stack entirely
+    on shelf beside a cream wall.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: タオル
+      romaji: Taoru
+      space_after: true
+      reading: たおる
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: たおるがあります。
+    romaji: Taoru ga arimasu.
+    translation_zh_tw: 毛巾在這裡。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: なか
+      romaji: Naka
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: なかです。
+    romaji: Naka desu.
+    translation_zh_tw: 在裡面。
+- id: s04
+  image: images/S0151/s04.webp
+  visual_zh_tw: 優希把疊好的上衣放進淺灰布盒。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue
+    and warm natural light. Yuki holds folded lavender shirt immediately above an open gray cloth box on chair.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: しまいます。
+      romaji: Shimaimasu.
+      space_after: false
+    spoken: しまいます。
+    romaji: Shimaimasu.
+    translation_zh_tw: 我把它收好。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はこ
+      romaji: Hako
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      space_after: false
+      reading: いれます
+    spoken: はこにいれます。
+    romaji: Hako ni iremasu.
+    translation_zh_tw: 我放進盒子。
+- id: s05
+  image: images/S0151/s05.webp
+  visual_zh_tw: 從上方看，上衣已在盒內，盒蓋放在一旁。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Top-down image reveals folded lavender shirt in gray box; detached
+    lid aside.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: はこ
+      romaji: Hako
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はこです。
+    romaji: Hako desu.
+    translation_zh_tw: 這是盒子。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: なか
+      romaji: Naka
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: なかにあります。
+    romaji: Naka ni arimasu.
+    translation_zh_tw: 衣服在裡面。
+- id: s06
+  image: images/S0151/s06.webp
+  visual_zh_tw: 健在拉開的抽屜前，把一雙灰襪放入布格。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Ken, adult Japanese man, short black hair, dark blue
+    knit top and calm expression. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm
+    natural light. Ken stores a rolled gray sock pair into a small fabric divider in an open drawer.
+  continuity:
+    characters:
+    - ken
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Ken, adult Japanese man, short black hair, dark blue knit top and calm expression.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: しまいます。
+      romaji: Shimaimasu.
+      space_after: false
+    spoken: しまいます。
+    romaji: Shimaimasu.
+    translation_zh_tw: 我把它收好。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: くつした
+      romaji: Kutsushita
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: くつしたです。
+    romaji: Kutsushita desu.
+    translation_zh_tw: 是襪子。
+- id: s07
+  image: images/S0151/s07.webp
+  visual_zh_tw: 近看抽屜裡，灰襪子和綠襪子分格放著。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Close view of two orderly sock pairs in separate fabric compartments,
+    no figures.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: くつした
+      romaji: Kutsushita
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: くつしたがあります。
+    romaji: Kutsushita ga arimasu.
+    translation_zh_tw: 有襪子。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: なか
+      romaji: Naka
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: なかにあります。
+    romaji: Naka ni arimasu.
+    translation_zh_tw: 襪子在裡面。
+- id: s08
+  image: images/S0151/s08.webp
+  visual_zh_tw: 米娜把大床單收進床邊的低木櫃。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Mina sets folded large blue sheet into the low cabinet by bed, door visibly open.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: しまいます。
+      romaji: Shimaimasu.
+      space_after: false
+    spoken: しまいます。
+    romaji: Shimaimasu.
+    translation_zh_tw: 我把它收好。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      space_after: false
+      reading: いれます
+    spoken: ここにいれます。
+    romaji: Koko ni iremasu.
+    translation_zh_tw: 我放在這裡。
+- id: s09
+  image: images/S0151/s09.webp
+  visual_zh_tw: 木櫃關好後，米娜看著空出來的床邊長凳。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Closed cabinet and now-clear bench, Mina standing back with a small smile, quiet evening light.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: きれい
+      romaji: Kirei
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: false
+    spoken: きれいですね。
+    romaji: Kirei desu ne.
+    translation_zh_tw: 變整齊了呢。
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 嗯。

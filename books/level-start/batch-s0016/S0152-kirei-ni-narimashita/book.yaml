@@ -1,0 +1,504 @@
+schema_version: 3
+id: S0152
+level: Start
+batch: batch-s0016
+slug: kirei-ni-narimashita
+title: きれいに なりました
+summary_zh_tw: 一條小毛巾、一張桌子、一面鏡子與玄關，各有一組整理前後的對照。看到結果時說「きれいに なりました」。
+speakers:
+- narrator
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: きれい
+  reading: きれい
+  romaji: kirei
+  lemma: 綺麗
+  translation_zh_tw: 乾淨、整齊
+  scene_id: s02
+  spans:
+  - text: きれい
+    romaji: kirei
+    space_after: false
+- surface: なりました
+  reading: なりました
+  romaji: narimashita
+  lemma: なる
+  translation_zh_tw: 變成了
+  scene_id: s02
+  spans:
+  - text: なりました
+    romaji: narimashita
+    space_after: false
+- surface: よごれています
+  reading: よごれています
+  romaji: yogorete imasu
+  lemma: 汚れる
+  translation_zh_tw: 弄髒了
+  scene_id: s01
+  spans:
+  - text: よごれて
+    romaji: yogorete
+    space_after: true
+  - text: います
+    romaji: imasu
+    space_after: false
+- surface: テーブル
+  reading: てーぶる
+  romaji: tēburu
+  lemma: テーブル
+  translation_zh_tw: 桌子
+  scene_id: s04
+  spans:
+  - text: テーブル
+    romaji: tēburu
+    space_after: false
+    reading: てーぶる
+- surface: かがみ
+  reading: かがみ
+  romaji: kagami
+  lemma: 鏡
+  translation_zh_tw: 鏡子
+  scene_id: s06
+  spans:
+  - text: かがみ
+    romaji: kagami
+    space_after: false
+lexical_exceptions:
+- lemma: なる
+  reason: 四次整理後的結果。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: よごれる
+  reason: 實物有深色污印、麵包屑或水點。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s05
+- lemma: タオル
+  reason: 淺色毛巾前後對照。
+  supporting_scene_ids:
+  - s01
+  - s02
+- lemma: テーブル
+  reason: 桌面前後清楚。
+  supporting_scene_ids:
+  - s03
+  - s04
+- lemma: かがみ
+  reason: 鏡面水點和清晰反光對照。
+  supporting_scene_ids:
+  - s05
+  - s06
+- lemma: くつ
+  reason: 玄關整理前後的鞋。
+  supporting_scene_ids:
+  - s07
+  - s08
+scenes:
+- id: s01
+  image: images/S0152/s01.webp
+  visual_zh_tw: 洗衣台旁的白毛巾邊緣有一塊明顯的泥印。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Single white hand towel on laundry bench, one obvious small brown
+    dirt mark at corner.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: タオル
+      romaji: Taoru
+      space_after: true
+      reading: たおる
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: たおるです。
+    romaji: Taoru desu.
+    translation_zh_tw: 是毛巾。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: よごれて
+      romaji: Yogorete
+      space_after: true
+    - text: います。
+      romaji: imasu.
+      space_after: false
+    spoken: よごれています。
+    romaji: Yogorete imasu.
+    translation_zh_tw: 弄髒了。
+- id: s02
+  image: images/S0152/s02.webp
+  visual_zh_tw: 米娜拿起同一條洗好的白毛巾，原來有污印的角是白的。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Mina holds up freshly clean white towel, its previously stained corner now clear in natural light.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: きれい
+      romaji: Kirei
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なりました。
+      romaji: narimashita.
+      space_after: false
+    spoken: きれいになりました。
+    romaji: Kirei ni narimashita.
+    translation_zh_tw: 變乾淨了。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      space_after: true
+      reading: しろい
+    - text: タオル
+      romaji: taoru
+      space_after: true
+      reading: たおる
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: しろいたおるです。
+    romaji: Shiroi taoru desu.
+    translation_zh_tw: 是白色的毛巾。
+- id: s03
+  image: images/S0152/s03.webp
+  visual_zh_tw: 早餐後桌上有一點麵包屑，旁邊還留著盤子。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Oak kitchen table with a distinct cluster of bread crumbs and one
+    used white plate.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: テーブル
+      romaji: Tēburu
+      space_after: true
+      reading: てーぶる
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: てーぶるです。
+    romaji: Tēburu desu.
+    translation_zh_tw: 這是桌子。
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: よごれて
+      romaji: Yogorete
+      space_after: true
+    - text: います。
+      romaji: imasu.
+      space_after: false
+    spoken: よごれています。
+    romaji: Yogorete imasu.
+    translation_zh_tw: 桌子弄髒了。
+- id: s04
+  image: images/S0152/s04.webp
+  visual_zh_tw: 優希放下擦桌布，和原來一樣的木桌上沒有麵包屑了。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue
+    and warm natural light. Yuki finishes clearing the same tabletop, crumbs gone, wiped wood grain catches light.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: きれい
+      romaji: Kirei
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なりました。
+      romaji: narimashita.
+      space_after: false
+    spoken: きれいになりました。
+    romaji: Kirei ni narimashita.
+    translation_zh_tw: 變乾淨了。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: テーブル
+      romaji: Tēburu
+      space_after: true
+      reading: てーぶる
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: てーぶるです。
+    romaji: Tēburu desu.
+    translation_zh_tw: 這是桌子。
+- id: s05
+  image: images/S0152/s05.webp
+  visual_zh_tw: 從洗臉盆抬頭看，圓鏡的下緣有幾個乾掉的水點。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Round bathroom mirror seen close at an angle, small dried water specks
+    distinctly visible near bottom.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: かがみ
+      romaji: Kagami
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: かがみです。
+    romaji: Kagami desu.
+    translation_zh_tw: 這是鏡子。
+  - id: s05-l02
+    speaker: ken
+    spans:
+    - text: よごれて
+      romaji: Yogorete
+      space_after: true
+    - text: います。
+      romaji: imasu.
+      space_after: false
+    spoken: よごれています。
+    romaji: Yogorete imasu.
+    translation_zh_tw: 有點髒。
+- id: s06
+  image: images/S0152/s06.webp
+  visual_zh_tw: 健手拿布看著已擦乾淨的圓鏡，反光清楚。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Ken, adult Japanese man, short black hair, dark blue
+    knit top and calm expression. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm
+    natural light. Ken holds cloth at side of round mirror, reflection area now clean and clear.
+  continuity:
+    characters:
+    - ken
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Ken, adult Japanese man, short black hair, dark blue knit top and calm expression.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: きれい
+      romaji: Kirei
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なりました。
+      romaji: narimashita.
+      space_after: false
+    spoken: きれいになりました。
+    romaji: Kirei ni narimashita.
+    translation_zh_tw: 變乾淨了。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: かがみ
+      romaji: Kagami
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: かがみです。
+    romaji: Kagami desu.
+    translation_zh_tw: 這是鏡子。
+- id: s07
+  image: images/S0152/s07.webp
+  visual_zh_tw: 玄關地上兩雙鞋散在一邊，另一側鞋櫃是空的。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Entryway with two untidy pairs of shoes scattered across floor and
+    open clear shelf nearby.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: くつ
+      romaji: Kutsu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: くつがあります。
+    romaji: Kutsu ga arimasu.
+    translation_zh_tw: 有鞋子。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 鞋子在這裡。
+- id: s08
+  image: images/S0152/s08.webp
+  visual_zh_tw: 米娜把鞋排好，光線照在已空出來的地板上。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Mina sets last of two matched shoe pairs on entry shelf, tile path now open and orderly.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: きれい
+      romaji: Kirei
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なりました。
+      romaji: narimashita.
+      space_after: false
+    spoken: きれいになりました。
+    romaji: Kirei ni narimashita.
+    translation_zh_tw: 變整齊了。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: くつ
+      romaji: Kutsu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: くつはここです。
+    romaji: Kutsu wa koko desu.
+    translation_zh_tw: 鞋在這裡。
+- id: s09
+  image: images/S0152/s09.webp
+  visual_zh_tw: 兩人在整潔的玄關旁放好乾淨毛巾，一起微笑。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers
+    at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light. Mina
+    and Yuki stand past tidy entry with small clean towels on a shelf, evening after all chores.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s09-l01
+    speaker: yuki
+    spans:
+    - text: きれい
+      romaji: Kirei
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: false
+    spoken: きれいですね。
+    romaji: Kirei desu ne.
+    translation_zh_tw: 很整齊呢。
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 對啊。
