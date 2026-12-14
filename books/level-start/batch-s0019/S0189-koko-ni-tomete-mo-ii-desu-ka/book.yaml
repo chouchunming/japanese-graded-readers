@@ -1,0 +1,564 @@
+schema_version: 3
+id: S0189
+level: Start
+batch: batch-s0019
+slug: koko-ni-tomete-mo-ii-desu-ka
+title: ここに とめても いいですか
+summary_zh_tw: 牽著自行車到四個地方時，問能不能停在這裡。架子可放、通道不行；畫面只說虛構人物給的答覆。
+speakers:
+- narrator
+- mina
+- ken
+- yuki
+vocabulary:
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: 此処
+  translation_zh_tw: 這裡
+  scene_id: s02
+  spans:
+  - text: ここ
+    romaji: koko
+    space_after: false
+- surface: とめて
+  reading: とめて
+  romaji: tomete
+  lemma: 止める
+  translation_zh_tw: 停放
+  scene_id: s02
+  spans:
+  - text: とめて
+    romaji: tomete
+    space_after: false
+- surface: じてんしゃ
+  reading: じてんしゃ
+  romaji: jitensha
+  lemma: 自転車
+  translation_zh_tw: 自行車
+  scene_id: s01
+  spans:
+  - text: じてんしゃ
+    romaji: jitensha
+    space_after: false
+- surface: だめ
+  reading: だめ
+  romaji: dame
+  lemma: 駄目
+  translation_zh_tw: 不可以
+  scene_id: s04
+  spans:
+  - text: だめ
+    romaji: dame
+    space_after: false
+- surface: あそこ
+  reading: あそこ
+  romaji: asoko
+  lemma: 彼処
+  translation_zh_tw: 那裡
+  scene_id: s05
+  spans:
+  - text: あそこ
+    romaji: asoko
+    space_after: false
+lexical_exceptions:
+- lemma: とめる
+  reason: 四次都指著不同可見位置詢問。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: じてんしゃ
+  reason: 同一角色牽著各自的自行車。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: だめ
+  reason: 半開的門前明顯不適合停車。
+  supporting_scene_ids:
+  - s04
+scenes:
+- id: s01
+  image: images/S0189/s01.webp
+  visual_zh_tw: 米娜牽著藍車到花店外，門旁有一區空的矮車架。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman in sage cardigan, shoulder-length
+    brown hair, pale blue city bicycle when noted. Fictional quiet Japanese neighborhood with a garden path, bakery, book shop
+    and apartment building. Any signs and placement are practice examples only. Mina pushes pale blue bicycle toward flower shop,
+    empty purpose-shaped parking rack visible.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman in sage cardigan, shoulder-length brown hair, pale blue city bicycle when noted.
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: じてんしゃ
+      romaji: Jitensha
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: じてんしゃです。
+    romaji: Jitensha desu.
+    translation_zh_tw: 是自行車。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: false
+    spoken: ここですね。
+    romaji: Koko desu ne.
+    translation_zh_tw: 是這裡吧。
+- id: s02
+  image: images/S0189/s02.webp
+  visual_zh_tw: 米娜朝店員指車架，車還在手邊。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman in sage cardigan, shoulder-length
+    brown hair, pale blue city bicycle when noted. Ken, adult Japanese man in navy vest, dark hair, deep green city bicycle when
+    noted. Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+    are practice examples only. Mina asks a man by flower shop door about the adjacent low bike rack, her bicycle still held.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman in sage cardigan, shoulder-length brown hair, pale blue city bicycle when noted.
+    - Ken, adult Japanese man in navy vest, dark hair, deep green city bicycle when noted.
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: とめて
+      romaji: tomete
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: ここにとめてもいいですか。
+    romaji: Koko ni tomete mo ii desu ka?
+    translation_zh_tw: 可以停在這裡嗎？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はい、いいです。
+    romaji: Hai, ii desu.
+    translation_zh_tw: 可以。
+- id: s03
+  image: images/S0189/s03.webp
+  visual_zh_tw: 藍車已經靠著車架，門前仍留出空間。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional quiet Japanese neighborhood with a garden
+    path, bakery, book shop and apartment building. Any signs and placement are practice examples only. Light blue bicycle contained
+    neatly within bike rack away from the open door path.
+  continuity:
+    characters: []
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 停在這裡。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 自転車
+      romaji: Jitensha
+      space_after: true
+      reading: じてんしゃ
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: じてんしゃがあります。
+    romaji: Jitensha ga arimasu.
+    translation_zh_tw: 自行車在這裡。
+- id: s04
+  image: images/S0189/s04.webp
+  visual_zh_tw: 優希牽米色車站在書店半開門旁，健用手示意不要停在門邊。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman in lavender jacket and
+    dark bob, ivory city bicycle when noted. Ken, adult Japanese man in navy vest, dark hair, deep green city bicycle when noted.
+    Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+    are practice examples only. Yuki near open bookstore doorway with ivory bike, Ken indicates narrow clear doorway with calm
+    small no gesture.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman in lavender jacket and dark bob, ivory city bicycle when noted.
+    - Ken, adult Japanese man in navy vest, dark hair, deep green city bicycle when noted.
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: とめて
+      romaji: tomete
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: ここにとめてもいいですか。
+    romaji: Koko ni tomete mo ii desu ka?
+    translation_zh_tw: 可以停在這裡嗎？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: いいえ、
+      romaji: Iie,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: だめ
+      romaji: dame
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: いいえ、ここはだめです。
+    romaji: Iie, koko wa dame desu.
+    translation_zh_tw: 這裡不行。
+- id: s05
+  image: images/S0189/s05.webp
+  visual_zh_tw: 健指向書店另一側的空車架，門的走道沒有車。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Ken, adult Japanese man in navy vest, dark hair, deep
+    green city bicycle when noted. Yuki, adult Japanese woman in lavender jacket and dark bob, ivory city bicycle when noted. Fictional
+    quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement are practice
+    examples only. Ken's arm indicates safely separated vehicle rack several steps away from open pedestrian door, coherent perspective.
+  continuity:
+    characters:
+    - ken
+    - yuki
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details:
+    - Ken, adult Japanese man in navy vest, dark hair, deep green city bicycle when noted.
+    - Yuki, adult Japanese woman in lavender jacket and dark bob, ivory city bicycle when noted.
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s05-l01
+    speaker: ken
+    spans:
+    - text: あそこ
+      romaji: Asoko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あそこです。
+    romaji: Asoko desu.
+    translation_zh_tw: 要停那裡。
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 好。
+- id: s06
+  image: images/S0189/s06.webp
+  visual_zh_tw: 優希把車牽到遠側架子，向旁邊的健再問一次。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman in lavender jacket and
+    dark bob, ivory city bicycle when noted. Ken, adult Japanese man in navy vest, dark hair, deep green city bicycle when noted.
+    Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+    are practice examples only. At different perspective near separate empty rack, Yuki with ivory bike confirms with shop assistant
+    safely to side.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman in lavender jacket and dark bob, ivory city bicycle when noted.
+    - Ken, adult Japanese man in navy vest, dark hair, deep green city bicycle when noted.
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s06-l01
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: とめて
+      romaji: tomete
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: ここにとめてもいいですか。
+    romaji: Koko ni tomete mo ii desu ka?
+    translation_zh_tw: 可以停在這裡嗎？
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 可以。
+- id: s07
+  image: images/S0189/s07.webp
+  visual_zh_tw: 米色車已停在空架的一端，兩側仍有空白。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Fictional quiet Japanese neighborhood with a garden
+    path, bakery, book shop and apartment building. Any signs and placement are practice examples only. Ivory bicycle now rests
+    by designated rack to the side, wide clear spacing and empty path.
+  continuity:
+    characters: []
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details: []
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 自転車
+      romaji: Jitensha
+      space_after: true
+      reading: じてんしゃ
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: じてんしゃがあります。
+    romaji: Jitensha ga arimasu.
+    translation_zh_tw: 有一輛自行車。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s08
+  image: images/S0189/s08.webp
+  visual_zh_tw: 傍晚米娜到優希家，指向離門一點的空位詢問。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman in sage cardigan, shoulder-length
+    brown hair, pale blue city bicycle when noted. Yuki, adult Japanese woman in lavender jacket and dark bob, ivory city bicycle
+    when noted. Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and
+    placement are practice examples only. At home entry at dusk, Mina asks Yuki with blue bicycle held, bare space away from entrance
+    and walking path.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman in sage cardigan, shoulder-length brown hair, pale blue city bicycle when noted.
+    - Yuki, adult Japanese woman in lavender jacket and dark bob, ivory city bicycle when noted.
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: とめて
+      romaji: tomete
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: ここにとめてもいいですか。
+    romaji: Koko ni tomete mo ii desu ka?
+    translation_zh_tw: 可以停在這裡嗎？
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はい、いいです。
+    romaji: Hai, ii desu.
+    translation_zh_tw: 可以。
+- id: s09
+  image: images/S0189/s09.webp
+  visual_zh_tw: 兩人站回門邊，自行車停在牆旁，不擋門。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman in sage cardigan, shoulder-length
+    brown hair, pale blue city bicycle when noted. Yuki, adult Japanese woman in lavender jacket and dark bob, ivory city bicycle
+    when noted. Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and
+    placement are practice examples only. Mina and Yuki near home threshold with bicycle parked at designated off-path wall area,
+    no product name.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman in sage cardigan, shoulder-length brown hair, pale blue city bicycle when noted.
+    - Yuki, adult Japanese woman in lavender jacket and dark bob, ivory city bicycle when noted.
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: Arigatō.
+      space_after: false
+    spoken: ありがとう。
+    romaji: Arigatō.
+    translation_zh_tw: 謝謝。
+  - id: s09-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 嗯。

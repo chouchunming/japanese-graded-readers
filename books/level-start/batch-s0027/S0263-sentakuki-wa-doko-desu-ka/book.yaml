@@ -1,0 +1,479 @@
+schema_version: 3
+id: S0263
+batch: batch-s0027
+level: Start
+slug: sentakuki-wa-doko-desu-ka
+title: せんたくきは どこですか
+summary_zh_tw: 米娜拿著衣物袋到旅館櫃檯，跟著圓形洗衣機圖案找到洗衣間。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: せんたくき
+  reading: せんたくき
+  romaji: sentakuki
+  lemma: 洗濯機
+  translation_zh_tw: 洗衣機
+  scene_id: s02
+  spans:
+  - text: せんたくき
+    romaji: sentakuki
+- surface: どこ
+  reading: どこ
+  romaji: doko
+  lemma: 何処
+  translation_zh_tw: 哪裡
+  scene_id: s02
+  spans:
+  - text: どこ
+    romaji: doko
+- surface: シャツ
+  reading: シャツ
+  romaji: shatsu
+  lemma: シャツ
+  translation_zh_tw: 襯衫
+  scene_id: s01
+  spans:
+  - text: シャツ
+    romaji: shatsu
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: 此処
+  translation_zh_tw: 這裡
+  scene_id: s04
+  spans:
+  - text: ここ
+    romaji: koko
+- surface: ひだり
+  reading: ひだり
+  romaji: hidari
+  lemma: 左
+  translation_zh_tw: 左邊
+  scene_id: s07
+  spans:
+  - text: ひだり
+    romaji: hidari
+lexical_exceptions:
+- lemma: せんたくき
+  reason: 藍色圓門圖案連到看得見的洗衣機。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: あちら
+  reason: 工作人員用手指出有藍色標牌的走廊。
+  supporting_scene_ids:
+  - s02
+- lemma: どっち
+  reason: 飯店走廊有兩個不同的設施圖案。
+  supporting_scene_ids:
+  - s03
+scenes:
+- id: s01
+  image: images/S0263/s01.webp
+  visual_zh_tw: 米娜在房間整理衣服，把藍色襯衫從米色袋裡拿起。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional visitor inn laundry. Ivory front-loader
+    washing machine with circular blue door icon, public vending nook identified by separate amber drink-bottle
+    icon. Mina carries oatmeal fabric laundry tote and visible blue shirt. No appliance settings or brands. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Warm hotel room wardrobe, Mina holds one bright blue shirt up gently above open oatmeal fabric clothes tote,
+    Ken not present, uncluttered original environment.
+  continuity:
+    characters:
+    - mina
+    location: Fictional visitor inn laundry. Ivory front-loader washing machine with circular blue door icon, public
+      vending nook identified by separate amber drink-bottle icon. Mina carries oatmeal fabric laundry tote and
+      visible blue shirt. No appliance settings or brands.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: シャツ
+      romaji: shatsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: シャツです。
+    romaji: shatsu desu.
+    translation_zh_tw: 是襯衫。
+- id: s02
+  image: images/S0263/s02.webp
+  visual_zh_tw: 旅館櫃檯，米娜拿著衣物袋問，工作人員指向牆上藍圓標牌。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional visitor inn laundry. Ivory front-loader
+    washing machine with circular blue door icon, public vending nook identified by separate amber drink-bottle
+    icon. Mina carries oatmeal fabric laundry tote and visible blue shirt. No appliance settings or brands. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Wide artisan
+    inn desk, staff Yuki with small navy front-load laundry pictogram tile above open hallway to side, Mina with
+    oatmeal clothing tote listens.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional visitor inn laundry. Ivory front-loader washing machine with circular blue door icon, public
+      vending nook identified by separate amber drink-bottle icon. Mina carries oatmeal fabric laundry tote and
+      visible blue shirt. No appliance settings or brands.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: せんたくき
+      romaji: sentakuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: せんたくきはどこですか。
+    romaji: sentakuki wa doko desu ka.
+    translation_zh_tw: 洗衣機在哪裡？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: あちら
+      romaji: achira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あちらです。
+    romaji: achira desu.
+    translation_zh_tw: 在那邊。
+- id: s03
+  image: images/S0263/s03.webp
+  visual_zh_tw: 走廊兩邊有不同標牌：藍色圓門是洗衣機，橘色瓶子是飲料。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional visitor inn laundry. Ivory front-loader
+    washing machine with circular blue door icon, public vending nook identified by separate amber drink-bottle
+    icon. Mina carries oatmeal fabric laundry tote and visible blue shirt. No appliance settings or brands. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Wide obvious fork, blue front-load
+    washer pictogram just outside left room, orange bottle symbol opposite right nook deep, Mina and Ken compare
+    one quiet shot.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional visitor inn laundry. Ivory front-loader washing machine with circular blue door icon, public
+      vending nook identified by separate amber drink-bottle icon. Mina carries oatmeal fabric laundry tote and
+      visible blue shirt. No appliance settings or brands.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: どっち
+      romaji: docchi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どっちですか。
+    romaji: docchi desu ka.
+    translation_zh_tw: 要去哪邊？
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: え
+      romaji: e
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このえです。
+    romaji: kono e desu.
+    translation_zh_tw: 是這個圖案。
+- id: s04
+  image: images/S0263/s04.webp
+  visual_zh_tw: 米娜站在藍色標牌下問健，健指向能看見洗衣機的門。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional visitor inn laundry. Ivory front-loader
+    washing machine with circular blue door icon, public vending nook identified by separate amber drink-bottle
+    icon. Mina carries oatmeal fabric laundry tote and visible blue shirt. No appliance settings or brands. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Close profile with blue circular
+    washer symbol on low beam, door open to visible white appliance with large blue-edged circular opening, Ken
+    one open hand indicates entrance, Mina asks.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional visitor inn laundry. Ivory front-loader washing machine with circular blue door icon, public
+      vending nook identified by separate amber drink-bottle icon. Mina carries oatmeal fabric laundry tote and
+      visible blue shirt. No appliance settings or brands.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: せんたくき
+      romaji: sentakuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: せんたくきはどこですか。
+    romaji: sentakuki wa doko desu ka.
+    translation_zh_tw: 洗衣機在哪裡？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s05
+  image: images/S0263/s05.webp
+  visual_zh_tw: 進門後，米娜把米色衣物袋放在洗衣機旁的木椅。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional visitor inn laundry. Ivory front-loader
+    washing machine with circular blue door icon, public vending nook identified by separate amber drink-bottle
+    icon. Mina carries oatmeal fabric laundry tote and visible blue shirt. No appliance settings or brands. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Eye-height laundry foyer, compact ivory washer door with blue frame fully visible closed, Mina puts oat tote
+    on sturdy waist-height wood bench away from controls, no steps or button labels.
+  continuity:
+    characters:
+    - mina
+    location: Fictional visitor inn laundry. Ivory front-loader washing machine with circular blue door icon, public
+      vending nook identified by separate amber drink-bottle icon. Mina carries oatmeal fabric laundry tote and
+      visible blue shirt. No appliance settings or brands.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: ここですね。
+    romaji: koko desune.
+    translation_zh_tw: 是這裡吧。
+- id: s06
+  image: images/S0263/s06.webp
+  visual_zh_tw: 工作人員站在洗衣間另一側，米娜再問一次，對方指著白色洗衣機。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional visitor inn laundry. Ivory front-loader
+    washing machine with circular blue door icon, public vending nook identified by separate amber drink-bottle
+    icon. Mina carries oatmeal fabric laundry tote and visible blue shirt. No appliance settings or brands. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Reverse from
+    spacious doorway, Yuki stands well aside at cream innocent appliance with exact blue circle and opaque small
+    unused top panel, Mina foreground with blue shirt in tote.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional visitor inn laundry. Ivory front-loader washing machine with circular blue door icon, public
+      vending nook identified by separate amber drink-bottle icon. Mina carries oatmeal fabric laundry tote and
+      visible blue shirt. No appliance settings or brands.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: せんたくき
+      romaji: sentakuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: せんたくきはどこですか。
+    romaji: sentakuki wa doko desu ka.
+    translation_zh_tw: 洗衣機在哪裡？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、ここです。
+    romaji: hai, koko desu.
+    translation_zh_tw: 對，就在這裡。
+- id: s07
+  image: images/S0263/s07.webp
+  visual_zh_tw: 健從走廊走來，看見有藍色圓門的機器在左邊。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional visitor inn laundry. Ivory front-loader
+    washing machine with circular blue door icon, public vending nook identified by separate amber drink-bottle
+    icon. Mina carries oatmeal fabric laundry tote and visible blue shirt. No appliance settings or brands. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Side visual from inside room,
+    Ken at doorway facing large simple laundry round door, other hallway’s amber bottle mark is small far background
+    through glazing, Mina near bench.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional visitor inn laundry. Ivory front-loader washing machine with circular blue door icon, public
+      vending nook identified by separate amber drink-bottle icon. Mina carries oatmeal fabric laundry tote and
+      visible blue shirt. No appliance settings or brands.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: ひだり
+      romaji: hidari
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: ひだりですね。
+    romaji: hidari desune.
+    translation_zh_tw: 是在左邊吧。
+- id: s08
+  image: images/S0263/s08.webp
+  visual_zh_tw: 健也重問一次，米娜在白色洗衣機旁點頭。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional visitor inn laundry. Ivory front-loader
+    washing machine with circular blue door icon, public vending nook identified by separate amber drink-bottle
+    icon. Mina carries oatmeal fabric laundry tote and visible blue shirt. No appliance settings or brands. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Close calm Yuki-free scene, Ken
+    holds oat tote near Mina in mustard cardigan beside true blue-round-door washing unit, gestures begin near torso.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional visitor inn laundry. Ivory front-loader washing machine with circular blue door icon, public
+      vending nook identified by separate amber drink-bottle icon. Mina carries oatmeal fabric laundry tote and
+      visible blue shirt. No appliance settings or brands.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: せんたくき
+      romaji: sentakuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: せんたくきはどこですか。
+    romaji: sentakuki wa doko desu ka.
+    translation_zh_tw: 洗衣機在哪裡？
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s09
+  image: images/S0263/s09.webp
+  visual_zh_tw: 米娜和健站在洗衣間的木椅旁整理衣服，椅子旁清楚看得到藍色圓門的洗衣機。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional visitor inn laundry. Ivory front-loader
+    washing machine with circular blue door icon, public vending nook identified by separate amber drink-bottle
+    icon. Mina carries oatmeal fabric laundry tote and visible blue shirt. No appliance settings or brands. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Gentle warm story-closing quiet
+    laundry room, both stand comfortably behind wood bench beside unbranded circular appliance and oatmeal tote
+    with blue shirt, purely location conversation aids.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional visitor inn laundry. Ivory front-loader washing machine with circular blue door icon, public
+      vending nook identified by separate amber drink-bottle icon. Mina carries oatmeal fabric laundry tote and
+      visible blue shirt. No appliance settings or brands.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

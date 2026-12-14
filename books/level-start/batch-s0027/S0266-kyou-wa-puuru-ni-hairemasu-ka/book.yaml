@@ -1,0 +1,496 @@
+schema_version: 3
+id: S0266
+batch: batch-s0027
+level: Start
+slug: kyou-wa-puuru-ni-hairemasu-ka
+title: きょうは プールに はいれますか
+summary_zh_tw: 米娜只在旅館大廳詢問今天能不能進泳池，等工作人員把門打開再過去。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: きょう
+  reading: きょう
+  romaji: kyō
+  lemma: 今日
+  translation_zh_tw: 今天
+  scene_id: s02
+  spans:
+  - text: きょう
+    romaji: kyō
+- surface: プール
+  reading: プール
+  romaji: pūru
+  lemma: プール
+  translation_zh_tw: 游泳池
+  scene_id: s01
+  spans:
+  - text: プール
+    romaji: pūru
+- surface: はいれます
+  reading: はいれます
+  romaji: hairemasu
+  lemma: 入れる
+  translation_zh_tw: 可以進去
+  scene_id: s02
+  spans:
+  - text: はいれます
+    romaji: hairemasu
+- surface: いま
+  reading: いま
+  romaji: ima
+  lemma: 今
+  translation_zh_tw: 現在
+  scene_id: s02
+  spans:
+  - text: いま
+    romaji: ima
+- surface: まちます
+  reading: まちます
+  romaji: machimasu
+  lemma: 待つ
+  translation_zh_tw: 等候
+  scene_id: s05
+  spans:
+  - text: まちます
+    romaji: machimasu
+lexical_exceptions:
+- lemma: プール
+  reason: 藍色水波圖示和玻璃後的池水。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s06
+  - s07
+- lemma: はいれます
+  reason: 能不能進去由工作人員與已開門的畫面支援。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+- lemma: まつ
+  reason: 米娜和健坐在長椅上等待。
+  supporting_scene_ids:
+  - s05
+- lemma: どうぞ
+  reason: 工作人員在可見的開門位置迎接。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/S0266/s01.webp
+  visual_zh_tw: 米娜站在旅館玻璃旁，從大廳看見空著的藍色泳池。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel indoor pool seen from clean
+    adjacent public lobby. Fully clothed adults only, no one swimming. Blue wave on square is pool clue; latch and
+    glass panels mark visibly closed versus open. Fictional practice status only. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Quiet bright inn lobby, fully dressed Mina in mustard cardigan
+    and trousers looks through transparent wall at spacious unoccupied indoor pool with soft pale blue water and
+    dry tile far, Ken fully clothed nearby.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional hotel indoor pool seen from clean adjacent public lobby. Fully clothed adults only, no one
+      swimming. Blue wave on square is pool clue; latch and glass panels mark visibly closed versus open. Fictional
+      practice status only.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: プール
+      romaji: pūru
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: プールです。
+    romaji: pūru desu.
+    translation_zh_tw: 是泳池。
+- id: s02
+  image: images/S0266/s02.webp
+  visual_zh_tw: 在有藍色水波圖案的門前，米娜詢問工作人員，這時玻璃門還關著。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel indoor pool seen from clean
+    adjacent public lobby. Fully clothed adults only, no one swimming. Blue wave on square is pool clue; latch and
+    glass panels mark visibly closed versus open. Fictional practice status only. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop
+    employee with short black hair, dark teal apron and ivory shirt. From along protected corridor, Yuki in teal
+    blazer and fully dressed Mina beside clearly shut glass door under large blue wave pool icon, pool water behind
+    glass, lock hardware discreet.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional hotel indoor pool seen from clean adjacent public lobby. Fully clothed adults only, no one
+      swimming. Blue wave on square is pool clue; latch and glass panels mark visibly closed versus open. Fictional
+      practice status only.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: きょう
+      romaji: kyō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: プール
+      romaji: pūru
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: はいれます
+      romaji: hairemasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: きょうはプールにはいれますか。
+    romaji: kyō wa pūru ni hairemasu ka.
+    translation_zh_tw: 今天可以進泳池嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: いま
+      romaji: ima
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いまはまだです。
+    romaji: ima wa mada desu.
+    translation_zh_tw: 現在還不行。
+- id: s03
+  image: images/S0266/s03.webp
+  visual_zh_tw: 工作人員在桌上擺兩張小圖，一張門關著，一張門開著。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel indoor pool seen from clean
+    adjacent public lobby. Fully clothed adults only, no one swimming. Blue wave on square is pool clue; latch and
+    glass panels mark visibly closed versus open. Fictional practice status only. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop
+    employee with short black hair, dark teal apron and ivory shirt. Close counter card comparison, left simple
+    coral icon of closed glass door with visible horizontal handle and right blue icon of drawn open glass doors
+    with pool wave, adults’ natural hands separate.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional hotel indoor pool seen from clean adjacent public lobby. Fully clothed adults only, no one
+      swimming. Blue wave on square is pool clue; latch and glass panels mark visibly closed versus open. Fictional
+      practice status only.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s03-l01
+    speaker: yuki
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: え
+      romaji: e
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このえです。
+    romaji: kono e desu.
+    translation_zh_tw: 看這張圖。
+- id: s04
+  image: images/S0266/s04.webp
+  visual_zh_tw: 米娜在詢問桌問今天可不可以，工作人員指向畫有開門的藍色小圖。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel indoor pool seen from clean
+    adjacent public lobby. Fully clothed adults only, no one swimming. Blue wave on square is pool clue; latch and
+    glass panels mark visibly closed versus open. Fictional practice status only. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop
+    employee with short black hair, dark teal apron and ivory shirt. Different tabletop eye-level at side, Yuki
+    in teal calmly indicates correct card with open pool entrance and blue wave, coral closed-door card displaced
+    far to side, Mina asks.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional hotel indoor pool seen from clean adjacent public lobby. Fully clothed adults only, no one
+      swimming. Blue wave on square is pool clue; latch and glass panels mark visibly closed versus open. Fictional
+      practice status only.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: きょう
+      romaji: kyō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: プール
+      romaji: pūru
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: はいれます
+      romaji: hairemasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: きょうはプールにはいれますか。
+    romaji: kyō wa pūru ni hairemasu ka.
+    translation_zh_tw: 今天可以進泳池嗎？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 今天可以。
+- id: s05
+  image: images/S0266/s05.webp
+  visual_zh_tw: 玻璃門還沒開，米娜和健坐到旁邊的長椅上等。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel indoor pool seen from clean
+    adjacent public lobby. Fully clothed adults only, no one swimming. Blue wave on square is pool clue; latch and
+    glass panels mark visibly closed versus open. Fictional practice status only. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Wide hallway angle, two fully dressed adults on white bench
+    in dry lobby, closed pool glass gate clearly visible behind, blue wave plaque above, no swimmer figures or active
+    water.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional hotel indoor pool seen from clean adjacent public lobby. Fully clothed adults only, no one
+      swimming. Blue wave on square is pool clue; latch and glass panels mark visibly closed versus open. Fictional
+      practice status only.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まちます。
+      romaji: machimasu.
+    spoken: ここでまちます。
+    romaji: koko de machimasu.
+    translation_zh_tw: 我們在這裡等。
+- id: s06
+  image: images/S0266/s06.webp
+  visual_zh_tw: 門已打開，工作人員站在門旁，米娜問現在可不可以進。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel indoor pool seen from clean
+    adjacent public lobby. Fully clothed adults only, no one swimming. Blue wave on square is pool clue; latch and
+    glass panels mark visibly closed versus open. Fictional practice status only. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop
+    employee with short black hair, dark teal apron and ivory shirt. Quiet dry corridor from opposite side, two
+    glass doors slid apart with clear entrance, Yuki near right smiles while Mina in mustard still in exit-safe
+    lobby, distinguish opening visually.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional hotel indoor pool seen from clean adjacent public lobby. Fully clothed adults only, no one
+      swimming. Blue wave on square is pool clue; latch and glass panels mark visibly closed versus open. Fictional
+      practice status only.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: きょう
+      romaji: kyō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: プール
+      romaji: pūru
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: はいれます
+      romaji: hairemasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: きょうはプールにはいれますか。
+    romaji: kyō wa pūru ni hairemasu ka.
+    translation_zh_tw: 今天可以進泳池嗎？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: はい、どうぞ。
+    romaji: hai, dōzo.
+    translation_zh_tw: 可以，請進。
+- id: s07
+  image: images/S0266/s07.webp
+  visual_zh_tw: 健拿起藍色小卡，在已打開的玻璃門前再問一次。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel indoor pool seen from clean
+    adjacent public lobby. Fully clothed adults only, no one swimming. Blue wave on square is pool clue; latch and
+    glass panels mark visibly closed versus open. Fictional practice status only. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Medium exterior pool foyer where fully clothed Ken looks at
+    blue opening icon card, Mina beside genuinely open walkway and water visible far away across dry clean surfaces,
+    no other letters.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional hotel indoor pool seen from clean adjacent public lobby. Fully clothed adults only, no one
+      swimming. Blue wave on square is pool clue; latch and glass panels mark visibly closed versus open. Fictional
+      practice status only.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: きょう
+      romaji: kyō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: プール
+      romaji: pūru
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: はいれます
+      romaji: hairemasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: きょうはプールにはいれますか。
+    romaji: kyō wa pūru ni hairemasu ka.
+    translation_zh_tw: 今天可以進泳池嗎？
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 可以。
+- id: s08
+  image: images/S0266/s08.webp
+  visual_zh_tw: 兩人走到泳池旁的入口走廊，把圖卡還給工作人員。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel indoor pool seen from clean
+    adjacent public lobby. Fully clothed adults only, no one swimming. Blue wave on square is pool clue; latch and
+    glass panels mark visibly closed versus open. Fictional practice status only. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Yuki, adult Japanese café or shop employee with short black
+    hair, dark teal apron and ivory shirt. Broad calm view of return of sample blue open-door card at a dry staffed
+    lobby alcove, pool viewed at safe distance through glass, Yuki and both visitors fully clothed.
+  continuity:
+    characters:
+    - mina
+    - ken
+    - yuki
+    location: Fictional hotel indoor pool seen from clean adjacent public lobby. Fully clothed adults only, no one
+      swimming. Blue wave on square is pool clue; latch and glass panels mark visibly closed versus open. Fictional
+      practice status only.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
+- id: s09
+  image: images/S0266/s09.webp
+  visual_zh_tw: 工作人員把小圖放回桌上，兩人站在已打開的入口旁。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional hotel indoor pool seen from clean
+    adjacent public lobby. Fully clothed adults only, no one swimming. Blue wave on square is pool clue; latch and
+    glass panels mark visibly closed versus open. Fictional practice status only. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Yuki, adult Japanese café or shop employee with short black
+    hair, dark teal apron and ivory shirt. Warm closing with Mina and Ken standing shoulder to shoulder at open
+    entrance, blue wave plaque distinct, Yuki smiles from dry counter, no swimming or nudity.
+  continuity:
+    characters:
+    - mina
+    - ken
+    - yuki
+    location: Fictional hotel indoor pool seen from clean adjacent public lobby. Fully clothed adults only, no one
+      swimming. Blue wave on square is pool clue; latch and glass panels mark visibly closed versus open. Fictional
+      practice status only.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: ここですね。
+    romaji: koko desune.
+    translation_zh_tw: 就是這裡吧。

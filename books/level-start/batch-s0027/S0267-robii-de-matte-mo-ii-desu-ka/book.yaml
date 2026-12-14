@@ -1,0 +1,505 @@
+schema_version: 3
+id: S0267
+batch: batch-s0027
+level: Start
+slug: robii-de-matte-mo-ii-desu-ka
+title: ロビーで まっても いいですか
+summary_zh_tw: 米娜想在旅館等同行的健，先問工作人員能不能坐在大廳。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: ロビー
+  reading: ロビー
+  romaji: robī
+  lemma: ロビー
+  translation_zh_tw: 大廳
+  scene_id: s01
+  spans:
+  - text: ロビー
+    romaji: robī
+- surface: まって
+  reading: まって
+  romaji: matte
+  lemma: 待つ
+  translation_zh_tw: 等候
+  scene_id: s02
+  spans:
+  - text: まって
+    romaji: matte
+- surface: いい
+  reading: いい
+  romaji: ii
+  lemma: 良い
+  translation_zh_tw: 可以
+  scene_id: s02
+  spans:
+  - text: いい
+    romaji: ii
+- surface: あちら
+  reading: あちら
+  romaji: achira
+  lemma: あちら
+  translation_zh_tw: 那邊
+  scene_id: s03
+  spans:
+  - text: あちら
+    romaji: achira
+- surface: どうぞ
+  reading: どうぞ
+  romaji: dōzo
+  lemma: どうぞ
+  translation_zh_tw: 請
+  scene_id: s04
+  spans:
+  - text: どうぞ
+    romaji: dōzo
+lexical_exceptions:
+- lemma: ロビー
+  reason: 灰綠沙發、大葉植物及櫃檯支持大廳。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s06
+  - s07
+- lemma: まつ
+  reason: 有人在空著的大廳座位上等。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s05
+  - s06
+  - s07
+- lemma: あちら
+  reason: 角色區分大廳沙發和走廊長椅。
+  supporting_scene_ids:
+  - s03
+- lemma: どうぞ
+  reason: 工作人員指向可以坐的沙發。
+  supporting_scene_ids:
+  - s04
+scenes:
+- id: s01
+  image: images/S0267/s01.webp
+  visual_zh_tw: 米娜到旅館門口，看見大廳的灰綠色沙發和一株大葉植物。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn public lobby, broad
+    soft olive sofa and leafy plant node, separate empty temporary orange corridor bench near quiet event room.
+    Textless muted picture cards for sofa and entrance. Natural adult poses. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Sunny broad fictional inn entrance,
+    clearly welcoming olive sofa close to broad-leaved plant and wood desk, Mina holds small tan shoulder bag and
+    looks toward room.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese inn public lobby, broad soft olive sofa and leafy plant node, separate empty temporary
+      orange corridor bench near quiet event room. Textless muted picture cards for sofa and entrance. Natural adult
+      poses.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ロビー
+      romaji: robī
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここはロビーです。
+    romaji: koko wa robī desu.
+    translation_zh_tw: 這裡是大廳。
+- id: s02
+  image: images/S0267/s02.webp
+  visual_zh_tw: 在櫃檯前，米娜想等健，工作人員伸手指向有植物的沙發。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn public lobby, broad
+    soft olive sofa and leafy plant node, separate empty temporary orange corridor bench near quiet event room.
+    Textless muted picture cards for sofa and entrance. Natural adult poses. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop
+    employee with short black hair, dark teal apron and ivory shirt. Three-quarter front desk Yuki in teal naturally
+    indicates olive sofa and leaf plant visible far left, Mina on visitor side speaks politely, tan bag on shoulder.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese inn public lobby, broad soft olive sofa and leafy plant node, separate empty temporary
+      orange corridor bench near quiet event room. Textless muted picture cards for sofa and entrance. Natural adult
+      poses.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: ロビー
+      romaji: robī
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まって
+      romaji: matte
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ロビーでまってもいいですか。
+    romaji: robī de matte mo ii desu ka.
+    translation_zh_tw: 可以在大廳等嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、いいです。
+    romaji: hai, ii desu.
+    translation_zh_tw: 可以。
+- id: s03
+  image: images/S0267/s03.webp
+  visual_zh_tw: 走廊的橘色長椅在另一側，米娜看見大廳的綠沙發與它分開。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn public lobby, broad
+    soft olive sofa and leafy plant node, separate empty temporary orange corridor bench near quiet event room.
+    Textless muted picture cards for sofa and entrance. Natural adult poses. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Wide quiet junction with temporarily
+    closed hall beyond single orange bench at left, clearly gentler visitor lobby and olive sofa right by large
+    plant, Mina looks right.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese inn public lobby, broad soft olive sofa and leafy plant node, separate empty temporary
+      orange corridor bench near quiet event room. Textless muted picture cards for sofa and entrance. Natural adult
+      poses.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: あちら
+      romaji: achira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あちらです。
+    romaji: achira desu.
+    translation_zh_tw: 是在那邊。
+- id: s04
+  image: images/S0267/s04.webp
+  visual_zh_tw: 米娜來到灰綠沙發旁，問站在那裡的工作人員。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn public lobby, broad
+    soft olive sofa and leafy plant node, separate empty temporary orange corridor bench near quiet event room.
+    Textless muted picture cards for sofa and entrance. Natural adult poses. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop
+    employee with short black hair, dark teal apron and ivory shirt. Medium angle at low olive upholstered couch,
+    Yuki opens palm toward available cushion, Mina asks next to large leaf plant from the right, no wrong bench
+    visible.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese inn public lobby, broad soft olive sofa and leafy plant node, separate empty temporary
+      orange corridor bench near quiet event room. Textless muted picture cards for sofa and entrance. Natural adult
+      poses.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: ロビー
+      romaji: robī
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まって
+      romaji: matte
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ロビーでまってもいいですか。
+    romaji: robī de matte mo ii desu ka.
+    translation_zh_tw: 可以在大廳等嗎？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: はい、どうぞ。
+    romaji: hai, dōzo.
+    translation_zh_tw: 可以，請坐。
+- id: s05
+  image: images/S0267/s05.webp
+  visual_zh_tw: 米娜把小袋放在膝上，坐在有大葉植物的沙發上等。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn public lobby, broad
+    soft olive sofa and leafy plant node, separate empty temporary orange corridor bench near quiet event room.
+    Textless muted picture cards for sofa and entrance. Natural adult poses. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Warm close profile, alone Mina
+    seated on olive sofa, large simple houseplant leaves and tan purse on lap visible, quiet face and papers note-free.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese inn public lobby, broad soft olive sofa and leafy plant node, separate empty temporary
+      orange corridor bench near quiet event room. Textless muted picture cards for sofa and entrance. Natural adult
+      poses.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まちます。
+      romaji: machimasu.
+    spoken: ここでまちます。
+    romaji: koko de machimasu.
+    translation_zh_tw: 我在這裡等。
+- id: s06
+  image: images/S0267/s06.webp
+  visual_zh_tw: 健站在入口，向工作人員問可不可以也在大廳等。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn public lobby, broad
+    soft olive sofa and leafy plant node, separate empty temporary orange corridor bench near quiet event room.
+    Textless muted picture cards for sofa and entrance. Natural adult poses. Soft daylight in a fictional story.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Yuki, adult Japanese café or shop
+    employee with short black hair, dark teal apron and ivory shirt. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Wide reverse, Ken in slate sweater and cream trousers at foyer with Yuki, she
+    points clearly to deeper olive couch where Mina waits naturally.
+  continuity:
+    characters:
+    - ken
+    - yuki
+    - mina
+    location: Fictional Japanese inn public lobby, broad soft olive sofa and leafy plant node, separate empty temporary
+      orange corridor bench near quiet event room. Textless muted picture cards for sofa and entrance. Natural adult
+      poses.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: ロビー
+      romaji: robī
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まって
+      romaji: matte
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ロビーでまってもいいですか。
+    romaji: robī de matte mo ii desu ka.
+    translation_zh_tw: 可以在大廳等嗎？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 可以。
+- id: s07
+  image: images/S0267/s07.webp
+  visual_zh_tw: 在另一側的大廳座位旁，米娜再確認旁邊空著的位子。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn public lobby, broad
+    soft olive sofa and leafy plant node, separate empty temporary orange corridor bench near quiet event room.
+    Textless muted picture cards for sofa and entrance. Natural adult poses. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Yuki, adult Japanese café or shop employee with short black
+    hair, dark teal apron and ivory shirt. Sunny distinct alternate view of same olive sofa from behind leaf plant,
+    Ken standing to side, Mina indicates vacant cushion and asks attendant Yuki calmly, card kept at desk.
+  continuity:
+    characters:
+    - mina
+    - ken
+    - yuki
+    location: Fictional Japanese inn public lobby, broad soft olive sofa and leafy plant node, separate empty temporary
+      orange corridor bench near quiet event room. Textless muted picture cards for sofa and entrance. Natural adult
+      poses.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: ロビー
+      romaji: robī
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まって
+      romaji: matte
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ロビーでまってもいいですか。
+    romaji: robī de matte mo ii desu ka.
+    translation_zh_tw: 可以在大廳等嗎？
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、いいです。
+    romaji: hai, ii desu.
+    translation_zh_tw: 可以。
+- id: s08
+  image: images/S0267/s08.webp
+  visual_zh_tw: 米娜和健在同一張沙發上坐好，會合後把小袋放到自己膝上。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn public lobby, broad
+    soft olive sofa and leafy plant node, separate empty temporary orange corridor bench near quiet event room.
+    Textless muted picture cards for sofa and entrance. Natural adult poses. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Quiet together now, both adults on long olive sofa in original
+    lobby with large green plant, each bag on own lap, natural comfortable proportions.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional Japanese inn public lobby, broad soft olive sofa and leafy plant node, separate empty temporary
+      orange corridor bench near quiet event room. Textless muted picture cards for sofa and entrance. Natural adult
+      poses.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 就是這裡。
+- id: s09
+  image: images/S0267/s09.webp
+  visual_zh_tw: 兩個人向工作人員點頭道謝，最後一起走出大廳。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional Japanese inn public lobby, broad
+    soft olive sofa and leafy plant node, separate empty temporary orange corridor bench near quiet event room.
+    Textless muted picture cards for sofa and entrance. Natural adult poses. Soft daylight in a fictional story.
+    Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion
+    with short black hair and a slate-blue sweater. Yuki, adult Japanese café or shop employee with short black
+    hair, dark teal apron and ivory shirt. Soft final with Mina and Ken walking away from sofa and plant through
+    glazings, Yuki nods from wood front desk, no real hotel sign or extra held objects.
+  continuity:
+    characters:
+    - mina
+    - ken
+    - yuki
+    location: Fictional Japanese inn public lobby, broad soft olive sofa and leafy plant node, separate empty temporary
+      orange corridor bench near quiet event room. Textless muted picture cards for sofa and entrance. Natural adult
+      poses.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

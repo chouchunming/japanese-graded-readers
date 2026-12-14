@@ -1,0 +1,502 @@
+schema_version: 3
+id: S0192
+level: Start
+batch: batch-s0020
+slug: aruite-kaerimasu
+title: あるいて かえります
+summary_zh_tw: 買完麵包、離開公園、走出書店和告別朋友後，角色走路回家。每次都看得到走出原地的動作，最後走到自己的門口。
+speakers:
+- mina
+- narrator
+- yuki
+- ken
+vocabulary:
+- surface: あるいて
+  reading: あるいて
+  romaji: aruite
+  lemma: 歩く
+  translation_zh_tw: 走路
+  scene_id: s02
+  spans:
+  - text: あるいて
+    romaji: aruite
+    space_after: false
+- surface: 帰ります
+  reading: かえります
+  romaji: kaerimasu
+  lemma: 帰る
+  translation_zh_tw: 回去、回家
+  scene_id: s02
+  spans:
+  - text: 帰ります
+    romaji: kaerimasu
+    space_after: false
+    reading: かえります
+- surface: うち
+  reading: うち
+  romaji: uchi
+  lemma: 家
+  translation_zh_tw: 家
+  scene_id: s03
+  spans:
+  - text: うち
+    romaji: uchi
+    space_after: false
+- surface: こうえん
+  reading: こうえん
+  romaji: kōen
+  lemma: 公園
+  translation_zh_tw: 公園
+  scene_id: s04
+  spans:
+  - text: こうえん
+    romaji: kōen
+    space_after: false
+- surface: ほん
+  reading: ほん
+  romaji: hon
+  lemma: 本
+  translation_zh_tw: 書
+  scene_id: s06
+  spans:
+  - text: ほん
+    romaji: hon
+    space_after: false
+lexical_exceptions:
+- lemma: あるく
+  reason: 四次徒步離開前一處。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: 帰る
+  reason: 目的地是家。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: うち
+  reason: 不同時候抵達的住家入口。
+  supporting_scene_ids:
+  - s03
+  - s05
+  - s07
+  - s09
+- lemma: こうえん
+  reason: 離開有長椅的綠地。
+  supporting_scene_ids:
+  - s04
+- lemma: ただいま
+  reason: 進家門時報一聲。
+  supporting_scene_ids:
+  - s03
+  - s09
+- lemma: 着く
+  reason: 走路後抵達自家門口。
+  supporting_scene_ids:
+  - s05
+  - s07
+scenes:
+- id: s01
+  image: images/S0192/s01.webp
+  visual_zh_tw: 米娜把麵包紙袋收好，走到麵包店門外。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman in sage cardigan, shoulder-length
+    brown hair, pale blue city bicycle when noted. Fictional quiet Japanese neighborhood with a garden path, bakery, book shop
+    and apartment building. Any signs and placement are practice examples only. At doorway of fictional bakery Mina tucks bread
+    bag to her side before stepping into neighborhood street.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman in sage cardigan, shoulder-length brown hair, pale blue city bicycle when noted.
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+      reading: ぱん
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ぱんです。
+    romaji: Pan desu.
+    translation_zh_tw: 是麵包。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: そと
+      romaji: Soto
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: そとです。
+    romaji: Soto desu.
+    translation_zh_tw: 到店外了。
+- id: s02
+  image: images/S0192/s02.webp
+  visual_zh_tw: 米娜拎袋往暖光的小巷走，店面在她身後。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman in sage cardigan, shoulder-length
+    brown hair, pale blue city bicycle when noted. Fictional quiet Japanese neighborhood with a garden path, bakery, book shop
+    and apartment building. Any signs and placement are practice examples only. Mina walking home with bakery bag, footsteps visible,
+    quiet small street, bakery facade behind.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman in sage cardigan, shoulder-length brown hair, pale blue city bicycle when noted.
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: あるいて
+      romaji: Aruite
+      space_after: true
+    - text: 帰ります。
+      romaji: kaerimasu.
+      space_after: false
+      reading: かえります
+    spoken: あるいてかえります。
+    romaji: Aruite kaerimasu.
+    translation_zh_tw: 我走路回家。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+      reading: ぱん
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ぱんがあります。
+    romaji: Pan ga arimasu.
+    translation_zh_tw: 我帶了麵包。
+- id: s03
+  image: images/S0192/s03.webp
+  visual_zh_tw: 米娜走到住宅門前，手上還拿著同一袋麵包。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman in sage cardigan, shoulder-length
+    brown hair, pale blue city bicycle when noted. Fictional quiet Japanese neighborhood with a garden path, bakery, book shop
+    and apartment building. Any signs and placement are practice examples only. Mina now reaches plain familiar home door with
+    same bread bag.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman in sage cardigan, shoulder-length brown hair, pale blue city bicycle when noted.
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: うち
+      romaji: Uchi
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: うちです。
+    romaji: Uchi desu.
+    translation_zh_tw: 到家了。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: ただいま。
+      romaji: Tadaima.
+      space_after: false
+    spoken: ただいま。
+    romaji: Tadaima.
+    translation_zh_tw: 我回來了。
+- id: s04
+  image: images/S0192/s04.webp
+  visual_zh_tw: 優希離開公園長椅，沿鋪石步道往住家走。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman in lavender jacket and
+    dark bob, ivory city bicycle when noted. Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment
+    building. Any signs and placement are practice examples only. Yuki walking away from recognizable park path bench, oak residential
+    gates down the path, solo.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman in lavender jacket and dark bob, ivory city bicycle when noted.
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: あるいて
+      romaji: Aruite
+      space_after: true
+    - text: 帰ります。
+      romaji: kaerimasu.
+      space_after: false
+      reading: かえります
+    spoken: あるいてかえります。
+    romaji: Aruite kaerimasu.
+    translation_zh_tw: 我走路回家。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: こうえん
+      romaji: Kōen
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: こうえんからです。
+    romaji: Kōen kara desu.
+    translation_zh_tw: 從公園走。
+- id: s05
+  image: images/S0192/s05.webp
+  visual_zh_tw: 優希徒步回到家，門內亮著燈。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman in lavender jacket and
+    dark bob, ivory city bicycle when noted. Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment
+    building. Any signs and placement are practice examples only. Yuki arrives on foot at home, lit doorway and pale lavender cardigan
+    unchanged.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman in lavender jacket and dark bob, ivory city bicycle when noted.
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: うち
+      romaji: Uchi
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: うちです。
+    romaji: Uchi desu.
+    translation_zh_tw: 到家了。
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: 着きました。
+      romaji: Tsukimashita.
+      space_after: false
+      reading: つきました
+    spoken: つきました。
+    romaji: Tsukimashita.
+    translation_zh_tw: 到了。
+- id: s06
+  image: images/S0192/s06.webp
+  visual_zh_tw: 健抱著書從書店門口走上人行道。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Ken, adult Japanese man in navy vest, dark hair, deep
+    green city bicycle when noted. Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building.
+    Any signs and placement are practice examples only. Ken walks away from bookstore display of unmarked book covers carrying
+    one book, no vehicles.
+  continuity:
+    characters:
+    - ken
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details:
+    - Ken, adult Japanese man in navy vest, dark hair, deep green city bicycle when noted.
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: あるいて
+      romaji: Aruite
+      space_after: true
+    - text: 帰ります。
+      romaji: kaerimasu.
+      space_after: false
+      reading: かえります
+    spoken: あるいてかえります。
+    romaji: Aruite kaerimasu.
+    translation_zh_tw: 我走路回家。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: ほん
+      romaji: Hon
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ほんがあります。
+    romaji: Hon ga arimasu.
+    translation_zh_tw: 我帶了書。
+- id: s07
+  image: images/S0192/s07.webp
+  visual_zh_tw: 健在自家門前還抱著書，側身推開門。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Ken, adult Japanese man in navy vest, dark hair, deep
+    green city bicycle when noted. Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building.
+    Any signs and placement are practice examples only. Ken reaches plain front gate with same green book held, urban residential
+    dusk.
+  continuity:
+    characters:
+    - ken
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details:
+    - Ken, adult Japanese man in navy vest, dark hair, deep green city bicycle when noted.
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: うち
+      romaji: Uchi
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: うちです。
+    romaji: Uchi desu.
+    translation_zh_tw: 到家了。
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: 着きました。
+      romaji: Tsukimashita.
+      space_after: false
+      reading: つきました
+    spoken: つきました。
+    romaji: Tsukimashita.
+    translation_zh_tw: 到了。
+- id: s08
+  image: images/S0192/s08.webp
+  visual_zh_tw: 米娜從朋友家門邊揮手，轉身走進夜色下明亮的小路。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman in sage cardigan, shoulder-length
+    brown hair, pale blue city bicycle when noted. Yuki, adult Japanese woman in lavender jacket and dark bob, ivory city bicycle
+    when noted. Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and
+    placement are practice examples only. Mina leaves friend's gate, Yuki waves inside, active walking posture on softly lit neighborhood
+    footpath.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman in sage cardigan, shoulder-length brown hair, pale blue city bicycle when noted.
+    - Yuki, adult Japanese woman in lavender jacket and dark bob, ivory city bicycle when noted.
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: あるいて
+      romaji: Aruite
+      space_after: true
+    - text: 帰ります。
+      romaji: kaerimasu.
+      space_after: false
+      reading: かえります
+    spoken: あるいてかえります。
+    romaji: Aruite kaerimasu.
+    translation_zh_tw: 我走路回家。
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 好。
+- id: s09
+  image: images/S0192/s09.webp
+  visual_zh_tw: 最後看到米娜步行到了家門外，門上的小燈是亮的。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman in sage cardigan, shoulder-length
+    brown hair, pale blue city bicycle when noted. Fictional quiet Japanese neighborhood with a garden path, bakery, book shop
+    and apartment building. Any signs and placement are practice examples only. Final Mina reaches her own apartment now on foot,
+    warm porch light and no vehicle cues.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese residential neighborhood
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman in sage cardigan, shoulder-length brown hair, pale blue city bicycle when noted.
+    location_details:
+    - Fictional quiet Japanese neighborhood with a garden path, bakery, book shop and apartment building. Any signs and placement
+      are practice examples only.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: うち
+      romaji: Uchi
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: うちです。
+    romaji: Uchi desu.
+    translation_zh_tw: 到家了。
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: ただいま。
+      romaji: Tadaima.
+      space_after: false
+    spoken: ただいま。
+    romaji: Tadaima.
+    translation_zh_tw: 我回來了。

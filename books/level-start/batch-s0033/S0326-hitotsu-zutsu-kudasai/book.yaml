@@ -1,0 +1,396 @@
+schema_version: 3
+id: S0326
+batch: batch-s0033
+level: Start
+slug: hitotsu-zutsu-kudasai
+title: ひとつ ずつ ください
+summary_zh_tw: 紀念品桌上有兩種圖案或顏色。米娜每次請優希各給一個，看著對方從兩邊各拿一件。
+speakers:
+- mina
+- yuki
+vocabulary:
+- surface: ひとつ
+  reading: ひとつ
+  romaji: hitotsu
+  lemma: 一つ
+  translation_zh_tw: 一個
+  scene_id: s01
+  spans:
+  - text: ひとつ
+    romaji: hitotsu
+- surface: ずつ
+  reading: ずつ
+  romaji: zutsu
+  lemma: ずつ
+  translation_zh_tw: 各
+  scene_id: s01
+  spans:
+  - text: ずつ
+    romaji: zutsu
+- surface: ください
+  reading: ください
+  romaji: kudasai
+  lemma: くださる
+  translation_zh_tw: 請給我
+  scene_id: s01
+  spans:
+  - text: ください
+    romaji: kudasai
+- surface: はがき
+  reading: はがき
+  romaji: hagaki
+  lemma: 葉書
+  translation_zh_tw: 明信片
+  scene_id: s02
+  spans:
+  - text: はがき
+    romaji: hagaki
+- surface: ふくろ
+  reading: ふくろ
+  romaji: fukuro
+  lemma: 袋
+  translation_zh_tw: 袋子
+  scene_id: s05
+  spans:
+  - text: ふくろ
+    romaji: fukuro
+lexical_exceptions:
+- lemma: つ
+  reason: 「ひとつ」中的量詞，每一種只拿一個。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: ずつ
+  reason: 兩種各拿一個，選好的兩件分開可辨。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: はがき
+  reason: 兩疊不同圖案只各取一張。
+  supporting_scene_ids:
+  - s02
+  - s07
+- lemma: ふくろ
+  reason: 兩種顏色布袋各一個。
+  supporting_scene_ids:
+  - s05
+scenes:
+- id: s01
+  image: images/S0326/s01.webp
+  visual_zh_tw: 米娜指向兩盤小紀念章，左盤是紅花樣，右盤是藍鳥樣。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Front view museum gift counter two
+    separated small piles of original paper pin designs coral flower versus blue bird, put exactly one of
+    each into neutral tray.
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: ずつ
+      romaji: zutsu
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ひとつずつください。
+    romaji: hitotsu zutsu kudasai.
+    translation_zh_tw: 每種請給我一個。
+- id: s02
+  image: images/S0326/s02.webp
+  visual_zh_tw: 優希在桌上從海景明信片和橘屋頂明信片兩疊中，各抽出一張。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Top down teal sleeves pull one sea
+    card and one orange-roof card from two distinct very small stacks, exact one per design, no words.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: yuki
+    spans:
+    - text: はがき
+      romaji: hagaki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はがきです。
+    romaji: hagaki desu.
+    translation_zh_tw: 是明信片。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: ずつ
+      romaji: zutsu
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ひとつずつください。
+    romaji: hitotsu zutsu kudasai.
+    translation_zh_tw: 每種請給我一個。
+- id: s03
+  image: images/S0326/s03.webp
+  visual_zh_tw: 窗邊托盤上有黃色和綠色的原創書籤，米娜把手伸向兩盤中間示意。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Original wooden souvenir display contrast
+    yellow and green bookmarks, one selected from each placed side by side in front. Informed adult visitor
+    asks.
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: ずつ
+      romaji: zutsu
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ひとつずつください。
+    romaji: hitotsu zutsu kudasai.
+    translation_zh_tw: 每種請給我一個。
+- id: s04
+  image: images/S0326/s04.webp
+  visual_zh_tw: 優希在兩排小陶碟中各挑一只，放在米娜前面。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Two distinctly colored little ceramic
+    dishes blue and ivory selected one each from separate source shelves, camera low, hands plausible.
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: ずつ
+      romaji: zutsu
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ひとつずつください。
+    romaji: hitotsu zutsu kudasai.
+    translation_zh_tw: 每種請給我一個。
+- id: s05
+  image: images/S0326/s05.webp
+  visual_zh_tw: 最後一組有藍色布袋和淺橘布袋。優希把兩色各一個放到桌上。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Clear diagonal contrast two fabric
+    bag colors; exactly one indigo and one peach bag placed before Mina, spare stack stays further away.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: yuki
+    spans:
+    - text: ふくろ
+      romaji: fukuro
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ふくろです。
+    romaji: fukuro desu.
+    translation_zh_tw: 是袋子。
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: ずつ
+      romaji: zutsu
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ひとつずつください。
+    romaji: hitotsu zutsu kudasai.
+    translation_zh_tw: 每種請給我一個。
+  - id: s05-l03
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s06
+  image: images/S0326/s06.webp
+  visual_zh_tw: 米娜看著最後挑好的兩只布袋，每個顏色都只有一只。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Close two clear blue and peach small
+    bags side by side on cream table, no other bags in foreground.
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: ずつ
+      romaji: zutsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ひとつずつです。
+    romaji: hitotsu zutsu desu.
+    translation_zh_tw: 每種一個。
+- id: s07
+  image: images/S0326/s07.webp
+  visual_zh_tw: 優希把選好的兩張明信片和各一個書籤放到托盤上。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. New view of paired small keepsakes
+    in selected tray, exactly one from each original printing pattern.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: yuki
+    spans:
+    - text: はがき
+      romaji: hagaki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はがきです。
+    romaji: hagaki desu.
+    translation_zh_tw: 是那兩張明信片。
+- id: s08
+  image: images/S0326/s08.webp
+  visual_zh_tw: 米娜把兩個不同顏色的布袋放進同一個提袋裡。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Original craft store bagging with
+    exactly two designated bags placed inside one outer kraft handle bag.
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 放在這裡。
+- id: s09
+  image: images/S0326/s09.webp
+  visual_zh_tw: 米娜在桌邊向優希道謝，再拿起裝好的紙袋。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal gallery cardigan over an
+    ivory blouse. Other visitors are adults in plain everyday clothing. Warm goodbye at unbranded original
+    gallery counter, plain tote and appreciative happy expressions.
+  continuity:
+    characters:
+    - mina
+    location: One fictional local Japanese gallery with original exhibits. No actual venue rules or branding.
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
