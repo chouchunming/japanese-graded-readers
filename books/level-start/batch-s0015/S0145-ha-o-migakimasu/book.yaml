@@ -1,0 +1,487 @@
+schema_version: 3
+id: S0145
+level: Start
+batch: batch-s0015
+slug: ha-o-migakimasu
+title: はを みがきます
+summary_zh_tw: 米娜、優希和健在四個日常時刻說要刷牙。從牙刷、杯子和手拿柄的動作認出「はを みがきます」。
+speakers:
+- narrator
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: は
+  reading: は
+  romaji: ha
+  lemma: 歯
+  translation_zh_tw: 牙齒
+  scene_id: s02
+  spans:
+  - text: は
+    romaji: ha
+    space_after: false
+- surface: みがきます
+  reading: みがきます
+  romaji: migakimasu
+  lemma: 磨く
+  translation_zh_tw: 刷
+  scene_id: s02
+  spans:
+  - text: みがきます
+    romaji: migakimasu
+    space_after: false
+- surface: はブラシ
+  reading: はぶらし
+  romaji: haburashi
+  lemma: 歯ブラシ
+  translation_zh_tw: 牙刷
+  scene_id: s03
+  spans:
+  - text: はブラシ
+    romaji: haburashi
+    space_after: false
+    reading: はぶらし
+- surface: コップ
+  reading: こっぷ
+  romaji: koppu
+  lemma: コップ
+  translation_zh_tw: 杯子
+  scene_id: s03
+  spans:
+  - text: コップ
+    romaji: koppu
+    space_after: false
+    reading: こっぷ
+- surface: よる
+  reading: よる
+  romaji: yoru
+  lemma: 夜
+  translation_zh_tw: 晚上
+  scene_id: s07
+  spans:
+  - text: よる
+    romaji: yoru
+    space_after: false
+lexical_exceptions:
+- lemma: みがく
+  reason: 四次由牙刷和嘴邊動作帶出。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: は
+  reason: 特指牙齒。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: はブラシ
+  reason: 以不同顏色但相同形狀的牙刷建立詞義。
+  supporting_scene_ids:
+  - s03
+  - s05
+  - s09
+- lemma: コップ
+  reason: 和牙刷並列可區分。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s09
+scenes:
+- id: s01
+  image: images/S0145/s01.webp
+  visual_zh_tw: 米娜吃完早餐，走到浴室杯架；架上有淡綠杯。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Mina enters washroom after breakfast, hand reaches toward pale green toothbrush cup on shelf.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: あさ
+      romaji: Asa
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あさです。
+    romaji: Asa desu.
+    translation_zh_tw: 早上了。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: コップ
+      romaji: Koppu
+      space_after: true
+      reading: こっぷ
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: こっぷがあります。
+    romaji: Koppu ga arimasu.
+    translation_zh_tw: 這裡有個杯子。
+- id: s02
+  image: images/S0145/s02.webp
+  visual_zh_tw: 圓鏡旁，米娜把一根綠牙刷放到嘴邊。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. A normal-sized green toothbrush at Mina's mouth, side profile at round mirror, gentle adult atmosphere,
+    no foam.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: は
+      romaji: Ha
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みがきます。
+      romaji: migakimasu.
+      space_after: false
+    spoken: はをみがきます。
+    romaji: Ha o migakimasu.
+    translation_zh_tw: 我要刷牙。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: あさ
+      romaji: Asa
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あさです。
+    romaji: Asa desu.
+    translation_zh_tw: 早上了。
+- id: s03
+  image: images/S0145/s03.webp
+  visual_zh_tw: 浴室架上的近景，短杯和一根綠牙刷分得很清楚。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Adult-scale green toothbrush sits near a low sage cup on an oak shelf,
+    clear silhouettes.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: はブラシ
+      romaji: Haburashi
+      space_after: true
+      reading: はぶらし
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はぶらしです。
+    romaji: Haburashi desu.
+    translation_zh_tw: 這是牙刷。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: コップ
+      romaji: Koppu
+      space_after: true
+      reading: こっぷ
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: こっぷもあります。
+    romaji: Koppu mo arimasu.
+    translation_zh_tw: 也有杯子。
+- id: s04
+  image: images/S0145/s04.webp
+  visual_zh_tw: 在工作室用完午餐，優希在小洗手台借鏡子刷牙。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue
+    and warm natural light. Yuki at tidy fictional shared studio washbasin, one lavender toothbrush at mouth, soft midday light.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: は
+      romaji: Ha
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みがきます。
+      romaji: migakimasu.
+      space_after: false
+    spoken: はをみがきます。
+    romaji: Ha o migakimasu.
+    translation_zh_tw: 我要刷牙。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 好。
+- id: s05
+  image: images/S0145/s05.webp
+  visual_zh_tw: 打開旅行盥洗袋，裡面有一根藍色牙刷。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Close-up of open blue travel toiletry pouch enclosing one clearly
+    recognizable dark blue toothbrush.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: はブラシ
+      romaji: Haburashi
+      space_after: true
+      reading: はぶらし
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: はぶらしがあります。
+    romaji: Haburashi ga arimasu.
+    translation_zh_tw: 裡面有牙刷。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      space_after: true
+      reading: あおい
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あおいです。
+    romaji: Aoi desu.
+    translation_zh_tw: 是藍色的。
+- id: s06
+  image: images/S0145/s06.webp
+  visual_zh_tw: 健清早起床，在旅行住宿的方鏡前用藍色牙刷。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Ken, adult Japanese man, short black hair, dark blue
+    knit top and calm expression. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm
+    natural light. Ken brushes teeth at a square mirror in modest fictional guest room, recognizable dark blue toothbrush.
+  continuity:
+    characters:
+    - ken
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Ken, adult Japanese man, short black hair, dark blue knit top and calm expression.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: は
+      romaji: Ha
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みがきます。
+      romaji: migakimasu.
+      space_after: false
+    spoken: はをみがきます。
+    romaji: Ha o migakimasu.
+    translation_zh_tw: 我要刷牙。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: あさ
+      romaji: Asa
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あさです。
+    romaji: Asa desu.
+    translation_zh_tw: 早上了。
+- id: s07
+  image: images/S0145/s07.webp
+  visual_zh_tw: 米娜在夜色中的家裡，打開浴室的小燈。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Mina reaches for wall switch by washroom, dark nighttime window and newly lit sconce visible.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: よる
+      romaji: Yoru
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: よるです。
+    romaji: Yoru desu.
+    translation_zh_tw: 晚上了。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 嗯。
+- id: s08
+  image: images/S0145/s08.webp
+  visual_zh_tw: 暖燈光下，米娜在洗臉台另一側刷牙。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Quiet nighttime at home, Mina seen from reverse angle with green toothbrush near teeth and warm lamp.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: は
+      romaji: Ha
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みがきます。
+      romaji: migakimasu.
+      space_after: false
+    spoken: はをみがきます。
+    romaji: Ha o migakimasu.
+    translation_zh_tw: 我來刷牙。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 好。
+- id: s09
+  image: images/S0145/s09.webp
+  visual_zh_tw: 最後米娜把綠牙刷放回淡綠色杯子。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Close attached adult hand returning green brush bristles up to original sage cup; soft night light.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: はブラシ
+      romaji: Haburashi
+      space_after: true
+      reading: はぶらし
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はぶらしです。
+    romaji: Haburashi desu.
+    translation_zh_tw: 是牙刷。
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: コップ
+      romaji: Koppu
+      space_after: true
+      reading: こっぷ
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: こっぷです。
+    romaji: Koppu desu.
+    translation_zh_tw: 是杯子。

@@ -1,0 +1,450 @@
+schema_version: 3
+id: S0143
+level: Start
+batch: batch-s0015
+slug: okimasu
+title: おきます
+summary_zh_tw: 米娜、優希和健在不同的早晨起床。有人聽到鬧鐘，有人看見天亮；每次說「おきます」時，人就從躺著變成坐起來。
+speakers:
+- narrator
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: 起きます
+  reading: おきます
+  romaji: okimasu
+  lemma: 起きる
+  translation_zh_tw: 起床
+  scene_id: s02
+  spans:
+  - text: 起きます
+    romaji: okimasu
+    space_after: false
+    reading: おきます
+- surface: あさ
+  reading: あさ
+  romaji: asa
+  lemma: 朝
+  translation_zh_tw: 早上
+  scene_id: s01
+  spans:
+  - text: あさ
+    romaji: asa
+    space_after: false
+- surface: とけい
+  reading: とけい
+  romaji: tokei
+  lemma: 時計
+  translation_zh_tw: 時鐘
+  scene_id: s03
+  spans:
+  - text: とけい
+    romaji: tokei
+    space_after: false
+- surface: そと
+  reading: そと
+  romaji: soto
+  lemma: 外
+  translation_zh_tw: 外面
+  scene_id: s05
+  spans:
+  - text: そと
+    romaji: soto
+    space_after: false
+- surface: おはよう
+  reading: おはよう
+  romaji: ohayō
+  lemma: おはよう
+  translation_zh_tw: 早安
+  scene_id: s09
+  spans:
+  - text: おはよう
+    romaji: ohayō
+    space_after: false
+lexical_exceptions:
+- lemma: おきる
+  reason: 四次由躺下或剛醒轉為坐起。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: とけい
+  reason: 木桌上的時鐘帶出早上。
+  supporting_scene_ids:
+  - s03
+- lemma: おはよう
+  reason: 兩位室友起床後互相招呼。
+  supporting_scene_ids:
+  - s09
+scenes:
+- id: s01
+  image: images/S0143/s01.webp
+  visual_zh_tw: 天剛亮，米娜還蓋著被子，窗簾邊透進光。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Side view of dawn through blue curtains, Mina under her duvet, alarm on nightstand.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: あさ
+      romaji: Asa
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あさです。
+    romaji: Asa desu.
+    translation_zh_tw: 早上了。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 嗯。
+- id: s02
+  image: images/S0143/s02.webp
+  visual_zh_tw: 近看米娜按停床頭鬧鐘，已經坐了起來。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and
+    warm natural light. Closer head-on, Mina sitting upright in bed reaches for alarm with one relaxed hand.
+  continuity:
+    characters:
+    - mina
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: 起きます。
+      romaji: Okimasu.
+      space_after: false
+      reading: おきます
+    spoken: おきます。
+    romaji: Okimasu.
+    translation_zh_tw: 我要起床了。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: あさ
+      romaji: Asa
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あさです。
+    romaji: Asa desu.
+    translation_zh_tw: 早上了。
+- id: s03
+  image: images/S0143/s03.webp
+  visual_zh_tw: 隔天早晨，木桌上只有一只小時鐘和一杯水。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. A different day, close still life of a small alarm clock and glass
+    of water on an oak night table, rain at window.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: とけい
+      romaji: Tokei
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: とけいがあります。
+    romaji: Tokei ga arimasu.
+    translation_zh_tw: 有個時鐘。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: あさ
+      romaji: Asa
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あさです。
+    romaji: Asa desu.
+    translation_zh_tw: 早上了。
+- id: s04
+  image: images/S0143/s04.webp
+  visual_zh_tw: 雨天的房間裡，優希把灰被子掀開，在床沿坐好。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue
+    and warm natural light. Rainy morning, Yuki sits up on the side of a bed and folds her gray duvet aside, feet still on bed.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: 起きます。
+      romaji: Okimasu.
+      space_after: false
+      reading: おきます
+    spoken: おきます。
+    romaji: Okimasu.
+    translation_zh_tw: 我要起床了。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: あさ
+      romaji: Asa
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あさです。
+    romaji: Asa desu.
+    translation_zh_tw: 早上了。
+- id: s05
+  image: images/S0143/s05.webp
+  visual_zh_tw: 從房內透過窗子看，屋外的樹已經被陽光照亮。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional modest Japanese apartment, with blonde
+    oak, ivory walls, muted sage blue and warm natural light. Window-only close view from inside, warm morning sunlight hits branches
+    in the yard.
+  continuity:
+    characters: []
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: そと
+      romaji: Soto
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: そとです。
+    romaji: Soto desu.
+    translation_zh_tw: 是外面。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: あさ
+      romaji: Asa
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: あさです。
+    romaji: Asa desu.
+    translation_zh_tw: 早上了。
+- id: s06
+  image: images/S0143/s06.webp
+  visual_zh_tw: 晴天早上，健在和室把膝上的被子推開，從床墊坐起。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Ken, adult Japanese man, short black hair, dark blue
+    knit top and calm expression. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm
+    natural light. Ken now upright on low futon with cream blanket easing down to his knees; warm tatami and a sunny paper window.
+  continuity:
+    characters:
+    - ken
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Ken, adult Japanese man, short black hair, dark blue knit top and calm expression.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: 起きます。
+      romaji: Okimasu.
+      space_after: false
+      reading: おきます
+    spoken: おきます。
+    romaji: Okimasu.
+    translation_zh_tw: 我要起床了。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: あさ
+      romaji: Asa
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: false
+    spoken: あさですね。
+    romaji: Asa desu ne.
+    translation_zh_tw: 天亮了呢。
+- id: s07
+  image: images/S0143/s07.webp
+  visual_zh_tw: 隔天早上，門縫透光；門外的優希輕輕敲門。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers
+    at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light. From
+    Mina's room looking across silhouette of duvet toward Yuki lightly knocking on opened door in daylight.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s07-l01
+    speaker: yuki
+    spans:
+    - text: あさ
+      romaji: Asa
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: よ。
+      romaji: yo.
+      space_after: false
+    spoken: あさですよ。
+    romaji: Asa desu yo.
+    translation_zh_tw: 早上了喔。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 好。
+- id: s08
+  image: images/S0143/s08.webp
+  visual_zh_tw: 換到靠矮櫃的角度，米娜聽見優希後，已在床邊坐直。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers
+    at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light. Inside
+    room, Mina sits up on side of bed, Yuki by far doorway, low cabinet and morning light.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: 起きます。
+      romaji: Okimasu.
+      space_after: false
+      reading: おきます
+    spoken: おきます。
+    romaji: Okimasu.
+    translation_zh_tw: 我要起床了。
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 好。
+- id: s09
+  image: images/S0143/s09.webp
+  visual_zh_tw: 兩人在明亮的走廊遇見，一起笑著道早安。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers
+    at home. A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light. Fully
+    standing adults at a bright apartment hallway, greet each other after getting out of bed.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional Japanese apartment
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional modest Japanese apartment, with blonde oak, ivory walls, muted sage blue and warm natural light.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: おはよう。
+      romaji: Ohayō.
+      space_after: false
+    spoken: おはよう。
+    romaji: Ohayō.
+    translation_zh_tw: 早安。
+  - id: s09-l02
+    speaker: yuki
+    spans:
+    - text: おはよう。
+      romaji: Ohayō.
+      space_after: false
+    spoken: おはよう。
+    romaji: Ohayō.
+    translation_zh_tw: 早安。

@@ -1,0 +1,478 @@
+schema_version: 3
+id: S0213
+batch: batch-s0022
+level: Start
+slug: kuukou-e-ikimasu
+title: くうこうへ いきます
+summary_zh_tw: 美奈從旅館出發，認出有飛機圖案的機場接駁車。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: くうこう
+  reading: くうこう
+  romaji: kūkō
+  lemma: くうこう
+  translation_zh_tw: 機場
+  scene_id: s01
+  spans:
+  - text: くうこう
+    romaji: kūkō
+- surface: バス
+  reading: バス
+  romaji: basu
+  lemma: バス
+  translation_zh_tw: 巴士
+  scene_id: s04
+  spans:
+  - text: バス
+    romaji: basu
+- surface: ひこうき
+  reading: ひこうき
+  romaji: hikōki
+  lemma: ひこうき
+  translation_zh_tw: 飛機
+  scene_id: s07
+  spans:
+  - text: ひこうき
+    romaji: hikōki
+- surface: どこ
+  reading: どこ
+  romaji: doko
+  lemma: 何処
+  translation_zh_tw: 哪裡
+  scene_id: s02
+  spans:
+  - text: どこ
+    romaji: doko
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: 此処
+  translation_zh_tw: 這裡
+  scene_id: s08
+  spans:
+  - text: ここ
+    romaji: koko
+lexical_exceptions:
+- lemma: くうこう
+  reason: 飛機圖案、接駁車、或機場玻璃入口支持目的地。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s08
+  - s09
+- lemma: いく
+  reason: 旅行者拖著行李，在接駁站選擇目的地。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s05
+  - s09
+- lemma: ひこうき
+  reason: 車窗外有停放的飛機。
+  supporting_scene_ids:
+  - s07
+- lemma: どっち
+  reason: 並排的兩輛車顯示兩個選項。
+  supporting_scene_ids:
+  - s03
+- lemma: みる
+  reason: 人物指向窗外。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/S0213/s01.webp
+  visual_zh_tw: 旅館內，美奈拉著一個行李箱，桌上放著飛機圖案的行程卡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small city hotel, shuttle plaza
+    and airport entrance. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Hotel luggage table framed from waist height, Mina picks a plane pictogram card beside
+    one upright navy suitcase. No copy.
+  continuity:
+    characters:
+    - mina
+    location: Fictional small city hotel, shuttle plaza and airport entrance.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: きょう
+      romaji: kyō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: くうこう
+      romaji: kūkō
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きょうはくうこうです。
+    romaji: kyō wa kūkō desu.
+    translation_zh_tw: 今天要去機場。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: くうこう
+      romaji: kūkō
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: くうこうへいきます。
+    romaji: kūkō e ikimasu.
+    translation_zh_tw: 我要去機場。
+- id: s02
+  image: images/S0213/s02.webp
+  visual_zh_tw: 旅館櫃檯，工作人員在桌上放著小接駁車模型，美奈拿起飛機卡回答。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small city hotel, shuttle plaza
+    and airport entrance. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Low hotel wood desk seen diagonally with unmarked toy shuttle on counter and plane card in Mina’s hand,
+    Yuki in petrol-blue blazer behind desk looks up.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional small city hotel, shuttle plaza and airport entrance.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: yuki
+    spans:
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: いきますか。
+      romaji: ikimasuka.
+    spoken: どこへいきますか。
+    romaji: doko e ikimasuka.
+    translation_zh_tw: 您要去哪裡？
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: くうこう
+      romaji: kūkō
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: くうこうへいきます。
+    romaji: kūkō e ikimasu.
+    translation_zh_tw: 我要去機場。
+- id: s03
+  image: images/S0213/s03.webp
+  visual_zh_tw: 廣場上停著兩輛不同的接駁車，一輛有飛機圖案，一輛有高樓圖案。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small city hotel, shuttle plaza
+    and airport entrance. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Wide sunny
+    fictional plaza, green shuttle with large crisp cream airplane pictogram to left, sand shuttle with black city
+    tower pictogram to right. Mina and Ken look between them.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional small city hotel, shuttle plaza and airport entrance.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: どっち
+      romaji: docchi
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: どっちですか。
+    romaji: docchi desuka.
+    translation_zh_tw: 是哪一輛？
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: くうこう
+      romaji: kūkō
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: くうこうへいきます。
+    romaji: kūkō e ikimasu.
+    translation_zh_tw: 我要去機場。
+- id: s04
+  image: images/S0213/s04.webp
+  visual_zh_tw: 美奈拿起飛機卡和玻璃上的飛機圖案對照。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small city hotel, shuttle plaza
+    and airport entrance. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Close side crop with Mina’s natural single hand holding the plain airplane card next to
+    identical airplane symbol on green shuttle glass; brown shuttle off frame.
+  continuity:
+    characters:
+    - mina
+    location: Fictional small city hotel, shuttle plaza and airport entrance.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: これです。
+    romaji: kore desu.
+    translation_zh_tw: 就是這輛。
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: くうこう
+      romaji: kūkō
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: くうこうのバスです。
+    romaji: kūkō no basu desu.
+    translation_zh_tw: 是去機場的巴士。
+- id: s05
+  image: images/S0213/s05.webp
+  visual_zh_tw: 美奈站在綠色接駁車門口，司機伸手指向車內，沒有碰到美奈。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small city hotel, shuttle plaza
+    and airport entrance. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. View from beside open green shuttle door, Mina with suitcase outside, Yuki now clearly uniformed shuttle
+    attendant in petrol-blue blazer inside doorway, plane symbol visible outside.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional small city hotel, shuttle plaza and airport entrance.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: yuki
+    spans:
+    - text: くうこう
+      romaji: kūkō
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: くうこうですか。
+    romaji: kūkō desuka.
+    translation_zh_tw: 要去機場嗎？
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: くうこう
+      romaji: kūkō
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: くうこうへいきます。
+    romaji: kūkō e ikimasu.
+    translation_zh_tw: 我要去機場。
+- id: s06
+  image: images/S0213/s06.webp
+  visual_zh_tw: 車內有幾個空位，美奈把小行李箱安放在腳邊。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small city hotel, shuttle plaza
+    and airport entrance. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Calm interior of fictional shuttle, diagonal backs of seats, Mina sitting beside window
+    with small navy carry-on on floor next to her ankles, one unoccupied seat clear.
+  continuity:
+    characters:
+    - mina
+    location: Fictional small city hotel, shuttle plaza and airport entrance.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 就坐這裡。
+- id: s07
+  image: images/S0213/s07.webp
+  visual_zh_tw: 從窗戶看得到一架停在遠處的飛機，美奈請健一起看。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small city hotel, shuttle plaza
+    and airport entrance. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Over shoulders
+    inside shuttle, Mina and Ken share window view of one distant parked airplane beyond fields and glass airport
+    terminal, boundary outside far away; friendly pointing.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional small city hotel, shuttle plaza and airport entrance.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: みて
+      romaji: mite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ここをみてください。
+    romaji: koko o mite kudasai.
+    translation_zh_tw: 你看這裡。
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: ひこうき
+      romaji: hikōki
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ひこうきです。
+    romaji: hikōki desu.
+    translation_zh_tw: 是飛機。
+- id: s08
+  image: images/S0213/s08.webp
+  visual_zh_tw: 綠色接駁車已停好，美奈在機場入口前拉著行李。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small city hotel, shuttle plaza
+    and airport entrance. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Wide terminal entry plaza after vehicle has stopped, green shuttle behind at curb, Mina
+    walking toward glass doors below a large generic airplane pictogram.
+  continuity:
+    characters:
+    - mina
+    location: Fictional small city hotel, shuttle plaza and airport entrance.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: くうこう
+      romaji: kūkō
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここがくうこうです。
+    romaji: koko ga kūkō desu.
+    translation_zh_tw: 這裡就是機場。
+- id: s09
+  image: images/S0213/s09.webp
+  visual_zh_tw: 旅館門廳中，健用接駁車照片試問美奈，畫面回到出發前。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional small city hotel, shuttle plaza
+    and airport entrance. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Distinct
+    warm hotel lobby pre-departure close, Ken points between two generic picture cards of a green airplane shuttle
+    and a brown city shuttle held flat on a table, Mina responds with hand near plane card.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional small city hotel, shuttle plaza and airport entrance.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: ken
+    spans:
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: いきますか。
+      romaji: ikimasuka.
+    spoken: どこへいきますか。
+    romaji: doko e ikimasuka.
+    translation_zh_tw: 你要去哪裡？
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: くうこう
+      romaji: kūkō
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: くうこうへいきます。
+    romaji: kūkō e ikimasu.
+    translation_zh_tw: 我要去機場。

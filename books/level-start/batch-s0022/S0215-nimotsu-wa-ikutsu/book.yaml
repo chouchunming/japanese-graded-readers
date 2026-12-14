@@ -1,0 +1,526 @@
+schema_version: 3
+id: S0215
+batch: batch-s0022
+level: Start
+slug: nimotsu-wa-ikutsu
+title: にもつは いくつですか
+summary_zh_tw: 美奈在機場看清楚櫃檯前的行李，一件和兩件要說得不一樣。
+speakers:
+- yuki
+- mina
+- ken
+vocabulary:
+- surface: にもつ
+  reading: にもつ
+  romaji: nimotsu
+  lemma: 荷物
+  translation_zh_tw: 行李
+  scene_id: s01
+  spans:
+  - text: にもつ
+    romaji: nimotsu
+- surface: いくつ
+  reading: いくつ
+  romaji: ikutsu
+  lemma: 幾つ
+  translation_zh_tw: 幾個、幾件
+  scene_id: s03
+  spans:
+  - text: いくつ
+    romaji: ikutsu
+- surface: ひとつ
+  reading: ひとつ
+  romaji: hitotsu
+  lemma: 一つ
+  translation_zh_tw: 一件
+  scene_id: s01
+  spans:
+  - text: ひとつ
+    romaji: hitotsu
+- surface: ふたつ
+  reading: ふたつ
+  romaji: futatsu
+  lemma: 二つ
+  translation_zh_tw: 兩件
+  scene_id: s03
+  spans:
+  - text: ふたつ
+    romaji: futatsu
+- surface: わたし
+  reading: わたし
+  romaji: watashi
+  lemma: 私
+  translation_zh_tw: 我
+  scene_id: s02
+  spans:
+  - text: わたし
+    romaji: watashi
+lexical_exceptions:
+- lemma: にもつ
+  reason: 工作人員面前有一件或兩件行李。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s05
+  - s07
+  - s09
+- lemma: いくつ
+  reason: 一件與兩件的對照支持數量問題。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s05
+  - s07
+  - s09
+- lemma: ひとつ
+  reason: 一件行李或對應的行李牌。
+  supporting_scene_ids:
+  - s01
+  - s04
+  - s05
+- lemma: ふたつ
+  reason: 兩件行李放在一起。
+  supporting_scene_ids:
+  - s03
+  - s06
+  - s07
+  - s09
+- lemma: また
+  reason: 兩人一時分開。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/S0215/s01.webp
+  visual_zh_tw: 出發前，美奈把一個深藍色行李箱立在櫃檯前。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional airport baggage counter and
+    nearby packing area. Navy case belongs to Mina, brick-orange case to Ken; no readable airline marks or paperwork.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Establishing
+    lateral view; Mina beside exactly one navy upright suitcase, open pale wood airport counter, Yuki in teal jacket
+    on far side, cropped away from other travelers.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Quiet fictional airport baggage counter and nearby packing area. Navy case belongs to Mina, brick-orange
+      case to Ken; no readable airline marks or paperwork.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s01-l01
+    speaker: yuki
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いくつ
+      romaji: ikutsu
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: にもつはいくつですか。
+    romaji: nimotsu wa ikutsu desuka.
+    translation_zh_tw: 有幾件行李？
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ひとつです。
+    romaji: hitotsu desu.
+    translation_zh_tw: 一件。
+- id: s02
+  image: images/S0215/s02.webp
+  visual_zh_tw: 健拉著一個磚橘色行李箱走到美奈旁邊。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional airport baggage counter and
+    nearby packing area. Navy case belongs to Mina, brick-orange case to Ken; no readable airline marks or paperwork.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Motion from right; Ken walks toward
+    Mina with exactly one rust-orange rolling suitcase, Mina’s navy suitcase parked left. Show two distinct colors
+    and wheels.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional airport baggage counter and nearby packing area. Navy case belongs to Mina, brick-orange
+      case to Ken; no readable airline marks or paperwork.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s02-l01
+    speaker: ken
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: これはわたしのです。
+    romaji: kore wa watashi no desu.
+    translation_zh_tw: 這是我的。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: これはわたしのです。
+    romaji: kore wa watashi no desu.
+    translation_zh_tw: 這是我的。
+- id: s03
+  image: images/S0215/s03.webp
+  visual_zh_tw: 兩個行李箱一起放上低平台，工作人員再次問。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional airport baggage counter and
+    nearby packing area. Navy case belongs to Mina, brick-orange case to Ken; no readable airline marks or paperwork.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Three-quarter
+    angle from packing shelf; exactly two cases navy and orange sit side by side on a low wide stationary platform,
+    Yuki and Mina in profile.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Quiet fictional airport baggage counter and nearby packing area. Navy case belongs to Mina, brick-orange
+      case to Ken; no readable airline marks or paperwork.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s03-l01
+    speaker: yuki
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いくつ
+      romaji: ikutsu
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: にもつはいくつですか。
+    romaji: nimotsu wa ikutsu desuka.
+    translation_zh_tw: 有幾件行李？
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: ふたつ
+      romaji: futatsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ふたつです。
+    romaji: futatsu desu.
+    translation_zh_tw: 兩件。
+- id: s04
+  image: images/S0215/s04.webp
+  visual_zh_tw: 近看兩張行李牌，各連到自己的行李箱把手。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional airport baggage counter and
+    nearby packing area. Navy case belongs to Mina, brick-orange case to Ken; no readable airline marks or paperwork.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Close-up top view of two separate case handles navy and orange, one simple plain card attached to each handle,
+    no legible personal information.
+  continuity:
+    characters:
+    - mina
+    location: Quiet fictional airport baggage counter and nearby packing area. Navy case belongs to Mina, brick-orange
+      case to Ken; no readable airline marks or paperwork.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ひとつ。
+      romaji: hitotsu.
+    spoken: これはひとつ。
+    romaji: kore wa hitotsu.
+    translation_zh_tw: 這是一件。
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: ひとつ。
+      romaji: hitotsu.
+    spoken: これもひとつ。
+    romaji: kore mo hitotsu.
+    translation_zh_tw: 這也是一件。
+- id: s05
+  image: images/S0215/s05.webp
+  visual_zh_tw: 不同位置的人工詢問點，健把自己的橘色行李箱暫留在長椅旁，眼前剩下一個藍箱。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional airport baggage counter and
+    nearby packing area. Navy case belongs to Mina, brick-orange case to Ken; no readable airline marks or paperwork.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Ken, adult
+    Japanese companion with short black hair and a slate-blue sweater. Yuki’s teal staffed information desk at left
+    and Mina with exactly one navy case prominently in front; far back Ken stands beside parked orange case apart
+    from desk, distinct spatial grouping.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    - ken
+    location: Quiet fictional airport baggage counter and nearby packing area. Navy case belongs to Mina, brick-orange
+      case to Ken; no readable airline marks or paperwork.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s05-l01
+    speaker: yuki
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いくつ
+      romaji: ikutsu
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: にもつはいくつですか。
+    romaji: nimotsu wa ikutsu desuka.
+    translation_zh_tw: 有幾件行李？
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: ひとつ
+      romaji: hitotsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ひとつです。
+    romaji: hitotsu desu.
+    translation_zh_tw: 一件。
+- id: s06
+  image: images/S0215/s06.webp
+  visual_zh_tw: 一起推行李時，兩個箱子都在同一輛推車上。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional airport baggage counter and
+    nearby packing area. Navy case belongs to Mina, brick-orange case to Ken; no readable airline marks or paperwork.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. View from lower angle of Mina
+    and Ken gently pushing cart along broad concourse, exactly two cases navy and orange on cart, separate handles.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional airport baggage counter and nearby packing area. Navy case belongs to Mina, brick-orange
+      case to Ken; no readable airline marks or paperwork.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: ふたつ
+      romaji: futatsu
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふたつあります。
+    romaji: futatsu arimasu.
+    translation_zh_tw: 有兩件。
+- id: s07
+  image: images/S0215/s07.webp
+  visual_zh_tw: 示範詢問點讓美奈自己數，她在兩個箱子中間舉起兩根手指。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional airport baggage counter and
+    nearby packing area. Navy case belongs to Mina, brick-orange case to Ken; no readable airline marks or paperwork.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Large quiet
+    three-quarter composition, Yuki behind simple counter, Mina holds up two fingers naturally at mid-chest, exactly
+    two cases navy and orange separated beneath.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Quiet fictional airport baggage counter and nearby packing area. Navy case belongs to Mina, brick-orange
+      case to Ken; no readable airline marks or paperwork.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s07-l01
+    speaker: yuki
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いくつ
+      romaji: ikutsu
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: にもつはいくつですか。
+    romaji: nimotsu wa ikutsu desuka.
+    translation_zh_tw: 有幾件行李？
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: ふたつ
+      romaji: futatsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ふたつです。
+    romaji: futatsu desu.
+    translation_zh_tw: 兩件。
+- id: s08
+  image: images/S0215/s08.webp
+  visual_zh_tw: 健拿走一個橘色行李箱，美奈摸到留下的藍箱把手。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional airport baggage counter and
+    nearby packing area. Navy case belongs to Mina, brick-orange case to Ken; no readable airline marks or paperwork.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Airport waiting alcove, Ken rolls
+    orange case away toward far doorway, Mina’s hand rests on navy case, two separated stations clear.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional airport baggage counter and nearby packing area. Navy case belongs to Mina, brick-orange
+      case to Ken; no readable airline marks or paperwork.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: じゃあ、
+      romaji: jā,
+      space_after: true
+    - text: また。
+      romaji: mata.
+    spoken: じゃあ、また。
+    romaji: jā, mata.
+    translation_zh_tw: 那晚點見。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s09
+  image: images/S0215/s09.webp
+  visual_zh_tw: 最後，美奈和健把兩個行李箱留在身旁，健指著它們考考美奈。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Quiet fictional airport baggage counter and
+    nearby packing area. Navy case belongs to Mina, brick-orange case to Ken; no readable airline marks or paperwork.
+    Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Wide final seating alcove, two
+    adult friends seated on simple bench, exactly two navy and orange cases side by side next to them, Ken naturally
+    indicates the pair to Mina.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Quiet fictional airport baggage counter and nearby packing area. Navy case belongs to Mina, brick-orange
+      case to Ken; no readable airline marks or paperwork.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: ken
+    spans:
+    - text: にもつ
+      romaji: nimotsu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いくつ
+      romaji: ikutsu
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: にもつはいくつですか。
+    romaji: nimotsu wa ikutsu desuka.
+    translation_zh_tw: 有幾件行李？
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: ふたつ
+      romaji: futatsu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ふたつです。
+    romaji: futatsu desu.
+    translation_zh_tw: 兩件。

@@ -1,0 +1,396 @@
+schema_version: 3
+id: S0279
+batch: batch-s0028
+level: Start
+slug: koko-ni-kakimasu
+title: ここに かきます
+summary_zh_tw: 米娜跟由紀做一張社區花圃牌。由紀用手指指著紙上的空位，再用筆補上簡單的圖案。
+speakers:
+- yuki
+- mina
+vocabulary:
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: ここ
+  translation_zh_tw: 這裡
+  scene_id: s01
+  spans:
+  - text: ここ
+    romaji: koko
+- surface: かきます
+  reading: かきます
+  romaji: kakimasu
+  lemma: 描く
+  translation_zh_tw: 畫
+  scene_id: s01
+  spans:
+  - text: かきます
+    romaji: kakimasu
+- surface: ペン
+  reading: ペン
+  romaji: pen
+  lemma: ペン
+  translation_zh_tw: 筆
+  scene_id: s01
+  spans:
+  - text: ペン
+    romaji: pen
+- surface: まる
+  reading: まる
+  romaji: maru
+  lemma: 丸
+  translation_zh_tw: 圓圈
+  scene_id: s02
+  spans:
+  - text: まる
+    romaji: maru
+- surface: ほし
+  reading: ほし
+  romaji: hoshi
+  lemma: 星
+  translation_zh_tw: 星星
+  scene_id: s05
+  spans:
+  - text: ほし
+    romaji: hoshi
+lexical_exceptions:
+- lemma: かく
+  reason: 每次筆尖都對著卡片上不同的空位。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+- lemma: まる
+  reason: 卡片左上角有清楚的黑色圓圈。
+  supporting_scene_ids:
+  - s02
+  - s06
+- lemma: ほし
+  reason: 卡片右上角有橘色五角星圖案。
+  supporting_scene_ids:
+  - s05
+  - s08
+scenes:
+- id: s01
+  image: images/S0279/s01.webp
+  visual_zh_tw: 由紀指著空白米色紙的左上角，另一隻手拿著黑色筆。米娜坐在對面看。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal cardigan over an ivory
+    blouse. Other participants are adult neighbors in plain everyday clothes. Opening courtyard craft booth,
+    Yuki indicates the empty upper-left spot of a cream card and holds one black felt pen. Mina watches.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: A fictional public community center with a one-room adult arts workshop
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s01-l01
+    speaker: yuki
+    spans:
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ペンです。
+    romaji: pen desu.
+    translation_zh_tw: 這是一支筆。
+  - id: s01-l02
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: かきます。
+      romaji: kakimasu.
+    spoken: ここにかきます。
+    romaji: koko ni kakimasu.
+    translation_zh_tw: 畫在這裡。
+- id: s02
+  image: images/S0279/s02.webp
+  visual_zh_tw: 由紀在剛指過的位置畫出一個圓。特寫看得到筆尖和圓形。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal cardigan over an ivory
+    blouse. Other participants are adult neighbors in plain everyday clothes. Extreme close tabletop view,
+    Yuki draws one black circle at upper left of same cream card, no other marks.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: A fictional public community center with a one-room adult arts workshop
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s02-l01
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: かきます。
+      romaji: kakimasu.
+    spoken: ここにかきます。
+    romaji: koko ni kakimasu.
+    translation_zh_tw: 畫在這裡。
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: まる
+      romaji: maru
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まるです。
+    romaji: maru desu.
+    translation_zh_tw: 是圓圈。
+- id: s03
+  image: images/S0279/s03.webp
+  visual_zh_tw: 由紀換一支綠色筆，在圓圈下方的空位畫一根短花莖。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal cardigan over an ivory
+    blouse. Other participants are adult neighbors in plain everyday clothes. Side view on cream card with
+    prior circle and green pen adding a simple short stem exactly beneath it, window light.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: A fictional public community center with a one-room adult arts workshop
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s03-l01
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: かきます。
+      romaji: kakimasu.
+    spoken: ここにかきます。
+    romaji: koko ni kakimasu.
+    translation_zh_tw: 畫在這裡。
+- id: s04
+  image: images/S0279/s04.webp
+  visual_zh_tw: 另一個空位在右下角。由紀指著那裡，再畫一片小綠葉。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal cardigan over an ivory
+    blouse. Other participants are adult neighbors in plain everyday clothes. Diagonal crop with recognizable
+    circle and stem at left, Yuki indicates then adds one small green leaf in separate bottom-right area,
+    eyes following the pen.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: A fictional public community center with a one-room adult arts workshop
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: かきます。
+      romaji: kakimasu.
+    spoken: ここにかきます。
+    romaji: koko ni kakimasu.
+    translation_zh_tw: 畫在這裡。
+- id: s05
+  image: images/S0279/s05.webp
+  visual_zh_tw: 米娜把一支橘色筆遞給由紀。由紀指向右上角，畫一顆星。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal cardigan over an ivory
+    blouse. Other participants are adult neighbors in plain everyday clothes. Mina and Yuki at table, Yuki
+    adds a small orange five-point star at the separate upper-right spot on the same card; pencil point and
+    target clear.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: A fictional public community center with a one-room adult arts workshop
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s05-l01
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: かきます。
+      romaji: kakimasu.
+    spoken: ここにかきます。
+    romaji: koko ni kakimasu.
+    translation_zh_tw: 畫在這裡。
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: ほし
+      romaji: hoshi
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ほしです。
+    romaji: hoshi desu.
+    translation_zh_tw: 是星星。
+- id: s06
+  image: images/S0279/s06.webp
+  visual_zh_tw: 桌上攤著完成的圖案，圓圈和花莖排在左側，星在右上角。米娜回看剛畫的圓圈。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal cardigan over an ivory
+    blouse. Other participants are adult neighbors in plain everyday clothes. Top-down completed card with
+    exactly upper-left round flower head and short stem, bottom-right small leaf and upper-right orange star.
+    Mina follows circle with her gaze.
+  continuity:
+    characters:
+    - mina
+    location: A fictional public community center with a one-room adult arts workshop
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: まる
+      romaji: maru
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まるがあります。
+    romaji: maru ga arimasu.
+    translation_zh_tw: 有一個圓圈。
+- id: s07
+  image: images/S0279/s07.webp
+  visual_zh_tw: 兩人把卡片插進花圃旁的木架，這次可以看見真花。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal cardigan over an ivory
+    blouse. Other participants are adult neighbors in plain everyday clothes. Wide low view of adult pair
+    sliding completed pictorial card into wooden holder beside small actual community flower bed.
+  continuity:
+    characters:
+    - mina
+    location: A fictional public community center with a one-room adult arts workshop
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: はな
+      romaji: hana
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はなです。
+    romaji: hana desu.
+    translation_zh_tw: 是花。
+- id: s08
+  image: images/S0279/s08.webp
+  visual_zh_tw: 米娜站在另一側，看著卡片上的星星。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal cardigan over an ivory
+    blouse. Other participants are adult neighbors in plain everyday clothes. Close outdoor reverse with Mina
+    in profile looking at upper-right orange star on the same completed card.
+  continuity:
+    characters:
+    - mina
+    location: A fictional public community center with a one-room adult arts workshop
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: ほし
+      romaji: hoshi
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ほしもあります。
+    romaji: hoshi mo arimasu.
+    translation_zh_tw: 也有星星。
+- id: s09
+  image: images/S0279/s09.webp
+  visual_zh_tw: 由紀和米娜收起筆，兩人看向剛放好的花圃牌。
+  image_prompt_en: Original warm Japanese adult travel editorial watercolor with pencil, natural anatomy,
+    landscape 16:9. Faces and key objects are high with coherent architecture and anatomy in the whole image.
+    The exact specified signage is the only writing. No brands or watermarks. Mina, Japanese woman around
+    29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory shirt, navy trousers, brown shoulder
+    bag. Yuki is a Japanese woman around 31 with a neat black bob and a muted teal cardigan over an ivory
+    blouse. Other participants are adult neighbors in plain everyday clothes. Quiet closing from courtyard
+    gate, pen returned to shallow case, completed picture card visible by flowers.
+  continuity:
+    characters:
+    - mina
+    location: A fictional public community center with a one-room adult arts workshop
+    character_details:
+    - Mina, Japanese woman around 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory
+      shirt, navy trousers, brown shoulder bag.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

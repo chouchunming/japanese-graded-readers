@@ -1,0 +1,509 @@
+schema_version: 3
+id: S0217
+batch: batch-s0022
+level: Start
+slug: geeto-wa-doko
+title: ゲートは どこですか
+summary_zh_tw: 美奈比對登機門號碼，跟著工作人員指的方向找到二號門。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: ゲート
+  reading: ゲート
+  romaji: gēto
+  lemma: ゲート
+  translation_zh_tw: 登機門
+  scene_id: s01
+  spans:
+  - text: ゲート
+    romaji: gēto
+- surface: どこ
+  reading: どこ
+  romaji: doko
+  lemma: 何処
+  translation_zh_tw: 哪裡
+  scene_id: s02
+  spans:
+  - text: どこ
+    romaji: doko
+- surface: カード
+  reading: カード
+  romaji: kādo
+  lemma: カード
+  translation_zh_tw: 卡片
+  scene_id: s04
+  spans:
+  - text: カード
+    romaji: kādo
+- surface: あちら
+  reading: あちら
+  romaji: achira
+  lemma: あちら
+  translation_zh_tw: 那邊
+  scene_id: s02
+  spans:
+  - text: あちら
+    romaji: achira
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: 此処
+  translation_zh_tw: 這裡
+  scene_id: s05
+  spans:
+  - text: ここ
+    romaji: koko
+lexical_exceptions:
+- lemma: ゲート
+  reason: 大廳、虛構的標牌和候機區呈現登機門。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s05
+  - s06
+  - s07
+- lemma: あちら
+  reason: 工作人員伸手指出走廊。
+  supporting_scene_ids:
+  - s02
+- lemma: カード
+  reason: 卡片和虛構標牌同時可見。
+  supporting_scene_ids:
+  - s04
+- lemma: ばん
+  reason: 虛構的二號、五號標牌支持門號。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s04
+  - s08
+  - s09
+scenes:
+- id: s01
+  image: images/S0217/s01.webp
+  visual_zh_tw: 美奈站在玻璃大廳裡，低頭看手中印有數字2的小卡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe airport concourse, fictional
+    gate 2 with teal framing, gate 5 with rust framing. Sole written clue when called for is a large exact simple
+    Arabic numeral. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Oblique terminal overview, Mina holds small cream mock gate card with exact bold blue numeral
+    2; neighboring aisle divides into two wings, no real text.
+  continuity:
+    characters:
+    - mina
+    location: Make-believe airport concourse, fictional gate 2 with teal framing, gate 5 with rust framing. Sole
+      written clue when called for is a large exact simple Arabic numeral.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: ゲート
+      romaji: gēto
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 2ばん
+      romaji: niban
+      reading: にばん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ゲートはにばんです。
+    romaji: gēto wa niban desu.
+    translation_zh_tw: 是二號登機門。
+- id: s02
+  image: images/S0217/s02.webp
+  visual_zh_tw: 詢問桌旁，工作人員指向有深藍色邊框的走廊。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe airport concourse, fictional
+    gate 2 with teal framing, gate 5 with rust framing. Sole written clue when called for is a large exact simple
+    Arabic numeral. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Quiet counter shot, Yuki in navy blazer extends natural fingers down a broad right corridor framed in
+    teal, Mina’s blank-back card low in hand.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Make-believe airport concourse, fictional gate 2 with teal framing, gate 5 with rust framing. Sole
+      written clue when called for is a large exact simple Arabic numeral.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: ゲート
+      romaji: gēto
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: ゲートはどこですか。
+    romaji: gēto wa doko desuka.
+    translation_zh_tw: 登機門在哪裡？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: あちら
+      romaji: achira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あちらです。
+    romaji: achira desu.
+    translation_zh_tw: 在那邊。
+- id: s03
+  image: images/S0217/s03.webp
+  visual_zh_tw: 美奈和健在分岔點仔細看，一邊是2，另一邊是5。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe airport concourse, fictional
+    gate 2 with teal framing, gate 5 with rust framing. Sole written clue when called for is a large exact simple
+    Arabic numeral. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Wide unmistakable
+    terminal fork, simple standalone signs exact blue numeral 2 at left teal frame and exact orange 5 at right rust
+    frame. Mina and Ken contemplate near center.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Make-believe airport concourse, fictional gate 2 with teal framing, gate 5 with rust framing. Sole
+      written clue when called for is a large exact simple Arabic numeral.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: ゲート
+      romaji: gēto
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: ゲートはどこですか。
+    romaji: gēto wa doko desuka.
+    translation_zh_tw: 登機門在哪裡？
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: 2ばん
+      romaji: niban
+      reading: にばん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にばんです。
+    romaji: niban desu.
+    translation_zh_tw: 是二號。
+- id: s04
+  image: images/S0217/s04.webp
+  visual_zh_tw: 近看小卡和牆上標牌，兩邊都是2。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe airport concourse, fictional
+    gate 2 with teal framing, gate 5 with rust framing. Sole written clue when called for is a large exact simple
+    Arabic numeral. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Close side view, Mina’s one hand holding cream card with exact numeral 2 next to much larger
+    numeral 2 on slightly elevated teal gate sign, both readable, no other digits.
+  continuity:
+    characters:
+    - mina
+    location: Make-believe airport concourse, fictional gate 2 with teal framing, gate 5 with rust framing. Sole
+      written clue when called for is a large exact simple Arabic numeral.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 2ばん
+      romaji: niban
+      reading: にばん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: カードもにばんです。
+    romaji: kādo mo niban desu.
+    translation_zh_tw: 卡片上也是二號。
+- id: s05
+  image: images/S0217/s05.webp
+  visual_zh_tw: 走到底，美奈請另一端的工作人員指一下門，深藍門就在右側。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe airport concourse, fictional
+    gate 2 with teal framing, gate 5 with rust framing. Sole written clue when called for is a large exact simple
+    Arabic numeral. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory
+    shirt. Low daylight hall, Mina and standing Yuki with her palm clearly toward a teal-framed open gate with exact
+    bold numeral 2 above. No other travelers in foreground.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Make-believe airport concourse, fictional gate 2 with teal framing, gate 5 with rust framing. Sole
+      written clue when called for is a large exact simple Arabic numeral.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ゲート
+      romaji: gēto
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: ゲートはどこですか。
+    romaji: gēto wa doko desuka.
+    translation_zh_tw: 登機門在哪裡？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s06
+  image: images/S0217/s06.webp
+  visual_zh_tw: 健走到灰色空座位旁，從座位看得到二號登機門。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe airport concourse, fictional
+    gate 2 with teal framing, gate 5 with rust framing. Sole written clue when called for is a large exact simple
+    Arabic numeral. Soft daylight in a fictional story. Ken, adult Japanese companion with short black hair and
+    a slate-blue sweater. Shot from behind low row of gray waiting chairs, Ken stands next to vacant seat, teal
+    doorway and exact numeral 2 clearly visible beyond.
+  continuity:
+    characters:
+    - ken
+    location: Make-believe airport concourse, fictional gate 2 with teal framing, gate 5 with rust framing. Sole
+      written clue when called for is a large exact simple Arabic numeral.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いすはここです。
+    romaji: isu wa koko desu.
+    translation_zh_tw: 椅子在這裡。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: ゲート
+      romaji: gēto
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ゲートもここです。
+    romaji: gēto mo koko desu.
+    translation_zh_tw: 登機門也在這裡。
+- id: s07
+  image: images/S0217/s07.webp
+  visual_zh_tw: 在門邊，美奈再問一次，這次健看清楚上方的數字2。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe airport concourse, fictional
+    gate 2 with teal framing, gate 5 with rust framing. Sole written clue when called for is a large exact simple
+    Arabic numeral. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Candid medium
+    profile from seated height, Mina with case and Ken under large exact numeral 2 on muted-teal header. Ken’s gaze
+    and open hand lead to that number.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Make-believe airport concourse, fictional gate 2 with teal framing, gate 5 with rust framing. Sole
+      written clue when called for is a large exact simple Arabic numeral.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: ゲート
+      romaji: gēto
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: ゲートはどこですか。
+    romaji: gēto wa doko desuka.
+    translation_zh_tw: 登機門在哪裡？
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、ここです。
+    romaji: hai, koko desu.
+    translation_zh_tw: 對，就在這裡。
+- id: s08
+  image: images/S0217/s08.webp
+  visual_zh_tw: 對面橘色門的標牌是5，美奈轉身繼續找藍門。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe airport concourse, fictional
+    gate 2 with teal framing, gate 5 with rust framing. Sole written clue when called for is a large exact simple
+    Arabic numeral. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Reverse angle comparison, orange framed doorway with exact numeral 5 dominates far right,
+    distant teal numeral 2 left both amount and color distinct, Mina walking toward teal.
+  continuity:
+    characters:
+    - mina
+    location: Make-believe airport concourse, fictional gate 2 with teal framing, gate 5 with rust framing. Sole
+      written clue when called for is a large exact simple Arabic numeral.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: 5ばん
+      romaji: goban
+      reading: ごばん
+      space_after: true
+    - text: では
+      romaji: dewa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ごばんではありません。
+    romaji: goban dewa arimasen.
+    translation_zh_tw: 不是五號。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: 2ばん
+      romaji: niban
+      reading: にばん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: にばんです。
+    romaji: niban desu.
+    translation_zh_tw: 是二號。
+- id: s09
+  image: images/S0217/s09.webp
+  visual_zh_tw: 美奈在二號門外停下，將卡片收到手提袋。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Make-believe airport concourse, fictional
+    gate 2 with teal framing, gate 5 with rust framing. Sole written clue when called for is a large exact simple
+    Arabic numeral. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan
+    and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Wide bright
+    closing, Mina safely stopped in teal waiting area with exact numeral 2 behind her, lowers cute small card into
+    simple canvas tote, Ken by chairs.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Make-believe airport concourse, fictional gate 2 with teal framing, gate 5 with rust framing. Sole
+      written clue when called for is a large exact simple Arabic numeral.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 2ばん
+      romaji: niban
+      reading: にばん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここがにばんです。
+    romaji: koko ga niban desu.
+    translation_zh_tw: 這裡就是二號。
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

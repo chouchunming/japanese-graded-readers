@@ -1,0 +1,485 @@
+schema_version: 3
+id: S0216
+batch: batch-s0022
+level: Start
+slug: koko-ni-narande-kudasai
+title: ここに ならんで ください
+summary_zh_tw: 美奈到出發大廳，跟著工作人員指的藍色地標排隊。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: 此処
+  translation_zh_tw: 這裡
+  scene_id: s02
+  spans:
+  - text: ここ
+    romaji: koko
+- surface: ならんで
+  reading: ならんで
+  romaji: narande
+  lemma: 並ぶ
+  translation_zh_tw: 排隊
+  scene_id: s02
+  spans:
+  - text: ならんで
+    romaji: narande
+- surface: いす
+  reading: いす
+  romaji: isu
+  lemma: 椅子
+  translation_zh_tw: 椅子
+  scene_id: s01
+  spans:
+  - text: いす
+    romaji: isu
+- surface: どこ
+  reading: どこ
+  romaji: doko
+  lemma: 何処
+  translation_zh_tw: 哪裡
+  scene_id: s03
+  spans:
+  - text: どこ
+    romaji: doko
+- surface: あそこ
+  reading: あそこ
+  romaji: asoko
+  lemma: 彼処
+  translation_zh_tw: 那裡
+  scene_id: s08
+  spans:
+  - text: あそこ
+    romaji: asoko
+lexical_exceptions:
+- lemma: ならぶ
+  reason: 地面圓點和前後站著的大人支援排隊指示。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s09
+- lemma: わかる
+  reason: 美奈聽後望向正確的隊伍。
+  supporting_scene_ids:
+  - s04
+- lemma: あちら
+  reason: 座位和隊伍在兩個不同方向。
+  supporting_scene_ids:
+  - s05
+- lemma: いく
+  reason: 美奈望向隊伍並向前走。
+  supporting_scene_ids:
+  - s05
+  - s07
+scenes:
+- id: s01
+  image: images/S0216/s01.webp
+  visual_zh_tw: 美奈到活動入口，看見空椅和地上三個藍色圓點。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport departure hall, a calm staffed
+    photo-information event with simple teal floor dots and a rope guide. No security or screening imagery. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Wide double-point perspective of fictional airport events foyer, three teal circles in one clearly visible row
+    in front of a help desk, two empty orange waiting chairs clearly apart, Mina at junction.
+  continuity:
+    characters:
+    - mina
+    location: Fictional airport departure hall, a calm staffed photo-information event with simple teal floor dots
+      and a rope guide. No security or screening imagery.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いすがあります。
+    romaji: isu ga arimasu.
+    translation_zh_tw: 有椅子。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: ここですか。
+    romaji: koko desuka.
+    translation_zh_tw: 是這裡嗎？
+- id: s02
+  image: images/S0216/s02.webp
+  visual_zh_tw: 工作人員站在第一個圓點旁，攤手請美奈跟隊伍排。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport departure hall, a calm staffed
+    photo-information event with simple teal floor dots and a rope guide. No security or screening imagery. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Attendant
+    Yuki gestures to three teal queue dots and two quiet adults already one behind another on farther two dots,
+    Mina turns away from orange empty chairs.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional airport departure hall, a calm staffed photo-information event with simple teal floor dots
+      and a rope guide. No security or screening imagery.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ならんで
+      romaji: narande
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ここにならんでください。
+    romaji: koko ni narande kudasai.
+    translation_zh_tw: 請在這裡排隊。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好的。
+- id: s03
+  image: images/S0216/s03.webp
+  visual_zh_tw: 美奈站在最後一個藍點上，健走來找她。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport departure hall, a calm staffed
+    photo-information event with simple teal floor dots and a rope guide. No security or screening imagery. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Side elevation, three adults loosely
+    single file, Mina visibly last centered over teal circle, Ken walks from side holding plain airport flyer.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional airport departure hall, a calm staffed photo-information event with simple teal floor dots
+      and a rope guide. No security or screening imagery.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: どこですか。
+    romaji: doko desuka.
+    translation_zh_tw: 在哪裡？
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 在這裡。
+- id: s04
+  image: images/S0216/s04.webp
+  visual_zh_tw: 另一個小服務桌旁，藍色排隊線向左彎，美奈看到工作人員指向線尾。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport departure hall, a calm staffed
+    photo-information event with simple teal floor dots and a rope guide. No security or screening imagery. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Wide reverse-angle
+    at second information table, teal lane with curved slender stanchion rope clearly ending left, Yuki extends
+    open palm toward empty left end, Mina nearby.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional airport departure hall, a calm staffed photo-information event with simple teal floor dots
+      and a rope guide. No security or screening imagery.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ならんで
+      romaji: narande
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ここにならんでください。
+    romaji: koko ni narande kudasai.
+    translation_zh_tw: 請在這裡排隊。
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: わかりました。
+      romaji: wakarimashita.
+    spoken: わかりました。
+    romaji: wakarimashita.
+    translation_zh_tw: 我知道了。
+- id: s05
+  image: images/S0216/s05.webp
+  visual_zh_tw: 美奈看一眼三把椅子，又看向正在緩慢前進的隊伍。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport departure hall, a calm staffed
+    photo-information event with simple teal floor dots and a rope guide. No security or screening imagery. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Elevated over-shoulder view, three untouched orange chairs at one side and short single file adults along teal
+    guide on other side, Mina’s gaze clearly on queue.
+  continuity:
+    characters:
+    - mina
+    location: Fictional airport departure hall, a calm staffed photo-information event with simple teal floor dots
+      and a rope guide. No security or screening imagery.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: あちら
+      romaji: achira
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: あちらですね。
+    romaji: achira desune.
+    translation_zh_tw: 是那邊吧。
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: いきます。
+    romaji: ikimasu.
+    translation_zh_tw: 我過去。
+- id: s06
+  image: images/S0216/s06.webp
+  visual_zh_tw: 工作人員在藍線旁留下位置，請提帆布袋的新旅客跟在健後面。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport departure hall, a calm staffed
+    photo-information event with simple teal floor dots and a rope guide. No security or screening imagery. Soft
+    daylight in a fictional story. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron
+    and ivory shirt. Ken, adult Japanese companion with short black hair and a slate-blue sweater. Profile composition
+    of Yuki and Ken by a simple blue floor stripe, new anonymous guest with canvas tote approaches, Yuki points
+    to the open behind-Ken spot, natural hands and feet.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional airport departure hall, a calm staffed photo-information event with simple teal floor dots
+      and a rope guide. No security or screening imagery.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ならんで
+      romaji: narande
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ここにならんでください。
+    romaji: koko ni narande kudasai.
+    translation_zh_tw: 請在這裡排隊。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: ここですね。
+    romaji: koko desune.
+    translation_zh_tw: 是這裡吧。
+- id: s07
+  image: images/S0216/s07.webp
+  visual_zh_tw: 隊伍往前，美奈用眼睛看向沒有人的位置，走了一小步。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport departure hall, a calm staffed
+    photo-information event with simple teal floor dots and a rope guide. No security or screening imagery. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Lower calm view featuring three adult figures including Mina, unoccupied teal floor circle nearest camera, adults
+    a step ahead in a clear single line, no congestion.
+  continuity:
+    characters:
+    - mina
+    location: Fictional airport departure hall, a calm staffed photo-information event with simple teal floor dots
+      and a rope guide. No security or screening imagery.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: いま
+      romaji: ima
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: いまですか。
+    romaji: ima desuka.
+    translation_zh_tw: 是現在嗎？
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: いきます。
+      romaji: ikimasu.
+    spoken: はい、いきます。
+    romaji: hai, ikimasu.
+    translation_zh_tw: 好，我過去。
+- id: s08
+  image: images/S0216/s08.webp
+  visual_zh_tw: 服務桌前的隊伍結束後，美奈和健走向沒有排隊線的休息區。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport departure hall, a calm staffed
+    photo-information event with simple teal floor dots and a rope guide. No security or screening imagery. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Ken, adult Japanese companion with short black hair and a slate-blue sweater. Side aisle in bright terminal,
+    Mina and Ken headed toward empty orange seats and plant under windows, blue queue line stays in distant background.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional airport departure hall, a calm staffed photo-information event with simple teal floor dots
+      and a rope guide. No security or screening imagery.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あそこ
+      romaji: asoko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いすはあそこです。
+    romaji: isu wa asoko desu.
+    translation_zh_tw: 椅子在那裡。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 好。
+- id: s09
+  image: images/S0216/s09.webp
+  visual_zh_tw: 明亮的另一端，美奈看到服務桌前有新的排隊圓點；工作人員用同一句話提醒她。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional airport departure hall, a calm staffed
+    photo-information event with simple teal floor dots and a rope guide. No security or screening imagery. Soft
+    daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Closing wider
+    entrance view from fresh direction, queue dots behind adult already standing, Yuki indicates free spot to Mina,
+    an empty chair off elsewhere and both choices clearly visible.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional airport departure hall, a calm staffed photo-information event with simple teal floor dots
+      and a rope guide. No security or screening imagery.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s09-l01
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ならんで
+      romaji: narande
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ここにならんでください。
+    romaji: koko ni narande kudasai.
+    translation_zh_tw: 請在這裡排隊。
+  - id: s09-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: ここですね。
+    romaji: koko desune.
+    translation_zh_tw: 是這裡吧。
