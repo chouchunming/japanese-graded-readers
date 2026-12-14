@@ -11,6 +11,7 @@
 | S0218–S0222 | 15:08 | 機場・登機與機艙 | [日文](S0218-S0222/ja.srt) · [繁中](S0218-S0222/zh-TW.srt) · [章節](S0218-S0222/chapters.txt) |
 | S0223–S0227 | 15:08 | 機場・抵達與領行李 | [日文](S0223-S0227/ja.srt) · [繁中](S0223-S0227/zh-TW.srt) · [章節](S0223-S0227/chapters.txt) |
 | S0278–S0282 | 15:08 | 活動・一起做手工 | [日文](S0278-S0282/ja.srt) · [繁中](S0278-S0282/zh-TW.srt) · [章節](S0278-S0282/chapters.txt) |
+| S0288–S0292 | 15:09 | 活動・初次上課與輪流 | [日文](S0288-S0292/ja.srt) · [繁中](S0288-S0292/zh-TW.srt) · [章節](S0288-S0292/chapters.txt) |
 
 [讀本目錄](../../books/README.md) · [四類旅遊場景](../../docs/content/level-start-reader-plan.md)
 
