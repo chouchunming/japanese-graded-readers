@@ -1,0 +1,872 @@
+schema_version: 3
+id: '0506'
+batch: batch-0051
+level: 0B
+slug: rajio-no-tsumami
+title: ラジオの つまみ
+summary_zh_tw: 鄰居在窗邊看一臺小收音機，辨認喇叭和圓旋鈕，再用同一個旋鈕把聲音調大、調小，找到舒服的音量。
+speakers:
+- narrator
+vocabulary:
+- surface: 窓
+  lemma: 窓
+  reading: まど
+  romaji: mado
+  translation_zh_tw: 窗戶
+  scene_id: s01
+  spans:
+  - text: 窓
+    romaji: mado
+    reading: まど
+- surface: 水
+  lemma: 水
+  reading: みず
+  romaji: mizu
+  translation_zh_tw: 水
+  scene_id: s01
+  spans:
+  - text: 水
+    romaji: mizu
+    reading: みず
+- surface: ラジオ
+  lemma: ラジオ
+  reading: ラジオ
+  romaji: rajio
+  translation_zh_tw: 收音機
+  scene_id: s01
+  spans:
+  - text: ラジオ
+    romaji: rajio
+- surface: 聞きます
+  lemma: 聞く
+  reading: ききます
+  romaji: kikimasu
+  translation_zh_tw: 聽
+  scene_id: s01
+  spans:
+  - text: 聞きます
+    romaji: kikimasu
+    reading: ききます
+- surface: つまみ
+  lemma: 摘み
+  reading: つまみ
+  romaji: tsumami
+  translation_zh_tw: 旋鈕
+  scene_id: s03
+  spans:
+  - text: つまみ
+    romaji: tsumami
+- surface: 音
+  lemma: 音
+  reading: おと
+  romaji: oto
+  translation_zh_tw: 聲音
+  scene_id: s04
+  spans:
+  - text: 音
+    romaji: oto
+    reading: おと
+lexical_exceptions:
+- lemma: ラジオ
+  reason: 方形的藍色收音機是各幕固定道具。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: 丸い
+  reason: 正面有兩個大小與顏色都不同的圓形零件。
+  supporting_scene_ids:
+  - s02
+  - s03
+- lemma: 台風
+  reason: 女士在颱風前先在家試聽收音機。
+  supporting_scene_ids:
+  - s01
+- lemma: スピーカー
+  reason: 收音機正面大銀圓是喇叭，和右側小旋鈕清楚區分。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+- lemma: つまみ
+  reason: 正面右側琥珀色小旋鈕，手指動作與旋鈕角度呈現用途。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: 回す
+  reason: 指尖捏住旋鈕，凸點依序轉到不同位置。
+  supporting_scene_ids:
+  - s04
+  - s05
+  - s06
+- lemma: 音
+  reason: 女士靠近或調整旋鈕來確認聽到的聲音。
+  supporting_scene_ids:
+  - s04
+  - s05
+  - s06
+  - s07
+- lemma: 聞こえる
+  reason: 旋鈕音量適中時，女士放鬆坐好聆聽。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/0506/s01.webp
+  visual_zh_tw: 窗邊書桌上有一臺藍色收音機和一杯水。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Silver-streaked older woman wears oatmeal knitwear and olive scarf
+    indoors. Closed wood-framed window, low oak desk, one water glass. Single compact navy radio with one circular
+    silver speaker grille and one amber volume knob with a raised position indicator. Dial remains in the same
+    position on casing; only its raised marker rotates. No display, printed numbers, markings or other knobs.
+    The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+    scarf and charcoal trousers. Opening interior by closed wood window under soft overcast sky. Water glass at
+    left of compact navy radio; neighbor is about to sit by the low oak desk. Only the figures named in this shot
+    appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural
+    foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters: &id001
+    - neighbor
+    location: a neighbor’s living room at a closed window
+    time: quiet afternoon before the typhoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Silver-streaked older woman wears oatmeal knitwear and olive scarf indoors. Closed wood-framed window, low
+      oak desk, one water glass. Single compact navy radio with one circular silver speaker grille and one amber
+      volume knob with a raised position indicator. Dial remains in the same position on casing; only its raised
+      marker rotates. No display, printed numbers, markings or other knobs.
+    carry_over:
+    - 窗邊書桌上有一臺藍色收音機和一杯水。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ラジオ
+      romaji: rajio
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まどのそばにラジオがあります。
+    romaji: Mado no soba ni rajio ga arimasu.
+    translation_zh_tw: 窗邊有一臺收音機。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みずもあります。
+    romaji: Mizu mo arimasu.
+    translation_zh_tw: 旁邊也有一杯水。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 明日
+      romaji: Ashita
+      reading: あした
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 台風
+      romaji: taifū
+      reading: たいふう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+      space_after: true
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ラジオ
+      romaji: rajio
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: あしたはたいふうがきます。きょうはラジオをききます。
+    romaji: Ashita wa taifū ga kimasu. Kyō wa rajio o kikimasu.
+    translation_zh_tw: 明天颱風會來，今天先聽聽收音機。
+- id: s02
+  image: images/0506/s02.webp
+  visual_zh_tw: 女士把小收音機轉向自己，看見正面左邊的圓喇叭。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Silver-streaked older woman wears oatmeal knitwear and olive scarf
+    indoors. Closed wood-framed window, low oak desk, one water glass. Single compact navy radio with one circular
+    silver speaker grille and one amber volume knob with a raised position indicator. Dial remains in the same
+    position on casing; only its raised marker rotates. No display, printed numbers, markings or other knobs.
+    The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+    scarf and charcoal trousers. Front three-quarter close shot as neighbor touches casing edge and turns radio
+    a little toward herself. Large silver speaker circle occupies left side, small amber knob at right. Only the
+    figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent,
+    with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks.
+    Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a neighbor’s living room at a closed window
+    time: quiet afternoon before the typhoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Silver-streaked older woman wears oatmeal knitwear and olive scarf indoors. Closed wood-framed window, low
+      oak desk, one water glass. Single compact navy radio with one circular silver speaker grille and one amber
+      volume knob with a raised position indicator. Dial remains in the same position on casing; only its raised
+      marker rotates. No display, printed numbers, markings or other knobs.
+    carry_over:
+    - 女士把小收音機轉向自己，看見正面左邊的圓喇叭。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 小さい
+      romaji: Chiisai
+      reading: ちいさい
+      space_after: true
+    - text: ラジオ
+      romaji: rajio
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ちいさいラジオをみます。
+    romaji: Chiisai rajio o mimasu.
+    translation_zh_tw: 她看看這臺小收音機。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: スピーカー
+      romaji: supiikā
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ここにスピーカーがあります。
+    romaji: Koko ni supiikā ga arimasu.
+    translation_zh_tw: 這裡有個喇叭。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: スピーカー
+      romaji: Supiikā
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 丸い
+      romaji: marui
+      reading: まるい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: スピーカーはまるいです。
+    romaji: Supiikā wa marui desu.
+    translation_zh_tw: 喇叭是圓的。
+- id: s03
+  image: images/0506/s03.webp
+  visual_zh_tw: 喇叭右邊有一個小旋鈕，頂端的凸點朝左。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Silver-streaked older woman wears oatmeal knitwear and olive scarf
+    indoors. Closed wood-framed window, low oak desk, one water glass. Single compact navy radio with one circular
+    silver speaker grille and one amber volume knob with a raised position indicator. Dial remains in the same
+    position on casing; only its raised marker rotates. No display, printed numbers, markings or other knobs.
+    The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+    scarf and charcoal trousers. Macro clue with both parts in frame: left silver circle and right amber knob
+    with raised indicator near left. Neighbor points close to amber knob with one relaxed index finger. Only the
+    figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent,
+    with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks.
+    Realistic anatomically connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters: *id001
+    location: a neighbor’s living room at a closed window
+    time: quiet afternoon before the typhoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Silver-streaked older woman wears oatmeal knitwear and olive scarf indoors. Closed wood-framed window, low
+      oak desk, one water glass. Single compact navy radio with one circular silver speaker grille and one amber
+      volume knob with a raised position indicator. Dial remains in the same position on casing; only its raised
+      marker rotates. No display, printed numbers, markings or other knobs.
+    carry_over:
+    - 喇叭右邊有一個小旋鈕，頂端的凸點朝左。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: その
+      romaji: Sono
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: つまみ
+      romaji: tsumami
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: そのそばにちいさいつまみがあります。
+    romaji: Sono soba ni chiisai tsumami ga arimasu.
+    translation_zh_tw: 它旁邊有一個小旋鈕。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: つまみ
+      romaji: Tsumami
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 丸い
+      romaji: marui
+      reading: まるい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: つまみもまるいです。
+    romaji: Tsumami mo marui desu.
+    translation_zh_tw: 旋鈕也是圓的。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: スピーカー
+      romaji: Supiikā
+      space_after: true
+    - text: より
+      romaji: yori
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: スピーカーよりちいさいです。
+    romaji: Supiikā yori chiisai desu.
+    translation_zh_tw: 旋鈕比喇叭小。
+- id: s04
+  image: images/0506/s04.webp
+  visual_zh_tw: 女士用手指轉動小旋鈕，靠近喇叭聽聽。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Silver-streaked older woman wears oatmeal knitwear and olive scarf
+    indoors. Closed wood-framed window, low oak desk, one water glass. Single compact navy radio with one circular
+    silver speaker grille and one amber volume knob with a raised position indicator. Dial remains in the same
+    position on casing; only its raised marker rotates. No display, printed numbers, markings or other knobs.
+    The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+    scarf and charcoal trousers. Side close shot with neighbor’s thumb and forefinger rotating amber knob just
+    enough so pointer aims diagonally up. She tilts her ear toward the silver speaker. Only the figures named
+    in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a neighbor’s living room at a closed window
+    time: quiet afternoon before the typhoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Silver-streaked older woman wears oatmeal knitwear and olive scarf indoors. Closed wood-framed window, low
+      oak desk, one water glass. Single compact navy radio with one circular silver speaker grille and one amber
+      volume knob with a raised position indicator. Dial remains in the same position on casing; only its raised
+      marker rotates. No display, printed numbers, markings or other knobs.
+    carry_over:
+    - 女士用手指轉動小旋鈕，靠近喇叭聽聽。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: つまみ
+      romaji: Tsumami
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 回します。
+      romaji: mawashimasu.
+      reading: まわします
+    spoken: つまみをまわします。
+    romaji: Tsumami o mawashimasu.
+    translation_zh_tw: 她轉動旋鈕。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: スピーカー
+      romaji: Supiikā
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: スピーカーからおとがでます。
+    romaji: Supiikā kara oto ga demasu.
+    translation_zh_tw: 喇叭傳出聲音。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 音
+      romaji: Oto
+      reading: おと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おとはまだちいさいです。
+    romaji: Oto wa mada chiisai desu.
+    translation_zh_tw: 聲音還很小。
+- id: s05
+  image: images/0506/s05.webp
+  visual_zh_tw: 女士再轉一些，凸點轉到右上方。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Silver-streaked older woman wears oatmeal knitwear and olive scarf
+    indoors. Closed wood-framed window, low oak desk, one water glass. Single compact navy radio with one circular
+    silver speaker grille and one amber volume knob with a raised position indicator. Dial remains in the same
+    position on casing; only its raised marker rotates. No display, printed numbers, markings or other knobs.
+    The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+    scarf and charcoal trousers. Matched near-front radio frame, knob indicator now clearly up and right after
+    an additional turn. Neighbor pulls head back from speaker a little as volume rises. Only the figures named
+    in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a neighbor’s living room at a closed window
+    time: quiet afternoon before the typhoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Silver-streaked older woman wears oatmeal knitwear and olive scarf indoors. Closed wood-framed window, low
+      oak desk, one water glass. Single compact navy radio with one circular silver speaker grille and one amber
+      volume knob with a raised position indicator. Dial remains in the same position on casing; only its raised
+      marker rotates. No display, printed numbers, markings or other knobs.
+    carry_over:
+    - 女士再轉一些，凸點轉到右上方。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: つまみ
+      romaji: Tsumami
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 回します。
+      romaji: mawashimasu.
+      reading: まわします
+    spoken: つまみをもうすこしまわします。
+    romaji: Tsumami o mō sukoshi mawashimasu.
+    translation_zh_tw: 她把旋鈕再轉一點。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: つまみ
+      romaji: Tsumami
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 大きく
+      romaji: ōkiku
+      reading: おおきく
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: つまみでおとをおおきくします。
+    romaji: Tsumami de oto o ōkiku shimasu.
+    translation_zh_tw: 她用旋鈕把聲音調大。
+- id: s06
+  image: images/0506/s06.webp
+  visual_zh_tw: 女士把旋鈕向回轉一些，凸點回到中間。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Silver-streaked older woman wears oatmeal knitwear and olive scarf
+    indoors. Closed wood-framed window, low oak desk, one water glass. Single compact navy radio with one circular
+    silver speaker grille and one amber volume knob with a raised position indicator. Dial remains in the same
+    position on casing; only its raised marker rotates. No display, printed numbers, markings or other knobs.
+    The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+    scarf and charcoal trousers. Identical radio view as previous, knob indicator now straight up between earlier
+    positions. Thumb and forefinger guide it back. Glass remains to left of radio. Only the figures named in this
+    shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a neighbor’s living room at a closed window
+    time: quiet afternoon before the typhoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Silver-streaked older woman wears oatmeal knitwear and olive scarf indoors. Closed wood-framed window, low
+      oak desk, one water glass. Single compact navy radio with one circular silver speaker grille and one amber
+      volume knob with a raised position indicator. Dial remains in the same position on casing; only its raised
+      marker rotates. No display, printed numbers, markings or other knobs.
+    carry_over:
+    - 女士把旋鈕向回轉一些，凸點回到中間。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ラジオ
+      romaji: Rajio
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ラジオのおとはおおきいです。
+    romaji: Rajio no oto wa ōkii desu.
+    translation_zh_tw: 收音機的聲音現在很大。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: つまみ
+      romaji: Tsumami
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 戻します。
+      romaji: modoshimasu.
+      reading: もどします
+    spoken: つまみをすこしもどします。
+    romaji: Tsumami o sukoshi modoshimasu.
+    translation_zh_tw: 她把旋鈕往回轉一些。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: つまみ
+      romaji: Tsumami
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 小さく
+      romaji: chiisaku
+      reading: ちいさく
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: つまみでおとをちいさくします。
+    romaji: Tsumami de oto o chiisaku shimasu.
+    translation_zh_tw: 她用旋鈕把聲音調小。
+- id: s07
+  image: images/0506/s07.webp
+  visual_zh_tw: 女士放開旋鈕，坐在原位就能聽清楚。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Silver-streaked older woman wears oatmeal knitwear and olive scarf
+    indoors. Closed wood-framed window, low oak desk, one water glass. Single compact navy radio with one circular
+    silver speaker grille and one amber volume knob with a raised position indicator. Dial remains in the same
+    position on casing; only its raised marker rotates. No display, printed numbers, markings or other knobs.
+    The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+    scarf and charcoal trousers. From across desk, neighbor now sits upright with both hands resting on desktop
+    and an attentive expression. Intermediate knob position stays fixed; window shut in background. Only the figures
+    named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with
+    full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic
+    anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a neighbor’s living room at a closed window
+    time: quiet afternoon before the typhoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Silver-streaked older woman wears oatmeal knitwear and olive scarf indoors. Closed wood-framed window, low
+      oak desk, one water glass. Single compact navy radio with one circular silver speaker grille and one amber
+      volume knob with a raised position indicator. Dial remains in the same position on casing; only its raised
+      marker rotates. No display, printed numbers, markings or other knobs.
+    carry_over:
+    - 女士放開旋鈕，坐在原位就能聽清楚。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 手
+      romaji: Te
+      reading: て
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: てをつくえのうえにおきます。
+    romaji: Te o tsukue no ue ni okimasu.
+    translation_zh_tw: 她把雙手放回桌面。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 聞こえます。
+      romaji: kikoemasu.
+      reading: きこえます
+    spoken: ここからおとがきこえます。
+    romaji: Koko kara oto ga kikoemasu.
+    translation_zh_tw: 坐在這裡就聽得到聲音。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: これでいいです。
+    romaji: Kore de ii desu.
+    translation_zh_tw: 這個音量剛好。
+- id: s08
+  image: images/0506/s08.webp
+  visual_zh_tw: 同一臺收音機留在窗邊，女士喝口水，接著聽。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Silver-streaked older woman wears oatmeal knitwear and olive scarf
+    indoors. Closed wood-framed window, low oak desk, one water glass. Single compact navy radio with one circular
+    silver speaker grille and one amber volume knob with a raised position indicator. Dial remains in the same
+    position on casing; only its raised marker rotates. No display, printed numbers, markings or other knobs.
+    The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+    scarf and charcoal trousers. Warm closing wide frame. Water glass now lifted naturally in one hand, radio
+    still on desk in the exact middle-volume configuration. Neighbor stays seated and relaxed. Only the figures
+    named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with
+    full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic
+    anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a neighbor’s living room at a closed window
+    time: quiet afternoon before the typhoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Silver-streaked older woman wears oatmeal knitwear and olive scarf indoors. Closed wood-framed window, low
+      oak desk, one water glass. Single compact navy radio with one circular silver speaker grille and one amber
+      volume knob with a raised position indicator. Dial remains in the same position on casing; only its raised
+      marker rotates. No display, printed numbers, markings or other knobs.
+    carry_over:
+    - 同一臺收音機留在窗邊，女士喝口水，接著聽。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みます。
+      romaji: nomimasu.
+      reading: のみます
+    spoken: まどのそばでみずをのみます。
+    romaji: Mado no soba de mizu o nomimasu.
+    translation_zh_tw: 她在窗邊喝水。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: ラジオ
+      romaji: Rajio
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ラジオはつくえのうえにあります。
+    romaji: Rajio wa tsukue no ue ni arimasu.
+    translation_zh_tw: 收音機在桌上。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 座って、
+      romaji: Suwatte,
+      reading: すわって
+      space_after: true
+    - text: ラジオ
+      romaji: rajio
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: すわって、ラジオをききます。
+    romaji: Suwatte, rajio o kikimasu.
+    translation_zh_tw: 她坐著聽收音機。

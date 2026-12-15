@@ -1,0 +1,936 @@
+schema_version: 3
+id: '0503'
+batch: batch-0051
+level: 0B
+slug: akai-rajio-wa-doko-desu-ka
+title: 赤い ラジオは どこですか
+summary_zh_tw: 鄰居想聽聽颱風的消息，發現桌上只剩一杯水。她看見白架上一本書旁露出的紅色一角，找到昨天收在那裡的收音機。
+speakers:
+- narrator
+vocabulary:
+- surface: 窓
+  lemma: 窓
+  reading: まど
+  romaji: mado
+  translation_zh_tw: 窗戶
+  scene_id: s01
+  spans:
+  - text: 窓
+    romaji: mado
+    reading: まど
+- surface: 水
+  lemma: 水
+  reading: みず
+  romaji: mizu
+  translation_zh_tw: 水
+  scene_id: s02
+  spans:
+  - text: 水
+    romaji: mizu
+    reading: みず
+- surface: ラジオ
+  lemma: ラジオ
+  reading: ラジオ
+  romaji: rajio
+  translation_zh_tw: 收音機
+  scene_id: s01
+  spans:
+  - text: ラジオ
+    romaji: rajio
+- surface: 聞きます
+  lemma: 聞く
+  reading: ききます
+  romaji: kikimasu
+  translation_zh_tw: 聽
+  scene_id: s01
+  spans:
+  - text: 聞きます
+    romaji: kikimasu
+    reading: ききます
+- surface: 棚
+  lemma: 棚
+  reading: たな
+  romaji: tana
+  translation_zh_tw: 架子
+  scene_id: s04
+  spans:
+  - text: 棚
+    romaji: tana
+    reading: たな
+- surface: 見つけます
+  lemma: 見つける
+  reading: みつけます
+  romaji: mitsukemasu
+  translation_zh_tw: 找到
+  scene_id: s06
+  spans:
+  - text: 見つけます
+    romaji: mitsukemasu
+    reading: みつけます
+lexical_exceptions:
+- lemma: 女
+  reason: 同一位繫橄欖綠圍巾的女士尋找收音機。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s05
+  - s06
+- lemma: 台風
+  reason: 女士預先聽收音機的颱風消息。
+  supporting_scene_ids:
+  - s01
+  - s08
+- lemma: ラジオ
+  reason: 同一臺小紅收音機先藏在書旁，最後回到桌上。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s06
+  - s07
+  - s08
+- lemma: 天気
+  reason: 女士看向窗外陰雲，想聽一聽收音機。
+  supporting_scene_ids:
+  - s01
+  - s08
+- lemma: 話
+  reason: 收音機是消息來源，道具在開場和結尾互相呼應。
+  supporting_scene_ids:
+  - s01
+- lemma: もの
+  reason: 藍色大書旁先只露出一小角紅色。
+  supporting_scene_ids:
+  - s05
+- lemma: 心配
+  reason: 窗外有陰雲，女士關心接下來的天氣。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/0503/s01.webp
+  visual_zh_tw: 鄰居坐在窗旁，往平常放收音機的桌面看。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Older neighbor with a silver-streaked bob and olive scarf, without
+    coat. Cream table, glass of water, shut window to the left, waist-high white bookshelf at right. One palm-size
+    scarlet portable radio and one large blue book. The radio starts tucked behind the right edge of the upright
+    blue book and later returns to the table. No other cast. The neighbor is a Japanese woman in her early sixties
+    with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Older woman with olive
+    scarf looks down at a familiar empty patch on the cream table under the shut window. Glass at the opposite
+    end, shelf out of focus. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters: &id001
+    - neighbor
+    location: an older neighbor’s living room
+    time: quiet afternoon before the typhoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Older neighbor with a silver-streaked bob and olive scarf, without coat. Cream table, glass of water, shut
+      window to the left, waist-high white bookshelf at right. One palm-size scarlet portable radio and one large
+      blue book. The radio starts tucked behind the right edge of the upright blue book and later returns to the
+      table. No other cast.
+    carry_over:
+    - 鄰居坐在窗旁，往平常放收音機的桌面看。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: おんなのひとはまどのそばにすわります。
+    romaji: Onna no hito wa mado no soba ni suwarimasu.
+    translation_zh_tw: 女士坐在窗邊。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 台風
+      romaji: Taifū
+      reading: たいふう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: たいふうがきます。
+    romaji: Taifū ga kimasu.
+    translation_zh_tw: 颱風要來了。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: ラジオ
+      romaji: Rajio
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 天気
+      romaji: tenki
+      reading: てんき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 話
+      romaji: hanashi
+      reading: はなし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: ラジオでてんきのはなしをききます。
+    romaji: Rajio de tenki no hanashi o kikimasu.
+    translation_zh_tw: 她要從收音機聽聽天氣消息。
+- id: s02
+  image: images/0503/s02.webp
+  visual_zh_tw: 桌面只放著一杯水，女士伸手示意收音機平常的位置。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Older neighbor with a silver-streaked bob and olive scarf, without
+    coat. Cream table, glass of water, shut window to the left, waist-high white bookshelf at right. One palm-size
+    scarlet portable radio and one large blue book. The radio starts tucked behind the right edge of the upright
+    blue book and later returns to the table. No other cast. The neighbor is a Japanese woman in her early sixties
+    with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Closer view of a completely
+    clear patch by the water glass, with neighbor’s index finger near that patch. No spare electronics on the
+    table. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: an older neighbor’s living room
+    time: quiet afternoon before the typhoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Older neighbor with a silver-streaked bob and olive scarf, without coat. Cream table, glass of water, shut
+      window to the left, waist-high white bookshelf at right. One palm-size scarlet portable radio and one large
+      blue book. The radio starts tucked behind the right edge of the upright blue book and later returns to the
+      table. No other cast.
+    carry_over:
+    - 桌面只放著一杯水，女士伸手示意收音機平常的位置。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえのうえにみずがあります。
+    romaji: Tsukue no ue ni mizu ga arimasu.
+    translation_zh_tw: 桌上有一杯水。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: でも、
+      romaji: Demo,
+      space_after: true
+    - text: ラジオ
+      romaji: rajio
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: でも、ラジオはありません。
+    romaji: Demo, rajio wa arimasen.
+    translation_zh_tw: 可是收音機不在桌上。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: おんなのひとはつくえのしたもみます。
+    romaji: Onna no hito wa tsukue no shita mo mimasu.
+    translation_zh_tw: 女士也看看桌子底下。
+- id: s03
+  image: images/0503/s03.webp
+  visual_zh_tw: 桌下空著，女士順著視線看到旁邊的白色書架。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Older neighbor with a silver-streaked bob and olive scarf, without
+    coat. Cream table, glass of water, shut window to the left, waist-high white bookshelf at right. One palm-size
+    scarlet portable radio and one large blue book. The radio starts tucked behind the right edge of the upright
+    blue book and later returns to the table. No other cast. The neighbor is a Japanese woman in her early sixties
+    with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Low but readable side
+    view of clear area beneath table and open floor. Neighbor straightens from looking down and turns eyes toward
+    the white bookshelf on the right. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.
+  continuity:
+    characters: *id001
+    location: an older neighbor’s living room
+    time: quiet afternoon before the typhoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Older neighbor with a silver-streaked bob and olive scarf, without coat. Cream table, glass of water, shut
+      window to the left, waist-high white bookshelf at right. One palm-size scarlet portable radio and one large
+      blue book. The radio starts tucked behind the right edge of the upright blue book and later returns to the
+      table. No other cast.
+    carry_over:
+    - 桌下空著，女士順著視線看到旁邊的白色書架。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 下
+      romaji: Shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: したにもありません。
+    romaji: Shita ni mo arimasen.
+    translation_zh_tw: 桌子底下也沒有。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ラジオ
+      romaji: Rajio
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: ですから、
+      romaji: desukara,
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ラジオはちいさいですから、たなもみます。
+    romaji: Rajio wa chiisai desukara, tana mo mimasu.
+    translation_zh_tw: 收音機很小，她再去看看架子。
+- id: s04
+  image: images/0503/s04.webp
+  visual_zh_tw: 女士走到白架前，架上直立著一本藍色大書。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Older neighbor with a silver-streaked bob and olive scarf, without
+    coat. Cream table, glass of water, shut window to the left, waist-high white bookshelf at right. One palm-size
+    scarlet portable radio and one large blue book. The radio starts tucked behind the right edge of the upright
+    blue book and later returns to the table. No other cast. The neighbor is a Japanese woman in her early sixties
+    with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Medium profile view at
+    the bookshelf: one large blue hardcover standing on the central shelf, tiny scarlet corner visible beside
+    its right edge. Neighbor pauses before the shelf. Only the figures named in this shot appear. Keep action,
+    hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the
+    bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs,
+    two attached arms and two hands per person.'
+  continuity:
+    characters: *id001
+    location: an older neighbor’s living room
+    time: quiet afternoon before the typhoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Older neighbor with a silver-streaked bob and olive scarf, without coat. Cream table, glass of water, shut
+      window to the left, waist-high white bookshelf at right. One palm-size scarlet portable radio and one large
+      blue book. The radio starts tucked behind the right edge of the upright blue book and later returns to the
+      table. No other cast.
+    carry_over:
+    - 女士走到白架前，架上直立著一本藍色大書。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しろいたながあります。
+    romaji: Shiroi tana ga arimasu.
+    translation_zh_tw: 旁邊有個白架子。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: おんなのひとはたなのまえにいきます。
+    romaji: Onna no hito wa tana no mae ni ikimasu.
+    translation_zh_tw: 女士走到架子前面。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 棚
+      romaji: Tana
+      reading: たな
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: たなにおおきいあおいほんがあります。
+    romaji: Tana ni ōkii aoi hon ga arimasu.
+    translation_zh_tw: 架上有一本藍色的大書。
+- id: s05
+  image: images/0503/s05.webp
+  visual_zh_tw: 藍書旁露出一小角紅色，女士看向那裡。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Older neighbor with a silver-streaked bob and olive scarf, without
+    coat. Cream table, glass of water, shut window to the left, waist-high white bookshelf at right. One palm-size
+    scarlet portable radio and one large blue book. The radio starts tucked behind the right edge of the upright
+    blue book and later returns to the table. No other cast. The neighbor is a Japanese woman in her early sixties
+    with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Tight clue frame: a crisp
+    palm-sized scarlet radio corner protrudes just to the right of the large blue book. The white shelf makes
+    the small shape easy to distinguish; keep neighbor’s eyes in profile. Only the figures named in this shot
+    appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural
+    foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters: *id001
+    location: an older neighbor’s living room
+    time: quiet afternoon before the typhoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Older neighbor with a silver-streaked bob and olive scarf, without coat. Cream table, glass of water, shut
+      window to the left, waist-high white bookshelf at right. One palm-size scarlet portable radio and one large
+      blue book. The radio starts tucked behind the right edge of the upright blue book and later returns to the
+      table. No other cast.
+    carry_over:
+    - 藍書旁露出一小角紅色，女士看向那裡。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 本
+      romaji: Hon
+      reading: ほん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: もの
+      romaji: mono
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: ほんのそばにあかいものがみえます。
+    romaji: Hon no soba ni akai mono ga miemasu.
+    translation_zh_tw: 書的旁邊露出一點紅色。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 棚
+      romaji: Tana
+      reading: たな
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: ですから、
+      romaji: desukara,
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: もの
+      romaji: mono
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: たなはしろいですから、あかいものがみえます。
+    romaji: Tana wa shiroi desukara, akai mono ga miemasu.
+    translation_zh_tw: 架子是白色的，能看見紅色的東西。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: おんなのひとはほんをとります。
+    romaji: Onna no hito wa hon o torimasu.
+    translation_zh_tw: 女士拿起那本書。
+- id: s06
+  image: images/0503/s06.webp
+  visual_zh_tw: 女士挪開書，紅色收音機完整露出。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Older neighbor with a silver-streaked bob and olive scarf, without
+    coat. Cream table, glass of water, shut window to the left, waist-high white bookshelf at right. One palm-size
+    scarlet portable radio and one large blue book. The radio starts tucked behind the right edge of the upright
+    blue book and later returns to the table. No other cast. The neighbor is a Japanese woman in her early sixties
+    with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Same clue angle after
+    neighbor moves the blue book a handspan left. A single red radio with round speaker grille and small tuning
+    dial is now fully visible on the white shelf. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: an older neighbor’s living room
+    time: quiet afternoon before the typhoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Older neighbor with a silver-streaked bob and olive scarf, without coat. Cream table, glass of water, shut
+      window to the left, waist-high white bookshelf at right. One palm-size scarlet portable radio and one large
+      blue book. The radio starts tucked behind the right edge of the upright blue book and later returns to the
+      table. No other cast.
+    carry_over:
+    - 女士挪開書，紅色收音機完整露出。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: あ、
+      romaji: A,
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: ラジオ
+      romaji: rajio
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あ、あかいラジオです。
+    romaji: A, akai rajio desu.
+    translation_zh_tw: 啊，是紅色收音機。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ラジオ
+      romaji: rajio
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見つけます。
+      romaji: mitsukemasu.
+      reading: みつけます
+    spoken: おんなのひとはラジオをみつけます。
+    romaji: Onna no hito wa rajio o mitsukemasu.
+    translation_zh_tw: 女士找到收音機了。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 昨日、
+      romaji: Kinō,
+      reading: きのう
+      space_after: true
+    - text: そこ
+      romaji: soko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きました。
+      romaji: okimashita.
+      reading: おきました
+    spoken: きのう、そこにおきました。
+    romaji: Kinō, soko ni okimashita.
+    translation_zh_tw: 昨天就是她自己放在那裡的。
+- id: s07
+  image: images/0503/s07.webp
+  visual_zh_tw: 女士拿著收音機回到桌旁，把它放在水杯旁邊。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Older neighbor with a silver-streaked bob and olive scarf, without
+    coat. Cream table, glass of water, shut window to the left, waist-high white bookshelf at right. One palm-size
+    scarlet portable radio and one large blue book. The radio starts tucked behind the right edge of the upright
+    blue book and later returns to the table. No other cast. The neighbor is a Japanese woman in her early sixties
+    with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Neighbor returns to the
+    original table and rests red radio by the glass, with shelf visible beyond her. Blue book stays upright but
+    displaced a little to the left. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.
+  continuity:
+    characters: *id001
+    location: an older neighbor’s living room
+    time: quiet afternoon before the typhoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Older neighbor with a silver-streaked bob and olive scarf, without coat. Cream table, glass of water, shut
+      window to the left, waist-high white bookshelf at right. One palm-size scarlet portable radio and one large
+      blue book. The radio starts tucked behind the right edge of the upright blue book and later returns to the
+      table. No other cast.
+    carry_over:
+    - 女士拿著收音機回到桌旁，把它放在水杯旁邊。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ラジオ
+      romaji: Rajio
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 戻ります。
+      romaji: modorimasu.
+      reading: もどります
+    spoken: ラジオをもって、つくえにもどります。
+    romaji: Rajio o motte, tsukue ni modorimasu.
+    translation_zh_tw: 她拿著收音機回到桌邊。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ラジオ
+      romaji: rajio
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: みずのそばにラジオをおきます。
+    romaji: Mizu no soba ni rajio o okimasu.
+    translation_zh_tw: 她把收音機放在水旁邊。
+- id: s08
+  image: images/0503/s08.webp
+  visual_zh_tw: 鄰居坐回原位，就著關好的窗戶聽收音機。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Older neighbor with a silver-streaked bob and olive scarf, without
+    coat. Cream table, glass of water, shut window to the left, waist-high white bookshelf at right. One palm-size
+    scarlet portable radio and one large blue book. The radio starts tucked behind the right edge of the upright
+    blue book and later returns to the table. No other cast. The neighbor is a Japanese woman in her early sixties
+    with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Closing repeat of opening
+    view, same glass and shut window, now red radio visibly occupies the clear patch. Neighbor sits down to listen
+    and rests hands calmly. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters: *id001
+    location: an older neighbor’s living room
+    time: quiet afternoon before the typhoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Older neighbor with a silver-streaked bob and olive scarf, without coat. Cream table, glass of water, shut
+      window to the left, waist-high white bookshelf at right. One palm-size scarlet portable radio and one large
+      blue book. The radio starts tucked behind the right edge of the upright blue book and later returns to the
+      table. No other cast.
+    carry_over:
+    - 鄰居坐回原位，就著關好的窗戶聽收音機。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 台風
+      romaji: Taifū
+      reading: たいふう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 日
+      romaji: hi
+      reading: ひ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 天気
+      romaji: tenki
+      reading: てんき
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 心配
+      romaji: shinpai
+      reading: しんぱい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: たいふうのひはてんきがしんぱいです。
+    romaji: Taifū no hi wa tenki ga shinpai desu.
+    translation_zh_tw: 颱風天，她總是掛心天氣。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 心配
+      romaji: Shinpai
+      reading: しんぱい
+      space_after: true
+    - text: ですから、
+      romaji: desukara,
+      space_after: true
+    - text: ラジオ
+      romaji: rajio
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: しんぱいですから、ラジオをききます。
+    romaji: Shinpai desukara, rajio o kikimasu.
+    translation_zh_tw: 因為擔心，她聽起收音機。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 座って、
+      romaji: Suwatte,
+      reading: すわって
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: すわって、まどのそとをみます。
+    romaji: Suwatte, mado no soto o mimasu.
+    translation_zh_tw: 她坐下，看看窗外。
