@@ -65,7 +65,7 @@ safe area. A different hash at an already registered logical path is a collision
   failed images, or adjust the framing if the issue comes from the render, then check the new image
   and its rendered frames before release.
 
-Use Level 0A reader 0187 as a regression example. In source scene `s02`, the paving appears to
-cut across the standing character's coat and lower body. The reported video image numbers are 2,
-8, and 9. When checking those images, match the video frames to the source scene IDs using the
+Use scenes 2, 4, and 6 of Level 0A reader 0187 as regression examples. In `s02` and `s06`, the
+paving appears to cut across the character's coat and lower body. In `s04`, check where the torso
+meets the stone counter and whether the counter clearly sits in front of the character. See the
 [storyboard](../../books/level-0a/batch-0019/0187-kouban-kouban-e-ikimashou/storyboard.yaml).
