@@ -10,11 +10,12 @@
 | 0516–0520 | 17:51 | [日文](0516-0520/ja.srt) · [繁中](0516-0520/zh-TW.srt) | [章節](0516-0520/chapters.txt) | [SHA-256](0516-0520/verification.json) |
 | 0521–0525 | 18:10 | [日文](0521-0525/ja.srt) · [繁中](0521-0525/zh-TW.srt) | [章節](0521-0525/chapters.txt) | [SHA-256](0521-0525/verification.json) |
 | 0526–0530 | 18:51 | [日文](0526-0530/ja.srt) · [繁中](0526-0530/zh-TW.srt) | [章節](0526-0530/chapters.txt) | [SHA-256](0526-0530/verification.json) |
+| 0531–0535 | 18:37 | [日文](0531-0535/ja.srt) · [繁中](0531-0535/zh-TW.srt) | [章節](0531-0535/chapters.txt) | [SHA-256](0531-0535/verification.json) |
 | 0536–0540 | 19:11 | [日文](0536-0540/ja.srt) · [繁中](0536-0540/zh-TW.srt) | [章節](0536-0540/chapters.txt) | [SHA-256](0536-0540/verification.json) |
 | 0541–0545 | 16:12 | [日文](0541-0545/ja.srt) · [繁中](0541-0545/zh-TW.srt) | [章節](0541-0545/chapters.txt) | [SHA-256](0541-0545/verification.json) |
 | 0546–0550 | 16:29 | [日文](0546-0550/ja.srt) · [繁中](0546-0550/zh-TW.srt) | [章節](0546-0550/chapters.txt) | [SHA-256](0546-0550/verification.json) |
 
-共 9 部，收錄 45 冊。
+共 10 部，收錄 50 冊。
 
 [讀本目錄](../../books/index/0501-0600.md) · [合輯總目錄](../README.md)
 
