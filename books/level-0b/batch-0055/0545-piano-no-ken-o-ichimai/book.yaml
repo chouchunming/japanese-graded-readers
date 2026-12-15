@@ -1,0 +1,935 @@
+schema_version: 3
+id: '0545'
+batch: batch-0055
+level: 0B
+slug: piano-no-ken-o-ichimai
+title: ピアノの 券を 一枚
+summary_zh_tw: 表演廳同一天有鋼琴和小提琴兩場短演出。售票人員讓來客比較兩份節目單；來客選下午那場鋼琴演出，拿票入座，親耳聽到琴聲。
+speakers:
+- narrator
+vocabulary:
+- surface: 席
+  lemma: 席
+  reading: せき
+  romaji: seki
+  translation_zh_tw: 座位
+  scene_id: s07
+  spans:
+  - text: 席
+    romaji: seki
+    reading: せき
+- surface: 音楽
+  lemma: 音楽
+  reading: おんがく
+  romaji: ongaku
+  translation_zh_tw: 音樂
+  scene_id: s01
+  spans:
+  - text: 音楽
+    romaji: ongaku
+    reading: おんがく
+- surface: プログラム
+  lemma: プログラム
+  reading: プログラム
+  romaji: puroguramu
+  translation_zh_tw: 節目單
+  scene_id: s02
+  spans:
+  - text: プログラム
+    romaji: puroguramu
+- surface: 見ます
+  lemma: 見る
+  reading: みます
+  romaji: mimasu
+  translation_zh_tw: 看
+  scene_id: s03
+  spans:
+  - text: 見ます
+    romaji: mimasu
+    reading: みます
+- surface: 券
+  lemma: 券
+  reading: けん
+  romaji: ken
+  translation_zh_tw: 票券
+  scene_id: s06
+  spans:
+  - text: 券
+    romaji: ken
+    reading: けん
+- surface: ピアノ
+  lemma: ピアノ
+  reading: ピアノ
+  romaji: piano
+  translation_zh_tw: 鋼琴
+  scene_id: s03
+  spans:
+  - text: ピアノ
+    romaji: piano
+lexical_exceptions:
+- lemma: 席
+  reason: 來客根據票號在紫色椅排找到位置。
+  supporting_scene_ids:
+  - s07
+  - s08
+- lemma: プログラム
+  reason: 兩份節目單靠插圖區別，來客帶走鋼琴那份。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: ピアノ
+  reason: 藍色封面印有黑色鋼琴，選定後的舞台上有實際的同類樂器。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+  - s06
+  - s08
+- lemma: バイオリン
+  reason: 米色紙本的封面印有小提琴。
+  supporting_scene_ids:
+  - s03
+  - s04
+- lemma: 客
+  reason: 短捲髮來客先在櫃檯選節目，再進廳聽音樂。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 係
+  reason: 穿制服的售票人員擺出兩份節目單並交票。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s05
+  - s06
+- lemma: 午後
+  reason: 鋼琴場次標示太陽和兩點，小提琴場次則標示月亮和七點。
+  supporting_scene_ids:
+  - s04
+  - s05
+scenes:
+- id: s01
+  image: images/0545/s01.webp
+  visual_zh_tw: 穿苔綠外套的來客在售票櫃檯等候，服務人員抬頭招呼。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One ticket kiosk with pale wood counter. Two illustrated program
+    booklets only: blue booklet with black grand piano for afternoon and cream booklet with plum violin for evening.
+    The one blue program and one cream piano ticket go with visitor, cream violin program stays at desk. Auditorium
+    has plum seats and low stage with acoustic grand. The hall attendant is a Japanese woman with a dark low ponytail,
+    an ivory shirt and a russet vest. The visitor is a Japanese woman with short dark wavy hair, a moss green
+    jacket and a sand-colored shoulder bag. Ticket kiosk two-shot, attendant at pale wood desk greets solitary
+    visitor in moss jacket with sand bag. Two colored corners can be seen on a shelf behind staff but no programs
+    on counter yet. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per
+    person.'
+  continuity:
+    characters:
+    - clerk
+    - visitor
+    location: small concert hall ticket desk and inside auditorium
+    time: early afternoon before the piano recital
+    character_details:
+    - The hall attendant is a Japanese woman with a dark low ponytail, an ivory shirt and a russet vest.
+    - The visitor is a Japanese woman with short dark wavy hair, a moss green jacket and a sand-colored shoulder
+      bag.
+    location_details:
+    - 'One ticket kiosk with pale wood counter. Two illustrated program booklets only: blue booklet with black
+      grand piano for afternoon and cream booklet with plum violin for evening. The one blue program and one cream
+      piano ticket go with visitor, cream violin program stays at desk. Auditorium has plum seats and low stage
+      with acoustic grand.'
+    carry_over:
+    - 穿苔綠外套的來客在售票櫃檯等候，服務人員抬頭招呼。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 客
+      romaji: Kyaku
+      reading: きゃく
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 受付
+      romaji: uketsuke
+      reading: うけつけ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: きゃくがうけつけにきます。
+    romaji: Kyaku ga uketsuke ni kimasu.
+    translation_zh_tw: 一位來客走到櫃檯。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 音楽
+      romaji: ongaku
+      reading: おんがく
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 聞きたい
+      romaji: kikitai
+      reading: ききたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きょうはおんがくをききたいです。
+    romaji: Kyō wa ongaku o kikitai desu.
+    translation_zh_tw: 她今天想聽音樂。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 係
+      romaji: Kakari
+      reading: かかり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 客
+      romaji: kyaku
+      reading: きゃく
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: かかりのひとがきゃくをみます。
+    romaji: Kakari no hito ga kyaku o mimasu.
+    translation_zh_tw: 服務人員看向來客。
+- id: s02
+  image: images/0545/s02.webp
+  visual_zh_tw: 服務人員把兩份節目單並排放在櫃檯上，一份藍色、一份米色。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One ticket kiosk with pale wood counter. Two illustrated program
+    booklets only: blue booklet with black grand piano for afternoon and cream booklet with plum violin for evening.
+    The one blue program and one cream piano ticket go with visitor, cream violin program stays at desk. Auditorium
+    has plum seats and low stage with acoustic grand. The hall attendant is a Japanese woman with a dark low ponytail,
+    an ivory shirt and a russet vest. The visitor is a Japanese woman with short dark wavy hair, a moss green
+    jacket and a sand-colored shoulder bag. Close from visitor’s side, attendant neatly lays two programs side
+    by side on light wood counter, blue on left and cream on right. First glance at clearly different color blocks.
+    Only the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower
+    42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos
+    or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - clerk
+    - visitor
+    location: small concert hall ticket desk and inside auditorium
+    time: early afternoon before the piano recital
+    character_details:
+    - The hall attendant is a Japanese woman with a dark low ponytail, an ivory shirt and a russet vest.
+    - The visitor is a Japanese woman with short dark wavy hair, a moss green jacket and a sand-colored shoulder
+      bag.
+    location_details:
+    - 'One ticket kiosk with pale wood counter. Two illustrated program booklets only: blue booklet with black
+      grand piano for afternoon and cream booklet with plum violin for evening. The one blue program and one cream
+      piano ticket go with visitor, cream violin program stays at desk. Auditorium has plum seats and low stage
+      with acoustic grand.'
+    carry_over:
+    - 服務人員把兩份節目單並排放在櫃檯上，一份藍色、一份米色。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 係
+      romaji: Kakari
+      reading: かかり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: プログラム
+      romaji: puroguramu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: かかりのひとはプログラムをふたつだします。
+    romaji: Kakari no hito wa puroguramu o futatsu dashimasu.
+    translation_zh_tw: 服務人員拿出兩份節目單。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: 並べます。
+      romaji: narabemasu.
+      reading: ならべます
+    spoken: つくえのうえにふたつならべます。
+    romaji: Tsukue no ue ni futatsu narabemasu.
+    translation_zh_tw: 她把兩份節目單並排擺在櫃檯上。
+- id: s03
+  image: images/0545/s03.webp
+  visual_zh_tw: 來客靠近看封面，左邊是黑色鋼琴，右邊是紫色小提琴。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One ticket kiosk with pale wood counter. Two illustrated program
+    booklets only: blue booklet with black grand piano for afternoon and cream booklet with plum violin for evening.
+    The one blue program and one cream piano ticket go with visitor, cream violin program stays at desk. Auditorium
+    has plum seats and low stage with acoustic grand. The hall attendant is a Japanese woman with a dark low ponytail,
+    an ivory shirt and a russet vest. The visitor is a Japanese woman with short dark wavy hair, a moss green
+    jacket and a sand-colored shoulder bag. Overhead side-by-side insert: recognizable black grand piano silhouette
+    on blue booklet and plum violin silhouette on cream booklet. Visitor’s intact index finger rests between them,
+    no extra copies. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per
+    person.'
+  continuity:
+    characters:
+    - clerk
+    - visitor
+    location: small concert hall ticket desk and inside auditorium
+    time: early afternoon before the piano recital
+    character_details:
+    - The hall attendant is a Japanese woman with a dark low ponytail, an ivory shirt and a russet vest.
+    - The visitor is a Japanese woman with short dark wavy hair, a moss green jacket and a sand-colored shoulder
+      bag.
+    location_details:
+    - 'One ticket kiosk with pale wood counter. Two illustrated program booklets only: blue booklet with black
+      grand piano for afternoon and cream booklet with plum violin for evening. The one blue program and one cream
+      piano ticket go with visitor, cream violin program stays at desk. Auditorium has plum seats and low stage
+      with acoustic grand.'
+    carry_over:
+    - 來客靠近看封面，左邊是黑色鋼琴，右邊是紫色小提琴。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 客
+      romaji: Kyaku
+      reading: きゃく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: プログラム
+      romaji: puroguramu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: きゃくはふたつのプログラムをみます。
+    romaji: Kyaku wa futatsu no puroguramu o mimasu.
+    translation_zh_tw: 來客看看兩份節目單。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: プログラム
+      romaji: puroguramu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ピアノ
+      romaji: piano
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あおいプログラムにピアノのえがあります。
+    romaji: Aoi puroguramu ni piano no e ga arimasu.
+    translation_zh_tw: 藍色節目單上有鋼琴的圖案。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: ほう
+      romaji: hō
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: バイオリン
+      romaji: baiorin
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しろいほうにはバイオリンのえがあります。
+    romaji: Shiroi hō ni wa baiorin no e ga arimasu.
+    translation_zh_tw: 淺色那份有小提琴的圖案。
+- id: s04
+  image: images/0545/s04.webp
+  visual_zh_tw: 服務人員把鋼琴節目單拉近，指給她看下午的時間。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One ticket kiosk with pale wood counter. Two illustrated program
+    booklets only: blue booklet with black grand piano for afternoon and cream booklet with plum violin for evening.
+    The one blue program and one cream piano ticket go with visitor, cream violin program stays at desk. Auditorium
+    has plum seats and low stage with acoustic grand. The hall attendant is a Japanese woman with a dark low ponytail,
+    an ivory shirt and a russet vest. The visitor is a Japanese woman with short dark wavy hair, a moss green
+    jacket and a sand-colored shoulder bag. Medium over-shoulder, attendant angles open blue program toward visitor
+    and indicates its upper row. Physical printed numeral 2 alongside tiny sun pictogram, opposite cream booklet
+    with moon pictogram and numeral 7, no other legible lettering. Only the figures named in this shot appear.
+    Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected
+    limbs, two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - clerk
+    - visitor
+    location: small concert hall ticket desk and inside auditorium
+    time: early afternoon before the piano recital
+    character_details:
+    - The hall attendant is a Japanese woman with a dark low ponytail, an ivory shirt and a russet vest.
+    - The visitor is a Japanese woman with short dark wavy hair, a moss green jacket and a sand-colored shoulder
+      bag.
+    location_details:
+    - 'One ticket kiosk with pale wood counter. Two illustrated program booklets only: blue booklet with black
+      grand piano for afternoon and cream booklet with plum violin for evening. The one blue program and one cream
+      piano ticket go with visitor, cream violin program stays at desk. Auditorium has plum seats and low stage
+      with acoustic grand.'
+    carry_over:
+    - 服務人員把鋼琴節目單拉近，指給她看下午的時間。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ピアノ
+      romaji: Piano
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 音楽
+      romaji: ongaku
+      reading: おんがく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ピアノのおんがくはごごです。
+    romaji: Piano no ongaku wa gogo desu.
+    translation_zh_tw: 鋼琴演奏在下午。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: バイオリン
+      romaji: Baiorin
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 音楽
+      romaji: ongaku
+      reading: おんがく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 夜
+      romaji: yoru
+      reading: よる
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: バイオリンのおんがくはよるです。
+    romaji: Baiorin no ongaku wa yoru desu.
+    translation_zh_tw: 小提琴演奏在晚上。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 客
+      romaji: Kyaku
+      reading: きゃく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: プログラム
+      romaji: puroguramu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: きゃくはあおいプログラムをてにとります。
+    romaji: Kyaku wa aoi puroguramu o te ni torimasu.
+    translation_zh_tw: 來客拿起藍色節目單。
+- id: s05
+  image: images/0545/s05.webp
+  visual_zh_tw: 來客把藍色節目單放到自己面前，指著鋼琴圖案做決定。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One ticket kiosk with pale wood counter. Two illustrated program
+    booklets only: blue booklet with black grand piano for afternoon and cream booklet with plum violin for evening.
+    The one blue program and one cream piano ticket go with visitor, cream violin program stays at desk. Auditorium
+    has plum seats and low stage with acoustic grand. The hall attendant is a Japanese woman with a dark low ponytail,
+    an ivory shirt and a russet vest. The visitor is a Japanese woman with short dark wavy hair, a moss green
+    jacket and a sand-colored shoulder bag. Reverse waist-up two-shot, visitor indicates blue booklet with piano
+    silhouette decisively while speaking, cream one remains on attendant’s side. Attendant reaches toward ticket
+    dispenser. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - clerk
+    - visitor
+    location: small concert hall ticket desk and inside auditorium
+    time: early afternoon before the piano recital
+    character_details:
+    - The hall attendant is a Japanese woman with a dark low ponytail, an ivory shirt and a russet vest.
+    - The visitor is a Japanese woman with short dark wavy hair, a moss green jacket and a sand-colored shoulder
+      bag.
+    location_details:
+    - 'One ticket kiosk with pale wood counter. Two illustrated program booklets only: blue booklet with black
+      grand piano for afternoon and cream booklet with plum violin for evening. The one blue program and one cream
+      piano ticket go with visitor, cream violin program stays at desk. Auditorium has plum seats and low stage
+      with acoustic grand.'
+    carry_over:
+    - 來客把藍色節目單放到自己面前，指著鋼琴圖案做決定。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 客
+      romaji: Kyaku
+      reading: きゃく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 音楽
+      romaji: ongaku
+      reading: おんがく
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選びます。
+      romaji: erabimasu.
+      reading: えらびます
+    spoken: きゃくはごごのおんがくをえらびます。
+    romaji: Kyaku wa gogo no ongaku o erabimasu.
+    translation_zh_tw: 來客選了下午的場次。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ピアノ
+      romaji: Piano
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一枚
+      romaji: ichimai
+      reading: いちまい
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ピアノのけんをいちまいください。
+    romaji: Piano no ken o ichimai kudasai.
+    translation_zh_tw: 請給我一張鋼琴演出的票。
+- id: s06
+  image: images/0545/s06.webp
+  visual_zh_tw: 服務人員交給來客一張票；藍色節目單也由來客帶走。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One ticket kiosk with pale wood counter. Two illustrated program
+    booklets only: blue booklet with black grand piano for afternoon and cream booklet with plum violin for evening.
+    The one blue program and one cream piano ticket go with visitor, cream violin program stays at desk. Auditorium
+    has plum seats and low stage with acoustic grand. The hall attendant is a Japanese woman with a dark low ponytail,
+    an ivory shirt and a russet vest. The visitor is a Japanese woman with short dark wavy hair, a moss green
+    jacket and a sand-colored shoulder bag. Counter handoff close-up with exactly one cream physical piano ticket
+    passed from attendant to visitor, one numbered 4. Visitor already holds blue program and her bag strap. Violin
+    booklet remains flat on counter behind. Only the figures named in this shot appear. Keep action, hands and
+    essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No
+    blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.'
+  continuity:
+    characters:
+    - clerk
+    - visitor
+    location: small concert hall ticket desk and inside auditorium
+    time: early afternoon before the piano recital
+    character_details:
+    - The hall attendant is a Japanese woman with a dark low ponytail, an ivory shirt and a russet vest.
+    - The visitor is a Japanese woman with short dark wavy hair, a moss green jacket and a sand-colored shoulder
+      bag.
+    location_details:
+    - 'One ticket kiosk with pale wood counter. Two illustrated program booklets only: blue booklet with black
+      grand piano for afternoon and cream booklet with plum violin for evening. The one blue program and one cream
+      piano ticket go with visitor, cream violin program stays at desk. Auditorium has plum seats and low stage
+      with acoustic grand.'
+    carry_over:
+    - 服務人員交給來客一張票；藍色節目單也由來客帶走。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 係
+      romaji: Kakari
+      reading: かかり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一枚
+      romaji: ichimai
+      reading: いちまい
+      space_after: true
+    - text: 渡します。
+      romaji: watashimasu.
+      reading: わたします
+    spoken: かかりのひとはけんをいちまいわたします。
+    romaji: Kakari no hito wa ken o ichimai watashimasu.
+    translation_zh_tw: 服務人員交給她一張票。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 客
+      romaji: Kyaku
+      reading: きゃく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: プログラム
+      romaji: puroguramu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: きゃくはけんとあおいプログラムをもって、なかにはいります。
+    romaji: Kyaku wa ken to aoi puroguramu o motte, naka ni hairimasu.
+    translation_zh_tw: 來客拿著票和藍色節目單，走進廳內。
+- id: s07
+  image: images/0545/s07.webp
+  visual_zh_tw: 來客看到座椅扶手上的四號，確認和票上的號碼一樣。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One ticket kiosk with pale wood counter. Two illustrated program
+    booklets only: blue booklet with black grand piano for afternoon and cream booklet with plum violin for evening.
+    The one blue program and one cream piano ticket go with visitor, cream violin program stays at desk. Auditorium
+    has plum seats and low stage with acoustic grand. The visitor is a Japanese woman with short dark wavy hair,
+    a moss green jacket and a sand-colored shoulder bag. Close view from aisle, visitor standing beside plum seat
+    with small physical 4 matching cream ticket in hand. Blue piano booklet tucked under elbow. Sparse rows. Only
+    the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42
+    percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or
+    watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - visitor
+    location: small concert hall ticket desk and inside auditorium
+    time: early afternoon before the piano recital
+    character_details:
+    - The visitor is a Japanese woman with short dark wavy hair, a moss green jacket and a sand-colored shoulder
+      bag.
+    location_details:
+    - 'One ticket kiosk with pale wood counter. Two illustrated program booklets only: blue booklet with black
+      grand piano for afternoon and cream booklet with plum violin for evening. The one blue program and one cream
+      piano ticket go with visitor, cream violin program stays at desk. Auditorium has plum seats and low stage
+      with acoustic grand.'
+    carry_over:
+    - 來客看到座椅扶手上的四號，確認和票上的號碼一樣。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 客
+      romaji: Kyaku
+      reading: きゃく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 番号
+      romaji: bangō
+      reading: ばんごう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: きゃくはけんのばんごうをみます。
+    romaji: Kyaku wa ken no bangō o mimasu.
+    translation_zh_tw: 來客看票上的號碼。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 同じ
+      romaji: Onaji
+      reading: おなじ
+      space_after: true
+    - text: 番号
+      romaji: bangō
+      reading: ばんごう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: おなじばんごうのせきにすわります。
+    romaji: Onaji bangō no seki ni suwarimasu.
+    translation_zh_tw: 她在相同號碼的座位坐下。
+- id: s08
+  image: images/0545/s08.webp
+  visual_zh_tw: 鋼琴手開始演奏，來客坐在四號座位抬頭聆聽。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One ticket kiosk with pale wood counter. Two illustrated program
+    booklets only: blue booklet with black grand piano for afternoon and cream booklet with plum violin for evening.
+    The one blue program and one cream piano ticket go with visitor, cream violin program stays at desk. Auditorium
+    has plum seats and low stage with acoustic grand. The visitor is a Japanese woman with short dark wavy hair,
+    a moss green jacket and a sand-colored shoulder bag. The pianist is a Japanese woman with dark hair pinned
+    up, a slate-blue blouse and black trousers. Closing concert perspective from behind the selected plum seat.
+    Visitor with blue program on lap watches pianist’s hands at grand under soft stage lamp. Only the figures
+    named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with
+    full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic
+    anatomically connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - visitor
+    - pianist
+    location: small concert hall ticket desk and inside auditorium
+    time: early afternoon before the piano recital
+    character_details:
+    - The visitor is a Japanese woman with short dark wavy hair, a moss green jacket and a sand-colored shoulder
+      bag.
+    - The pianist is a Japanese woman with dark hair pinned up, a slate-blue blouse and black trousers.
+    location_details:
+    - 'One ticket kiosk with pale wood counter. Two illustrated program booklets only: blue booklet with black
+      grand piano for afternoon and cream booklet with plum violin for evening. The one blue program and one cream
+      piano ticket go with visitor, cream violin program stays at desk. Auditorium has plum seats and low stage
+      with acoustic grand.'
+    carry_over:
+    - 鋼琴手開始演奏，來客坐在四號座位抬頭聆聽。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ピアノ
+      romaji: Piano
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 音楽
+      romaji: ongaku
+      reading: おんがく
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 始まります。
+      romaji: hajimarimasu.
+      reading: はじまります
+    spoken: ピアノのおんがくがはじまります。
+    romaji: Piano no ongaku ga hajimarimasu.
+    translation_zh_tw: 鋼琴演奏開始了。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 客
+      romaji: Kyaku
+      reading: きゃく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 音楽
+      romaji: ongaku
+      reading: おんがく
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: きゃくはせきでおんがくをききます。
+    romaji: Kyaku wa seki de ongaku o kikimasu.
+    translation_zh_tw: 來客在座位上聽音樂。

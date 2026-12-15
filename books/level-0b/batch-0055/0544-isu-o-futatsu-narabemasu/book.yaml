@@ -1,0 +1,832 @@
+schema_version: 3
+id: '0544'
+batch: batch-0055
+level: 0B
+slug: isu-o-futatsu-narabemasu
+title: 椅子を 二つ 並べます
+summary_zh_tw: 小型音樂會前，健在表演廳第一排加放兩張椅子，每張放一份節目單。演奏結束後，他收回椅子，讓前方的空間恢復原樣。
+speakers:
+- narrator
+vocabulary:
+- surface: 席
+  lemma: 席
+  reading: せき
+  romaji: seki
+  translation_zh_tw: 座位
+  scene_id: s01
+  spans:
+  - text: 席
+    romaji: seki
+    reading: せき
+- surface: 音楽
+  lemma: 音楽
+  reading: おんがく
+  romaji: ongaku
+  translation_zh_tw: 音樂
+  scene_id: s06
+  spans:
+  - text: 音楽
+    romaji: ongaku
+    reading: おんがく
+- surface: プログラム
+  lemma: プログラム
+  reading: プログラム
+  romaji: puroguramu
+  translation_zh_tw: 節目單
+  scene_id: s05
+  spans:
+  - text: プログラム
+    romaji: puroguramu
+- surface: 見ます
+  lemma: 見る
+  reading: みます
+  romaji: mimasu
+  translation_zh_tw: 看
+  scene_id: s01
+  spans:
+  - text: 見ます
+    romaji: mimasu
+    reading: みます
+- surface: 椅子
+  lemma: 椅子
+  reading: いす
+  romaji: isu
+  translation_zh_tw: 椅子
+  scene_id: s02
+  spans:
+  - text: 椅子
+    romaji: isu
+    reading: いす
+- surface: 二つ
+  lemma: 二つ
+  reading: ふたつ
+  romaji: futatsu
+  translation_zh_tw: 兩個
+  scene_id: s03
+  spans:
+  - text: 二つ
+    romaji: futatsu
+    reading: ふたつ
+lexical_exceptions:
+- lemma: 席
+  reason: 第一排多出來的兩張赭紅座椅，兩場次前後置放位置一致。
+  supporting_scene_ids:
+  - s01
+  - s04
+  - s05
+  - s06
+  - s07
+- lemma: プログラム
+  reason: 兩張赭紅椅各放一份藍色節目單。
+  supporting_scene_ids:
+  - s05
+- lemma: ホール
+  reason: 同一個小表演廳有表演區和清楚可見的座椅。
+  supporting_scene_ids:
+  - s01
+  - s08
+- lemma: 客
+  reason: 演奏時有兩位聽眾坐在新擺的椅子上。
+  supporting_scene_ids:
+  - s06
+- lemma: 通路
+  reason: 兩張紅椅並排後，旁邊仍留有清楚的走道。
+  supporting_scene_ids:
+  - s04
+  - s06
+scenes:
+- id: s01
+  image: images/0544/s01.webp
+  visual_zh_tw: 健走進小表演廳，看見鼠尾草色的椅排前還有一塊空地。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Small acoustic hall with a fixed row of four sage chairs behind ample
+    front space. Two matching rust-colored stackable chairs are the only chairs Ken moves. Two plain azure program
+    booklets, black piano silhouette on cover; one low stage with a piano. Keep broad side aisle free of added
+    furniture. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark
+    trousers and a burnt-orange backpack. Wide opening from bright concert hall entrance. Ken stands near the
+    empty front floor looking at the restrained group of sage chairs behind it. Stage piano barely visible. Only
+    the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42
+    percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or
+    watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: small community concert hall and side equipment room
+    time: afternoon from setup to after the recital
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Small acoustic hall with a fixed row of four sage chairs behind ample front space. Two matching rust-colored
+      stackable chairs are the only chairs Ken moves. Two plain azure program booklets, black piano silhouette
+      on cover; one low stage with a piano. Keep broad side aisle free of added furniture.
+    carry_over:
+    - 健走進小表演廳，看見鼠尾草色的椅排前還有一塊空地。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ホール
+      romaji: hōru
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: ケンはホールにはいります。
+    romaji: Ken wa hōru ni hairimasu.
+    translation_zh_tw: 健走進表演廳。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: まえのせきをみます。
+    romaji: Mae no seki o mimasu.
+    translation_zh_tw: 他看看前面的座位區。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 椅子
+      romaji: Isu
+      reading: いす
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 置く
+      romaji: oku
+      reading: おく
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いすをおくところがあります。
+    romaji: Isu o oku tokoro ga arimasu.
+    translation_zh_tw: 前面還有可以放椅子的空間。
+- id: s02
+  image: images/0544/s02.webp
+  visual_zh_tw: 側邊小房間內，兩張赭紅椅並排等著搬出去。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Small acoustic hall with a fixed row of four sage chairs behind ample
+    front space. Two matching rust-colored stackable chairs are the only chairs Ken moves. Two plain azure program
+    booklets, black piano silhouette on cover; one low stage with a piano. Keep broad side aisle free of added
+    furniture. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark
+    trousers and a burnt-orange backpack. From side equipment room doorway, Ken stands by exactly two matching
+    rust-colored stackable chairs parked side by side against bare wall. No unattended extra objects. Only the
+    figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent,
+    with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks.
+    Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: small community concert hall and side equipment room
+    time: afternoon from setup to after the recital
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Small acoustic hall with a fixed row of four sage chairs behind ample front space. Two matching rust-colored
+      stackable chairs are the only chairs Ken moves. Two plain azure program booklets, black piano silhouette
+      on cover; one low stage with a piano. Keep broad side aisle free of added furniture.
+    carry_over:
+    - 側邊小房間內，兩張赭紅椅並排等著搬出去。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはちいさいへやへいきます。
+    romaji: Ken wa chiisai heya e ikimasu.
+    translation_zh_tw: 健走進側邊小房間。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あかいいすがふたつあります。
+    romaji: Akai isu ga futatsu arimasu.
+    translation_zh_tw: 裡面有兩張紅椅子。
+- id: s03
+  image: images/0544/s03.webp
+  visual_zh_tw: 健搬第一張紅椅走出側門，另一張還在備品室。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Small acoustic hall with a fixed row of four sage chairs behind ample
+    front space. Two matching rust-colored stackable chairs are the only chairs Ken moves. Two plain azure program
+    booklets, black piano silhouette on cover; one low stage with a piano. Keep broad side aisle free of added
+    furniture. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark
+    trousers and a burnt-orange backpack. Side action angle, Ken holds one rust chair with both hands at mid-body,
+    safely free of door edge. Exactly one matching chair remains inside the small room. Body and chair parts anatomically
+    coherent. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: small community concert hall and side equipment room
+    time: afternoon from setup to after the recital
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Small acoustic hall with a fixed row of four sage chairs behind ample front space. Two matching rust-colored
+      stackable chairs are the only chairs Ken moves. Two plain azure program booklets, black piano silhouette
+      on cover; one low stage with a piano. Keep broad side aisle free of added furniture.
+    carry_over:
+    - 健搬第一張紅椅走出側門，另一張還在備品室。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: ケンはいすをひとつもちます。
+    romaji: Ken wa isu o hitotsu mochimasu.
+    translation_zh_tw: 健搬起一張椅子。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: まえにひとつおきます。
+    romaji: Mae ni hitotsu okimasu.
+    translation_zh_tw: 他在前面放一張。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: もうひとつももってきます。
+    romaji: Mō hitotsu mo motte kimasu.
+    translation_zh_tw: 他再把另一張搬過來。
+- id: s04
+  image: images/0544/s04.webp
+  visual_zh_tw: 兩張紅椅在第一排並列，健用眼睛確認旁邊留有走道。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Small acoustic hall with a fixed row of four sage chairs behind ample
+    front space. Two matching rust-colored stackable chairs are the only chairs Ken moves. Two plain azure program
+    booklets, black piano silhouette on cover; one low stage with a piano. Keep broad side aisle free of added
+    furniture. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark
+    trousers and a burnt-orange backpack. High front-row composition with exactly two rust chairs arranged next
+    to each other on open floor, both face stage; Ken aligns second chair while leaving ample aisle at side and
+    fixed sage row clearly behind. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: small community concert hall and side equipment room
+    time: afternoon from setup to after the recital
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Small acoustic hall with a fixed row of four sage chairs behind ample front space. Two matching rust-colored
+      stackable chairs are the only chairs Ken moves. Two plain azure program booklets, black piano silhouette
+      on cover; one low stage with a piano. Keep broad side aisle free of added furniture.
+    carry_over:
+    - 兩張紅椅在第一排並列，健用眼睛確認旁邊留有走道。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: 並べます。
+      romaji: narabemasu.
+      reading: ならべます
+    spoken: ケンはいすをふたつならべます。
+    romaji: Ken wa isu o futatsu narabemasu.
+    translation_zh_tw: 健把兩張椅子排好。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 席
+      romaji: Seki
+      reading: せき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: せきのそばをみます。
+    romaji: Seki no soba o mimasu.
+    translation_zh_tw: 他看看座位旁邊。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: そば
+      romaji: Soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 通路
+      romaji: tsūro
+      reading: つうろ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: そばにつうろがあります。
+    romaji: Soba ni tsūro ga arimasu.
+    translation_zh_tw: 旁邊留有走道。
+- id: s05
+  image: images/0544/s05.webp
+  visual_zh_tw: 健把藍色節目單放在紅椅坐墊上，一張椅子一份。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Small acoustic hall with a fixed row of four sage chairs behind ample
+    front space. Two matching rust-colored stackable chairs are the only chairs Ken moves. Two plain azure program
+    booklets, black piano silhouette on cover; one low stage with a piano. Keep broad side aisle free of added
+    furniture. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark
+    trousers and a burnt-orange backpack. Tight overhead angle of only the two rust seats. Ken sets the second
+    azure booklet onto a seat while the first rests flat on adjacent seat. Both are identical printed covers with
+    one small piano silhouette. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters:
+    - ken
+    location: small community concert hall and side equipment room
+    time: afternoon from setup to after the recital
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Small acoustic hall with a fixed row of four sage chairs behind ample front space. Two matching rust-colored
+      stackable chairs are the only chairs Ken moves. Two plain azure program booklets, black piano silhouette
+      on cover; one low stage with a piano. Keep broad side aisle free of added furniture.
+    carry_over:
+    - 健把藍色節目單放在紅椅坐墊上，一張椅子一份。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: プログラム
+      romaji: puroguramu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: ケンはプログラムをふたつもってきます。
+    romaji: Ken wa puroguramu o futatsu motte kimasu.
+    translation_zh_tw: 健拿來兩份節目單。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 一つ
+      romaji: Hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: ひとつのせきにひとつおきます。
+    romaji: Hitotsu no seki ni hitotsu okimasu.
+    translation_zh_tw: 每個座位放一份。
+- id: s06
+  image: images/0544/s06.webp
+  visual_zh_tw: 兩位聽眾坐在紅椅上，健從側邊看向亮起暖燈的舞台。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Small acoustic hall with a fixed row of four sage chairs behind ample
+    front space. Two matching rust-colored stackable chairs are the only chairs Ken moves. Two plain azure program
+    booklets, black piano silhouette on cover; one low stage with a piano. Keep broad side aisle free of added
+    furniture. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark
+    trousers and a burnt-orange backpack. Wide from behind the two rust chairs now occupied by two quiet audience
+    members seen from behind. Stage softly lit, acoustic piano in use; Ken stands by the clear side aisle, no
+    additional character foreground. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: small community concert hall and side equipment room
+    time: afternoon from setup to after the recital
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Small acoustic hall with a fixed row of four sage chairs behind ample front space. Two matching rust-colored
+      stackable chairs are the only chairs Ken moves. Two plain azure program booklets, black piano silhouette
+      on cover; one low stage with a piano. Keep broad side aisle free of added furniture.
+    carry_over:
+    - 兩位聽眾坐在紅椅上，健從側邊看向亮起暖燈的舞台。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 客
+      romaji: Kyaku
+      reading: きゃく
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: きゃくがせきにすわります。
+    romaji: Kyaku ga seki ni suwarimasu.
+    translation_zh_tw: 聽眾在座位上坐好。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 音楽
+      romaji: Ongaku
+      reading: おんがく
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 始まります。
+      romaji: hajimarimasu.
+      reading: はじまります
+    spoken: おんがくがはじまります。
+    romaji: Ongaku ga hajimarimasu.
+    translation_zh_tw: 音樂開始了。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 通路
+      romaji: tsūro
+      reading: つうろ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 音楽
+      romaji: ongaku
+      reading: おんがく
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: ケンはつうろのそばでおんがくをききます。
+    romaji: Ken wa tsūro no soba de ongaku o kikimasu.
+    translation_zh_tw: 健在走道旁聽音樂。
+- id: s07
+  image: images/0544/s07.webp
+  visual_zh_tw: 演出後，兩張紅椅空了，健把其中一張搬回側門。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Small acoustic hall with a fixed row of four sage chairs behind ample
+    front space. Two matching rust-colored stackable chairs are the only chairs Ken moves. Two plain azure program
+    booklets, black piano silhouette on cover; one low stage with a piano. Keep broad side aisle free of added
+    furniture. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark
+    trousers and a burnt-orange backpack. Later angled view along aisle, audience has gone and both program booklets
+    were taken. Ken carefully carries one of the rust chairs toward open side door while the other is still in
+    temporary place. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per
+    person.
+  continuity:
+    characters:
+    - ken
+    location: small community concert hall and side equipment room
+    time: afternoon from setup to after the recital
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Small acoustic hall with a fixed row of four sage chairs behind ample front space. Two matching rust-colored
+      stackable chairs are the only chairs Ken moves. Two plain azure program booklets, black piano silhouette
+      on cover; one low stage with a piano. Keep broad side aisle free of added furniture.
+    carry_over:
+    - 演出後，兩張紅椅空了，健把其中一張搬回側門。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 音楽
+      romaji: Ongaku
+      reading: おんがく
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 終わって、
+      romaji: owatte,
+      reading: おわって
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: いません。
+      romaji: imasen.
+    spoken: おんがくがおわって、せきにひとがいません。
+    romaji: Ongaku ga owatte, seki ni hito ga imasen.
+    translation_zh_tw: 演出結束，座位上已經沒有人。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: ずつ
+      romaji: zutsu
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: ケンはいすをひとつずつもちます。
+    romaji: Ken wa isu o hitotsu zutsu mochimasu.
+    translation_zh_tw: 健一次搬一張椅子。
+- id: s08
+  image: images/0544/s08.webp
+  visual_zh_tw: 健把兩張紅椅搬回小房間，第一排前方重新空出來。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Small acoustic hall with a fixed row of four sage chairs behind ample
+    front space. Two matching rust-colored stackable chairs are the only chairs Ken moves. Two plain azure program
+    booklets, black piano silhouette on cover; one low stage with a piano. Keep broad side aisle free of added
+    furniture. Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark
+    trousers and a burnt-orange backpack. Concluding shot from equipment room into hall, both rust chairs are
+    parked side by side back in storage, open front floor beyond doorway restored, Ken glances at the hall from
+    threshold. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: small community concert hall and side equipment room
+    time: afternoon from setup to after the recital
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt, dark trousers
+      and a burnt-orange backpack.
+    location_details:
+    - Small acoustic hall with a fixed row of four sage chairs behind ample front space. Two matching rust-colored
+      stackable chairs are the only chairs Ken moves. Two plain azure program booklets, black piano silhouette
+      on cover; one low stage with a piano. Keep broad side aisle free of added furniture.
+    carry_over:
+    - 健把兩張紅椅搬回小房間，第一排前方重新空出來。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二つ、
+      romaji: futatsu,
+      reading: ふたつ
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 戻します。
+      romaji: modoshimasu.
+      reading: もどします
+    spoken: ケンはいすをふたつ、へやにもどします。
+    romaji: Ken wa isu o futatsu, heya ni modoshimasu.
+    translation_zh_tw: 健把兩張椅子搬回小房間。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: まえにあかいいすはありません。
+    romaji: Mae ni akai isu wa arimasen.
+    translation_zh_tw: 前面已經沒有紅椅子了。

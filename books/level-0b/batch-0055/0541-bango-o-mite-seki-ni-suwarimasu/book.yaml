@@ -1,0 +1,767 @@
+schema_version: 3
+id: '0541'
+batch: batch-0055
+level: 0B
+slug: bango-o-mite-seki-ni-suwarimasu
+title: 番号を 見て、席に 座ります
+summary_zh_tw: 米娜在小表演廳拿到節目單，照著票上的號碼找到走道邊的座位。坐好後，她先看節目單確認開場演出，再把隨身物品收好，準備聽音樂。
+speakers:
+- narrator
+vocabulary:
+- surface: 席
+  lemma: 席
+  reading: せき
+  romaji: seki
+  translation_zh_tw: 座位
+  scene_id: s03
+  spans:
+  - text: 席
+    romaji: seki
+    reading: せき
+- surface: 音楽
+  lemma: 音楽
+  reading: おんがく
+  romaji: ongaku
+  translation_zh_tw: 音樂
+  scene_id: s08
+  spans:
+  - text: 音楽
+    romaji: ongaku
+    reading: おんがく
+- surface: プログラム
+  lemma: プログラム
+  reading: プログラム
+  romaji: puroguramu
+  translation_zh_tw: 節目單
+  scene_id: s02
+  spans:
+  - text: プログラム
+    romaji: puroguramu
+- surface: 見ます
+  lemma: 見る
+  reading: みます
+  romaji: mimasu
+  translation_zh_tw: 看
+  scene_id: s04
+  spans:
+  - text: 見ます
+    romaji: mimasu
+    reading: みます
+- surface: 番号
+  lemma: 番号
+  reading: ばんごう
+  romaji: bangō
+  translation_zh_tw: 號碼
+  scene_id: s04
+  spans:
+  - text: 番号
+    romaji: bangō
+    reading: ばんごう
+- surface: 券
+  lemma: 券
+  reading: けん
+  romaji: ken
+  translation_zh_tw: 票券
+  scene_id: s01
+  spans:
+  - text: 券
+    romaji: ken
+    reading: けん
+lexical_exceptions:
+- lemma: 席
+  reason: 票上的號碼與走道邊椅號一致，米娜在該座位坐下。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+  - s08
+- lemma: プログラム
+  reason: 藍色節目單有明顯的鋼琴圖案，米娜在櫃檯拿取、入座後翻看。
+  supporting_scene_ids:
+  - s02
+  - s06
+  - s07
+- lemma: ピアノ
+  reason: 台上有鋼琴，亦印成節目單圖案。
+  supporting_scene_ids:
+  - s03
+  - s06
+  - s08
+- lemma: ホール
+  reason: 木色櫃檯外接有深紅座椅的表演廳。
+  supporting_scene_ids:
+  - s01
+  - s03
+scenes:
+- id: s01
+  image: images/0541/s01.webp
+  visual_zh_tw: 米娜拿著米色票券，在表演廳的木櫃檯前停下。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Oak lobby desk, burgundy padded chairs, amber wall lights, concert
+    grand on a low stage. Mina holds one cream ticket numbered 8 and one blue program with a clean piano silhouette.
+    On her row the aisle seat physically carries a small 8, with no other number necessary. Same dark brown crossbody
+    bag throughout. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair,
+    a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Establishing shot inside
+    a modest concert hall foyer. Mina approaches oak desk with one cream ticket visible in her hand, auditorium
+    entrance and soft amber sconces beyond. Only the figures named in this shot appear. Keep action, hands and
+    essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No
+    blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.
+  continuity:
+    characters:
+    - mina
+    location: local concert hall foyer and a small auditorium
+    time: early evening before a piano recital
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Oak lobby desk, burgundy padded chairs, amber wall lights, concert grand on a low stage. Mina holds one
+      cream ticket numbered 8 and one blue program with a clean piano silhouette. On her row the aisle seat physically
+      carries a small 8, with no other number necessary. Same dark brown crossbody bag throughout.
+    carry_over:
+    - 米娜拿著米色票券，在表演廳的木櫃檯前停下。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: ホール
+      romaji: hōru
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: ミナはけんをもって、ホールにきます。
+    romaji: Mina wa ken o motte, hōru ni kimasu.
+    translation_zh_tw: 米娜拿著票，來到表演廳。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 中
+      romaji: Naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入って、
+      romaji: haitte,
+      reading: はいって
+      space_after: true
+    - text: 受付
+      romaji: uketsuke
+      reading: うけつけ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: なかにはいって、うけつけへいきます。
+    romaji: Naka ni haitte, uketsuke e ikimasu.
+    translation_zh_tw: 她走進門，來到櫃檯。
+- id: s02
+  image: images/0541/s02.webp
+  visual_zh_tw: 米娜把票遞到櫃檯前，再從櫃檯上拿一張藍色節目單。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Oak lobby desk, burgundy padded chairs, amber wall lights, concert
+    grand on a low stage. Mina holds one cream ticket numbered 8 and one blue program with a clean piano silhouette.
+    On her row the aisle seat physically carries a small 8, with no other number necessary. Same dark brown crossbody
+    bag throughout. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair,
+    a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Close from opposite the desk:
+    one cream ticket placed on oak counter, Mina reaches for top blue program showing only a piano silhouette.
+    Papers remain clearly different in size and color. Only the figures named in this shot appear. Keep action,
+    hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the
+    bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs,
+    two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - mina
+    location: local concert hall foyer and a small auditorium
+    time: early evening before a piano recital
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Oak lobby desk, burgundy padded chairs, amber wall lights, concert grand on a low stage. Mina holds one
+      cream ticket numbered 8 and one blue program with a clean piano silhouette. On her row the aisle seat physically
+      carries a small 8, with no other number necessary. Same dark brown crossbody bag throughout.
+    carry_over:
+    - 米娜把票遞到櫃檯前，再從櫃檯上拿一張藍色節目單。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 受付
+      romaji: uketsuke
+      reading: うけつけ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見せます。
+      romaji: misemasu.
+      reading: みせます
+    spoken: ミナはうけつけでけんをみせます。
+    romaji: Mina wa uketsuke de ken o misemasu.
+    translation_zh_tw: 米娜在櫃檯出示票券。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: プログラム
+      romaji: Puroguramu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取って、
+      romaji: totte,
+      reading: とって
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: プログラムをとって、ドアのまえへいきます。
+    romaji: Puroguramu o totte, doa no mae e ikimasu.
+    translation_zh_tw: 她拿起節目單，走到門前。
+- id: s03
+  image: images/0541/s03.webp
+  visual_zh_tw: 她從側門走進表演廳，看到深紅座椅和台上的鋼琴。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Oak lobby desk, burgundy padded chairs, amber wall lights, concert
+    grand on a low stage. Mina holds one cream ticket numbered 8 and one blue program with a clean piano silhouette.
+    On her row the aisle seat physically carries a small 8, with no other number necessary. Same dark brown crossbody
+    bag throughout. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair,
+    a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Wide interior reveal from
+    side door. Rows of dark burgundy seats and an acoustic grand piano at the far end. Mina holding small ticket
+    and blue booklet. No usher in frame. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.
+  continuity:
+    characters:
+    - mina
+    location: local concert hall foyer and a small auditorium
+    time: early evening before a piano recital
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Oak lobby desk, burgundy padded chairs, amber wall lights, concert grand on a low stage. Mina holds one
+      cream ticket numbered 8 and one blue program with a clean piano silhouette. On her row the aisle seat physically
+      carries a small 8, with no other number necessary. Same dark brown crossbody bag throughout.
+    carry_over:
+    - 她從側門走進表演廳，看到深紅座椅和台上的鋼琴。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ドア
+      romaji: Doa
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: ドアからはいります。
+    romaji: Doa kara hairimasu.
+    translation_zh_tw: 米娜從門口走進去。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ピアノ
+      romaji: piano
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まえにピアノがあります。
+    romaji: Mae ni piano ga arimasu.
+    translation_zh_tw: 前方有一架鋼琴。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 席
+      romaji: Seki
+      reading: せき
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: たくさん
+      romaji: takusan
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: せきがたくさんあります。
+    romaji: Seki ga takusan arimasu.
+    translation_zh_tw: 裡面有很多座位。
+- id: s04
+  image: images/0541/s04.webp
+  visual_zh_tw: 米娜停在走道旁，低頭確認票上印著數字八。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Oak lobby desk, burgundy padded chairs, amber wall lights, concert
+    grand on a low stage. Mina holds one cream ticket numbered 8 and one blue program with a clean piano silhouette.
+    On her row the aisle seat physically carries a small 8, with no other number necessary. Same dark brown crossbody
+    bag throughout. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair,
+    a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. High over-the-shoulder insert
+    of Mina with the physical digit 8 on cream ticket, rows rising to either side; blue program remains under
+    one arm. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - mina
+    location: local concert hall foyer and a small auditorium
+    time: early evening before a piano recital
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Oak lobby desk, burgundy padded chairs, amber wall lights, concert grand on a low stage. Mina holds one
+      cream ticket numbered 8 and one blue program with a clean piano silhouette. On her row the aisle seat physically
+      carries a small 8, with no other number necessary. Same dark brown crossbody bag throughout.
+    carry_over:
+    - 米娜停在走道旁，低頭確認票上印著數字八。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 止まって、
+      romaji: tomatte,
+      reading: とまって
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナはとまって、けんをみます。
+    romaji: Mina wa tomatte, ken o mimasu.
+    translation_zh_tw: 米娜停下腳步，看看票券。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 券
+      romaji: Ken
+      reading: けん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 番号
+      romaji: bangō
+      reading: ばんごう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 八
+      romaji: hachi
+      reading: はち
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: けんのばんごうははちです。
+    romaji: Ken no bangō wa hachi desu.
+    translation_zh_tw: 票上的號碼是八。
+- id: s05
+  image: images/0541/s05.webp
+  visual_zh_tw: 米娜看著深紅座椅側面的銅牌，找到相同號碼，準備入座。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Oak lobby desk, burgundy padded chairs, amber wall lights, concert
+    grand on a low stage. Mina holds one cream ticket numbered 8 and one blue program with a clean piano silhouette.
+    On her row the aisle seat physically carries a small 8, with no other number necessary. Same dark brown crossbody
+    bag throughout. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair,
+    a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Side close view of aisle-end
+    burgundy chair with a single actual 8 tag, Mina holding the ticket just beside it to confirm the match. Row
+    remains aligned and wide aisle unobstructed. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.
+  continuity:
+    characters:
+    - mina
+    location: local concert hall foyer and a small auditorium
+    time: early evening before a piano recital
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Oak lobby desk, burgundy padded chairs, amber wall lights, concert grand on a low stage. Mina holds one
+      cream ticket numbered 8 and one blue program with a clean piano silhouette. On her row the aisle seat physically
+      carries a small 8, with no other number necessary. Same dark brown crossbody bag throughout.
+    carry_over:
+    - 米娜看著深紅座椅側面的銅牌，找到相同號碼，準備入座。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 席
+      romaji: Seki
+      reading: せき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 番号
+      romaji: bangō
+      reading: ばんごう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: せきにもばんごうがあります。
+    romaji: Seki ni mo bangō ga arimasu.
+    translation_zh_tw: 座位上也有號碼。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 八
+      romaji: Hachi
+      reading: はち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 番号
+      romaji: bangō
+      reading: ばんごう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見つけて、
+      romaji: mitsukete,
+      reading: みつけて
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: はちのばんごうをみつけて、すわります。
+    romaji: Hachi no bangō o mitsukete, suwarimasu.
+    translation_zh_tw: 她找到八號座位，坐了下來。
+- id: s06
+  image: images/0541/s06.webp
+  visual_zh_tw: 她坐著翻開藍封面的節目單，第一項是鋼琴演出。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Oak lobby desk, burgundy padded chairs, amber wall lights, concert
+    grand on a low stage. Mina holds one cream ticket numbered 8 and one blue program with a clean piano silhouette.
+    On her row the aisle seat physically carries a small 8, with no other number necessary. Same dark brown crossbody
+    bag throughout. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair,
+    a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. View down from Mina’s seat,
+    booklet opens naturally across her hands onto a page with a clear small piano illustration near the top; real
+    piano softly out of focus ahead. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.
+  continuity:
+    characters:
+    - mina
+    location: local concert hall foyer and a small auditorium
+    time: early evening before a piano recital
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Oak lobby desk, burgundy padded chairs, amber wall lights, concert grand on a low stage. Mina holds one
+      cream ticket numbered 8 and one blue program with a clean piano silhouette. On her row the aisle seat physically
+      carries a small 8, with no other number necessary. Same dark brown crossbody bag throughout.
+    carry_over:
+    - 她坐著翻開藍封面的節目單，第一項是鋼琴演出。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: プログラム
+      romaji: Puroguramu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けて、
+      romaji: akete,
+      reading: あけて
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: プログラムをあけて、なかをみます。
+    romaji: Puroguramu o akete, naka o mimasu.
+    translation_zh_tw: 她翻開節目單看看裡面。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: まず、
+      romaji: Mazu,
+      space_after: true
+    - text: ピアノ
+      romaji: piano
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 音楽
+      romaji: ongaku
+      reading: おんがく
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まず、ピアノのおんがくです。
+    romaji: Mazu, piano no ongaku desu.
+    translation_zh_tw: 開場先聽鋼琴演奏。
+- id: s07
+  image: images/0541/s07.webp
+  visual_zh_tw: 米娜坐著把票和藍色節目單收進深棕包，再把包放在腳邊。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Oak lobby desk, burgundy padded chairs, amber wall lights, concert
+    grand on a low stage. Mina holds one cream ticket numbered 8 and one blue program with a clean piano silhouette.
+    On her row the aisle seat physically carries a small 8, with no other number necessary. Same dark brown crossbody
+    bag throughout. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair,
+    a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Side seated shot, Mina puts
+    intact blue program and cream ticket into her crossbody bag before tucking it under her own seat, away from
+    passage. One bag and no papers remain exposed. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.
+  continuity:
+    characters:
+    - mina
+    location: local concert hall foyer and a small auditorium
+    time: early evening before a piano recital
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Oak lobby desk, burgundy padded chairs, amber wall lights, concert grand on a low stage. Mina holds one
+      cream ticket numbered 8 and one blue program with a clean piano silhouette. On her row the aisle seat physically
+      carries a small 8, with no other number necessary. Same dark brown crossbody bag throughout.
+    carry_over:
+    - 米娜坐著把票和藍色節目單收進深棕包，再把包放在腳邊。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 券
+      romaji: Ken
+      reading: けん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: プログラム
+      romaji: puroguramu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 鞄
+      romaji: kaban
+      reading: かばん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: けんとプログラムをかばんにいれます。
+    romaji: Ken to puroguramu o kaban ni iremasu.
+    translation_zh_tw: 她把票券和節目單收進包包。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 鞄
+      romaji: Kaban
+      reading: かばん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 足
+      romaji: ashi
+      reading: あし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: かばんをあしのそばにおきます。
+    romaji: Kaban o ashi no soba ni okimasu.
+    translation_zh_tw: 她把包包放在腳邊。
+- id: s08
+  image: images/0541/s08.webp
+  visual_zh_tw: 舞台燈亮起，米娜坐在走道邊的座位，抬頭聽鋼琴。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Oak lobby desk, burgundy padded chairs, amber wall lights, concert
+    grand on a low stage. Mina holds one cream ticket numbered 8 and one blue program with a clean piano silhouette.
+    On her row the aisle seat physically carries a small 8, with no other number necessary. Same dark brown crossbody
+    bag throughout. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair,
+    a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. The pianist is a Japanese
+    woman with dark hair pinned up, a slate-blue blouse and black trousers. Rear three-quarter closing from behind
+    Mina on the correct aisle seat. Amber stage lamp brightens over pianist at grand, Mina sits upright with hands
+    empty and gaze directed forward. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.
+  continuity:
+    characters:
+    - mina
+    - pianist
+    location: local concert hall foyer and a small auditorium
+    time: early evening before a piano recital
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair, a mustard cardigan
+      over an ivory shirt, navy trousers and a brown crossbody bag.
+    - The pianist is a Japanese woman with dark hair pinned up, a slate-blue blouse and black trousers.
+    location_details:
+    - Oak lobby desk, burgundy padded chairs, amber wall lights, concert grand on a low stage. Mina holds one
+      cream ticket numbered 8 and one blue program with a clean piano silhouette. On her row the aisle seat physically
+      carries a small 8, with no other number necessary. Same dark brown crossbody bag throughout.
+    carry_over:
+    - 舞台燈亮起，米娜坐在走道邊的座位，抬頭聽鋼琴。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って、
+      romaji: suwatte,
+      reading: すわって
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナはせきにすわって、まえをみます。
+    romaji: Mina wa seki ni suwatte, mae o mimasu.
+    translation_zh_tw: 米娜坐在座位上，看向前方。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: ピアノ
+      romaji: Piano
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 音楽
+      romaji: ongaku
+      reading: おんがく
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 始まります。
+      romaji: hajimarimasu.
+      reading: はじまります
+    spoken: ピアノのおんがくがはじまります。
+    romaji: Piano no ongaku ga hajimarimasu.
+    translation_zh_tw: 鋼琴演奏開始了。

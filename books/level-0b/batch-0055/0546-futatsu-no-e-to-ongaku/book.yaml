@@ -1,0 +1,843 @@
+schema_version: 3
+id: '0546'
+batch: batch-0055
+level: 0B
+slug: futatsu-no-e-to-ongaku
+title: 二つの 絵と 音楽
+summary_zh_tw: 阿姨拿到一份折起來的節目單，攤開後找到兩張圖。鼓排第一，小鈴排第二。她照圖上的順序看舞台，認出兩件輪流演奏的樂器。
+speakers:
+- narrator
+vocabulary:
+- surface: 席
+  lemma: 席
+  reading: せき
+  romaji: seki
+  translation_zh_tw: 座位
+  scene_id: s02
+  spans:
+  - text: 席
+    romaji: seki
+    reading: せき
+- surface: 音楽
+  lemma: 音楽
+  reading: おんがく
+  romaji: ongaku
+  translation_zh_tw: 音樂
+  scene_id: s06
+  spans:
+  - text: 音楽
+    romaji: ongaku
+    reading: おんがく
+- surface: プログラム
+  lemma: プログラム
+  reading: プログラム
+  romaji: puroguramu
+  translation_zh_tw: 節目單
+  scene_id: s01
+  spans:
+  - text: プログラム
+    romaji: puroguramu
+- surface: 見ます
+  lemma: 見る
+  reading: みます
+  romaji: mimasu
+  translation_zh_tw: 看
+  scene_id: s02
+  spans:
+  - text: 見ます
+    romaji: mimasu
+    reading: みます
+- surface: 絵
+  lemma: 絵
+  reading: え
+  romaji: e
+  translation_zh_tw: 圖畫
+  scene_id: s03
+  spans:
+  - text: 絵
+    romaji: e
+    reading: え
+- surface: 音
+  lemma: 音
+  reading: おと
+  romaji: oto
+  translation_zh_tw: 聲音
+  scene_id: s07
+  spans:
+  - text: 音
+    romaji: oto
+    reading: おと
+lexical_exceptions:
+- lemma: プログラム
+  reason: 同一份節目單攤開後可見兩張圖，按數字由上到下讀。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s07
+  - s08
+- lemma: 席
+  reason: 阿姨坐在前方藍色座位上翻看節目單。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s07
+  - s08
+- lemma: 女
+  reason: 繫綠圍巾的阿姨拿著節目單，按序聽演奏。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s07
+  - s08
+- lemma: 太鼓
+  reason: 上方插圖和舞台上的紅色小鼓外形一致。
+  supporting_scene_ids:
+  - s04
+  - s06
+  - s08
+- lemma: ベル
+  reason: 下方插圖和演奏者拿起的黃銅手搖鈴外形一致。
+  supporting_scene_ids:
+  - s05
+  - s07
+  - s08
+- lemma: 舞台
+  reason: 同一處淺木舞台上並列兩件樂器。
+  supporting_scene_ids:
+  - s06
+  - s07
+- lemma: 音
+  reason: 紅鼓敲擊後，演奏者拿起手搖鈴，讓兩種聲音可對照。
+  supporting_scene_ids:
+  - s07
+  - s08
+- lemma: たたく
+  reason: 演奏者手持鼓棒敲同一面紅鼓。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/0546/s01.webp
+  visual_zh_tw: 阿姨站在櫃檯前，從一疊對折的米色節目單取一份。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One folded light cream program with undecorated cover. Unfolded,
+    it has exactly two illustrated blocks in vertical order: top small red hand drum and physical digit 1, bottom
+    brass handbell and physical digit 2. Across small stage one red hand drum on stand and one brass handbell
+    on a raised side table. Hall seats are dusty blue. The neighbor is a Japanese woman in her early sixties with
+    a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Bright foyer opener. Woman
+    lifts neatly folded cream program from straight stack at reception; pale fold spine and cover visible, no
+    inner icons yet. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per
+    person.'
+  continuity:
+    characters:
+    - neighbor
+    location: community concert hall and front reception
+    time: warm early afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - 'One folded light cream program with undecorated cover. Unfolded, it has exactly two illustrated blocks
+      in vertical order: top small red hand drum and physical digit 1, bottom brass handbell and physical digit
+      2. Across small stage one red hand drum on stand and one brass handbell on a raised side table. Hall seats
+      are dusty blue.'
+    carry_over:
+    - 阿姨站在櫃檯前，從一疊對折的米色節目單取一份。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 受付
+      romaji: uketsuke
+      reading: うけつけ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: おんなのひとはうけつけにいきます。
+    romaji: Onna no hito wa uketsuke ni ikimasu.
+    translation_zh_tw: 阿姨走到櫃檯。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 受付
+      romaji: Uketsuke
+      reading: うけつけ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: プログラム
+      romaji: puroguramu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: うけつけでプログラムをひとつとります。
+    romaji: Uketsuke de puroguramu o hitotsu torimasu.
+    translation_zh_tw: 她在櫃檯拿一份節目單。
+- id: s02
+  image: images/0546/s02.webp
+  visual_zh_tw: 阿姨坐在藍色座位上，把折起來的節目單放在膝上看。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One folded light cream program with undecorated cover. Unfolded,
+    it has exactly two illustrated blocks in vertical order: top small red hand drum and physical digit 1, bottom
+    brass handbell and physical digit 2. Across small stage one red hand drum on stand and one brass handbell
+    on a raised side table. Hall seats are dusty blue. The neighbor is a Japanese woman in her early sixties with
+    a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Side auditorium view, woman
+    seated in dusty blue chair, looks at small folded program resting flat on her lap. Distant stage partially
+    hidden by seat edge. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.'
+  continuity:
+    characters:
+    - neighbor
+    location: community concert hall and front reception
+    time: warm early afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - 'One folded light cream program with undecorated cover. Unfolded, it has exactly two illustrated blocks
+      in vertical order: top small red hand drum and physical digit 1, bottom brass handbell and physical digit
+      2. Across small stage one red hand drum on stand and one brass handbell on a raised side table. Hall seats
+      are dusty blue.'
+    carry_over:
+    - 阿姨坐在藍色座位上，把折起來的節目單放在膝上看。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: おんなのひとはまえのせきにすわります。
+    romaji: Onna no hito wa mae no seki ni suwarimasu.
+    translation_zh_tw: 阿姨在前方座位坐下。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: プログラム
+      romaji: Puroguramu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 取って、
+      romaji: totte,
+      reading: とって
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: プログラムをてにとって、みます。
+    romaji: Puroguramu o te ni totte, mimasu.
+    translation_zh_tw: 她拿起節目單看。
+- id: s03
+  image: images/0546/s03.webp
+  visual_zh_tw: 阿姨攤開節目單，裡面有上下兩張圖。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One folded light cream program with undecorated cover. Unfolded,
+    it has exactly two illustrated blocks in vertical order: top small red hand drum and physical digit 1, bottom
+    brass handbell and physical digit 2. Across small stage one red hand drum on stand and one brass handbell
+    on a raised side table. Hall seats are dusty blue. The neighbor is a Japanese woman in her early sixties with
+    a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Overhead shoulder insert:
+    same cream brochure unfolded with exact two simple picture blocks, red hand drum on upper block with digit
+    1 and brass handbell on lower with digit 2. No extra script. Only the figures named in this shot appear. Keep
+    action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected
+    limbs, two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - neighbor
+    location: community concert hall and front reception
+    time: warm early afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - 'One folded light cream program with undecorated cover. Unfolded, it has exactly two illustrated blocks
+      in vertical order: top small red hand drum and physical digit 1, bottom brass handbell and physical digit
+      2. Across small stage one red hand drum on stand and one brass handbell on a raised side table. Hall seats
+      are dusty blue.'
+    carry_over:
+    - 阿姨攤開節目單，裡面有上下兩張圖。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: プログラム
+      romaji: Puroguramu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けます。
+      romaji: akemasu.
+      reading: あけます
+    spoken: プログラムをあけます。
+    romaji: Puroguramu o akemasu.
+    translation_zh_tw: 阿姨翻開節目單。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 中
+      romaji: Naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: 見つけます。
+      romaji: mitsukemasu.
+      reading: みつけます
+    spoken: なかにえをふたつみつけます。
+    romaji: Naka ni e o futatsu mitsukemasu.
+    translation_zh_tw: 她在裡面找到兩張圖。
+- id: s04
+  image: images/0546/s04.webp
+  visual_zh_tw: 她先看節目單上方的數字一和紅色鼓圖。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One folded light cream program with undecorated cover. Unfolded,
+    it has exactly two illustrated blocks in vertical order: top small red hand drum and physical digit 1, bottom
+    brass handbell and physical digit 2. Across small stage one red hand drum on stand and one brass handbell
+    on a raised side table. Hall seats are dusty blue. The neighbor is a Japanese woman in her early sixties with
+    a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Tight composition focusing
+    on the top red drum drawing and the single 1 on upper block. Woman’s finger rests clearly beside that block;
+    lower drawing is still secondary. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.'
+  continuity:
+    characters:
+    - neighbor
+    location: community concert hall and front reception
+    time: warm early afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - 'One folded light cream program with undecorated cover. Unfolded, it has exactly two illustrated blocks
+      in vertical order: top small red hand drum and physical digit 1, bottom brass handbell and physical digit
+      2. Across small stage one red hand drum on stand and one brass handbell on a raised side table. Hall seats
+      are dusty blue.'
+    carry_over:
+    - 她先看節目單上方的數字一和紅色鼓圖。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 上
+      romaji: Ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 一
+      romaji: ichi
+      reading: いち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: うえにいちがあります。
+    romaji: Ue ni ichi ga arimasu.
+    translation_zh_tw: 上方印著一。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: 太鼓
+      romaji: taiko
+      reading: たいこ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: 見つけます。
+      romaji: mitsukemasu.
+      reading: みつけます
+    spoken: あかいたいこのえをひとつみつけます。
+    romaji: Akai taiko no e o hitotsu mitsukemasu.
+    translation_zh_tw: 她在那裡找到一張紅鼓圖。
+- id: s05
+  image: images/0546/s05.webp
+  visual_zh_tw: 她把手指移到下方，看到數字二和金色手搖鈴。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One folded light cream program with undecorated cover. Unfolded,
+    it has exactly two illustrated blocks in vertical order: top small red hand drum and physical digit 1, bottom
+    brass handbell and physical digit 2. Across small stage one red hand drum on stand and one brass handbell
+    on a raised side table. Hall seats are dusty blue. The neighbor is a Japanese woman in her early sixties with
+    a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Second insert from the opposite
+    shoulder: same paper unchanged, woman moves her index finger to lower block where 2 and one recognizably shaped
+    brass handbell appear. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.'
+  continuity:
+    characters:
+    - neighbor
+    location: community concert hall and front reception
+    time: warm early afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - 'One folded light cream program with undecorated cover. Unfolded, it has exactly two illustrated blocks
+      in vertical order: top small red hand drum and physical digit 1, bottom brass handbell and physical digit
+      2. Across small stage one red hand drum on stand and one brass handbell on a raised side table. Hall seats
+      are dusty blue.'
+    carry_over:
+    - 她把手指移到下方，看到數字二和金色手搖鈴。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 下
+      romaji: Shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 二
+      romaji: ni
+      reading: に
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: したににがあります。
+    romaji: Shita ni ni ga arimasu.
+    translation_zh_tw: 下方印著二。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ベル
+      romaji: Beru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ベルのえがひとつあります。
+    romaji: Beru no e ga hitotsu arimasu.
+    translation_zh_tw: 那裡有一張鈴鐺圖。
+- id: s06
+  image: images/0546/s06.webp
+  visual_zh_tw: 台上先響起紅色小鼓，金色鈴鐺還放在桌上。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One folded light cream program with undecorated cover. Unfolded,
+    it has exactly two illustrated blocks in vertical order: top small red hand drum and physical digit 1, bottom
+    brass handbell and physical digit 2. Across small stage one red hand drum on stand and one brass handbell
+    on a raised side table. Hall seats are dusty blue. The percussion player is a Japanese woman with short dark
+    hair, a cream blouse and dark green trousers. Stage medium shot from low audience eye line. Player strikes
+    one red hand drum on stable stand, one gold handbell is resting nearby on its own raised table. Hands and
+    short drumsticks clearly visible. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.'
+  continuity:
+    characters:
+    - player
+    location: community concert hall and front reception
+    time: warm early afternoon
+    character_details:
+    - The percussion player is a Japanese woman with short dark hair, a cream blouse and dark green trousers.
+    location_details:
+    - 'One folded light cream program with undecorated cover. Unfolded, it has exactly two illustrated blocks
+      in vertical order: top small red hand drum and physical digit 1, bottom brass handbell and physical digit
+      2. Across small stage one red hand drum on stand and one brass handbell on a raised side table. Hall seats
+      are dusty blue.'
+    carry_over:
+    - 台上先響起紅色小鼓，金色鈴鐺還放在桌上。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 音楽
+      romaji: Ongaku
+      reading: おんがく
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 始まります。
+      romaji: hajimarimasu.
+      reading: はじまります
+    spoken: おんがくがはじまります。
+    romaji: Ongaku ga hajimarimasu.
+    translation_zh_tw: 演奏開始了。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 舞台
+      romaji: Butai
+      reading: ぶたい
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: 太鼓
+      romaji: taiko
+      reading: たいこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: たたきます。
+      romaji: tatakimasu.
+    spoken: ぶたいであかいたいこをたたきます。
+    romaji: Butai de akai taiko o tatakimasu.
+    translation_zh_tw: 台上先敲了紅鼓。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 太鼓
+      romaji: Taiko
+      reading: たいこ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: たいこはうえのえとおなじです。
+    romaji: Taiko wa ue no e to onaji desu.
+    translation_zh_tw: 那面鼓和上面的圖一樣。
+- id: s07
+  image: images/0546/s07.webp
+  visual_zh_tw: 阿姨隔著節目單抬頭看，演奏者正拿起金色手搖鈴。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One folded light cream program with undecorated cover. Unfolded,
+    it has exactly two illustrated blocks in vertical order: top small red hand drum and physical digit 1, bottom
+    brass handbell and physical digit 2. Across small stage one red hand drum on stand and one brass handbell
+    on a raised side table. Hall seats are dusty blue. The neighbor is a Japanese woman in her early sixties with
+    a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. The percussion player is a
+    Japanese woman with short dark hair, a cream blouse and dark green trousers. Over the woman’s shoulder, bottom
+    handbell block still readable on program held low, player lifts and gently rings actual brass bell on stage;
+    drum remains still. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per
+    person.'
+  continuity:
+    characters:
+    - neighbor
+    - player
+    location: community concert hall and front reception
+    time: warm early afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The percussion player is a Japanese woman with short dark hair, a cream blouse and dark green trousers.
+    location_details:
+    - 'One folded light cream program with undecorated cover. Unfolded, it has exactly two illustrated blocks
+      in vertical order: top small red hand drum and physical digit 1, bottom brass handbell and physical digit
+      2. Across small stage one red hand drum on stand and one brass handbell on a raised side table. Hall seats
+      are dusty blue.'
+    carry_over:
+    - 阿姨隔著節目單抬頭看，演奏者正拿起金色手搖鈴。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: おんなのひとはしたのえをみます。
+    romaji: Onna no hito wa shita no e o mimasu.
+    translation_zh_tw: 阿姨看看下方的圖。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 舞台
+      romaji: Butai
+      reading: ぶたい
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: ベル
+      romaji: beru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: ぶたいでベルのおとがします。
+    romaji: Butai de beru no oto ga shimasu.
+    translation_zh_tw: 舞台上傳來鈴聲。
+- id: s08
+  image: images/0546/s08.webp
+  visual_zh_tw: 阿姨坐在原位把節目單折起來，舞台上的鼓和鈴都看得見。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One folded light cream program with undecorated cover. Unfolded,
+    it has exactly two illustrated blocks in vertical order: top small red hand drum and physical digit 1, bottom
+    brass handbell and physical digit 2. Across small stage one red hand drum on stand and one brass handbell
+    on a raised side table. Hall seats are dusty blue. The neighbor is a Japanese woman in her early sixties with
+    a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Closing side seat shot as
+    woman gently refolds the exact program in her lap, satisfied. Both corresponding instruments are still visible
+    beyond her, slightly out of focus, no other loose paper. Only the figures named in this shot appear. Keep
+    action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected
+    limbs, two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - neighbor
+    location: community concert hall and front reception
+    time: warm early afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - 'One folded light cream program with undecorated cover. Unfolded, it has exactly two illustrated blocks
+      in vertical order: top small red hand drum and physical digit 1, bottom brass handbell and physical digit
+      2. Across small stage one red hand drum on stand and one brass handbell on a raised side table. Hall seats
+      are dusty blue.'
+    carry_over:
+    - 阿姨坐在原位把節目單折起來，舞台上的鼓和鈴都看得見。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 太鼓
+      romaji: Taiko
+      reading: たいこ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: ベル
+      romaji: beru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 聞きました。
+      romaji: kikimashita.
+      reading: ききました
+    spoken: たいこのおととベルのおとをききました。
+    romaji: Taiko no oto to beru no oto o kikimashita.
+    translation_zh_tw: 阿姨聽完了鼓聲和鈴聲。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: プログラム
+      romaji: puroguramu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 畳んで、
+      romaji: tatande,
+      reading: たたんで
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: おんなのひとはプログラムをたたんで、まえをみます。
+    romaji: Onna no hito wa puroguramu o tatande, mae o mimasu.
+    translation_zh_tw: 阿姨把節目單折好，看向前方。

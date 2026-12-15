@@ -1,0 +1,999 @@
+schema_version: 3
+id: '0534'
+batch: batch-0054
+level: 0B
+slug: ken-no-bangou-de-seki-o-sagashimasu
+title: 券の 番号で 席を 探します
+summary_zh_tw: 健用電影票上的號碼找到座位，坐下後把爆米花放在手邊。電影散場，他用紙袋帶走空紙盒，將它放入大廳的回收箱。
+speakers:
+- narrator
+vocabulary:
+- surface: 券
+  lemma: 券
+  reading: けん
+  romaji: ken
+  translation_zh_tw: 電影票
+  scene_id: s01
+  spans:
+  - text: 券
+    romaji: ken
+    reading: けん
+- surface: 席
+  lemma: 席
+  reading: せき
+  romaji: seki
+  translation_zh_tw: 座位
+  scene_id: s03
+  spans:
+  - text: 席
+    romaji: seki
+    reading: せき
+- surface: ポップコーン
+  lemma: ポップコーン
+  reading: ポップコーン
+  romaji: poppukōn
+  translation_zh_tw: 爆米花
+  scene_id: s02
+  spans:
+  - text: ポップコーン
+    romaji: poppukōn
+- surface: 使います
+  lemma: 使う
+  reading: つかいます
+  romaji: tsukaimasu
+  translation_zh_tw: 使用
+  scene_id: s06
+  spans:
+  - text: 使います
+    romaji: tsukaimasu
+    reading: つかいます
+- surface: 袋
+  lemma: 袋
+  reading: ふくろ
+  romaji: fukuro
+  translation_zh_tw: 袋子
+  scene_id: s02
+  spans:
+  - text: 袋
+    romaji: fukuro
+    reading: ふくろ
+lexical_exceptions:
+- lemma: 映画館
+  reason: 電影院大廳和影廳入口一同入鏡。
+  supporting_scene_ids:
+  - s01
+  - s08
+- lemma: ポップコーン
+  reason: 健拿著藍盒爆米花進場，散場後把空盒帶走。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s05
+  - s06
+- lemma: 席
+  reason: 票上的五號對應走道旁的一張藍椅，健看過號碼後坐下。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s06
+  - s08
+- lemma: 空
+  reason: 散場後露出已吃完的紙盒底部。
+  supporting_scene_ids:
+  - s05
+  - s06
+- lemma: 番
+  reason: 電影票和座位牌上的數字都是五。
+  supporting_scene_ids:
+  - s03
+  - s04
+- lemma: 出口
+  reason: 紙類回收箱設在通往外面的門旁。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/0534/s01.webp
+  visual_zh_tw: 健在電影院的大廳拿著電影票，準備走進影廳。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken wears olive overshirt and carries one orange backpack. One cream
+    movie ticket has seat number five. Exactly one blue popcorn box and one brown paper carrying bag. The theater
+    has blue velvet seats with modest numbered plaques. In the lobby near exit stands one clean paper collection
+    box with a large recycled-paper pictogram. No recognizable film or commercial brands. Ken is a Japanese man
+    in his early thirties with short black hair. His street outfit is a light olive overshirt, dark trousers and
+    a burnt-orange backpack. Ken inside a cinema lobby holding one ticket and looking toward the entrance, orange
+    backpack functional at his shoulder. The wood floor leads from a poster case to the theater door. Only the
+    figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent,
+    with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks.
+    Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: cinema lobby, low-lit auditorium aisle and return station
+    time: afternoon screening through early evening
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken wears olive overshirt and carries one orange backpack. One cream movie ticket has seat number five.
+      Exactly one blue popcorn box and one brown paper carrying bag. The theater has blue velvet seats with modest
+      numbered plaques. In the lobby near exit stands one clean paper collection box with a large recycled-paper
+      pictogram. No recognizable film or commercial brands.
+    carry_over:
+    - 健在電影院的大廳拿著電影票，準備走進影廳。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 映画館
+      romaji: eigakan
+      reading: えいがかん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ケンはえいがかんにきました。
+    romaji: Ken wa eigakan ni kimashita.
+    translation_zh_tw: 健來到電影院。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 入口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: いりぐちのまえでけんをだします。
+    romaji: Iriguchi no mae de ken o dashimasu.
+    translation_zh_tw: 他在入口前拿出電影票。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 券
+      romaji: Ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見せて、
+      romaji: misete,
+      reading: みせて
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: けんをみせて、なかにはいります。
+    romaji: Ken o misete, naka ni hairimasu.
+    translation_zh_tw: 出示電影票後走進去。
+- id: s02
+  image: images/0534/s02.webp
+  visual_zh_tw: 進影廳時，健一手拿票，另一手提著裝爆米花的紙袋。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken wears olive overshirt and carries one orange backpack. One cream
+    movie ticket has seat number five. Exactly one blue popcorn box and one brown paper carrying bag. The theater
+    has blue velvet seats with modest numbered plaques. In the lobby near exit stands one clean paper collection
+    box with a large recycled-paper pictogram. No recognizable film or commercial brands. Ken is a Japanese man
+    in his early thirties with short black hair. His street outfit is a light olive overshirt, dark trousers and
+    a burnt-orange backpack. View just inside auditorium threshold, Ken holding the cream ticket in his right
+    hand and the brown paper bag in his left. A blue popcorn carton peeks out of the single bag, velvet-seat rows
+    beyond. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: cinema lobby, low-lit auditorium aisle and return station
+    time: afternoon screening through early evening
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken wears olive overshirt and carries one orange backpack. One cream movie ticket has seat number five.
+      Exactly one blue popcorn box and one brown paper carrying bag. The theater has blue velvet seats with modest
+      numbered plaques. In the lobby near exit stands one clean paper collection box with a large recycled-paper
+      pictogram. No recognizable film or commercial brands.
+    carry_over:
+    - 進影廳時，健一手拿票，另一手提著裝爆米花的紙袋。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ケンのみぎのてにけんがあります。
+    romaji: Ken no migi no te ni ken ga arimasu.
+    translation_zh_tw: 健的右手拿著電影票。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 袋
+      romaji: fukuro
+      reading: ふくろ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ひだりのてにはかみのふくろがあります。
+    romaji: Hidari no te ni wa kami no fukuro ga arimasu.
+    translation_zh_tw: 左手則提著紙袋。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 袋
+      romaji: Fukuro
+      reading: ふくろ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ポップコーン
+      romaji: poppukōn
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 入って
+      romaji: haitte
+      reading: はいって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ふくろにポップコーンがはいっています。
+    romaji: Fukuro ni poppukōn ga haitte imasu.
+    translation_zh_tw: 袋裡裝著爆米花。
+- id: s03
+  image: images/0534/s03.webp
+  visual_zh_tw: 健在走道較亮處，把電影票的五號與椅子上的號碼對在一起。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken wears olive overshirt and carries one orange backpack. One cream
+    movie ticket has seat number five. Exactly one blue popcorn box and one brown paper carrying bag. The theater
+    has blue velvet seats with modest numbered plaques. In the lobby near exit stands one clean paper collection
+    box with a large recycled-paper pictogram. No recognizable film or commercial brands. Ken is a Japanese man
+    in his early thirties with short black hair. His street outfit is a light olive overshirt, dark trousers and
+    a burnt-orange backpack. High angle from just beside the aisle rail, Ken holds the theater ticket near an
+    illuminated armrest plaque. Ticket and seat plaque both show a clear number five; adequate house lighting.
+    Only the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower
+    42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos
+    or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: cinema lobby, low-lit auditorium aisle and return station
+    time: afternoon screening through early evening
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken wears olive overshirt and carries one orange backpack. One cream movie ticket has seat number five.
+      Exactly one blue popcorn box and one brown paper carrying bag. The theater has blue velvet seats with modest
+      numbered plaques. In the lobby near exit stands one clean paper collection box with a large recycled-paper
+      pictogram. No recognizable film or commercial brands.
+    carry_over:
+    - 健在走道較亮處，把電影票的五號與椅子上的號碼對在一起。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 番号
+      romaji: bangō
+      reading: ばんごう
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 探します。
+      romaji: sagashimasu.
+      reading: さがします
+    spoken: ケンはけんのばんごうでせきをさがします。
+    romaji: Ken wa ken no bangō de seki o sagashimasu.
+    translation_zh_tw: 健用電影票上的號碼找座位。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 券
+      romaji: Ken
+      reading: けん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 番号
+      romaji: bangō
+      reading: ばんごう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 五番
+      romaji: goban
+      reading: ごばん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: けんのばんごうはごばんです。
+    romaji: Ken no bangō wa goban desu.
+    translation_zh_tw: 電影票上是五號。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: 番号
+      romaji: bangō
+      reading: ばんごう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あおいせきにおなじばんごうがあります。
+    romaji: Aoi seki ni onaji bangō ga arimasu.
+    translation_zh_tw: 藍色座椅上有一樣的號碼。
+- id: s04
+  image: images/0534/s04.webp
+  visual_zh_tw: 健在五號坐下，從紙袋拿出藍色爆米花盒。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken wears olive overshirt and carries one orange backpack. One cream
+    movie ticket has seat number five. Exactly one blue popcorn box and one brown paper carrying bag. The theater
+    has blue velvet seats with modest numbered plaques. In the lobby near exit stands one clean paper collection
+    box with a large recycled-paper pictogram. No recognizable film or commercial brands. Ken is a Japanese man
+    in his early thirties with short black hair. His street outfit is a light olive overshirt, dark trousers and
+    a burnt-orange backpack. Ken sits in identified blue seat, brings the blue popcorn carton into view out of
+    the brown bag on his lap. The projection screen shows only neutral light, no text or film image. Only the
+    figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent,
+    with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks.
+    Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: cinema lobby, low-lit auditorium aisle and return station
+    time: afternoon screening through early evening
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken wears olive overshirt and carries one orange backpack. One cream movie ticket has seat number five.
+      Exactly one blue popcorn box and one brown paper carrying bag. The theater has blue velvet seats with modest
+      numbered plaques. In the lobby near exit stands one clean paper collection box with a large recycled-paper
+      pictogram. No recognizable film or commercial brands.
+    carry_over:
+    - 健在五號坐下，從紙袋拿出藍色爆米花盒。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 五番
+      romaji: goban
+      reading: ごばん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: ケンはごばんのせきにすわります。
+    romaji: Ken wa goban no seki ni suwarimasu.
+    translation_zh_tw: 健在五號位子坐下。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 袋
+      romaji: Fukuro
+      reading: ふくろ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: ポップコーン
+      romaji: poppukōn
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: ふくろからポップコーンをだします。
+    romaji: Fukuro kara poppukōn o dashimasu.
+    translation_zh_tw: 他從紙袋拿出爆米花。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: ポップコーン
+      romaji: Poppukōn
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べながら、
+      romaji: tabenagara,
+      reading: たべながら
+      space_after: true
+    - text: 映画
+      romaji: eiga
+      reading: えいが
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ポップコーンをたべながら、えいがをみます。
+    romaji: Poppukōn o tabenagara, eiga o mimasu.
+    translation_zh_tw: 他一邊吃爆米花一邊看電影。
+- id: s05
+  image: images/0534/s05.webp
+  visual_zh_tw: 電影散場，影廳燈亮起，健低頭看手中的空爆米花盒。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken wears olive overshirt and carries one orange backpack. One cream
+    movie ticket has seat number five. Exactly one blue popcorn box and one brown paper carrying bag. The theater
+    has blue velvet seats with modest numbered plaques. In the lobby near exit stands one clean paper collection
+    box with a large recycled-paper pictogram. No recognizable film or commercial brands. Ken is a Japanese man
+    in his early thirties with short black hair. His street outfit is a light olive overshirt, dark trousers and
+    a burnt-orange backpack. After the film, house lights bright again, bare unlit screen. From a high position
+    near Ken’s shoulder, the empty bottom of the blue carton is clearly visible as he holds it up. Only the figures
+    named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with
+    full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic
+    anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: cinema lobby, low-lit auditorium aisle and return station
+    time: afternoon screening through early evening
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken wears olive overshirt and carries one orange backpack. One cream movie ticket has seat number five.
+      Exactly one blue popcorn box and one brown paper carrying bag. The theater has blue velvet seats with modest
+      numbered plaques. In the lobby near exit stands one clean paper collection box with a large recycled-paper
+      pictogram. No recognizable film or commercial brands.
+    carry_over:
+    - 電影散場，影廳燈亮起，健低頭看手中的空爆米花盒。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 映画
+      romaji: Eiga
+      reading: えいが
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 終わりました。
+      romaji: owarimashita.
+      reading: おわりました
+    spoken: えいががおわりました。
+    romaji: Eiga ga owarimashita.
+    translation_zh_tw: 電影播完了。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ポップコーン
+      romaji: Poppukōn
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 箱
+      romaji: hako
+      reading: はこ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 空
+      romaji: kara
+      reading: から
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ポップコーンのはこはからです。
+    romaji: Poppukōn no hako wa kara desu.
+    translation_zh_tw: 爆米花盒已經空了。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 袋
+      romaji: fukuro
+      reading: ふくろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けます。
+      romaji: akemasu.
+      reading: あけます
+    spoken: ケンはかみのふくろをあけます。
+    romaji: Ken wa kami no fukuro o akemasu.
+    translation_zh_tw: 健打開紙袋。
+- id: s06
+  image: images/0534/s06.webp
+  visual_zh_tw: 健把空盒放進紙袋，站起來，從座位旁走到走道。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken wears olive overshirt and carries one orange backpack. One cream
+    movie ticket has seat number five. Exactly one blue popcorn box and one brown paper carrying bag. The theater
+    has blue velvet seats with modest numbered plaques. In the lobby near exit stands one clean paper collection
+    box with a large recycled-paper pictogram. No recognizable film or commercial brands. Ken is a Japanese man
+    in his early thirties with short black hair. His street outfit is a light olive overshirt, dark trousers and
+    a burnt-orange backpack. Ken steps outward into the clear aisle, original open brown bag held with the now
+    empty box visible inside. In blue seat five no items remain. Backpack on his shoulder. Only the figures named
+    in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: cinema lobby, low-lit auditorium aisle and return station
+    time: afternoon screening through early evening
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken wears olive overshirt and carries one orange backpack. One cream movie ticket has seat number five.
+      Exactly one blue popcorn box and one brown paper carrying bag. The theater has blue velvet seats with modest
+      numbered plaques. In the lobby near exit stands one clean paper collection box with a large recycled-paper
+      pictogram. No recognizable film or commercial brands.
+    carry_over:
+    - 健把空盒放進紙袋，站起來，從座位旁走到走道。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 袋
+      romaji: fukuro
+      reading: ふくろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+    spoken: ケンはふくろをつかいます。
+    romaji: Ken wa fukuro o tsukaimasu.
+    translation_zh_tw: 健用原本的紙袋。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 空
+      romaji: Kara
+      reading: から
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 箱
+      romaji: hako
+      reading: はこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 袋
+      romaji: fukuro
+      reading: ふくろ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: からのはこをふくろにいれます。
+    romaji: Kara no hako o fukuro ni iremasu.
+    translation_zh_tw: 他把空盒放進袋裡。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 席
+      romaji: Seki
+      reading: せき
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 立って、
+      romaji: tatte,
+      reading: たって
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: せきからたって、そとへあるきます。
+    romaji: Seki kara tatte, soto e arukimasu.
+    translation_zh_tw: 他從座位起身，往外走。
+- id: s07
+  image: images/0534/s07.webp
+  visual_zh_tw: 健走到出口旁的紙類回收處，把空紙盒從袋裡拿出來。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken wears olive overshirt and carries one orange backpack. One cream
+    movie ticket has seat number five. Exactly one blue popcorn box and one brown paper carrying bag. The theater
+    has blue velvet seats with modest numbered plaques. In the lobby near exit stands one clean paper collection
+    box with a large recycled-paper pictogram. No recognizable film or commercial brands. Ken is a Japanese man
+    in his early thirties with short black hair. His street outfit is a light olive overshirt, dark trousers and
+    a burnt-orange backpack. At the exit, Ken lifts the one empty blue carton from the bag beside a clean paper
+    collection container with an obvious paper pictogram. The container opening is wide enough for the carton.
+    Only the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower
+    42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos
+    or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: cinema lobby, low-lit auditorium aisle and return station
+    time: afternoon screening through early evening
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken wears olive overshirt and carries one orange backpack. One cream movie ticket has seat number five.
+      Exactly one blue popcorn box and one brown paper carrying bag. The theater has blue velvet seats with modest
+      numbered plaques. In the lobby near exit stands one clean paper collection box with a large recycled-paper
+      pictogram. No recognizable film or commercial brands.
+    carry_over:
+    - 健走到出口旁的紙類回收處，把空紙盒從袋裡拿出來。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 出口
+      romaji: Deguchi
+      reading: でぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 箱
+      romaji: hako
+      reading: はこ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: でぐちのそばにおおきいはこがあります。
+    romaji: Deguchi no soba ni ōkii hako ga arimasu.
+    translation_zh_tw: 出口旁有個大箱子。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 紙
+      romaji: Kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 入れる
+      romaji: ireru
+      reading: いれる
+      space_after: true
+    - text: 箱
+      romaji: hako
+      reading: はこ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: かみをいれるはこです。
+    romaji: Kami o ireru hako desu.
+    translation_zh_tw: 那是收紙類的箱子。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 箱
+      romaji: hako
+      reading: はこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 袋
+      romaji: fukuro
+      reading: ふくろ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: ケンはあおいはこをふくろからだします。
+    romaji: Ken wa aoi hako o fukuro kara dashimasu.
+    translation_zh_tw: 健把藍色紙盒從袋裡拿出來。
+- id: s08
+  image: images/0534/s08.webp
+  visual_zh_tw: 健在大廳門口旁，把吃完的空盒投入紙類回收箱。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken wears olive overshirt and carries one orange backpack. One cream
+    movie ticket has seat number five. Exactly one blue popcorn box and one brown paper carrying bag. The theater
+    has blue velvet seats with modest numbered plaques. In the lobby near exit stands one clean paper collection
+    box with a large recycled-paper pictogram. No recognizable film or commercial brands. Ken is a Japanese man
+    in his early thirties with short black hair. His street outfit is a light olive overshirt, dark trousers and
+    a burnt-orange backpack. End frame close to lobby door. Ken drops the small blue empty carton into the larger
+    paper collection box by its rim. Through the auditorium door the original row of blue seats is visible and
+    tidy. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: cinema lobby, low-lit auditorium aisle and return station
+    time: afternoon screening through early evening
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken wears olive overshirt and carries one orange backpack. One cream movie ticket has seat number five.
+      Exactly one blue popcorn box and one brown paper carrying bag. The theater has blue velvet seats with modest
+      numbered plaques. In the lobby near exit stands one clean paper collection box with a large recycled-paper
+      pictogram. No recognizable film or commercial brands.
+    carry_over:
+    - 健在大廳門口旁，把吃完的空盒投入紙類回收箱。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 箱
+      romaji: hako
+      reading: はこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 箱
+      romaji: hako
+      reading: はこ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: ケンはあおいはこをおおきいはこにいれます。
+    romaji: Ken wa aoi hako o ōkii hako ni iremasu.
+    translation_zh_tw: 健把藍色空盒投入紙類回收箱。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 袋
+      romaji: Fukuro
+      reading: ふくろ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: ふくろはかばんにいれます。
+    romaji: Fukuro wa kaban ni iremasu.
+    translation_zh_tw: 他把紙袋收進背包。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 映画館
+      romaji: eigakan
+      reading: えいがかん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: ケンはえいがかんをでます。
+    romaji: Ken wa eigakan o demasu.
+    translation_zh_tw: 健走出電影院。

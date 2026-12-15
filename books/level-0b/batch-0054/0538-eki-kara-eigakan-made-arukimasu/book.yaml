@@ -1,0 +1,946 @@
+schema_version: 3
+id: 0538
+batch: batch-0054
+level: 0B
+slug: eki-kara-eigakan-made-arukimasu
+title: 駅から 映画館まで 歩きます
+summary_zh_tw: 健從車站照著地圖走到電影院，沿途經過一座小橋。進大廳後，他如約在大鐘下等朋友，兩人碰面後拿著電影票一起入場。
+speakers:
+- narrator
+- ken
+vocabulary:
+- surface: 券
+  lemma: 券
+  reading: けん
+  romaji: ken
+  translation_zh_tw: 電影票
+  scene_id: s01
+  spans:
+  - text: 券
+    romaji: ken
+    reading: けん
+- surface: 席
+  lemma: 席
+  reading: せき
+  romaji: seki
+  translation_zh_tw: 座位
+  scene_id: s08
+  spans:
+  - text: 席
+    romaji: seki
+    reading: せき
+- surface: ポップコーン
+  lemma: ポップコーン
+  reading: ポップコーン
+  romaji: poppukōn
+  translation_zh_tw: 爆米花
+  scene_id: s06
+  spans:
+  - text: ポップコーン
+    romaji: poppukōn
+- surface: 使います
+  lemma: 使う
+  reading: つかいます
+  romaji: tsukaimasu
+  translation_zh_tw: 使用
+  scene_id: s08
+  spans:
+  - text: 使います
+    romaji: tsukaimasu
+    reading: つかいます
+- surface: 駅
+  lemma: 駅
+  reading: えき
+  romaji: eki
+  translation_zh_tw: 車站
+  scene_id: s01
+  spans:
+  - text: 駅
+    romaji: eki
+    reading: えき
+- surface: 入口
+  lemma: 入口
+  reading: いりぐち
+  romaji: iriguchi
+  translation_zh_tw: 入口
+  scene_id: s05
+  spans:
+  - text: 入口
+    romaji: iriguchi
+    reading: いりぐち
+lexical_exceptions:
+- lemma: 映画館
+  reason: 地圖和道路盡頭的建築有同一個電影圖示。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s05
+  - s06
+- lemma: 橋
+  reason: 同一座灰石小橋先出現在紙地圖，再出現在運河上。
+  supporting_scene_ids:
+  - s03
+  - s04
+- lemma: ポップコーン
+  reason: 大廳座位旁的點心櫃有一盒直立的爆米花。
+  supporting_scene_ids:
+  - s06
+- lemma: 席
+  reason: 兩位朋友拿各自的票往相鄰空位走。
+  supporting_scene_ids:
+  - s08
+- lemma: 渡る
+  reason: 健從灰石橋的一頭走到另一頭。
+  supporting_scene_ids:
+  - s04
+- lemma: 一度
+  reason: 同一支電話前面報出發地，到了影廳再告知等候位置。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/0538/s01.webp
+  visual_zh_tw: 健走出車站大門，從橘色背包拿出電影票和地圖。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken with olive overshirt and burnished orange backpack. One illustrated
+    paper map shows a train terminal, a compact pedestrian footbridge, and a movie theater symbol in sequence.
+    A small stone arch bridge with railings over calm blue canal. Original movie theater with a big white-faced
+    clock above a bench, cream hoarding and simple filmstrip pictogram. Ken’s friend appears only in the final
+    scene. Friend is the same stand-in visitor with cream top and plum tote. Ken is a Japanese man in his early
+    thirties with short black hair. His street outfit is a light olive overshirt, dark trousers and a burnt-orange
+    backpack. Outside the original train station glass doors in daylight, Ken takes the cream movie ticket and
+    folded illustrated map out of his burnt-orange backpack. One simple train pictogram above doors, no logos.
+    Only the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower
+    42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos
+    or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: small train station, canal footbridge and cinema foyer
+    time: late morning before a midday screening
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken with olive overshirt and burnished orange backpack. One illustrated paper map shows a train terminal,
+      a compact pedestrian footbridge, and a movie theater symbol in sequence. A small stone arch bridge with
+      railings over calm blue canal. Original movie theater with a big white-faced clock above a bench, cream
+      hoarding and simple filmstrip pictogram. Ken’s friend appears only in the final scene. Friend is the same
+      stand-in visitor with cream top and plum tote.
+    carry_over:
+    - 健走出車站大門，從橘色背包拿出電影票和地圖。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 着きました。
+      romaji: tsukimashita.
+      reading: つきました
+    spoken: ケンはえきにつきました。
+    romaji: Ken wa eki ni tsukimashita.
+    translation_zh_tw: 健到車站了。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: かばん
+      romaji: Kaban
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 映画
+      romaji: eiga
+      reading: えいが
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: かばんからえいがのけんをだします。
+    romaji: Kaban kara eiga no ken o dashimasu.
+    translation_zh_tw: 他從背包拿出電影票。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: ちずもとります。
+    romaji: Chizu mo torimasu.
+    translation_zh_tw: 他也拿出地圖。
+- id: s02
+  image: images/0538/s02.webp
+  visual_zh_tw: 健在站外打開地圖，用電話告訴朋友他會從車站走到電影院。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken with olive overshirt and burnished orange backpack. One illustrated
+    paper map shows a train terminal, a compact pedestrian footbridge, and a movie theater symbol in sequence.
+    A small stone arch bridge with railings over calm blue canal. Original movie theater with a big white-faced
+    clock above a bench, cream hoarding and simple filmstrip pictogram. Ken’s friend appears only in the final
+    scene. Friend is the same stand-in visitor with cream top and plum tote. Ken is a Japanese man in his early
+    thirties with short black hair. His street outfit is a light olive overshirt, dark trousers and a burnt-orange
+    backpack. Chest-high close-up with the unfolded map showing station, bridge and cinema in a gentle left-to-right
+    line. Ken holds a phone with his free hand, stationary outside the terminal. Only the figures named in this
+    shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: small train station, canal footbridge and cinema foyer
+    time: late morning before a midday screening
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken with olive overshirt and burnished orange backpack. One illustrated paper map shows a train terminal,
+      a compact pedestrian footbridge, and a movie theater symbol in sequence. A small stone arch bridge with
+      railings over calm blue canal. Original movie theater with a big white-faced clock above a bench, cream
+      hoarding and simple filmstrip pictogram. Ken’s friend appears only in the final scene. Friend is the same
+      stand-in visitor with cream top and plum tote.
+    carry_over:
+    - 健在站外打開地圖，用電話告訴朋友他會從車站走到電影院。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ケンはえきのまえでちずをみます。
+    romaji: Ken wa eki no mae de chizu o mimasu.
+    translation_zh_tw: 健在車站外看地圖。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 友だち
+      romaji: Tomodachi
+      reading: ともだち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 電話
+      romaji: denwa
+      reading: でんわ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: ともだちにでんわをします。
+    romaji: Tomodachi ni denwa o shimasu.
+    translation_zh_tw: 他打電話給朋友。
+  - id: s02-l03
+    speaker: ken
+    spans:
+    - text: 駅
+      romaji: Eki
+      reading: えき
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 映画館
+      romaji: eigakan
+      reading: えいがかん
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: えきからえいがかんまであるきます。
+    romaji: Eki kara eigakan made arukimasu.
+    translation_zh_tw: 我會從車站走到電影院。
+- id: s03
+  image: images/0538/s03.webp
+  visual_zh_tw: 健沿著運河邊的人行道走，看見地圖上的那座小橋。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken with olive overshirt and burnished orange backpack. One illustrated
+    paper map shows a train terminal, a compact pedestrian footbridge, and a movie theater symbol in sequence.
+    A small stone arch bridge with railings over calm blue canal. Original movie theater with a big white-faced
+    clock above a bench, cream hoarding and simple filmstrip pictogram. Ken’s friend appears only in the final
+    scene. Friend is the same stand-in visitor with cream top and plum tote. Ken is a Japanese man in his early
+    thirties with short black hair. His street outfit is a light olive overshirt, dark trousers and a burnt-orange
+    backpack. Wide canal-side path, Ken approaches a low stone arch footbridge with steel railings, identifiable
+    silhouette matching map. Station small in background, cinema out of frame. Only the figures named in this
+    shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: small train station, canal footbridge and cinema foyer
+    time: late morning before a midday screening
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken with olive overshirt and burnished orange backpack. One illustrated paper map shows a train terminal,
+      a compact pedestrian footbridge, and a movie theater symbol in sequence. A small stone arch bridge with
+      railings over calm blue canal. Original movie theater with a big white-faced clock above a bench, cream
+      hoarding and simple filmstrip pictogram. Ken’s friend appears only in the final scene. Friend is the same
+      stand-in visitor with cream top and plum tote.
+    carry_over:
+    - 健沿著運河邊的人行道走，看見地圖上的那座小橋。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ケンはえきのまえからあるきます。
+    romaji: Ken wa eki no mae kara arukimasu.
+    translation_zh_tw: 健從站前出發。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ちずにちいさいはしがあります。
+    romaji: Chizu ni chiisai hashi ga arimasu.
+    translation_zh_tw: 地圖上有一座小橋。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: まえにおなじはしがみえます。
+    romaji: Mae ni onaji hashi ga miemasu.
+    translation_zh_tw: 路前方看得到同樣的小橋。
+- id: s04
+  image: images/0538/s04.webp
+  visual_zh_tw: 健走過小橋，在橋另一頭看到有電影圖示的建築。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken with olive overshirt and burnished orange backpack. One illustrated
+    paper map shows a train terminal, a compact pedestrian footbridge, and a movie theater symbol in sequence.
+    A small stone arch bridge with railings over calm blue canal. Original movie theater with a big white-faced
+    clock above a bench, cream hoarding and simple filmstrip pictogram. Ken’s friend appears only in the final
+    scene. Friend is the same stand-in visitor with cream top and plum tote. Ken is a Japanese man in his early
+    thirties with short black hair. His street outfit is a light olive overshirt, dark trousers and a burnt-orange
+    backpack. View from bridge parapet as Ken reaches far end. Ahead on dry sidewalk is a cream building with
+    a filmstrip symbol high above blue glass doors, visible beyond the footbridge and canal. Only the figures
+    named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with
+    full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic
+    anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: small train station, canal footbridge and cinema foyer
+    time: late morning before a midday screening
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken with olive overshirt and burnished orange backpack. One illustrated paper map shows a train terminal,
+      a compact pedestrian footbridge, and a movie theater symbol in sequence. A small stone arch bridge with
+      railings over calm blue canal. Original movie theater with a big white-faced clock above a bench, cream
+      hoarding and simple filmstrip pictogram. Ken’s friend appears only in the final scene. Friend is the same
+      stand-in visitor with cream top and plum tote.
+    carry_over:
+    - 健走過小橋，在橋另一頭看到有電影圖示的建築。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 渡ります。
+      romaji: watarimasu.
+      reading: わたります
+    spoken: ケンははしをわたります。
+    romaji: Ken wa hashi o watarimasu.
+    translation_zh_tw: 健走過小橋。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 映画館
+      romaji: eigakan
+      reading: えいがかん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: まえにえいがかんがみえます。
+    romaji: Mae ni eigakan ga miemasu.
+    translation_zh_tw: 前面看得到電影院。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 橋
+      romaji: Hashi
+      reading: はし
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 映画館
+      romaji: eigakan
+      reading: えいがかん
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: はしからえいがかんまであるきます。
+    romaji: Hashi kara eigakan made arukimasu.
+    translation_zh_tw: 他從橋邊走到電影院。
+- id: s05
+  image: images/0538/s05.webp
+  visual_zh_tw: 健走到電影院大門，看見入口裡面的大鐘。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken with olive overshirt and burnished orange backpack. One illustrated
+    paper map shows a train terminal, a compact pedestrian footbridge, and a movie theater symbol in sequence.
+    A small stone arch bridge with railings over calm blue canal. Original movie theater with a big white-faced
+    clock above a bench, cream hoarding and simple filmstrip pictogram. Ken’s friend appears only in the final
+    scene. Friend is the same stand-in visitor with cream top and plum tote. Ken is a Japanese man in his early
+    thirties with short black hair. His street outfit is a light olive overshirt, dark trousers and a burnt-orange
+    backpack. Front three-quarter shot at cinema’s main glass entrance, recognizable filmstrip sign above. Ken
+    looks through door toward a large white wall clock in the foyer, the same single bench just below. Only the
+    figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent,
+    with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks.
+    Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: small train station, canal footbridge and cinema foyer
+    time: late morning before a midday screening
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken with olive overshirt and burnished orange backpack. One illustrated paper map shows a train terminal,
+      a compact pedestrian footbridge, and a movie theater symbol in sequence. A small stone arch bridge with
+      railings over calm blue canal. Original movie theater with a big white-faced clock above a bench, cream
+      hoarding and simple filmstrip pictogram. Ken’s friend appears only in the final scene. Friend is the same
+      stand-in visitor with cream top and plum tote.
+    carry_over:
+    - 健走到電影院大門，看見入口裡面的大鐘。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 映画館
+      romaji: eigakan
+      reading: えいがかん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 着きました。
+      romaji: tsukimashita.
+      reading: つきました
+    spoken: ケンはえいがかんにつきました。
+    romaji: Ken wa eigakan ni tsukimashita.
+    translation_zh_tw: 健到電影院了。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あおいドアがいりぐちです。
+    romaji: Aoi doa ga iriguchi desu.
+    translation_zh_tw: 藍色的門就是入口。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 中
+      romaji: Naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: なかにおおきいとけいがみえます。
+    romaji: Naka ni ōkii tokei ga miemasu.
+    translation_zh_tw: 裡面看得到一個大鐘。
+- id: s06
+  image: images/0538/s06.webp
+  visual_zh_tw: 健走到大鐘下的長椅，旁邊小賣部的檯上放著爆米花。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken with olive overshirt and burnished orange backpack. One illustrated
+    paper map shows a train terminal, a compact pedestrian footbridge, and a movie theater symbol in sequence.
+    A small stone arch bridge with railings over calm blue canal. Original movie theater with a big white-faced
+    clock above a bench, cream hoarding and simple filmstrip pictogram. Ken’s friend appears only in the final
+    scene. Friend is the same stand-in visitor with cream top and plum tote. Ken is a Japanese man in his early
+    thirties with short black hair. His street outfit is a light olive overshirt, dark trousers and a burnt-orange
+    backpack. Interior view Ken walks toward the bench directly under the large white clock. A tucked-away concession
+    counter to one side has one striped popcorn box on display. The theater door is at the opposite wall. Only
+    the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42
+    percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or
+    watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: small train station, canal footbridge and cinema foyer
+    time: late morning before a midday screening
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken with olive overshirt and burnished orange backpack. One illustrated paper map shows a train terminal,
+      a compact pedestrian footbridge, and a movie theater symbol in sequence. A small stone arch bridge with
+      railings over calm blue canal. Original movie theater with a big white-faced clock above a bench, cream
+      hoarding and simple filmstrip pictogram. Ken’s friend appears only in the final scene. Friend is the same
+      stand-in visitor with cream top and plum tote.
+    carry_over:
+    - 健走到大鐘下的長椅，旁邊小賣部的檯上放著爆米花。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ケンはいりぐちからとけいのしたまであるきます。
+    romaji: Ken wa iriguchi kara tokei no shita made arukimasu.
+    translation_zh_tw: 健從入口走到大鐘下面。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 近く
+      romaji: Chikaku
+      reading: ちかく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ポップコーン
+      romaji: poppukōn
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ちかくのみせにポップコーンがあります。
+    romaji: Chikaku no mise ni poppukōn ga arimasu.
+    translation_zh_tw: 旁邊的小賣部有爆米花。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: ケンはベンチにすわります。
+    romaji: Ken wa benchi ni suwarimasu.
+    translation_zh_tw: 健坐到長椅上。
+- id: s07
+  image: images/0538/s07.webp
+  visual_zh_tw: 健坐在大鐘下，打電話告訴朋友他在這裡等。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken with olive overshirt and burnished orange backpack. One illustrated
+    paper map shows a train terminal, a compact pedestrian footbridge, and a movie theater symbol in sequence.
+    A small stone arch bridge with railings over calm blue canal. Original movie theater with a big white-faced
+    clock above a bench, cream hoarding and simple filmstrip pictogram. Ken’s friend appears only in the final
+    scene. Friend is the same stand-in visitor with cream top and plum tote. Ken is a Japanese man in his early
+    thirties with short black hair. His street outfit is a light olive overshirt, dark trousers and a burnt-orange
+    backpack. Frontal seated shot with clock above Ken. He holds the one phone near his ear, cream ticket in other
+    hand. The other half of the bench remains unoccupied. Only the figures named in this shot appear. Keep action,
+    hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the
+    bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs,
+    two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: small train station, canal footbridge and cinema foyer
+    time: late morning before a midday screening
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken with olive overshirt and burnished orange backpack. One illustrated paper map shows a train terminal,
+      a compact pedestrian footbridge, and a movie theater symbol in sequence. A small stone arch bridge with
+      railings over calm blue canal. Original movie theater with a big white-faced clock above a bench, cream
+      hoarding and simple filmstrip pictogram. Ken’s friend appears only in the final scene. Friend is the same
+      stand-in visitor with cream top and plum tote.
+    carry_over:
+    - 健坐在大鐘下，打電話告訴朋友他在這裡等。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: 一度
+      romaji: ichido
+      reading: いちど
+      space_after: true
+    - text: 電話
+      romaji: denwa
+      reading: でんわ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: ケンはもういちどでんわをします。
+    romaji: Ken wa mō ichido denwa o shimasu.
+    translation_zh_tw: 健再打一通電話。
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 着きました。
+      romaji: tsukimashita.
+      reading: つきました
+    spoken: とけいのしたにつきました。
+    romaji: Tokei no shita ni tsukimashita.
+    translation_zh_tw: 我到大鐘下面了。
+  - id: s07-l03
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: ここでまちます。
+    romaji: Koko de machimasu.
+    translation_zh_tw: 我在這裡等。
+- id: s08
+  image: images/0538/s08.webp
+  visual_zh_tw: 朋友到了大鐘下的長椅，兩人各拿自己的票，往影廳走去。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken with olive overshirt and burnished orange backpack. One illustrated
+    paper map shows a train terminal, a compact pedestrian footbridge, and a movie theater symbol in sequence.
+    A small stone arch bridge with railings over calm blue canal. Original movie theater with a big white-faced
+    clock above a bench, cream hoarding and simple filmstrip pictogram. Ken’s friend appears only in the final
+    scene. Friend is the same stand-in visitor with cream top and plum tote. Ken is a Japanese man in his early
+    thirties with short black hair. His street outfit is a light olive overshirt, dark trousers and a burnt-orange
+    backpack. The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers
+    and a deep plum tote. Late-morning closure just beyond the bench. Ken and his friend walk through the auditorium
+    doorway, raising their own distinct tickets. From the hall, adjacent empty seats are visible farther inside.
+    Only the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower
+    42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos
+    or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    - visitor
+    location: small train station, canal footbridge and cinema foyer
+    time: late morning before a midday screening
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    - The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a
+      deep plum tote.
+    location_details:
+    - Ken with olive overshirt and burnished orange backpack. One illustrated paper map shows a train terminal,
+      a compact pedestrian footbridge, and a movie theater symbol in sequence. A small stone arch bridge with
+      railings over calm blue canal. Original movie theater with a big white-faced clock above a bench, cream
+      hoarding and simple filmstrip pictogram. Ken’s friend appears only in the final scene. Friend is the same
+      stand-in visitor with cream top and plum tote.
+    carry_over:
+    - 朋友到了大鐘下的長椅，兩人各拿自己的票，往影廳走去。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 友だち
+      romaji: Tomodachi
+      reading: ともだち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ともだちがきました。
+    romaji: Tomodachi ga kimashita.
+    translation_zh_tw: 朋友來了。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+    spoken: ふたりはけんをつかいます。
+    romaji: Futari wa ken o tsukaimasu.
+    translation_zh_tw: 兩人各自使用電影票。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 券
+      romaji: Ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見せて、
+      romaji: misete,
+      reading: みせて
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: けんをみせて、せきへいきます。
+    romaji: Ken o misete, seki e ikimasu.
+    translation_zh_tw: 出示電影票後，他們走向座位。
