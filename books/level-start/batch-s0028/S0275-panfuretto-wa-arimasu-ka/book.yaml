@@ -1,0 +1,474 @@
+schema_version: 3
+id: S0275
+batch: batch-s0028
+level: Start
+slug: panfuretto-wa-arimasu-ka
+title: パンフレットは ありますか
+summary_zh_tw: 米娜在展館詢問有沒有導覽摺頁，分清楚黃色的摺頁和藍色的小票。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: パンフレット
+  reading: パンフレット
+  romaji: panfuretto
+  lemma: パンフレット
+  translation_zh_tw: 導覽摺頁
+  scene_id: s02
+  spans:
+  - text: パンフレット
+    romaji: panfuretto
+- surface: あります
+  reading: あります
+  romaji: arimasu
+  lemma: 有る
+  translation_zh_tw: 有
+  scene_id: s02
+  spans:
+  - text: あります
+    romaji: arimasu
+- surface: チケット
+  reading: チケット
+  romaji: chiketto
+  lemma: チケット
+  translation_zh_tw: 票
+  scene_id: s01
+  spans:
+  - text: チケット
+    romaji: chiketto
+- surface: どっち
+  reading: どっち
+  romaji: docchi
+  lemma: どっち
+  translation_zh_tw: 哪一個
+  scene_id: s03
+  spans:
+  - text: どっち
+    romaji: docchi
+- surface: どうぞ
+  reading: どうぞ
+  romaji: dōzo
+  lemma: どうぞ
+  translation_zh_tw: 請、給您
+  scene_id: s07
+  spans:
+  - text: どうぞ
+    romaji: dōzo
+lexical_exceptions:
+- lemma: パンフレット
+  reason: 黃色摺頁與藍色窄票在大小和形狀上不同。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+- lemma: チケット
+  reason: 米娜手中的窄藍票有畫框圖案。
+  supporting_scene_ids:
+  - s01
+- lemma: どっち
+  reason: 藍色小票和較大的黃色摺頁並排。
+  supporting_scene_ids:
+  - s03
+- lemma: どうぞ
+  reason: 工作人員把摺頁遞給米娜。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/S0275/s01.webp
+  visual_zh_tw: 來到展館櫃檯，米娜拿著一張窄窄的藍色票。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional gallery visitor counter and originally
+    designed small three-fold golden leaflet with little green willow drawing. Ticket is a small narrow blue rectangle
+    with white frame pictogram. No text, actual venue map or real artwork. Adults respectfully posed. Soft daylight
+    in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Warm public
+    gallery welcome desk, Mina holds single small blue ticket white picture-frame icon, natural anatomy and friendly
+    light, no folded paper yet.
+  continuity:
+    characters:
+    - mina
+    location: Fictional gallery visitor counter and originally designed small three-fold golden leaflet with little
+      green willow drawing. Ticket is a small narrow blue rectangle with white frame pictogram. No text, actual
+      venue map or real artwork. Adults respectfully posed.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: チケット
+      romaji: chiketto
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このチケットです。
+    romaji: kono chiketto desu.
+    translation_zh_tw: 是這張票。
+- id: s02
+  image: images/S0275/s02.webp
+  visual_zh_tw: 米娜向工作人員問有沒有摺頁，工作人員從桌旁拿出一本黃色摺頁。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional gallery visitor counter and originally
+    designed small three-fold golden leaflet with little green willow drawing. Ticket is a small narrow blue rectangle
+    with white frame pictogram. No text, actual venue map or real artwork. Adults respectfully posed. Soft daylight
+    in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult
+    Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Front quiet counter,
+    worker Yuki visibly raises single golden tri-fold leaflet with green willow art partially seen, Mina and blue
+    ticket opposite.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional gallery visitor counter and originally designed small three-fold golden leaflet with little
+      green willow drawing. Ticket is a small narrow blue rectangle with white frame pictogram. No text, actual
+      venue map or real artwork. Adults respectfully posed.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: パンフレット
+      romaji: panfuretto
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: パンフレットはありますか。
+    romaji: panfuretto wa arimasu ka.
+    translation_zh_tw: 有導覽摺頁嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: はい、あります。
+    romaji: hai, arimasu.
+    translation_zh_tw: 有。
+- id: s03
+  image: images/S0275/s03.webp
+  visual_zh_tw: 桌上有藍色小票和黃色摺頁，健問哪一個是想拿的。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional gallery visitor counter and originally
+    designed small three-fold golden leaflet with little green willow drawing. Ticket is a small narrow blue rectangle
+    with white frame pictogram. No text, actual venue map or real artwork. Adults respectfully posed. Soft daylight
+    in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult
+    Japanese companion with short black hair and a slate-blue sweater. Top-down exact two objects separated, narrow
+    blue flat ticket at left and thick golden folded two-edge leaflet with green willow at right, Mina and Ken natural
+    palms near edges.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional gallery visitor counter and originally designed small three-fold golden leaflet with little
+      green willow drawing. Ticket is a small narrow blue rectangle with white frame pictogram. No text, actual
+      venue map or real artwork. Adults respectfully posed.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: どっち
+      romaji: docchi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どっちですか。
+    romaji: docchi desu ka.
+    translation_zh_tw: 要哪一個？
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: これです。
+    romaji: kore desu.
+    translation_zh_tw: 這個。
+- id: s04
+  image: images/S0275/s04.webp
+  visual_zh_tw: 米娜在木架前問，工作人員伸手指向放著黃色摺頁的格子。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional gallery visitor counter and originally
+    designed small three-fold golden leaflet with little green willow drawing. Ticket is a small narrow blue rectangle
+    with white frame pictogram. No text, actual venue map or real artwork. Adults respectfully posed. Soft daylight
+    in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult
+    Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Angle on shallow brochure
+    display, one visible cluster of neatly aligned golden tri-fold cards with willow graphic, Yuki's single open
+    palm indicates this stand while Mina listens.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional gallery visitor counter and originally designed small three-fold golden leaflet with little
+      green willow drawing. Ticket is a small narrow blue rectangle with white frame pictogram. No text, actual
+      venue map or real artwork. Adults respectfully posed.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: パンフレット
+      romaji: panfuretto
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: パンフレットはありますか。
+    romaji: panfuretto wa arimasu ka.
+    translation_zh_tw: 有導覽摺頁嗎？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、ここです。
+    romaji: hai, koko desu.
+    translation_zh_tw: 有，就在這裡。
+- id: s05
+  image: images/S0275/s05.webp
+  visual_zh_tw: 米娜把黃色摺頁打開，裡面畫了不同的樹。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional gallery visitor counter and originally
+    designed small three-fold golden leaflet with little green willow drawing. Ticket is a small narrow blue rectangle
+    with white frame pictogram. No text, actual venue map or real artwork. Adults respectfully posed. Soft daylight
+    in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Detail top-forward,
+    Mina’s real hands hold one tri-fold brochure open with three panels of original simple woodland illustrations;
+    separately narrow blue ticket remains flat, no copy.
+  continuity:
+    characters:
+    - mina
+    location: Fictional gallery visitor counter and originally designed small three-fold golden leaflet with little
+      green willow drawing. Ticket is a small narrow blue rectangle with white frame pictogram. No text, actual
+      venue map or real artwork. Adults respectfully posed.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: え
+      romaji: e
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このえです。
+    romaji: kono e desu.
+    translation_zh_tw: 是這張圖。
+- id: s06
+  image: images/S0275/s06.webp
+  visual_zh_tw: 健到摺頁架旁，用日文問米娜有沒有導覽摺頁。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional gallery visitor counter and originally
+    designed small three-fold golden leaflet with little green willow drawing. Ticket is a small narrow blue rectangle
+    with white frame pictogram. No text, actual venue map or real artwork. Adults respectfully posed. Soft daylight
+    in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult
+    Japanese companion with short black hair and a slate-blue sweater. Different aisle angle, Ken in slate sweater
+    asks by display holding no papers, Mina gestures to visible stack of mustard leaflet covers with the same green
+    willow.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional gallery visitor counter and originally designed small three-fold golden leaflet with little
+      green willow drawing. Ticket is a small narrow blue rectangle with white frame pictogram. No text, actual
+      venue map or real artwork. Adults respectfully posed.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: パンフレット
+      romaji: panfuretto
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: パンフレットはありますか。
+    romaji: panfuretto wa arimasu ka.
+    translation_zh_tw: 有導覽摺頁嗎？
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 有。
+- id: s07
+  image: images/S0275/s07.webp
+  visual_zh_tw: 在裡面的小桌旁，米娜向工作人員再確認，工作人員把黃色摺頁遞給她。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional gallery visitor counter and originally
+    designed small three-fold golden leaflet with little green willow drawing. Ticket is a small narrow blue rectangle
+    with white frame pictogram. No text, actual venue map or real artwork. Adults respectfully posed. Soft daylight
+    in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult
+    Japanese café or shop employee with short black hair, dark teal apron and ivory shirt. Mid close seated visitor
+    help nook, Yuki offers one golden fold with green willow, Mina opens one hand, extra blue ticket separate stationary
+    on relief shelf.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional gallery visitor counter and originally designed small three-fold golden leaflet with little
+      green willow drawing. Ticket is a small narrow blue rectangle with white frame pictogram. No text, actual
+      venue map or real artwork. Adults respectfully posed.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: パンフレット
+      romaji: panfuretto
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: パンフレットはありますか。
+    romaji: panfuretto wa arimasu ka.
+    translation_zh_tw: 有導覽摺頁嗎？
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: はい、どうぞ。
+    romaji: hai, dōzo.
+    translation_zh_tw: 有，給您。
+- id: s08
+  image: images/S0275/s08.webp
+  visual_zh_tw: 米娜和健在走廊展開黃色摺頁，再把藍色票放進小包。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional gallery visitor counter and originally
+    designed small three-fold golden leaflet with little green willow drawing. Ticket is a small narrow blue rectangle
+    with white frame pictogram. No text, actual venue map or real artwork. Adults respectfully posed. Soft daylight
+    in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult
+    Japanese companion with short black hair and a slate-blue sweater. Warm corridor frame, Ken assists with unfolded
+    golden leaflet while seated Mina tucks narrow blue ticket into pouch, each object visually separates and hands
+    at realistic relation.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional gallery visitor counter and originally designed small three-fold golden leaflet with little
+      green willow drawing. Ticket is a small narrow blue rectangle with white frame pictogram. No text, actual
+      venue map or real artwork. Adults respectfully posed.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
+- id: s09
+  image: images/S0275/s09.webp
+  visual_zh_tw: 米娜拿著翻開的摺頁，和健站在一幅樹的展畫前。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Fictional gallery visitor counter and originally
+    designed small three-fold golden leaflet with little green willow drawing. Ticket is a small narrow blue rectangle
+    with white frame pictogram. No text, actual venue map or real artwork. Adults respectfully posed. Soft daylight
+    in a fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult
+    Japanese companion with short black hair and a slate-blue sweater. Quiet final from behind, both see original
+    green willow framed art in blue, open golden brochure as small matching picture nearby, no text or museum name.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional gallery visitor counter and originally designed small three-fold golden leaflet with little
+      green willow drawing. Ticket is a small narrow blue rectangle with white frame pictogram. No text, actual
+      venue map or real artwork. Adults respectfully posed.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: え
+      romaji: e
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このえです。
+    romaji: kono e desu.
+    translation_zh_tw: 是這張圖。

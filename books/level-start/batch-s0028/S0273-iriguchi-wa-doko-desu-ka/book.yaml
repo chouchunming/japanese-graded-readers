@@ -1,0 +1,467 @@
+schema_version: 3
+id: S0273
+batch: batch-s0028
+level: Start
+slug: iriguchi-wa-doko-desu-ka
+title: いりぐちは どこですか
+summary_zh_tw: 米娜跟著紫色的開門圖案，找到虛構展館的遊客入口。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: いりぐち
+  reading: いりぐち
+  romaji: iriguchi
+  lemma: 入口
+  translation_zh_tw: 入口
+  scene_id: s02
+  spans:
+  - text: いりぐち
+    romaji: iriguchi
+- surface: どこ
+  reading: どこ
+  romaji: doko
+  lemma: 何処
+  translation_zh_tw: 哪裡
+  scene_id: s02
+  spans:
+  - text: どこ
+    romaji: doko
+- surface: あちら
+  reading: あちら
+  romaji: achira
+  lemma: あちら
+  translation_zh_tw: 那邊
+  scene_id: s02
+  spans:
+  - text: あちら
+    romaji: achira
+- surface: ひだり
+  reading: ひだり
+  romaji: hidari
+  lemma: 左
+  translation_zh_tw: 左邊
+  scene_id: s04
+  spans:
+  - text: ひだり
+    romaji: hidari
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: 此処
+  translation_zh_tw: 這裡
+  scene_id: s06
+  spans:
+  - text: ここ
+    romaji: koko
+lexical_exceptions:
+- lemma: いりぐち
+  reason: 進門圖案、紫色門框和真正打開的入口。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s08
+- lemma: どっち
+  reason: 灰色門與紫色門呈現兩個明確選項。
+  supporting_scene_ids:
+  - s01
+- lemma: あちら
+  reason: 工作人員指出紫色入口的方向。
+  supporting_scene_ids:
+  - s02
+scenes:
+- id: s01
+  image: images/S0273/s01.webp
+  visual_zh_tw: 米娜在展館外的廣場，從遠處看見左邊紫色的門和右邊灰色的門。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented small garden gallery. Lavender sign
+    has original pictogram of two open panels and a walking figure facing inward, same lavender-framed public entrance.
+    Gray side door has generic cardboard box motif, visibly distinct. No real signs or names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese
+    companion with short black hair and a slate-blue sweater. Wide sunlit fictional gallery plaza, violet-framed
+    visitor doors and separate gray side door on right, generous pedestrian spacing. Mina and Ken hold a neutral
+    visitor picture.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented small garden gallery. Lavender sign has original pictogram of two open panels and a walking
+      figure facing inward, same lavender-framed public entrance. Gray side door has generic cardboard box motif,
+      visibly distinct. No real signs or names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: どっち
+      romaji: docchi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どっちですか。
+    romaji: docchi desu ka.
+    translation_zh_tw: 是哪一邊？
+- id: s02
+  image: images/S0273/s02.webp
+  visual_zh_tw: 在庭院的詢問桌，工作人員指向有紫色開門圖案的路。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented small garden gallery. Lavender sign
+    has original pictogram of two open panels and a walking figure facing inward, same lavender-framed public entrance.
+    Gray side door has generic cardboard box motif, visibly distinct. No real signs or names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese
+    café or shop employee with short black hair, dark teal apron and ivory shirt. Medium warm small staffed wooden
+    podium beside public aisle, Yuki extends low palm to lavender open-door icon above distant path, Mina looks
+    in same direction.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented small garden gallery. Lavender sign has original pictogram of two open panels and a walking
+      figure facing inward, same lavender-framed public entrance. Gray side door has generic cardboard box motif,
+      visibly distinct. No real signs or names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: いりぐち
+      romaji: iriguchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: いりぐちはどこですか。
+    romaji: iriguchi wa doko desu ka.
+    translation_zh_tw: 入口在哪裡？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: あちら
+      romaji: achira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あちらです。
+    romaji: achira desu.
+    translation_zh_tw: 在那邊。
+- id: s03
+  image: images/S0273/s03.webp
+  visual_zh_tw: 米娜站在兩扇門之間，看見灰門上是紙箱，紫門上畫著有人走進打開的門。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented small garden gallery. Lavender sign
+    has original pictogram of two open panels and a walking figure facing inward, same lavender-framed public entrance.
+    Gray side door has generic cardboard box motif, visibly distinct. No real signs or names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Side by side
+    exterior signs clear and widely spaced, muted gray box icon fixed above gray service door, purple inward walking-person
+    open door icon on lavender pane, Mina's single hand holding blank card.
+  continuity:
+    characters:
+    - mina
+    location: Invented small garden gallery. Lavender sign has original pictogram of two open panels and a walking
+      figure facing inward, same lavender-framed public entrance. Gray side door has generic cardboard box motif,
+      visibly distinct. No real signs or names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: え
+      romaji: e
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このえです。
+    romaji: kono e desu.
+    translation_zh_tw: 是這個圖案。
+- id: s04
+  image: images/S0273/s04.webp
+  visual_zh_tw: 從花架和長椅之間往前看，健用手指著左邊的紫色門。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented small garden gallery. Lavender sign
+    has original pictogram of two open panels and a walking figure facing inward, same lavender-framed public entrance.
+    Gray side door has generic cardboard box motif, visibly distinct. No real signs or names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese
+    companion with short black hair and a slate-blue sweater. Quiet shaded approach between climbing vine trellis
+    and open bench, Ken points exactly left to violet open-door symbol and real lavender entrance, second grey service
+    door is out of frame.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented small garden gallery. Lavender sign has original pictogram of two open panels and a walking
+      figure facing inward, same lavender-framed public entrance. Gray side door has generic cardboard box motif,
+      visibly distinct. No real signs or names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: いりぐち
+      romaji: iriguchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: いりぐちはどこですか。
+    romaji: iriguchi wa doko desu ka.
+    translation_zh_tw: 入口在哪裡？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: ひだり
+      romaji: hidari
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ひだりです。
+    romaji: hidari desu.
+    translation_zh_tw: 在左邊。
+- id: s05
+  image: images/S0273/s05.webp
+  visual_zh_tw: 米娜站在紫色門框旁，看見門內是明亮的展館大廳。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented small garden gallery. Lavender sign
+    has original pictogram of two open panels and a walking figure facing inward, same lavender-framed public entrance.
+    Gray side door has generic cardboard box motif, visibly distinct. No real signs or names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Three-quarter
+    view Mina facing lavender framed fully open glass gallery door, warm clean interior displays in background,
+    sign meets location.
+  continuity:
+    characters:
+    - mina
+    location: Invented small garden gallery. Lavender sign has original pictogram of two open panels and a walking
+      figure facing inward, same lavender-framed public entrance. Gray side door has generic cardboard box motif,
+      visibly distinct. No real signs or names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: ここですね。
+    romaji: koko desune.
+    translation_zh_tw: 就是這裡吧。
+- id: s06
+  image: images/S0273/s06.webp
+  visual_zh_tw: 另一側站著工作人員，米娜在入口前向她再確認。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented small garden gallery. Lavender sign
+    has original pictogram of two open panels and a walking figure facing inward, same lavender-framed public entrance.
+    Gray side door has generic cardboard box motif, visibly distinct. No real signs or names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese
+    café or shop employee with short black hair, dark teal apron and ivory shirt. New low-angle medium profile,
+    female attendant Yuki in teal blazer beside violet public door with simple lavender door pictogram above, Mina
+    with travel pouch waits at threshold before turning.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Invented small garden gallery. Lavender sign has original pictogram of two open panels and a walking
+      figure facing inward, same lavender-framed public entrance. Gray side door has generic cardboard box motif,
+      visibly distinct. No real signs or names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: いりぐち
+      romaji: iriguchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: いりぐちはどこですか。
+    romaji: iriguchi wa doko desu ka.
+    translation_zh_tw: 入口在哪裡？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、ここです。
+    romaji: hai, koko desu.
+    translation_zh_tw: 對，就在這裡。
+- id: s07
+  image: images/S0273/s07.webp
+  visual_zh_tw: 健站在紫色入口外，望向另一邊隔開的灰色門。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented small garden gallery. Lavender sign
+    has original pictogram of two open panels and a walking figure facing inward, same lavender-framed public entrance.
+    Gray side door has generic cardboard box motif, visibly distinct. No real signs or names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese
+    companion with short black hair and a slate-blue sweater. Reverse over-shoulder, Ken paused in public lavender
+    archway looks toward distant grey side door and own violet entrance path, Mina beside sidewalk, natural.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented small garden gallery. Lavender sign has original pictogram of two open panels and a walking
+      figure facing inward, same lavender-framed public entrance. Gray side door has generic cardboard box motif,
+      visibly distinct. No real signs or names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 是這裡。
+- id: s08
+  image: images/S0273/s08.webp
+  visual_zh_tw: 來到門口，健再問一次，米娜指著已開的紫色門。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented small garden gallery. Lavender sign
+    has original pictogram of two open panels and a walking figure facing inward, same lavender-framed public entrance.
+    Gray side door has generic cardboard box motif, visibly distinct. No real signs or names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese
+    companion with short black hair and a slate-blue sweater. Slight front view adult pair at violet-framed doorway
+    with two panels truly parted, Ken asks while Mina holds one open palm towards correct large opening, not grey
+    door.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented small garden gallery. Lavender sign has original pictogram of two open panels and a walking
+      figure facing inward, same lavender-framed public entrance. Gray side door has generic cardboard box motif,
+      visibly distinct. No real signs or names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: ken
+    spans:
+    - text: いりぐち
+      romaji: iriguchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: いりぐちはどこですか。
+    romaji: iriguchi wa doko desu ka.
+    translation_zh_tw: 入口在哪裡？
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここです。
+    romaji: koko desu.
+    translation_zh_tw: 就在這裡。
+- id: s09
+  image: images/S0273/s09.webp
+  visual_zh_tw: 兩人走進展館，回頭還能看見紫色的門框。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Invented small garden gallery. Lavender sign
+    has original pictogram of two open panels and a walking figure facing inward, same lavender-framed public entrance.
+    Gray side door has generic cardboard box motif, visibly distinct. No real signs or names. Soft daylight in a
+    fictional story. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese
+    companion with short black hair and a slate-blue sweater. Gentle closing from inside small original gallery,
+    Mina and Ken enter under lilac frame, bright garden and part of original door pictogram on glass behind.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Invented small garden gallery. Lavender sign has original pictogram of two open panels and a walking
+      figure facing inward, same lavender-framed public entrance. Gray side door has generic cardboard box motif,
+      visibly distinct. No real signs or names.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

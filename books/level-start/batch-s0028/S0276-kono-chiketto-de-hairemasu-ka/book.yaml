@@ -1,0 +1,487 @@
+schema_version: 3
+id: S0276
+batch: batch-s0028
+level: Start
+slug: kono-chiketto-de-hairemasu-ka
+title: この チケットで はいれますか
+summary_zh_tw: 米娜拿著有紫色星形的小票，向工作人員確認能不能進入這間展館。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: チケット
+  reading: チケット
+  romaji: chiketto
+  lemma: チケット
+  translation_zh_tw: 票
+  scene_id: s01
+  spans:
+  - text: チケット
+    romaji: chiketto
+- surface: はいれます
+  reading: はいれます
+  romaji: hairemasu
+  lemma: 入れる
+  translation_zh_tw: 可以進入
+  scene_id: s02
+  spans:
+  - text: はいれます
+    romaji: hairemasu
+- surface: この
+  reading: この
+  romaji: kono
+  lemma: 此の
+  translation_zh_tw: 這張、這個
+  scene_id: s02
+  spans:
+  - text: この
+    romaji: kono
+- surface: おなじ
+  reading: おなじ
+  romaji: onaji
+  lemma: 同じ
+  translation_zh_tw: 一樣
+  scene_id: s05
+  spans:
+  - text: おなじ
+    romaji: onaji
+- surface: どうぞ
+  reading: どうぞ
+  romaji: dōzo
+  lemma: どうぞ
+  translation_zh_tw: 請
+  scene_id: s07
+  spans:
+  - text: どうぞ
+    romaji: dōzo
+lexical_exceptions:
+- lemma: チケット
+  reason: 白星紫票和米白摺頁容易分辨。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s06
+  - s07
+- lemma: はいれます
+  reason: 工作人員確認票後示意可進入。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+- lemma: どっち
+  reason: 兩種紙卡的尺寸和圖案不同。
+  supporting_scene_ids:
+  - s03
+- lemma: どうぞ
+  reason: 有人服務的門口已打開並迎接旅客。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/S0276/s01.webp
+  visual_zh_tw: 米娜從包包拿出一張紫色票，票上只有一顆白星。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary small print gallery. Tiny authentic-looking
+    fictional ticket is purple with one white star. Folded illustrated cream guide with olive leaf is distinct and
+    cannot be confused in story. Original purple star entrance marker, simple staffed check and no actual venue
+    policies or ticket data. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Close entrance lobby side showing a crisp purple ticket with one large blank white
+    star and no letters, Mina turns it in hand beside little tan crossbody pouch, warm natural paper.
+  continuity:
+    characters:
+    - mina
+    location: Imaginary small print gallery. Tiny authentic-looking fictional ticket is purple with one white star.
+      Folded illustrated cream guide with olive leaf is distinct and cannot be confused in story. Original purple
+      star entrance marker, simple staffed check and no actual venue policies or ticket data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: チケット
+      romaji: chiketto
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このチケットです。
+    romaji: kono chiketto desu.
+    translation_zh_tw: 是這張票。
+- id: s02
+  image: images/S0276/s02.webp
+  visual_zh_tw: 米娜站在有工作人員的入口旁，伸手出示紫色星形票。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary small print gallery. Tiny authentic-looking
+    fictional ticket is purple with one white star. Folded illustrated cream guide with olive leaf is distinct and
+    cannot be confused in story. Original purple star entrance marker, simple staffed check and no actual venue
+    policies or ticket data. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron
+    and ivory shirt. Medium welcome area under original purple square with white star, Mina presents matching small
+    ticket, Yuki in teal blazer and cream shirt stands behind low wooden podium.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Imaginary small print gallery. Tiny authentic-looking fictional ticket is purple with one white star.
+      Folded illustrated cream guide with olive leaf is distinct and cannot be confused in story. Original purple
+      star entrance marker, simple staffed check and no actual venue policies or ticket data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: チケット
+      romaji: chiketto
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: はいれます
+      romaji: hairemasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このチケットではいれますか。
+    romaji: kono chiketto de hairemasu ka.
+    translation_zh_tw: 這張票可以入場嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 可以。
+- id: s03
+  image: images/S0276/s03.webp
+  visual_zh_tw: 健看見白色葉子的摺頁和白星紫票，問米娜哪一張是票。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary small print gallery. Tiny authentic-looking
+    fictional ticket is purple with one white star. Folded illustrated cream guide with olive leaf is distinct and
+    cannot be confused in story. Original purple star entrance marker, simple staffed check and no actual venue
+    policies or ticket data. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    Top-down close of two distinct objects separated across wood table, folded cream guide with green leaf versus
+    small purple admission ticket with white star. Ken one natural hand palm up near guide and Mina’s finger indicates
+    purple ticket.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Imaginary small print gallery. Tiny authentic-looking fictional ticket is purple with one white star.
+      Folded illustrated cream guide with olive leaf is distinct and cannot be confused in story. Original purple
+      star entrance marker, simple staffed check and no actual venue policies or ticket data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: どっち
+      romaji: docchi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どっちですか。
+    romaji: docchi desu ka.
+    translation_zh_tw: 要哪一張？
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: チケット
+      romaji: chiketto
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このチケットです。
+    romaji: kono chiketto desu.
+    translation_zh_tw: 是這張票。
+- id: s04
+  image: images/S0276/s04.webp
+  visual_zh_tw: 米娜站在同一入口的另一側，拿著票問，工作人員伸手指向相同的星形標誌。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary small print gallery. Tiny authentic-looking
+    fictional ticket is purple with one white star. Folded illustrated cream guide with olive leaf is distinct and
+    cannot be confused in story. Original purple star entrance marker, simple staffed check and no actual venue
+    policies or ticket data. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron
+    and ivory shirt. Slightly lower doorway angle, Yuki open palm indicates printed white star on purple door placard
+    visibly matches held ticket, Mina and no other guests occupy foreground.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Imaginary small print gallery. Tiny authentic-looking fictional ticket is purple with one white star.
+      Folded illustrated cream guide with olive leaf is distinct and cannot be confused in story. Original purple
+      star entrance marker, simple staffed check and no actual venue policies or ticket data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: チケット
+      romaji: chiketto
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: はいれます
+      romaji: hairemasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このチケットではいれますか。
+    romaji: kono chiketto de hairemasu ka.
+    translation_zh_tw: 這張票可以入場嗎？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、いいです。
+    romaji: hai, ii desu.
+    translation_zh_tw: 可以。
+- id: s05
+  image: images/S0276/s05.webp
+  visual_zh_tw: 站在牆邊，米娜伸手把紫票靠近標牌，小票和標牌都印有白星。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary small print gallery. Tiny authentic-looking
+    fictional ticket is purple with one white star. Folded illustrated cream guide with olive leaf is distinct and
+    cannot be confused in story. Original purple star entrance marker, simple staffed check and no actual venue
+    policies or ticket data. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Quiet detail no faces, Mina’s right hand holds purple star card next to larger
+    matching violet star marker secured to wall, wall matte cream and simple, no actual venue marks.
+  continuity:
+    characters:
+    - mina
+    location: Imaginary small print gallery. Tiny authentic-looking fictional ticket is purple with one white star.
+      Folded illustrated cream guide with olive leaf is distinct and cannot be confused in story. Original purple
+      star entrance marker, simple staffed check and no actual venue policies or ticket data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: おなじ
+      romaji: onaji
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おなじです。
+    romaji: onaji desu.
+    translation_zh_tw: 圖案一樣。
+- id: s06
+  image: images/S0276/s06.webp
+  visual_zh_tw: 健在入口也拿起自己的紫色星形票，向工作人員問。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary small print gallery. Tiny authentic-looking
+    fictional ticket is purple with one white star. Folded illustrated cream guide with olive leaf is distinct and
+    cannot be confused in story. Original purple star entrance marker, simple staffed check and no actual venue
+    policies or ticket data. Soft daylight in a fictional story. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron
+    and ivory shirt. Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks. Reverse angle
+    broad palette, star entry marker above held purple star ticket in Ken’s hand, Yuki near wood teaching podium,
+    Mina standing further inside only if visible.
+  continuity:
+    characters:
+    - ken
+    - yuki
+    - mina
+    location: Imaginary small print gallery. Tiny authentic-looking fictional ticket is purple with one white star.
+      Folded illustrated cream guide with olive leaf is distinct and cannot be confused in story. Original purple
+      star entrance marker, simple staffed check and no actual venue policies or ticket data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: チケット
+      romaji: chiketto
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: はいれます
+      romaji: hairemasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このチケットではいれますか。
+    romaji: kono chiketto de hairemasu ka.
+    translation_zh_tw: 這張票可以入場嗎？
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 可以。
+- id: s07
+  image: images/S0276/s07.webp
+  visual_zh_tw: 打開的門旁，米娜再向工作人員確認，工作人員朝展室伸手。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary small print gallery. Tiny authentic-looking
+    fictional ticket is purple with one white star. Folded illustrated cream guide with olive leaf is distinct and
+    cannot be confused in story. Original purple star entrance marker, simple staffed check and no actual venue
+    policies or ticket data. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron
+    and ivory shirt. Front outdoor-to-indoor three-quarter view of open purple-framed gallery doorway large white
+    star mark; staff open hand leads inside, Mina holding matching ticket is still on threshold.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Imaginary small print gallery. Tiny authentic-looking fictional ticket is purple with one white star.
+      Folded illustrated cream guide with olive leaf is distinct and cannot be confused in story. Original purple
+      star entrance marker, simple staffed check and no actual venue policies or ticket data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: チケット
+      romaji: chiketto
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: はいれます
+      romaji: hairemasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このチケットではいれますか。
+    romaji: kono chiketto de hairemasu ka.
+    translation_zh_tw: 這張票可以入場嗎？
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: はい、どうぞ。
+    romaji: hai, dōzo.
+    translation_zh_tw: 可以，請進。
+- id: s08
+  image: images/S0276/s08.webp
+  visual_zh_tw: 米娜走進展室，把紫色票收進包裡。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary small print gallery. Tiny authentic-looking
+    fictional ticket is purple with one white star. Folded illustrated cream guide with olive leaf is distinct and
+    cannot be confused in story. Original purple star entrance marker, simple staffed check and no actual venue
+    policies or ticket data. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Warm close inside hall with quiet blank cream wall, Mina stores single purple
+    star ticket into tan shoulder pouch, actual open doorway soft behind, natural fingers.
+  continuity:
+    characters:
+    - mina
+    location: Imaginary small print gallery. Tiny authentic-looking fictional ticket is purple with one white star.
+      Folded illustrated cream guide with olive leaf is distinct and cannot be confused in story. Original purple
+      star entrance marker, simple staffed check and no actual venue policies or ticket data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。
+- id: s09
+  image: images/S0276/s09.webp
+  visual_zh_tw: 兩個人站在展室裡，牆上是虛構的山水版畫。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Imaginary small print gallery. Tiny authentic-looking
+    fictional ticket is purple with one white star. Folded illustrated cream guide with olive leaf is distinct and
+    cannot be confused in story. Original purple star entrance marker, simple staffed check and no actual venue
+    policies or ticket data. Soft daylight in a fictional story. Mina, Japanese woman with chestnut bob, mustard
+    cardigan and charcoal slacks. Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    Broad closing art room view, Ken and Mina safely view original wall landscape print with lovely ochre ridges
+    and muted waters, purple star door marker in far background.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Imaginary small print gallery. Tiny authentic-looking fictional ticket is purple with one white star.
+      Folded illustrated cream guide with olive leaf is distinct and cannot be confused in story. Original purple
+      star entrance marker, simple staffed check and no actual venue policies or ticket data.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: ここですね。
+    romaji: koko desune.
+    translation_zh_tw: 就是這裡吧。

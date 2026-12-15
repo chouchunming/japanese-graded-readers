@@ -1,0 +1,500 @@
+schema_version: 3
+id: S0277
+batch: batch-s0028
+level: Start
+slug: kono-heya-mo-miraremasu-ka
+title: この へやも みられますか
+summary_zh_tw: 看過第一個展間後，米娜再問能不能參觀旁邊有藍鳥圖案的展間。
+speakers:
+- mina
+- yuki
+- ken
+vocabulary:
+- surface: へや
+  reading: へや
+  romaji: heya
+  lemma: 部屋
+  translation_zh_tw: 房間、展間
+  scene_id: s01
+  spans:
+  - text: へや
+    romaji: heya
+- surface: みられます
+  reading: みられます
+  romaji: miraremasu
+  lemma: 見られる
+  translation_zh_tw: 可以看、可參觀
+  scene_id: s02
+  spans:
+  - text: みられます
+    romaji: miraremasu
+- surface: この
+  reading: この
+  romaji: kono
+  lemma: 此の
+  translation_zh_tw: 這間、這個
+  scene_id: s02
+  spans:
+  - text: この
+    romaji: kono
+- surface: どっち
+  reading: どっち
+  romaji: docchi
+  lemma: どっち
+  translation_zh_tw: 哪一間
+  scene_id: s03
+  spans:
+  - text: どっち
+    romaji: docchi
+- surface: どうぞ
+  reading: どうぞ
+  romaji: dōzo
+  lemma: どうぞ
+  translation_zh_tw: 請
+  scene_id: s07
+  spans:
+  - text: どうぞ
+    romaji: dōzo
+lexical_exceptions:
+- lemma: みられます
+  reason: 館員區分開放的藍鳥展室與關門的灰色茶碗展室。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+- lemma: どっち
+  reason: 兩張展間圖清楚分出茶碗與藍鳥。
+  supporting_scene_ids:
+  - s03
+- lemma: どうぞ
+  reason: 工作人員在開門的藍鳥展間旁請旅客進入。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/S0277/s01.webp
+  visual_zh_tw: 米娜和健在第一個展間看完樹的版畫，朝走廊走。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original quiet imaginary small Japanese art
+    gallery. First visited room green tree prints. One additional open room has deep blue stylized bird pictogram,
+    bright walls with original bird pictures. Other non-visited gray door has ochre pottery-bowl pictogram and remains
+    closed. Friendly staffed question, no bypass or actual policy. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Warm quiet first art room with one original dark green tree print in simple cream
+    frame, Mina and Ken near exit turning toward broad hall, no reading text.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Original quiet imaginary small Japanese art gallery. First visited room green tree prints. One additional
+      open room has deep blue stylized bird pictogram, bright walls with original bird pictures. Other non-visited
+      gray door has ochre pottery-bowl pictogram and remains closed. Friendly staffed question, no bypass or actual
+      policy.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このへやです。
+    romaji: kono heya desu.
+    translation_zh_tw: 是這間展室。
+- id: s02
+  image: images/S0277/s02.webp
+  visual_zh_tw: 走廊右邊是有茶碗圖案的灰門，門關著，米娜先向工作人員問。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original quiet imaginary small Japanese art
+    gallery. First visited room green tree prints. One additional open room has deep blue stylized bird pictogram,
+    bright walls with original bird pictures. Other non-visited gray door has ochre pottery-bowl pictogram and remains
+    closed. Friendly staffed question, no bypass or actual policy. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with
+    short black hair, dark teal apron and ivory shirt. Wide museum hall, worker Yuki at entrance to fully closed
+    plain gray door with distinct ochre pottery bowl pictogram, Mina asks from safe distance and holds a neutral
+    brochure.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Original quiet imaginary small Japanese art gallery. First visited room green tree prints. One additional
+      open room has deep blue stylized bird pictogram, bright walls with original bird pictures. Other non-visited
+      gray door has ochre pottery-bowl pictogram and remains closed. Friendly staffed question, no bypass or actual
+      policy.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: みられます
+      romaji: miraremasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このへやもみられますか。
+    romaji: kono heya mo miraremasu ka.
+    translation_zh_tw: 這間展室也可以參觀嗎？
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: いいえ。
+      romaji: iie.
+    spoken: いいえ。
+    romaji: iie.
+    translation_zh_tw: 不行。
+- id: s03
+  image: images/S0277/s03.webp
+  visual_zh_tw: 健在小桌上看見茶碗與藍鳥的圖，米娜先用手指著藍鳥那張。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original quiet imaginary small Japanese art
+    gallery. First visited room green tree prints. One additional open room has deep blue stylized bird pictogram,
+    bright walls with original bird pictures. Other non-visited gray door has ochre pottery-bowl pictogram and remains
+    closed. Friendly staffed question, no bypass or actual policy. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Top view calm at side desk, two small illustrated cards widely separated, ochre
+    bowl pictogram left and beautiful dark blue stylized bird right, Mina points toward bird only.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Original quiet imaginary small Japanese art gallery. First visited room green tree prints. One additional
+      open room has deep blue stylized bird pictogram, bright walls with original bird pictures. Other non-visited
+      gray door has ochre pottery-bowl pictogram and remains closed. Friendly staffed question, no bypass or actual
+      policy.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: どっち
+      romaji: docchi
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どっちですか。
+    romaji: docchi desu ka.
+    translation_zh_tw: 是哪間？
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: え
+      romaji: e
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このえです。
+    romaji: kono e desu.
+    translation_zh_tw: 是這個圖案。
+- id: s04
+  image: images/S0277/s04.webp
+  visual_zh_tw: 米娜站在開著的門旁，工作人員伸手指向藍鳥圖右側的展間。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original quiet imaginary small Japanese art
+    gallery. First visited room green tree prints. One additional open room has deep blue stylized bird pictogram,
+    bright walls with original bird pictures. Other non-visited gray door has ochre pottery-bowl pictogram and remains
+    closed. Friendly staffed question, no bypass or actual policy. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with
+    short black hair, dark teal apron and ivory shirt. Gentle medium at actual open light blue doorway with large
+    navy bird pictogram on wall, Yuki’s palm clearly indicates that room, Mina faces inside from hall.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Original quiet imaginary small Japanese art gallery. First visited room green tree prints. One additional
+      open room has deep blue stylized bird pictogram, bright walls with original bird pictures. Other non-visited
+      gray door has ochre pottery-bowl pictogram and remains closed. Friendly staffed question, no bypass or actual
+      policy.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: みられます
+      romaji: miraremasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このへやもみられますか。
+    romaji: kono heya mo miraremasu ka.
+    translation_zh_tw: 這間展室也可以參觀嗎？
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい、いいです。
+    romaji: hai, ii desu.
+    translation_zh_tw: 可以。
+- id: s05
+  image: images/S0277/s05.webp
+  visual_zh_tw: 米娜站在門邊，從走廊可以看見藍鳥版畫掛在裡面。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original quiet imaginary small Japanese art
+    gallery. First visited room green tree prints. One additional open room has deep blue stylized bird pictogram,
+    bright walls with original bird pictures. Other non-visited gray door has ochre pottery-bowl pictogram and remains
+    closed. Friendly staffed question, no bypass or actual policy. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Low partial back angle through entirely open
+    doorway from public area, one clearly visible original blue bird print in simple frame ahead and matching bird
+    pictogram on door, Mina at outside threshold.
+  continuity:
+    characters:
+    - mina
+    location: Original quiet imaginary small Japanese art gallery. First visited room green tree prints. One additional
+      open room has deep blue stylized bird pictogram, bright walls with original bird pictures. Other non-visited
+      gray door has ochre pottery-bowl pictogram and remains closed. Friendly staffed question, no bypass or actual
+      policy.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: ここですね。
+    romaji: koko desune.
+    translation_zh_tw: 是這裡吧。
+- id: s06
+  image: images/S0277/s06.webp
+  visual_zh_tw: 健也站到藍鳥展間外，問米娜這間可不可以看。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original quiet imaginary small Japanese art
+    gallery. First visited room green tree prints. One additional open room has deep blue stylized bird pictogram,
+    bright walls with original bird pictures. Other non-visited gray door has ochre pottery-bowl pictogram and remains
+    closed. Friendly staffed question, no bypass or actual policy. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Reverse medium view Ken by open navy-bird-marked door looks toward Mina gesturing
+    to room, one loose brochure and no queue.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Original quiet imaginary small Japanese art gallery. First visited room green tree prints. One additional
+      open room has deep blue stylized bird pictogram, bright walls with original bird pictures. Other non-visited
+      gray door has ochre pottery-bowl pictogram and remains closed. Friendly staffed question, no bypass or actual
+      policy.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: みられます
+      romaji: miraremasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このへやもみられますか。
+    romaji: kono heya mo miraremasu ka.
+    translation_zh_tw: 這間展室也可以參觀嗎？
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: hai.
+    spoken: はい。
+    romaji: hai.
+    translation_zh_tw: 可以。
+- id: s07
+  image: images/S0277/s07.webp
+  visual_zh_tw: 米娜站在展間的開門旁再問一次，工作人員伸手請她進去。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original quiet imaginary small Japanese art
+    gallery. First visited room green tree prints. One additional open room has deep blue stylized bird pictogram,
+    bright walls with original bird pictures. Other non-visited gray door has ochre pottery-bowl pictogram and remains
+    closed. Friendly staffed question, no bypass or actual policy. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Yuki, adult Japanese café or shop employee with
+    short black hair, dark teal apron and ivory shirt. Ken, adult Japanese companion with short black hair and a
+    slate-blue sweater. Broad profile at open gallery room displays distinctive blue bird marker, worker Yuki invites
+    Mina and Ken inside from safe clear walkway, movement gentle and natural.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    - ken
+    location: Original quiet imaginary small Japanese art gallery. First visited room green tree prints. One additional
+      open room has deep blue stylized bird pictogram, bright walls with original bird pictures. Other non-visited
+      gray door has ochre pottery-bowl pictogram and remains closed. Friendly staffed question, no bypass or actual
+      policy.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: みられます
+      romaji: miraremasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: このへやもみられますか。
+    romaji: kono heya mo miraremasu ka.
+    translation_zh_tw: 這間展室也可以參觀嗎？
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: はい、
+      romaji: hai,
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: はい、どうぞ。
+    romaji: hai, dōzo.
+    translation_zh_tw: 可以，請進。
+- id: s08
+  image: images/S0277/s08.webp
+  visual_zh_tw: 兩人站在展間裡，米娜指給健看牆上的藍鳥版畫。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original quiet imaginary small Japanese art
+    gallery. First visited room green tree prints. One additional open room has deep blue stylized bird pictogram,
+    bright walls with original bird pictures. Other non-visited gray door has ochre pottery-bowl pictogram and remains
+    closed. Friendly staffed question, no bypass or actual policy. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Cozy museum interior original print of two birds drawn in soft blue and indigo
+    on white, Mina’s finger toward artwork from respectful distance and Ken beside, shadows muted.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Original quiet imaginary small Japanese art gallery. First visited room green tree prints. One additional
+      open room has deep blue stylized bird pictogram, bright walls with original bird pictures. Other non-visited
+      gray door has ochre pottery-bowl pictogram and remains closed. Friendly staffed question, no bypass or actual
+      policy.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: え
+      romaji: e
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このえです。
+    romaji: kono e desu.
+    translation_zh_tw: 就是這幅畫。
+- id: s09
+  image: images/S0277/s09.webp
+  visual_zh_tw: 走出展室時，米娜在藍鳥標牌下向工作人員道謝。
+  image_prompt_en: Original 16:9 Japanese travel picture book for adult beginners, warm watercolor editorial style,
+    soft paper grain, human adult proportions and natural hands. Keep cues within the top 60% and leave breathing
+    room. No readable text except a specified practice sign, no logo. Original quiet imaginary small Japanese art
+    gallery. First visited room green tree prints. One additional open room has deep blue stylized bird pictogram,
+    bright walls with original bird pictures. Other non-visited gray door has ochre pottery-bowl pictogram and remains
+    closed. Friendly staffed question, no bypass or actual policy. Soft daylight in a fictional story. Mina, Japanese
+    woman with chestnut bob, mustard cardigan and charcoal slacks. Ken, adult Japanese companion with short black
+    hair and a slate-blue sweater. Yuki, adult Japanese café or shop employee with short black hair, dark teal apron
+    and ivory shirt. Warm wide closing by same open blue bird gallery entrance, Yuki nods politely as two visitors
+    move out into airy public corridor.
+  continuity:
+    characters:
+    - mina
+    - ken
+    - yuki
+    location: Original quiet imaginary small Japanese art gallery. First visited room green tree prints. One additional
+      open room has deep blue stylized bird pictogram, bright walls with original bird pictures. Other non-visited
+      gray door has ochre pottery-bowl pictogram and remains closed. Friendly staffed question, no bypass or actual
+      policy.
+    time: Soft daylight in a fictional story.
+    character_details:
+    - Mina, Japanese woman with chestnut bob, mustard cardigan and charcoal slacks.
+    - Ken, adult Japanese companion with short black hair and a slate-blue sweater.
+    - Yuki, adult Japanese café or shop employee with short black hair, dark teal apron and ivory shirt.
+  lines:
+  - id: s09-l01
+    speaker: mina
+    spans:
+    - text: ありがとう。
+      romaji: arigatō.
+    spoken: ありがとう。
+    romaji: arigatō.
+    translation_zh_tw: 謝謝。

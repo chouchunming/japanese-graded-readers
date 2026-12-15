@@ -1,0 +1,519 @@
+schema_version: 3
+id: S0205
+level: Start
+batch: batch-s0021
+slug: kono-heya-desu-ka
+title: この へやですか
+summary_zh_tw: 走到不同活動室門口時，確認是不是這一間。用畫筆、桌上圖書、花和空椅辨認，包含一次問錯房間。
+speakers:
+- narrator
+- mina
+- ken
+- yuki
+vocabulary:
+- surface: へや
+  reading: へや
+  romaji: heya
+  lemma: 部屋
+  translation_zh_tw: 房間
+  scene_id: s02
+  spans:
+  - text: へや
+    romaji: heya
+    space_after: false
+- surface: この
+  reading: この
+  romaji: kono
+  lemma: この
+  translation_zh_tw: 這個
+  scene_id: s02
+  spans:
+  - text: この
+    romaji: kono
+    space_after: false
+- surface: ほん
+  reading: ほん
+  romaji: hon
+  lemma: 本
+  translation_zh_tw: 書
+  scene_id: s05
+  spans:
+  - text: ほん
+    romaji: hon
+    space_after: false
+- surface: はな
+  reading: はな
+  romaji: hana
+  lemma: 花
+  translation_zh_tw: 花
+  scene_id: s07
+  spans:
+  - text: はな
+    romaji: hana
+    space_after: false
+- surface: ちがいます
+  reading: ちがいます
+  romaji: chigaimasu
+  lemma: 違う
+  translation_zh_tw: 不對
+  scene_id: s04
+  spans:
+  - text: ちがいます
+    romaji: chigaimasu
+    space_after: false
+lexical_exceptions:
+- lemma: ちがう
+  reason: 不是讀書的房間，另一門才對。
+  supporting_scene_ids:
+  - s04
+- lemma: はな
+  reason: 可以看見花的活動室。
+  supporting_scene_ids:
+  - s06
+  - s07
+- lemma: え
+  reason: 美術教室桌上有畫紙。
+  supporting_scene_ids:
+  - s02
+  - s03
+- lemma: そう
+  reason: 職員確認眼前這一間就是活動室。
+  supporting_scene_ids:
+  - s02
+  - s06
+scenes:
+- id: s01
+  image: images/S0205/s01.webp
+  visual_zh_tw: 米娜從走廊看見幾扇木門，第一扇門是開的。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. A fictional Japanese community center, oak doors, cream plaster, indigo notice boards,
+    teal and warm rust accents. All activities, floor details and sample names are fictional. Mina by generic corridor of different
+    unmarked open activity doors in local center.
+  continuity:
+    characters:
+    - mina
+    location: Fictional neighborhood community center
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    location_details:
+    - A fictional Japanese community center, oak doors, cream plaster, indigo notice boards, teal and warm rust accents. All activities,
+      floor details and sample names are fictional.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: へや
+      romaji: Heya
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: へやです。
+    romaji: Heya desu.
+    translation_zh_tw: 這是一間房間。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: false
+    spoken: ここですね。
+    romaji: Koko desu ne.
+    translation_zh_tw: 就是這裡吧。
+- id: s02
+  image: images/S0205/s02.webp
+  visual_zh_tw: 米娜在第一扇門旁問健，室內看得到畫筆和紙。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese community center assistant, short dark hair and indigo cardigan with
+    plain badge. A fictional Japanese community center, oak doors, cream plaster, indigo notice boards, teal and warm rust accents.
+    All activities, floor details and sample names are fictional. Mina asks Ken by first open workshop door, drawing paper and
+    brushes on a table visible.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood community center
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese community center assistant, short dark hair and indigo cardigan with plain badge.
+    location_details:
+    - A fictional Japanese community center, oak doors, cream plaster, indigo notice boards, teal and warm rust accents. All activities,
+      floor details and sample names are fictional.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: このへやですか。
+    romaji: Kono heya desu ka?
+    translation_zh_tw: 是這一間嗎？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: そう
+      romaji: sō
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はい、そうです。
+    romaji: Hai, sō desu.
+    translation_zh_tw: 對，是這間。
+- id: s03
+  image: images/S0205/s03.webp
+  visual_zh_tw: 從門外望進去，一幅色彩簡單的小畫放在畫架。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional Japanese community center, oak doors,
+    cream plaster, indigo notice boards, teal and warm rust accents. All activities, floor details and sample names are fictional.
+    View through actual art room door, one small untitled adult watercolor on teaching easel, blank paper and brushes.
+  continuity:
+    characters: []
+    location: Fictional neighborhood community center
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional Japanese community center, oak doors, cream plaster, indigo notice boards, teal and warm rust accents. All activities,
+      floor details and sample names are fictional.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: え
+      romaji: E
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: えです。
+    romaji: E desu.
+    translation_zh_tw: 這是畫。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 畫在這裡。
+- id: s04
+  image: images/S0205/s04.webp
+  visual_zh_tw: 優希指只有空椅的房間問，健往隔壁有書架的門指。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese community center assistant, short dark hair and indigo cardigan
+    with plain badge. A fictional Japanese community center, oak doors, cream plaster, indigo notice boards, teal and warm rust
+    accents. All activities, floor details and sample names are fictional. Yuki points to empty chair room, Ken indicates adjacent
+    library nook with books clearly visible beyond other open door.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional neighborhood community center
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese community center assistant, short dark hair and indigo cardigan with plain badge.
+    location_details:
+    - A fictional Japanese community center, oak doors, cream plaster, indigo notice boards, teal and warm rust accents. All activities,
+      floor details and sample names are fictional.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: このへやですか。
+    romaji: Kono heya desu ka?
+    translation_zh_tw: 是這一間嗎？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: いいえ、
+      romaji: Iie,
+      space_after: true
+    - text: ちがいます。
+      romaji: chigaimasu.
+      space_after: false
+    spoken: いいえ、ちがいます。
+    romaji: Iie, chigaimasu.
+    translation_zh_tw: 不，不是這間。
+- id: s05
+  image: images/S0205/s05.webp
+  visual_zh_tw: 下一扇門裡有書架和橫放書本，優希走過去。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. A fictional Japanese community center, oak doors, cream plaster, indigo notice boards,
+    teal and warm rust accents. All activities, floor details and sample names are fictional. Yuki approaches correct reading room
+    with rows of nonbranded books and an open book on table.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional neighborhood community center
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional Japanese community center, oak doors, cream plaster, indigo notice boards, teal and warm rust accents. All activities,
+      floor details and sample names are fictional.
+  lines:
+  - id: s05-l01
+    speaker: yuki
+    spans:
+    - text: ほん
+      romaji: Hon
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ほんがあります。
+    romaji: Hon ga arimasu.
+    translation_zh_tw: 裡面有書。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 就是這裡。
+- id: s06
+  image: images/S0205/s06.webp
+  visual_zh_tw: 米娜從花架旁新的房門外問，健點頭。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese community center assistant, short dark hair and indigo cardigan with
+    plain badge. A fictional Japanese community center, oak doors, cream plaster, indigo notice boards, teal and warm rust accents.
+    All activities, floor details and sample names are fictional. Corner flower arrangement studio. Mina asks Ken at a fresh doorway,
+    flowers and vases appear inside.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood community center
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese community center assistant, short dark hair and indigo cardigan with plain badge.
+    location_details:
+    - A fictional Japanese community center, oak doors, cream plaster, indigo notice boards, teal and warm rust accents. All activities,
+      floor details and sample names are fictional.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: このへやですか。
+    romaji: Kono heya desu ka?
+    translation_zh_tw: 是這一間嗎？
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: そう
+      romaji: sō
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はい、そうです。
+    romaji: Hai, sō desu.
+    translation_zh_tw: 對，是這間。
+- id: s07
+  image: images/S0205/s07.webp
+  visual_zh_tw: 向室內看，小桌上的淡黃色花已插在白瓶。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional Japanese community center, oak doors,
+    cream plaster, indigo notice boards, teal and warm rust accents. All activities, floor details and sample names are fictional.
+    Quiet close of flowers from actual open door, pale yellow blooms in one ivory vase.
+  continuity:
+    characters: []
+    location: Fictional neighborhood community center
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional Japanese community center, oak doors, cream plaster, indigo notice boards, teal and warm rust accents. All activities,
+      floor details and sample names are fictional.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: はな
+      romaji: Hana
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はなです。
+    romaji: Hana desu.
+    translation_zh_tw: 這是花。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ここにあります。
+    romaji: Koko ni arimasu.
+    translation_zh_tw: 花在這裡。
+- id: s08
+  image: images/S0205/s08.webp
+  visual_zh_tw: 優希最後指向庭院前的會議室，裡面有一圈椅子。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese community center assistant, short dark hair and indigo cardigan
+    with plain badge. A fictional Japanese community center, oak doors, cream plaster, indigo notice boards, teal and warm rust
+    accents. All activities, floor details and sample names are fictional. Yuki asks Ken by another open meeting room with empty
+    chairs in a loose ring, courtyard windows.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional neighborhood community center
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese community center assistant, short dark hair and indigo cardigan with plain badge.
+    location_details:
+    - A fictional Japanese community center, oak doors, cream plaster, indigo notice boards, teal and warm rust accents. All activities,
+      floor details and sample names are fictional.
+  lines:
+  - id: s08-l01
+    speaker: yuki
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: このへやですか。
+    romaji: Kono heya desu ka?
+    translation_zh_tw: 是這一間嗎？
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 對。
+- id: s09
+  image: images/S0205/s09.webp
+  visual_zh_tw: 優希從門外走進會議室，留有一張空椅。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. A fictional Japanese community center, oak doors, cream plaster, indigo notice boards,
+    teal and warm rust accents. All activities, floor details and sample names are fictional. Yuki continuing into identified room,
+    no other figures, empty chairs along edge, daylight.
+  continuity:
+    characters:
+    - yuki
+    location: Fictional neighborhood community center
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    location_details:
+    - A fictional Japanese community center, oak doors, cream plaster, indigo notice boards, teal and warm rust accents. All activities,
+      floor details and sample names are fictional.
+  lines:
+  - id: s09-l01
+    speaker: yuki
+    spans:
+    - text: ありがとう。
+      romaji: Arigatō.
+      space_after: false
+    spoken: ありがとう。
+    romaji: Arigatō.
+    translation_zh_tw: 謝謝。
+  - id: s09-l02
+    speaker: narrator
+    spans:
+    - text: へや
+      romaji: Heya
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: へやです。
+    romaji: Heya desu.
+    translation_zh_tw: 就是這個房間。

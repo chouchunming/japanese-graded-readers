@@ -1,0 +1,552 @@
+schema_version: 3
+id: S0209
+level: Start
+batch: batch-s0021
+slug: bin-wa-koko-desu-ka
+title: びんは ここですか
+summary_zh_tw: 拿透明玻璃瓶、綠瓶、小茶色瓶和藍瓶做故事分類遊戲。確認有瓶子圖樣的練習箱，和圖樣不一樣的箱子做對照。
+speakers:
+- narrator
+- mina
+- ken
+- yuki
+vocabulary:
+- surface: びん
+  reading: びん
+  romaji: bin
+  lemma: 瓶
+  translation_zh_tw: 玻璃瓶
+  scene_id: s02
+  spans:
+  - text: びん
+    romaji: bin
+    space_after: false
+- surface: ここ
+  reading: ここ
+  romaji: koko
+  lemma: 此処
+  translation_zh_tw: 這裡
+  scene_id: s02
+  spans:
+  - text: ここ
+    romaji: koko
+    space_after: false
+- surface: みどり
+  reading: みどり
+  romaji: midori
+  lemma: 緑
+  translation_zh_tw: 綠色
+  scene_id: s04
+  spans:
+  - text: みどり
+    romaji: midori
+    space_after: false
+- surface: ちがいます
+  reading: ちがいます
+  romaji: chigaimasu
+  lemma: 違う
+  translation_zh_tw: 不對
+  scene_id: s06
+  spans:
+  - text: ちがいます
+    romaji: chigaimasu
+    space_after: false
+- surface: はこ
+  reading: はこ
+  romaji: hako
+  lemma: 箱
+  translation_zh_tw: 箱子
+  scene_id: s09
+  spans:
+  - text: はこ
+    romaji: hako
+    space_after: false
+lexical_exceptions:
+- lemma: びん
+  reason: 安全空的玻璃瓶，四種顏色讓輪廓可辨。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+  - s09
+- lemma: はこ
+  reason: 只有圖樣，箱是遊戲道具。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s05
+  - s07
+  - s09
+- lemma: みどり
+  reason: 第二輪綠色空瓶。
+  supporting_scene_ids:
+  - s04
+  - s05
+- lemma: ちがう
+  reason: 下一張圖可見瓶身與箱上圖案相對照。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/S0209/s01.webp
+  visual_zh_tw: 故事攤位有兩個練習箱，一個附瓶子圖樣，另一個附紙片圖樣。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional Japanese community market and a make-believe
+    neighborhood material-sorting booth. Object categories and color assignments are story exercises, not local rules. No real
+    logos, disposal instructions, rates or addresses. Clean toy sorting station with two mock boxes, one with simple bottle pictogram,
+    one with paper sheet pictogram, no text.
+  continuity:
+    characters: []
+    location: Fictional neighborhood market and community exercise station
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional Japanese community market and a make-believe neighborhood material-sorting booth. Object categories and color
+      assignments are story exercises, not local rules. No real logos, disposal instructions, rates or addresses.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: はこ
+      romaji: Hako
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はこです。
+    romaji: Hako desu.
+    translation_zh_tw: 這是箱子。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: びん
+      romaji: Bin
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: びんもあります。
+    romaji: Bin mo arimasu.
+    translation_zh_tw: 也有瓶子。
+- id: s02
+  image: images/S0209/s02.webp
+  visual_zh_tw: 米娜拿透明空瓶指有瓶圖的練習箱，健點頭。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese market volunteer in plain muted mustard apron over cream shirt and
+    a blank name badge. A fictional Japanese community market and a make-believe neighborhood material-sorting booth. Object categories
+    and color assignments are story exercises, not local rules. No real logos, disposal instructions, rates or addresses. Mina
+    holds clear empty glass bottle over nearby bin with unmistakable simple bottle silhouette, Ken nods.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood market and community exercise station
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese market volunteer in plain muted mustard apron over cream shirt and a blank name badge.
+    location_details:
+    - A fictional Japanese community market and a make-believe neighborhood material-sorting booth. Object categories and color
+      assignments are story exercises, not local rules. No real logos, disposal instructions, rates or addresses.
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: びん
+      romaji: Bin
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: びんはここですか。
+    romaji: Bin wa koko desu ka?
+    translation_zh_tw: 瓶子放這裡嗎？
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はい、ここです。
+    romaji: Hai, koko desu.
+    translation_zh_tw: 對，放這裡。
+- id: s03
+  image: images/S0209/s03.webp
+  visual_zh_tw: 透明空瓶已在對應練習箱內，瓶圖標仍清楚。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional Japanese community market and a make-believe
+    neighborhood material-sorting booth. Object categories and color assignments are story exercises, not local rules. No real
+    logos, disposal instructions, rates or addresses. Close same clear bottle sitting inside shallow bin with dark bottle pictogram
+    on front.
+  continuity:
+    characters: []
+    location: Fictional neighborhood market and community exercise station
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional Japanese community market and a make-believe neighborhood material-sorting booth. Object categories and color
+      assignments are story exercises, not local rules. No real logos, disposal instructions, rates or addresses.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: びん
+      romaji: Bin
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: びんです。
+    romaji: Bin desu.
+    translation_zh_tw: 是瓶子。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: false
+    spoken: ここにあります。
+    romaji: Koko ni arimasu.
+    translation_zh_tw: 就在這裡。
+- id: s04
+  image: images/S0209/s04.webp
+  visual_zh_tw: 優希拿綠色空瓶，換角度向健確認箱子。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese market volunteer in plain muted mustard apron over cream shirt
+    and a blank name badge. A fictional Japanese community market and a make-believe neighborhood material-sorting booth. Object
+    categories and color assignments are story exercises, not local rules. No real logos, disposal instructions, rates or addresses.
+    Yuki asks from reverse angle with one slender green bottle, bottle-marked bin still in view.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional neighborhood market and community exercise station
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese market volunteer in plain muted mustard apron over cream shirt and a blank name badge.
+    location_details:
+    - A fictional Japanese community market and a make-believe neighborhood material-sorting booth. Object categories and color
+      assignments are story exercises, not local rules. No real logos, disposal instructions, rates or addresses.
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: びん
+      romaji: Bin
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: びんはここですか。
+    romaji: Bin wa koko desu ka?
+    translation_zh_tw: 瓶子放這裡嗎？
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: false
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 對。
+- id: s05
+  image: images/S0209/s05.webp
+  visual_zh_tw: 綠瓶已在箱內，透明瓶在一旁。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional Japanese community market and a make-believe
+    neighborhood material-sorting booth. Object categories and color assignments are story exercises, not local rules. No real
+    logos, disposal instructions, rates or addresses. Close green bottle sitting beside earlier clear bottle in same exercise bin,
+    no glass sharp edges.
+  continuity:
+    characters: []
+    location: Fictional neighborhood market and community exercise station
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional Japanese community market and a make-believe neighborhood material-sorting booth. Object categories and color
+      assignments are story exercises, not local rules. No real logos, disposal instructions, rates or addresses.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: みどり
+      romaji: Midori
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: びん
+      romaji: bin
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: みどりのびんです。
+    romaji: Midori no bin desu.
+    translation_zh_tw: 是綠色瓶子。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 放在這裡。
+- id: s06
+  image: images/S0209/s06.webp
+  visual_zh_tw: 米娜拿小茶色空瓶問，手指了紙片圖樣的箱，健搖頭。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Mina, adult Japanese woman, dark shoulder-length hair,
+    ivory top and sage cardigan at home. Ken, adult Japanese market volunteer in plain muted mustard apron over cream shirt and
+    a blank name badge. A fictional Japanese community market and a make-believe neighborhood material-sorting booth. Object categories
+    and color assignments are story exercises, not local rules. No real logos, disposal instructions, rates or addresses. Mina
+    indicates wrong shallow crate marked with flat paper icon while holding squat amber bottle, other crate with bottle icon distinct.
+  continuity:
+    characters:
+    - mina
+    - ken
+    location: Fictional neighborhood market and community exercise station
+    time: several different days
+    character_details:
+    - Mina, adult Japanese woman, dark shoulder-length hair, ivory top and sage cardigan at home.
+    - Ken, adult Japanese market volunteer in plain muted mustard apron over cream shirt and a blank name badge.
+    location_details:
+    - A fictional Japanese community market and a make-believe neighborhood material-sorting booth. Object categories and color
+      assignments are story exercises, not local rules. No real logos, disposal instructions, rates or addresses.
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: びん
+      romaji: Bin
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: びんはここですか。
+    romaji: Bin wa koko desu ka?
+    translation_zh_tw: 瓶子放這裡嗎？
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: いいえ、
+      romaji: Iie,
+      space_after: true
+    - text: ちがいます。
+      romaji: chigaimasu.
+      space_after: false
+    spoken: いいえ、ちがいます。
+    romaji: Iie, chigaimasu.
+    translation_zh_tw: 不，不在這裡。
+- id: s07
+  image: images/S0209/s07.webp
+  visual_zh_tw: 健把茶色瓶移到有瓶圖標的對應練習箱。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Ken, adult Japanese market volunteer in plain muted
+    mustard apron over cream shirt and a blank name badge. A fictional Japanese community market and a make-believe neighborhood
+    material-sorting booth. Object categories and color assignments are story exercises, not local rules. No real logos, disposal
+    instructions, rates or addresses. Ken clearly moves one amber bottle into different shallow crate labeled by bottle pictogram,
+    not to the paper icon.
+  continuity:
+    characters:
+    - ken
+    location: Fictional neighborhood market and community exercise station
+    time: several different days
+    character_details:
+    - Ken, adult Japanese market volunteer in plain muted mustard apron over cream shirt and a blank name badge.
+    location_details:
+    - A fictional Japanese community market and a make-believe neighborhood material-sorting booth. Object categories and color
+      assignments are story exercises, not local rules. No real logos, disposal instructions, rates or addresses.
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: ここです。
+    romaji: Koko desu.
+    translation_zh_tw: 放這裡。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: びん
+      romaji: Bin
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: びんです。
+    romaji: Bin desu.
+    translation_zh_tw: 這是瓶子。
+- id: s08
+  image: images/S0209/s08.webp
+  visual_zh_tw: 優希最後用藍色空瓶問，兩個圖樣的箱都在眼前。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. Yuki, adult Japanese woman, short black bob, lavender
+    sweater and warm beige trousers at home. Ken, adult Japanese market volunteer in plain muted mustard apron over cream shirt
+    and a blank name badge. A fictional Japanese community market and a make-believe neighborhood material-sorting booth. Object
+    categories and color assignments are story exercises, not local rules. No real logos, disposal instructions, rates or addresses.
+    Yuki holds a cobalt empty glass bottle over the bottle-icon box, with paper-icon box separated across table.
+  continuity:
+    characters:
+    - yuki
+    - ken
+    location: Fictional neighborhood market and community exercise station
+    time: several different days
+    character_details:
+    - Yuki, adult Japanese woman, short black bob, lavender sweater and warm beige trousers at home.
+    - Ken, adult Japanese market volunteer in plain muted mustard apron over cream shirt and a blank name badge.
+    location_details:
+    - A fictional Japanese community market and a make-believe neighborhood material-sorting booth. Object categories and color
+      assignments are story exercises, not local rules. No real logos, disposal instructions, rates or addresses.
+  lines:
+  - id: s08-l01
+    speaker: yuki
+    spans:
+    - text: びん
+      romaji: Bin
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka?
+      space_after: false
+    spoken: びんはここですか。
+    romaji: Bin wa koko desu ka?
+    translation_zh_tw: 瓶子放這裡嗎？
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はい、ここです。
+    romaji: Hai, koko desu.
+    translation_zh_tw: 對，放這裡。
+- id: s09
+  image: images/S0209/s09.webp
+  visual_zh_tw: 藍瓶口比箱緣高一點，前方保留原瓶圖樣。
+  image_prompt_en: Original wide 16:9 warm Japanese travel picture-book art for adults, soft watercolor and gouache on fine ivory
+    paper grain. Place faces and main clues in the upper 55 percent, paint natural foreground to all edges, no empty paper strip.
+    Human proportions and attached hands, no hotel logos or decorative text. A fictional Japanese community market and a make-believe
+    neighborhood material-sorting booth. Object categories and color assignments are story exercises, not local rules. No real
+    logos, disposal instructions, rates or addresses. Final close cobalt bottle safely rests in shallow mock bin, same bottle pictogram
+    on front fully visible.
+  continuity:
+    characters: []
+    location: Fictional neighborhood market and community exercise station
+    time: several different days
+    character_details: []
+    location_details:
+    - A fictional Japanese community market and a make-believe neighborhood material-sorting booth. Object categories and color
+      assignments are story exercises, not local rules. No real logos, disposal instructions, rates or addresses.
+  lines:
+  - id: s09-l01
+    speaker: narrator
+    spans:
+    - text: びん
+      romaji: Bin
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: びんです。
+    romaji: Bin desu.
+    translation_zh_tw: 這是瓶子。
+  - id: s09-l02
+    speaker: narrator
+    spans:
+    - text: はこ
+      romaji: Hako
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: なか
+      romaji: naka
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: false
+    spoken: はこのなかです。
+    romaji: Hako no naka desu.
+    translation_zh_tw: 在箱子裡。
