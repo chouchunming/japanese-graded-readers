@@ -1,0 +1,937 @@
+schema_version: 3
+id: 0578
+batch: batch-0058
+level: 0B
+slug: iriguchi-de-mattemo-ii-desu-ka
+title: 入口で 待っても いいですか
+summary_zh_tw: 健走到餐廳門口，先詢問能不能在入口旁等，再問能不能看擺在門外的菜單。店員來帶位後，健已經知道自己想點什麼。
+speakers:
+- narrator
+- ken
+vocabulary:
+- surface: 予約
+  lemma: 予約
+  reading: よやく
+  romaji: yoyaku
+  translation_zh_tw: 訂位
+  scene_id: s01
+  spans:
+  - text: 予約
+    romaji: yoyaku
+    reading: よやく
+- surface: メニュー
+  lemma: メニュー
+  reading: メニュー
+  romaji: menyū
+  translation_zh_tw: 菜單
+  scene_id: s02
+  spans:
+  - text: メニュー
+    romaji: menyū
+- surface: 会計
+  lemma: 会計
+  reading: かいけい
+  romaji: kaikei
+  translation_zh_tw: 結帳
+  scene_id: s08
+  spans:
+  - text: 会計
+    romaji: kaikei
+    reading: かいけい
+- surface: 待ちます
+  lemma: 待つ
+  reading: まちます
+  romaji: machimasu
+  translation_zh_tw: 等候
+  scene_id: s03
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+- surface: 入口
+  lemma: 入口
+  reading: いりぐち
+  romaji: iriguchi
+  translation_zh_tw: 入口
+  scene_id: s02
+  spans:
+  - text: 入口
+    romaji: iriguchi
+    reading: いりぐち
+- surface: 写真
+  lemma: 写真
+  reading: しゃしん
+  romaji: shashin
+  translation_zh_tw: 照片
+  scene_id: s05
+  spans:
+  - text: 写真
+    romaji: shashin
+    reading: しゃしん
+lexical_exceptions:
+- lemma: レストラン
+  reason: 從轉角步道望到同一家有藍色遮棚的餐廳。
+  supporting_scene_ids:
+  - s01
+  - s02
+- lemma: メニュー
+  reason: 帶魚料理照片的木菜單架固定在入口旁。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s05
+- lemma: 席
+  reason: 店員後來從入口把健帶到餐桌。
+  supporting_scene_ids:
+  - s03
+  - s06
+  - s07
+- lemma: 会計
+  reason: 健用完餐，回入口附近付錢。
+  supporting_scene_ids:
+  - s08
+- lemma: お願いします
+  reason: 健指出照片上的魚料理，飯後請店員結帳。
+  supporting_scene_ids:
+  - s07
+  - s08
+- lemma: 先
+  reason: 健在入座前詢問能否先看門邊菜單。
+  supporting_scene_ids:
+  - s04
+- lemma: どうぞ
+  reason: 店員允許健先看菜單，後來再請他進門。
+  supporting_scene_ids:
+  - s04
+  - s06
+scenes:
+- id: s01
+  image: images/0578/s01.webp
+  visual_zh_tw: 健從轉角走向有藍色遮棚的餐廳。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken in olive overshirt. On quiet street a restaurant with blue awning,
+    ivy planter at actual door, and tan portable picture menu board beside door. Same reddish-apron clerk. Covered
+    area has one pale chair for waiting without blocking doors; restaurant table shows the same rice and fish
+    meal from board. No readable writing, restaurant logos, prices, or extra menus. Ken is a Japanese man in his
+    early thirties with short black hair, a light olive overshirt and dark trousers. Wide overcast neighborhood
+    corner, Ken walks from paved sidewalk toward small restaurant with blue canopy, ivy planter and quiet entry
+    ahead. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: from street corner to a restaurant entrance and one dining table
+    time: early lunch
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - Ken in olive overshirt. On quiet street a restaurant with blue awning, ivy planter at actual door, and tan
+      portable picture menu board beside door. Same reddish-apron clerk. Covered area has one pale chair for waiting
+      without blocking doors; restaurant table shows the same rice and fish meal from board. No readable writing,
+      restaurant logos, prices, or extra menus.
+    carry_over:
+    - 健從轉角走向有藍色遮棚的餐廳。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 昼
+      romaji: hiru
+      reading: ひる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 予約
+      romaji: yoyaku
+      reading: よやく
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: しました。
+      romaji: shimashita.
+    spoken: ケンはひるのよやくをしました。
+    romaji: Ken wa hiru no yoyaku o shimashita.
+    translation_zh_tw: 健先訂了午餐的位子。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 道
+      romaji: Michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩いて、
+      romaji: aruite,
+      reading: あるいて
+      space_after: true
+    - text: レストラン
+      romaji: resutoran
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: みちをあるいて、レストランまでいきます。
+    romaji: Michi o aruite, resutoran made ikimasu.
+    translation_zh_tw: 他沿著街道走到餐廳。
+- id: s02
+  image: images/0578/s02.webp
+  visual_zh_tw: 健到達有盆栽的餐廳門口，門旁有一張椅子和菜單架。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken in olive overshirt. On quiet street a restaurant with blue awning,
+    ivy planter at actual door, and tan portable picture menu board beside door. Same reddish-apron clerk. Covered
+    area has one pale chair for waiting without blocking doors; restaurant table shows the same rice and fish
+    meal from board. No readable writing, restaurant logos, prices, or extra menus. Ken is a Japanese man in his
+    early thirties with short black hair, a light olive overshirt and dark trousers. Medium shot actual restaurant
+    entrance under blue awning, ivy planter left, one pale waiting chair and light wood menu board with food photos
+    on right. Ken stops outside door. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: from street corner to a restaurant entrance and one dining table
+    time: early lunch
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - Ken in olive overshirt. On quiet street a restaurant with blue awning, ivy planter at actual door, and tan
+      portable picture menu board beside door. Same reddish-apron clerk. Covered area has one pale chair for waiting
+      without blocking doors; restaurant table shows the same rice and fish meal from board. No readable writing,
+      restaurant logos, prices, or extra menus.
+    carry_over:
+    - 健到達有盆栽的餐廳門口，門旁有一張椅子和菜單架。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: レストラン
+      romaji: Resutoran
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: レストランのいりぐちにきました。
+    romaji: Resutoran no iriguchi ni kimashita.
+    translation_zh_tw: 他來到餐廳入口。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 入口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いりぐちのそばにいすがあります。
+    romaji: Iriguchi no soba ni isu ga arimasu.
+    translation_zh_tw: 入口旁有張椅子。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 椅子
+      romaji: Isu
+      reading: いす
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いすのそばにメニューがあります。
+    romaji: Isu no soba ni menyū ga arimasu.
+    translation_zh_tw: 椅子旁有菜單。
+- id: s03
+  image: images/0578/s03.webp
+  visual_zh_tw: 店員走到門邊，健詢問能不能在入口旁等。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken in olive overshirt. On quiet street a restaurant with blue awning,
+    ivy planter at actual door, and tan portable picture menu board beside door. Same reddish-apron clerk. Covered
+    area has one pale chair for waiting without blocking doors; restaurant table shows the same rice and fish
+    meal from board. No readable writing, restaurant logos, prices, or extra menus. Ken is a Japanese man in his
+    early thirties with short black hair, a light olive overshirt and dark trousers. The clerk is a Japanese woman
+    with a dark low ponytail, an ivory top and a russet apron. Clerk steps to threshold near blue awning and speaks
+    with Ken. Pale chair away from entry clear. Ken gestures at uncovered chair beside the menu board. Only the
+    figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent,
+    with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks.
+    Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    - clerk
+    location: from street corner to a restaurant entrance and one dining table
+    time: early lunch
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Ken in olive overshirt. On quiet street a restaurant with blue awning, ivy planter at actual door, and tan
+      portable picture menu board beside door. Same reddish-apron clerk. Covered area has one pale chair for waiting
+      without blocking doors; restaurant table shows the same rice and fish meal from board. No readable writing,
+      restaurant logos, prices, or extra menus.
+    carry_over:
+    - 店員走到門邊，健詢問能不能在入口旁等。
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: 予約
+      romaji: Yoyaku
+      reading: よやく
+      space_after: true
+    - text: した
+      romaji: shita
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待って
+      romaji: matte
+      reading: まって
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: よやくしたケンです。ここでまってもいいですか。
+    romaji: Yoyaku shita Ken desu. Koko de matte mo ii desuka.
+    translation_zh_tw: 我是有訂位的健。可以在這裡等嗎？
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 待って
+      romaji: matte
+      reading: まって
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: はい。もうすこしまってください。
+    romaji: Hai. Mō sukoshi matte kudasai.
+    translation_zh_tw: 可以，請再稍等一下。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはいすのそばにいきます。
+    romaji: Ken wa isu no soba ni ikimasu.
+    translation_zh_tw: 健走到椅子旁。
+- id: s04
+  image: images/0578/s04.webp
+  visual_zh_tw: 健看到椅旁有菜單照片，轉頭詢問能不能先看。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken in olive overshirt. On quiet street a restaurant with blue awning,
+    ivy planter at actual door, and tan portable picture menu board beside door. Same reddish-apron clerk. Covered
+    area has one pale chair for waiting without blocking doors; restaurant table shows the same rice and fish
+    meal from board. No readable writing, restaurant logos, prices, or extra menus. Ken is a Japanese man in his
+    early thirties with short black hair, a light olive overshirt and dark trousers. The clerk is a Japanese woman
+    with a dark low ponytail, an ivory top and a russet apron. Detail of tan wooden menu board beside waiting
+    chair, Ken looks toward seated clerk just within doorway before reading the photos. Show food images only.
+    Only the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower
+    42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos
+    or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    - clerk
+    location: from street corner to a restaurant entrance and one dining table
+    time: early lunch
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Ken in olive overshirt. On quiet street a restaurant with blue awning, ivy planter at actual door, and tan
+      portable picture menu board beside door. Same reddish-apron clerk. Covered area has one pale chair for waiting
+      without blocking doors; restaurant table shows the same rice and fish meal from board. No readable writing,
+      restaurant logos, prices, or extra menus.
+    carry_over:
+    - 健看到椅旁有菜單照片，轉頭詢問能不能先看。
+  lines:
+  - id: s04-l01
+    speaker: ken
+    spans:
+    - text: 先
+      romaji: Saki
+      reading: さき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: ですか。
+      romaji: desuka.
+    spoken: さきにメニューをみてもいいですか。
+    romaji: Saki ni menyū o mite mo ii desuka.
+    translation_zh_tw: 我可以先看菜單嗎？
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: どうぞ。
+      romaji: Dōzo.
+    spoken: はい。どうぞ。
+    romaji: Hai. Dōzo.
+    translation_zh_tw: 可以，請看。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って、
+      romaji: suwatte,
+      reading: すわって
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ケンはいすにすわって、メニューをみます。
+    romaji: Ken wa isu ni suwatte, menyū o mimasu.
+    translation_zh_tw: 健坐下看菜單。
+- id: s05
+  image: images/0578/s05.webp
+  visual_zh_tw: 健看見菜單上有他想吃的魚料理。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken in olive overshirt. On quiet street a restaurant with blue awning,
+    ivy planter at actual door, and tan portable picture menu board beside door. Same reddish-apron clerk. Covered
+    area has one pale chair for waiting without blocking doors; restaurant table shows the same rice and fish
+    meal from board. No readable writing, restaurant logos, prices, or extra menus. Ken is a Japanese man in his
+    early thirties with short black hair, a light olive overshirt and dark trousers. Ken looks at clear picture
+    of single plated fish and rice on tan menu board beside him. Arm relaxed, thoughtful expression, chair well
+    clear of open doorway. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters:
+    - ken
+    location: from street corner to a restaurant entrance and one dining table
+    time: early lunch
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - Ken in olive overshirt. On quiet street a restaurant with blue awning, ivy planter at actual door, and tan
+      portable picture menu board beside door. Same reddish-apron clerk. Covered area has one pale chair for waiting
+      without blocking doors; restaurant table shows the same rice and fish meal from board. No readable writing,
+      restaurant logos, prices, or extra menus.
+    carry_over:
+    - 健看見菜單上有他想吃的魚料理。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: メニュー
+      romaji: Menyū
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: メニューにさかなのしゃしんがあります。
+    romaji: Menyū ni sakana no shashin ga arimasu.
+    translation_zh_tw: 菜單上有魚料理的照片。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ケンはしゃしんをみます。
+    romaji: Ken wa shashin o mimasu.
+    translation_zh_tw: 健看看照片。
+  - id: s05-l03
+    speaker: ken
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 料理
+      romaji: ryōri
+      reading: りょうり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: このさかなのりょうりにします。
+    romaji: Kono sakana no ryōri ni shimasu.
+    translation_zh_tw: 我就選這道魚料理。
+- id: s06
+  image: images/0578/s06.webp
+  visual_zh_tw: 店員回到門邊表示位子好了，讓健跟著入內。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken in olive overshirt. On quiet street a restaurant with blue awning,
+    ivy planter at actual door, and tan portable picture menu board beside door. Same reddish-apron clerk. Covered
+    area has one pale chair for waiting without blocking doors; restaurant table shows the same rice and fish
+    meal from board. No readable writing, restaurant logos, prices, or extra menus. Ken is a Japanese man in his
+    early thirties with short black hair, a light olive overshirt and dark trousers. The clerk is a Japanese woman
+    with a dark low ponytail, an ivory top and a russet apron. Clerk opens doorway and turns with palm toward
+    a prepared table, Ken rises from pale chair. Picture board remains outside in original position. Only the
+    figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent,
+    with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks.
+    Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    - clerk
+    location: from street corner to a restaurant entrance and one dining table
+    time: early lunch
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Ken in olive overshirt. On quiet street a restaurant with blue awning, ivy planter at actual door, and tan
+      portable picture menu board beside door. Same reddish-apron clerk. Covered area has one pale chair for waiting
+      without blocking doors; restaurant table shows the same rice and fish meal from board. No readable writing,
+      restaurant logos, prices, or extra menus.
+    carry_over:
+    - 店員回到門邊表示位子好了，讓健跟著入內。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: てんいんがいりぐちにきます。
+    romaji: Ten'in ga iriguchi ni kimasu.
+    translation_zh_tw: 店員走到入口。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: お待たせしました。
+      romaji: Omataseshimashita.
+      reading: おまたせしました
+      space_after: true
+    - text: 中
+      romaji: Naka
+      reading: なか
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: どうぞ。
+      romaji: dōzo.
+    spoken: おまたせしました。なかへどうぞ。
+    romaji: Omataseshimashita. Naka e dōzo.
+    translation_zh_tw: 讓您久等了。請進。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 店員
+      romaji: ten'in
+      reading: てんいん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: ケンはてんいんとなかにはいります。
+    romaji: Ken wa ten'in to naka ni hairimasu.
+    translation_zh_tw: 健跟店員進到餐廳裡。
+- id: s07
+  image: images/0578/s07.webp
+  visual_zh_tw: 健入座後，向店員點了門口看到的魚料理。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken in olive overshirt. On quiet street a restaurant with blue awning,
+    ivy planter at actual door, and tan portable picture menu board beside door. Same reddish-apron clerk. Covered
+    area has one pale chair for waiting without blocking doors; restaurant table shows the same rice and fish
+    meal from board. No readable writing, restaurant logos, prices, or extra menus. Ken is a Japanese man in his
+    early thirties with short black hair, a light olive overshirt and dark trousers. The clerk is a Japanese woman
+    with a dark low ponytail, an ivory top and a russet apron. At single interior table, Ken speaks to clerk and
+    gestures gently back toward doorway. A faint partial view of outside menu board through entry establishes
+    which choice he means. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters:
+    - ken
+    - clerk
+    location: from street corner to a restaurant entrance and one dining table
+    time: early lunch
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Ken in olive overshirt. On quiet street a restaurant with blue awning, ivy planter at actual door, and tan
+      portable picture menu board beside door. Same reddish-apron clerk. Covered area has one pale chair for waiting
+      without blocking doors; restaurant table shows the same rice and fish meal from board. No readable writing,
+      restaurant logos, prices, or extra menus.
+    carry_over:
+    - 健入座後，向店員點了門口看到的魚料理。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: ケンはせきにすわります。
+    romaji: Ken wa seki ni suwarimasu.
+    translation_zh_tw: 健坐下來。
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: 外
+      romaji: Soto
+      reading: そと
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 料理
+      romaji: ryōri
+      reading: りょうり
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: お願いします。
+      romaji: onegaishimasu.
+      reading: おねがいします
+    spoken: そとのしゃしんのさかなのりょうりをおねがいします。
+    romaji: Soto no shashin no sakana no ryōri o onegaishimasu.
+    translation_zh_tw: 麻煩您，我要外面照片裡的魚料理。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: はい。
+      romaji: Hai.
+    spoken: はい。
+    romaji: Hai.
+    translation_zh_tw: 好的。
+- id: s08
+  image: images/0578/s08.webp
+  visual_zh_tw: 吃完魚料理，健回到入口附近的店員處結帳。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken in olive overshirt. On quiet street a restaurant with blue awning,
+    ivy planter at actual door, and tan portable picture menu board beside door. Same reddish-apron clerk. Covered
+    area has one pale chair for waiting without blocking doors; restaurant table shows the same rice and fish
+    meal from board. No readable writing, restaurant logos, prices, or extra menus. Ken is a Japanese man in his
+    early thirties with short black hair, a light olive overshirt and dark trousers. The clerk is a Japanese woman
+    with a dark low ponytail, an ivory top and a russet apron. Closing, Ken pays clerk at small counter next to
+    entrance beneath blue awning. Same plate seen used on restaurant table beyond, waiting chair free and menu
+    board remains outside. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters:
+    - ken
+    - clerk
+    location: from street corner to a restaurant entrance and one dining table
+    time: early lunch
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Ken in olive overshirt. On quiet street a restaurant with blue awning, ivy planter at actual door, and tan
+      portable picture menu board beside door. Same reddish-apron clerk. Covered area has one pale chair for waiting
+      without blocking doors; restaurant table shows the same rice and fish meal from board. No readable writing,
+      restaurant logos, prices, or extra menus.
+    carry_over:
+    - 吃完魚料理，健回到入口附近的店員處結帳。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 昼ご飯
+      romaji: hirugohan
+      reading: ひるごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べて、
+      romaji: tabete,
+      reading: たべて
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ほう
+      romaji: hō
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはひるごはんをたべて、いりぐちのほうにいきます。
+    romaji: Ken wa hirugohan o tabete, iriguchi no hō ni ikimasu.
+    translation_zh_tw: 健吃完午餐，走向入口。
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: お会計
+      romaji: Okaikei
+      reading: おかいけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: お願いします。
+      romaji: onegaishimasu.
+      reading: おねがいします
+    spoken: おかいけいをおねがいします。
+    romaji: Okaikei o onegaishimasu.
+    translation_zh_tw: 麻煩您幫我結帳。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: お金
+      romaji: Okane
+      reading: おかね
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 渡して、
+      romaji: watashite,
+      reading: わたして
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: おかねをわたして、みせをでます。
+    romaji: Okane o watashite, mise o demasu.
+    translation_zh_tw: 健付錢後走出餐廳。

@@ -1,0 +1,989 @@
+schema_version: 3
+id: '0574'
+batch: batch-0058
+level: 0B
+slug: koppu-o-futatsu-torimasu
+title: コップを 二つ 取ります
+summary_zh_tw: 健先到餐廳，確認兩人的訂位後，在自助水臺拿兩個杯子裝水。朋友來了，兩人點兩份魚料理，吃完飯後到櫃臺結帳。
+speakers:
+- narrator
+- ken
+vocabulary:
+- surface: 予約
+  lemma: 予約
+  reading: よやく
+  romaji: yoyaku
+  translation_zh_tw: 訂位
+  scene_id: s01
+  spans:
+  - text: 予約
+    romaji: yoyaku
+    reading: よやく
+- surface: メニュー
+  lemma: メニュー
+  reading: メニュー
+  romaji: menyū
+  translation_zh_tw: 菜單
+  scene_id: s04
+  spans:
+  - text: メニュー
+    romaji: menyū
+- surface: 会計
+  lemma: 会計
+  reading: かいけい
+  romaji: kaikei
+  translation_zh_tw: 結帳
+  scene_id: s08
+  spans:
+  - text: 会計
+    romaji: kaikei
+    reading: かいけい
+- surface: 待ちます
+  lemma: 待つ
+  reading: まちます
+  romaji: machimasu
+  translation_zh_tw: 等候
+  scene_id: s04
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+- surface: コップ
+  lemma: コップ
+  reading: コップ
+  romaji: koppu
+  translation_zh_tw: 杯子
+  scene_id: s02
+  spans:
+  - text: コップ
+    romaji: koppu
+- surface: 二つ
+  lemma: 二つ
+  reading: ふたつ
+  romaji: futatsu
+  translation_zh_tw: 兩個
+  scene_id: s02
+  spans:
+  - text: 二つ
+    romaji: futatsu
+    reading: ふたつ
+lexical_exceptions:
+- lemma: 席
+  reason: 窗邊桌子有兩個座位，米娜後來坐到健對面。
+  supporting_scene_ids:
+  - s01
+  - s04
+  - s05
+- lemma: テーブル
+  reason: 兩個水杯與一本菜單留在同一張餐桌。
+  supporting_scene_ids:
+  - s04
+  - s07
+- lemma: メニュー
+  reason: 深藍菜單中有兩人可以指給店員看的魚料理照片。
+  supporting_scene_ids:
+  - s04
+  - s05
+  - s06
+- lemma: 会計
+  reason: 健在用餐結束後到入口付款。
+  supporting_scene_ids:
+  - s08
+- lemma: お願いします
+  reason: 健點兩份魚料理，用餐後再請店員結帳。
+  supporting_scene_ids:
+  - s06
+  - s08
+scenes:
+- id: s01
+  image: images/0574/s01.webp
+  visual_zh_tw: 健先到餐廳，向店員確認兩位的訂位。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken in olive overshirt arrives first, Mina in ochre cardigan joins
+    at scene five only, clerk in russet apron. Reserved two-seat pale wood table beside window with one navy photo
+    menu. One self-service water station with sealed clear pitcher and row of empty identical tumblers; after
+    use exactly two clear tumblers on table, two distinct plates of fish arrive later. No legible text or signage.
+    Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Restaurant threshold,
+    Ken gives reservation to russet-apron clerk, who gestures toward one pale window table with two seats and
+    closed navy menu. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per
+    person.
+  continuity:
+    characters:
+    - ken
+    - clerk
+    location: a neighborhood lunch restaurant with self-service water station
+    time: lunch
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Ken in olive overshirt arrives first, Mina in ochre cardigan joins at scene five only, clerk in russet apron.
+      Reserved two-seat pale wood table beside window with one navy photo menu. One self-service water station
+      with sealed clear pitcher and row of empty identical tumblers; after use exactly two clear tumblers on table,
+      two distinct plates of fish arrive later. No legible text or signage.
+    carry_over:
+    - 健先到餐廳，向店員確認兩位的訂位。
+  lines:
+  - id: s01-l01
+    speaker: ken
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 予約
+      romaji: yoyaku
+      reading: よやく
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: した
+      romaji: shita
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ふたりでよやくをしたケンです。
+    romaji: Futari de yoyaku o shita Ken desu.
+    translation_zh_tw: 我是訂了兩位的健。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい。まどのそばのせきです。
+    romaji: Hai. Mado no soba no seki desu.
+    translation_zh_tw: 好的，您的位子在窗邊。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 店員
+      romaji: ten'in
+      reading: てんいん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはてんいんとまどのそばにいきます。
+    romaji: Ken wa ten'in to mado no soba ni ikimasu.
+    translation_zh_tw: 健跟著店員走到窗邊。
+- id: s02
+  image: images/0574/s02.webp
+  visual_zh_tw: 健到自助水臺，從一排杯子中取兩個。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken in olive overshirt arrives first, Mina in ochre cardigan joins
+    at scene five only, clerk in russet apron. Reserved two-seat pale wood table beside window with one navy photo
+    menu. One self-service water station with sealed clear pitcher and row of empty identical tumblers; after
+    use exactly two clear tumblers on table, two distinct plates of fish arrive later. No legible text or signage.
+    Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    Clear close view of Ken lifting exactly two identical transparent tumblers, one in each hand, at self-serve
+    water nook; remaining tumblers unobtrusive on shelf. Only the figures named in this shot appear. Keep action,
+    hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the
+    bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs,
+    two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: a neighborhood lunch restaurant with self-service water station
+    time: lunch
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - Ken in olive overshirt arrives first, Mina in ochre cardigan joins at scene five only, clerk in russet apron.
+      Reserved two-seat pale wood table beside window with one navy photo menu. One self-service water station
+      with sealed clear pitcher and row of empty identical tumblers; after use exactly two clear tumblers on table,
+      two distinct plates of fish arrive later. No legible text or signage.
+    carry_over:
+    - 健到自助水臺，從一排杯子中取兩個。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みずのそばにコップがあります。
+    romaji: Mizu no soba ni koppu ga arimasu.
+    translation_zh_tw: 水旁邊放著杯子。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: ケンはコップをふたつとります。
+    romaji: Ken wa koppu o futatsu torimasu.
+    translation_zh_tw: 健拿了兩個杯子。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: コップ
+      romaji: Koppu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: コップをみずのそばにおきます。
+    romaji: Koppu o mizu no soba ni okimasu.
+    translation_zh_tw: 他把兩個杯子放到水旁。
+- id: s03
+  image: images/0574/s03.webp
+  visual_zh_tw: 健先倒滿一個杯子，再倒另一個。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken in olive overshirt arrives first, Mina in ochre cardigan joins
+    at scene five only, clerk in russet apron. Reserved two-seat pale wood table beside window with one navy photo
+    menu. One self-service water station with sealed clear pitcher and row of empty identical tumblers; after
+    use exactly two clear tumblers on table, two distinct plates of fish arrive later. No legible text or signage.
+    Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    Two identical glasses only in foreground. First already holds water; Ken pours from one small pitcher into
+    the second, exact glass positions distinct. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: a neighborhood lunch restaurant with self-service water station
+    time: lunch
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - Ken in olive overshirt arrives first, Mina in ochre cardigan joins at scene five only, clerk in russet apron.
+      Reserved two-seat pale wood table beside window with one navy photo menu. One self-service water station
+      with sealed clear pitcher and row of empty identical tumblers; after use exactly two clear tumblers on table,
+      two distinct plates of fish arrive later. No legible text or signage.
+    carry_over:
+    - 健先倒滿一個杯子，再倒另一個。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 一つ
+      romaji: Hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: ひとつのコップにみずをいれます。
+    romaji: Hitotsu no koppu ni mizu o iremasu.
+    translation_zh_tw: 他往一個杯子裡倒水。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: もうひとつにもみずをいれます。
+    romaji: Mō hitotsu ni mo mizu o iremasu.
+    translation_zh_tw: 再往另一個杯子裡也倒水。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: ケンはコップをふたつもちます。
+    romaji: Ken wa koppu o futatsu mochimasu.
+    translation_zh_tw: 健拿起兩杯水。
+- id: s04
+  image: images/0574/s04.webp
+  visual_zh_tw: 健把兩杯水放好，坐在窗邊等米娜。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken in olive overshirt arrives first, Mina in ochre cardigan joins
+    at scene five only, clerk in russet apron. Reserved two-seat pale wood table beside window with one navy photo
+    menu. One self-service water station with sealed clear pitcher and row of empty identical tumblers; after
+    use exactly two clear tumblers on table, two distinct plates of fish arrive later. No legible text or signage.
+    Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    Window table with two glasses, one at each place, and one closed navy photo menu in middle. Ken sits facing
+    the still-empty chair opposite. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: a neighborhood lunch restaurant with self-service water station
+    time: lunch
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - Ken in olive overshirt arrives first, Mina in ochre cardigan joins at scene five only, clerk in russet apron.
+      Reserved two-seat pale wood table beside window with one navy photo menu. One self-service water station
+      with sealed clear pitcher and row of empty identical tumblers; after use exactly two clear tumblers on table,
+      two distinct plates of fish arrive later. No legible text or signage.
+    carry_over:
+    - 健把兩杯水放好，坐在窗邊等米娜。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: テーブル
+      romaji: tēburu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: ケンはテーブルにコップをふたつおきます。
+    romaji: Ken wa tēburu ni koppu o futatsu okimasu.
+    translation_zh_tw: 健把兩杯水放到桌上。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: メニュー
+      romaji: Menyū
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: メニューをひとつとります。
+    romaji: Menyū o hitotsu torimasu.
+    translation_zh_tw: 他拿起一本菜單。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 席
+      romaji: Seki
+      reading: せき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って、
+      romaji: suwatte,
+      reading: すわって
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: せきにすわって、ミナをまちます。
+    romaji: Seki ni suwatte, Mina o machimasu.
+    translation_zh_tw: 他坐下等米娜。
+- id: s05
+  image: images/0574/s05.webp
+  visual_zh_tw: 米娜在對面坐下，和健一起看菜單裡的魚料理。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken in olive overshirt arrives first, Mina in ochre cardigan joins
+    at scene five only, clerk in russet apron. Reserved two-seat pale wood table beside window with one navy photo
+    menu. One self-service water station with sealed clear pitcher and row of empty identical tumblers; after
+    use exactly two clear tumblers on table, two distinct plates of fish arrive later. No legible text or signage.
+    Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+    cardigan over an ivory shirt and navy trousers. Mina sits down in formerly empty chair opposite Ken. Both
+    look at open navy menu showing one fish dish photograph with no text, two distinct glasses in original places.
+    Only the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower
+    42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos
+    or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    - mina
+    location: a neighborhood lunch restaurant with self-service water station
+    time: lunch
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt and navy trousers.
+    location_details:
+    - Ken in olive overshirt arrives first, Mina in ochre cardigan joins at scene five only, clerk in russet apron.
+      Reserved two-seat pale wood table beside window with one navy photo menu. One self-service water station
+      with sealed clear pitcher and row of empty identical tumblers; after use exactly two clear tumblers on table,
+      two distinct plates of fish arrive later. No legible text or signage.
+    carry_over:
+    - 米娜在對面坐下，和健一起看菜單裡的魚料理。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: ミナがきます。
+    romaji: Mina ga kimasu.
+    translation_zh_tw: 米娜來了。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: ミナはせきにすわります。
+    romaji: Mina wa seki ni suwarimasu.
+    translation_zh_tw: 米娜坐下來。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 料理
+      romaji: ryōri
+      reading: りょうり
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選びます。
+      romaji: erabimasu.
+      reading: えらびます
+    spoken: ふたりはメニューをみて、さかなのりょうりをえらびます。
+    romaji: Futari wa menyū o mite, sakana no ryōri o erabimasu.
+    translation_zh_tw: 兩人看過菜單後選了魚料理。
+- id: s06
+  image: images/0574/s06.webp
+  visual_zh_tw: 店員來到桌旁，健指著照片點兩份魚料理。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken in olive overshirt arrives first, Mina in ochre cardigan joins
+    at scene five only, clerk in russet apron. Reserved two-seat pale wood table beside window with one navy photo
+    menu. One self-service water station with sealed clear pitcher and row of empty identical tumblers; after
+    use exactly two clear tumblers on table, two distinct plates of fish arrive later. No legible text or signage.
+    Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+    cardigan over an ivory shirt and navy trousers. The clerk is a Japanese woman with a dark low ponytail, an
+    ivory top and a russet apron. Ken points to fish image with index finger, then gestures with two fingers in
+    separate hand; clerk listens. Mina holds her water glass. Only the figures named in this shot appear. Keep
+    action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected
+    limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    - mina
+    - clerk
+    location: a neighborhood lunch restaurant with self-service water station
+    time: lunch
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt and navy trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Ken in olive overshirt arrives first, Mina in ochre cardigan joins at scene five only, clerk in russet apron.
+      Reserved two-seat pale wood table beside window with one navy photo menu. One self-service water station
+      with sealed clear pitcher and row of empty identical tumblers; after use exactly two clear tumblers on table,
+      two distinct plates of fish arrive later. No legible text or signage.
+    carry_over:
+    - 店員來到桌旁，健指著照片點兩份魚料理。
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 料理
+      romaji: ryōri
+      reading: りょうり
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: お願いします。
+      romaji: onegaishimasu.
+      reading: おねがいします
+    spoken: このさかなのりょうりをふたつおねがいします。
+    romaji: Kono sakana no ryōri o futatsu onegaishimasu.
+    translation_zh_tw: 麻煩您，這道魚料理要兩份。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: はい。ふたつですね。
+    romaji: Hai. Futatsu desune.
+    translation_zh_tw: 好的，兩份對吧？
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 台所
+      romaji: daidokoro
+      reading: だいどころ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: てんいんはだいどころへいきます。
+    romaji: Ten'in wa daidokoro e ikimasu.
+    translation_zh_tw: 店員往廚房走去。
+- id: s07
+  image: images/0574/s07.webp
+  visual_zh_tw: 兩份魚料理上桌，健和米娜各有一份。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken in olive overshirt arrives first, Mina in ochre cardigan joins
+    at scene five only, clerk in russet apron. Reserved two-seat pale wood table beside window with one navy photo
+    menu. One self-service water station with sealed clear pitcher and row of empty identical tumblers; after
+    use exactly two clear tumblers on table, two distinct plates of fish arrive later. No legible text or signage.
+    Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+    cardigan over an ivory shirt and navy trousers. The clerk is a Japanese woman with a dark low ponytail, an
+    ivory top and a russet apron. The two exactly identical fish plates placed one each before Mina and Ken on
+    window table, two water glasses unchanged. Clerk releases the second plate. Only the figures named in this
+    shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    - mina
+    - clerk
+    location: a neighborhood lunch restaurant with self-service water station
+    time: lunch
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt and navy trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Ken in olive overshirt arrives first, Mina in ochre cardigan joins at scene five only, clerk in russet apron.
+      Reserved two-seat pale wood table beside window with one navy photo menu. One self-service water station
+      with sealed clear pitcher and row of empty identical tumblers; after use exactly two clear tumblers on table,
+      two distinct plates of fish arrive later. No legible text or signage.
+    carry_over:
+    - 兩份魚料理上桌，健和米娜各有一份。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 料理
+      romaji: ryōri
+      reading: りょうり
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: てんいんはさかなのりょうりをふたつもってきます。
+    romaji: Ten'in wa sakana no ryōri o futatsu motte kimasu.
+    translation_zh_tw: 店員端來兩份魚料理。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: テーブル
+      romaji: Tēburu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 皿
+      romaji: sara
+      reading: さら
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: テーブルにさらがふたつあります。
+    romaji: Tēburu ni sara ga futatsu arimasu.
+    translation_zh_tw: 桌上有兩個盤子。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 昼ご飯
+      romaji: hirugohan
+      reading: ひるごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べます。
+      romaji: tabemasu.
+      reading: たべます
+    spoken: ふたりはひるごはんをたべます。
+    romaji: Futari wa hirugohan o tabemasu.
+    translation_zh_tw: 兩人開始吃午餐。
+- id: s08
+  image: images/0574/s08.webp
+  visual_zh_tw: 健用完餐，起身到櫃臺請店員結帳。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken in olive overshirt arrives first, Mina in ochre cardigan joins
+    at scene five only, clerk in russet apron. Reserved two-seat pale wood table beside window with one navy photo
+    menu. One self-service water station with sealed clear pitcher and row of empty identical tumblers; after
+    use exactly two clear tumblers on table, two distinct plates of fish arrive later. No legible text or signage.
+    Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+    cardigan over an ivory shirt and navy trousers. The clerk is a Japanese woman with a dark low ponytail, an
+    ivory top and a russet apron. Closing in entry, Ken stands by payment desk exchanging coins with clerk; Mina
+    waits by window table with two used cups and plates barely visible. Only the figures named in this shot appear.
+    Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected
+    limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    - mina
+    - clerk
+    location: a neighborhood lunch restaurant with self-service water station
+    time: lunch
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt and navy trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Ken in olive overshirt arrives first, Mina in ochre cardigan joins at scene five only, clerk in russet apron.
+      Reserved two-seat pale wood table beside window with one navy photo menu. One self-service water station
+      with sealed clear pitcher and row of empty identical tumblers; after use exactly two clear tumblers on table,
+      two distinct plates of fish arrive later. No legible text or signage.
+    carry_over:
+    - 健用完餐，起身到櫃臺請店員結帳。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 昼ご飯
+      romaji: hirugohan
+      reading: ひるごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べて、
+      romaji: tabete,
+      reading: たべて
+      space_after: true
+    - text: 店員
+      romaji: ten'in
+      reading: てんいん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはひるごはんをたべて、てんいんのところへいきます。
+    romaji: Ken wa hirugohan o tabete, ten'in no tokoro e ikimasu.
+    translation_zh_tw: 健吃完午餐，走到店員那裡。
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: お会計
+      romaji: Okaikei
+      reading: おかいけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: お願いします。
+      romaji: onegaishimasu.
+      reading: おねがいします
+    spoken: おかいけいをおねがいします。
+    romaji: Okaikei o onegaishimasu.
+    translation_zh_tw: 麻煩您幫我結帳。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: お金
+      romaji: Okane
+      reading: おかね
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 渡します。
+      romaji: watashimasu.
+      reading: わたします
+    spoken: おかねをわたします。
+    romaji: Okane o watashimasu.
+    translation_zh_tw: 他交給店員餐費。

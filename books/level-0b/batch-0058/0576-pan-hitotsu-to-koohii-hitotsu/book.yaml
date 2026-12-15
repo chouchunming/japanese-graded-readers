@@ -1,0 +1,937 @@
+schema_version: 3
+id: '0576'
+batch: batch-0058
+level: 0B
+slug: pan-hitotsu-to-koohii-hitotsu
+title: パン 一つと コーヒー 一つ
+summary_zh_tw: 鄰居先點一份麵包，再加點一杯咖啡。店員更新帳單，鄰居在結帳前看到，原本一列的帳單現在有兩列。
+speakers:
+- narrator
+vocabulary:
+- surface: 予約
+  lemma: 予約
+  reading: よやく
+  romaji: yoyaku
+  translation_zh_tw: 訂位
+  scene_id: s01
+  spans:
+  - text: 予約
+    romaji: yoyaku
+    reading: よやく
+- surface: メニュー
+  lemma: メニュー
+  reading: メニュー
+  romaji: menyū
+  translation_zh_tw: 菜單
+  scene_id: s01
+  spans:
+  - text: メニュー
+    romaji: menyū
+- surface: 会計
+  lemma: 会計
+  reading: かいけい
+  romaji: kaikei
+  translation_zh_tw: 結帳
+  scene_id: s07
+  spans:
+  - text: 会計
+    romaji: kaikei
+    reading: かいけい
+- surface: 待ちます
+  lemma: 待つ
+  reading: まちます
+  romaji: machimasu
+  translation_zh_tw: 等候
+  scene_id: s06
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+- surface: 伝票
+  lemma: 伝票
+  reading: でんぴょう
+  romaji: denpyō
+  translation_zh_tw: 帳單
+  scene_id: s03
+  spans:
+  - text: 伝票
+    romaji: denpyō
+    reading: でんぴょう
+- surface: 一つ
+  lemma: 一つ
+  reading: ひとつ
+  romaji: hitotsu
+  translation_zh_tw: 一個
+  scene_id: s02
+  spans:
+  - text: 一つ
+    romaji: hitotsu
+    reading: ひとつ
+lexical_exceptions:
+- lemma: メニュー
+  reason: 同一本橘色菜單裡先看麵包，後看咖啡照片。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+- lemma: 席
+  reason: 鄰居坐在事先訂好的窗邊座位。
+  supporting_scene_ids:
+  - s01
+- lemma: テーブル
+  reason: 帳單更新前後都放在同一張桌上。
+  supporting_scene_ids:
+  - s03
+  - s05
+  - s06
+- lemma: お願いします
+  reason: 兩次獨立點餐，先指麵包，再指咖啡。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s07
+- lemma: 伝票
+  reason: 先展示一列的帳單，後展示兩列的新帳單。
+  supporting_scene_ids:
+  - s03
+  - s05
+  - s06
+  - s07
+- lemma: 会計
+  reason: 結帳前閱讀新帳單，再將帳單交給店員。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/0576/s01.webp
+  visual_zh_tw: 鄰居來到事先訂好的窗邊位子，翻看橘色菜單。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Neighbor wears olive scarf and oatmeal cardigan, clerk wears russet
+    apron. One corner table has an orange photo menu, one small bread roll on a white plate and later one cream
+    coffee cup. First bill slip shows a single horizontal line-item mark; second, replacement bill has two distinct
+    similar marks and no legible text or numbers. Old slip is removed before new one is placed. Simple payment
+    counter visible from table. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob,
+    an oatmeal jacket, an olive scarf and charcoal trousers. Opening clear window seat, older neighbor at small
+    eating table glances at one orange picture menu with bread and coffee photos, no bill on table yet. Only the
+    figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent,
+    with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks.
+    Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - neighbor
+    location: a small restaurant with a window table and single payment counter
+    time: late lunch
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Neighbor wears olive scarf and oatmeal cardigan, clerk wears russet apron. One corner table has an orange
+      photo menu, one small bread roll on a white plate and later one cream coffee cup. First bill slip shows
+      a single horizontal line-item mark; second, replacement bill has two distinct similar marks and no legible
+      text or numbers. Old slip is removed before new one is placed. Simple payment counter visible from table.
+    carry_over:
+    - 鄰居來到事先訂好的窗邊位子，翻看橘色菜單。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 予約
+      romaji: yoyaku
+      reading: よやく
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: しました。
+      romaji: shimashita.
+    spoken: きょうはよやくをしました。
+    romaji: Kyō wa yoyaku o shimashita.
+    translation_zh_tw: 今天她事先訂了位。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って、
+      romaji: suwatte,
+      reading: すわって
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: まどのそばのせきにすわって、メニューをみます。
+    romaji: Mado no soba no seki ni suwatte, menyū o mimasu.
+    translation_zh_tw: 她坐到窗邊的位置看菜單。
+- id: s02
+  image: images/0576/s02.webp
+  visual_zh_tw: 店員走到桌邊，鄰居指著麵包照片點一份。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Neighbor wears olive scarf and oatmeal cardigan, clerk wears russet
+    apron. One corner table has an orange photo menu, one small bread roll on a white plate and later one cream
+    coffee cup. First bill slip shows a single horizontal line-item mark; second, replacement bill has two distinct
+    similar marks and no legible text or numbers. Old slip is removed before new one is placed. Simple payment
+    counter visible from table. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob,
+    an oatmeal jacket, an olive scarf and charcoal trousers. The clerk is a Japanese woman with a dark low ponytail,
+    an ivory top and a russet apron. Neighbor gestures toward picture of one bread roll, clerk in russet apron
+    listening. Empty plate space and no cup yet. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: a small restaurant with a window table and single payment counter
+    time: late lunch
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Neighbor wears olive scarf and oatmeal cardigan, clerk wears russet apron. One corner table has an orange
+      photo menu, one small bread roll on a white plate and later one cream coffee cup. First bill slip shows
+      a single horizontal line-item mark; second, replacement bill has two distinct similar marks and no legible
+      text or numbers. Old slip is removed before new one is placed. Simple payment counter visible from table.
+    carry_over:
+    - 店員走到桌邊，鄰居指著麵包照片點一份。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: メニュー
+      romaji: Menyū
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: メニューにパンのしゃしんがあります。
+    romaji: Menyū ni pan no shashin ga arimasu.
+    translation_zh_tw: 菜單上有麵包的照片。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: お願いします。
+      romaji: onegaishimasu.
+      reading: おねがいします
+    spoken: パンをひとつおねがいします。
+    romaji: Pan o hitotsu onegaishimasu.
+    translation_zh_tw: 麻煩您，我要一個麵包。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: パン
+      romaji: Pan
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: はい。パンをひとつですね。
+    romaji: Hai. Pan o hitotsu desune.
+    translation_zh_tw: 好的，一個麵包。
+- id: s03
+  image: images/0576/s03.webp
+  visual_zh_tw: 店員拿來一個麵包和只有一列的帳單。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Neighbor wears olive scarf and oatmeal cardigan, clerk wears russet
+    apron. One corner table has an orange photo menu, one small bread roll on a white plate and later one cream
+    coffee cup. First bill slip shows a single horizontal line-item mark; second, replacement bill has two distinct
+    similar marks and no legible text or numbers. Old slip is removed before new one is placed. Simple payment
+    counter visible from table. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob,
+    an oatmeal jacket, an olive scarf and charcoal trousers. The clerk is a Japanese woman with a dark low ponytail,
+    an ivory top and a russet apron. Close across table, clerk sets separate matte white plate holding one roll
+    and one slip with single line item mark. No coffee yet. Only the figures named in this shot appear. Keep action,
+    hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the
+    bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs,
+    two attached arms and two hands per person.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: a small restaurant with a window table and single payment counter
+    time: late lunch
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Neighbor wears olive scarf and oatmeal cardigan, clerk wears russet apron. One corner table has an orange
+      photo menu, one small bread roll on a white plate and later one cream coffee cup. First bill slip shows
+      a single horizontal line-item mark; second, replacement bill has two distinct similar marks and no legible
+      text or numbers. Old slip is removed before new one is placed. Simple payment counter visible from table.
+    carry_over:
+    - 店員拿來一個麵包和只有一列的帳單。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: てんいんはパンをひとつもってきます。
+    romaji: Ten'in wa pan o hitotsu motte kimasu.
+    translation_zh_tw: 店員端來一個麵包。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 伝票
+      romaji: Denpyō
+      reading: でんぴょう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: テーブル
+      romaji: tēburu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: でんぴょうをテーブルにおきます。
+    romaji: Denpyō o tēburu ni okimasu.
+    translation_zh_tw: 她把帳單放在桌上。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 伝票
+      romaji: Denpyō
+      reading: でんぴょう
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 名前
+      romaji: namae
+      reading: なまえ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: でんぴょうにパンのなまえがあります。
+    romaji: Denpyō ni pan no namae ga arimasu.
+    translation_zh_tw: 帳單上有麵包的品名。
+- id: s04
+  image: images/0576/s04.webp
+  visual_zh_tw: 鄰居翻看同一本菜單，又點了一杯咖啡。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Neighbor wears olive scarf and oatmeal cardigan, clerk wears russet
+    apron. One corner table has an orange photo menu, one small bread roll on a white plate and later one cream
+    coffee cup. First bill slip shows a single horizontal line-item mark; second, replacement bill has two distinct
+    similar marks and no legible text or numbers. Old slip is removed before new one is placed. Simple payment
+    counter visible from table. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob,
+    an oatmeal jacket, an olive scarf and charcoal trousers. The clerk is a Japanese woman with a dark low ponytail,
+    an ivory top and a russet apron. Neighbor indicates separate coffee picture on same orange menu. Clerk turns
+    attention to her. First slip and bread visible on same table. Only the figures named in this shot appear.
+    Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected
+    limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: a small restaurant with a window table and single payment counter
+    time: late lunch
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Neighbor wears olive scarf and oatmeal cardigan, clerk wears russet apron. One corner table has an orange
+      photo menu, one small bread roll on a white plate and later one cream coffee cup. First bill slip shows
+      a single horizontal line-item mark; second, replacement bill has two distinct similar marks and no legible
+      text or numbers. Old slip is removed before new one is placed. Simple payment counter visible from table.
+    carry_over:
+    - 鄰居翻看同一本菜單，又點了一杯咖啡。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: メニュー
+      romaji: Menyū
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: コーヒー
+      romaji: kōhii
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: メニューにコーヒーのしゃしんもあります。
+    romaji: Menyū ni kōhii no shashin mo arimasu.
+    translation_zh_tw: 菜單上也有咖啡的照片。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: コーヒー
+      romaji: Kōhii
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: お願いします。
+      romaji: onegaishimasu.
+      reading: おねがいします
+    spoken: コーヒーをひとつおねがいします。
+    romaji: Kōhii o hitotsu onegaishimasu.
+    translation_zh_tw: 麻煩您，再給我一杯咖啡。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: コーヒー
+      romaji: Kōhii
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: はい。コーヒーをひとつですね。
+    romaji: Hai. Kōhii o hitotsu desune.
+    translation_zh_tw: 好的，一杯咖啡。
+- id: s05
+  image: images/0576/s05.webp
+  visual_zh_tw: 店員換上新帳單，畫面中看得出這張有兩列。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Neighbor wears olive scarf and oatmeal cardigan, clerk wears russet
+    apron. One corner table has an orange photo menu, one small bread roll on a white plate and later one cream
+    coffee cup. First bill slip shows a single horizontal line-item mark; second, replacement bill has two distinct
+    similar marks and no legible text or numbers. Old slip is removed before new one is placed. Simple payment
+    counter visible from table. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob,
+    an oatmeal jacket, an olive scarf and charcoal trousers. The clerk is a Japanese woman with a dark low ponytail,
+    an ivory top and a russet apron. Counter-height close-up as clerk places replacement slip with two line item
+    marks where original was. Clerk’s other hand holds old slip away from active table, one line mark still visible
+    for comparison. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per
+    person.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: a small restaurant with a window table and single payment counter
+    time: late lunch
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Neighbor wears olive scarf and oatmeal cardigan, clerk wears russet apron. One corner table has an orange
+      photo menu, one small bread roll on a white plate and later one cream coffee cup. First bill slip shows
+      a single horizontal line-item mark; second, replacement bill has two distinct similar marks and no legible
+      text or numbers. Old slip is removed before new one is placed. Simple payment counter visible from table.
+    carry_over:
+    - 店員換上新帳單，畫面中看得出這張有兩列。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: テーブル
+      romaji: tēburu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 伝票
+      romaji: denpyō
+      reading: でんぴょう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: てんいんはテーブルのでんぴょうをとります。
+    romaji: Ten'in wa tēburu no denpyō o torimasu.
+    translation_zh_tw: 店員拿走桌上的帳單。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 新しい
+      romaji: Atarashii
+      reading: あたらしい
+      space_after: true
+    - text: 伝票
+      romaji: denpyō
+      reading: でんぴょう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: テーブル
+      romaji: tēburu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: あたらしいでんぴょうをテーブルにおきます。
+    romaji: Atarashii denpyō o tēburu ni okimasu.
+    translation_zh_tw: 她把新帳單放到桌上。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: コーヒー
+      romaji: kōhii
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 名前
+      romaji: namae
+      reading: なまえ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: パンとコーヒーのなまえがあります。
+    romaji: Pan to kōhii no namae ga arimasu.
+    translation_zh_tw: 上面有麵包和咖啡的品名。
+- id: s06
+  image: images/0576/s06.webp
+  visual_zh_tw: 鄰居等到咖啡送來，桌上現在有兩樣餐點。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Neighbor wears olive scarf and oatmeal cardigan, clerk wears russet
+    apron. One corner table has an orange photo menu, one small bread roll on a white plate and later one cream
+    coffee cup. First bill slip shows a single horizontal line-item mark; second, replacement bill has two distinct
+    similar marks and no legible text or numbers. Old slip is removed before new one is placed. Simple payment
+    counter visible from table. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob,
+    an oatmeal jacket, an olive scarf and charcoal trousers. The clerk is a Japanese woman with a dark low ponytail,
+    an ivory top and a russet apron. Small cream coffee cup arriving beside bread plate and revised bill, one
+    item per vessel. Neighbor finishes or has just finished waiting and looks at both ordered items. Only the
+    figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent,
+    with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks.
+    Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: a small restaurant with a window table and single payment counter
+    time: late lunch
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Neighbor wears olive scarf and oatmeal cardigan, clerk wears russet apron. One corner table has an orange
+      photo menu, one small bread roll on a white plate and later one cream coffee cup. First bill slip shows
+      a single horizontal line-item mark; second, replacement bill has two distinct similar marks and no legible
+      text or numbers. Old slip is removed before new one is placed. Simple payment counter visible from table.
+    carry_over:
+    - 鄰居等到咖啡送來，桌上現在有兩樣餐點。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: テーブル
+      romaji: Tēburu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: テーブルのそばですこしまちます。
+    romaji: Tēburu no soba de sukoshi machimasu.
+    translation_zh_tw: 她在餐桌旁稍等一下。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: コーヒー
+      romaji: kōhii
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: てんいんはコーヒーをひとつもってきます。
+    romaji: Ten'in wa kōhii o hitotsu motte kimasu.
+    translation_zh_tw: 店員端來一杯咖啡。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: コーヒー
+      romaji: kōhii
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: テーブル
+      romaji: tēburu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: パンもコーヒーもテーブルのうえです。
+    romaji: Pan mo kōhii mo tēburu no ue desu.
+    translation_zh_tw: 麵包和咖啡都在桌上。
+- id: s07
+  image: images/0576/s07.webp
+  visual_zh_tw: 鄰居拿著兩列的帳單到櫃臺，請店員一起結帳。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Neighbor wears olive scarf and oatmeal cardigan, clerk wears russet
+    apron. One corner table has an orange photo menu, one small bread roll on a white plate and later one cream
+    coffee cup. First bill slip shows a single horizontal line-item mark; second, replacement bill has two distinct
+    similar marks and no legible text or numbers. Old slip is removed before new one is placed. Simple payment
+    counter visible from table. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob,
+    an oatmeal jacket, an olive scarf and charcoal trousers. The clerk is a Japanese woman with a dark low ponytail,
+    an ivory top and a russet apron. Medium view at register, neighbor hands over second slip with two marks,
+    clerk looks down at the same receipt while reaching toward payment tray. Only the figures named in this shot
+    appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural
+    foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: a small restaurant with a window table and single payment counter
+    time: late lunch
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Neighbor wears olive scarf and oatmeal cardigan, clerk wears russet apron. One corner table has an orange
+      photo menu, one small bread roll on a white plate and later one cream coffee cup. First bill slip shows
+      a single horizontal line-item mark; second, replacement bill has two distinct similar marks and no legible
+      text or numbers. Old slip is removed before new one is placed. Simple payment counter visible from table.
+    carry_over:
+    - 鄰居拿著兩列的帳單到櫃臺，請店員一起結帳。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べて、
+      romaji: tabete,
+      reading: たべて
+      space_after: true
+    - text: コーヒー
+      romaji: kōhii
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みます。
+      romaji: nomimasu.
+      reading: のみます
+    spoken: パンをたべて、コーヒーをのみます。
+    romaji: Pan o tabete, kōhii o nomimasu.
+    translation_zh_tw: 她吃了麵包，也喝了咖啡。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 伝票
+      romaji: Denpyō
+      reading: でんぴょう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 店員
+      romaji: ten'in
+      reading: てんいん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: でんぴょうをもって、てんいんのところへいきます。
+    romaji: Denpyō o motte, ten'in no tokoro e ikimasu.
+    translation_zh_tw: 她拿著帳單，走到店員那裡。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: お会計
+      romaji: Okaikei
+      reading: おかいけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: お願いします。
+      romaji: onegaishimasu.
+      reading: おねがいします
+    spoken: おかいけいをおねがいします。
+    romaji: Okaikei o onegaishimasu.
+    translation_zh_tw: 麻煩您幫我結帳。
+- id: s08
+  image: images/0576/s08.webp
+  visual_zh_tw: 女士付了餐費，麵包和咖啡都列在同一張帳單。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Neighbor wears olive scarf and oatmeal cardigan, clerk wears russet
+    apron. One corner table has an orange photo menu, one small bread roll on a white plate and later one cream
+    coffee cup. First bill slip shows a single horizontal line-item mark; second, replacement bill has two distinct
+    similar marks and no legible text or numbers. Old slip is removed before new one is placed. Simple payment
+    counter visible from table. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob,
+    an oatmeal jacket, an olive scarf and charcoal trousers. The clerk is a Japanese woman with a dark low ponytail,
+    an ivory top and a russet apron. Closing at counter, two-mark slip by simple payment tray, neighbor pays for
+    both in one transaction. Empty bread plate and coffee cup discernible at corner table in background. Only
+    the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42
+    percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or
+    watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: a small restaurant with a window table and single payment counter
+    time: late lunch
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Neighbor wears olive scarf and oatmeal cardigan, clerk wears russet apron. One corner table has an orange
+      photo menu, one small bread roll on a white plate and later one cream coffee cup. First bill slip shows
+      a single horizontal line-item mark; second, replacement bill has two distinct similar marks and no legible
+      text or numbers. Old slip is removed before new one is placed. Simple payment counter visible from table.
+    carry_over:
+    - 女士付了餐費，麵包和咖啡都列在同一張帳單。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ、
+      romaji: hitotsu,
+      reading: ひとつ
+      space_after: true
+    - text: コーヒー
+      romaji: kōhii
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: パンをひとつ、コーヒーをひとつです。
+    romaji: Pan o hitotsu, kōhii o hitotsu desu.
+    translation_zh_tw: 是一個麵包和一杯咖啡。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: お金
+      romaji: Okane
+      reading: おかね
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 渡して、
+      romaji: watashite,
+      reading: わたして
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: おかねをわたして、みせをでます。
+    romaji: Okane o watashite, mise o demasu.
+    translation_zh_tw: 她付了錢，走出餐廳。

@@ -1,0 +1,971 @@
+schema_version: 3
+id: 0594
+batch: batch-0060
+level: 0B
+slug: ken-no-fune-no-tabi
+title: 船で 島へ 行きます
+summary_zh_tw: 健在渡輪碼頭用船票上的圖案找到船，驗票後上船。他走船內樓梯到甲板看海。渡輪靠岸後，健收好東西，帶著背包下船。
+speakers:
+- narrator
+vocabulary:
+- surface: 船
+  lemma: 船
+  reading: ふね
+  romaji: fune
+  translation_zh_tw: 船
+  scene_id: s02
+  spans:
+  - text: 船
+    romaji: fune
+    reading: ふね
+- surface: 券
+  lemma: 券
+  reading: けん
+  romaji: ken
+  translation_zh_tw: 船票
+  scene_id: s01
+  spans:
+  - text: 券
+    romaji: ken
+    reading: けん
+- surface: デッキ
+  lemma: デッキ
+  reading: デッキ
+  romaji: dekki
+  translation_zh_tw: 甲板
+  scene_id: s04
+  spans:
+  - text: デッキ
+    romaji: dekki
+- surface: 使います
+  lemma: 使う
+  reading: つかいます
+  romaji: tsukaimasu
+  translation_zh_tw: 使用
+  scene_id: s03
+  spans:
+  - text: 使います
+    romaji: tsukaimasu
+    reading: つかいます
+- surface: 島
+  lemma: 島
+  reading: しま
+  romaji: shima
+  translation_zh_tw: 島嶼
+  scene_id: s05
+  spans:
+  - text: 島
+    romaji: shima
+    reading: しま
+- surface: 階段
+  lemma: 階段
+  reading: かいだん
+  romaji: kaidan
+  translation_zh_tw: 樓梯
+  scene_id: s04
+  spans:
+  - text: 階段
+    romaji: kaidan
+    reading: かいだん
+lexical_exceptions:
+- lemma: デッキ
+  reason: 健從船內短樓梯走到頂端的有棚甲板。
+  supporting_scene_ids:
+  - s04
+  - s05
+  - s07
+- lemma: 灯台
+  reason: 船票圖案、船身標誌和島上真的白色燈塔互相呼應。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s05
+  - s06
+  - s08
+- lemma: 島
+  reason: 遠方島形逐漸靠近，最後渡輪停在島上碼頭。
+  supporting_scene_ids:
+  - s05
+  - s06
+  - s08
+- lemma: 荷物
+  reason: 健的橘色背包一直放在身邊，離船前背好。
+  supporting_scene_ids:
+  - s07
+  - s08
+scenes:
+- id: s01
+  image: images/0594/s01.webp
+  visual_zh_tw: 健到港口取出船票，看到票面上的白色燈塔圖案。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken carries one orange backpack and has one cream ferry ticket with
+    small lighthouse image. White ferry with broad blue stripe, same original lighthouse symbol near entrance.
+    Inside short deck stairs with amber rail, covered observation deck with bench. Opposite pier at an island
+    has small white functional lighthouse on distant headland. Both gangways fully attached for boarding or leaving.
+    Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+    dark trousers and a burnt-orange backpack. Opening in terminal by windows. Ken holds one cream ferry ticket
+    with small white lighthouse icon by chest; orange travel backpack is upright by his feet. Mooring lane faint
+    outside. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: ferry terminal, stairs to passenger deck and small island pier
+    time: late morning to early afternoon
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken carries one orange backpack and has one cream ferry ticket with small lighthouse image. White ferry
+      with broad blue stripe, same original lighthouse symbol near entrance. Inside short deck stairs with amber
+      rail, covered observation deck with bench. Opposite pier at an island has small white functional lighthouse
+      on distant headland. Both gangways fully attached for boarding or leaving.
+    carry_over:
+    - 健到港口取出船票，看到票面上的白色燈塔圖案。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 港
+      romaji: minato
+      reading: みなと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ケンはみなとにきました。
+    romaji: Ken wa minato ni kimashita.
+    translation_zh_tw: 健來到港口。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: かばん
+      romaji: Kaban
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: かばんからけんをだします。
+    romaji: Kaban kara ken o dashimasu.
+    translation_zh_tw: 他從背包裡拿出船票。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 券
+      romaji: Ken
+      reading: けん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 灯台
+      romaji: tōdai
+      reading: とうだい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: けんにとうだいのえがあります。
+    romaji: Ken ni tōdai no e ga arimasu.
+    translation_zh_tw: 票上有燈塔圖案。
+- id: s02
+  image: images/0594/s02.webp
+  visual_zh_tw: 健比對票面及船身上的燈塔圖案，在碼頭認出自己要搭的船。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken carries one orange backpack and has one cream ferry ticket with
+    small lighthouse image. White ferry with broad blue stripe, same original lighthouse symbol near entrance.
+    Inside short deck stairs with amber rail, covered observation deck with bench. Opposite pier at an island
+    has small white functional lighthouse on distant headland. Both gangways fully attached for boarding or leaving.
+    Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+    dark trousers and a burnt-orange backpack. Over-the-shoulder shot, ticket held visibly high against a moored
+    blue-striped white ferry carrying matching white lighthouse emblem. No other emblem duplicates, two safe walkways
+    shown clearly distinct. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters:
+    - ken
+    location: ferry terminal, stairs to passenger deck and small island pier
+    time: late morning to early afternoon
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken carries one orange backpack and has one cream ferry ticket with small lighthouse image. White ferry
+      with broad blue stripe, same original lighthouse symbol near entrance. Inside short deck stairs with amber
+      rail, covered observation deck with bench. Opposite pier at an island has small white functional lighthouse
+      on distant headland. Both gangways fully attached for boarding or leaving.
+    carry_over:
+    - 健比對票面及船身上的燈塔圖案，在碼頭認出自己要搭的船。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 探します。
+      romaji: sagashimasu.
+      reading: さがします
+    spoken: ケンはけんのえでふねをさがします。
+    romaji: Ken wa ken no e de fune o sagashimasu.
+    translation_zh_tw: 健用票面圖案找渡輪。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: 灯台
+      romaji: tōdai
+      reading: とうだい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あおいふねにおなじとうだいのえがあります。
+    romaji: Aoi fune ni onaji tōdai no e ga arimasu.
+    translation_zh_tw: 藍線渡輪有一樣的燈塔圖案。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはふねのいりぐちへいきます。
+    romaji: Ken wa fune no iriguchi e ikimasu.
+    translation_zh_tw: 健走向登船入口。
+- id: s03
+  image: images/0594/s03.webp
+  visual_zh_tw: 健在登船入口出示船票，工作人員確認後讓他上船。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken carries one orange backpack and has one cream ferry ticket with
+    small lighthouse image. White ferry with broad blue stripe, same original lighthouse symbol near entrance.
+    Inside short deck stairs with amber rail, covered observation deck with bench. Opposite pier at an island
+    has small white functional lighthouse on distant headland. Both gangways fully attached for boarding or leaving.
+    Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+    dark trousers and a burnt-orange backpack. The ferry attendant is a Japanese man with short neat hair and
+    a navy ferry uniform with no logos. At working pedestrian gate, attendant checks Ken’s one cream ticket with
+    lighthouse image. Adjacent gangway is fully seated on moored blue-striped ferry; no moving vessel. Only the
+    figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent,
+    with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks.
+    Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    - staff
+    location: ferry terminal, stairs to passenger deck and small island pier
+    time: late morning to early afternoon
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    - The ferry attendant is a Japanese man with short neat hair and a navy ferry uniform with no logos.
+    location_details:
+    - Ken carries one orange backpack and has one cream ferry ticket with small lighthouse image. White ferry
+      with broad blue stripe, same original lighthouse symbol near entrance. Inside short deck stairs with amber
+      rail, covered observation deck with bench. Opposite pier at an island has small white functional lighthouse
+      on distant headland. Both gangways fully attached for boarding or leaving.
+    carry_over:
+    - 健在登船入口出示船票，工作人員確認後讓他上船。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 入口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+    spoken: いりぐちでけんをつかいます。
+    romaji: Iriguchi de ken o tsukaimasu.
+    translation_zh_tw: 他在入口使用船票。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見せます。
+      romaji: misemasu.
+      reading: みせます
+    spoken: ケンはけんをみせます。
+    romaji: Ken wa ken o misemasu.
+    translation_zh_tw: 健出示船票。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: それから
+      romaji: Sorekara
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗ります。
+      romaji: norimasu.
+      reading: のります
+    spoken: それからふねにのります。
+    romaji: Sorekara fune ni norimasu.
+    translation_zh_tw: 然後登上渡輪。
+- id: s04
+  image: images/0594/s04.webp
+  visual_zh_tw: 健走到船內的短樓梯前，沿著黃色扶手上到甲板。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken carries one orange backpack and has one cream ferry ticket with
+    small lighthouse image. White ferry with broad blue stripe, same original lighthouse symbol near entrance.
+    Inside short deck stairs with amber rail, covered observation deck with bench. Opposite pier at an island
+    has small white functional lighthouse on distant headland. Both gangways fully attached for boarding or leaving.
+    Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+    dark trousers and a burnt-orange backpack. Interior short stairs from sheltered boarding corridor to covered
+    passenger deck. Ken is midway up stair, orange backpack worn, one arm naturally touching an amber rail. No
+    other passengers. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per
+    person.
+  continuity:
+    characters:
+    - ken
+    location: ferry terminal, stairs to passenger deck and small island pier
+    time: late morning to early afternoon
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken carries one orange backpack and has one cream ferry ticket with small lighthouse image. White ferry
+      with broad blue stripe, same original lighthouse symbol near entrance. Inside short deck stairs with amber
+      rail, covered observation deck with bench. Opposite pier at an island has small white functional lighthouse
+      on distant headland. Both gangways fully attached for boarding or leaving.
+    carry_over:
+    - 健走到船內的短樓梯前，沿著黃色扶手上到甲板。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 船
+      romaji: Fune
+      reading: ふね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 階段
+      romaji: kaidan
+      reading: かいだん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふねのなかにかいだんがあります。
+    romaji: Fune no naka ni kaidan ga arimasu.
+    translation_zh_tw: 船內有一段樓梯。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 階段
+      romaji: kaidan
+      reading: かいだん
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: デッキ
+      romaji: dekki
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはかいだんでデッキへいきます。
+    romaji: Ken wa kaidan de dekki e ikimasu.
+    translation_zh_tw: 健走樓梯到甲板。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: デッキ
+      romaji: Dekki
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: デッキにベンチがあります。
+    romaji: Dekki ni benchi ga arimasu.
+    translation_zh_tw: 甲板上有長椅。
+- id: s05
+  image: images/0594/s05.webp
+  visual_zh_tw: 船已離開港口，健在有棚子的甲板看見遠處的島和白色燈塔。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken carries one orange backpack and has one cream ferry ticket with
+    small lighthouse image. White ferry with broad blue stripe, same original lighthouse symbol near entrance.
+    Inside short deck stairs with amber rail, covered observation deck with bench. Opposite pier at an island
+    has small white functional lighthouse on distant headland. Both gangways fully attached for boarding or leaving.
+    Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+    dark trousers and a burnt-orange backpack. From sheltered deck, Ken sits by his bag on bench. Far across calm
+    sea a green island headland has a small white lighthouse, identifiable silhouette echoes paper pictogram.
+    Only the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower
+    42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos
+    or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: ferry terminal, stairs to passenger deck and small island pier
+    time: late morning to early afternoon
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken carries one orange backpack and has one cream ferry ticket with small lighthouse image. White ferry
+      with broad blue stripe, same original lighthouse symbol near entrance. Inside short deck stairs with amber
+      rail, covered observation deck with bench. Opposite pier at an island has small white functional lighthouse
+      on distant headland. Both gangways fully attached for boarding or leaving.
+    carry_over:
+    - 船已離開港口，健在有棚子的甲板看見遠處的島和白色燈塔。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 船
+      romaji: Fune
+      reading: ふね
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 港
+      romaji: minato
+      reading: みなと
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出ました。
+      romaji: demashita.
+      reading: でました
+    spoken: ふねがみなとをでました。
+    romaji: Fune ga minato o demashita.
+    translation_zh_tw: 渡輪已離港。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 島
+      romaji: shima
+      reading: しま
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはふねでしまへいきます。
+    romaji: Ken wa fune de shima e ikimasu.
+    translation_zh_tw: 健搭船去島上。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: デッキ
+      romaji: Dekki
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 島
+      romaji: shima
+      reading: しま
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 灯台
+      romaji: tōdai
+      reading: とうだい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: デッキからしまのとうだいがみえます。
+    romaji: Dekki kara shima no tōdai ga miemasu.
+    translation_zh_tw: 從甲板看得到島上的燈塔。
+- id: s06
+  image: images/0594/s06.webp
+  visual_zh_tw: 白色燈塔已經很近，渡輪進了島上的小港。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken carries one orange backpack and has one cream ferry ticket with
+    small lighthouse image. White ferry with broad blue stripe, same original lighthouse symbol near entrance.
+    Inside short deck stairs with amber rail, covered observation deck with bench. Opposite pier at an island
+    has small white functional lighthouse on distant headland. Both gangways fully attached for boarding or leaving.
+    Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+    dark trousers and a burnt-orange backpack. Mid-distance view from inside guardrail, Ken looks toward short
+    island pier, white lighthouse now closer along with recognizable shore path, ferry stopped safely at berth
+    with dock staff beyond. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters:
+    - ken
+    location: ferry terminal, stairs to passenger deck and small island pier
+    time: late morning to early afternoon
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken carries one orange backpack and has one cream ferry ticket with small lighthouse image. White ferry
+      with broad blue stripe, same original lighthouse symbol near entrance. Inside short deck stairs with amber
+      rail, covered observation deck with bench. Opposite pier at an island has small white functional lighthouse
+      on distant headland. Both gangways fully attached for boarding or leaving.
+    carry_over:
+    - 白色燈塔已經很近，渡輪進了島上的小港。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 船
+      romaji: Fune
+      reading: ふね
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 島
+      romaji: shima
+      reading: しま
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 港
+      romaji: minato
+      reading: みなと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ふねはしまのみなとにきました。
+    romaji: Fune wa shima no minato ni kimashita.
+    translation_zh_tw: 渡輪到了島上的港口。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 灯台
+      romaji: Tōdai
+      reading: とうだい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: とうだいがちかくにみえます。
+    romaji: Tōdai ga chikaku ni miemasu.
+    translation_zh_tw: 現在看得見近處的燈塔。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 船
+      romaji: Fune
+      reading: ふね
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 止まります。
+      romaji: tomarimasu.
+      reading: とまります
+    spoken: ふねがとまります。
+    romaji: Fune ga tomarimasu.
+    translation_zh_tw: 渡輪停了下來。
+- id: s07
+  image: images/0594/s07.webp
+  visual_zh_tw: 健在甲板長椅旁收起船票，背好原本的橘色背包。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken carries one orange backpack and has one cream ferry ticket with
+    small lighthouse image. White ferry with broad blue stripe, same original lighthouse symbol near entrance.
+    Inside short deck stairs with amber rail, covered observation deck with bench. Opposite pier at an island
+    has small white functional lighthouse on distant headland. Both gangways fully attached for boarding or leaving.
+    Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+    dark trousers and a burnt-orange backpack. Medium shot under deck roof, Ken slips his cream lighthouse ticket
+    into an outer orange backpack pocket, bag lifted from the bench. Nearby signs only plain destination icon,
+    empty bench left behind. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters:
+    - ken
+    location: ferry terminal, stairs to passenger deck and small island pier
+    time: late morning to early afternoon
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken carries one orange backpack and has one cream ferry ticket with small lighthouse image. White ferry
+      with broad blue stripe, same original lighthouse symbol near entrance. Inside short deck stairs with amber
+      rail, covered observation deck with bench. Opposite pier at an island has small white functional lighthouse
+      on distant headland. Both gangways fully attached for boarding or leaving.
+    carry_over:
+    - 健在甲板長椅旁收起船票，背好原本的橘色背包。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: デッキ
+      romaji: dekki
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 立ちます。
+      romaji: tachimasu.
+      reading: たちます
+    spoken: ケンはデッキのベンチのそばにたちます。
+    romaji: Ken wa dekki no benchi no soba ni tachimasu.
+    translation_zh_tw: 健站在甲板長椅旁。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 券
+      romaji: Ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: けんをかばんにいれます。
+    romaji: Ken o kaban ni iremasu.
+    translation_zh_tw: 他把船票放入背包。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 荷物
+      romaji: Nimotsu
+      reading: にもつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: にもつをもって、したへいきます。
+    romaji: Nimotsu o motte, shita e ikimasu.
+    translation_zh_tw: 他拿起行李往下走。
+- id: s08
+  image: images/0594/s08.webp
+  visual_zh_tw: 健離開渡輪，沿登船通道走到島上的碼頭。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken carries one orange backpack and has one cream ferry ticket with
+    small lighthouse image. White ferry with broad blue stripe, same original lighthouse symbol near entrance.
+    Inside short deck stairs with amber rail, covered observation deck with bench. Opposite pier at an island
+    has small white functional lighthouse on distant headland. Both gangways fully attached for boarding or leaving.
+    Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+    dark trousers and a burnt-orange backpack. Closing step onto the island pier from firm moored gangway. Ken
+    carries only the same orange backpack. Original white lighthouse noticeable just past the pier, soft afternoon
+    shore view. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per
+    person.
+  continuity:
+    characters:
+    - ken
+    location: ferry terminal, stairs to passenger deck and small island pier
+    time: late morning to early afternoon
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken carries one orange backpack and has one cream ferry ticket with small lighthouse image. White ferry
+      with broad blue stripe, same original lighthouse symbol near entrance. Inside short deck stairs with amber
+      rail, covered observation deck with bench. Opposite pier at an island has small white functional lighthouse
+      on distant headland. Both gangways fully attached for boarding or leaving.
+    carry_over:
+    - 健離開渡輪，沿登船通道走到島上的碼頭。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 降ります。
+      romaji: orimasu.
+      reading: おります
+    spoken: ケンはふねをおります。
+    romaji: Ken wa fune o orimasu.
+    translation_zh_tw: 健下了渡輪。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 島
+      romaji: Shima
+      reading: しま
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 港
+      romaji: minato
+      reading: みなと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 着きました。
+      romaji: tsukimashita.
+      reading: つきました
+    spoken: しまのみなとにつきました。
+    romaji: Shima no minato ni tsukimashita.
+    translation_zh_tw: 他抵達島上的碼頭。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 荷物
+      romaji: Nimotsu
+      reading: にもつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 灯台
+      romaji: tōdai
+      reading: とうだい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: にもつをもって、とうだいのほうへあるきます。
+    romaji: Nimotsu o motte, tōdai no hō e arukimasu.
+    translation_zh_tw: 他帶著行李朝燈塔方向走。

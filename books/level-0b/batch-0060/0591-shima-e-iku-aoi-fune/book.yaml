@@ -1,0 +1,982 @@
+schema_version: 3
+id: 0591
+batch: batch-0060
+level: 0B
+slug: shima-e-iku-aoi-fune
+title: 島へ 行く 青い 船
+summary_zh_tw: 米娜在港邊看到兩艘渡輪，拿船票向工作人員確認，才知道要搭藍線的船去島上。她先到室內避風等候，開放登船後出示船票上船。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 船
+  lemma: 船
+  reading: ふね
+  romaji: fune
+  translation_zh_tw: 船
+  scene_id: s01
+  spans:
+  - text: 船
+    romaji: fune
+    reading: ふね
+- surface: 券
+  lemma: 券
+  reading: けん
+  romaji: ken
+  translation_zh_tw: 船票
+  scene_id: s02
+  spans:
+  - text: 券
+    romaji: ken
+    reading: けん
+- surface: デッキ
+  lemma: デッキ
+  reading: デッキ
+  romaji: dekki
+  translation_zh_tw: 甲板
+  scene_id: s07
+  spans:
+  - text: デッキ
+    romaji: dekki
+- surface: 使います
+  lemma: 使う
+  reading: つかいます
+  romaji: tsukaimasu
+  translation_zh_tw: 使用
+  scene_id: s06
+  spans:
+  - text: 使います
+    romaji: tsukaimasu
+    reading: つかいます
+- surface: 島
+  lemma: 島
+  reading: しま
+  romaji: shima
+  translation_zh_tw: 島嶼
+  scene_id: s02
+  spans:
+  - text: 島
+    romaji: shima
+    reading: しま
+lexical_exceptions:
+- lemma: 島
+  reason: 船票和藍線渡輪上有同樣的兩座小山圖示。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s08
+- lemma: デッキ
+  reason: 登船後能看到有遮蔽、護欄和長椅的乘客甲板。
+  supporting_scene_ids:
+  - s07
+  - s08
+- lemma: 風
+  reason: 碼頭的小旗被吹向一側，米娜走到室內等候。
+  supporting_scene_ids:
+  - s04
+- lemma: 隻
+  reason: 港口清楚可見兩艘分別漆紅線和藍線的渡輪。
+  supporting_scene_ids:
+  - s01
+- lemma: 指す
+  reason: 港口工作人員用手指向藍線渡輪。
+  supporting_scene_ids:
+  - s03
+scenes:
+- id: s01
+  image: images/0591/s01.webp
+  visual_zh_tw: 米娜來到渡輪港邊，看見停靠的兩艘客船各有藍線和紅線。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Original ferry terminal with two clearly separate moored white passenger
+    boats. One has a conspicuous navy stripe and a simple two-hill island pictogram; the other has a broad red
+    stripe and a city pictogram. Only the navy-striped ferry is the route for Mina. One small navy route ticket.
+    Shore waiting room with broad windows, short pedestrian boarding gangway and dry sheltered passenger-deck
+    benches. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street
+    outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Wide morning harbor
+    view through a slim handrail; Mina looks from the pedestrian quay at two distinct passenger ferries at separate
+    berths, one marked navy stripe, one red stripe. Both are moored. Only the figures named in this shot appear.
+    Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected
+    limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - mina
+    location: small ferry terminal with two passenger berths
+    time: late morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street outfit
+      is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Original ferry terminal with two clearly separate moored white passenger boats. One has a conspicuous navy
+      stripe and a simple two-hill island pictogram; the other has a broad red stripe and a city pictogram. Only
+      the navy-striped ferry is the route for Mina. One small navy route ticket. Shore waiting room with broad
+      windows, short pedestrian boarding gangway and dry sheltered passenger-deck benches.
+    carry_over:
+    - 米娜來到渡輪港邊，看見停靠的兩艘客船各有藍線和紅線。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 港
+      romaji: minato
+      reading: みなと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ミナはみなとにきました。
+    romaji: Mina wa minato ni kimashita.
+    translation_zh_tw: 米娜來到港口。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 港
+      romaji: Minato
+      reading: みなと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二隻
+      romaji: niseki
+      reading: にせき
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みなとにふねがにせきあります。
+    romaji: Minato ni fune ga niseki arimasu.
+    translation_zh_tw: 海上停著兩艘船。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 一隻
+      romaji: Isseki
+      reading: いっせき
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青くて、
+      romaji: aokute,
+      reading: あおくて
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: 一隻
+      romaji: isseki
+      reading: いっせき
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いっせきはあおくて、もういっせきはあかいです。
+    romaji: Isseki wa aokute, mō isseki wa akai desu.
+    translation_zh_tw: 一艘有藍線，另一艘有紅線。
+- id: s02
+  image: images/0591/s02.webp
+  visual_zh_tw: 米娜拿出有小島圖案的藍色船票，向碼頭工作人員詢問。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Original ferry terminal with two clearly separate moored white passenger
+    boats. One has a conspicuous navy stripe and a simple two-hill island pictogram; the other has a broad red
+    stripe and a city pictogram. Only the navy-striped ferry is the route for Mina. One small navy route ticket.
+    Shore waiting room with broad windows, short pedestrian boarding gangway and dry sheltered passenger-deck
+    benches. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street
+    outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. The ferry attendant
+    is a Japanese man with short neat hair and a navy ferry uniform with no logos. Medium ticket window on the
+    jetty, Mina shows one small navy ticket with two-hill island pictogram. Staff in navy uniform looks at it.
+    Red and blue ferries visible through the windows. Only the figures named in this shot appear. Keep action,
+    hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the
+    bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs,
+    two attached arms and two hands per person.
+  continuity:
+    characters:
+    - mina
+    - staff
+    location: small ferry terminal with two passenger berths
+    time: late morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street outfit
+      is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    - The ferry attendant is a Japanese man with short neat hair and a navy ferry uniform with no logos.
+    location_details:
+    - Original ferry terminal with two clearly separate moored white passenger boats. One has a conspicuous navy
+      stripe and a simple two-hill island pictogram; the other has a broad red stripe and a city pictogram. Only
+      the navy-striped ferry is the route for Mina. One small navy route ticket. Shore waiting room with broad
+      windows, short pedestrian boarding gangway and dry sheltered passenger-deck benches.
+    carry_over:
+    - 米娜拿出有小島圖案的藍色船票，向碼頭工作人員詢問。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: ミナはけんをだします。
+    romaji: Mina wa ken o dashimasu.
+    translation_zh_tw: 米娜拿出船票。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 券
+      romaji: Ken
+      reading: けん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 島
+      romaji: shima
+      reading: しま
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: けんにしまのえがあります。
+    romaji: Ken ni shima no e ga arimasu.
+    translation_zh_tw: 船票上有一座島的圖案。
+  - id: s02-l03
+    speaker: mina
+    spans:
+    - text: 島
+      romaji: Shima
+      reading: しま
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行く
+      romaji: iku
+      reading: いく
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どちら
+      romaji: dochira
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: しまへいくふねはどちらですか。
+    romaji: Shima e iku fune wa dochira desu ka.
+    translation_zh_tw: 請問去島上的船是哪一艘？
+- id: s03
+  image: images/0591/s03.webp
+  visual_zh_tw: 工作人員指向藍線渡輪，米娜比對船身和票上的圖案。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Original ferry terminal with two clearly separate moored white passenger
+    boats. One has a conspicuous navy stripe and a simple two-hill island pictogram; the other has a broad red
+    stripe and a city pictogram. Only the navy-striped ferry is the route for Mina. One small navy route ticket.
+    Shore waiting room with broad windows, short pedestrian boarding gangway and dry sheltered passenger-deck
+    benches. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street
+    outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. The ferry attendant
+    is a Japanese man with short neat hair and a navy ferry uniform with no logos. View over attendant’s shoulder,
+    staff indicates the navy-striped hull with two-hill island pictogram while Mina looks from her ticket toward
+    boat. Both boats remain moored at their distinct locations. Only the figures named in this shot appear. Keep
+    action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected
+    limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - mina
+    - staff
+    location: small ferry terminal with two passenger berths
+    time: late morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street outfit
+      is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    - The ferry attendant is a Japanese man with short neat hair and a navy ferry uniform with no logos.
+    location_details:
+    - Original ferry terminal with two clearly separate moored white passenger boats. One has a conspicuous navy
+      stripe and a simple two-hill island pictogram; the other has a broad red stripe and a city pictogram. Only
+      the navy-striped ferry is the route for Mina. One small navy route ticket. Shore waiting room with broad
+      windows, short pedestrian boarding gangway and dry sheltered passenger-deck benches.
+    carry_over:
+    - 工作人員指向藍線渡輪，米娜比對船身和票上的圖案。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 港
+      romaji: Minato
+      reading: みなと
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 指します。
+      romaji: sashimasu.
+      reading: さします
+    spoken: みなとのひとはあおいふねをさします。
+    romaji: Minato no hito wa aoi fune o sashimasu.
+    translation_zh_tw: 港口工作人員指給她看有藍線的船。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 船
+      romaji: Fune
+      reading: ふね
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 島
+      romaji: shima
+      reading: しま
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふねにもしまのえがあります。
+    romaji: Fune ni mo shima no e ga arimasu.
+    translation_zh_tw: 船身也有小島圖案。
+  - id: s03-l03
+    speaker: mina
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: このふねですね。
+    romaji: Kono fune desu ne.
+    translation_zh_tw: 是這艘船對吧？
+- id: s04
+  image: images/0591/s04.webp
+  visual_zh_tw: 碼頭的小旗飄向一側，米娜拿著票走到玻璃門內等。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Original ferry terminal with two clearly separate moored white passenger
+    boats. One has a conspicuous navy stripe and a simple two-hill island pictogram; the other has a broad red
+    stripe and a city pictogram. Only the navy-striped ferry is the route for Mina. One small navy route ticket.
+    Shore waiting room with broad windows, short pedestrian boarding gangway and dry sheltered passenger-deck
+    benches. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street
+    outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Side angle along
+    the open quay. A single small pennant flutters steadily offshore, Mina enters the comfortable enclosed waiting
+    room. Original navy-striped boat next to its boarding gate in distant view. Only the figures named in this
+    shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - mina
+    location: small ferry terminal with two passenger berths
+    time: late morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street outfit
+      is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Original ferry terminal with two clearly separate moored white passenger boats. One has a conspicuous navy
+      stripe and a simple two-hill island pictogram; the other has a broad red stripe and a city pictogram. Only
+      the navy-striped ferry is the route for Mina. One small navy route ticket. Shore waiting room with broad
+      windows, short pedestrian boarding gangway and dry sheltered passenger-deck benches.
+    carry_over:
+    - 碼頭的小旗飄向一側，米娜拿著票走到玻璃門內等。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 外
+      romaji: Soto
+      reading: そと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 風
+      romaji: kaze
+      reading: かぜ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 強い
+      romaji: tsuyoi
+      reading: つよい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: そとはかぜがつよいです。
+    romaji: Soto wa kaze ga tsuyoi desu.
+    translation_zh_tw: 外面的風很大。
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: 風
+      romaji: Kaze
+      reading: かぜ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 強い
+      romaji: tsuyoi
+      reading: つよい
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: かぜがつよいですから、なかでまちます。
+    romaji: Kaze ga tsuyoi desu kara, naka de machimasu.
+    translation_zh_tw: 風很大，我在裡面等。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: ミナはドアのなかにはいります。
+    romaji: Mina wa doa no naka ni hairimasu.
+    translation_zh_tw: 米娜走進門內。
+- id: s05
+  image: images/0591/s05.webp
+  visual_zh_tw: 米娜從室內長椅眺望藍線渡輪，工作人員開始打開登船入口。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Original ferry terminal with two clearly separate moored white passenger
+    boats. One has a conspicuous navy stripe and a simple two-hill island pictogram; the other has a broad red
+    stripe and a city pictogram. Only the navy-striped ferry is the route for Mina. One small navy route ticket.
+    Shore waiting room with broad windows, short pedestrian boarding gangway and dry sheltered passenger-deck
+    benches. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street
+    outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. The ferry attendant
+    is a Japanese man with short neat hair and a navy ferry uniform with no logos. Through the glass waiting room,
+    Mina on one oak bench with ticket visible. At blue berth outside, attendant opens pedestrian gate, gangway
+    attached to original navy-striped ferry. Only the figures named in this shot appear. Keep action, hands and
+    essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No
+    blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.
+  continuity:
+    characters:
+    - mina
+    - staff
+    location: small ferry terminal with two passenger berths
+    time: late morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street outfit
+      is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    - The ferry attendant is a Japanese man with short neat hair and a navy ferry uniform with no logos.
+    location_details:
+    - Original ferry terminal with two clearly separate moored white passenger boats. One has a conspicuous navy
+      stripe and a simple two-hill island pictogram; the other has a broad red stripe and a city pictogram. Only
+      the navy-striped ferry is the route for Mina. One small navy route ticket. Shore waiting room with broad
+      windows, short pedestrian boarding gangway and dry sheltered passenger-deck benches.
+    carry_over:
+    - 米娜從室內長椅眺望藍線渡輪，工作人員開始打開登船入口。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: ミナはベンチにすわります。
+    romaji: Mina wa benchi ni suwarimasu.
+    translation_zh_tw: 米娜坐在長椅上。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: まどからあおいふねがみえます。
+    romaji: Mado kara aoi fune ga miemasu.
+    translation_zh_tw: 從窗戶看得到藍線渡輪。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 港
+      romaji: Minato
+      reading: みなと
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けます。
+      romaji: akemasu.
+      reading: あけます
+    spoken: みなとのひとがいりぐちをあけます。
+    romaji: Minato no hito ga iriguchi o akemasu.
+    translation_zh_tw: 港口工作人員打開了登船入口。
+- id: s06
+  image: images/0591/s06.webp
+  visual_zh_tw: 米娜站在藍線渡輪的入口，出示藍色船票。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Original ferry terminal with two clearly separate moored white passenger
+    boats. One has a conspicuous navy stripe and a simple two-hill island pictogram; the other has a broad red
+    stripe and a city pictogram. Only the navy-striped ferry is the route for Mina. One small navy route ticket.
+    Shore waiting room with broad windows, short pedestrian boarding gangway and dry sheltered passenger-deck
+    benches. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street
+    outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. The ferry attendant
+    is a Japanese man with short neat hair and a navy ferry uniform with no logos. Half-length view at gate, one
+    attendant checks the small original navy ticket before Mina walks ahead. Gangway beyond leads visibly to the
+    same navy hull. No ticket exchange with red boat. Only the figures named in this shot appear. Keep action,
+    hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the
+    bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs,
+    two attached arms and two hands per person.
+  continuity:
+    characters:
+    - mina
+    - staff
+    location: small ferry terminal with two passenger berths
+    time: late morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street outfit
+      is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    - The ferry attendant is a Japanese man with short neat hair and a navy ferry uniform with no logos.
+    location_details:
+    - Original ferry terminal with two clearly separate moored white passenger boats. One has a conspicuous navy
+      stripe and a simple two-hill island pictogram; the other has a broad red stripe and a city pictogram. Only
+      the navy-striped ferry is the route for Mina. One small navy route ticket. Shore waiting room with broad
+      windows, short pedestrian boarding gangway and dry sheltered passenger-deck benches.
+    carry_over:
+    - 米娜站在藍線渡輪的入口，出示藍色船票。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ミナはあおいふねのいりぐちへいきます。
+    romaji: Mina wa aoi fune no iriguchi e ikimasu.
+    translation_zh_tw: 米娜走向藍線渡輪的入口。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+    spoken: このけんをつかいます。
+    romaji: Kono ken o tsukaimasu.
+    translation_zh_tw: 她用這張票。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 港
+      romaji: Minato
+      reading: みなと
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見せます。
+      romaji: misemasu.
+      reading: みせます
+    spoken: みなとのひとにけんをみせます。
+    romaji: Minato no hito ni ken o misemasu.
+    translation_zh_tw: 她出示船票給港口工作人員看。
+- id: s07
+  image: images/0591/s07.webp
+  visual_zh_tw: 米娜走過登船通道，上到有棚子的乘客甲板。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Original ferry terminal with two clearly separate moored white passenger
+    boats. One has a conspicuous navy stripe and a simple two-hill island pictogram; the other has a broad red
+    stripe and a city pictogram. Only the navy-striped ferry is the route for Mina. One small navy route ticket.
+    Shore waiting room with broad windows, short pedestrian boarding gangway and dry sheltered passenger-deck
+    benches. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street
+    outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Single still from
+    the sheltered deck facing the safe solid gangway. Mina just arrived aboard, one hand by rail, seat and roof
+    visible in deck area. Navy stripe and original main-berth pier remain consistent. Only the figures named in
+    this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - mina
+    location: small ferry terminal with two passenger berths
+    time: late morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street outfit
+      is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Original ferry terminal with two clearly separate moored white passenger boats. One has a conspicuous navy
+      stripe and a simple two-hill island pictogram; the other has a broad red stripe and a city pictogram. Only
+      the navy-striped ferry is the route for Mina. One small navy route ticket. Shore waiting room with broad
+      windows, short pedestrian boarding gangway and dry sheltered passenger-deck benches.
+    carry_over:
+    - 米娜走過登船通道，上到有棚子的乘客甲板。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗ります。
+      romaji: norimasu.
+      reading: のります
+    spoken: ミナはあおいふねにのります。
+    romaji: Mina wa aoi fune ni norimasu.
+    translation_zh_tw: 米娜搭上藍線渡輪。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 船
+      romaji: Fune
+      reading: ふね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: デッキ
+      romaji: dekki
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ふねのデッキへいきます。
+    romaji: Fune no dekki e ikimasu.
+    translation_zh_tw: 她走到渡輪甲板。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: デッキ
+      romaji: Dekki
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: デッキにベンチがあります。
+    romaji: Dekki ni benchi ga arimasu.
+    translation_zh_tw: 甲板上有長椅。
+- id: s08
+  image: images/0591/s08.webp
+  visual_zh_tw: 渡輪外的海平面上露出島的輪廓，米娜坐在甲板棚下看著。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Original ferry terminal with two clearly separate moored white passenger
+    boats. One has a conspicuous navy stripe and a simple two-hill island pictogram; the other has a broad red
+    stripe and a city pictogram. Only the navy-striped ferry is the route for Mina. One small navy route ticket.
+    Shore waiting room with broad windows, short pedestrian boarding gangway and dry sheltered passenger-deck
+    benches. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street
+    outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag. Quiet ending from
+    protected passenger deck. Mina sits on the same sheltered bench above the navy hull stripe, sees silhouette
+    of two-hill island beyond the rail. Red boat no longer visible. Only the figures named in this shot appear.
+    Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected
+    limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - mina
+    location: small ferry terminal with two passenger berths
+    time: late morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street outfit
+      is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Original ferry terminal with two clearly separate moored white passenger boats. One has a conspicuous navy
+      stripe and a simple two-hill island pictogram; the other has a broad red stripe and a city pictogram. Only
+      the navy-striped ferry is the route for Mina. One small navy route ticket. Shore waiting room with broad
+      windows, short pedestrian boarding gangway and dry sheltered passenger-deck benches.
+    carry_over:
+    - 渡輪外的海平面上露出島的輪廓，米娜坐在甲板棚下看著。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 船
+      romaji: Fune
+      reading: ふね
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 港
+      romaji: minato
+      reading: みなと
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: ふねがみなとからでます。
+    romaji: Fune ga minato kara demasu.
+    translation_zh_tw: 渡輪離開港口。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: デッキ
+      romaji: dekki
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 海
+      romaji: umi
+      reading: うみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナはデッキからうみをみます。
+    romaji: Mina wa dekki kara umi o mimasu.
+    translation_zh_tw: 米娜從甲板看海。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 島
+      romaji: shima
+      reading: しま
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: まえにしまがみえます。
+    romaji: Mae ni shima ga miemasu.
+    translation_zh_tw: 前面看得到島了。

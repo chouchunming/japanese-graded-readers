@@ -1,0 +1,970 @@
+schema_version: 3
+id: '0575'
+batch: batch-0058
+level: 0B
+slug: futatsu-no-menyu-o-mochimasu
+title: 二つの メニューを 持ちます
+summary_zh_tw: 店員從架上比較兩本不同的菜單，一本是餐點，一本是飲料。她各拿一本到客人桌上，客人從兩本菜單各選一樣。
+speakers:
+- narrator
+- ken
+vocabulary:
+- surface: 予約
+  lemma: 予約
+  reading: よやく
+  romaji: yoyaku
+  translation_zh_tw: 訂位
+  scene_id: s01
+  spans:
+  - text: 予約
+    romaji: yoyaku
+    reading: よやく
+- surface: メニュー
+  lemma: メニュー
+  reading: メニュー
+  romaji: menyū
+  translation_zh_tw: 菜單
+  scene_id: s02
+  spans:
+  - text: メニュー
+    romaji: menyū
+- surface: 会計
+  lemma: 会計
+  reading: かいけい
+  romaji: kaikei
+  translation_zh_tw: 結帳
+  scene_id: s08
+  spans:
+  - text: 会計
+    romaji: kaikei
+    reading: かいけい
+- surface: 待ちます
+  lemma: 待つ
+  reading: まちます
+  romaji: machimasu
+  translation_zh_tw: 等候
+  scene_id: s01
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+- surface: 一つ
+  lemma: 一つ
+  reading: ひとつ
+  romaji: hitotsu
+  translation_zh_tw: 一個
+  scene_id: s04
+  spans:
+  - text: 一つ
+    romaji: hitotsu
+    reading: ひとつ
+- surface: 二つ
+  lemma: 二つ
+  reading: ふたつ
+  romaji: futatsu
+  translation_zh_tw: 兩個
+  scene_id: s04
+  spans:
+  - text: 二つ
+    romaji: futatsu
+    reading: ふたつ
+lexical_exceptions:
+- lemma: テーブル
+  reason: 健的角落餐桌在選書、點餐與上菜時位置固定。
+  supporting_scene_ids:
+  - s01
+  - s04
+  - s05
+  - s07
+- lemma: メニュー
+  reason: 紅本顯示魚料理，藍本顯示茶水，兩者各一。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+- lemma: 会計
+  reason: 健用完餐後拿錢到入口結帳。
+  supporting_scene_ids:
+  - s08
+- lemma: 飲み物
+  reason: 藍菜單中的茶和咖啡照片對應飲料。
+  supporting_scene_ids:
+  - s03
+- lemma: お願いします
+  reason: 健分別請店員送一道餐點、一杯茶，飯後請店員結帳。
+  supporting_scene_ids:
+  - s06
+  - s08
+- lemma: お茶
+  reason: 健先指茶的照片，店員再端來茶杯。
+  supporting_scene_ids:
+  - s06
+  - s07
+scenes:
+- id: s01
+  image: images/0575/s01.webp
+  visual_zh_tw: 健入座等候，櫃臺後的店員知道他有訂位。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Restaurant clerk in russet apron and Ken with light olive overshirt.
+    Exactly two photo booklets on shelf: red food menu with plated fish image, blue drinks menu with tea cup image.
+    Same corner table starts with just water glass; then food and drink menus; last shows one fish plate and one
+    tea cup. All menus carry pictures only, no visible names, prices or letters. The clerk is a Japanese woman
+    with a dark low ponytail, an ivory top and a russet apron. Ken is a Japanese man in his early thirties with
+    short black hair, a light olive overshirt and dark trousers. Establish quiet restaurant corner table and rear
+    shelf behind clerk. Ken is seated with one glass of water, clerk listens beside corner table, two booklets
+    visible farther behind. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.'
+  continuity:
+    characters:
+    - clerk
+    - ken
+    location: a quiet lunch restaurant with separated food and drink menus
+    time: early lunch
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - 'Restaurant clerk in russet apron and Ken with light olive overshirt. Exactly two photo booklets on shelf:
+      red food menu with plated fish image, blue drinks menu with tea cup image. Same corner table starts with
+      just water glass; then food and drink menus; last shows one fish plate and one tea cup. All menus carry
+      pictures only, no visible names, prices or letters.'
+    carry_over:
+    - 健入座等候，櫃臺後的店員知道他有訂位。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 予約
+      romaji: Yoyaku
+      reading: よやく
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: した
+      romaji: shita
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: さん
+      romaji: san
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: よやくをしたケンさんがきました。
+    romaji: Yoyaku o shita Ken san ga kimashita.
+    translation_zh_tw: 有訂位的健先生來了。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: テーブル
+      romaji: tēburu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: ケンはテーブルのそばにすわります。
+    romaji: Ken wa tēburu no soba ni suwarimasu.
+    translation_zh_tw: 健坐到餐桌旁。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: てんいんをまちます。
+    romaji: Ten'in o machimasu.
+    translation_zh_tw: 他等店員過來。
+- id: s02
+  image: images/0575/s02.webp
+  visual_zh_tw: 店員走到架前，查看紅、藍兩本菜單。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Restaurant clerk in russet apron and Ken with light olive overshirt.
+    Exactly two photo booklets on shelf: red food menu with plated fish image, blue drinks menu with tea cup image.
+    Same corner table starts with just water glass; then food and drink menus; last shows one fish plate and one
+    tea cup. All menus carry pictures only, no visible names, prices or letters. The clerk is a Japanese woman
+    with a dark low ponytail, an ivory top and a russet apron. Booklet comparison on shelf. Red cover with one
+    fish photo left and blue cover with one tea cup photo right. Clerk in russet apron reaches toward their fronts.
+    Only the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower
+    42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos
+    or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - clerk
+    location: a quiet lunch restaurant with separated food and drink menus
+    time: early lunch
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - 'Restaurant clerk in russet apron and Ken with light olive overshirt. Exactly two photo booklets on shelf:
+      red food menu with plated fish image, blue drinks menu with tea cup image. Same corner table starts with
+      just water glass; then food and drink menus; last shows one fish plate and one tea cup. All menus carry
+      pictures only, no visible names, prices or letters.'
+    carry_over:
+    - 店員走到架前，查看紅、藍兩本菜單。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: てんいんはたなのまえへいきます。
+    romaji: Ten'in wa tana no mae e ikimasu.
+    translation_zh_tw: 店員走到架子前。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あかいメニューとあおいメニューがあります。
+    romaji: Akai menyū to aoi menyū ga arimasu.
+    translation_zh_tw: 有一本紅菜單和一本藍菜單。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: てんいんはふたつをみます。
+    romaji: Ten'in wa futatsu o mimasu.
+    translation_zh_tw: 店員看看這兩本。
+- id: s03
+  image: images/0575/s03.webp
+  visual_zh_tw: 店員並排攤開兩本，紅本是魚料理，藍本是飲料。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Restaurant clerk in russet apron and Ken with light olive overshirt.
+    Exactly two photo booklets on shelf: red food menu with plated fish image, blue drinks menu with tea cup image.
+    Same corner table starts with just water glass; then food and drink menus; last shows one fish plate and one
+    tea cup. All menus carry pictures only, no visible names, prices or letters. The clerk is a Japanese woman
+    with a dark low ponytail, an ivory top and a russet apron. Two open menus flat at same height, red-edged photo
+    booklet with fish and rice photos on left, blue-edged one with tea and coffee photos on right. No visible
+    writing. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - clerk
+    location: a quiet lunch restaurant with separated food and drink menus
+    time: early lunch
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - 'Restaurant clerk in russet apron and Ken with light olive overshirt. Exactly two photo booklets on shelf:
+      red food menu with plated fish image, blue drinks menu with tea cup image. Same corner table starts with
+      just water glass; then food and drink menus; last shows one fish plate and one tea cup. All menus carry
+      pictures only, no visible names, prices or letters.'
+    carry_over:
+    - 店員並排攤開兩本，紅本是魚料理，藍本是飲料。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 料理
+      romaji: ryōri
+      reading: りょうり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あかいメニューはりょうりのメニューです。
+    romaji: Akai menyū wa ryōri no menyū desu.
+    translation_zh_tw: 紅菜單是餐點菜單。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 飲み物
+      romaji: nomimono
+      reading: のみもの
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あおいメニューはのみもののメニューです。
+    romaji: Aoi menyū wa nomimono no menyū desu.
+    translation_zh_tw: 藍菜單是飲料菜單。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 料理
+      romaji: Ryōri
+      reading: りょうり
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 飲み物
+      romaji: nomimono
+      reading: のみもの
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: りょうりものみものもあります。
+    romaji: Ryōri mo nomimono mo arimasu.
+    translation_zh_tw: 餐點和飲料都有。
+- id: s04
+  image: images/0575/s04.webp
+  visual_zh_tw: 店員各拿一本，帶到健的桌邊。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Restaurant clerk in russet apron and Ken with light olive overshirt.
+    Exactly two photo booklets on shelf: red food menu with plated fish image, blue drinks menu with tea cup image.
+    Same corner table starts with just water glass; then food and drink menus; last shows one fish plate and one
+    tea cup. All menus carry pictures only, no visible names, prices or letters. The clerk is a Japanese woman
+    with a dark low ponytail, an ivory top and a russet apron. Ken is a Japanese man in his early thirties with
+    short black hair, a light olive overshirt and dark trousers. Clerk picks up a red and blue book, one in each
+    hand, and arrives beside Ken. Correct book covers remain visible high at torso height. Only the figures named
+    in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - clerk
+    - ken
+    location: a quiet lunch restaurant with separated food and drink menus
+    time: early lunch
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - 'Restaurant clerk in russet apron and Ken with light olive overshirt. Exactly two photo booklets on shelf:
+      red food menu with plated fish image, blue drinks menu with tea cup image. Same corner table starts with
+      just water glass; then food and drink menus; last shows one fish plate and one tea cup. All menus carry
+      pictures only, no visible names, prices or letters.'
+    carry_over:
+    - 店員各拿一本，帶到健的桌邊。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: あかいメニューをひとつとります。
+    romaji: Akai menyū o hitotsu torimasu.
+    translation_zh_tw: 店員拿一本紅菜單。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: あおいメニューもひとつとります。
+    romaji: Aoi menyū mo hitotsu torimasu.
+    translation_zh_tw: 再拿一本藍菜單。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: メニュー
+      romaji: Menyū
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二つ、
+      romaji: futatsu,
+      reading: ふたつ
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: テーブル
+      romaji: tēburu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: メニューをふたつ、ケンのテーブルにもっていきます。
+    romaji: Menyū o futatsu, Ken no tēburu ni motte ikimasu.
+    translation_zh_tw: 她把兩本菜單拿到健的桌邊。
+- id: s05
+  image: images/0575/s05.webp
+  visual_zh_tw: 店員在餐桌上分別放下兩本菜單，健先看紅本。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Restaurant clerk in russet apron and Ken with light olive overshirt.
+    Exactly two photo booklets on shelf: red food menu with plated fish image, blue drinks menu with tea cup image.
+    Same corner table starts with just water glass; then food and drink menus; last shows one fish plate and one
+    tea cup. All menus carry pictures only, no visible names, prices or letters. The clerk is a Japanese woman
+    with a dark low ponytail, an ivory top and a russet apron. Ken is a Japanese man in his early thirties with
+    short black hair, a light olive overshirt and dark trousers. Eye-level at table, clerk lays red booklet near
+    Ken and blue beside it, leaving water separate. Ken opens red volume while clerk waits. Only the figures named
+    in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - clerk
+    - ken
+    location: a quiet lunch restaurant with separated food and drink menus
+    time: early lunch
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - 'Restaurant clerk in russet apron and Ken with light olive overshirt. Exactly two photo booklets on shelf:
+      red food menu with plated fish image, blue drinks menu with tea cup image. Same corner table starts with
+      just water glass; then food and drink menus; last shows one fish plate and one tea cup. All menus carry
+      pictures only, no visible names, prices or letters.'
+    carry_over:
+    - 店員在餐桌上分別放下兩本菜單，健先看紅本。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: テーブル
+      romaji: tēburu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: てんいんはメニューをふたつテーブルにおきます。
+    romaji: Ten'in wa menyū o futatsu tēburu ni okimasu.
+    translation_zh_tw: 店員把兩本菜單放到餐桌上。
+  - id: s05-l02
+    speaker: ken
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: このあかいメニューをみます。
+    romaji: Kono akai menyū o mimasu.
+    translation_zh_tw: 我先看這本紅菜單。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ケンはさかなのしゃしんをみます。
+    romaji: Ken wa sakana no shashin o mimasu.
+    translation_zh_tw: 健看看魚料理的照片。
+- id: s06
+  image: images/0575/s06.webp
+  visual_zh_tw: 健從紅菜單點一份魚料理，再翻藍菜單點一杯茶。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Restaurant clerk in russet apron and Ken with light olive overshirt.
+    Exactly two photo booklets on shelf: red food menu with plated fish image, blue drinks menu with tea cup image.
+    Same corner table starts with just water glass; then food and drink menus; last shows one fish plate and one
+    tea cup. All menus carry pictures only, no visible names, prices or letters. The clerk is a Japanese woman
+    with a dark low ponytail, an ivory top and a russet apron. Ken is a Japanese man in his early thirties with
+    short black hair, a light olive overshirt and dark trousers. Distinct open double menus. Ken first indicated
+    fish dish in red menu, now points at tea photo in blue menu, clerk listening. No other orders or people. Only
+    the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42
+    percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or
+    watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - clerk
+    - ken
+    location: a quiet lunch restaurant with separated food and drink menus
+    time: early lunch
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - 'Restaurant clerk in russet apron and Ken with light olive overshirt. Exactly two photo booklets on shelf:
+      red food menu with plated fish image, blue drinks menu with tea cup image. Same corner table starts with
+      just water glass; then food and drink menus; last shows one fish plate and one tea cup. All menus carry
+      pictures only, no visible names, prices or letters.'
+    carry_over:
+    - 健從紅菜單點一份魚料理，再翻藍菜單點一杯茶。
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: 魚
+      romaji: Sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 料理
+      romaji: ryōri
+      reading: りょうり
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: お願いします。
+      romaji: onegaishimasu.
+      reading: おねがいします
+    spoken: さかなのりょうりをひとつおねがいします。
+    romaji: Sakana no ryōri o hitotsu onegaishimasu.
+    translation_zh_tw: 麻煩您，我要一份魚料理。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: それから、
+      romaji: Sorekara,
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: それから、あおいメニューをみます。
+    romaji: Sorekara, aoi menyū o mimasu.
+    translation_zh_tw: 接著他看藍菜單。
+  - id: s06-l03
+    speaker: ken
+    spans:
+    - text: お茶
+      romaji: Ocha
+      reading: おちゃ
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: お願いします。
+      romaji: onegaishimasu.
+      reading: おねがいします
+    spoken: おちゃもひとつおねがいします。
+    romaji: Ocha mo hitotsu onegaishimasu.
+    translation_zh_tw: 也麻煩您，給我一杯茶。
+- id: s07
+  image: images/0575/s07.webp
+  visual_zh_tw: 兩本菜單移到桌邊，店員送上一份魚料理和一杯茶。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Restaurant clerk in russet apron and Ken with light olive overshirt.
+    Exactly two photo booklets on shelf: red food menu with plated fish image, blue drinks menu with tea cup image.
+    Same corner table starts with just water glass; then food and drink menus; last shows one fish plate and one
+    tea cup. All menus carry pictures only, no visible names, prices or letters. The clerk is a Japanese woman
+    with a dark low ponytail, an ivory top and a russet apron. Ken is a Japanese man in his early thirties with
+    short black hair, a light olive overshirt and dark trousers. One fish plate and one tea cup arrive at table,
+    blue and red menu booklets closed at far edge. Ken looks at dish as clerk releases tea cup. Only the figures
+    named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with
+    full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic
+    anatomically connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - clerk
+    - ken
+    location: a quiet lunch restaurant with separated food and drink menus
+    time: early lunch
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - 'Restaurant clerk in russet apron and Ken with light olive overshirt. Exactly two photo booklets on shelf:
+      red food menu with plated fish image, blue drinks menu with tea cup image. Same corner table starts with
+      just water glass; then food and drink menus; last shows one fish plate and one tea cup. All menus carry
+      pictures only, no visible names, prices or letters.'
+    carry_over:
+    - 兩本菜單移到桌邊，店員送上一份魚料理和一杯茶。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 料理
+      romaji: ryōri
+      reading: りょうり
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: てんいんはさかなのりょうりをもってきます。
+    romaji: Ten'in wa sakana no ryōri o motte kimasu.
+    translation_zh_tw: 店員端來魚料理。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: お茶
+      romaji: Ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: テーブル
+      romaji: tēburu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: おちゃをひとつテーブルにおきます。
+    romaji: Ocha o hitotsu tēburu ni okimasu.
+    translation_zh_tw: 她把一杯茶放到桌上。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 昼ご飯
+      romaji: hirugohan
+      reading: ひるごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べます。
+      romaji: tabemasu.
+      reading: たべます
+    spoken: ケンはひるごはんをたべます。
+    romaji: Ken wa hirugohan o tabemasu.
+    translation_zh_tw: 健吃午餐。
+- id: s08
+  image: images/0575/s08.webp
+  visual_zh_tw: 用餐後，健走到入口請店員結帳。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Restaurant clerk in russet apron and Ken with light olive overshirt.
+    Exactly two photo booklets on shelf: red food menu with plated fish image, blue drinks menu with tea cup image.
+    Same corner table starts with just water glass; then food and drink menus; last shows one fish plate and one
+    tea cup. All menus carry pictures only, no visible names, prices or letters. The clerk is a Japanese woman
+    with a dark low ponytail, an ivory top and a russet apron. Ken is a Japanese man in his early thirties with
+    short black hair, a light olive overshirt and dark trousers. Closing angle from entrance as Ken pays russet-apron
+    clerk at small counter. Mixed covers are back together on shelf farther behind, restaurant palette consistent.
+    Only the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower
+    42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos
+    or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - clerk
+    - ken
+    location: a quiet lunch restaurant with separated food and drink menus
+    time: early lunch
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - 'Restaurant clerk in russet apron and Ken with light olive overshirt. Exactly two photo booklets on shelf:
+      red food menu with plated fish image, blue drinks menu with tea cup image. Same corner table starts with
+      just water glass; then food and drink menus; last shows one fish plate and one tea cup. All menus carry
+      pictures only, no visible names, prices or letters.'
+    carry_over:
+    - 用餐後，健走到入口請店員結帳。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 昼ご飯
+      romaji: hirugohan
+      reading: ひるごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べて、
+      romaji: tabete,
+      reading: たべて
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ほう
+      romaji: hō
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはひるごはんをたべて、いりぐちのほうへいきます。
+    romaji: Ken wa hirugohan o tabete, iriguchi no hō e ikimasu.
+    translation_zh_tw: 健吃完午餐，向入口走去。
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: お会計
+      romaji: Okaikei
+      reading: おかいけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: お願いします。
+      romaji: onegaishimasu.
+      reading: おねがいします
+    spoken: おかいけいをおねがいします。
+    romaji: Okaikei o onegaishimasu.
+    translation_zh_tw: 麻煩您幫我結帳。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: お金
+      romaji: okane
+      reading: おかね
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: ケンはおかねをだします。
+    romaji: Ken wa okane o dashimasu.
+    translation_zh_tw: 健拿出餐費。

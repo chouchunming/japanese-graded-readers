@@ -1,0 +1,1008 @@
+schema_version: 3
+id: 0595
+batch: batch-0060
+level: 0B
+slug: kata-michi-ka-oufuku-ka
+title: 片道ですか、往復ですか
+summary_zh_tw: 旅客在港口詢問船票。售票人員拿出有單向箭頭及來回箭頭的簡圖，讓她分辨單程和來回票。旅客當天還要搭船回來，因此選了來回票，先使用去程那聯。
+speakers:
+- narrator
+vocabulary:
+- surface: 船
+  lemma: 船
+  reading: ふね
+  romaji: fune
+  translation_zh_tw: 船
+  scene_id: s01
+  spans:
+  - text: 船
+    romaji: fune
+    reading: ふね
+- surface: 券
+  lemma: 券
+  reading: けん
+  romaji: ken
+  translation_zh_tw: 船票
+  scene_id: s02
+  spans:
+  - text: 券
+    romaji: ken
+    reading: けん
+- surface: デッキ
+  lemma: デッキ
+  reading: デッキ
+  romaji: dekki
+  translation_zh_tw: 甲板
+  scene_id: s08
+  spans:
+  - text: デッキ
+    romaji: dekki
+- surface: 使います
+  lemma: 使う
+  reading: つかいます
+  romaji: tsukaimasu
+  translation_zh_tw: 使用
+  scene_id: s07
+  spans:
+  - text: 使います
+    romaji: tsukaimasu
+    reading: つかいます
+- surface: 片道
+  lemma: 片道
+  reading: かたみち
+  romaji: katamichi
+  translation_zh_tw: 單程
+  scene_id: s03
+  spans:
+  - text: 片道
+    romaji: katamichi
+    reading: かたみち
+- surface: 往復
+  lemma: 往復
+  reading: おうふく
+  romaji: ōfuku
+  translation_zh_tw: 來回
+  scene_id: s04
+  spans:
+  - text: 往復
+    romaji: ōfuku
+    reading: おうふく
+lexical_exceptions:
+- lemma: 客
+  reason: 同一位拿紫色提袋的旅客來售票口選單程或來回票。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 片道
+  reason: 左邊票種圖只有一支箭頭指向對岸。
+  supporting_scene_ids:
+  - s03
+- lemma: 往復
+  reason: 右邊票種圖兩支相反方向箭頭，最後拿到兩聯船票。
+  supporting_scene_ids:
+  - s04
+  - s06
+- lemma: デッキ
+  reason: 渡輪上可辨認有遮棚和欄杆的乘客甲板。
+  supporting_scene_ids:
+  - s08
+- lemma: 矢印
+  reason: 告示左邊單向、右邊雙向箭頭清楚區隔。
+  supporting_scene_ids:
+  - s03
+  - s04
+- lemma: とき
+  reason: 圖中去回程方向互相對應，兩聯票依登船方向分開使用。
+  supporting_scene_ids:
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: 種類
+  reason: 票種圖上有單程和來回兩個不同選擇。
+  supporting_scene_ids:
+  - s02
+scenes:
+- id: s01
+  image: images/0595/s01.webp
+  visual_zh_tw: 售票窗口旁看得見黃線渡輪，旅客拎著提袋走到櫃檯前。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Small white-painted ticket window looking toward moored ferry with
+    yellow stripe. One display sign on counter with two clear ferry ticket diagrams: one arrow pointing from port
+    to island, two opposed arrows for return trip. Exactly one return booklet issued, consisting of two paired
+    cream stubs. One matching yellow-stripe passenger ferry with shaded deck. Original no brands or imitation
+    signage. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a navy terminal blazer.
+    The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a deep
+    plum tote. Wide ferry terminal inside, clerk stands behind single ticket window. Visitor in cream sweatshirt
+    approaches with plum tote, yellow striped ferry visible out glass behind. One paired-arrow information board
+    set aside on counter. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.'
+  continuity:
+    characters: &id001
+    - clerk
+    - visitor
+    location: ferry terminal ticket counter and boarding gate
+    time: quiet mid-morning
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a navy terminal blazer.
+    - The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a
+      deep plum tote.
+    location_details:
+    - 'Small white-painted ticket window looking toward moored ferry with yellow stripe. One display sign on counter
+      with two clear ferry ticket diagrams: one arrow pointing from port to island, two opposed arrows for return
+      trip. Exactly one return booklet issued, consisting of two paired cream stubs. One matching yellow-stripe
+      passenger ferry with shaded deck. Original no brands or imitation signage.'
+    carry_over:
+    - 售票窗口旁看得見黃線渡輪，旅客拎著提袋走到櫃檯前。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 港
+      romaji: Minato
+      reading: みなと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みなとにふねがあります。
+    romaji: Minato ni fune ga arimasu.
+    translation_zh_tw: 港口有一艘船。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 客
+      romaji: Kyaku
+      reading: きゃく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓口
+      romaji: madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: きゃくはまどぐちのまえにきます。
+    romaji: Kyaku wa madoguchi no mae ni kimasu.
+    translation_zh_tw: 旅客來到售票窗口前。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 話します。
+      romaji: hanashimasu.
+      reading: はなします
+    spoken: てんいんとはなします。
+    romaji: Ten'in to hanashimasu.
+    translation_zh_tw: 她和售票人員交談。
+- id: s02
+  image: images/0595/s02.webp
+  visual_zh_tw: 售票人員把票種圖轉向旅客，旅客低頭看上面的選項。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Small white-painted ticket window looking toward moored ferry with
+    yellow stripe. One display sign on counter with two clear ferry ticket diagrams: one arrow pointing from port
+    to island, two opposed arrows for return trip. Exactly one return booklet issued, consisting of two paired
+    cream stubs. One matching yellow-stripe passenger ferry with shaded deck. Original no brands or imitation
+    signage. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a navy terminal blazer.
+    The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a deep
+    plum tote. Medium across counter, clerk turns one sign toward traveler. Both arrow designs face the same viewer
+    with small matching harbor and opposing shore pictograms, no clutter or writing other than ordinary numerals
+    if needed. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters: *id001
+    location: ferry terminal ticket counter and boarding gate
+    time: quiet mid-morning
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a navy terminal blazer.
+    - The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a
+      deep plum tote.
+    location_details:
+    - 'Small white-painted ticket window looking toward moored ferry with yellow stripe. One display sign on counter
+      with two clear ferry ticket diagrams: one arrow pointing from port to island, two opposed arrows for return
+      trip. Exactly one return booklet issued, consisting of two paired cream stubs. One matching yellow-stripe
+      passenger ferry with shaded deck. Original no brands or imitation signage.'
+    carry_over:
+    - 售票人員把票種圖轉向旅客，旅客低頭看上面的選項。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 客
+      romaji: Kyaku
+      reading: きゃく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 買いたい
+      romaji: kaitai
+      reading: かいたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きゃくはふねのけんをかいたいです。
+    romaji: Kyaku wa fune no ken o kaitai desu.
+    translation_zh_tw: 旅客想買船票。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見せます。
+      romaji: misemasu.
+      reading: みせます
+    spoken: てんいんはえをみせます。
+    romaji: Ten'in wa e o misemasu.
+    translation_zh_tw: 售票人員把簡圖給她看。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 券
+      romaji: Ken
+      reading: けん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 種類
+      romaji: shurui
+      reading: しゅるい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: けんのしゅるいはふたつです。
+    romaji: Ken no shurui wa futatsu desu.
+    translation_zh_tw: 船票有兩種。
+- id: s03
+  image: images/0595/s03.webp
+  visual_zh_tw: 售票人員指著簡圖左方的單向箭頭，說明這是單程票。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Small white-painted ticket window looking toward moored ferry with
+    yellow stripe. One display sign on counter with two clear ferry ticket diagrams: one arrow pointing from port
+    to island, two opposed arrows for return trip. Exactly one return booklet issued, consisting of two paired
+    cream stubs. One matching yellow-stripe passenger ferry with shaded deck. Original no brands or imitation
+    signage. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a navy terminal blazer.
+    The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a deep
+    plum tote. Close natural desk view, clerk indicates single rightward arrow in left diagram. Two harbor dots
+    are linked only once. Visitor’s plum tote resting at her side, not covering the diagram. Only the figures
+    named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with
+    full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic
+    anatomically connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters: *id001
+    location: ferry terminal ticket counter and boarding gate
+    time: quiet mid-morning
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a navy terminal blazer.
+    - The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a
+      deep plum tote.
+    location_details:
+    - 'Small white-painted ticket window looking toward moored ferry with yellow stripe. One display sign on counter
+      with two clear ferry ticket diagrams: one arrow pointing from port to island, two opposed arrows for return
+      trip. Exactly one return booklet issued, consisting of two paired cream stubs. One matching yellow-stripe
+      passenger ferry with shaded deck. Original no brands or imitation signage.'
+    carry_over:
+    - 售票人員指著簡圖左方的單向箭頭，說明這是單程票。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見せます。
+      romaji: misemasu.
+      reading: みせます
+    spoken: てんいんはひだりのえをみせます。
+    romaji: Ten'in wa hidari no e o misemasu.
+    translation_zh_tw: 售票人員指出左邊的圖。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 矢印
+      romaji: Yajirushi
+      reading: やじるし
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: やじるしはひとつです。
+    romaji: Yajirushi wa hitotsu desu.
+    translation_zh_tw: 這邊只有一支箭頭。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: これは
+      romaji: Koreha
+      space_after: true
+    - text: 片道
+      romaji: katamichi
+      reading: かたみち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: これはかたみちのけんです。
+    romaji: Koreha katamichi no ken desu.
+    translation_zh_tw: 這是單程票。
+- id: s04
+  image: images/0595/s04.webp
+  visual_zh_tw: 售票人員指向右邊兩支相反方向的箭頭，旅客懂了這是來回票。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Small white-painted ticket window looking toward moored ferry with
+    yellow stripe. One display sign on counter with two clear ferry ticket diagrams: one arrow pointing from port
+    to island, two opposed arrows for return trip. Exactly one return booklet issued, consisting of two paired
+    cream stubs. One matching yellow-stripe passenger ferry with shaded deck. Original no brands or imitation
+    signage. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a navy terminal blazer.
+    The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a deep
+    plum tote. Close on right diagram of same single sign. Two contrasted opposed arrows connect same harbor dots,
+    clerk points to return arrow. Visitor tracks the demonstration, no printed tickets yet. Only the figures named
+    in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters: *id001
+    location: ferry terminal ticket counter and boarding gate
+    time: quiet mid-morning
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a navy terminal blazer.
+    - The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a
+      deep plum tote.
+    location_details:
+    - 'Small white-painted ticket window looking toward moored ferry with yellow stripe. One display sign on counter
+      with two clear ferry ticket diagrams: one arrow pointing from port to island, two opposed arrows for return
+      trip. Exactly one return booklet issued, consisting of two paired cream stubs. One matching yellow-stripe
+      passenger ferry with shaded deck. Original no brands or imitation signage.'
+    carry_over:
+    - 售票人員指向右邊兩支相反方向的箭頭，旅客懂了這是來回票。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 矢印
+      romaji: yajirushi
+      reading: やじるし
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みぎのえにはやじるしがふたつあります。
+    romaji: Migi no e ni wa yajirushi ga futatsu arimasu.
+    translation_zh_tw: 右邊圖上有兩支箭頭。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: これは
+      romaji: Koreha
+      space_after: true
+    - text: 往復
+      romaji: ōfuku
+      reading: おうふく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: これはおうふくのけんです。
+    romaji: Koreha ōfuku no ken desu.
+    translation_zh_tw: 這是來回票。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 行く
+      romaji: Iku
+      reading: いく
+      space_after: true
+    - text: とき
+      romaji: toki
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 帰る
+      romaji: kaeru
+      reading: かえる
+      space_after: true
+    - text: とき
+      romaji: toki
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+    spoken: いくときとかえるときにつかいます。
+    romaji: Iku toki to kaeru toki ni tsukaimasu.
+    translation_zh_tw: 去程和回程各會用到。
+- id: s05
+  image: images/0595/s05.webp
+  visual_zh_tw: 旅客用票種圖比較兩種票，指向雙箭頭的來回票。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Small white-painted ticket window looking toward moored ferry with
+    yellow stripe. One display sign on counter with two clear ferry ticket diagrams: one arrow pointing from port
+    to island, two opposed arrows for return trip. Exactly one return booklet issued, consisting of two paired
+    cream stubs. One matching yellow-stripe passenger ferry with shaded deck. Original no brands or imitation
+    signage. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a navy terminal blazer.
+    The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a deep
+    plum tote. Two-shot showing visitor’s own connected index finger pointing to the double-arrow column. Clerk
+    watches, small ticket printer ready and space clear, no additional signs. Only the figures named in this shot
+    appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural
+    foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters: *id001
+    location: ferry terminal ticket counter and boarding gate
+    time: quiet mid-morning
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a navy terminal blazer.
+    - The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a
+      deep plum tote.
+    location_details:
+    - 'Small white-painted ticket window looking toward moored ferry with yellow stripe. One display sign on counter
+      with two clear ferry ticket diagrams: one arrow pointing from port to island, two opposed arrows for return
+      trip. Exactly one return booklet issued, consisting of two paired cream stubs. One matching yellow-stripe
+      passenger ferry with shaded deck. Original no brands or imitation signage.'
+    carry_over:
+    - 旅客用票種圖比較兩種票，指向雙箭頭的來回票。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 客
+      romaji: Kyaku
+      reading: きゃく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選びます。
+      romaji: erabimasu.
+      reading: えらびます
+    spoken: きゃくはえでけんをえらびます。
+    romaji: Kyaku wa e de ken o erabimasu.
+    translation_zh_tw: 旅客看圖選船票。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 今日、
+      romaji: Kyō,
+      reading: きょう
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 戻ります。
+      romaji: modorimasu.
+      reading: もどります
+    spoken: きょう、ここにもどります。
+    romaji: Kyō, koko ni modorimasu.
+    translation_zh_tw: 我今天會回到這裡。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: みぎのけんをください。
+    romaji: Migi no ken o kudasai.
+    translation_zh_tw: 請給我右邊這種票。
+- id: s06
+  image: images/0595/s06.webp
+  visual_zh_tw: 售票人員把一組有兩聯的來回票放上櫃檯，指出去程與回程各用一聯。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Small white-painted ticket window looking toward moored ferry with
+    yellow stripe. One display sign on counter with two clear ferry ticket diagrams: one arrow pointing from port
+    to island, two opposed arrows for return trip. Exactly one return booklet issued, consisting of two paired
+    cream stubs. One matching yellow-stripe passenger ferry with shaded deck. Original no brands or imitation
+    signage. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a navy terminal blazer.
+    The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a deep
+    plum tote. Close on single return booklet with two linked cream stubs laid flat. Clerk points to the outgoing
+    stub marked with right arrow while visitor takes booklet by its short edge. Only the figures named in this
+    shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters: *id001
+    location: ferry terminal ticket counter and boarding gate
+    time: quiet mid-morning
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a navy terminal blazer.
+    - The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a
+      deep plum tote.
+    location_details:
+    - 'Small white-painted ticket window looking toward moored ferry with yellow stripe. One display sign on counter
+      with two clear ferry ticket diagrams: one arrow pointing from port to island, two opposed arrows for return
+      trip. Exactly one return booklet issued, consisting of two paired cream stubs. One matching yellow-stripe
+      passenger ferry with shaded deck. Original no brands or imitation signage.'
+    carry_over:
+    - 售票人員把一組有兩聯的來回票放上櫃檯，指出去程與回程各用一聯。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 往復
+      romaji: ōfuku
+      reading: おうふく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: てんいんはおうふくのけんをだします。
+    romaji: Ten'in wa ōfuku no ken o dashimasu.
+    translation_zh_tw: 售票人員拿出來回票。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 行く
+      romaji: Iku
+      reading: いく
+      space_after: true
+    - text: とき
+      romaji: toki
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 帰る
+      romaji: kaeru
+      reading: かえる
+      space_after: true
+    - text: とき
+      romaji: toki
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いくときのけんとかえるときのけんがあります。
+    romaji: Iku toki no ken to kaeru toki no ken ga arimasu.
+    translation_zh_tw: 一聯是去程票，一聯是回程票。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 客
+      romaji: Kyaku
+      reading: きゃく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: きゃくはけんをとります。
+    romaji: Kyaku wa ken o torimasu.
+    translation_zh_tw: 旅客收下船票。
+- id: s07
+  image: images/0595/s07.webp
+  visual_zh_tw: 旅客走到登船口，出示有去程箭頭的那一聯。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Small white-painted ticket window looking toward moored ferry with
+    yellow stripe. One display sign on counter with two clear ferry ticket diagrams: one arrow pointing from port
+    to island, two opposed arrows for return trip. Exactly one return booklet issued, consisting of two paired
+    cream stubs. One matching yellow-stripe passenger ferry with shaded deck. Original no brands or imitation
+    signage. The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers
+    and a deep plum tote. The ferry attendant is a Japanese man with short neat hair and a navy ferry uniform
+    with no logos. Side view at partly glazed ferry gate, traveler shows outbound stub with rightward arrow distinct
+    and visible. Return stub remains held against her plum tote, no ticket duplicates. Only the figures named
+    in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically
+    connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - visitor
+    - staff
+    location: ferry terminal ticket counter and boarding gate
+    time: quiet mid-morning
+    character_details:
+    - The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a
+      deep plum tote.
+    - The ferry attendant is a Japanese man with short neat hair and a navy ferry uniform with no logos.
+    location_details:
+    - 'Small white-painted ticket window looking toward moored ferry with yellow stripe. One display sign on counter
+      with two clear ferry ticket diagrams: one arrow pointing from port to island, two opposed arrows for return
+      trip. Exactly one return booklet issued, consisting of two paired cream stubs. One matching yellow-stripe
+      passenger ferry with shaded deck. Original no brands or imitation signage.'
+    carry_over:
+    - 旅客走到登船口，出示有去程箭頭的那一聯。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 客
+      romaji: Kyaku
+      reading: きゃく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: きゃくはふねのいりぐちにいきます。
+    romaji: Kyaku wa fune no iriguchi ni ikimasu.
+    translation_zh_tw: 旅客走到登船入口。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 行く
+      romaji: Iku
+      reading: いく
+      space_after: true
+    - text: とき
+      romaji: toki
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+    spoken: いくときのけんをつかいます。
+    romaji: Iku toki no ken o tsukaimasu.
+    translation_zh_tw: 她使用去程的船票。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 帰る
+      romaji: Kaeru
+      reading: かえる
+      space_after: true
+    - text: とき
+      romaji: toki
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: かえるときのけんはかばんにいれます。
+    romaji: Kaeru toki no ken wa kaban ni iremasu.
+    translation_zh_tw: 她把回程票收進提袋。
+- id: s08
+  image: images/0595/s08.webp
+  visual_zh_tw: 旅客登船走到有遮棚的甲板，回程票已經收好。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Small white-painted ticket window looking toward moored ferry with
+    yellow stripe. One display sign on counter with two clear ferry ticket diagrams: one arrow pointing from port
+    to island, two opposed arrows for return trip. Exactly one return booklet issued, consisting of two paired
+    cream stubs. One matching yellow-stripe passenger ferry with shaded deck. Original no brands or imitation
+    signage. The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers
+    and a deep plum tote. Calm closing ferry deck at yellow stripe, traveler on deck with small plum tote closed.
+    A modest rail and seating offers open vista, still moored safe gangway receding to terminal. Only the figures
+    named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with
+    full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Realistic
+    anatomically connected limbs, two attached arms and two hands per person.'
+  continuity:
+    characters:
+    - visitor
+    location: ferry terminal ticket counter and boarding gate
+    time: quiet mid-morning
+    character_details:
+    - The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a
+      deep plum tote.
+    location_details:
+    - 'Small white-painted ticket window looking toward moored ferry with yellow stripe. One display sign on counter
+      with two clear ferry ticket diagrams: one arrow pointing from port to island, two opposed arrows for return
+      trip. Exactly one return booklet issued, consisting of two paired cream stubs. One matching yellow-stripe
+      passenger ferry with shaded deck. Original no brands or imitation signage.'
+    carry_over:
+    - 旅客登船走到有遮棚的甲板，回程票已經收好。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 客
+      romaji: Kyaku
+      reading: きゃく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗りました。
+      romaji: norimashita.
+      reading: のりました
+    spoken: きゃくはふねにのりました。
+    romaji: Kyaku wa fune ni norimashita.
+    translation_zh_tw: 旅客上船了。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: デッキ
+      romaji: Dekki
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 海
+      romaji: umi
+      reading: うみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: デッキでうみをみます。
+    romaji: Dekki de umi o mimasu.
+    translation_zh_tw: 她在甲板上看海。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: かばん
+      romaji: Kaban
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 帰る
+      romaji: kaeru
+      reading: かえる
+      space_after: true
+    - text: とき
+      romaji: toki
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: かばんのなかにかえるときのけんがあります。
+    romaji: Kaban no naka ni kaeru toki no ken ga arimasu.
+    translation_zh_tw: 回程票在提袋裡。

@@ -1,0 +1,977 @@
+schema_version: 3
+id: 0598
+batch: batch-0060
+level: 0B
+slug: eki-kara-minato-made-basu-de
+title: 駅から 港まで バスで 行きます
+summary_zh_tw: 健從車站搭公車到港口買船票，和朋友約在候船區的海邊窗旁等。碰面後，他們從長窗前走到驗票入口，再一起登船。
+speakers:
+- narrator
+- ken
+vocabulary:
+- surface: 船
+  lemma: 船
+  reading: ふね
+  romaji: fune
+  translation_zh_tw: 船
+  scene_id: s03
+  spans:
+  - text: 船
+    romaji: fune
+    reading: ふね
+- surface: 券
+  lemma: 券
+  reading: けん
+  romaji: ken
+  translation_zh_tw: 船票
+  scene_id: s04
+  spans:
+  - text: 券
+    romaji: ken
+    reading: けん
+- surface: デッキ
+  lemma: デッキ
+  reading: デッキ
+  romaji: dekki
+  translation_zh_tw: 甲板
+  scene_id: s08
+  spans:
+  - text: デッキ
+    romaji: dekki
+- surface: 使います
+  lemma: 使う
+  reading: つかいます
+  romaji: tsukaimasu
+  translation_zh_tw: 使用
+  scene_id: s07
+  spans:
+  - text: 使います
+    romaji: tsukaimasu
+    reading: つかいます
+- surface: 駅
+  lemma: 駅
+  reading: えき
+  romaji: eki
+  translation_zh_tw: 車站
+  scene_id: s01
+  spans:
+  - text: 駅
+    romaji: eki
+    reading: えき
+- surface: 港
+  lemma: 港
+  reading: みなと
+  romaji: minato
+  translation_zh_tw: 港口
+  scene_id: s02
+  spans:
+  - text: 港
+    romaji: minato
+    reading: みなと
+lexical_exceptions:
+- lemma: デッキ
+  reason: 健與朋友登船後站在有欄杆的乘客甲板。
+  supporting_scene_ids:
+  - s08
+- lemma: 友だち
+  reason: 穿米色上衣的同行朋友到有海景的長窗前會合。
+  supporting_scene_ids:
+  - s06
+  - s07
+  - s08
+- lemma: バス停
+  reason: 車站前有獨立圓形站牌，同一班公車從這裡出發。
+  supporting_scene_ids:
+  - s01
+- lemma: 着く
+  reason: 原本在車站的健搭藍線公車抵達港口，從車門下來。
+  supporting_scene_ids:
+  - s03
+scenes:
+- id: s01
+  image: images/0598/s01.webp
+  visual_zh_tw: 健在車站外等公車，指示牌上的小船圖案畫在公車站牌下。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken wears dark-olive overshirt with burnt-orange backpack. One local
+    cream bus with blue stripe connects station forecourt to harbor terminal stop. Ticket is one pale small ferry
+    slip printed with simple vessel pictogram. Large sea-facing waiting-room window is distinct from the street-facing
+    doors. One outdoor moored navy-striped ferry. Friend with cream top and plum tote appears only from scene
+    6. Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+    dark trousers and a burnt-orange backpack. Establishing at railway-station forecourt, orange-backpack Ken
+    waits by round blue-and-white bus stop sign with basic ferry pictogram below it. Clear walkway, bus not yet
+    arrived. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: train-to-ferry bus route and ferry waiting hall
+    time: mid-morning before sailing
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken wears dark-olive overshirt with burnt-orange backpack. One local cream bus with blue stripe connects
+      station forecourt to harbor terminal stop. Ticket is one pale small ferry slip printed with simple vessel
+      pictogram. Large sea-facing waiting-room window is distinct from the street-facing doors. One outdoor moored
+      navy-striped ferry. Friend with cream top and plum tote appears only from scene 6.
+    carry_over:
+    - 健在車站外等公車，指示牌上的小船圖案畫在公車站牌下。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ケンはえきにきました。
+    romaji: Ken wa eki ni kimashita.
+    translation_zh_tw: 健來到車站。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 駅
+      romaji: Eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: バス停
+      romaji: basutei
+      reading: ばすてい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: えきのまえにばすていがあります。
+    romaji: Eki no mae ni basutei ga arimasu.
+    translation_zh_tw: 車站前有一個公車站牌。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: ケンはここでバスをまちます。
+    romaji: Ken wa koko de basu o machimasu.
+    translation_zh_tw: 健在這裡等公車。
+- id: s02
+  image: images/0598/s02.webp
+  visual_zh_tw: 藍線公車停到站牌旁，健上車前看一眼車頭的小船圖案。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken wears dark-olive overshirt with burnt-orange backpack. One local
+    cream bus with blue stripe connects station forecourt to harbor terminal stop. Ticket is one pale small ferry
+    slip printed with simple vessel pictogram. Large sea-facing waiting-room window is distinct from the street-facing
+    doors. One outdoor moored navy-striped ferry. Friend with cream top and plum tote appears only from scene
+    6. Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+    dark trousers and a burnt-orange backpack. Low view of one cream bus with blue stripe stopped at round sign,
+    its glass front includes an unobtrusive ferry silhouette. Ken steps aboard from settled door, orange backpack
+    visible. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: train-to-ferry bus route and ferry waiting hall
+    time: mid-morning before sailing
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken wears dark-olive overshirt with burnt-orange backpack. One local cream bus with blue stripe connects
+      station forecourt to harbor terminal stop. Ticket is one pale small ferry slip printed with simple vessel
+      pictogram. Large sea-facing waiting-room window is distinct from the street-facing doors. One outdoor moored
+      navy-striped ferry. Friend with cream top and plum tote appears only from scene 6.
+    carry_over:
+    - 藍線公車停到站牌旁，健上車前看一眼車頭的小船圖案。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: バス
+      romaji: Basu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: バスがきました。
+    romaji: Basu ga kimashita.
+    translation_zh_tw: 公車來了。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 港
+      romaji: minato
+      reading: みなと
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはえきからみなとまでバスでいきます。
+    romaji: Ken wa eki kara minato made basu de ikimasu.
+    translation_zh_tw: 健從車站搭公車到港口。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まえにふねのえがあります。
+    romaji: Mae ni fune no e ga arimasu.
+    translation_zh_tw: 車頭有小船的圖案。
+- id: s03
+  image: images/0598/s03.webp
+  visual_zh_tw: 健在港口下車，從停靠站就能看見藍線渡輪。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken wears dark-olive overshirt with burnt-orange backpack. One local
+    cream bus with blue stripe connects station forecourt to harbor terminal stop. Ticket is one pale small ferry
+    slip printed with simple vessel pictogram. Large sea-facing waiting-room window is distinct from the street-facing
+    doors. One outdoor moored navy-striped ferry. Friend with cream top and plum tote appears only from scene
+    6. Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+    dark trousers and a burnt-orange backpack. Contrast destination view, same cream bus with blue stripe stopped
+    near small harbor building. Ken steps away from bus door toward terminal, navy-striped ferry seen at dock
+    across road. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per
+    person.
+  continuity:
+    characters:
+    - ken
+    location: train-to-ferry bus route and ferry waiting hall
+    time: mid-morning before sailing
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken wears dark-olive overshirt with burnt-orange backpack. One local cream bus with blue stripe connects
+      station forecourt to harbor terminal stop. Ticket is one pale small ferry slip printed with simple vessel
+      pictogram. Large sea-facing waiting-room window is distinct from the street-facing doors. One outdoor moored
+      navy-striped ferry. Friend with cream top and plum tote appears only from scene 6.
+    carry_over:
+    - 健在港口下車，從停靠站就能看見藍線渡輪。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 港
+      romaji: minato
+      reading: みなと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 着きました。
+      romaji: tsukimashita.
+      reading: つきました
+    spoken: ケンはみなとにつきました。
+    romaji: Ken wa minato ni tsukimashita.
+    translation_zh_tw: 健抵達港口。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: バス
+      romaji: Basu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 降ります。
+      romaji: orimasu.
+      reading: おります
+    spoken: バスをおります。
+    romaji: Basu o orimasu.
+    translation_zh_tw: 他下了公車。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: まえにふねがみえます。
+    romaji: Mae ni fune ga miemasu.
+    translation_zh_tw: 前方看得到渡輪。
+- id: s04
+  image: images/0598/s04.webp
+  visual_zh_tw: 健到售票窗口買船票，順便看了一下登船入口的方向。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken wears dark-olive overshirt with burnt-orange backpack. One local
+    cream bus with blue stripe connects station forecourt to harbor terminal stop. Ticket is one pale small ferry
+    slip printed with simple vessel pictogram. Large sea-facing waiting-room window is distinct from the street-facing
+    doors. One outdoor moored navy-striped ferry. Friend with cream top and plum tote appears only from scene
+    6. Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+    dark trousers and a burnt-orange backpack. The ferry attendant is a Japanese man with short neat hair and
+    a navy ferry uniform with no logos. Inside modest terminal at window, attendant hands Ken his one pale ferry
+    ticket. Simple navy direction arrow beside the window points from counter to boarding corridor. Ocean elsewhere
+    visible through big pane. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters:
+    - ken
+    - staff
+    location: train-to-ferry bus route and ferry waiting hall
+    time: mid-morning before sailing
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    - The ferry attendant is a Japanese man with short neat hair and a navy ferry uniform with no logos.
+    location_details:
+    - Ken wears dark-olive overshirt with burnt-orange backpack. One local cream bus with blue stripe connects
+      station forecourt to harbor terminal stop. Ticket is one pale small ferry slip printed with simple vessel
+      pictogram. Large sea-facing waiting-room window is distinct from the street-facing doors. One outdoor moored
+      navy-striped ferry. Friend with cream top and plum tote appears only from scene 6.
+    carry_over:
+    - 健到售票窗口買船票，順便看了一下登船入口的方向。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓口
+      romaji: madoguchi
+      reading: まどぐち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはまどぐちにいきます。
+    romaji: Ken wa madoguchi ni ikimasu.
+    translation_zh_tw: 健走向售票窗口。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 船
+      romaji: Fune
+      reading: ふね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一枚
+      romaji: ichimai
+      reading: いちまい
+      space_after: true
+    - text: 買います。
+      romaji: kaimasu.
+      reading: かいます
+    spoken: ふねのけんをいちまいかいます。
+    romaji: Fune no ken o ichimai kaimasu.
+    translation_zh_tw: 他買了一張船票。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 入口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: いりぐちのほうをみます。
+    romaji: Iriguchi no hō o mimasu.
+    translation_zh_tw: 他看看登船入口在哪個方向。
+- id: s05
+  image: images/0598/s05.webp
+  visual_zh_tw: 健在朝海的大窗旁打電話，約朋友在這裡碰面。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken wears dark-olive overshirt with burnt-orange backpack. One local
+    cream bus with blue stripe connects station forecourt to harbor terminal stop. Ticket is one pale small ferry
+    slip printed with simple vessel pictogram. Large sea-facing waiting-room window is distinct from the street-facing
+    doors. One outdoor moored navy-striped ferry. Friend with cream top and plum tote appears only from scene
+    6. Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+    dark trousers and a burnt-orange backpack. Medium side angle by tall sea-facing window, Ken holding one phone
+    near his ear, moored navy ferry through glass. Empty small bench below same window marks meeting point. Only
+    the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42
+    percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or
+    watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    location: train-to-ferry bus route and ferry waiting hall
+    time: mid-morning before sailing
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    location_details:
+    - Ken wears dark-olive overshirt with burnt-orange backpack. One local cream bus with blue stripe connects
+      station forecourt to harbor terminal stop. Ticket is one pale small ferry slip printed with simple vessel
+      pictogram. Large sea-facing waiting-room window is distinct from the street-facing doors. One outdoor moored
+      navy-striped ferry. Friend with cream top and plum tote appears only from scene 6.
+    carry_over:
+    - 健在朝海的大窗旁打電話，約朋友在這裡碰面。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 海
+      romaji: umi
+      reading: うみ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見える
+      romaji: mieru
+      reading: みえる
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはうみがみえるまどへいきます。
+    romaji: Ken wa umi ga mieru mado e ikimasu.
+    translation_zh_tw: 健走到看得見海的窗邊。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 友だち
+      romaji: Tomodachi
+      reading: ともだち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 電話
+      romaji: denwa
+      reading: でんわ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: ともだちにでんわをします。
+    romaji: Tomodachi ni denwa o shimasu.
+    translation_zh_tw: 他打電話給朋友。
+  - id: s05-l03
+    speaker: ken
+    spans:
+    - text: 海
+      romaji: Umi
+      reading: うみ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見える
+      romaji: mieru
+      reading: みえる
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: うみがみえるまどのそばでまちます。
+    romaji: Umi ga mieru mado no soba de machimasu.
+    translation_zh_tw: 我在看得到海的窗邊等。
+- id: s06
+  image: images/0598/s06.webp
+  visual_zh_tw: 朋友拿著自己的船票走到海景窗前，健陪她一起往入口走。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken wears dark-olive overshirt with burnt-orange backpack. One local
+    cream bus with blue stripe connects station forecourt to harbor terminal stop. Ticket is one pale small ferry
+    slip printed with simple vessel pictogram. Large sea-facing waiting-room window is distinct from the street-facing
+    doors. One outdoor moored navy-striped ferry. Friend with cream top and plum tote appears only from scene
+    6. Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+    dark trousers and a burnt-orange backpack. The adult visitor is a Japanese woman with tied-back dark hair,
+    a cream sweatshirt, gray trousers and a deep plum tote. Friend in cream top with a separate ticket arrives
+    by same sea window; Ken stands with ticket and orange backpack. Right corridor leads to the ferry boarding
+    gate, visible far end. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters:
+    - ken
+    - visitor
+    location: train-to-ferry bus route and ferry waiting hall
+    time: mid-morning before sailing
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    - The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a
+      deep plum tote.
+    location_details:
+    - Ken wears dark-olive overshirt with burnt-orange backpack. One local cream bus with blue stripe connects
+      station forecourt to harbor terminal stop. Ticket is one pale small ferry slip printed with simple vessel
+      pictogram. Large sea-facing waiting-room window is distinct from the street-facing doors. One outdoor moored
+      navy-striped ferry. Friend with cream top and plum tote appears only from scene 6.
+    carry_over:
+    - 朋友拿著自己的船票走到海景窗前，健陪她一起往入口走。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 友だち
+      romaji: Tomodachi
+      reading: ともだち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: ともだちがまどのそばにきます。
+    romaji: Tomodachi ga mado no soba ni kimasu.
+    translation_zh_tw: 朋友來到窗邊。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 友だち
+      romaji: Tomodachi
+      reading: ともだち
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ともだちもけんをもっています。
+    romaji: Tomodachi mo ken o motte imasu.
+    translation_zh_tw: 朋友也拿著船票。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ふたりはまどのそばからいりぐちまであるきます。
+    romaji: Futari wa mado no soba kara iriguchi made arukimasu.
+    translation_zh_tw: 兩人從窗邊走到登船入口。
+- id: s07
+  image: images/0598/s07.webp
+  visual_zh_tw: 健和朋友站在登船入口前，各自出示船票。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken wears dark-olive overshirt with burnt-orange backpack. One local
+    cream bus with blue stripe connects station forecourt to harbor terminal stop. Ticket is one pale small ferry
+    slip printed with simple vessel pictogram. Large sea-facing waiting-room window is distinct from the street-facing
+    doors. One outdoor moored navy-striped ferry. Friend with cream top and plum tote appears only from scene
+    6. Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+    dark trousers and a burnt-orange backpack. The adult visitor is a Japanese woman with tied-back dark hair,
+    a cream sweatshirt, gray trousers and a deep plum tote. The ferry attendant is a Japanese man with short neat
+    hair and a navy ferry uniform with no logos. Boarding gate medium view, attendant checks original pale ticket
+    held by Ken. Friend waits with her own separate ticket. Fully attached gangway and stationary navy ferry beyond.
+    Only the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower
+    42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos
+    or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - ken
+    - visitor
+    - staff
+    location: train-to-ferry bus route and ferry waiting hall
+    time: mid-morning before sailing
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    - The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a
+      deep plum tote.
+    - The ferry attendant is a Japanese man with short neat hair and a navy ferry uniform with no logos.
+    location_details:
+    - Ken wears dark-olive overshirt with burnt-orange backpack. One local cream bus with blue stripe connects
+      station forecourt to harbor terminal stop. Ticket is one pale small ferry slip printed with simple vessel
+      pictogram. Large sea-facing waiting-room window is distinct from the street-facing doors. One outdoor moored
+      navy-striped ferry. Friend with cream top and plum tote appears only from scene 6.
+    carry_over:
+    - 健和朋友站在登船入口前，各自出示船票。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 着きました。
+      romaji: tsukimashita.
+      reading: つきました
+    spoken: ふたりはいりぐちにつきました。
+    romaji: Futari wa iriguchi ni tsukimashita.
+    translation_zh_tw: 兩人到了登船入口。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 券
+      romaji: ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+    spoken: ここでけんをつかいます。
+    romaji: Koko de ken o tsukaimasu.
+    translation_zh_tw: 在這裡使用船票。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 券
+      romaji: Ken
+      reading: けん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見せて、
+      romaji: misete,
+      reading: みせて
+      space_after: true
+    - text: 船
+      romaji: fune
+      reading: ふね
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗ります。
+      romaji: norimasu.
+      reading: のります
+    spoken: けんをみせて、ふねにのります。
+    romaji: Ken o misete, fune ni norimasu.
+    translation_zh_tw: 兩人出示船票後登船。
+- id: s08
+  image: images/0598/s08.webp
+  visual_zh_tw: 健和朋友站在乘客甲板上往回看，剛才等候的大窗就在碼頭建築上。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Ken wears dark-olive overshirt with burnt-orange backpack. One local
+    cream bus with blue stripe connects station forecourt to harbor terminal stop. Ticket is one pale small ferry
+    slip printed with simple vessel pictogram. Large sea-facing waiting-room window is distinct from the street-facing
+    doors. One outdoor moored navy-striped ferry. Friend with cream top and plum tote appears only from scene
+    6. Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+    dark trousers and a burnt-orange backpack. The adult visitor is a Japanese woman with tied-back dark hair,
+    a cream sweatshirt, gray trousers and a deep plum tote. Closing from stationary ferry passenger deck with
+    full blue railing, both turn back at one distinct big sea-facing terminal window. It is clearly recognizable
+    from previous waiting scene. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.
+  continuity:
+    characters:
+    - ken
+    - visitor
+    location: train-to-ferry bus route and ferry waiting hall
+    time: mid-morning before sailing
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive overshirt,
+      dark trousers and a burnt-orange backpack.
+    - The adult visitor is a Japanese woman with tied-back dark hair, a cream sweatshirt, gray trousers and a
+      deep plum tote.
+    location_details:
+    - Ken wears dark-olive overshirt with burnt-orange backpack. One local cream bus with blue stripe connects
+      station forecourt to harbor terminal stop. Ticket is one pale small ferry slip printed with simple vessel
+      pictogram. Large sea-facing waiting-room window is distinct from the street-facing doors. One outdoor moored
+      navy-striped ferry. Friend with cream top and plum tote appears only from scene 6.
+    carry_over:
+    - 健和朋友站在乘客甲板上往回看，剛才等候的大窗就在碼頭建築上。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 友だち
+      romaji: tomodachi
+      reading: ともだち
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: デッキ
+      romaji: dekki
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンとともだちはデッキへいきます。
+    romaji: Ken to tomodachi wa dekki e ikimasu.
+    translation_zh_tw: 健和朋友走到甲板。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: デッキ
+      romaji: Dekki
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: デッキからおおきいまどがみえます。
+    romaji: Dekki kara ōkii mado ga miemasu.
+    translation_zh_tw: 從甲板可以看見那扇大窗。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あの
+      romaji: ano
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待ちました。
+      romaji: machimashita.
+      reading: まちました
+    spoken: ケンはあのまどのそばでまちました。
+    romaji: Ken wa ano mado no soba de machimashita.
+    translation_zh_tw: 健先前就是在那扇窗旁等的。

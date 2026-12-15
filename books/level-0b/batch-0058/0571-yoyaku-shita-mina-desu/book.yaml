@@ -1,0 +1,946 @@
+schema_version: 3
+id: '0571'
+batch: batch-0058
+level: 0B
+slug: yoyaku-shita-mina-desu
+title: 予約した ミナです
+summary_zh_tw: 米娜按訂位時間到餐廳，向店員報上名字，在入口椅子上等。店員確認後帶她到窗邊，她坐下看菜單、用餐，再去結帳。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 予約
+  lemma: 予約
+  reading: よやく
+  romaji: yoyaku
+  translation_zh_tw: 訂位
+  scene_id: s01
+  spans:
+  - text: 予約
+    romaji: yoyaku
+    reading: よやく
+- surface: メニュー
+  lemma: メニュー
+  reading: メニュー
+  romaji: menyū
+  translation_zh_tw: 菜單
+  scene_id: s05
+  spans:
+  - text: メニュー
+    romaji: menyū
+- surface: 会計
+  lemma: 会計
+  reading: かいけい
+  romaji: kaikei
+  translation_zh_tw: 結帳
+  scene_id: s08
+  spans:
+  - text: 会計
+    romaji: kaikei
+    reading: かいけい
+- surface: 待ちます
+  lemma: 待つ
+  reading: まちます
+  romaji: machimasu
+  translation_zh_tw: 等候
+  scene_id: s04
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+- surface: 名前
+  lemma: 名前
+  reading: なまえ
+  romaji: namae
+  translation_zh_tw: 名字
+  scene_id: s02
+  spans:
+  - text: 名前
+    romaji: namae
+    reading: なまえ
+- surface: 席
+  lemma: 席
+  reading: せき
+  romaji: seki
+  translation_zh_tw: 座位
+  scene_id: s05
+  spans:
+  - text: 席
+    romaji: seki
+    reading: せき
+lexical_exceptions:
+- lemma: レストラン
+  reason: 同一家家庭餐廳有迎賓小桌、等候椅與窗邊餐桌。
+  supporting_scene_ids:
+  - s01
+- lemma: 席
+  reason: 店員從入口引導米娜到窗邊的座位。
+  supporting_scene_ids:
+  - s03
+  - s05
+- lemma: テーブル
+  reason: 米娜在同一張方形桌上打開菜單並用餐。
+  supporting_scene_ids:
+  - s06
+- lemma: メニュー
+  reason: 藍色封面的菜單打開後能看見餐點照片。
+  supporting_scene_ids:
+  - s05
+  - s06
+- lemma: 会計
+  reason: 用餐後回到入口附近的同一位店員前付錢。
+  supporting_scene_ids:
+  - s08
+- lemma: いらっしゃいませ
+  reason: 店員面向剛進門的米娜打招呼。
+  supporting_scene_ids:
+  - s02
+- lemma: お願いします
+  reason: 報名字前、點菜和結帳都有明確的對話動作。
+  supporting_scene_ids:
+  - s02
+  - s06
+  - s08
+- lemma: 開く
+  reason: 店員翻開訂位本來確認米娜的名字。
+  supporting_scene_ids:
+  - s03
+scenes:
+- id: s01
+  image: images/0571/s01.webp
+  visual_zh_tw: 米娜走到餐廳門外，店員在入口小桌後等候。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Mina in mustard cardigan, restaurant clerk in ivory top and russet
+    apron. Entry with wood reservation desk and one pale waiting chair; two paces farther is a square table by
+    a wide window, with one blue photo menu. The restaurant serves one lunch plate of fish and a small rice bowl.
+    No written names, printed menu copy, branding, or text in frame. Mina is a Japanese woman in her late twenties
+    with shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt and navy trousers.
+    The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Wide sunny restaurant
+    entry; Mina in mustard cardigan approaches glass door, same russet-apron clerk seen inside at narrow oak host
+    desk next to one pale wooden waiting chair. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.
+  continuity:
+    characters: &id001
+    - mina
+    - clerk
+    location: a small family restaurant with a wood entry desk and window seat
+    time: late morning through lunch
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt and navy trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Mina in mustard cardigan, restaurant clerk in ivory top and russet apron. Entry with wood reservation desk
+      and one pale waiting chair; two paces farther is a square table by a wide window, with one blue photo menu.
+      The restaurant serves one lunch plate of fish and a small rice bowl. No written names, printed menu copy,
+      branding, or text in frame.
+    carry_over:
+    - 米娜走到餐廳門外，店員在入口小桌後等候。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 昼
+      romaji: hiru
+      reading: ひる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 予約
+      romaji: yoyaku
+      reading: よやく
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: しました。
+      romaji: shimashita.
+    spoken: ミナはひるのよやくをしました。
+    romaji: Mina wa hiru no yoyaku o shimashita.
+    translation_zh_tw: 米娜事先訂了午餐的位子。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: レストラン
+      romaji: Resutoran
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: レストランのまえにきました。
+    romaji: Resutoran no mae ni kimashita.
+    translation_zh_tw: 她來到餐廳門前。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: ドア
+      romaji: Doa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けて、
+      romaji: akete,
+      reading: あけて
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: ドアをあけて、みせにはいります。
+    romaji: Doa o akete, mise ni hairimasu.
+    translation_zh_tw: 她推開門，走進店裡。
+- id: s02
+  image: images/0571/s02.webp
+  visual_zh_tw: 店員在迎賓桌前詢問，米娜報上名字。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Mina in mustard cardigan, restaurant clerk in ivory top and russet
+    apron. Entry with wood reservation desk and one pale waiting chair; two paces farther is a square table by
+    a wide window, with one blue photo menu. The restaurant serves one lunch plate of fish and a small rice bowl.
+    No written names, printed menu copy, branding, or text in frame. Mina is a Japanese woman in her late twenties
+    with shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt and navy trousers.
+    The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Eye-level two-shot
+    at oak host desk, clerk greets with open posture, Mina stands opposite and introduces herself. Closed reservation
+    book rests on desk. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per
+    person.
+  continuity:
+    characters: *id001
+    location: a small family restaurant with a wood entry desk and window seat
+    time: late morning through lunch
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt and navy trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Mina in mustard cardigan, restaurant clerk in ivory top and russet apron. Entry with wood reservation desk
+      and one pale waiting chair; two paces farther is a square table by a wide window, with one blue photo menu.
+      The restaurant serves one lunch plate of fish and a small rice bowl. No written names, printed menu copy,
+      branding, or text in frame.
+    carry_over:
+    - 店員在迎賓桌前詢問，米娜報上名字。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: いらっしゃいませ。
+      romaji: Irasshaimase.
+      space_after: true
+    - text: お名前
+      romaji: Onamae
+      reading: おなまえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: お願いします。
+      romaji: onegaishimasu.
+      reading: おねがいします
+    spoken: いらっしゃいませ。おなまえをおねがいします。
+    romaji: Irasshaimase. Onamae o onegaishimasu.
+    translation_zh_tw: 歡迎光臨。請問您的名字？
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: 昼
+      romaji: Hiru
+      reading: ひる
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 予約
+      romaji: yoyaku
+      reading: よやく
+      space_after: true
+    - text: した
+      romaji: shita
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ひるによやくしたミナです。
+    romaji: Hiru ni yoyaku shita Mina desu.
+    translation_zh_tw: 我是訂了午餐位子的米娜。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 名前
+      romaji: namae
+      reading: なまえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 言います。
+      romaji: iimasu.
+      reading: いいます
+    spoken: ミナはなまえをいいます。
+    romaji: Mina wa namae o iimasu.
+    translation_zh_tw: 米娜報上名字。
+- id: s03
+  image: images/0571/s03.webp
+  visual_zh_tw: 店員打開訂位本確認，再指向入口旁的等候椅。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Mina in mustard cardigan, restaurant clerk in ivory top and russet
+    apron. Entry with wood reservation desk and one pale waiting chair; two paces farther is a square table by
+    a wide window, with one blue photo menu. The restaurant serves one lunch plate of fish and a small rice bowl.
+    No written names, printed menu copy, branding, or text in frame. Mina is a Japanese woman in her late twenties
+    with shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt and navy trousers.
+    The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Clerk opens reservation
+    book with no legible marks and gestures to pale waiting chair by same entrance, Mina follows her palm with
+    eyes. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a small family restaurant with a wood entry desk and window seat
+    time: late morning through lunch
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt and navy trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Mina in mustard cardigan, restaurant clerk in ivory top and russet apron. Entry with wood reservation desk
+      and one pale waiting chair; two paces farther is a square table by a wide window, with one blue photo menu.
+      The restaurant serves one lunch plate of fish and a small rice bowl. No written names, printed menu copy,
+      branding, or text in frame.
+    carry_over:
+    - 店員打開訂位本確認，再指向入口旁的等候椅。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開いて、
+      romaji: hiraite,
+      reading: ひらいて
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 名前
+      romaji: namae
+      reading: なまえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: てんいんはほんをひらいて、ミナのなまえをみます。
+    romaji: Ten'in wa hon o hiraite, Mina no namae o mimasu.
+    translation_zh_tw: 店員打開本子，看米娜的名字。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: さん
+      romaji: san
+      space_after: true
+    - text: ですね。
+      romaji: desune.
+    spoken: はい。ミナさんですね。
+    romaji: Hai. Mina san desune.
+    translation_zh_tw: 好的，是米娜小姐對吧？
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 待って
+      romaji: matte
+      reading: まって
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ここですこしまってください。
+    romaji: Koko de sukoshi matte kudasai.
+    translation_zh_tw: 請在這裡稍等一下。
+- id: s04
+  image: images/0571/s04.webp
+  visual_zh_tw: 米娜坐到入口旁的椅子上，店員暫時走向窗邊。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Mina in mustard cardigan, restaurant clerk in ivory top and russet
+    apron. Entry with wood reservation desk and one pale waiting chair; two paces farther is a square table by
+    a wide window, with one blue photo menu. The restaurant serves one lunch plate of fish and a small rice bowl.
+    No written names, printed menu copy, branding, or text in frame. Mina is a Japanese woman in her late twenties
+    with shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt and navy trousers.
+    The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Show Mina resting
+    on one pale waiting chair beside entrance, receiving light; clerk moves away toward a readying table by window
+    seen in depth. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per
+    person.
+  continuity:
+    characters: *id001
+    location: a small family restaurant with a wood entry desk and window seat
+    time: late morning through lunch
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt and navy trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Mina in mustard cardigan, restaurant clerk in ivory top and russet apron. Entry with wood reservation desk
+      and one pale waiting chair; two paces farther is a square table by a wide window, with one blue photo menu.
+      The restaurant serves one lunch plate of fish and a small rice bowl. No written names, printed menu copy,
+      branding, or text in frame.
+    carry_over:
+    - 米娜坐到入口旁的椅子上，店員暫時走向窗邊。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナはいりぐちのそばのいすをみます。
+    romaji: Mina wa iriguchi no soba no isu o mimasu.
+    translation_zh_tw: 米娜看看入口旁的椅子。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 椅子
+      romaji: Isu
+      reading: いす
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って、
+      romaji: suwatte,
+      reading: すわって
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: いすにすわって、まちます。
+    romaji: Isu ni suwatte, machimasu.
+    translation_zh_tw: 她坐在椅子上等候。
+- id: s05
+  image: images/0571/s05.webp
+  visual_zh_tw: 店員走回來，領米娜到窗邊座位，桌上已有藍色菜單。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Mina in mustard cardigan, restaurant clerk in ivory top and russet
+    apron. Entry with wood reservation desk and one pale waiting chair; two paces farther is a square table by
+    a wide window, with one blue photo menu. The restaurant serves one lunch plate of fish and a small rice bowl.
+    No written names, printed menu copy, branding, or text in frame. Mina is a Japanese woman in her late twenties
+    with shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt and navy trousers.
+    The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Clerk guides Mina
+    from waiting chair to square table one room away, near wide window. One closed blue menu lies on bare table.
+    Keep distinct positions of desk and table. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a small family restaurant with a wood entry desk and window seat
+    time: late morning through lunch
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt and navy trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Mina in mustard cardigan, restaurant clerk in ivory top and russet apron. Entry with wood reservation desk
+      and one pale waiting chair; two paces farther is a square table by a wide window, with one blue photo menu.
+      The restaurant serves one lunch plate of fish and a small rice bowl. No written names, printed menu copy,
+      branding, or text in frame.
+    carry_over:
+    - 店員走回來，領米娜到窗邊座位，桌上已有藍色菜單。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: てんいんがきます。
+    romaji: Ten'in ga kimasu.
+    translation_zh_tw: 店員走過來。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: お待たせしました。
+      romaji: Omataseshimashita.
+      reading: おまたせしました
+      space_after: true
+    - text: 席
+      romaji: Seki
+      reading: せき
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おまたせしました。せきはまどのそばです。
+    romaji: Omataseshimashita. Seki wa mado no soba desu.
+    translation_zh_tw: 讓您久等了。您的座位在窗邊。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 店員
+      romaji: ten'in
+      reading: てんいん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ミナはてんいんとまどのそばのせきへいきます。
+    romaji: Mina wa ten'in to mado no soba no seki e ikimasu.
+    translation_zh_tw: 米娜跟著店員走到窗邊的座位。
+- id: s06
+  image: images/0571/s06.webp
+  visual_zh_tw: 米娜坐下打開藍菜單，指著一張魚料理照片。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Mina in mustard cardigan, restaurant clerk in ivory top and russet
+    apron. Entry with wood reservation desk and one pale waiting chair; two paces farther is a square table by
+    a wide window, with one blue photo menu. The restaurant serves one lunch plate of fish and a small rice bowl.
+    No written names, printed menu copy, branding, or text in frame. Mina is a Japanese woman in her late twenties
+    with shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt and navy trousers.
+    The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Mina seated at table
+    points to fish and rice photograph on open blue photo menu, clerk alongside listening; menu only images, no
+    typography. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per
+    person.
+  continuity:
+    characters: *id001
+    location: a small family restaurant with a wood entry desk and window seat
+    time: late morning through lunch
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt and navy trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Mina in mustard cardigan, restaurant clerk in ivory top and russet apron. Entry with wood reservation desk
+      and one pale waiting chair; two paces farther is a square table by a wide window, with one blue photo menu.
+      The restaurant serves one lunch plate of fish and a small rice bowl. No written names, printed menu copy,
+      branding, or text in frame.
+    carry_over:
+    - 米娜坐下打開藍菜單，指著一張魚料理照片。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: テーブル
+      romaji: Tēburu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: テーブルにメニューがあります。
+    romaji: Tēburu ni menyū ga arimasu.
+    translation_zh_tw: 餐桌上有菜單。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 座って、
+      romaji: suwatte,
+      reading: すわって
+      space_after: true
+    - text: メニュー
+      romaji: menyū
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナはすわって、メニューをみます。
+    romaji: Mina wa suwatte, menyū o mimasu.
+    translation_zh_tw: 米娜坐下來看菜單。
+  - id: s06-l03
+    speaker: mina
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 料理
+      romaji: ryōri
+      reading: りょうり
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: お願いします。
+      romaji: onegaishimasu.
+      reading: おねがいします
+    spoken: このさかなのりょうりをおねがいします。
+    romaji: Kono sakana no ryōri o onegaishimasu.
+    translation_zh_tw: 我想點這道魚料理，麻煩您。
+- id: s07
+  image: images/0571/s07.webp
+  visual_zh_tw: 魚料理和一碗飯送到窗邊桌上，米娜準備用餐。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Mina in mustard cardigan, restaurant clerk in ivory top and russet
+    apron. Entry with wood reservation desk and one pale waiting chair; two paces farther is a square table by
+    a wide window, with one blue photo menu. The restaurant serves one lunch plate of fish and a small rice bowl.
+    No written names, printed menu copy, branding, or text in frame. Mina is a Japanese woman in her late twenties
+    with shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt and navy trousers.
+    The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Match window table
+    with blue menu now closed and moved to far edge. Clerk sets small rice bowl beside one already placed plate
+    of fish. Mina has chopsticks ready. Only the figures named in this shot appear. Keep action, hands and essential
+    objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip,
+    white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and
+    two hands per person.
+  continuity:
+    characters: *id001
+    location: a small family restaurant with a wood entry desk and window seat
+    time: late morning through lunch
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt and navy trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Mina in mustard cardigan, restaurant clerk in ivory top and russet apron. Entry with wood reservation desk
+      and one pale waiting chair; two paces farther is a square table by a wide window, with one blue photo menu.
+      The restaurant serves one lunch plate of fish and a small rice bowl. No written names, printed menu copy,
+      branding, or text in frame.
+    carry_over:
+    - 魚料理和一碗飯送到窗邊桌上，米娜準備用餐。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 魚
+      romaji: sakana
+      reading: さかな
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: ご飯
+      romaji: gohan
+      reading: ごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: てんいんはさかなとごはんをもってきます。
+    romaji: Ten'in wa sakana to gohan o motte kimasu.
+    translation_zh_tw: 店員端來魚料理和飯。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 箸
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取って、
+      romaji: totte,
+      reading: とって
+      space_after: true
+    - text: 昼ご飯
+      romaji: hirugohan
+      reading: ひるごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べます。
+      romaji: tabemasu.
+      reading: たべます
+    spoken: ミナははしをとって、ひるごはんをたべます。
+    romaji: Mina wa hashi o totte, hirugohan o tabemasu.
+    translation_zh_tw: 米娜拿起筷子吃午餐。
+- id: s08
+  image: images/0571/s08.webp
+  visual_zh_tw: 米娜吃完回到入口小桌，和同一位店員結帳。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Mina in mustard cardigan, restaurant clerk in ivory top and russet
+    apron. Entry with wood reservation desk and one pale waiting chair; two paces farther is a square table by
+    a wide window, with one blue photo menu. The restaurant serves one lunch plate of fish and a small rice bowl.
+    No written names, printed menu copy, branding, or text in frame. Mina is a Japanese woman in her late twenties
+    with shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt and navy trousers.
+    The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Closing entry-desk
+    angle matching scene two. Mina extends coins over small neutral payment saucer; same clerk assists on opposite
+    side. Pale waiting chair empty beyond. Only the figures named in this shot appear. Keep action, hands and
+    essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No
+    blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.
+  continuity:
+    characters: *id001
+    location: a small family restaurant with a wood entry desk and window seat
+    time: late morning through lunch
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt and navy trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Mina in mustard cardigan, restaurant clerk in ivory top and russet apron. Entry with wood reservation desk
+      and one pale waiting chair; two paces farther is a square table by a wide window, with one blue photo menu.
+      The restaurant serves one lunch plate of fish and a small rice bowl. No written names, printed menu copy,
+      branding, or text in frame.
+    carry_over:
+    - 米娜吃完回到入口小桌，和同一位店員結帳。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 昼ご飯
+      romaji: hirugohan
+      reading: ひるごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べて、
+      romaji: tabete,
+      reading: たべて
+      space_after: true
+    - text: 店員
+      romaji: ten'in
+      reading: てんいん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ミナはひるごはんをたべて、てんいんのところへいきます。
+    romaji: Mina wa hirugohan o tabete, ten'in no tokoro e ikimasu.
+    translation_zh_tw: 米娜吃完午餐，走到店員那裡。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: お会計
+      romaji: Okaikei
+      reading: おかいけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: お願いします。
+      romaji: onegaishimasu.
+      reading: おねがいします
+    spoken: おかいけいをおねがいします。
+    romaji: Okaikei o onegaishimasu.
+    translation_zh_tw: 麻煩您幫我結帳。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: お金
+      romaji: okane
+      reading: おかね
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 渡して、
+      romaji: watashite,
+      reading: わたして
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: ミナはおかねをわたして、みせをでます。
+    romaji: Mina wa okane o watashite, mise o demasu.
+    translation_zh_tw: 米娜付了錢，走出餐廳。

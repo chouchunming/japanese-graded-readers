@@ -1,0 +1,972 @@
+schema_version: 3
+id: '0573'
+batch: batch-0058
+level: 0B
+slug: okaikei-wa-kochira-desu
+title: お会計は こちらです
+summary_zh_tw: 鄰居吃完午餐到熟悉的位置結帳，卻看見空櫃臺。她沿著店員手勢認出窗邊的新櫃臺與原本的托盤，把帳單拿到那裡付錢。
+speakers:
+- narrator
+vocabulary:
+- surface: 予約
+  lemma: 予約
+  reading: よやく
+  romaji: yoyaku
+  translation_zh_tw: 訂位
+  scene_id: s01
+  spans:
+  - text: 予約
+    romaji: yoyaku
+    reading: よやく
+- surface: メニュー
+  lemma: メニュー
+  reading: メニュー
+  romaji: menyū
+  translation_zh_tw: 菜單
+  scene_id: s01
+  spans:
+  - text: メニュー
+    romaji: menyū
+- surface: 会計
+  lemma: 会計
+  reading: かいけい
+  romaji: kaikei
+  translation_zh_tw: 結帳
+  scene_id: s02
+  spans:
+  - text: 会計
+    romaji: kaikei
+    reading: かいけい
+- surface: 待ちます
+  lemma: 待つ
+  reading: まちます
+  romaji: machimasu
+  translation_zh_tw: 等候
+  scene_id: s06
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+- surface: 伝票
+  lemma: 伝票
+  reading: でんぴょう
+  romaji: denpyō
+  translation_zh_tw: 帳單
+  scene_id: s02
+  spans:
+  - text: 伝票
+    romaji: denpyō
+    reading: でんぴょう
+- surface: カウンター
+  lemma: カウンター
+  reading: カウンター
+  romaji: kauntā
+  translation_zh_tw: 櫃臺
+  scene_id: s03
+  spans:
+  - text: カウンター
+    romaji: kauntā
+lexical_exceptions:
+- lemma: メニュー
+  reason: 舊顧客吃完飯時仍看得見餐桌上的藍菜單。
+  supporting_scene_ids:
+  - s01
+- lemma: 会計
+  reason: 店員指引不同的櫃臺來付餐費。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s07
+  - s08
+- lemma: 伝票
+  reason: 女士從餐桌拿起單張帳單，最後交給店員。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s05
+  - s06
+  - s07
+- lemma: カウンター
+  reason: 入口深木櫃臺現在空著，淺木新櫃臺在窗邊。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+- lemma: こちら
+  reason: 店員伸手指向現在結帳的窗邊櫃臺。
+  supporting_scene_ids:
+  - s04
+- lemma: トレー
+  reason: 熟悉的小黑托盤跟著移到新櫃臺。
+  supporting_scene_ids:
+  - s05
+  - s06
+  - s07
+- lemma: テーブル
+  reason: 用餐的桌面上有菜單和帳單。
+  supporting_scene_ids:
+  - s02
+scenes:
+- id: s01
+  image: images/0573/s01.webp
+  visual_zh_tw: 鄰居在訂好的桌子用完午餐，手邊還有菜單。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Neighbor in olive scarf and oatmeal cardigan, same russet-apron clerk.
+    Dining table around corner, one cream waiting chair by old entrance counter. Old dark counter is empty; new
+    pale counter three paces away by window has a distinctive small black payment tray and unlettered point-of-sale
+    terminal. Neighbor carries one small off-white bill slip, all paper marks unreadable. The neighbor is a Japanese
+    woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers.
+    Older woman sits at familiar corner table near empty lunch plate and closed blue menu, olive scarf visible.
+    A white bill slip rests at table edge after meal. Only the figures named in this shot appear. Keep action,
+    hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the
+    bottom. No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs,
+    two attached arms and two hands per person.
+  continuity:
+    characters:
+    - neighbor
+    location: a small restaurant with old entry counter and new counter by window
+    time: after lunch
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Neighbor in olive scarf and oatmeal cardigan, same russet-apron clerk. Dining table around corner, one cream
+      waiting chair by old entrance counter. Old dark counter is empty; new pale counter three paces away by window
+      has a distinctive small black payment tray and unlettered point-of-sale terminal. Neighbor carries one small
+      off-white bill slip, all paper marks unreadable.
+    carry_over:
+    - 鄰居在訂好的桌子用完午餐，手邊還有菜單。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 予約
+      romaji: yoyaku
+      reading: よやく
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: して、
+      romaji: shite,
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: きょうはよやくをして、みせにきました。
+    romaji: Kyō wa yoyaku o shite, mise ni kimashita.
+    translation_zh_tw: 今天她訂了位才來用餐。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: メニュー
+      romaji: Menyū
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: 昼ご飯
+      romaji: hirugohan
+      reading: ひるごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べました。
+      romaji: tabemashita.
+      reading: たべました
+    spoken: メニューをみて、ひるごはんをたべました。
+    romaji: Menyū o mite, hirugohan o tabemashita.
+    translation_zh_tw: 她看完菜單，吃了午餐。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みます。
+      romaji: nomimasu.
+      reading: のみます
+    spoken: いまはみずをのみます。
+    romaji: Ima wa mizu o nomimasu.
+    translation_zh_tw: 現在她喝口水。
+- id: s02
+  image: images/0573/s02.webp
+  visual_zh_tw: 女士從桌邊拿起帳單，準備到入口附近結帳。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Neighbor in olive scarf and oatmeal cardigan, same russet-apron clerk.
+    Dining table around corner, one cream waiting chair by old entrance counter. Old dark counter is empty; new
+    pale counter three paces away by window has a distinctive small black payment tray and unlettered point-of-sale
+    terminal. Neighbor carries one small off-white bill slip, all paper marks unreadable. The neighbor is a Japanese
+    woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers.
+    Close at table: neighbor picks up off-white bill slip and begins to rise, blue menu and water still on table,
+    line of sight toward old dark entry counter. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.'
+  continuity:
+    characters:
+    - neighbor
+    location: a small restaurant with old entry counter and new counter by window
+    time: after lunch
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Neighbor in olive scarf and oatmeal cardigan, same russet-apron clerk. Dining table around corner, one cream
+      waiting chair by old entrance counter. Old dark counter is empty; new pale counter three paces away by window
+      has a distinctive small black payment tray and unlettered point-of-sale terminal. Neighbor carries one small
+      off-white bill slip, all paper marks unreadable.
+    carry_over:
+    - 女士從桌邊拿起帳單，準備到入口附近結帳。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 伝票
+      romaji: Denpyō
+      reading: でんぴょう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: テーブル
+      romaji: tēburu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: でんぴょうがテーブルのうえにあります。
+    romaji: Denpyō ga tēburu no ue ni arimasu.
+    translation_zh_tw: 帳單在餐桌上。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: お会計
+      romaji: Okaikei
+      reading: おかいけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: おかいけいをします。
+    romaji: Okaikei o shimasu.
+    translation_zh_tw: 她要去結帳。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 伝票
+      romaji: Denpyō
+      reading: でんぴょう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取って、
+      romaji: totte,
+      reading: とって
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ほう
+      romaji: hō
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: でんぴょうをとって、いりぐちのほうへいきます。
+    romaji: Denpyō o totte, iriguchi no hō e ikimasu.
+    translation_zh_tw: 她拿起帳單，往入口走。
+- id: s03
+  image: images/0573/s03.webp
+  visual_zh_tw: 老位置的深色櫃臺是空的，女士手拿帳單停下。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Neighbor in olive scarf and oatmeal cardigan, same russet-apron clerk.
+    Dining table around corner, one cream waiting chair by old entrance counter. Old dark counter is empty; new
+    pale counter three paces away by window has a distinctive small black payment tray and unlettered point-of-sale
+    terminal. Neighbor carries one small off-white bill slip, all paper marks unreadable. The neighbor is a Japanese
+    woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers.
+    Look across old dark wood counter: top completely clear, no cash tray, older woman stops with bill slip visible.
+    Pale chair at entrance is familiar landmark. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached
+    arms and two hands per person.'
+  continuity:
+    characters:
+    - neighbor
+    location: a small restaurant with old entry counter and new counter by window
+    time: after lunch
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - Neighbor in olive scarf and oatmeal cardigan, same russet-apron clerk. Dining table around corner, one cream
+      waiting chair by old entrance counter. Old dark counter is empty; new pale counter three paces away by window
+      has a distinctive small black payment tray and unlettered point-of-sale terminal. Neighbor carries one small
+      off-white bill slip, all paper marks unreadable.
+    carry_over:
+    - 老位置的深色櫃臺是空的，女士手拿帳單停下。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 入口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: カウンター
+      romaji: kauntā
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いりぐちのそばにカウンターがあります。
+    romaji: Iriguchi no soba ni kauntā ga arimasu.
+    translation_zh_tw: 入口旁有個櫃臺。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: お会計
+      romaji: okaikei
+      reading: おかいけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: して
+      romaji: shite
+      space_after: true
+    - text: いました。
+      romaji: imashita.
+    spoken: ここでおかいけいをしていました。
+    romaji: Koko de okaikei o shite imashita.
+    translation_zh_tw: 她以前都在這裡結帳。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: カウンター
+      romaji: kauntā
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 店員
+      romaji: ten'in
+      reading: てんいん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: いません。
+      romaji: imasen.
+    spoken: きょうはカウンターにてんいんがいません。
+    romaji: Kyō wa kauntā ni ten'in ga imasen.
+    translation_zh_tw: 今天那個櫃臺沒有店員。
+- id: s04
+  image: images/0573/s04.webp
+  visual_zh_tw: 窗邊的店員向女士打招呼，指著淺色櫃臺。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Neighbor in olive scarf and oatmeal cardigan, same russet-apron clerk.
+    Dining table around corner, one cream waiting chair by old entrance counter. Old dark counter is empty; new
+    pale counter three paces away by window has a distinctive small black payment tray and unlettered point-of-sale
+    terminal. Neighbor carries one small off-white bill slip, all paper marks unreadable. The neighbor is a Japanese
+    woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers.
+    The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Wide from same angle
+    showing clerk at pale wood newer counter by window a few paces away. Clerk uses open palm to indicate current
+    payment point, woman turns. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: a small restaurant with old entry counter and new counter by window
+    time: after lunch
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Neighbor in olive scarf and oatmeal cardigan, same russet-apron clerk. Dining table around corner, one cream
+      waiting chair by old entrance counter. Old dark counter is empty; new pale counter three paces away by window
+      has a distinctive small black payment tray and unlettered point-of-sale terminal. Neighbor carries one small
+      off-white bill slip, all paper marks unreadable.
+    carry_over:
+    - 窗邊的店員向女士打招呼，指著淺色櫃臺。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 店員
+      romaji: ten'in
+      reading: てんいん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 話します。
+      romaji: hanashimasu.
+      reading: はなします
+    spoken: まどのそばからてんいんがはなします。
+    romaji: Mado no soba kara ten'in ga hanashimasu.
+    translation_zh_tw: 店員從窗邊開口招呼。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: お会計
+      romaji: Okaikei
+      reading: おかいけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: こちら
+      romaji: kochira
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おかいけいはこちらです。
+    romaji: Okaikei wa kochira desu.
+    translation_zh_tw: 請到這邊結帳。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: カウンター
+      romaji: kauntā
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まどのそばにもカウンターがあります。
+    romaji: Mado no soba ni mo kauntā ga arimasu.
+    translation_zh_tw: 窗邊也有個櫃臺。
+- id: s05
+  image: images/0573/s05.webp
+  visual_zh_tw: 女士看到窗邊新櫃臺上熟悉的黑托盤。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Neighbor in olive scarf and oatmeal cardigan, same russet-apron clerk.
+    Dining table around corner, one cream waiting chair by old entrance counter. Old dark counter is empty; new
+    pale counter three paces away by window has a distinctive small black payment tray and unlettered point-of-sale
+    terminal. Neighbor carries one small off-white bill slip, all paper marks unreadable. The neighbor is a Japanese
+    woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers.
+    The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Close toward pale
+    counter, the familiar black rectangular tray clearly visible beside a small terminal. Neighbor approaches
+    holding the one bill slip. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: a small restaurant with old entry counter and new counter by window
+    time: after lunch
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Neighbor in olive scarf and oatmeal cardigan, same russet-apron clerk. Dining table around corner, one cream
+      waiting chair by old entrance counter. Old dark counter is empty; new pale counter three paces away by window
+      has a distinctive small black payment tray and unlettered point-of-sale terminal. Neighbor carries one small
+      off-white bill slip, all paper marks unreadable.
+    carry_over:
+    - 女士看到窗邊新櫃臺上熟悉的黑托盤。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: カウンター
+      romaji: Kauntā
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 黒い
+      romaji: kuroi
+      reading: くろい
+      space_after: true
+    - text: トレー
+      romaji: torē
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: カウンターのうえにくろいトレーがみえます。
+    romaji: Kauntā no ue ni kuroi torē ga miemasu.
+    translation_zh_tw: 櫃臺上看得到黑色托盤。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あった
+      romaji: atta
+      space_after: true
+    - text: トレー
+      romaji: torē
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まえにもあったトレーです。
+    romaji: Mae ni mo atta torē desu.
+    translation_zh_tw: 是以前用的那個托盤。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 伝票
+      romaji: Denpyō
+      reading: でんぴょう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: でんぴょうをもって、まどのそばへいきます。
+    romaji: Denpyō o motte, mado no soba e ikimasu.
+    translation_zh_tw: 她拿著帳單，走到窗邊。
+- id: s06
+  image: images/0573/s06.webp
+  visual_zh_tw: 女士在窗邊櫃臺前等候，店員把托盤轉向她。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Neighbor in olive scarf and oatmeal cardigan, same russet-apron clerk.
+    Dining table around corner, one cream waiting chair by old entrance counter. Old dark counter is empty; new
+    pale counter three paces away by window has a distinctive small black payment tray and unlettered point-of-sale
+    terminal. Neighbor carries one small off-white bill slip, all paper marks unreadable. The neighbor is a Japanese
+    woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers.
+    The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Neighbor stands with
+    bill slip opposite clerk at pale counter. Clerk sets black tray closer to visitor; old empty counter still
+    visible farther right. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands
+    per person.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: a small restaurant with old entry counter and new counter by window
+    time: after lunch
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Neighbor in olive scarf and oatmeal cardigan, same russet-apron clerk. Dining table around corner, one cream
+      waiting chair by old entrance counter. Old dark counter is empty; new pale counter three paces away by window
+      has a distinctive small black payment tray and unlettered point-of-sale terminal. Neighbor carries one small
+      off-white bill slip, all paper marks unreadable.
+    carry_over:
+    - 女士在窗邊櫃臺前等候，店員把托盤轉向她。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: カウンター
+      romaji: Kauntā
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 止まって、
+      romaji: tomatte,
+      reading: とまって
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: カウンターのまえでとまって、すこしまちます。
+    romaji: Kauntā no mae de tomatte, sukoshi machimasu.
+    translation_zh_tw: 她在櫃臺前停下，稍等一下。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 黒い
+      romaji: kuroi
+      reading: くろい
+      space_after: true
+    - text: トレー
+      romaji: torē
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: てんいんはくろいトレーをまえにおきます。
+    romaji: Ten'in wa kuroi torē o mae ni okimasu.
+    translation_zh_tw: 店員把黑托盤放到前方。
+- id: s07
+  image: images/0573/s07.webp
+  visual_zh_tw: 女士交出帳單，將錢放到小黑托盤上。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Neighbor in olive scarf and oatmeal cardigan, same russet-apron clerk.
+    Dining table around corner, one cream waiting chair by old entrance counter. Old dark counter is empty; new
+    pale counter three paces away by window has a distinctive small black payment tray and unlettered point-of-sale
+    terminal. Neighbor carries one small off-white bill slip, all paper marks unreadable. The neighbor is a Japanese
+    woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers.
+    The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Side-on close cashier
+    interaction. Clerk accepts one paper slip; woman sets coins into separate black tray. Same window softly illuminates
+    pale counter. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per
+    person.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: a small restaurant with old entry counter and new counter by window
+    time: after lunch
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Neighbor in olive scarf and oatmeal cardigan, same russet-apron clerk. Dining table around corner, one cream
+      waiting chair by old entrance counter. Old dark counter is empty; new pale counter three paces away by window
+      has a distinctive small black payment tray and unlettered point-of-sale terminal. Neighbor carries one small
+      off-white bill slip, all paper marks unreadable.
+    carry_over:
+    - 女士交出帳單，將錢放到小黑托盤上。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 伝票
+      romaji: Denpyō
+      reading: でんぴょう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 渡して、
+      romaji: watashite,
+      reading: わたして
+      space_after: true
+    - text: お金
+      romaji: okane
+      reading: おかね
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: トレー
+      romaji: torē
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: でんぴょうをわたして、おかねをトレーにおきます。
+    romaji: Denpyō o watashite, okane o torē ni okimasu.
+    translation_zh_tw: 她交出帳單，把錢放進托盤。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カウンター
+      romaji: kauntā
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: お会計
+      romaji: okaikei
+      reading: おかいけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: しました。
+      romaji: shimashita.
+    spoken: まどのそばのカウンターでおかいけいをしました。
+    romaji: Mado no soba no kauntā de okaikei o shimashita.
+    translation_zh_tw: 她在窗邊的櫃臺結了帳。
+- id: s08
+  image: images/0573/s08.webp
+  visual_zh_tw: 女士經過空的舊櫃臺，向窗邊的店員道謝後離開。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Neighbor in olive scarf and oatmeal cardigan, same russet-apron clerk.
+    Dining table around corner, one cream waiting chair by old entrance counter. Old dark counter is empty; new
+    pale counter three paces away by window has a distinctive small black payment tray and unlettered point-of-sale
+    terminal. Neighbor carries one small off-white bill slip, all paper marks unreadable. The neighbor is a Japanese
+    woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers.
+    The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron. Wide closing view
+    from entrance. Woman looks back and nods to clerk by window while passing the old empty dark counter toward
+    the door. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Realistic anatomically connected limbs, two attached arms and two hands per person.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: a small restaurant with old entry counter and new counter by window
+    time: after lunch
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - Neighbor in olive scarf and oatmeal cardigan, same russet-apron clerk. Dining table around corner, one cream
+      waiting chair by old entrance counter. Old dark counter is empty; new pale counter three paces away by window
+      has a distinctive small black payment tray and unlettered point-of-sale terminal. Neighbor carries one small
+      off-white bill slip, all paper marks unreadable.
+    carry_over:
+    - 女士經過空的舊櫃臺，向窗邊的店員道謝後離開。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: お会計
+      romaji: okaikei
+      reading: おかいけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: しました。
+      romaji: shimashita.
+    spoken: きょうはまどのそばでおかいけいをしました。
+    romaji: Kyō wa mado no soba de okaikei o shimashita.
+    translation_zh_tw: 今天是在窗邊結的帳。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: ありがとう
+      romaji: Arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: ありがとうございます。
+    romaji: Arigatō gozaimasu.
+    translation_zh_tw: 謝謝您。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: ドア
+      romaji: Doa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けて、
+      romaji: akete,
+      reading: あけて
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: ドアをあけて、みせをでます。
+    romaji: Doa o akete, mise o demasu.
+    translation_zh_tw: 她打開門，走出餐廳。
