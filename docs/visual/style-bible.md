@@ -47,3 +47,25 @@ distance, continuity IDs and approved reference images.
 Inspect every full-resolution image, not just a filename. Confirm character identity, clothing,
 location geometry, visible meaning, object count, anatomy, forbidden text, 16:9 framing and subtitle
 safe area. A different hash at an already registered logical path is a collision, never an overwrite.
+
+### Body placement and occlusion
+
+- During prompt writing, specify where the character stands or sits and which foreground object, if
+  any, naturally covers part of their body. Keep hands, feet, or other body parts that explain the
+  action visible within the intended framing.
+- At full resolution, trace the visible outline of every person, including people in the background.
+  Check ankles, feet, wrists, hands, and lower bodies where they meet floors, stairs, platforms,
+  counters, furniture, door frames, luggage, and other objects. Reject limbs or torsos that
+  disappear into a surface, end abruptly inside the frame, or appear through a solid object.
+  Intentional close-ups and foreground occlusion are acceptable when the pose and depth remain
+  physically plausible and the main action stays readable.
+- Check the resulting video frames wherever each illustration appears, including the guided and
+  listening passes and any cover or vocabulary crops. Verify that the framing and text overlays
+  preserve the main action and that the visible outline still reads naturally. Repair or regenerate
+  failed images, or adjust the framing if the issue comes from the render, then check the new image
+  and its rendered frames before release.
+
+Use Level 0A reader 0187 as a regression example. In source scene `s02`, the paving appears to
+cut across the standing character's coat and lower body. The reported video image numbers are 2,
+8, and 9. When checking those images, match the video frames to the source scene IDs using the
+[storyboard](../../books/level-0a/batch-0019/0187-kouban-kouban-e-ikimashou/storyboard.yaml).
