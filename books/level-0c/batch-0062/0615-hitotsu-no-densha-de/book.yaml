@@ -1,0 +1,1167 @@
+schema_version: 3
+id: '0615'
+batch: batch-0062
+level: 0C
+slug: hitotsu-no-densha-de
+title: 一つの 電車で 行けます
+summary_zh_tw: 提麵包的店員原先打算搭紅線再轉車，卻發現手上的盒子不方便多走樓梯。她用路線圖比較兩種走法，改搭可以直接抵達的白線列車。
+speakers:
+- narrator
+vocabulary:
+- surface: 路線
+  reading: ろせん
+  lemma: 路線
+  romaji: rosen
+  spans:
+  - text: 路線
+    romaji: rosen
+    reading: ろせん
+  translation_zh_tw: 路線
+  scene_id: s01
+- surface: 箱
+  reading: はこ
+  lemma: 箱
+  romaji: hako
+  spans:
+  - text: 箱
+    romaji: hako
+    reading: はこ
+  translation_zh_tw: 盒子
+  scene_id: s01
+- surface: 乗り換え
+  reading: のりかえ
+  lemma: 乗り換え
+  romaji: norikae
+  spans:
+  - text: 乗り換え
+    romaji: norikae
+    reading: のりかえ
+  translation_zh_tw: 轉車
+  scene_id: s03
+- surface: 階段
+  reading: かいだん
+  lemma: 階段
+  romaji: kaidan
+  spans:
+  - text: 階段
+    romaji: kaidan
+    reading: かいだん
+  translation_zh_tw: 樓梯
+  scene_id: s03
+- surface: 一回
+  reading: いっかい
+  lemma: 一回
+  romaji: ikkai
+  spans:
+  - text: 一回
+    romaji: ikkai
+    reading: いっかい
+  translation_zh_tw: 一次
+  scene_id: s05
+lexical_exceptions:
+- lemma: 乗り換え
+  reason: 紅線上有兩段不同線條與轉接車標，白線到麵包圖案未接續另一條線。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+- lemma: 一回
+  reason: 白線路徑只有一個電車圖案，當事人持盒直接上同一班車。
+  supporting_scene_ids:
+  - s05
+  - s06
+  - s07
+- lemma: 回
+  reason: 兩個電車圖案和單一電車圖案讓搭車次數可比較。
+  supporting_scene_ids:
+  - s03
+  - s05
+- lemma: 店員
+  reason: 穿淺綠外衣的同一位女士提盒到麵包店。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: ひざ
+  reason: 紙盒穩定地放在店員屈膝後的兩腿上。
+  supporting_scene_ids:
+  - s07
+- lemma: 線
+  reason: 圖上的紅白深色線條一路連到目的圖案。
+  supporting_scene_ids:
+  - s04
+- lemma: つぶれる
+  reason: 打開平拿的紙盒時，裡面的麵包完整立體，一個也沒有被壓扁。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/0615/s01.webp
+  visual_zh_tw: 麵包店員在車站大廳抱著一個紙盒，前方路線圖有紅線和白線通到同一個麵包圖案。
+  image_prompt_en: Original warm Japanese editorial picture-book illustration, textured soft colors, realistic
+    adult proportions. Landscape 16:9, a single continuous illustration. Two public lines in a fictional station.
+    Red route reaches the bakery after a connection marked by paired small train pictograms and a stair symbol.
+    White route goes to the same loaf pictogram directly. Ensure white stripe remains readable on blue train body,
+    red route on red train. Employee carries a single flat pastry box upright, no text on package or signs. Adult
+    bakery worker with dark ponytail, moss-green knit jacket over white shirt, and a plum shoulder bag. Employee
+    stands on wide pale concourse paving with waxed shoes grounded and a stable square cream pastry box held horizontally
+    across her chest. Map showing red and white routes is on the adjacent freestanding board. Keep each person
+    fully supported by the stated floor, step, bench or other surface. Show shoes on the floor where visible;
+    if a natural crop excludes them, let body contours run to the image edge. The environment never intersects
+    bodies; leave a readable separation from counters, doorframes, platforms, and luggage. Natural connected limbs
+    and believable grips. Keep the main action, hands and learning cues above the lower 42 percent, preserve continuous
+    natural foreground down to the bottom, and keep surrounding figures out. No captions, brand marks or watermarks.
+  continuity:
+    characters:
+    - employee
+    location: station concourse, white-line platform and neighborhood bakery
+    time: late morning
+    character_details:
+    - Adult bakery worker with dark ponytail, moss-green knit jacket over white shirt, and a plum shoulder bag.
+    location_details:
+    - Two public lines in a fictional station. Red route reaches the bakery after a connection marked by paired
+      small train pictograms and a stair symbol. White route goes to the same loaf pictogram directly. Ensure
+      white stripe remains readable on blue train body, red route on red train. Employee carries a single flat
+      pastry box upright, no text on package or signs.
+    carry_over:
+    - 麵包店員在車站大廳抱著一個紙盒，前方路線圖有紅線和白線通到同一個麵包圖案。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: パンのみせのひとはおおきいばこをえきへもってきました。
+    romaji: Pan no mise no hito wa ōkii bako o eki e motte kimashita.
+    translation_zh_tw: 麵包店員把一個大盒子帶到車站。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 箱
+      romaji: Bako
+      reading: ばこ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 入っています。
+      romaji: haitteimasu.
+      reading: はいっています
+    spoken: ばこのなかにはパンがはいっています。
+    romaji: Bako no naka ni wa pan ga haitteimasu.
+    translation_zh_tw: 盒子裡裝著麵包。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: パンのみせはちずのみぎにあります。
+    romaji: Pan no mise wa chizu no migi ni arimasu.
+    translation_zh_tw: 圖上的右邊是麵包店。
+- id: s02
+  image: images/0615/s02.webp
+  visual_zh_tw: 店員在路線圖前看紅線，圖上先走一段紅線再接另一條線。
+  image_prompt_en: Original warm Japanese editorial picture-book illustration, textured soft colors, realistic
+    adult proportions. Landscape 16:9, a single continuous illustration. Two public lines in a fictional station.
+    Red route reaches the bakery after a connection marked by paired small train pictograms and a stair symbol.
+    White route goes to the same loaf pictogram directly. Ensure white stripe remains readable on blue train body,
+    red route on red train. Employee carries a single flat pastry box upright, no text on package or signs. Adult
+    bakery worker with dark ponytail, moss-green knit jacket over white shirt, and a plum shoulder bag. Eye-level
+    medium view from one side, person keeps box horizontal in both hands without blocking map. Red line shows
+    a change at the shared intermediate stop. White line obvious on navy map background. Keep each person fully
+    supported by the stated floor, step, bench or other surface. Show shoes on the floor where visible; if a natural
+    crop excludes them, let body contours run to the image edge. The environment never intersects bodies; leave
+    a readable separation from counters, doorframes, platforms, and luggage. Natural connected limbs and believable
+    grips. Keep the main action, hands and learning cues above the lower 42 percent, preserve continuous natural
+    foreground down to the bottom, and keep surrounding figures out. No captions, brand marks or watermarks.
+  continuity:
+    characters:
+    - employee
+    location: station concourse, white-line platform and neighborhood bakery
+    time: late morning
+    character_details:
+    - Adult bakery worker with dark ponytail, moss-green knit jacket over white shirt, and a plum shoulder bag.
+    location_details:
+    - Two public lines in a fictional station. Red route reaches the bakery after a connection marked by paired
+      small train pictograms and a stair symbol. White route goes to the same loaf pictogram directly. Ensure
+      white stripe remains readable on blue train body, red route on red train. Employee carries a single flat
+      pastry box upright, no text on package or signs.
+    carry_over:
+    - 店員在路線圖前看紅線，圖上先走一段紅線再接另一條線。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: 路線
+      romaji: rosen
+      reading: ろせん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 路線
+      romaji: rosen
+      reading: ろせん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あかいろせんとしろいろせんがあります。
+    romaji: Akai rosen to shiroi rosen ga arimasu.
+    translation_zh_tw: 路線圖上有紅線和白線。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まず
+      romaji: mazu
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: 路線
+      romaji: rosen
+      reading: ろせん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: てんいんはまずあかいろせんをみます。
+    romaji: Ten'in wa mazu akai rosen o mimasu.
+    translation_zh_tw: 她先看紅色路線。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来て
+      romaji: kite
+      reading: きて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: あかいでんしゃはもうえきにきています。
+    romaji: Akai densha wa mō eki ni kite imasu.
+    translation_zh_tw: 紅色電車已經進站。
+- id: s03
+  image: images/0615/s03.webp
+  visual_zh_tw: 店員抬頭看紅線路徑中央的樓梯和轉車提醒，眼前有相同樓梯。
+  image_prompt_en: 'Original warm Japanese editorial picture-book illustration, textured soft colors, realistic
+    adult proportions. Landscape 16:9, a single continuous illustration. Two public lines in a fictional station.
+    Red route reaches the bakery after a connection marked by paired small train pictograms and a stair symbol.
+    White route goes to the same loaf pictogram directly. Ensure white stripe remains readable on blue train body,
+    red route on red train. Employee carries a single flat pastry box upright, no text on package or signs. Adult
+    bakery worker with dark ponytail, moss-green knit jacket over white shirt, and a plum shoulder bag. Cross-section-like
+    readable but entirely physical perspective: behind the concourse sign there is a staircase no one is on, employee
+    stands fully supported by the flat landing several feet away and holds the box level. Keep each person fully
+    supported by the stated floor, step, bench or other surface. Show shoes on the floor where visible; if a natural
+    crop excludes them, let body contours run to the image edge. The environment never intersects bodies; leave
+    a readable separation from counters, doorframes, platforms, and luggage. Natural connected limbs and believable
+    grips. Keep the main action, hands and learning cues above the lower 42 percent, preserve continuous natural
+    foreground down to the bottom, and keep surrounding figures out. No captions, brand marks or watermarks.'
+  continuity:
+    characters:
+    - employee
+    location: station concourse, white-line platform and neighborhood bakery
+    time: late morning
+    character_details:
+    - Adult bakery worker with dark ponytail, moss-green knit jacket over white shirt, and a plum shoulder bag.
+    location_details:
+    - Two public lines in a fictional station. Red route reaches the bakery after a connection marked by paired
+      small train pictograms and a stair symbol. White route goes to the same loaf pictogram directly. Ensure
+      white stripe remains readable on blue train body, red route on red train. Employee carries a single flat
+      pastry box upright, no text on package or signs.
+    carry_over:
+    - 店員抬頭看紅線路徑中央的樓梯和轉車提醒，眼前有相同樓梯。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: 路線
+      romaji: rosen
+      reading: ろせん
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 行く
+      romaji: iku
+      reading: いく
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 乗り換え
+      romaji: norikae
+      reading: のりかえ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あかいろせんでいくと、のりかえがあります。
+    romaji: Akai rosen de iku to, norikae ga arimasu.
+    translation_zh_tw: 紅色路線途中需要轉車。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗る
+      romaji: noru
+      reading: のる
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 階段
+      romaji: kaidan
+      reading: かいだん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: もうひとつのでんしゃにのるまえに、かいだんがあります。
+    romaji: Mō hitotsu no densha ni noru mae ni, kaidan ga arimasu.
+    translation_zh_tw: 還要走樓梯才能搭下一班列車。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 箱
+      romaji: Bako
+      reading: ばこ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 階段
+      romaji: kaidan
+      reading: かいだん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 使いたく
+      romaji: tsukaitaku
+      reading: つかいたく
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ばこがおおきいですから、かいだんはつかいたくありません。
+    romaji: Bako ga ōkii desu kara, kaidan wa tsukaitaku arimasen.
+    translation_zh_tw: 盒子太大，她不太想走樓梯。
+- id: s04
+  image: images/0615/s04.webp
+  visual_zh_tw: 店員把紙盒平放到路線圖旁的高檯，抬頭順著沒有換車記號的白線看到麵包圖案。
+  image_prompt_en: Original warm Japanese editorial picture-book illustration, textured soft colors, realistic
+    adult proportions. Landscape 16:9, a single continuous illustration. Two public lines in a fictional station.
+    Red route reaches the bakery after a connection marked by paired small train pictograms and a stair symbol.
+    White route goes to the same loaf pictogram directly. Ensure white stripe remains readable on blue train body,
+    red route on red train. Employee carries a single flat pastry box upright, no text on package or signs. Adult
+    bakery worker with dark ponytail, moss-green knit jacket over white shirt, and a plum shoulder bag. Counter
+    remains side-on and clearly in front of left hand only; body and both shoes visible alongside its end. Box
+    rests on counter for a moment; neighbor arm points along unbroken white route. Keep each person fully supported
+    by the stated floor, step, bench or other surface. Show shoes on the floor where visible; if a natural crop
+    excludes them, let body contours run to the image edge. The environment never intersects bodies; leave a readable
+    separation from counters, doorframes, platforms, and luggage. Natural connected limbs and believable grips.
+    Keep the main action, hands and learning cues above the lower 42 percent, preserve continuous natural foreground
+    down to the bottom, and keep surrounding figures out. No captions, brand marks or watermarks.
+  continuity:
+    characters:
+    - employee
+    location: station concourse, white-line platform and neighborhood bakery
+    time: late morning
+    character_details:
+    - Adult bakery worker with dark ponytail, moss-green knit jacket over white shirt, and a plum shoulder bag.
+    location_details:
+    - Two public lines in a fictional station. Red route reaches the bakery after a connection marked by paired
+      small train pictograms and a stair symbol. White route goes to the same loaf pictogram directly. Ensure
+      white stripe remains readable on blue train body, red route on red train. Employee carries a single flat
+      pastry box upright, no text on package or signs.
+    carry_over:
+    - 店員把紙盒平放到路線圖旁的高檯，抬頭順著沒有換車記號的白線看到麵包圖案。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: てんいんはばこをつくえのうえにおきます。
+    romaji: Ten'in wa bako o tsukue no ue ni okimasu.
+    translation_zh_tw: 她把盒子放到檯面上。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 路線
+      romaji: rosen
+      reading: ろせん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 乗り換え
+      romaji: norikae
+      reading: のりかえ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: しろいろせんにはのりかえがありません。
+    romaji: Shiroi rosen ni wa norikae ga arimasen.
+    translation_zh_tw: 白色路線不需要轉車。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しろいせんのみぎにパンのえがあります。
+    romaji: Shiroi sen no migi ni pan no e ga arimasu.
+    translation_zh_tw: 白線的末端有麵包的圖案。
+- id: s05
+  image: images/0615/s05.webp
+  visual_zh_tw: 店員對著路線圖比兩種走法，白線只需要搭同一台電車。
+  image_prompt_en: Original warm Japanese editorial picture-book illustration, textured soft colors, realistic
+    adult proportions. Landscape 16:9, a single continuous illustration. Two public lines in a fictional station.
+    Red route reaches the bakery after a connection marked by paired small train pictograms and a stair symbol.
+    White route goes to the same loaf pictogram directly. Ensure white stripe remains readable on blue train body,
+    red route on red train. Employee carries a single flat pastry box upright, no text on package or signs. Adult
+    bakery worker with dark ponytail, moss-green knit jacket over white shirt, and a plum shoulder bag. Close
+    three-quarter angle, map and finger reaching up at shoulder level. Red route shows two train icons and staircase,
+    white route one train icon ending at same loaf. Her hips and ankles stand beside the tall shelf with a clear
+    fore-aft separation. Keep each person fully supported by the stated floor, step, bench or other surface. Show
+    shoes on the floor where visible; if a natural crop excludes them, let body contours run to the image edge.
+    The environment never intersects bodies; leave a readable separation from counters, doorframes, platforms,
+    and luggage. Natural connected limbs and believable grips. Keep the main action, hands and learning cues above
+    the lower 42 percent, preserve continuous natural foreground down to the bottom, and keep surrounding figures
+    out. No captions, brand marks or watermarks.
+  continuity:
+    characters:
+    - employee
+    location: station concourse, white-line platform and neighborhood bakery
+    time: late morning
+    character_details:
+    - Adult bakery worker with dark ponytail, moss-green knit jacket over white shirt, and a plum shoulder bag.
+    location_details:
+    - Two public lines in a fictional station. Red route reaches the bakery after a connection marked by paired
+      small train pictograms and a stair symbol. White route goes to the same loaf pictogram directly. Ensure
+      white stripe remains readable on blue train body, red route on red train. Employee carries a single flat
+      pastry box upright, no text on package or signs.
+    carry_over:
+    - 店員對著路線圖比兩種走法，白線只需要搭同一台電車。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: 路線
+      romaji: rosen
+      reading: ろせん
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 二回
+      romaji: nikai
+      reading: にかい
+      space_after: true
+    - text: 乗ります。
+      romaji: norimasu.
+      reading: のります
+    spoken: あかいろせんではでんしゃににかいのります。
+    romaji: Akai rosen de wa densha ni nikai norimasu.
+    translation_zh_tw: 走紅線要搭兩次電車。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 路線
+      romaji: rosen
+      reading: ろせん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使う
+      romaji: tsukau
+      reading: つかう
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 乗る
+      romaji: noru
+      reading: のる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 一回
+      romaji: ikkai
+      reading: いっかい
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なります。
+      romaji: narimasu.
+    spoken: しろいろせんをつかうと、のるのはいっかいになります。
+    romaji: Shiroi rosen o tsukau to, noru no wa ikkai ni narimasu.
+    translation_zh_tw: 改走白線就只要搭一次。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 路線
+      romaji: rosen
+      reading: ろせん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選びました。
+      romaji: erabimashita.
+      reading: えらびました
+    spoken: てんいんはしろいろせんをえらびました。
+    romaji: Ten'in wa shiroi rosen o erabimashita.
+    translation_zh_tw: 她選擇了白色路線。
+- id: s06
+  image: images/0615/s06.webp
+  visual_zh_tw: 店員抱回平放的紙盒，在白線的長椅前站著，紅線列車早一步離開。
+  image_prompt_en: Original warm Japanese editorial picture-book illustration, textured soft colors, realistic
+    adult proportions. Landscape 16:9, a single continuous illustration. Two public lines in a fictional station.
+    Red route reaches the bakery after a connection marked by paired small train pictograms and a stair symbol.
+    White route goes to the same loaf pictogram directly. Ensure white stripe remains readable on blue train body,
+    red route on red train. Employee carries a single flat pastry box upright, no text on package or signs. Adult
+    bakery worker with dark ponytail, moss-green knit jacket over white shirt, and a plum shoulder bag. Wide platform
+    waiting area. White stripe board mounted above bench, red train leaving far track. Employee in safe waiting
+    area has both feet visible, hand and pastry box well above rail edge. Keep each person fully supported by
+    the stated floor, step, bench or other surface. Show shoes on the floor where visible; if a natural crop excludes
+    them, let body contours run to the image edge. The environment never intersects bodies; leave a readable separation
+    from counters, doorframes, platforms, and luggage. Natural connected limbs and believable grips. Keep the
+    main action, hands and learning cues above the lower 42 percent, preserve continuous natural foreground down
+    to the bottom, and keep surrounding figures out. No captions, brand marks or watermarks.
+  continuity:
+    characters:
+    - employee
+    location: station concourse, white-line platform and neighborhood bakery
+    time: late morning
+    character_details:
+    - Adult bakery worker with dark ponytail, moss-green knit jacket over white shirt, and a plum shoulder bag.
+    location_details:
+    - Two public lines in a fictional station. Red route reaches the bakery after a connection marked by paired
+      small train pictograms and a stair symbol. White route goes to the same loaf pictogram directly. Ensure
+      white stripe remains readable on blue train body, red route on red train. Employee carries a single flat
+      pastry box upright, no text on package or signs.
+    carry_over:
+    - 店員抱回平放的紙盒，在白線的長椅前站著，紅線列車早一步離開。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: ホーム
+      romaji: hōmu
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: てんいんはばこをもって、しろいホームへいきます。
+    romaji: Ten'in wa bako o motte, shiroi hōmu e ikimasu.
+    translation_zh_tw: 她抱著盒子走向白線月台。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: 出ました。
+      romaji: demashita.
+      reading: でました
+    spoken: あかいでんしゃはもうでました。
+    romaji: Akai densha wa mō demashita.
+    translation_zh_tw: 紅色電車已經開走了。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来る
+      romaji: kuru
+      reading: くる
+      space_after: true
+    - text: まで、
+      romaji: made,
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きません。
+      romaji: okimasen.
+      reading: おきません
+    spoken: しろいでんしゃがくるまで、ばこをしたにおきません。
+    romaji: Shiroi densha ga kuru made, bako o shita ni okimasen.
+    translation_zh_tw: 白線列車來之前，她一直抱著盒子。
+- id: s07
+  image: images/0615/s07.webp
+  visual_zh_tw: 店員坐在白線車廂座椅上，把紙盒平放腿上，窗外經過轉車車站而坐著不用下去。
+  image_prompt_en: Original warm Japanese editorial picture-book illustration, textured soft colors, realistic
+    adult proportions. Landscape 16:9, a single continuous illustration. Two public lines in a fictional station.
+    Red route reaches the bakery after a connection marked by paired small train pictograms and a stair symbol.
+    White route goes to the same loaf pictogram directly. Ensure white stripe remains readable on blue train body,
+    red route on red train. Employee carries a single flat pastry box upright, no text on package or signs. Adult
+    bakery worker with dark ponytail, moss-green knit jacket over white shirt, and a plum shoulder bag. Interior
+    medium-wide, hips on seat cushion and shoes visibly on carriage floor. Pastry box supported level by lap and
+    both hands; white stripe of carriage and different station outside, train remains same. Keep each person fully
+    supported by the stated floor, step, bench or other surface. Show shoes on the floor where visible; if a natural
+    crop excludes them, let body contours run to the image edge. The environment never intersects bodies; leave
+    a readable separation from counters, doorframes, platforms, and luggage. Natural connected limbs and believable
+    grips. Keep the main action, hands and learning cues above the lower 42 percent, preserve continuous natural
+    foreground down to the bottom, and keep surrounding figures out. No captions, brand marks or watermarks.
+  continuity:
+    characters:
+    - employee
+    location: station concourse, white-line platform and neighborhood bakery
+    time: late morning
+    character_details:
+    - Adult bakery worker with dark ponytail, moss-green knit jacket over white shirt, and a plum shoulder bag.
+    location_details:
+    - Two public lines in a fictional station. Red route reaches the bakery after a connection marked by paired
+      small train pictograms and a stair symbol. White route goes to the same loaf pictogram directly. Ensure
+      white stripe remains readable on blue train body, red route on red train. Employee carries a single flat
+      pastry box upright, no text on package or signs.
+    carry_over:
+    - 店員坐在白線車廂座椅上，把紙盒平放腿上，窗外經過轉車車站而坐著不用下去。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗りました。
+      romaji: norimashita.
+      reading: のりました
+    spoken: てんいんはしろいでんしゃにのりました。
+    romaji: Ten'in wa shiroi densha ni norimashita.
+    translation_zh_tw: 她搭上白線電車。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 箱
+      romaji: Bako
+      reading: ばこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ひざ
+      romaji: hiza
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: ばこをひざのうえにおきます。
+    romaji: Bako o hiza no ue ni okimasu.
+    translation_zh_tw: 她把盒子放在膝上。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: まで、
+      romaji: made,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: みせのまえのえきまで、このでんしゃでいきます。
+    romaji: Mise no mae no eki made, kono densha de ikimasu.
+    translation_zh_tw: 她就搭這班電車去麵包店前的車站。
+- id: s08
+  image: images/0615/s08.webp
+  visual_zh_tw: 店員進了麵包店，把打開的盒子放到桌上，麵包仍好好地放著。
+  image_prompt_en: Original warm Japanese editorial picture-book illustration, textured soft colors, realistic
+    adult proportions. Landscape 16:9, a single continuous illustration. Two public lines in a fictional station.
+    Red route reaches the bakery after a connection marked by paired small train pictograms and a stair symbol.
+    White route goes to the same loaf pictogram directly. Ensure white stripe remains readable on blue train body,
+    red route on red train. Employee carries a single flat pastry box upright, no text on package or signs. Adult
+    bakery worker with dark ponytail, moss-green knit jacket over white shirt, and a plum shoulder bag. Warm small
+    bakery work table, employee stands on floor alongside counter end, both shoes and entire coat outline discernible;
+    single open pastry box rests on table with intact upright rounded buns neatly in place, none crushed. Keep
+    each person fully supported by the stated floor, step, bench or other surface. Show shoes on the floor where
+    visible; if a natural crop excludes them, let body contours run to the image edge. The environment never intersects
+    bodies; leave a readable separation from counters, doorframes, platforms, and luggage. Natural connected limbs
+    and believable grips. Keep the main action, hands and learning cues above the lower 42 percent, preserve continuous
+    natural foreground down to the bottom, and keep surrounding figures out. No captions, brand marks or watermarks.
+  continuity:
+    characters:
+    - employee
+    location: station concourse, white-line platform and neighborhood bakery
+    time: late morning
+    character_details:
+    - Adult bakery worker with dark ponytail, moss-green knit jacket over white shirt, and a plum shoulder bag.
+    location_details:
+    - Two public lines in a fictional station. Red route reaches the bakery after a connection marked by paired
+      small train pictograms and a stair symbol. White route goes to the same loaf pictogram directly. Ensure
+      white stripe remains readable on blue train body, red route on red train. Employee carries a single flat
+      pastry box upright, no text on package or signs.
+    carry_over:
+    - 店員進了麵包店，把打開的盒子放到桌上，麵包仍好好地放著。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: てんいんはパンのみせまできました。
+    romaji: Ten'in wa pan no mise made kimashita.
+    translation_zh_tw: 她到了麵包店。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 箱
+      romaji: Bako
+      reading: ばこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置いて、
+      romaji: oite,
+      reading: おいて
+      space_after: true
+    - text: 開けます。
+      romaji: akemasu.
+      reading: あけます
+    spoken: ばこをつくえのうえにおいて、あけます。
+    romaji: Bako o tsukue no ue ni oite, akemasu.
+    translation_zh_tw: 她把盒子放到桌上打開。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: つぶれて
+      romaji: tsuburete
+      space_after: true
+    - text: いません。
+      romaji: imasen.
+    spoken: パンはひとつもつぶれていません。
+    romaji: Pan wa hitotsu mo tsuburete imasen.
+    translation_zh_tw: 盒子裡的麵包一個也沒有被壓扁。
