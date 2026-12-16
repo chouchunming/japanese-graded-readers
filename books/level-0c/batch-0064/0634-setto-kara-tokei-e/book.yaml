@@ -1,0 +1,1031 @@
+schema_version: 3
+id: '0634'
+batch: batch-0064
+level: 0C
+slug: setto-kara-tokei-e
+title: 時計を 戻して みます
+summary_zh_tw: 健的桌上電子鐘一直顯示八點。他發現側邊的開關還停在調整時間的位置，撥回平常的顯示，再對照手機確認時間開始更新。
+speakers:
+- narrator
+- ken
+vocabulary:
+- surface: 時計
+  lemma: 時計
+  reading: とけい
+  romaji: tokei
+  translation_zh_tw: 時鐘
+  scene_id: s01
+  spans:
+  - text: 時計
+    romaji: tokei
+    reading: とけい
+- surface: 時間
+  lemma: 時間
+  reading: じかん
+  romaji: jikan
+  translation_zh_tw: 時刻
+  scene_id: s02
+  spans:
+  - text: 時間
+    romaji: jikan
+    reading: じかん
+- surface: スイッチ
+  lemma: スイッチ
+  reading: スイッチ
+  romaji: suitchi
+  translation_zh_tw: 開關
+  scene_id: s03
+  spans:
+  - text: スイッチ
+    romaji: suitchi
+- surface: 動かして
+  lemma: 動かす
+  reading: うごかして
+  romaji: ugokashite
+  translation_zh_tw: 撥動、移動
+  scene_id: s05
+  spans:
+  - text: 動かして
+    romaji: ugokashite
+    reading: うごかして
+- surface: 待ちます
+  lemma: 待つ
+  reading: まちます
+  romaji: machimasu
+  translation_zh_tw: 等待
+  scene_id: s07
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+lexical_exceptions:
+- lemma: 八時
+  reason: 時鐘初始固著在 8:00。
+  supporting_scene_ids:
+  - s01
+  - s06
+- lemma: 八時十二分
+  reason: 手機顯示 8:12，適用來比對切回一般顯示後的白鐘。
+  supporting_scene_ids:
+  - s02
+  - s05
+  - s06
+- lemma: 八時十三分
+  reason: 等一分鐘後兩個裝置同步顯示 8:13。
+  supporting_scene_ids:
+  - s07
+  - s08
+- lemma: 一分
+  reason: 八點十二分和八點十三分差一分鐘。
+  supporting_scene_ids:
+  - s07
+- lemma: 携帯
+  reason: 手機是一件獨立的物件，擺在桌上和鐘對照。
+  supporting_scene_ids:
+  - s02
+  - s06
+  - s07
+- lemma: スイッチ
+  reason: 時鐘側邊有小開關和齒輪、鐘面兩個圖示。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+  - s08
+- lemma: 動かす
+  reason: 健用手指向右撥動開關。
+  supporting_scene_ids:
+  - s05
+- lemma: 合わせる
+  reason: 齒輪圖示標記的左側是調整時間的位置。
+  supporting_scene_ids:
+  - s04
+scenes:
+- id: s01
+  image: images/0634/s01.webp
+  visual_zh_tw: 健站在客廳書桌前，桌上白色電子鐘顯示八點整。
+  image_prompt_en: 'One fictional small white tabletop digital clock whose side slide switch has two stable
+    positions next to a plain gear pictogram on left and plain clock pictogram on right. At first its fixed
+    adjustment display shows 8:00, after returning to normal 8:12 then 8:13. One phone beside it shows actual
+    time 8:12 or 8:13. No other clocks, tools, batteries or labels. Ken is a Japanese man in his early thirties
+    with short black hair. His street outfit is a light olive overshirt, dark trousers and a burnt-orange backpack.
+    Medium wide: one quietly glowing white digital clock 8:00 centered high. Ken stands supported on continuous
+    floor beside table away from its front edge. Plain morning scene. Standing figures have believable weight
+    and feet supported by the floor; seated figures rest on a visible seat. Where legs fall beyond the camera
+    frame or behind a real object, their hidden continuation remains spatially plausible. Keep hands connected
+    to their wrists, uninterrupted silhouettes at object edges and faces, gesture, and teaching props above
+    the lower 42 percent. Use a natural unmarked foreground to the bottom. One warm textured Japanese editorial
+    illustration, 16:9, no watermark, sign text or caption.'
+  continuity:
+    characters:
+    - ken
+    location: Ken's living-room desk beside a plain vertical shelf
+    time: morning, around 8:12–8:13
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive
+      overshirt, dark trousers and a burnt-orange backpack.
+    location_details:
+    - One fictional small white tabletop digital clock whose side slide switch has two stable positions next
+      to a plain gear pictogram on left and plain clock pictogram on right. At first its fixed adjustment display
+      shows 8:00, after returning to normal 8:12 then 8:13. One phone beside it shows actual time 8:12 or 8:13.
+      No other clocks, tools, batteries or labels.
+    carry_over:
+    - 健站在客廳書桌前，桌上白色電子鐘顯示八點整。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 朝、
+      romaji: Asa,
+      reading: あさ
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: あさ、ケンはつくえのとけいをみます。
+    romaji: Asa, Ken wa tsukue no tokei o mimasu.
+    translation_zh_tw: 早上，健看著桌上的時鐘。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 八時
+      romaji: hachiji
+      reading: はちじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: しろいとけいははちじです。
+    romaji: Shiroi tokei wa hachiji desu.
+    translation_zh_tw: 白色時鐘顯示八點整。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲んで
+      romaji: nonde
+      reading: のんで
+      space_after: true
+    - text: 戻って
+      romaji: modotte
+      reading: もどって
+      space_after: true
+    - text: も、
+      romaji: mo,
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みずをのんでもどっても、おなじです。
+    romaji: Mizu o nonde modotte mo, onaji desu.
+    translation_zh_tw: 他喝了水回來，看到的還是同一個時間。
+- id: s02
+  image: images/0634/s02.webp
+  visual_zh_tw: 健把顯示八點十二分的手機放在電子鐘旁，兩個數字一眼可分辨。
+  image_prompt_en: 'One fictional small white tabletop digital clock whose side slide switch has two stable
+    positions next to a plain gear pictogram on left and plain clock pictogram on right. At first its fixed
+    adjustment display shows 8:00, after returning to normal 8:12 then 8:13. One phone beside it shows actual
+    time 8:12 or 8:13. No other clocks, tools, batteries or labels. Ken is a Japanese man in his early thirties
+    with short black hair. His street outfit is a light olive overshirt, dark trousers and a burnt-orange backpack.
+    Front high-enough close comparison with separate exact screens: phone 8:12 and original clock 8:00. Hand
+    clearly attached to forearm on top of table, away from desk edge. Standing figures have believable weight
+    and feet supported by the floor; seated figures rest on a visible seat. Where legs fall beyond the camera
+    frame or behind a real object, their hidden continuation remains spatially plausible. Keep hands connected
+    to their wrists, uninterrupted silhouettes at object edges and faces, gesture, and teaching props above
+    the lower 42 percent. Use a natural unmarked foreground to the bottom. One warm textured Japanese editorial
+    illustration, 16:9, no watermark, sign text or caption.'
+  continuity:
+    characters:
+    - ken
+    location: Ken's living-room desk beside a plain vertical shelf
+    time: morning, around 8:12–8:13
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive
+      overshirt, dark trousers and a burnt-orange backpack.
+    location_details:
+    - One fictional small white tabletop digital clock whose side slide switch has two stable positions next
+      to a plain gear pictogram on left and plain clock pictogram on right. At first its fixed adjustment display
+      shows 8:00, after returning to normal 8:12 then 8:13. One phone beside it shows actual time 8:12 or 8:13.
+      No other clocks, tools, batteries or labels.
+    carry_over:
+    - 健把顯示八點十二分的手機放在電子鐘旁，兩個數字一眼可分辨。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 携帯
+      romaji: keitai
+      reading: けいたい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 置いて
+      romaji: oite
+      reading: おいて
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: つくえのうえにけいたいをおいてみます。
+    romaji: Tsukue no ue ni keitai o oite mimasu.
+    translation_zh_tw: 他試著把手機放在桌上對照。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 携帯
+      romaji: Keitai
+      reading: けいたい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 八時十二分
+      romaji: hachijijūnifun
+      reading: はちじじゅうにふん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: けいたいははちじじゅうにふんです。
+    romaji: Keitai wa hachijijūnifun desu.
+    translation_zh_tw: 手機顯示八點十二分。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: では
+      romaji: deha
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ふたつのじかんがおなじではありません。
+    romaji: Futatsu no jikan ga onaji deha arimasen.
+    translation_zh_tw: 兩個時間不一樣。
+- id: s03
+  image: images/0634/s03.webp
+  visual_zh_tw: 健坐在椅上把白鐘轉向側邊，看見黑色滑動開關在左側齒輪圖示旁。
+  image_prompt_en: One fictional small white tabletop digital clock whose side slide switch has two stable positions
+    next to a plain gear pictogram on left and plain clock pictogram on right. At first its fixed adjustment
+    display shows 8:00, after returning to normal 8:12 then 8:13. One phone beside it shows actual time 8:12
+    or 8:13. No other clocks, tools, batteries or labels. Ken is a Japanese man in his early thirties with short
+    black hair. His street outfit is a light olive overshirt, dark trousers and a burnt-orange backpack. Medium
+    side close-up. Ken fully seated, supports one clock above tabletop, switches visible upper region. Actual
+    switch in left slot nearest simple gear icon; other icon tiny clock. His wrist not merged with device and
+    no words. Standing figures have believable weight and feet supported by the floor; seated figures rest on
+    a visible seat. Where legs fall beyond the camera frame or behind a real object, their hidden continuation
+    remains spatially plausible. Keep hands connected to their wrists, uninterrupted silhouettes at object edges
+    and faces, gesture, and teaching props above the lower 42 percent. Use a natural unmarked foreground to
+    the bottom. One warm textured Japanese editorial illustration, 16:9, no watermark, sign text or caption.
+  continuity:
+    characters:
+    - ken
+    location: Ken's living-room desk beside a plain vertical shelf
+    time: morning, around 8:12–8:13
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive
+      overshirt, dark trousers and a burnt-orange backpack.
+    location_details:
+    - One fictional small white tabletop digital clock whose side slide switch has two stable positions next
+      to a plain gear pictogram on left and plain clock pictogram on right. At first its fixed adjustment display
+      shows 8:00, after returning to normal 8:12 then 8:13. One phone beside it shows actual time 8:12 or 8:13.
+      No other clocks, tools, batteries or labels.
+    carry_over:
+    - 健坐在椅上把白鐘轉向側邊，看見黑色滑動開關在左側齒輪圖示旁。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: ケンはとけいのみぎをみてみます。
+    romaji: Ken wa tokei no migi o mite mimasu.
+    translation_zh_tw: 健查看時鐘側面。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 小さい
+      romaji: Chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 黒い
+      romaji: kuroi
+      reading: くろい
+      space_after: true
+    - text: スイッチ
+      romaji: suitchi
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ちいさいくろいスイッチがあります。
+    romaji: Chiisai kuroi suitchi ga arimasu.
+    translation_zh_tw: 有一個黑色小開關。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: スイッチ
+      romaji: Suitchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: スイッチはひだりのえのそばにあります。
+    romaji: Suitchi wa hidari no e no soba ni arimasu.
+    translation_zh_tw: 開關在左邊圖案旁。
+- id: s04
+  image: images/0634/s04.webp
+  visual_zh_tw: 健伸手指向齒輪圖示，再看右側的時鐘圖示。
+  image_prompt_en: One fictional small white tabletop digital clock whose side slide switch has two stable positions
+    next to a plain gear pictogram on left and plain clock pictogram on right. At first its fixed adjustment
+    display shows 8:00, after returning to normal 8:12 then 8:13. One phone beside it shows actual time 8:12
+    or 8:13. No other clocks, tools, batteries or labels. Ken is a Japanese man in his early thirties with short
+    black hair. His street outfit is a light olive overshirt, dark trousers and a burnt-orange backpack. Tight
+    natural detail of side of device and single finger pointing, not yet pressing. Two abstract pictograms distinct,
+    one simple gear, one analog clock icon without digits, only actual clock still 8:00. Standing figures have
+    believable weight and feet supported by the floor; seated figures rest on a visible seat. Where legs fall
+    beyond the camera frame or behind a real object, their hidden continuation remains spatially plausible.
+    Keep hands connected to their wrists, uninterrupted silhouettes at object edges and faces, gesture, and
+    teaching props above the lower 42 percent. Use a natural unmarked foreground to the bottom. One warm textured
+    Japanese editorial illustration, 16:9, no watermark, sign text or caption.
+  continuity:
+    characters:
+    - ken
+    location: Ken's living-room desk beside a plain vertical shelf
+    time: morning, around 8:12–8:13
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive
+      overshirt, dark trousers and a burnt-orange backpack.
+    location_details:
+    - One fictional small white tabletop digital clock whose side slide switch has two stable positions next
+      to a plain gear pictogram on left and plain clock pictogram on right. At first its fixed adjustment display
+      shows 8:00, after returning to normal 8:12 then 8:13. One phone beside it shows actual time 8:12 or 8:13.
+      No other clocks, tools, batteries or labels.
+    carry_over:
+    - 健伸手指向齒輪圖示，再看右側的時鐘圖示。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: すると、
+      romaji: suruto,
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 合わせる
+      romaji: awaseru
+      reading: あわせる
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます。
+      romaji: dekimasu.
+    spoken: ひだりにすると、じかんをあわせることができます。
+    romaji: Hidari ni suruto, jikan o awaseru koto ga dekimasu.
+    translation_zh_tw: 左邊圖示代表調整時間。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みぎにはとけいのえがあります。
+    romaji: Migi ni wa tokei no e ga arimasu.
+    translation_zh_tw: 右邊是時鐘圖案。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 時間
+      romaji: Jikan
+      reading: じかん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見る
+      romaji: miru
+      reading: みる
+      space_after: true
+    - text: なら、
+      romaji: nara,
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じかんをみるなら、みぎです。
+    romaji: Jikan o miru nara, migi desu.
+    translation_zh_tw: 平常，開關會在右邊。
+- id: s05
+  image: images/0634/s05.webp
+  visual_zh_tw: 健坐在白鐘旁，把齒輪圖示旁的開關撥到右邊鐘形圖示。
+  image_prompt_en: One fictional small white tabletop digital clock whose side slide switch has two stable positions
+    next to a plain gear pictogram on left and plain clock pictogram on right. At first its fixed adjustment
+    display shows 8:00, after returning to normal 8:12 then 8:13. One phone beside it shows actual time 8:12
+    or 8:13. No other clocks, tools, batteries or labels. Ken is a Japanese man in his early thirties with short
+    black hair. His street outfit is a light olive overshirt, dark trousers and a burnt-orange backpack. One
+    clear close-up of Ken's index finger finishes sliding switch between positions, now on the right next to
+    clock icon. The device rests on desk; its outline and connected fingers are fully legible. Standing figures
+    have believable weight and feet supported by the floor; seated figures rest on a visible seat. Where legs
+    fall beyond the camera frame or behind a real object, their hidden continuation remains spatially plausible.
+    Keep hands connected to their wrists, uninterrupted silhouettes at object edges and faces, gesture, and
+    teaching props above the lower 42 percent. Use a natural unmarked foreground to the bottom. One warm textured
+    Japanese editorial illustration, 16:9, no watermark, sign text or caption.
+  continuity:
+    characters:
+    - ken
+    location: Ken's living-room desk beside a plain vertical shelf
+    time: morning, around 8:12–8:13
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive
+      overshirt, dark trousers and a burnt-orange backpack.
+    location_details:
+    - One fictional small white tabletop digital clock whose side slide switch has two stable positions next
+      to a plain gear pictogram on left and plain clock pictogram on right. At first its fixed adjustment display
+      shows 8:00, after returning to normal 8:12 then 8:13. One phone beside it shows actual time 8:12 or 8:13.
+      No other clocks, tools, batteries or labels.
+    carry_over:
+    - 健坐在白鐘旁，把齒輪圖示旁的開關撥到右邊鐘形圖示。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: スイッチ
+      romaji: suitchi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 動かして
+      romaji: ugokashite
+      reading: うごかして
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: ケンはスイッチをみぎにうごかしてみます。
+    romaji: Ken wa suitchi o migi ni ugokashite mimasu.
+    translation_zh_tw: 健試著把開關撥到右邊。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: まえからとけいをみます。
+    romaji: Mae kara tokei o mimasu.
+    translation_zh_tw: 時鐘正面的數字變了。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 八時十二分
+      romaji: hachijijūnifun
+      reading: はちじじゅうにふん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いまは、はちじじゅうにふんです。
+    romaji: Ima wa, hachijijūnifun desu.
+    translation_zh_tw: 現在顯示八點十二分。
+- id: s06
+  image: images/0634/s06.webp
+  visual_zh_tw: 健在桌上把白鐘轉正，鐘面和手機都現在顯示八點十二分。
+  image_prompt_en: One fictional small white tabletop digital clock whose side slide switch has two stable positions
+    next to a plain gear pictogram on left and plain clock pictogram on right. At first its fixed adjustment
+    display shows 8:00, after returning to normal 8:12 then 8:13. One phone beside it shows actual time 8:12
+    or 8:13. No other clocks, tools, batteries or labels. Ken is a Japanese man in his early thirties with short
+    black hair. His street outfit is a light olive overshirt, dark trousers and a burnt-orange backpack. Frontal
+    medium still. One table clock and one phone each display 8:12. Phone upright on its own stand instead of
+    held; Ken stands to open table side and never behind or through furniture. Standing figures have believable
+    weight and feet supported by the floor; seated figures rest on a visible seat. Where legs fall beyond the
+    camera frame or behind a real object, their hidden continuation remains spatially plausible. Keep hands
+    connected to their wrists, uninterrupted silhouettes at object edges and faces, gesture, and teaching props
+    above the lower 42 percent. Use a natural unmarked foreground to the bottom. One warm textured Japanese
+    editorial illustration, 16:9, no watermark, sign text or caption.
+  continuity:
+    characters:
+    - ken
+    location: Ken's living-room desk beside a plain vertical shelf
+    time: morning, around 8:12–8:13
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive
+      overshirt, dark trousers and a burnt-orange backpack.
+    location_details:
+    - One fictional small white tabletop digital clock whose side slide switch has two stable positions next
+      to a plain gear pictogram on left and plain clock pictogram on right. At first its fixed adjustment display
+      shows 8:00, after returning to normal 8:12 then 8:13. One phone beside it shows actual time 8:12 or 8:13.
+      No other clocks, tools, batteries or labels.
+    carry_over:
+    - 健在桌上把白鐘轉正，鐘面和手機都現在顯示八點十二分。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: いっしょ
+      romaji: issho
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ケンはふたつをいっしょにみます。
+    romaji: Ken wa futatsu o issho ni mimasu.
+    translation_zh_tw: 健把兩個顯示一起看。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 携帯
+      romaji: keitai
+      reading: けいたい
+      space_after: true
+    - text: も、
+      romaji: mo,
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: とけいもけいたいも、おなじじかんです。
+    romaji: Tokei mo keitai mo, onaji jikan desu.
+    translation_zh_tw: 時鐘和手機顯示相同的時間。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: 八時
+      romaji: hachiji
+      reading: はちじ
+      space_after: true
+    - text: では
+      romaji: deha
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: とけいはもうはちじではありません。
+    romaji: Tokei wa mō hachiji deha arimasen.
+    translation_zh_tw: 時鐘不再停在八點整。
+- id: s07
+  image: images/0634/s07.webp
+  visual_zh_tw: 健坐在桌邊等待，過了一分鐘，白鐘和手機都顯示八點十三分。
+  image_prompt_en: One fictional small white tabletop digital clock whose side slide switch has two stable positions
+    next to a plain gear pictogram on left and plain clock pictogram on right. At first its fixed adjustment
+    display shows 8:00, after returning to normal 8:12 then 8:13. One phone beside it shows actual time 8:12
+    or 8:13. No other clocks, tools, batteries or labels. Ken is a Japanese man in his early thirties with short
+    black hair. His street outfit is a light olive overshirt, dark trousers and a burnt-orange backpack. Show
+    exact digital numerals 8:13 on both separate devices. Ken comfortably seated behind table, feet on visible
+    floor at side; keep compareable devices within upper text-safe area. Standing figures have believable weight
+    and feet supported by the floor; seated figures rest on a visible seat. Where legs fall beyond the camera
+    frame or behind a real object, their hidden continuation remains spatially plausible. Keep hands connected
+    to their wrists, uninterrupted silhouettes at object edges and faces, gesture, and teaching props above
+    the lower 42 percent. Use a natural unmarked foreground to the bottom. One warm textured Japanese editorial
+    illustration, 16:9, no watermark, sign text or caption.
+  continuity:
+    characters:
+    - ken
+    location: Ken's living-room desk beside a plain vertical shelf
+    time: morning, around 8:12–8:13
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive
+      overshirt, dark trousers and a burnt-orange backpack.
+    location_details:
+    - One fictional small white tabletop digital clock whose side slide switch has two stable positions next
+      to a plain gear pictogram on left and plain clock pictogram on right. At first its fixed adjustment display
+      shows 8:00, after returning to normal 8:12 then 8:13. One phone beside it shows actual time 8:12 or 8:13.
+      No other clocks, tools, batteries or labels.
+    carry_over:
+    - 健坐在桌邊等待，過了一分鐘，白鐘和手機都顯示八點十三分。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: ケンはつくえのそばですこしまちます。
+    romaji: Ken wa tsukue no soba de sukoshi machimasu.
+    translation_zh_tw: 健在桌旁稍等。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 一分
+      romaji: Ippun
+      reading: いっぷん
+      space_after: true
+    - text: 待つ
+      romaji: matsu
+      reading: まつ
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 八時十三分
+      romaji: hachijijūsanpun
+      reading: はちじじゅうさんぷん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なりました。
+      romaji: narimashita.
+    spoken: いっぷんまつと、とけいははちじじゅうさんぷんになりました。
+    romaji: Ippun matsu to, tokei wa hachijijūsanpun ni narimashita.
+    translation_zh_tw: 等了一分鐘，時鐘顯示八點十三分。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 携帯
+      romaji: Keitai
+      reading: けいたい
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: けいたいもおなじじかんです。
+    romaji: Keitai mo onaji jikan desu.
+    translation_zh_tw: 手機的時間也更新了。
+- id: s08
+  image: images/0634/s08.webp
+  visual_zh_tw: 健把已經走動的白鐘重新擺到架上，手機帶走。
+  image_prompt_en: One fictional small white tabletop digital clock whose side slide switch has two stable positions
+    next to a plain gear pictogram on left and plain clock pictogram on right. At first its fixed adjustment
+    display shows 8:00, after returning to normal 8:12 then 8:13. One phone beside it shows actual time 8:12
+    or 8:13. No other clocks, tools, batteries or labels. Ken is a Japanese man in his early thirties with short
+    black hair. His street outfit is a light olive overshirt, dark trousers and a burnt-orange backpack. Medium
+    wide ending, clock alone on stable low open shelf, display 8:13. Ken stands safely in front at arm's reach,
+    legs clear of shelving; phone carried in his other hand. Standing figures have believable weight and feet
+    supported by the floor; seated figures rest on a visible seat. Where legs fall beyond the camera frame or
+    behind a real object, their hidden continuation remains spatially plausible. Keep hands connected to their
+    wrists, uninterrupted silhouettes at object edges and faces, gesture, and teaching props above the lower
+    42 percent. Use a natural unmarked foreground to the bottom. One warm textured Japanese editorial illustration,
+    16:9, no watermark, sign text or caption.
+  continuity:
+    characters:
+    - ken
+    location: Ken's living-room desk beside a plain vertical shelf
+    time: morning, around 8:12–8:13
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair. His street outfit is a light olive
+      overshirt, dark trousers and a burnt-orange backpack.
+    location_details:
+    - One fictional small white tabletop digital clock whose side slide switch has two stable positions next
+      to a plain gear pictogram on left and plain clock pictogram on right. At first its fixed adjustment display
+      shows 8:00, after returning to normal 8:12 then 8:13. One phone beside it shows actual time 8:12 or 8:13.
+      No other clocks, tools, batteries or labels.
+    carry_over:
+    - 健把已經走動的白鐘重新擺到架上，手機帶走。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 戻します。
+      romaji: modoshimasu.
+      reading: もどします
+    spoken: ケンはとけいをたなにもどします。
+    romaji: Ken wa tokei o tana ni modoshimasu.
+    translation_zh_tw: 健把時鐘放回架上。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: スイッチ
+      romaji: Suitchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: スイッチはみぎにあります。
+    romaji: Suitchi wa migi ni arimasu.
+    translation_zh_tw: 開關在右邊。
+  - id: s08-l03
+    speaker: ken
+    spans:
+    - text: これで、
+      romaji: Korede,
+      space_after: true
+    - text: また
+      romaji: mata
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見る
+      romaji: miru
+      reading: みる
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます。
+      romaji: dekimasu.
+    spoken: これで、またとけいのじかんをみることができます。
+    romaji: Korede, mata tokei no jikan o miru koto ga dekimasu.
+    translation_zh_tw: 這樣又可以用時鐘看時間了。

@@ -1,0 +1,1077 @@
+schema_version: 3
+id: '0647'
+batch: batch-0065
+level: 0C
+slug: pan-o-kau-tame-ni
+title: パンを 買う ために
+summary_zh_tw: 鄰居想與健一起吃早餐，可是廚房只剩一片焦麵包。健答應去附近買新麵包，她在家準備兩個盤子，等他把一袋麵包帶回來。
+speakers:
+- narrator
+- ken
+vocabulary:
+- surface: ため
+  lemma: ため
+  reading: ため
+  romaji: tame
+  translation_zh_tw: 為了
+  scene_id: s04
+  spans:
+  - text: ため
+    romaji: tame
+- surface: パン
+  lemma: パン
+  reading: パン
+  romaji: pan
+  translation_zh_tw: 麵包
+  scene_id: s01
+  spans:
+  - text: パン
+    romaji: pan
+- surface: 店
+  lemma: 店
+  reading: みせ
+  romaji: mise
+  translation_zh_tw: 商店
+  scene_id: s03
+  spans:
+  - text: 店
+    romaji: mise
+    reading: みせ
+- surface: 買います
+  lemma: 買う
+  reading: かいます
+  romaji: kaimasu
+  translation_zh_tw: 買
+  scene_id: s04
+  spans:
+  - text: 買います
+    romaji: kaimasu
+    reading: かいます
+- surface: 待ちます
+  lemma: 待つ
+  reading: まちます
+  romaji: machimasu
+  translation_zh_tw: 等待
+  scene_id: s04
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+lexical_exceptions:
+- lemma: 女
+  reason: 灰髮女士與健在廚房與早餐桌旁分正確位置。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s07
+  - s08
+- lemma: ため
+  reason: 圖像先呈現廚房缺麵包，再顯示健為了補買而走到麵包店。
+  supporting_scene_ids:
+  - s04
+  - s05
+  - s06
+  - s08
+scenes:
+- id: s01
+  image: images/0647/s01.webp
+  visual_zh_tw: 鄰居把焦麵包放在藍盤上，門口的健正走進廚房。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One stopped toaster on the far kitchen counter, one burnt slice on
+    a navy plate isolated to the left. Two unused small plates on breakfast table. A bakery with green sash door
+    and a paper bag originally held by the clerk, then brought home by Ken. Only two fresh small square bread
+    slices inside. No smoke. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob,
+    an oatmeal jacket, an olive scarf and charcoal trousers. Ken is a Japanese man in his early thirties with
+    short black hair, a light olive overshirt and dark trousers. Mid-wide from doorway. Neighbor at counter and
+    Ken arriving over clear tile at same level, two figures and footwear realistically placed with space from
+    cabinet. Single burnt slice on navy plate, off toaster behind. Only the figures named in this shot appear.
+    Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Keep anatomical outlines continuous.
+    Show natural footing on the ground, or the visible seat bearing seated weight. Where furniture, steps, luggage
+    or foreground objects cover part of a person, make the depth physically clear and the visible torso, wrists,
+    arms and legs contiguous. Visible limbs must not end inside the image or enter the ground or props; any intentional
+    close framing ends at the canvas boundary.
+  continuity:
+    characters: &id001
+    - neighbor
+    - ken
+    location: neighbor's apartment kitchen, pedestrian strip bakery and her dining table
+    time: weekend breakfast
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - One stopped toaster on the far kitchen counter, one burnt slice on a navy plate isolated to the left. Two
+      unused small plates on breakfast table. A bakery with green sash door and a paper bag originally held by
+      the clerk, then brought home by Ken. Only two fresh small square bread slices inside. No smoke.
+    carry_over:
+    - 鄰居把焦麵包放在藍盤上，門口的健正走進廚房。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 焼きました。
+      romaji: yakimashita.
+      reading: やきました
+    spoken: おんなのひとはあさにパンをやきました。
+    romaji: Onna no hito wa asa ni pan o yakimashita.
+    translation_zh_tw: 女士早上烤了麵包。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 焦げた
+      romaji: kogeta
+      reading: こげた
+      space_after: true
+    - text: ので、
+      romaji: node,
+      space_after: true
+    - text: 食べません。
+      romaji: tabemasen.
+      reading: たべません
+    spoken: パンがこげたので、たべません。
+    romaji: Pan ga kogeta node, tabemasen.
+    translation_zh_tw: 麵包烤焦了，所以她沒有吃。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 台所
+      romaji: daidokoro
+      reading: だいどころ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: ケンがだいどころのいりぐちにきます。
+    romaji: Ken ga daidokoro no iriguchi ni kimasu.
+    translation_zh_tw: 健來到廚房入口。
+- id: s02
+  image: images/0647/s02.webp
+  visual_zh_tw: 鄰居打開原來裝麵包的空袋讓健看，藍盤仍在較遠的檯面。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One stopped toaster on the far kitchen counter, one burnt slice on
+    a navy plate isolated to the left. Two unused small plates on breakfast table. A bakery with green sash door
+    and a paper bag originally held by the clerk, then brought home by Ken. Only two fresh small square bread
+    slices inside. No smoke. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob,
+    an oatmeal jacket, an olive scarf and charcoal trousers. Ken is a Japanese man in his early thirties with
+    short black hair, a light olive overshirt and dark trousers. Side medium conversation in uncluttered kitchen.
+    Woman holds empty pale paper bag open at chest. Nearby Ken faces it, with one hand resting lightly on chair
+    back. Intact anatomies and physically clear counter and chair positions. Only the figures named in this shot
+    appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural
+    foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Keep anatomical outlines
+    continuous. Show natural footing on the ground, or the visible seat bearing seated weight. Where furniture,
+    steps, luggage or foreground objects cover part of a person, make the depth physically clear and the visible
+    torso, wrists, arms and legs contiguous. Visible limbs must not end inside the image or enter the ground or
+    props; any intentional close framing ends at the canvas boundary.
+  continuity:
+    characters: *id001
+    location: neighbor's apartment kitchen, pedestrian strip bakery and her dining table
+    time: weekend breakfast
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - One stopped toaster on the far kitchen counter, one burnt slice on a navy plate isolated to the left. Two
+      unused small plates on breakfast table. A bakery with green sash door and a paper bag originally held by
+      the clerk, then brought home by Ken. Only two fresh small square bread slices inside. No smoke.
+    carry_over:
+    - 鄰居打開原來裝麵包的空袋讓健看，藍盤仍在較遠的檯面。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 空
+      romaji: sora
+      reading: そら
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 袋
+      romaji: fukuro
+      reading: ふくろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 見せます。
+      romaji: misemasu.
+      reading: みせます
+    spoken: おんなのひとはそらのふくろをケンにみせます。
+    romaji: Onna no hito wa sora no fukuro o Ken ni misemasu.
+    translation_zh_tw: 女士把空紙袋拿給健看。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 焼いて
+      romaji: Yaite
+      reading: やいて
+      space_after: true
+    - text: いない
+      romaji: inai
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: やいていないパンはもうありません。
+    romaji: Yaite inai pan wa mō arimasen.
+    translation_zh_tw: 已經沒有未烤的麵包了。
+  - id: s02-l03
+    speaker: ken
+    spans:
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: どう
+      romaji: dō
+      space_after: true
+    - text: しましょう
+      romaji: shimashō
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: いまから、どうしましょうか。
+    romaji: Ima kara, dō shimashō ka.
+    translation_zh_tw: 接下來怎麼辦？
+- id: s03
+  image: images/0647/s03.webp
+  visual_zh_tw: 兩人站在窗前，看見街上近處的綠門麵包店。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One stopped toaster on the far kitchen counter, one burnt slice on
+    a navy plate isolated to the left. Two unused small plates on breakfast table. A bakery with green sash door
+    and a paper bag originally held by the clerk, then brought home by Ken. Only two fresh small square bread
+    slices inside. No smoke. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob,
+    an oatmeal jacket, an olive scarf and charcoal trousers. Ken is a Japanese man in his early thirties with
+    short black hair, a light olive overshirt and dark trousers. At the kitchen window, from side with uncut shoulders
+    and shoes behind window geometry, neighbor points to small green-sash bakery visible across flat street. Ken
+    looks in same direction, do not depict customer overlap. Only the figures named in this shot appear. Keep
+    action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Keep anatomical outlines continuous.
+    Show natural footing on the ground, or the visible seat bearing seated weight. Where furniture, steps, luggage
+    or foreground objects cover part of a person, make the depth physically clear and the visible torso, wrists,
+    arms and legs contiguous. Visible limbs must not end inside the image or enter the ground or props; any intentional
+    close framing ends at the canvas boundary.
+  continuity:
+    characters: *id001
+    location: neighbor's apartment kitchen, pedestrian strip bakery and her dining table
+    time: weekend breakfast
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - One stopped toaster on the far kitchen counter, one burnt slice on a navy plate isolated to the left. Two
+      unused small plates on breakfast table. A bakery with green sash door and a paper bag originally held by
+      the clerk, then brought home by Ken. Only two fresh small square bread slices inside. No smoke.
+    carry_over:
+    - 兩人站在窗前，看見街上近處的綠門麵包店。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: まどのそとにちいさいパンのみせがみえます。
+    romaji: Mado no soto ni chiisai pan no mise ga miemasu.
+    translation_zh_tw: 從窗外可看見一間小麵包店。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 近い
+      romaji: chikai
+      reading: ちかい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みせはいえからちかいです。
+    romaji: Mise wa ie kara chikai desu.
+    translation_zh_tw: 這家店離家很近。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ケンはまどのそばでみせをみます。
+    romaji: Ken wa mado no soba de mise o mimasu.
+    translation_zh_tw: 健在窗邊看看那家店。
+- id: s04
+  image: images/0647/s04.webp
+  visual_zh_tw: 健在屋內門邊拿一個空的提袋，鄰居留下等他回來。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One stopped toaster on the far kitchen counter, one burnt slice on
+    a navy plate isolated to the left. Two unused small plates on breakfast table. A bakery with green sash door
+    and a paper bag originally held by the clerk, then brought home by Ken. Only two fresh small square bread
+    slices inside. No smoke. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob,
+    an oatmeal jacket, an olive scarf and charcoal trousers. Ken is a Japanese man in his early thirties with
+    short black hair, a light olive overshirt and dark trousers. Doorway side two-shot. Ken takes one loose canvas
+    carry bag, opening clear and empty; neighbor waves from behind at a logical distance. Both pairs of feet on
+    flat floor or in open door, no bars over limbs. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Keep anatomical outlines continuous. Show natural
+    footing on the ground, or the visible seat bearing seated weight. Where furniture, steps, luggage or foreground
+    objects cover part of a person, make the depth physically clear and the visible torso, wrists, arms and legs
+    contiguous. Visible limbs must not end inside the image or enter the ground or props; any intentional close
+    framing ends at the canvas boundary.
+  continuity:
+    characters: *id001
+    location: neighbor's apartment kitchen, pedestrian strip bakery and her dining table
+    time: weekend breakfast
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - One stopped toaster on the far kitchen counter, one burnt slice on a navy plate isolated to the left. Two
+      unused small plates on breakfast table. A bakery with green sash door and a paper bag originally held by
+      the clerk, then brought home by Ken. Only two fresh small square bread slices inside. No smoke.
+    carry_over:
+    - 健在屋內門邊拿一個空的提袋，鄰居留下等他回來。
+  lines:
+  - id: s04-l01
+    speaker: ken
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 買う
+      romaji: kau
+      reading: かう
+      space_after: true
+    - text: ため
+      romaji: tame
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: パンをかうために、みせへいきます。
+    romaji: Pan o kau tame ni, mise e ikimasu.
+    translation_zh_tw: 我去店裡買麵包。
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待って
+      romaji: matte
+      reading: まって
+      space_after: true
+    - text: いて
+      romaji: ite
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: ここでまっていてください。
+    romaji: Koko de matte ite kudasai.
+    translation_zh_tw: 請在這裡等我。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 戻ります。
+      romaji: modorimasu.
+      reading: もどります
+    spoken: おんなのひとはつくえのそばにもどります。
+    romaji: Onna no hito wa tsukue no soba ni modorimasu.
+    translation_zh_tw: 女士回到桌旁。
+- id: s05
+  image: images/0647/s05.webp
+  visual_zh_tw: 健帶著空袋走到綠門麵包店前，窗裡看得到木架上的新鮮麵包。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One stopped toaster on the far kitchen counter, one burnt slice on
+    a navy plate isolated to the left. Two unused small plates on breakfast table. A bakery with green sash door
+    and a paper bag originally held by the clerk, then brought home by Ken. Only two fresh small square bread
+    slices inside. No smoke. Ken is a Japanese man in his early thirties with short black hair, a light olive
+    overshirt and dark trousers. Street medium-wide with Ken stepping naturally onto level pavement in front of
+    green sash door. Empty carry bag on his upper forearm. Shop window shows a tray of white bread; no obstruction
+    cuts shoes. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Keep anatomical outlines continuous. Show natural footing on the ground, or
+    the visible seat bearing seated weight. Where furniture, steps, luggage or foreground objects cover part of
+    a person, make the depth physically clear and the visible torso, wrists, arms and legs contiguous. Visible
+    limbs must not end inside the image or enter the ground or props; any intentional close framing ends at the
+    canvas boundary.
+  continuity:
+    characters:
+    - ken
+    location: neighbor's apartment kitchen, pedestrian strip bakery and her dining table
+    time: weekend breakfast
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - One stopped toaster on the far kitchen counter, one burnt slice on a navy plate isolated to the left. Two
+      unused small plates on breakfast table. A bakery with green sash door and a paper bag originally held by
+      the clerk, then brought home by Ken. Only two fresh small square bread slices inside. No smoke.
+    carry_over:
+    - 健帶著空袋走到綠門麵包店前，窗裡看得到木架上的新鮮麵包。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 買う
+      romaji: kau
+      reading: かう
+      space_after: true
+    - text: ため
+      romaji: tame
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: まち
+      romaji: machi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: パンをかうために、まちのみちをあるきます。
+    romaji: Pan o kau tame ni, machi no michi o arukimasu.
+    translation_zh_tw: 為了買麵包，他沿著街道走。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 緑
+      romaji: Midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: みどりのドアのまえにきました。
+    romaji: Midori no doa no mae ni kimashita.
+    translation_zh_tw: 他來到綠色門前。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: まどからみせのパンがみえます。
+    romaji: Mado kara mise no pan ga miemasu.
+    translation_zh_tw: 從窗戶能看到店裡的麵包。
+- id: s06
+  image: images/0647/s06.webp
+  visual_zh_tw: 健在店內買了兩片麵包，店員把同一個紙袋交過櫃檯。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One stopped toaster on the far kitchen counter, one burnt slice on
+    a navy plate isolated to the left. Two unused small plates on breakfast table. A bakery with green sash door
+    and a paper bag originally held by the clerk, then brought home by Ken. Only two fresh small square bread
+    slices inside. No smoke. Ken is a Japanese man in his early thirties with short black hair, a light olive
+    overshirt and dark trousers. The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet
+    apron. Side mock-up of natural handoff across waist-height counter. Ken receives one plain bag containing
+    two fresh slices, not extra bread on counter. One hand from each, other arm visible, bodies separate. Only
+    the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42
+    percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or
+    watermarks. Keep anatomical outlines continuous. Show natural footing on the ground, or the visible seat bearing
+    seated weight. Where furniture, steps, luggage or foreground objects cover part of a person, make the depth
+    physically clear and the visible torso, wrists, arms and legs contiguous. Visible limbs must not end inside
+    the image or enter the ground or props; any intentional close framing ends at the canvas boundary.
+  continuity:
+    characters:
+    - ken
+    - clerk
+    location: neighbor's apartment kitchen, pedestrian strip bakery and her dining table
+    time: weekend breakfast
+    character_details:
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - One stopped toaster on the far kitchen counter, one burnt slice on a navy plate isolated to the left. Two
+      unused small plates on breakfast table. A bakery with green sash door and a paper bag originally held by
+      the clerk, then brought home by Ken. Only two fresh small square bread slices inside. No smoke.
+    carry_over:
+    - 健在店內買了兩片麵包，店員把同一個紙袋交過櫃檯。
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二枚
+      romaji: nimai
+      reading: にまい
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: しろいパンをにまいください。
+    romaji: Shiroi pan o nimai kudasai.
+    translation_zh_tw: 請給我兩片白麵包。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 袋
+      romaji: fukuro
+      reading: ふくろ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: みせのひとはパンをふくろにいれます。
+    romaji: Mise no hito wa pan o fukuro ni iremasu.
+    translation_zh_tw: 店員把麵包放進紙袋。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 袋
+      romaji: fukuro
+      reading: ふくろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 受け取ります。
+      romaji: uketorimasu.
+      reading: うけとります
+    spoken: ケンはパンのふくろをうけとります。
+    romaji: Ken wa pan no fukuro o uketorimasu.
+    translation_zh_tw: 健接過一袋麵包。
+- id: s07
+  image: images/0647/s07.webp
+  visual_zh_tw: 鄰居在桌上擺好兩個空盤，抬頭看健拿著紙袋走進來。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One stopped toaster on the far kitchen counter, one burnt slice on
+    a navy plate isolated to the left. Two unused small plates on breakfast table. A bakery with green sash door
+    and a paper bag originally held by the clerk, then brought home by Ken. Only two fresh small square bread
+    slices inside. No smoke. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob,
+    an oatmeal jacket, an olive scarf and charcoal trousers. Ken is a Japanese man in his early thirties with
+    short black hair, a light olive overshirt and dark trousers. Wide facing the entrance and single breakfast
+    table. Two clean white plates already placed side by side, neighbor standing and Ken coming in with one paper
+    bag and physically grounded feet. Dark slice remains isolated in remote kitchen. Only the figures named in
+    this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Keep anatomical
+    outlines continuous. Show natural footing on the ground, or the visible seat bearing seated weight. Where
+    furniture, steps, luggage or foreground objects cover part of a person, make the depth physically clear and
+    the visible torso, wrists, arms and legs contiguous. Visible limbs must not end inside the image or enter
+    the ground or props; any intentional close framing ends at the canvas boundary.
+  continuity:
+    characters: *id001
+    location: neighbor's apartment kitchen, pedestrian strip bakery and her dining table
+    time: weekend breakfast
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - One stopped toaster on the far kitchen counter, one burnt slice on a navy plate isolated to the left. Two
+      unused small plates on breakfast table. A bakery with green sash door and a paper bag originally held by
+      the clerk, then brought home by Ken. Only two fresh small square bread slices inside. No smoke.
+    carry_over:
+    - 鄰居在桌上擺好兩個空盤，抬頭看健拿著紙袋走進來。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 皿
+      romaji: sara
+      reading: さら
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二枚
+      romaji: nimai
+      reading: にまい
+      space_after: true
+    - text: 置きました。
+      romaji: okimashita.
+      reading: おきました
+    spoken: おんなのひとはつくえにさらをにまいおきました。
+    romaji: Onna no hito wa tsukue ni sara o nimai okimashita.
+    translation_zh_tw: 女士在桌上擺了兩個盤子。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 戻りました。
+      romaji: modorimashita.
+      reading: もどりました
+    spoken: ケンはパンをもって、いえにもどりました。
+    romaji: Ken wa pan o motte, ie ni modorimashita.
+    translation_zh_tw: 健帶著麵包回來了。
+  - id: s07-l03
+    speaker: ken
+    spans:
+    - text: 二枚
+      romaji: Nimai
+      reading: にまい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: にまいのパンがあります。
+    romaji: Nimai no pan ga arimasu.
+    translation_zh_tw: 買到兩片麵包了。
+- id: s08
+  image: images/0647/s08.webp
+  visual_zh_tw: 兩個白盤各放一片未烤的白麵包，兩人坐下一起吃早餐。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One stopped toaster on the far kitchen counter, one burnt slice on
+    a navy plate isolated to the left. Two unused small plates on breakfast table. A bakery with green sash door
+    and a paper bag originally held by the clerk, then brought home by Ken. Only two fresh small square bread
+    slices inside. No smoke. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob,
+    an oatmeal jacket, an olive scarf and charcoal trousers. Ken is a Japanese man in his early thirties with
+    short black hair, a light olive overshirt and dark trousers. Ending medium wide, both correctly seated with
+    visible chair supports and feet on ground. Place one raw fresh square bread per white plate, no other breads
+    present. Neighbor and Ken greet each other naturally over breakfast. Only the figures named in this shot appear.
+    Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Keep anatomical outlines continuous.
+    Show natural footing on the ground, or the visible seat bearing seated weight. Where furniture, steps, luggage
+    or foreground objects cover part of a person, make the depth physically clear and the visible torso, wrists,
+    arms and legs contiguous. Visible limbs must not end inside the image or enter the ground or props; any intentional
+    close framing ends at the canvas boundary.
+  continuity:
+    characters: *id001
+    location: neighbor's apartment kitchen, pedestrian strip bakery and her dining table
+    time: weekend breakfast
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - Ken is a Japanese man in his early thirties with short black hair, a light olive overshirt and dark trousers.
+    location_details:
+    - One stopped toaster on the far kitchen counter, one burnt slice on a navy plate isolated to the left. Two
+      unused small plates on breakfast table. A bakery with green sash door and a paper bag originally held by
+      the clerk, then brought home by Ken. Only two fresh small square bread slices inside. No smoke.
+    carry_over:
+    - 兩個白盤各放一片未烤的白麵包，兩人坐下一起吃早餐。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 袋
+      romaji: Fukuro
+      reading: ふくろ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出して、
+      romaji: dashite,
+      reading: だして
+      space_after: true
+    - text: 皿
+      romaji: sara
+      reading: さら
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: ふくろからパンをだして、さらにおきます。
+    romaji: Fukuro kara pan o dashite, sara ni okimasu.
+    translation_zh_tw: 他們從袋裡取出麵包，放到盤上。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 一枚ずつ
+      romaji: ichimaizutsu
+      reading: いちまいずつ
+      space_after: true
+    - text: 食べます。
+      romaji: tabemasu.
+      reading: たべます
+    spoken: おんなのひととケンはいちまいずつたべます。
+    romaji: Onna no hito to Ken wa ichimaizutsu tabemasu.
+    translation_zh_tw: 女士和健各吃一片。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: きょう
+      romaji: Kyō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 二人
+      romaji: futari
+      reading: ふたり
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 朝ご飯
+      romaji: asagohan
+      reading: あさごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べます。
+      romaji: tabemasu.
+      reading: たべます
+    spoken: きょうはふたりであさごはんをたべます。
+    romaji: Kyō wa futari de asagohan o tabemasu.
+    translation_zh_tw: 今天兩人一起吃早餐。

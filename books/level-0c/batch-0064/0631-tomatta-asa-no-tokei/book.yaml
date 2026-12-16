@@ -1,0 +1,1080 @@
+schema_version: 3
+id: '0631'
+batch: batch-0064
+level: 0C
+slug: tomatta-asa-no-tokei
+title: 止まった 朝の 時計
+summary_zh_tw: 米娜發現桌鐘一直停在七點五分，但手機已顯示七點十五分。她換上同尺寸的新電池，對準時間再等五分鐘，確認兩個時間都走到了七點二十分。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 時計
+  lemma: 時計
+  reading: とけい
+  romaji: tokei
+  translation_zh_tw: 時鐘
+  scene_id: s01
+  spans:
+  - text: 時計
+    romaji: tokei
+    reading: とけい
+- surface: 時間
+  lemma: 時間
+  reading: じかん
+  romaji: jikan
+  translation_zh_tw: 時間、時刻
+  scene_id: s02
+  spans:
+  - text: 時間
+    romaji: jikan
+    reading: じかん
+- surface: 止まって
+  lemma: 止まる
+  reading: とまって
+  romaji: tomatte
+  translation_zh_tw: 停住了
+  scene_id: s03
+  spans:
+  - text: 止まって
+    romaji: tomatte
+    reading: とまって
+- surface: 電池
+  lemma: 電池
+  reading: でんち
+  romaji: denchi
+  translation_zh_tw: 電池
+  scene_id: s03
+  spans:
+  - text: 電池
+    romaji: denchi
+    reading: でんち
+- surface: 待ちます
+  lemma: 待つ
+  reading: まちます
+  romaji: machimasu
+  translation_zh_tw: 等待
+  scene_id: s07
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+lexical_exceptions:
+- lemma: 七時五分
+  reason: 停住的桌鐘數字、兩根指針都指向七點五分。
+  supporting_scene_ids:
+  - s01
+  - s02
+- lemma: 七時十五分
+  reason: 桌鐘停住時手機已是七點十五分，之後米娜把兩個時刻對齊。
+  supporting_scene_ids:
+  - s02
+  - s06
+- lemma: 七時二十分
+  reason: 等五分鐘後兩個時鐘同步顯示七點二十分。
+  supporting_scene_ids:
+  - s07
+- lemma: 五分
+  reason: 畫面從七點十五分移進五分鐘到七點二十分。
+  supporting_scene_ids:
+  - s07
+- lemma: 携帯
+  reason: 手機的電子時間與白桌鐘分開，可以直接比較。
+  supporting_scene_ids:
+  - s02
+  - s06
+  - s07
+- lemma: 針
+  reason: 換電池後，白桌鐘上長短兩根指針能再走動。
+  supporting_scene_ids:
+  - s02
+  - s06
+- lemma: 合わせる
+  reason: 桌鐘調整到與手機相同的時間。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/0631/s01.webp
+  visual_zh_tw: 米娜坐在早餐桌前看桌鐘，短針略過七、長針指一。
+  image_prompt_en: Bright modern Japanese home, oak table, one small white analog tabletop clock, one plain
+    phone digital clock, no other clocks. The table is at normal seated waist height. One small dry cylindrical
+    cell in clock, one same-size new cell in a plain envelope. Keep every specified clock display exact, no
+    captions or branding. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown
+    hair. Her street outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    Medium wide, Mina seated on a visible wooden chair, both shoes on uninterrupted wood floor. Only analog
+    clock reads 7:05, hour just past 7, minute at 1. Simple breakfast dishes separated. Standing figures have
+    believable weight and feet supported by the floor; seated figures rest on a visible seat. Where legs fall
+    beyond the camera frame or behind a real object, their hidden continuation remains spatially plausible.
+    Keep hands connected to their wrists, uninterrupted silhouettes at object edges and faces, gesture, and
+    teaching props above the lower 42 percent. Use a natural unmarked foreground to the bottom. One warm textured
+    Japanese editorial illustration, 16:9, no watermark, sign text or caption.
+  continuity:
+    characters:
+    - mina
+    location: Mina's breakfast table at home
+    time: one quiet morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street
+      outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Bright modern Japanese home, oak table, one small white analog tabletop clock, one plain phone digital
+      clock, no other clocks. The table is at normal seated waist height. One small dry cylindrical cell in
+      clock, one same-size new cell in a plain envelope. Keep every specified clock display exact, no captions
+      or branding.
+    carry_over:
+    - 米娜坐在早餐桌前看桌鐘，短針略過七、長針指一。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 朝、
+      romaji: Asa,
+      reading: あさ
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 台所
+      romaji: daidokoro
+      reading: だいどころ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 朝ご飯
+      romaji: asagohan
+      reading: あさごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べます。
+      romaji: tabemasu.
+      reading: たべます
+    spoken: あさ、ミナはだいどころであさごはんをたべます。
+    romaji: Asa, Mina wa daidokoro de asagohan o tabemasu.
+    translation_zh_tw: 早上，米娜在廚房吃早餐。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえのうえにしろいとけいがあります。
+    romaji: Tsukue no ue ni shiroi tokei ga arimasu.
+    translation_zh_tw: 桌上有一個白色時鐘。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 七時五分
+      romaji: shichijigofun
+      reading: しちじごふん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: とけいはしちじごふんです。
+    romaji: Tokei wa shichijigofun desu.
+    translation_zh_tw: 時鐘指著七點五分。
+- id: s02
+  image: images/0631/s02.webp
+  visual_zh_tw: 早餐吃完時，桌鐘仍是七點五分，米娜手上的手機顯示七點十五分。
+  image_prompt_en: Bright modern Japanese home, oak table, one small white analog tabletop clock, one plain
+    phone digital clock, no other clocks. The table is at normal seated waist height. One small dry cylindrical
+    cell in clock, one same-size new cell in a plain envelope. Keep every specified clock display exact, no
+    captions or branding. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown
+    hair. Her street outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    Show phone 7:15 and fixed tabletop clock 7:05 side by side with separate faces. Mina grounded seated, holds
+    phone in connected hand; breakfast plate now empty. Standing figures have believable weight and feet supported
+    by the floor; seated figures rest on a visible seat. Where legs fall beyond the camera frame or behind a
+    real object, their hidden continuation remains spatially plausible. Keep hands connected to their wrists,
+    uninterrupted silhouettes at object edges and faces, gesture, and teaching props above the lower 42 percent.
+    Use a natural unmarked foreground to the bottom. One warm textured Japanese editorial illustration, 16:9,
+    no watermark, sign text or caption.
+  continuity:
+    characters:
+    - mina
+    location: Mina's breakfast table at home
+    time: one quiet morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street
+      outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Bright modern Japanese home, oak table, one small white analog tabletop clock, one plain phone digital
+      clock, no other clocks. The table is at normal seated waist height. One small dry cylindrical cell in
+      clock, one same-size new cell in a plain envelope. Keep every specified clock display exact, no captions
+      or branding.
+    carry_over:
+    - 早餐吃完時，桌鐘仍是七點五分，米娜手上的手機顯示七點十五分。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 食べて
+      romaji: Tabete
+      reading: たべて
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: も、
+      romaji: mo,
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: たべてからも、とけいのじかんはおなじです。
+    romaji: Tabete kara mo, tokei no jikan wa onaji desu.
+    translation_zh_tw: 吃完早餐後，時鐘還是顯示同一個時間。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 携帯
+      romaji: Keitai
+      reading: けいたい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見る
+      romaji: miru
+      reading: みる
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 七時十五分
+      romaji: shichijijūgofun
+      reading: しちじじゅうごふん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: けいたいをみると、しちじじゅうごふんです。
+    romaji: Keitai o miru to, shichijijūgofun desu.
+    translation_zh_tw: 手機顯示七點十五分。
+  - id: s02-l03
+    speaker: mina
+    spans:
+    - text: 時間
+      romaji: Jikan
+      reading: じかん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 見えます
+      romaji: miemasu
+      reading: みえます
+      space_after: true
+    - text: が、
+      romaji: ga,
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 動きません
+      romaji: ugokimasen
+      reading: うごきません
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: じかんはみえますが、はりがうごきませんね。
+    romaji: Jikan wa miemasu ga, hari ga ugokimasen ne.
+    translation_zh_tw: 看得到時刻，可是指針沒有走。
+- id: s03
+  image: images/0631/s03.webp
+  visual_zh_tw: 米娜在桌上翻轉時鐘，打開後蓋查看原有電池。
+  image_prompt_en: Bright modern Japanese home, oak table, one small white analog tabletop clock, one plain
+    phone digital clock, no other clocks. The table is at normal seated waist height. One small dry cylindrical
+    cell in clock, one same-size new cell in a plain envelope. Keep every specified clock display exact, no
+    captions or branding. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown
+    hair. Her street outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    Single tabletop near-side close-up, clock facing down with back cover open, one dry old cell in a fixed
+    recess. Both wrists clearly attached, naturally cropped at frame edge not inside table. Standing figures
+    have believable weight and feet supported by the floor; seated figures rest on a visible seat. Where legs
+    fall beyond the camera frame or behind a real object, their hidden continuation remains spatially plausible.
+    Keep hands connected to their wrists, uninterrupted silhouettes at object edges and faces, gesture, and
+    teaching props above the lower 42 percent. Use a natural unmarked foreground to the bottom. One warm textured
+    Japanese editorial illustration, 16:9, no watermark, sign text or caption.
+  continuity:
+    characters:
+    - mina
+    location: Mina's breakfast table at home
+    time: one quiet morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street
+      outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Bright modern Japanese home, oak table, one small white analog tabletop clock, one plain phone digital
+      clock, no other clocks. The table is at normal seated waist height. One small dry cylindrical cell in
+      clock, one same-size new cell in a plain envelope. Keep every specified clock display exact, no captions
+      or branding.
+    carry_over:
+    - 米娜在桌上翻轉時鐘，打開後蓋查看原有電池。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 止まって
+      romaji: tomatte
+      reading: とまって
+      space_after: true
+    - text: いる
+      romaji: iru
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: ミナはとまっているとけいをつくえのうえにおきます。
+    romaji: Mina wa tomatte iru tokei o tsukue no ue ni okimasu.
+    translation_zh_tw: 米娜把停住的時鐘平放在桌上。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 後ろ
+      romaji: ushiro
+      reading: うしろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けて、
+      romaji: akete,
+      reading: あけて
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: とけいのうしろをあけて、なかをみます。
+    romaji: Tokei no ushiro o akete, naka o mimasu.
+    translation_zh_tw: 她打開時鐘後蓋看看裡面。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 小さい
+      romaji: Chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 電池
+      romaji: denchi
+      reading: でんち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: 入って
+      romaji: haitte
+      reading: はいって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ちいさいでんちがひとつはいっています。
+    romaji: Chiisai denchi ga hitotsu haitte imasu.
+    translation_zh_tw: 裡面裝有一顆小電池。
+- id: s04
+  image: images/0631/s04.webp
+  visual_zh_tw: 米娜從裝電池的盒子拿出同尺寸的新電池，兩顆分開擺放。
+  image_prompt_en: Bright modern Japanese home, oak table, one small white analog tabletop clock, one plain
+    phone digital clock, no other clocks. The table is at normal seated waist height. One small dry cylindrical
+    cell in clock, one same-size new cell in a plain envelope. Keep every specified clock display exact, no
+    captions or branding. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown
+    hair. Her street outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    High medium desk angle. One older plain silver-cell and one same-size new cell visually separated, no branding
+    or writing. Mina supports chair with full contact; forearms over desk, no countertop crossing. Standing
+    figures have believable weight and feet supported by the floor; seated figures rest on a visible seat. Where
+    legs fall beyond the camera frame or behind a real object, their hidden continuation remains spatially plausible.
+    Keep hands connected to their wrists, uninterrupted silhouettes at object edges and faces, gesture, and
+    teaching props above the lower 42 percent. Use a natural unmarked foreground to the bottom. One warm textured
+    Japanese editorial illustration, 16:9, no watermark, sign text or caption.
+  continuity:
+    characters:
+    - mina
+    location: Mina's breakfast table at home
+    time: one quiet morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street
+      outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Bright modern Japanese home, oak table, one small white analog tabletop clock, one plain phone digital
+      clock, no other clocks. The table is at normal seated waist height. One small dry cylindrical cell in
+      clock, one same-size new cell in a plain envelope. Keep every specified clock display exact, no captions
+      or branding.
+    carry_over:
+    - 米娜從裝電池的盒子拿出同尺寸的新電池，兩顆分開擺放。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 古い
+      romaji: furui
+      reading: ふるい
+      space_after: true
+    - text: 電池
+      romaji: denchi
+      reading: でんち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: ミナはふるいでんちをだします。
+    romaji: Mina wa furui denchi o dashimasu.
+    translation_zh_tw: 米娜取出舊電池。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 箱
+      romaji: Bako
+      reading: ばこ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 古い
+      romaji: furui
+      reading: ふるい
+      space_after: true
+    - text: 電池
+      romaji: denchi
+      reading: でんち
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: 新しい
+      romaji: atarashii
+      reading: あたらしい
+      space_after: true
+    - text: 電池
+      romaji: denchi
+      reading: でんち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ばこのなかに、ふるいでんちとおなじあたらしいでんちがあります。
+    romaji: Bako no naka ni, furui denchi to onaji atarashii denchi ga arimasu.
+    translation_zh_tw: 盒子裡有同尺寸的新電池。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 古い
+      romaji: Furui
+      reading: ふるい
+      space_after: true
+    - text: ほう
+      romaji: hō
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 新しい
+      romaji: atarashii
+      reading: あたらしい
+      space_after: true
+    - text: ほう
+      romaji: hō
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: ふるいほうとあたらしいほうをちかくにおきます。
+    romaji: Furui hō to atarashii hō o chikaku ni okimasu.
+    translation_zh_tw: 她把新舊兩顆分別放在靠近的位置。
+- id: s05
+  image: images/0631/s05.webp
+  visual_zh_tw: 米娜把一顆新電池裝入桌鐘，舊電池留在旁邊的小托盤。
+  image_prompt_en: Bright modern Japanese home, oak table, one small white analog tabletop clock, one plain
+    phone digital clock, no other clocks. The table is at normal seated waist height. One small dry cylindrical
+    cell in clock, one same-size new cell in a plain envelope. Keep every specified clock display exact, no
+    captions or branding. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown
+    hair. Her street outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    Clearly distinguish old cell in flat dish and new one set fully in clock; normal battery compartment, no
+    wiring. Connected hand rests on open back. One clock only. Standing figures have believable weight and feet
+    supported by the floor; seated figures rest on a visible seat. Where legs fall beyond the camera frame or
+    behind a real object, their hidden continuation remains spatially plausible. Keep hands connected to their
+    wrists, uninterrupted silhouettes at object edges and faces, gesture, and teaching props above the lower
+    42 percent. Use a natural unmarked foreground to the bottom. One warm textured Japanese editorial illustration,
+    16:9, no watermark, sign text or caption.
+  continuity:
+    characters:
+    - mina
+    location: Mina's breakfast table at home
+    time: one quiet morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street
+      outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Bright modern Japanese home, oak table, one small white analog tabletop clock, one plain phone digital
+      clock, no other clocks. The table is at normal seated waist height. One small dry cylindrical cell in
+      clock, one same-size new cell in a plain envelope. Keep every specified clock display exact, no captions
+      or branding.
+    carry_over:
+    - 米娜把一顆新電池裝入桌鐘，舊電池留在旁邊的小托盤。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 新しい
+      romaji: atarashii
+      reading: あたらしい
+      space_after: true
+    - text: 電池
+      romaji: denchi
+      reading: でんち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: ミナはあたらしいでんちをとけいにいれます。
+    romaji: Mina wa atarashii denchi o tokei ni iremasu.
+    translation_zh_tw: 米娜把新電池裝進時鐘。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 古い
+      romaji: Furui
+      reading: ふるい
+      space_after: true
+    - text: 電池
+      romaji: denchi
+      reading: でんち
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 皿
+      romaji: sara
+      reading: さら
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: ふるいでんちはちいさいさらのうえにおきます。
+    romaji: Furui denchi wa chiisai sara no ue ni okimasu.
+    translation_zh_tw: 舊電池放在小盤子上。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 後ろ
+      romaji: ushiro
+      reading: うしろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 閉める
+      romaji: shimeru
+      reading: しめる
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: しました。
+      romaji: shimashita.
+    spoken: とけいのうしろをしめると、おとがしました。
+    romaji: Tokei no ushiro o shimeru to, oto ga shimashita.
+    translation_zh_tw: 她關上時鐘後蓋，聽見走動聲。
+- id: s06
+  image: images/0631/s06.webp
+  visual_zh_tw: 米娜坐在桌邊，將白桌鐘和手機並排，對準七點十五分。
+  image_prompt_en: Bright modern Japanese home, oak table, one small white analog tabletop clock, one plain
+    phone digital clock, no other clocks. The table is at normal seated waist height. One small dry cylindrical
+    cell in clock, one same-size new cell in a plain envelope. Keep every specified clock display exact, no
+    captions or branding. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown
+    hair. Her street outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    Both time displays 7:15, hour at quarter past 7, minute at 3. Mina turns simple rear adjustment while reading
+    phone beside clock, normal opaque edges of clock prevent limbs penetrating object. Standing figures have
+    believable weight and feet supported by the floor; seated figures rest on a visible seat. Where legs fall
+    beyond the camera frame or behind a real object, their hidden continuation remains spatially plausible.
+    Keep hands connected to their wrists, uninterrupted silhouettes at object edges and faces, gesture, and
+    teaching props above the lower 42 percent. Use a natural unmarked foreground to the bottom. One warm textured
+    Japanese editorial illustration, 16:9, no watermark, sign text or caption.
+  continuity:
+    characters:
+    - mina
+    location: Mina's breakfast table at home
+    time: one quiet morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street
+      outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Bright modern Japanese home, oak table, one small white analog tabletop clock, one plain phone digital
+      clock, no other clocks. The table is at normal seated waist height. One small dry cylindrical cell in
+      clock, one same-size new cell in a plain envelope. Keep every specified clock display exact, no captions
+      or branding.
+    carry_over:
+    - 米娜坐在桌邊，將白桌鐘和手機並排，對準七點十五分。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 動きました。
+      romaji: ugokimashita.
+      reading: うごきました
+    spoken: とけいのはりがうごきました。
+    romaji: Tokei no hari ga ugokimashita.
+    translation_zh_tw: 時鐘的指針動了。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 携帯
+      romaji: keitai
+      reading: けいたい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナはけいたいのじかんをみます。
+    romaji: Mina wa keitai no jikan o mimasu.
+    translation_zh_tw: 米娜看手機上的時間。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 七時十五分
+      romaji: shichijijūgofun
+      reading: しちじじゅうごふん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 合わせます。
+      romaji: awasemasu.
+      reading: あわせます
+    spoken: とけいをしちじじゅうごふんにあわせます。
+    romaji: Tokei o shichijijūgofun ni awasemasu.
+    translation_zh_tw: 她把時鐘調到七點十五分。
+- id: s07
+  image: images/0631/s07.webp
+  visual_zh_tw: 米娜坐在桌邊一邊喝水一邊等，桌鐘和手機都已到七點二十分。
+  image_prompt_en: Bright modern Japanese home, oak table, one small white analog tabletop clock, one plain
+    phone digital clock, no other clocks. The table is at normal seated waist height. One small dry cylindrical
+    cell in clock, one same-size new cell in a plain envelope. Keep every specified clock display exact, no
+    captions or branding. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown
+    hair. Her street outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    Medium over tabletop. Both clocks 7:20, minute at 4 and hour one third toward 8. Mina seated fully on visible
+    chair, connected hand holds clear water glass high enough, feet on continuous floor. Standing figures have
+    believable weight and feet supported by the floor; seated figures rest on a visible seat. Where legs fall
+    beyond the camera frame or behind a real object, their hidden continuation remains spatially plausible.
+    Keep hands connected to their wrists, uninterrupted silhouettes at object edges and faces, gesture, and
+    teaching props above the lower 42 percent. Use a natural unmarked foreground to the bottom. One warm textured
+    Japanese editorial illustration, 16:9, no watermark, sign text or caption.
+  continuity:
+    characters:
+    - mina
+    location: Mina's breakfast table at home
+    time: one quiet morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street
+      outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Bright modern Japanese home, oak table, one small white analog tabletop clock, one plain phone digital
+      clock, no other clocks. The table is at normal seated waist height. One small dry cylindrical cell in
+      clock, one same-size new cell in a plain envelope. Keep every specified clock display exact, no captions
+      or branding.
+    carry_over:
+    - 米娜坐在桌邊一邊喝水一邊等，桌鐘和手機都已到七點二十分。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲んで、
+      romaji: nonde,
+      reading: のんで
+      space_after: true
+    - text: 五分
+      romaji: gofun
+      reading: ごふん
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: ミナはみずをのんで、ごふんまちます。
+    romaji: Mina wa mizu o nonde, gofun machimasu.
+    translation_zh_tw: 米娜喝水等了五分鐘。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 携帯
+      romaji: Keitai
+      reading: けいたい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 七時二十分
+      romaji: shichijinijuppun
+      reading: しちじにじゅっぷん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なりました。
+      romaji: narimashita.
+    spoken: けいたいはしちじにじゅっぷんになりました。
+    romaji: Keitai wa shichijinijuppun ni narimashita.
+    translation_zh_tw: 手機已顯示七點二十分。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 七時二十分
+      romaji: shichijinijuppun
+      reading: しちじにじゅっぷん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: しろいとけいもしちじにじゅっぷんです。
+    romaji: Shiroi tokei mo shichijinijuppun desu.
+    translation_zh_tw: 白色時鐘也顯示七點二十分。
+- id: s08
+  image: images/0631/s08.webp
+  visual_zh_tw: 米娜站起來把白桌鐘放回桌邊乾燥的小架，桌鐘仍是七點二十分。
+  image_prompt_en: Bright modern Japanese home, oak table, one small white analog tabletop clock, one plain
+    phone digital clock, no other clocks. The table is at normal seated waist height. One small dry cylindrical
+    cell in clock, one same-size new cell in a plain envelope. Keep every specified clock display exact, no
+    captions or branding. Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown
+    hair. Her street outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    Side view of Mina setting the one clock on safe flat side shelf; upright and still 7:20. Feet fully planted,
+    table edge away from her torso. Old cell in one dish remains distant. Standing figures have believable weight
+    and feet supported by the floor; seated figures rest on a visible seat. Where legs fall beyond the camera
+    frame or behind a real object, their hidden continuation remains spatially plausible. Keep hands connected
+    to their wrists, uninterrupted silhouettes at object edges and faces, gesture, and teaching props above
+    the lower 42 percent. Use a natural unmarked foreground to the bottom. One warm textured Japanese editorial
+    illustration, 16:9, no watermark, sign text or caption.
+  continuity:
+    characters:
+    - mina
+    location: Mina's breakfast table at home
+    time: one quiet morning
+    character_details:
+    - Mina is a Japanese woman in her late twenties, shoulder-length side-parted dark brown hair. Her street
+      outfit is a mustard cardigan over an ivory shirt, navy trousers and a brown crossbody bag.
+    location_details:
+    - Bright modern Japanese home, oak table, one small white analog tabletop clock, one plain phone digital
+      clock, no other clocks. The table is at normal seated waist height. One small dry cylindrical cell in
+      clock, one same-size new cell in a plain envelope. Keep every specified clock display exact, no captions
+      or branding.
+    carry_over:
+    - 米娜站起來把白桌鐘放回桌邊乾燥的小架，桌鐘仍是七點二十分。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ふたつのじかんがおなじです。
+    romaji: Futatsu no jikan ga onaji desu.
+    translation_zh_tw: 兩個時間一致。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: ミナはとけいをしろいたなにおきます。
+    romaji: Mina wa tokei o shiroi tana ni okimasu.
+    translation_zh_tw: 她把時鐘放回白色架上。
+  - id: s08-l03
+    speaker: mina
+    spans:
+    - text: これで、
+      romaji: Korede,
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 分かります。
+      romaji: wakarimasu.
+      reading: わかります
+    spoken: これで、あさのじかんがわかります。
+    romaji: Korede, asa no jikan ga wakarimasu.
+    translation_zh_tw: 這樣早上就知道幾點了。

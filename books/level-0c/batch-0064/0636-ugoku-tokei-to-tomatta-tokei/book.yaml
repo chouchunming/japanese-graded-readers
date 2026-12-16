@@ -1,0 +1,1139 @@
+schema_version: 3
+id: '0636'
+batch: batch-0064
+level: 0C
+slug: ugoku-tokei-to-tomatta-tokei
+title: 動く 時計と 止まった 時計
+summary_zh_tw: 鄰居怕自己誤以為掛鐘停了。她從旁邊的小電子鐘記下時間，等五分鐘再比對，發現掛鐘的長針確實不動，因而知道先用電子鐘計時。
+speakers:
+- narrator
+vocabulary:
+- surface: 時計
+  lemma: 時計
+  reading: とけい
+  romaji: tokei
+  translation_zh_tw: 時鐘
+  scene_id: s01
+  spans:
+  - text: 時計
+    romaji: tokei
+    reading: とけい
+- surface: 時間
+  lemma: 時間
+  reading: じかん
+  romaji: jikan
+  translation_zh_tw: 時間、時刻
+  scene_id: s02
+  spans:
+  - text: 時間
+    romaji: jikan
+    reading: じかん
+- surface: 針
+  lemma: 針
+  reading: はり
+  romaji: hari
+  translation_zh_tw: 指針
+  scene_id: s02
+  spans:
+  - text: 針
+    romaji: hari
+    reading: はり
+- surface: 待ちます
+  lemma: 待つ
+  reading: まちます
+  romaji: machimasu
+  translation_zh_tw: 等待
+  scene_id: s04
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+- surface: 進みます
+  lemma: 進む
+  reading: すすみます
+  romaji: susumimasu
+  translation_zh_tw: 時間往前走
+  scene_id: s05
+  spans:
+  - text: 進みます
+    romaji: susumimasu
+    reading: すすみます
+lexical_exceptions:
+- lemma: 三時十五分
+  reason: 最初兩個鐘都顯示三點十五分，掛鐘之後仍停在同一個位置。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s05
+- lemma: 三時二十分
+  reason: 架鐘等待後到三點二十分，小卡也記下此時間。
+  supporting_scene_ids:
+  - s04
+  - s05
+  - s06
+- lemma: 五分
+  reason: 兩次記下的時刻相隔五分鐘。
+  supporting_scene_ids:
+  - s04
+- lemma: 針
+  reason: 掛鐘的長短指針清楚，等了一段時間仍在相同位置。
+  supporting_scene_ids:
+  - s02
+  - s05
+  - s08
+- lemma: 女
+  reason: 同一位戴綠圍巾的鄰居示範比對兩座時鐘。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s07
+  - s08
+- lemma: 壁
+  reason: 掛鐘掛在牆上，可以和架上的小電子鐘分辨。
+  supporting_scene_ids:
+  - s01
+- lemma: 進む
+  reason: 小鐘從三點十五分走到三點二十分。
+  supporting_scene_ids:
+  - s05
+scenes:
+- id: s01
+  image: images/0636/s01.webp
+  visual_zh_tw: 女士站在客廳看掛鐘與架上的電子鐘，兩者都顯示三點十五分。
+  image_prompt_en: 'Original Japanese apartment with only two clocks: a round ivory wall clock whose hour hand
+    stays slightly past 3 and minute hand stays at 3, showing exactly 3:15; a small flat digital clock on narrow
+    dry shelf, first 3:15 then 3:20. Ceramic pot on visible side shelf. No watches, phones or extra clock motifs.
+    The neighbor is a Japanese woman in her early sixties with a silver-streaked bob. Her street outfit is an
+    oatmeal jacket, olive scarf and charcoal trousers. Wide living room. The older woman stands on one flat
+    floor, away from low shelf. Two clocks only, digital 3:15 and analog 3:15 (minute to 3, hour one quarter
+    toward 4). Both faces clear. Standing figures have believable weight and feet supported by the floor; seated
+    figures rest on a visible seat. Where legs fall beyond the camera frame or behind a real object, their hidden
+    continuation remains spatially plausible. Keep hands connected to their wrists, uninterrupted silhouettes
+    at object edges and faces, gesture, and teaching props above the lower 42 percent. Use a natural unmarked
+    foreground to the bottom. One warm textured Japanese editorial illustration, 16:9, no watermark, sign text
+    or caption.'
+  continuity:
+    characters:
+    - neighbor
+    location: a calm room with a wall clock and tabletop clock
+    time: afternoon in consistent daylight
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob. Her street outfit is
+      an oatmeal jacket, olive scarf and charcoal trousers.
+    location_details:
+    - 'Original Japanese apartment with only two clocks: a round ivory wall clock whose hour hand stays slightly
+      past 3 and minute hand stays at 3, showing exactly 3:15; a small flat digital clock on narrow dry shelf,
+      first 3:15 then 3:20. Ceramic pot on visible side shelf. No watches, phones or extra clock motifs.'
+    carry_over:
+    - 女士站在客廳看掛鐘與架上的電子鐘，兩者都顯示三點十五分。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 部屋
+      romaji: Heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: へやにはとけいがふたつあります。
+    romaji: Heya ni wa tokei ga futatsu arimasu.
+    translation_zh_tw: 房間裡有兩個時鐘。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 一つ
+      romaji: Hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 壁
+      romaji: kabe
+      reading: かべ
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ひとつはかべに、もうひとつはたなのうえにあります。
+    romaji: Hitotsu wa kabe ni, mō hitotsu wa tana no ue ni arimasu.
+    translation_zh_tw: 一個掛在高處，另一個放在架上。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どちら
+      romaji: dochira
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 三時十五分
+      romaji: sanjijūgofun
+      reading: さんじじゅうごふん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いまはどちらもさんじじゅうごふんです。
+    romaji: Ima wa dochira mo sanjijūgofun desu.
+    translation_zh_tw: 現在兩個都顯示三點十五分。
+- id: s02
+  image: images/0636/s02.webp
+  visual_zh_tw: 女士靠近觀察掛鐘，分針指三，時針略過三，電子鐘在旁。
+  image_prompt_en: 'Original Japanese apartment with only two clocks: a round ivory wall clock whose hour hand
+    stays slightly past 3 and minute hand stays at 3, showing exactly 3:15; a small flat digital clock on narrow
+    dry shelf, first 3:15 then 3:20. Ceramic pot on visible side shelf. No watches, phones or extra clock motifs.
+    The neighbor is a Japanese woman in her early sixties with a silver-streaked bob. Her street outfit is an
+    oatmeal jacket, olive scarf and charcoal trousers. Side close profile near wall without touching it. Only
+    wall clock prominent, long minute hand points right at 3, short hour slightly past it. Keep shoulders clear
+    from wall and frame. Standing figures have believable weight and feet supported by the floor; seated figures
+    rest on a visible seat. Where legs fall beyond the camera frame or behind a real object, their hidden continuation
+    remains spatially plausible. Keep hands connected to their wrists, uninterrupted silhouettes at object edges
+    and faces, gesture, and teaching props above the lower 42 percent. Use a natural unmarked foreground to
+    the bottom. One warm textured Japanese editorial illustration, 16:9, no watermark, sign text or caption.'
+  continuity:
+    characters:
+    - neighbor
+    location: a calm room with a wall clock and tabletop clock
+    time: afternoon in consistent daylight
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob. Her street outfit is
+      an oatmeal jacket, olive scarf and charcoal trousers.
+    location_details:
+    - 'Original Japanese apartment with only two clocks: a round ivory wall clock whose hour hand stays slightly
+      past 3 and minute hand stays at 3, showing exactly 3:15; a small flat digital clock on narrow dry shelf,
+      first 3:15 then 3:20. Ceramic pot on visible side shelf. No watches, phones or extra clock motifs.'
+    carry_over:
+    - 女士靠近觀察掛鐘，分針指三，時針略過三，電子鐘在旁。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 上
+      romaji: Ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 短い
+      romaji: mijikai
+      reading: みじかい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: うえのとけいにはながいはりとみじかいはりがあります。
+    romaji: Ue no tokei ni wa nagai hari to mijikai hari ga arimasu.
+    translation_zh_tw: 上面的鐘有長針和短針。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 長い
+      romaji: Nagai
+      reading: ながい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 動きません。
+      romaji: ugokimasen.
+      reading: うごきません
+    spoken: ながいはりがうごきません。
+    romaji: Nagai hari ga ugokimasen.
+    translation_zh_tw: 長針幾乎看不出在動。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 短い
+      romaji: Mijikai
+      reading: みじかい
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: だけ
+      romaji: dake
+      space_after: true
+    - text: では、
+      romaji: deha,
+      space_after: true
+    - text: 止まった
+      romaji: tomatta
+      reading: とまった
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: 分かりません。
+      romaji: wakarimasen.
+      reading: わかりません
+    spoken: みじかいじかんだけでは、とまったかわかりません。
+    romaji: Mijikai jikan dake deha, tomatta ka wakarimasen.
+    translation_zh_tw: 只看一小段時間，無法確定是否停了。
+- id: s03
+  image: images/0636/s03.webp
+  visual_zh_tw: 女士坐到靠架的椅上，在短時間小卡的前欄記下電子鐘的三點十五分。
+  image_prompt_en: 'Original Japanese apartment with only two clocks: a round ivory wall clock whose hour hand
+    stays slightly past 3 and minute hand stays at 3, showing exactly 3:15; a small flat digital clock on narrow
+    dry shelf, first 3:15 then 3:20. Ceramic pot on visible side shelf. No watches, phones or extra clock motifs.
+    The neighbor is a Japanese woman in her early sixties with a silver-streaked bob. Her street outfit is an
+    oatmeal jacket, olive scarf and charcoal trousers. Neighbor seated on real chair, feet fully on wood. Arm
+    rests over side table; one pencil and tiny note with only ''3:15'' allowed. Shelf digital 3:15, round wall
+    clock kept out of crop. Standing figures have believable weight and feet supported by the floor; seated
+    figures rest on a visible seat. Where legs fall beyond the camera frame or behind a real object, their hidden
+    continuation remains spatially plausible. Keep hands connected to their wrists, uninterrupted silhouettes
+    at object edges and faces, gesture, and teaching props above the lower 42 percent. Use a natural unmarked
+    foreground to the bottom. One warm textured Japanese editorial illustration, 16:9, no watermark, sign text
+    or caption.'
+  continuity:
+    characters:
+    - neighbor
+    location: a calm room with a wall clock and tabletop clock
+    time: afternoon in consistent daylight
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob. Her street outfit is
+      an oatmeal jacket, olive scarf and charcoal trousers.
+    location_details:
+    - 'Original Japanese apartment with only two clocks: a round ivory wall clock whose hour hand stays slightly
+      past 3 and minute hand stays at 3, showing exactly 3:15; a small flat digital clock on narrow dry shelf,
+      first 3:15 then 3:20. Ceramic pot on visible side shelf. No watches, phones or extra clock motifs.'
+    carry_over:
+    - 女士坐到靠架的椅上，在短時間小卡的前欄記下電子鐘的三點十五分。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って
+      romaji: suwatte
+      reading: すわって
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: おんなのひとはいすにすわってみます。
+    romaji: Onna no hito wa isu ni suwatte mimasu.
+    translation_zh_tw: 女士試著在椅子上坐下來觀察。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 棚
+      romaji: Tana
+      reading: たな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 書きます。
+      romaji: kakimasu.
+      reading: かきます
+    spoken: たなのとけいのじかんをかみにかきます。
+    romaji: Tana no tokei no jikan o kami ni kakimasu.
+    translation_zh_tw: 她把架上時鐘顯示的時間寫在紙上。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 三時十五分
+      romaji: Sanjijūgofun
+      reading: さんじじゅうごふん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 書きました。
+      romaji: kakimashita.
+      reading: かきました
+    spoken: さんじじゅうごふんとかきました。
+    romaji: Sanjijūgofun to kakimashita.
+    translation_zh_tw: 她寫下三點十五分。
+- id: s04
+  image: images/0636/s04.webp
+  visual_zh_tw: 女士把小卡放在桌上，坐著喝水稍等，架上的鐘已顯示三點二十分。
+  image_prompt_en: 'Original Japanese apartment with only two clocks: a round ivory wall clock whose hour hand
+    stays slightly past 3 and minute hand stays at 3, showing exactly 3:15; a small flat digital clock on narrow
+    dry shelf, first 3:15 then 3:20. Ceramic pot on visible side shelf. No watches, phones or extra clock motifs.
+    The neighbor is a Japanese woman in her early sixties with a silver-streaked bob. Her street outfit is an
+    oatmeal jacket, olive scarf and charcoal trousers. Medium seated, feet beside chair legs on same floor plane,
+    hand holding clear glass above desk edge. Digital now 3:20. Note still shows only initial 3:15, upper field.
+    Standing figures have believable weight and feet supported by the floor; seated figures rest on a visible
+    seat. Where legs fall beyond the camera frame or behind a real object, their hidden continuation remains
+    spatially plausible. Keep hands connected to their wrists, uninterrupted silhouettes at object edges and
+    faces, gesture, and teaching props above the lower 42 percent. Use a natural unmarked foreground to the
+    bottom. One warm textured Japanese editorial illustration, 16:9, no watermark, sign text or caption.'
+  continuity:
+    characters:
+    - neighbor
+    location: a calm room with a wall clock and tabletop clock
+    time: afternoon in consistent daylight
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob. Her street outfit is
+      an oatmeal jacket, olive scarf and charcoal trousers.
+    location_details:
+    - 'Original Japanese apartment with only two clocks: a round ivory wall clock whose hour hand stays slightly
+      past 3 and minute hand stays at 3, showing exactly 3:15; a small flat digital clock on narrow dry shelf,
+      first 3:15 then 3:20. Ceramic pot on visible side shelf. No watches, phones or extra clock motifs.'
+    carry_over:
+    - 女士把小卡放在桌上，坐著喝水稍等，架上的鐘已顯示三點二十分。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲んで、
+      romaji: nonde,
+      reading: のんで
+      space_after: true
+    - text: 五分
+      romaji: gofun
+      reading: ごふん
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: みずをのんで、ごふんまちます。
+    romaji: Mizu o nonde, gofun machimasu.
+    translation_zh_tw: 她喝著水等了五分鐘。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 棚
+      romaji: Tana
+      reading: たな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 三時二十分
+      romaji: sanjinijuppun
+      reading: さんじにじゅっぷん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なりました。
+      romaji: narimashita.
+    spoken: たなのとけいはさんじにじゅっぷんになりました。
+    romaji: Tana no tokei wa sanjinijuppun ni narimashita.
+    translation_zh_tw: 架上時鐘到了三點二十分。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: おんなのひとはうえのとけいをみてみます。
+    romaji: Onna no hito wa ue no tokei o mite mimasu.
+    translation_zh_tw: 女士再看看上方的掛鐘。
+- id: s05
+  image: images/0636/s05.webp
+  visual_zh_tw: 兩個鐘同時入鏡，掛鐘仍十五分，電子鐘已二十分，女士指著掛鐘。
+  image_prompt_en: 'Original Japanese apartment with only two clocks: a round ivory wall clock whose hour hand
+    stays slightly past 3 and minute hand stays at 3, showing exactly 3:15; a small flat digital clock on narrow
+    dry shelf, first 3:15 then 3:20. Ceramic pot on visible side shelf. No watches, phones or extra clock motifs.
+    The neighbor is a Japanese woman in her early sixties with a silver-streaked bob. Her street outfit is an
+    oatmeal jacket, olive scarf and charcoal trousers. Seated or standing genuinely beside shelf, grounded and
+    no fusion with counter. Exact faces: wall 3:15, digital 3:20. Woman indicates the stationary minute hand,
+    both pieces clearly separate. Standing figures have believable weight and feet supported by the floor; seated
+    figures rest on a visible seat. Where legs fall beyond the camera frame or behind a real object, their hidden
+    continuation remains spatially plausible. Keep hands connected to their wrists, uninterrupted silhouettes
+    at object edges and faces, gesture, and teaching props above the lower 42 percent. Use a natural unmarked
+    foreground to the bottom. One warm textured Japanese editorial illustration, 16:9, no watermark, sign text
+    or caption.'
+  continuity:
+    characters:
+    - neighbor
+    location: a calm room with a wall clock and tabletop clock
+    time: afternoon in consistent daylight
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob. Her street outfit is
+      an oatmeal jacket, olive scarf and charcoal trousers.
+    location_details:
+    - 'Original Japanese apartment with only two clocks: a round ivory wall clock whose hour hand stays slightly
+      past 3 and minute hand stays at 3, showing exactly 3:15; a small flat digital clock on narrow dry shelf,
+      first 3:15 then 3:20. Ceramic pot on visible side shelf. No watches, phones or extra clock motifs.'
+    carry_over:
+    - 兩個鐘同時入鏡，掛鐘仍十五分，電子鐘已二十分，女士指著掛鐘。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 上
+      romaji: Ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 三時十五分
+      romaji: sanjijūgofun
+      reading: さんじじゅうごふん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: うえのとけいはまださんじじゅうごふんです。
+    romaji: Ue no tokei wa mada sanjijūgofun desu.
+    translation_zh_tw: 上方的鐘仍是三點十五分。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 棚
+      romaji: Tana
+      reading: たな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 進みます。
+      romaji: susumimasu.
+      reading: すすみます
+    spoken: たなのとけいはすすみます。
+    romaji: Tana no tokei wa susumimasu.
+    translation_zh_tw: 架上的鐘確實在走。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 上
+      romaji: Ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: うえのながいはりはおなじところにあります。
+    romaji: Ue no nagai hari wa onaji tokoro ni arimasu.
+    translation_zh_tw: 掛鐘的長針還在原來的位置。
+- id: s06
+  image: images/0636/s06.webp
+  visual_zh_tw: 女士在紙上新增第二個時間，旁邊架鐘顯示三點二十。
+  image_prompt_en: 'Original Japanese apartment with only two clocks: a round ivory wall clock whose hour hand
+    stays slightly past 3 and minute hand stays at 3, showing exactly 3:15; a small flat digital clock on narrow
+    dry shelf, first 3:15 then 3:20. Ceramic pot on visible side shelf. No watches, phones or extra clock motifs.
+    The neighbor is a Japanese woman in her early sixties with a silver-streaked bob. Her street outfit is an
+    oatmeal jacket, olive scarf and charcoal trousers. Tabletop note two separate rows, ''3:15'' and ''3:20''
+    only, no text. The wall clock is 3:15 if visible. Right arm visibly travels from real shoulder to pencil,
+    hand rests above table boundary. Standing figures have believable weight and feet supported by the floor;
+    seated figures rest on a visible seat. Where legs fall beyond the camera frame or behind a real object,
+    their hidden continuation remains spatially plausible. Keep hands connected to their wrists, uninterrupted
+    silhouettes at object edges and faces, gesture, and teaching props above the lower 42 percent. Use a natural
+    unmarked foreground to the bottom. One warm textured Japanese editorial illustration, 16:9, no watermark,
+    sign text or caption.'
+  continuity:
+    characters:
+    - neighbor
+    location: a calm room with a wall clock and tabletop clock
+    time: afternoon in consistent daylight
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob. Her street outfit is
+      an oatmeal jacket, olive scarf and charcoal trousers.
+    location_details:
+    - 'Original Japanese apartment with only two clocks: a round ivory wall clock whose hour hand stays slightly
+      past 3 and minute hand stays at 3, showing exactly 3:15; a small flat digital clock on narrow dry shelf,
+      first 3:15 then 3:20. Ceramic pot on visible side shelf. No watches, phones or extra clock motifs.'
+    carry_over:
+    - 女士在紙上新增第二個時間，旁邊架鐘顯示三點二十。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 紙
+      romaji: Kami
+      reading: かみ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 三時二十分
+      romaji: sanjinijuppun
+      reading: さんじにじゅっぷん
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 書きます。
+      romaji: kakimasu.
+      reading: かきます
+    spoken: かみにさんじにじゅっぷんもかきます。
+    romaji: Kami ni sanjinijuppun mo kakimasu.
+    translation_zh_tw: 她也在紙上寫下三點二十分。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 止まった
+      romaji: tomatta
+      reading: とまった
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 分かります。
+      romaji: wakarimasu.
+      reading: わかります
+    spoken: ふたつのじかんをみて、うえのとけいがとまったとわかります。
+    romaji: Futatsu no jikan o mite, ue no tokei ga tomatta to wakarimasu.
+    translation_zh_tw: 比對兩個時刻後，她確定掛鐘停了。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 確かめる
+      romaji: tashikameru
+      reading: たしかめる
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます。
+      romaji: dekimasu.
+    spoken: ふたつのとけいがあると、たしかめることができます。
+    romaji: Futatsu no tokei ga aru to, tashikameru koto ga dekimasu.
+    translation_zh_tw: 起初只看掛鐘，還分辨不出來。
+- id: s07
+  image: images/0636/s07.webp
+  visual_zh_tw: 女士把架上的小鐘移到自己容易看到的角落，懸掛的圓鐘留在原處。
+  image_prompt_en: 'Original Japanese apartment with only two clocks: a round ivory wall clock whose hour hand
+    stays slightly past 3 and minute hand stays at 3, showing exactly 3:15; a small flat digital clock on narrow
+    dry shelf, first 3:15 then 3:20. Ceramic pot on visible side shelf. No watches, phones or extra clock motifs.
+    The neighbor is a Japanese woman in her early sixties with a silver-streaked bob. Her street outfit is an
+    oatmeal jacket, olive scarf and charcoal trousers. Medium with small digital clock placed onto flat exposed
+    top, completely supported. Note held in other hand. Woman stands free of shelf edge, both heels on wooden
+    floor. Fixed wall clock 3:15. Standing figures have believable weight and feet supported by the floor; seated
+    figures rest on a visible seat. Where legs fall beyond the camera frame or behind a real object, their hidden
+    continuation remains spatially plausible. Keep hands connected to their wrists, uninterrupted silhouettes
+    at object edges and faces, gesture, and teaching props above the lower 42 percent. Use a natural unmarked
+    foreground to the bottom. One warm textured Japanese editorial illustration, 16:9, no watermark, sign text
+    or caption.'
+  continuity:
+    characters:
+    - neighbor
+    location: a calm room with a wall clock and tabletop clock
+    time: afternoon in consistent daylight
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob. Her street outfit is
+      an oatmeal jacket, olive scarf and charcoal trousers.
+    location_details:
+    - 'Original Japanese apartment with only two clocks: a round ivory wall clock whose hour hand stays slightly
+      past 3 and minute hand stays at 3, showing exactly 3:15; a small flat digital clock on narrow dry shelf,
+      first 3:15 then 3:20. Ceramic pot on visible side shelf. No watches, phones or extra clock motifs.'
+    carry_over:
+    - 女士把架上的小鐘移到自己容易看到的角落，懸掛的圓鐘留在原處。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 止まった
+      romaji: Tomatta
+      reading: とまった
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: とまったとけいはうえにあります。
+    romaji: Tomatta tokei wa ue ni arimasu.
+    translation_zh_tw: 停住的鐘還掛在上方。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: おんなのひとはちいさいとけいをいすのそばにおきます。
+    romaji: Onna no hito wa chiisai tokei o isu no soba ni okimasu.
+    translation_zh_tw: 女士把小鐘放到容易看見的地方。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: いまのじかんは、ちいさいとけいでみます。
+    romaji: Ima no jikan wa, chiisai tokei de mimasu.
+    translation_zh_tw: 現在的時間就看這個鐘。
+- id: s08
+  image: images/0636/s08.webp
+  visual_zh_tw: 她拿著時間小卡坐回椅子，眼前的小鐘持續走動，掛鐘仍是三點十五。
+  image_prompt_en: 'Original Japanese apartment with only two clocks: a round ivory wall clock whose hour hand
+    stays slightly past 3 and minute hand stays at 3, showing exactly 3:15; a small flat digital clock on narrow
+    dry shelf, first 3:15 then 3:20. Ceramic pot on visible side shelf. No watches, phones or extra clock motifs.
+    The neighbor is a Japanese woman in her early sixties with a silver-streaked bob. Her street outfit is an
+    oatmeal jacket, olive scarf and charcoal trousers. Finish wide, woman seated with note, stable posture.
+    Wall clock remains exact 3:15 and digital 3:20. Note legibility optional in closing. Natural unobstructed
+    lower body and solid support. Standing figures have believable weight and feet supported by the floor; seated
+    figures rest on a visible seat. Where legs fall beyond the camera frame or behind a real object, their hidden
+    continuation remains spatially plausible. Keep hands connected to their wrists, uninterrupted silhouettes
+    at object edges and faces, gesture, and teaching props above the lower 42 percent. Use a natural unmarked
+    foreground to the bottom. One warm textured Japanese editorial illustration, 16:9, no watermark, sign text
+    or caption.'
+  continuity:
+    characters:
+    - neighbor
+    location: a calm room with a wall clock and tabletop clock
+    time: afternoon in consistent daylight
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob. Her street outfit is
+      an oatmeal jacket, olive scarf and charcoal trousers.
+    location_details:
+    - 'Original Japanese apartment with only two clocks: a round ivory wall clock whose hour hand stays slightly
+      past 3 and minute hand stays at 3, showing exactly 3:15; a small flat digital clock on narrow dry shelf,
+      first 3:15 then 3:20. Ceramic pot on visible side shelf. No watches, phones or extra clock motifs.'
+    carry_over:
+    - 她拿著時間小卡坐回椅子，眼前的小鐘持續走動，掛鐘仍是三點十五。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 針
+      romaji: Hari
+      reading: はり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 止まった
+      romaji: tomatta
+      reading: とまった
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 思ったら、
+      romaji: omottara,
+      reading: おもったら
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 待って
+      romaji: matte
+      reading: まって
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: はりがとまったとおもったら、すこしまってみます。
+    romaji: Hari ga tomatta to omottara, sukoshi matte mimasu.
+    translation_zh_tw: 如果覺得指針停了，就試著等一下。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 確かめる
+      romaji: tashikameru
+      reading: たしかめる
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます。
+      romaji: dekimasu.
+    spoken: とけいがふたつあると、じかんをたしかめることができます。
+    romaji: Tokei ga futatsu aru to, jikan o tashikameru koto ga dekimasu.
+    translation_zh_tw: 有另一個時鐘，就能對照時間。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: 今
+      romaji: ima
+      reading: いま
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: おんなのひとはちいさいとけいで、いまのじかんをみます。
+    romaji: Onna no hito wa chiisai tokei de, ima no jikan o mimasu.
+    translation_zh_tw: 女士現在用架上的鐘看時間。
