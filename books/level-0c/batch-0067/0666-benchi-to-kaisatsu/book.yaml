@@ -1,0 +1,1163 @@
+schema_version: 3
+id: '0666'
+batch: batch-0067
+level: 0C
+slug: benchi-to-kaisatsu
+title: ベンチと 改札
+summary_zh_tw: 鄰居在找票時，觀察同一座車站的長椅、剪票口和剪票口後的月臺。她先在長椅旁確認內袋，拿著票才走到站務員面前，終於看見站內那一側。
+speakers:
+- narrator
+vocabulary:
+- surface: 改札
+  lemma: 改札
+  reading: かいさつ
+  romaji: kaisatsu
+  translation_zh_tw: 剪票口
+  scene_id: s02
+  spans:
+  - text: 改札
+    romaji: kaisatsu
+    reading: かいさつ
+- surface: ベンチ
+  lemma: ベンチ
+  reading: ベンチ
+  romaji: benchi
+  translation_zh_tw: 長椅
+  scene_id: s01
+  spans:
+  - text: ベンチ
+    romaji: benchi
+- surface: 中
+  lemma: 中
+  reading: なか
+  romaji: naka
+  translation_zh_tw: 裡面
+  scene_id: s03
+  spans:
+  - text: 中
+    romaji: naka
+    reading: なか
+- surface: 切符
+  lemma: 切符
+  reading: きっぷ
+  romaji: kippu
+  translation_zh_tw: 車票
+  scene_id: s04
+  spans:
+  - text: 切符
+    romaji: kippu
+    reading: きっぷ
+- surface: 見せます
+  lemma: 見せる
+  reading: みせます
+  romaji: misemasu
+  translation_zh_tw: 給人看
+  scene_id: s07
+  spans:
+  - text: 見せます
+    romaji: misemasu
+    reading: みせます
+lexical_exceptions:
+- lemma: 女
+  reason: 全程是同一位米色外套的灰髮女士。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: ポケット
+  reason: 外套內袋清楚縫在內襯上，拿票時依附關係正確。
+  supporting_scene_ids:
+  - s05
+scenes:
+- id: s01
+  image: images/0666/s01.webp
+  visual_zh_tw: 鄰居到站後，站在長椅這一側，能看見前方剪票口與站務員。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One ivory train ticket with a small green horizontal stripe. It is
+    concealed in the inner coat pocket until s05 and stays in the woman’s left hand until s08. One beige shopping
+    tote stays closed. Dark green pillar near the lobby bench, staffed barrier in front of train-view window.
+    One train seen distantly beyond gate at last. No claim about all stations or universal automatic ticket rules;
+    station shown is a fictional single example. The neighbor is a Japanese woman in her early sixties with a
+    silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Wide lobby with bench and green
+    pillar on public side, open attended entry further away. Woman upright on flat floor with visible soles, closed
+    beige tote in hand. Ticket hidden in inside coat pocket. Counter rails and limbs fully separate. Only the
+    figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent,
+    with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks.
+    Keep anatomical outlines continuous. Show natural footing on the ground, or the visible seat bearing seated
+    weight. Where furniture, steps, luggage or foreground objects cover part of a person, make the depth physically
+    clear and the visible torso, wrists, arms and legs contiguous. Visible limbs must not end inside the image
+    or enter the ground or props; any intentional close framing ends at the canvas boundary.
+  continuity:
+    characters: &id001
+    - neighbor
+    location: compact station lobby with public bench area before a plainly staffed gate
+    time: daytime, soft light through a single tall window
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - One ivory train ticket with a small green horizontal stripe. It is concealed in the inner coat pocket until
+      s05 and stays in the woman’s left hand until s08. One beige shopping tote stays closed. Dark green pillar
+      near the lobby bench, staffed barrier in front of train-view window. One train seen distantly beyond gate
+      at last. No claim about all stations or universal automatic ticket rules; station shown is a fictional single
+      example.
+    carry_over:
+    - 鄰居到站後，站在長椅這一側，能看見前方剪票口與站務員。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入って、
+      romaji: haitte,
+      reading: はいって
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 立ちます。
+      romaji: tachimasu.
+      reading: たちます
+    spoken: おんなのひとはえきにはいって、ベンチのまえにたちます。
+    romaji: Onna no hito wa eki ni haitte, benchi no mae ni tachimasu.
+    translation_zh_tw: 女士走進車站，站到長椅前。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: ここからえきのなかがみえます。
+    romaji: Koko kara eki no naka ga miemasu.
+    translation_zh_tw: 從這個地方看得到車站裡面。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ほう
+      romaji: hō
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: おんなのひとはまえのほうをみてみます。
+    romaji: Onna no hito wa mae no hō o mite mimasu.
+    translation_zh_tw: 女士試著往前看。
+- id: s02
+  image: images/0666/s02.webp
+  visual_zh_tw: 她從候車區前方看見站務員守著開口，兩側有各自的空間。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One ivory train ticket with a small green horizontal stripe. It is
+    concealed in the inner coat pocket until s05 and stays in the woman’s left hand until s08. One beige shopping
+    tote stays closed. Dark green pillar near the lobby bench, staffed barrier in front of train-view window.
+    One train seen distantly beyond gate at last. No claim about all stations or universal automatic ticket rules;
+    station shown is a fictional single example. The neighbor is a Japanese woman in her early sixties with a
+    silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Medium-long view from public
+    side, neighbor standing near bench. Staff in muted navy keeps a natural pose at simple opening around short
+    barriers, isolated foot contact. No equipment action or signs requiring interpretation. Only the figures named
+    in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Keep anatomical
+    outlines continuous. Show natural footing on the ground, or the visible seat bearing seated weight. Where
+    furniture, steps, luggage or foreground objects cover part of a person, make the depth physically clear and
+    the visible torso, wrists, arms and legs contiguous. Visible limbs must not end inside the image or enter
+    the ground or props; any intentional close framing ends at the canvas boundary.
+  continuity:
+    characters: *id001
+    location: compact station lobby with public bench area before a plainly staffed gate
+    time: daytime, soft light through a single tall window
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - One ivory train ticket with a small green horizontal stripe. It is concealed in the inner coat pocket until
+      s05 and stays in the woman’s left hand until s08. One beige shopping tote stays closed. Dark green pillar
+      near the lobby bench, staffed barrier in front of train-view window. One train seen distantly beyond gate
+      at last. No claim about all stations or universal automatic ticket rules; station shown is a fictional single
+      example.
+    carry_over:
+    - 她從候車區前方看見站務員守著開口，兩側有各自的空間。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 改札
+      romaji: kaisatsu
+      reading: かいさつ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まえにかいさつがあります。
+    romaji: Mae ni kaisatsu ga arimasu.
+    translation_zh_tw: 正前方有個剪票口。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 改札
+      romaji: kaisatsu
+      reading: かいさつ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 駅員
+      romaji: ekiin
+      reading: えきいん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 立って
+      romaji: tatte
+      reading: たって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: このかいさつには、えきいんがたっています。
+    romaji: Kono kaisatsu ni wa, ekiin ga tatte imasu.
+    translation_zh_tw: 這裡有站務員站在剪票口旁。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: ベンチ
+      romaji: Benchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 改札
+      romaji: kaisatsu
+      reading: かいさつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ベンチはかいさつのまえにあります。
+    romaji: Benchi wa kaisatsu no mae ni arimasu.
+    translation_zh_tw: 長椅放在剪票口前。
+- id: s03
+  image: images/0666/s03.webp
+  visual_zh_tw: 同一構圖裡，清楚看見長椅在這側，剪票口的另一側有通往電車的走道。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One ivory train ticket with a small green horizontal stripe. It is
+    concealed in the inner coat pocket until s05 and stays in the woman’s left hand until s08. One beige shopping
+    tote stays closed. Dark green pillar near the lobby bench, staffed barrier in front of train-view window.
+    One train seen distantly beyond gate at last. No claim about all stations or universal automatic ticket rules;
+    station shown is a fictional single example. The neighbor is a Japanese woman in her early sixties with a
+    silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. One continuous sightline with
+    no panels. In near foreground is lobby bench; neighbor stands by it on public side. Far end past one staffed
+    gate opens into sheltered boarding approach, no claim about particular rail systems. Body grounded and no
+    posts merge into legs. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Keep anatomical outlines continuous. Show natural footing on the ground,
+    or the visible seat bearing seated weight. Where furniture, steps, luggage or foreground objects cover part
+    of a person, make the depth physically clear and the visible torso, wrists, arms and legs contiguous. Visible
+    limbs must not end inside the image or enter the ground or props; any intentional close framing ends at the
+    canvas boundary.
+  continuity:
+    characters: *id001
+    location: compact station lobby with public bench area before a plainly staffed gate
+    time: daytime, soft light through a single tall window
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - One ivory train ticket with a small green horizontal stripe. It is concealed in the inner coat pocket until
+      s05 and stays in the woman’s left hand until s08. One beige shopping tote stays closed. Dark green pillar
+      near the lobby bench, staffed barrier in front of train-view window. One train seen distantly beyond gate
+      at last. No claim about all stations or universal automatic ticket rules; station shown is a fictional single
+      example.
+    carry_over:
+    - 同一構圖裡，清楚看見長椅在這側，剪票口的另一側有通往電車的走道。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 改札
+      romaji: Kaisatsu
+      reading: かいさつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: かいさつのそとにはベンチとまどがあります。
+    romaji: Kaisatsu no soto ni wa benchi to mado ga arimasu.
+    translation_zh_tw: 這一側有長椅和窗戶。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 改札
+      romaji: Kaisatsu
+      reading: かいさつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行く
+      romaji: iku
+      reading: いく
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: かいさつのなかに、でんしゃへいくみちがあります。
+    romaji: Kaisatsu no naka ni, densha e iku michi ga arimasu.
+    translation_zh_tw: 剪票口裡有走向電車的路。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: おんなのひとはベンチのそばへいきます。
+    romaji: Onna no hito wa benchi no soba e ikimasu.
+    translation_zh_tw: 女士走到長椅旁。
+- id: s04
+  image: images/0666/s04.webp
+  visual_zh_tw: 鄰居坐在長椅，先看提袋出口附近，提醒自己在入口前便要拿好票。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One ivory train ticket with a small green horizontal stripe. It is
+    concealed in the inner coat pocket until s05 and stays in the woman’s left hand until s08. One beige shopping
+    tote stays closed. Dark green pillar near the lobby bench, staffed barrier in front of train-view window.
+    One train seen distantly beyond gate at last. No claim about all stations or universal automatic ticket rules;
+    station shown is a fictional single example. The neighbor is a Japanese woman in her early sixties with a
+    silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Grounded seated view, weight
+    supported by seat and toes on floor, beige tote still closed at her feet but outside foot silhouette. Hands
+    move toward left coat lapel. No ticket visible. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Keep anatomical outlines continuous. Show natural
+    footing on the ground, or the visible seat bearing seated weight. Where furniture, steps, luggage or foreground
+    objects cover part of a person, make the depth physically clear and the visible torso, wrists, arms and legs
+    contiguous. Visible limbs must not end inside the image or enter the ground or props; any intentional close
+    framing ends at the canvas boundary.
+  continuity:
+    characters: *id001
+    location: compact station lobby with public bench area before a plainly staffed gate
+    time: daytime, soft light through a single tall window
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - One ivory train ticket with a small green horizontal stripe. It is concealed in the inner coat pocket until
+      s05 and stays in the woman’s left hand until s08. One beige shopping tote stays closed. Dark green pillar
+      near the lobby bench, staffed barrier in front of train-view window. One train seen distantly beyond gate
+      at last. No claim about all stations or universal automatic ticket rules; station shown is a fictional single
+      example.
+    carry_over:
+    - 鄰居坐在長椅，先看提袋出口附近，提醒自己在入口前便要拿好票。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: おんなのひとはベンチにすわります。
+    romaji: Onna no hito wa benchi ni suwarimasu.
+    translation_zh_tw: 女士坐上長椅。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 改札
+      romaji: Kaisatsu
+      reading: かいさつ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行く
+      romaji: iku
+      reading: いく
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: かいさつにいくまえに、きっぷをだします。
+    romaji: Kaisatsu ni iku mae ni, kippu o dashimasu.
+    translation_zh_tw: 在去剪票口前，先拿出車票。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: まだ
+      romaji: Mada
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: いません
+      romaji: imasen
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 探して
+      romaji: sagashite
+      reading: さがして
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: まだてにもっていませんから、さがしてみます。
+    romaji: Mada te ni motte imasen kara, sagashite mimasu.
+    translation_zh_tw: 手上還沒有車票，她找找看。
+- id: s05
+  image: images/0666/s05.webp
+  visual_zh_tw: 她翻看外套內袋，拿出唯一一張有綠色橫線的票。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One ivory train ticket with a small green horizontal stripe. It is
+    concealed in the inner coat pocket until s05 and stays in the woman’s left hand until s08. One beige shopping
+    tote stays closed. Dark green pillar near the lobby bench, staffed barrier in front of train-view window.
+    One train seen distantly beyond gate at last. No claim about all stations or universal automatic ticket rules;
+    station shown is a fictional single example. The neighbor is a Japanese woman in her early sixties with a
+    silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Close to chest on wearer, left
+    continuous forearm and hand naturally draw one small ivory ticket from physically stitched inside coat pocket,
+    right hand holds lapel clear. Bag remains closed and no extra papers. Only the figures named in this shot
+    appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural
+    foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Keep anatomical outlines
+    continuous. Show natural footing on the ground, or the visible seat bearing seated weight. Where furniture,
+    steps, luggage or foreground objects cover part of a person, make the depth physically clear and the visible
+    torso, wrists, arms and legs contiguous. Visible limbs must not end inside the image or enter the ground or
+    props; any intentional close framing ends at the canvas boundary.
+  continuity:
+    characters: *id001
+    location: compact station lobby with public bench area before a plainly staffed gate
+    time: daytime, soft light through a single tall window
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - One ivory train ticket with a small green horizontal stripe. It is concealed in the inner coat pocket until
+      s05 and stays in the woman’s left hand until s08. One beige shopping tote stays closed. Dark green pillar
+      near the lobby bench, staffed barrier in front of train-view window. One train seen distantly beyond gate
+      at last. No claim about all stations or universal automatic ticket rules; station shown is a fictional single
+      example.
+    carry_over:
+    - 她翻看外套內袋，拿出唯一一張有綠色橫線的票。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 上着
+      romaji: Uwagi
+      reading: うわぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ポケット
+      romaji: poketto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: うわぎのなかのポケットをみてみます。
+    romaji: Uwagi no naka no poketto o mite mimasu.
+    translation_zh_tw: 她查看外套裡面的口袋。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 中
+      romaji: Naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 一枚
+      romaji: ichimai
+      reading: いちまい
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: なかにちいさいきっぷがいちまいあります。
+    romaji: Naka ni chiisai kippu ga ichimai arimasu.
+    translation_zh_tw: 裡面有一張小車票。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: その
+      romaji: Sono
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: そのきっぷをひだりのてにもちます。
+    romaji: Sono kippu o hidari no te ni mochimasu.
+    translation_zh_tw: 她把車票拿在左手上。
+- id: s06
+  image: images/0666/s06.webp
+  visual_zh_tw: 鄰居起身從長椅走到入口，左手的車票仍清楚可見。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One ivory train ticket with a small green horizontal stripe. It is
+    concealed in the inner coat pocket until s05 and stays in the woman’s left hand until s08. One beige shopping
+    tote stays closed. Dark green pillar near the lobby bench, staffed barrier in front of train-view window.
+    One train seen distantly beyond gate at last. No claim about all stations or universal automatic ticket rules;
+    station shown is a fictional single example. The neighbor is a Japanese woman in her early sixties with a
+    silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Wide angled aisle, clear solid
+    walking surfaces and natural gait. Woman holds a single ticket in her left hand, now grips beige tote with
+    right. Bench stays behind on public side, no printed station rules. Only the figures named in this shot appear.
+    Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Keep anatomical outlines continuous.
+    Show natural footing on the ground, or the visible seat bearing seated weight. Where furniture, steps, luggage
+    or foreground objects cover part of a person, make the depth physically clear and the visible torso, wrists,
+    arms and legs contiguous. Visible limbs must not end inside the image or enter the ground or props; any intentional
+    close framing ends at the canvas boundary.
+  continuity:
+    characters: *id001
+    location: compact station lobby with public bench area before a plainly staffed gate
+    time: daytime, soft light through a single tall window
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - One ivory train ticket with a small green horizontal stripe. It is concealed in the inner coat pocket until
+      s05 and stays in the woman’s left hand until s08. One beige shopping tote stays closed. Dark green pillar
+      near the lobby bench, staffed barrier in front of train-view window. One train seen distantly beyond gate
+      at last. No claim about all stations or universal automatic ticket rules; station shown is a fictional single
+      example.
+    carry_over:
+    - 鄰居起身從長椅走到入口，左手的車票仍清楚可見。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 立って、
+      romaji: tatte,
+      reading: たって
+      space_after: true
+    - text: 改札
+      romaji: kaisatsu
+      reading: かいさつ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: おんなのひとはたって、かいさつへあるきます。
+    romaji: Onna no hito wa tatte, kaisatsu e arukimasu.
+    translation_zh_tw: 女士站起來往剪票口走。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 切符
+      romaji: Kippu
+      reading: きっぷ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: きっぷはひだりのてにあります。
+    romaji: Kippu wa hidari no te ni arimasu.
+    translation_zh_tw: 車票拿在左手上。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 駅員
+      romaji: Ekiin
+      reading: えきいん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来て、
+      romaji: kite,
+      reading: きて
+      space_after: true
+    - text: 止まります。
+      romaji: tomarimasu.
+      reading: とまります
+    spoken: えきいんのまえにきて、とまります。
+    romaji: Ekiin no mae ni kite, tomarimasu.
+    translation_zh_tw: 走到站務員前方，她停下腳步。
+- id: s07
+  image: images/0666/s07.webp
+  visual_zh_tw: 車站剪票口前，鄰居把手上的綠線車票展示給站務員。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One ivory train ticket with a small green horizontal stripe. It is
+    concealed in the inner coat pocket until s05 and stays in the woman’s left hand until s08. One beige shopping
+    tote stays closed. Dark green pillar near the lobby bench, staffed barrier in front of train-view window.
+    One train seen distantly beyond gate at last. No claim about all stations or universal automatic ticket rules;
+    station shown is a fictional single example. The neighbor is a Japanese woman in her early sixties with a
+    silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Medium eye-level, both on same
+    flat floor with bench in distinct background and logical staff barrier to side instead of across torso. Neighbor
+    shows unique stripe-marked ticket in left hand, staff looks at it with hands at torso. Only the figures named
+    in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Keep anatomical
+    outlines continuous. Show natural footing on the ground, or the visible seat bearing seated weight. Where
+    furniture, steps, luggage or foreground objects cover part of a person, make the depth physically clear and
+    the visible torso, wrists, arms and legs contiguous. Visible limbs must not end inside the image or enter
+    the ground or props; any intentional close framing ends at the canvas boundary.
+  continuity:
+    characters:
+    - neighbor
+    - station-worker
+    location: compact station lobby with public bench area before a plainly staffed gate
+    time: daytime, soft light through a single tall window
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - One ivory train ticket with a small green horizontal stripe. It is concealed in the inner coat pocket until
+      s05 and stays in the woman’s left hand until s08. One beige shopping tote stays closed. Dark green pillar
+      near the lobby bench, staffed barrier in front of train-view window. One train seen distantly beyond gate
+      at last. No claim about all stations or universal automatic ticket rules; station shown is a fictional single
+      example.
+    carry_over:
+    - 車站剪票口前，鄰居把手上的綠線車票展示給站務員。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 駅員
+      romaji: ekiin
+      reading: えきいん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見せます。
+      romaji: misemasu.
+      reading: みせます
+    spoken: おんなのひとはえきいんにきっぷをみせます。
+    romaji: Onna no hito wa ekiin ni kippu o misemasu.
+    translation_zh_tw: 女士把車票拿給站務員看。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 駅員
+      romaji: Ekiin
+      reading: えきいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: えきいんはきっぷのみどりのせんをみます。
+    romaji: Ekiin wa kippu no midori no sen o mimasu.
+    translation_zh_tw: 站務員看了車票的綠線。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 改札
+      romaji: kaisatsu
+      reading: かいさつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: おんなのひとはかいさつのなかへはいります。
+    romaji: Onna no hito wa kaisatsu no naka e hairimasu.
+    translation_zh_tw: 女士走進剪票口。
+- id: s08
+  image: images/0666/s08.webp
+  visual_zh_tw: 她在車站裡回頭，看見剛才坐的木長椅在剪票口外，手上仍有車票。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. One ivory train ticket with a small green horizontal stripe. It is
+    concealed in the inner coat pocket until s05 and stays in the woman’s left hand until s08. One beige shopping
+    tote stays closed. Dark green pillar near the lobby bench, staffed barrier in front of train-view window.
+    One train seen distantly beyond gate at last. No claim about all stations or universal automatic ticket rules;
+    station shown is a fictional single example. The neighbor is a Japanese woman in her early sixties with a
+    silver-streaked bob, an oatmeal jacket, an olive scarf and charcoal trousers. Single wide reverse view, one
+    open entry, one bench beyond it on lobby side. Woman grounded on interior flooring with approaching route
+    and train distance clearly separate; ticket remains in her left hand. Only the figures named in this shot
+    appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural
+    foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Keep anatomical outlines
+    continuous. Show natural footing on the ground, or the visible seat bearing seated weight. Where furniture,
+    steps, luggage or foreground objects cover part of a person, make the depth physically clear and the visible
+    torso, wrists, arms and legs contiguous. Visible limbs must not end inside the image or enter the ground or
+    props; any intentional close framing ends at the canvas boundary.
+  continuity:
+    characters: *id001
+    location: compact station lobby with public bench area before a plainly staffed gate
+    time: daytime, soft light through a single tall window
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - One ivory train ticket with a small green horizontal stripe. It is concealed in the inner coat pocket until
+      s05 and stays in the woman’s left hand until s08. One beige shopping tote stays closed. Dark green pillar
+      near the lobby bench, staffed barrier in front of train-view window. One train seen distantly beyond gate
+      at last. No claim about all stations or universal automatic ticket rules; station shown is a fictional single
+      example.
+    carry_over:
+    - 她在車站裡回頭，看見剛才坐的木長椅在剪票口外，手上仍有車票。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 改札
+      romaji: Kaisatsu
+      reading: かいさつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: かいさつのなかから、ベンチをみてみます。
+    romaji: Kaisatsu no naka kara, benchi o mite mimasu.
+    translation_zh_tw: 她從剪票口裡往長椅看去。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 座った
+      romaji: Suwatta
+      reading: すわった
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 改札
+      romaji: kaisatsu
+      reading: かいさつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: すわったベンチはかいさつのそとにあります。
+    romaji: Suwatta benchi wa kaisatsu no soto ni arimasu.
+    translation_zh_tw: 剛才坐的那張長椅在剪票口外。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 手
+      romaji: Te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あり、
+      romaji: ari,
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: てにはきっぷがあり、まえにはでんしゃがみえます。
+    romaji: Te ni wa kippu ga ari, mae ni wa densha ga miemasu.
+    translation_zh_tw: 她手中有車票，前面看得見電車。
