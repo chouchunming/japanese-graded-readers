@@ -1,0 +1,1158 @@
+schema_version: 3
+id: '0606'
+batch: batch-0061
+level: 0C
+slug: resheeto-o-kurabete-mimasu
+title: 二枚の レシートを 見て みます
+summary_zh_tw: 鄰居要回到買東西的店看看錢包是否留在那裡。兩張收據大小相同，她用各自的圖案和買過的東西辨認店家。
+speakers:
+- narrator
+vocabulary:
+- surface: レシート
+  lemma: レシート
+  reading: レシート
+  romaji: reshiito
+  translation_zh_tw: 收據
+  scene_id: s01
+  spans:
+  - text: レシート
+    romaji: reshiito
+- surface: 二枚
+  lemma: 二枚
+  reading: にまい
+  romaji: nimai
+  translation_zh_tw: 兩張
+  scene_id: s02
+  spans:
+  - text: 二枚
+    romaji: nimai
+    reading: にまい
+- surface: 同じ
+  lemma: 同じ
+  reading: おなじ
+  romaji: onaji
+  translation_zh_tw: 相同
+  scene_id: s02
+  spans:
+  - text: 同じ
+    romaji: onaji
+    reading: おなじ
+- surface: 絵
+  lemma: 絵
+  reading: え
+  romaji: e
+  translation_zh_tw: 圖案
+  scene_id: s03
+  spans:
+  - text: 絵
+    romaji: e
+    reading: え
+- surface: 分かります
+  lemma: 分かる
+  reading: わかります
+  romaji: wakarimasu
+  translation_zh_tw: 知道
+  scene_id: s05
+  spans:
+  - text: 分かります
+    romaji: wakarimasu
+    reading: わかります
+lexical_exceptions:
+- lemma: 二枚
+  reason: 長椅或腿上的板面一直只有兩張紙，分置左右。
+  supporting_scene_ids:
+  - s01
+  - s02
+- lemma: 梨
+  reason: 水果圖案和店面籃中的實物均是同一種黃色梨。
+  supporting_scene_ids:
+  - s04
+  - s05
+  - s06
+- lemma: 女
+  reason: 畫面中的灰髮女性持同一紙袋，依收據尋找店家。
+  supporting_scene_ids:
+  - s01
+  - s07
+  - s08
+- lemma: 思い出す
+  reason: 她看梨圖標，也能看到街對面相應的店與買過的梨。
+  supporting_scene_ids:
+  - s04
+scenes:
+- id: s01
+  image: images/0606/s01.webp
+  visual_zh_tw: 鄰居坐在屋簷下的長椅上，紙袋放在腿上，袋口有兩張白收據。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. This warm scene includes exactly one wooden bench, pale tan shopping
+    bag and two receipts, distinct by tiny bread and pear icons instead of readable text. The shops are separate
+    continuous locations, with red fruit baskets and a yellow bread tray. A small dark green wallet is unavailable
+    and must not appear. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an
+    oatmeal jacket, an olive scarf and charcoal trousers. Medium-wide. Seated neighbor has sturdy seat and visible
+    soles on flat paving. Hands hold the single pale shopping bag near her waist. Two paper tips protrude from
+    the top. Only the figures named in this shot appear. Keep action, hands and essential objects entirely above
+    the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions,
+    logos or watermarks. Keep anatomical outlines continuous. Show natural footing on the ground, or the visible
+    seat bearing seated weight. Where furniture, steps, luggage or foreground objects cover part of a person,
+    make the depth physically clear and the visible torso, wrists, arms and legs contiguous. Visible limbs must
+    not end inside the image or enter the ground or props; any intentional close framing ends at the canvas boundary.
+  continuity:
+    characters: &id001
+    - neighbor
+    location: covered street bench between bakery and fruit shop
+    time: midmorning after shopping
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - This warm scene includes exactly one wooden bench, pale tan shopping bag and two receipts, distinct by tiny
+      bread and pear icons instead of readable text. The shops are separate continuous locations, with red fruit
+      baskets and a yellow bread tray. A small dark green wallet is unavailable and must not appear.
+    carry_over:
+    - 鄰居坐在屋簷下的長椅上，紙袋放在腿上，袋口有兩張白收據。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って、
+      romaji: suwatte,
+      reading: すわって
+      space_after: true
+    - text: 袋
+      romaji: fukuro
+      reading: ふくろ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: おんなのひとはベンチにすわって、ふくろのなかをみます。
+    romaji: Onna no hito wa benchi ni suwatte, fukuro no naka o mimasu.
+    translation_zh_tw: 女士坐到長椅上，往袋裡看。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 財布
+      romaji: Saifu
+      reading: さいふ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません
+      romaji: arimasen
+      space_after: true
+    - text: が、
+      romaji: ga,
+      space_after: true
+    - text: レシート
+      romaji: reshiito
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二枚
+      romaji: nimai
+      reading: にまい
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: さいふはありませんが、レシートがにまいあります。
+    romaji: Saifu wa arimasen ga, reshiito ga nimai arimasu.
+    translation_zh_tw: 錢包不見了，但還有兩張收據。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: どの
+      romaji: Dono
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 戻る
+      romaji: modoru
+      reading: もどる
+      space_after: true
+    - text: か、
+      romaji: ka,
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: どのみせにもどるか、かみをみます。
+    romaji: Dono mise ni modoru ka, kami o mimasu.
+    translation_zh_tw: 她先看看紙，要決定回哪家店。
+- id: s02
+  image: images/0606/s02.webp
+  visual_zh_tw: 她把兩張收據放在腿上平整的紙袋上，一左一右對齊。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. This warm scene includes exactly one wooden bench, pale tan shopping
+    bag and two receipts, distinct by tiny bread and pear icons instead of readable text. The shops are separate
+    continuous locations, with red fruit baskets and a yellow bread tray. A small dark green wallet is unavailable
+    and must not appear. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an
+    oatmeal jacket, an olive scarf and charcoal trousers. Close over-shoulder, one receipt under each attached
+    hand, aligned on broad flattened bag over her lap. Main clues high in frame. Light skirt fabric and bench
+    edge distinctly support the seated body. Only the figures named in this shot appear. Keep action, hands and
+    essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No
+    blank strip, white matte, captions, logos or watermarks. Keep anatomical outlines continuous. Show natural
+    footing on the ground, or the visible seat bearing seated weight. Where furniture, steps, luggage or foreground
+    objects cover part of a person, make the depth physically clear and the visible torso, wrists, arms and legs
+    contiguous. Visible limbs must not end inside the image or enter the ground or props; any intentional close
+    framing ends at the canvas boundary.
+  continuity:
+    characters: *id001
+    location: covered street bench between bakery and fruit shop
+    time: midmorning after shopping
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - This warm scene includes exactly one wooden bench, pale tan shopping bag and two receipts, distinct by tiny
+      bread and pear icons instead of readable text. The shops are separate continuous locations, with red fruit
+      baskets and a yellow bread tray. A small dark green wallet is unavailable and must not appear.
+    carry_over:
+    - 她把兩張收據放在腿上平整的紙袋上，一左一右對齊。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 長い
+      romaji: Nagai
+      reading: ながい
+      space_after: true
+    - text: レシート
+      romaji: reshiito
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二枚
+      romaji: nimai
+      reading: にまい
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ながいレシートがにまいあります。
+    romaji: Nagai reshiito ga nimai arimasu.
+    translation_zh_tw: 有兩張長收據。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 紙
+      romaji: Kami
+      reading: かみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 色
+      romaji: iro
+      reading: いろ
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 色
+      romaji: iro
+      reading: いろ
+      space_after: true
+    - text: だけ
+      romaji: dake
+      space_after: true
+    - text: では
+      romaji: deha
+      space_after: true
+    - text: 分かりません。
+      romaji: wakarimasen.
+      reading: わかりません
+    spoken: かみのいろもしろいですから、いろだけではわかりません。
+    romaji: Kami no iro mo shiroi desu kara, iro dake deha wakarimasen.
+    translation_zh_tw: 兩張紙也都是白色，光看顏色分不出來。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 二枚
+      romaji: Nimai
+      reading: にまい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 並べて
+      romaji: narabete
+      reading: ならべて
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: にまいをならべてみてみます。
+    romaji: Nimai o narabete mite mimasu.
+    translation_zh_tw: 她試著把兩張並排看。
+- id: s03
+  image: images/0606/s03.webp
+  visual_zh_tw: 左邊收據上方有一個小麵包圖案，鄰居用手指向它。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. This warm scene includes exactly one wooden bench, pale tan shopping
+    bag and two receipts, distinct by tiny bread and pear icons instead of readable text. The shops are separate
+    continuous locations, with red fruit baskets and a yellow bread tray. A small dark green wallet is unavailable
+    and must not appear. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an
+    oatmeal jacket, an olive scarf and charcoal trousers. Intimate waist-level close of two papers aligned on
+    lap. Left paper shows bread icon, under one pointing finger. Right paper farther back remains separate. Show
+    forearm fully connected to visible sleeve and do not obscure receipt edge. Only the figures named in this
+    shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Keep anatomical
+    outlines continuous. Show natural footing on the ground, or the visible seat bearing seated weight. Where
+    furniture, steps, luggage or foreground objects cover part of a person, make the depth physically clear and
+    the visible torso, wrists, arms and legs contiguous. Visible limbs must not end inside the image or enter
+    the ground or props; any intentional close framing ends at the canvas boundary.
+  continuity:
+    characters: *id001
+    location: covered street bench between bakery and fruit shop
+    time: midmorning after shopping
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - This warm scene includes exactly one wooden bench, pale tan shopping bag and two receipts, distinct by tiny
+      bread and pear icons instead of readable text. The shops are separate continuous locations, with red fruit
+      baskets and a yellow bread tray. A small dark green wallet is unavailable and must not appear.
+    carry_over:
+    - 左邊收據上方有一個小麵包圖案，鄰居用手指向它。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ひだりのかみのうえにパンのえがあります。
+    romaji: Hidari no kami no ue ni pan no e ga arimasu.
+    translation_zh_tw: 左邊紙的上方有個麵包圖案。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 買った
+      romaji: katta
+      reading: かった
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 袋
+      romaji: fukuro
+      reading: ふくろ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: パンのみせでかったパンは、ふくろのなかにあります。
+    romaji: Pan no mise de katta pan wa, fukuro no naka ni arimasu.
+    translation_zh_tw: 她在麵包店買的麵包就在袋裡。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: レシート
+      romaji: reshiito
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: パン
+      romaji: pan
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このレシートはパンのみせのです。
+    romaji: Kono reshiito wa pan no mise no desu.
+    translation_zh_tw: 這張是麵包店的收據。
+- id: s04
+  image: images/0606/s04.webp
+  visual_zh_tw: 右邊收據的標記是梨，鄰居把右邊那張拿到眼前。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. This warm scene includes exactly one wooden bench, pale tan shopping
+    bag and two receipts, distinct by tiny bread and pear icons instead of readable text. The shops are separate
+    continuous locations, with red fruit baskets and a yellow bread tray. A small dark green wallet is unavailable
+    and must not appear. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an
+    oatmeal jacket, an olive scarf and charcoal trousers. Reverse side close, the neighbor raises the right receipt
+    above her lap with one hand and keeps left paper on the shopping bag. Pear icon visible centered high. The
+    original bread icon stays on the other paper. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Keep anatomical outlines continuous. Show natural
+    footing on the ground, or the visible seat bearing seated weight. Where furniture, steps, luggage or foreground
+    objects cover part of a person, make the depth physically clear and the visible torso, wrists, arms and legs
+    contiguous. Visible limbs must not end inside the image or enter the ground or props; any intentional close
+    framing ends at the canvas boundary.
+  continuity:
+    characters: *id001
+    location: covered street bench between bakery and fruit shop
+    time: midmorning after shopping
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - This warm scene includes exactly one wooden bench, pale tan shopping bag and two receipts, distinct by tiny
+      bread and pear icons instead of readable text. The shops are separate continuous locations, with red fruit
+      baskets and a yellow bread tray. A small dark green wallet is unavailable and must not appear.
+    carry_over:
+    - 右邊收據的標記是梨，鄰居把右邊那張拿到眼前。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: レシート
+      romaji: reshiito
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: みぎのレシートもみてみます。
+    romaji: Migi no reshiito mo mite mimasu.
+    translation_zh_tw: 她也看一下右邊的收據。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 紙
+      romaji: Kami
+      reading: かみ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 梨
+      romaji: nashi
+      reading: なし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: かみにはなしのえがあります。
+    romaji: Kami ni wa nashi no e ga arimasu.
+    translation_zh_tw: 這張有梨子的圖案。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 果物
+      romaji: Kudamono
+      reading: くだもの
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 梨
+      romaji: nashi
+      reading: なし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 買った
+      romaji: katta
+      reading: かった
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 思い出します。
+      romaji: omoidashimasu.
+      reading: おもいだします
+    spoken: くだもののみせでなしをかったことをおもいだします。
+    romaji: Kudamono no mise de nashi o katta koto o omoidashimasu.
+    translation_zh_tw: 她想起在水果店買了梨。
+- id: s05
+  image: images/0606/s05.webp
+  visual_zh_tw: 鄰居拿著梨子收據往街對面看，看見水果店門前的紅色籃子裝著梨。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. This warm scene includes exactly one wooden bench, pale tan shopping
+    bag and two receipts, distinct by tiny bread and pear icons instead of readable text. The shops are separate
+    continuous locations, with red fruit baskets and a yellow bread tray. A small dark green wallet is unavailable
+    and must not appear. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an
+    oatmeal jacket, an olive scarf and charcoal trousers. Wide from behind seated neighbor with a receipt reading
+    high over shoulder and physically grounded seated posture. Across the quiet path, red basket of pears at fruit
+    shop entrance. The breadcrumb icon slip remains on the lap, no other letters. Only the figures named in this
+    shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Keep anatomical
+    outlines continuous. Show natural footing on the ground, or the visible seat bearing seated weight. Where
+    furniture, steps, luggage or foreground objects cover part of a person, make the depth physically clear and
+    the visible torso, wrists, arms and legs contiguous. Visible limbs must not end inside the image or enter
+    the ground or props; any intentional close framing ends at the canvas boundary.
+  continuity:
+    characters: *id001
+    location: covered street bench between bakery and fruit shop
+    time: midmorning after shopping
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - This warm scene includes exactly one wooden bench, pale tan shopping bag and two receipts, distinct by tiny
+      bread and pear icons instead of readable text. The shops are separate continuous locations, with red fruit
+      baskets and a yellow bread tray. A small dark green wallet is unavailable and must not appear.
+    carry_over:
+    - 鄰居拿著梨子收據往街對面看，看見水果店門前的紅色籃子裝著梨。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 果物
+      romaji: Kudamono
+      reading: くだもの
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: くだもののみせはみちのみぎにあります。
+    romaji: Kudamono no mise wa michi no migi ni arimasu.
+    translation_zh_tw: 水果店在路的右邊。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: かご
+      romaji: kago
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 梨
+      romaji: nashi
+      reading: なし
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: みせのまえのあかいかごになしがみえます。
+    romaji: Mise no mae no akai kago ni nashi ga miemasu.
+    translation_zh_tw: 看得見店門口紅籃子裡的梨。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: どちら
+      romaji: Dochira
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: レシート
+      romaji: reshiito
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: 分かります。
+      romaji: wakarimasu.
+      reading: わかります
+    spoken: どちらのレシートかわかります。
+    romaji: Dochira no reshiito ka wakarimasu.
+    translation_zh_tw: 她知道是哪一張收據了。
+- id: s06
+  image: images/0606/s06.webp
+  visual_zh_tw: 鄰居把麵包收據先放回紙袋，把梨子收據留下來，準備走向水果店。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. This warm scene includes exactly one wooden bench, pale tan shopping
+    bag and two receipts, distinct by tiny bread and pear icons instead of readable text. The shops are separate
+    continuous locations, with red fruit baskets and a yellow bread tray. A small dark green wallet is unavailable
+    and must not appear. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an
+    oatmeal jacket, an olive scarf and charcoal trousers. Side view, she rises normally from the bench, one foot
+    planted forward. Slides the bread receipt into the open shopping bag while holding pear receipt separately.
+    Both objects and hands remain above center and are distinct. Only the figures named in this shot appear. Keep
+    action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Keep anatomical outlines continuous.
+    Show natural footing on the ground, or the visible seat bearing seated weight. Where furniture, steps, luggage
+    or foreground objects cover part of a person, make the depth physically clear and the visible torso, wrists,
+    arms and legs contiguous. Visible limbs must not end inside the image or enter the ground or props; any intentional
+    close framing ends at the canvas boundary.
+  continuity:
+    characters: *id001
+    location: covered street bench between bakery and fruit shop
+    time: midmorning after shopping
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - This warm scene includes exactly one wooden bench, pale tan shopping bag and two receipts, distinct by tiny
+      bread and pear icons instead of readable text. The shops are separate continuous locations, with red fruit
+      baskets and a yellow bread tray. A small dark green wallet is unavailable and must not appear.
+    carry_over:
+    - 鄰居把麵包收據先放回紙袋，把梨子收據留下來，準備走向水果店。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: パン
+      romaji: Pan
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: レシート
+      romaji: reshiito
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 袋
+      romaji: fukuro
+      reading: ふくろ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: パンのレシートはふくろにいれます。
+    romaji: Pan no reshiito wa fukuro ni iremasu.
+    translation_zh_tw: 她把麵包收據收進袋裡。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 梨
+      romaji: Nashi
+      reading: なし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: レシート
+      romaji: reshiito
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: なしのレシートはてにもちます。
+    romaji: Nashi no reshiito wa te ni mochimasu.
+    translation_zh_tw: 梨子收據留在手上。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 果物
+      romaji: Kudamono
+      reading: くだもの
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 財布
+      romaji: saifu
+      reading: さいふ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: くだもののみせでさいふのことをききます。
+    romaji: Kudamono no mise de saifu no koto o kikimasu.
+    translation_zh_tw: 她要到水果店問錢包的事。
+- id: s07
+  image: images/0606/s07.webp
+  visual_zh_tw: 在水果店內，鄰居拿著梨子收據和店員交談，櫃檯上有一小籃梨。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. This warm scene includes exactly one wooden bench, pale tan shopping
+    bag and two receipts, distinct by tiny bread and pear icons instead of readable text. The shops are separate
+    continuous locations, with red fruit baskets and a yellow bread tray. A small dark green wallet is unavailable
+    and must not appear. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an
+    oatmeal jacket, an olive scarf and charcoal trousers. The clerk is a Japanese woman with a dark low ponytail,
+    an ivory top and a russet apron. Both stand on distinct sides of low counter with believable clear planes,
+    wrists attached visible. One small red basket of pears on oak counter. Neighbor shows single receipt held
+    up but no wallet appeared. Clerk looks at receipt. Only the figures named in this shot appear. Keep action,
+    hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the
+    bottom. No blank strip, white matte, captions, logos or watermarks. Keep anatomical outlines continuous. Show
+    natural footing on the ground, or the visible seat bearing seated weight. Where furniture, steps, luggage
+    or foreground objects cover part of a person, make the depth physically clear and the visible torso, wrists,
+    arms and legs contiguous. Visible limbs must not end inside the image or enter the ground or props; any intentional
+    close framing ends at the canvas boundary.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: covered street bench between bakery and fruit shop
+    time: midmorning after shopping
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top and a russet apron.
+    location_details:
+    - This warm scene includes exactly one wooden bench, pale tan shopping bag and two receipts, distinct by tiny
+      bread and pear icons instead of readable text. The shops are separate continuous locations, with red fruit
+      baskets and a yellow bread tray. A small dark green wallet is unavailable and must not appear.
+    carry_over:
+    - 在水果店內，鄰居拿著梨子收據和店員交談，櫃檯上有一小籃梨。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: てんいんはかみのうえのちいさいえをみます。
+    romaji: Ten'in wa kami no ue no chiisai e o mimasu.
+    translation_zh_tw: 店員看紙上的小圖案。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: レシート
+      romaji: reshiito
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おんなのひとのレシートはこのみせのです。
+    romaji: Onna no hito no reshiito wa kono mise no desu.
+    translation_zh_tw: 這位女士的收據確實是這家店的。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 財布
+      romaji: saifu
+      reading: さいふ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 色
+      romaji: iro
+      reading: いろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 店員
+      romaji: ten'in
+      reading: てんいん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 話します。
+      romaji: hanashimasu.
+      reading: はなします
+    spoken: おんなのひとはさいふのいろをてんいんにはなします。
+    romaji: Onna no hito wa saifu no iro o ten'in ni hanashimasu.
+    translation_zh_tw: 女士把錢包的顏色告訴店員。
+- id: s08
+  image: images/0606/s08.webp
+  visual_zh_tw: 店員指向要找的櫃檯區域，鄰居把正確的收據放進袋子隔層。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. This warm scene includes exactly one wooden bench, pale tan shopping
+    bag and two receipts, distinct by tiny bread and pear icons instead of readable text. The shops are separate
+    continuous locations, with red fruit baskets and a yellow bread tray. A small dark green wallet is unavailable
+    and must not appear. The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an
+    oatmeal jacket, an olive scarf and charcoal trousers. Stable counter scene. Clerk turns toward shelves behind
+    with one attached indicating hand. Neighbor returns the pear receipt to a separate slot of her bag. Key details
+    visible above lower text boundary, no wallet on counter. Only the figures named in this shot appear. Keep
+    action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Keep anatomical outlines continuous.
+    Show natural footing on the ground, or the visible seat bearing seated weight. Where furniture, steps, luggage
+    or foreground objects cover part of a person, make the depth physically clear and the visible torso, wrists,
+    arms and legs contiguous. Visible limbs must not end inside the image or enter the ground or props; any intentional
+    close framing ends at the canvas boundary.
+  continuity:
+    characters: *id001
+    location: covered street bench between bakery and fruit shop
+    time: midmorning after shopping
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf and charcoal trousers.
+    location_details:
+    - This warm scene includes exactly one wooden bench, pale tan shopping bag and two receipts, distinct by tiny
+      bread and pear icons instead of readable text. The shops are separate continuous locations, with red fruit
+      baskets and a yellow bread tray. A small dark green wallet is unavailable and must not appear.
+    carry_over:
+    - 店員指向要找的櫃檯區域，鄰居把正確的收據放進袋子隔層。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 財布
+      romaji: saifu
+      reading: さいふ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 探して
+      romaji: sagashite
+      reading: さがして
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: てんいんはさいふをさがしてみます。
+    romaji: Ten'in wa saifu o sagashite mimasu.
+    translation_zh_tw: 店員會試著找找錢包。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 女
+      romaji: Onna
+      reading: おんな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: レシート
+      romaji: reshiito
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 袋
+      romaji: fukuro
+      reading: ふくろ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: おんなのひとはレシートをふくろにいれます。
+    romaji: Onna no hito wa reshiito o fukuro ni iremasu.
+    translation_zh_tw: 女士把收據收進袋子。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 絵
+      romaji: E
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: どの
+      romaji: dono
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: レシート
+      romaji: reshiito
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: 分かります。
+      romaji: wakarimasu.
+      reading: わかります
+    spoken: えをみて、どのみせのレシートかわかります。
+    romaji: E o mite, dono mise no reshiito ka wakarimasu.
+    translation_zh_tw: 看圖案就能知道收據是哪一家店的。
