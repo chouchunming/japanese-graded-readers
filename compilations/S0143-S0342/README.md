@@ -20,6 +20,7 @@
 | S0288–S0292 | 15:09 | 活動・初次上課與輪流 | [日文](S0288-S0292/ja.srt) · [繁中](S0288-S0292/zh-TW.srt) · [章節](S0288-S0292/chapters.txt) |
 | S0293–S0297 | 15:10 | 美術館・參觀許可與禮貌 | [日文](S0293-S0297/ja.srt) · [繁中](S0293-S0297/zh-TW.srt) · [章節](S0293-S0297/chapters.txt) |
 | S0303–S0307 | 15:08 | 日常・協調約定時間 | [日文](S0303-S0307/ja.srt) · [繁中](S0303-S0307/zh-TW.srt) · [章節](S0303-S0307/chapters.txt) |
+| S0338–S0342 | 15:08 | 日常・相約再見 | [日文](S0338-S0342/ja.srt) · [繁中](S0338-S0342/zh-TW.srt) · [章節](S0338-S0342/chapters.txt) |
 
 [讀本目錄](../../books/README.md) · [四類旅遊場景](../../docs/content/level-start-reader-plan.md)
 
