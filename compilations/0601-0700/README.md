@@ -17,10 +17,11 @@
 | 0651–0655 | 19:54 | [日文](0651-0655/ja.srt) · [繁中](0651-0655/zh-TW.srt) | [章節](0651-0655/chapters.txt) | [SHA-256](0651-0655/verification.json) |
 | 0656–0660 | 20:01 | [日文](0656-0660/ja.srt) · [繁中](0656-0660/zh-TW.srt) | [章節](0656-0660/chapters.txt) | [SHA-256](0656-0660/verification.json) |
 | 0661–0665 | 20:18 | [日文](0661-0665/ja.srt) · [繁中](0661-0665/zh-TW.srt) | [章節](0661-0665/chapters.txt) | [SHA-256](0661-0665/verification.json) |
+| 0666–0670 | 20:24 | [日文](0666-0670/ja.srt) · [繁中](0666-0670/zh-TW.srt) | [章節](0666-0670/chapters.txt) | [SHA-256](0666-0670/verification.json) |
 | 0671–0675 | 20:36 | [日文](0671-0675/ja.srt) · [繁中](0671-0675/zh-TW.srt) | [章節](0671-0675/chapters.txt) | [SHA-256](0671-0675/verification.json) |
 | 0681–0685 | 19:59 | [日文](0681-0685/ja.srt) · [繁中](0681-0685/zh-TW.srt) | [章節](0681-0685/chapters.txt) | [SHA-256](0681-0685/verification.json) |
 
-共 15 部，收錄 75 冊。
+共 16 部，收錄 80 冊。
 
 [讀本目錄](../../books/index/0601-0700.md) · [合輯總目錄](../README.md)
 
