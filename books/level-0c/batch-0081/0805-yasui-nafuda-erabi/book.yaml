@@ -1,0 +1,1106 @@
+schema_version: 3
+id: 0805
+batch: batch-0081
+level: 0C
+slug: yasui-nafuda-erabi
+title: 二つの 名札を くらべます
+summary_zh_tw: 咖啡店有個小小的市集角落，店員讓客人在兩個不同價錢的名牌之間挑選。客人選了白色名牌，掛上去就能認出自己的包包。
+speakers:
+- narrator
+- yuki
+vocabulary:
+- surface: かばん
+  lemma: かばん
+  reading: かばん
+  romaji: kaban
+  translation_zh_tw: 包包
+  scene_id: s01
+  spans:
+  - text: かばん
+    romaji: kaban
+- surface: 名札
+  lemma: 名札
+  reading: なふだ
+  romaji: nafuda
+  translation_zh_tw: 名牌
+  scene_id: s02
+  spans:
+  - text: 名札
+    romaji: nafuda
+    reading: なふだ
+- surface: 財布
+  lemma: 財布
+  reading: さいふ
+  romaji: saifu
+  translation_zh_tw: 錢包
+  scene_id: s06
+  spans:
+  - text: 財布
+    romaji: saifu
+    reading: さいふ
+- surface: 聞きます
+  lemma: 聞く
+  reading: ききます
+  romaji: kikimasu
+  translation_zh_tw: 詢問
+  scene_id: s03
+  spans:
+  - text: 聞きます
+    romaji: kikimasu
+    reading: ききます
+- surface: 安い
+  lemma: 安い
+  reading: やすい
+  romaji: yasui
+  translation_zh_tw: 便宜
+  scene_id: s05
+  spans:
+  - text: 安い
+    romaji: yasui
+    reading: やすい
+lexical_exceptions:
+- lemma: いくら
+  reason: 她向指著的名牌詢價，接著以價格牌回答。
+  supporting_scene_ids:
+  - s03
+- lemma: つける
+  reason: 手把小物固定在明確位置，或操作設備開關。
+  supporting_scene_ids:
+  - s07
+- lemma: 二百
+  reason: 藍名牌前有清楚的 200 價格卡。
+  supporting_scene_ids:
+  - s04
+- lemma: 値札
+  reason: 兩個名牌各有一張朝外的價格牌。
+  supporting_scene_ids:
+  - s04
+- lemma: 名札
+  reason: 以包包上可見的名牌做辨認線索。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 安い
+  reason: 她選的白名牌價格低於藍名牌。
+  supporting_scene_ids:
+  - s05
+- lemma: 払う
+  reason: 優希從錢包拿出一枚硬幣交付。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/0805/s01.webp
+  visual_zh_tw: 優希站到咖啡店角落的小桌旁，手上是米色包包，後方只有另一個相似的展示包。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak
+    low tables, continuous windows with sage frames, and cream plaster. Keep required hands, action and learning
+    cues high in the landscape frame. One side table of a café craft stall with simple ivory linen, exactly two
+    luggage tags: plain white round tag and blue square tag. Short readable price cards permitted only when named:
+    white 100 and blue 200. Both blank tags remain free of lettering. The clerk is a Japanese woman with a dark
+    low ponytail, an ivory top, a russet apron, dark trousers and dark loafers. Yuki is a Japanese woman in her
+    late twenties with a dark bob, a pale blue-gray cardigan, dark trousers and cream flats. Wide standing side
+    shot. Yuki carries untagged beige tote, second similar sample bag on distinct small table. Clerk stands to
+    the side in rust apron; grounded shoes fully visible. No tags yet. Only the figures named in this shot appear.
+    Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Show each person once with physically
+    supported feet or seat contact. Natural connected wrists and ankles. Keep ground and furniture edges outside
+    human silhouettes whenever possible. Overlap only with clear depth; no floor, step, furniture, merchandise,
+    or clothes appear to slice a body. Intentional camera crops must run to the outer image edge.'
+  continuity:
+    characters:
+    - clerk
+    - yuki
+    location: neighborhood café
+    time: afternoon
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top, a russet apron, dark trousers and
+      dark loafers.
+    - Yuki is a Japanese woman in her late twenties with a dark bob, a pale blue-gray cardigan, dark trousers
+      and cream flats.
+    location_details:
+    - 'Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak low tables, continuous windows with sage
+      frames, and cream plaster. Keep required hands, action and learning cues high in the landscape frame. One
+      side table of a café craft stall with simple ivory linen, exactly two luggage tags: plain white round tag
+      and blue square tag. Short readable price cards permitted only when named: white 100 and blue 200. Both
+      blank tags remain free of lettering.'
+    carry_over:
+    - 優希站到咖啡店角落的小桌旁，手上是米色包包，後方只有另一個相似的展示包。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: ユキはかばんをもってみせにきます。
+    romaji: Yuki wa kaban o motte mise ni kimasu.
+    translation_zh_tw: 優希帶著包包來到咖啡店。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 似た
+      romaji: nita
+      reading: にた
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みせににたかばんがあります。
+    romaji: Mise ni nita kaban ga arimasu.
+    translation_zh_tw: 店裡有一個看起來很像的包包。
+  - id: s01-l03
+    speaker: yuki
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 似て
+      romaji: nite
+      reading: にて
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: これとにていますね。
+    romaji: Kore to nite imasu ne.
+    translation_zh_tw: 這和我的很像呢。
+- id: s02
+  image: images/0805/s02.webp
+  visual_zh_tw: 店員在另一張桌上放白圓、藍方兩個名牌，包包都還沒裝上。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak
+    low tables, continuous windows with sage frames, and cream plaster. Keep required hands, action and learning
+    cues high in the landscape frame. One side table of a café craft stall with simple ivory linen, exactly two
+    luggage tags: plain white round tag and blue square tag. Short readable price cards permitted only when named:
+    white 100 and blue 200. Both blank tags remain free of lettering. The clerk is a Japanese woman with a dark
+    low ponytail, an ivory top, a russet apron, dark trousers and dark loafers. Yuki is a Japanese woman in her
+    late twenties with a dark bob, a pale blue-gray cardigan, dark trousers and cream flats. Medium close-up across
+    linen side table. The clerk opens a tiny tray with one round white blank tag on the left, one square blue
+    blank tag on the right. The two tags are separate from both bags and clearly outlined. Only the figures named
+    in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Show each person
+    once with physically supported feet or seat contact. Natural connected wrists and ankles. Keep ground and
+    furniture edges outside human silhouettes whenever possible. Overlap only with clear depth; no floor, step,
+    furniture, merchandise, or clothes appear to slice a body. Intentional camera crops must run to the outer
+    image edge.'
+  continuity:
+    characters:
+    - clerk
+    - yuki
+    location: neighborhood café
+    time: afternoon
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top, a russet apron, dark trousers and
+      dark loafers.
+    - Yuki is a Japanese woman in her late twenties with a dark bob, a pale blue-gray cardigan, dark trousers
+      and cream flats.
+    location_details:
+    - 'Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak low tables, continuous windows with sage
+      frames, and cream plaster. Keep required hands, action and learning cues high in the landscape frame. One
+      side table of a café craft stall with simple ivory linen, exactly two luggage tags: plain white round tag
+      and blue square tag. Short readable price cards permitted only when named: white 100 and blue 200. Both
+      blank tags remain free of lettering.'
+    carry_over:
+    - 店員在另一張桌上放白圓、藍方兩個名牌，包包都還沒裝上。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けます。
+      romaji: akemasu.
+      reading: あけます
+    spoken: みせのひとはちいさいばこをあけます。
+    romaji: Mise no hito wa chiisai bako o akemasu.
+    translation_zh_tw: 店員打開一個小盒子。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しろいなふだとあおいなふだがあります。
+    romaji: Shiroi nafuda to aoi nafuda ga arimasu.
+    translation_zh_tw: 裡面有白色和藍色名牌。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しろいなふだはひだりにあります。
+    romaji: Shiroi nafuda wa hidari ni arimasu.
+    translation_zh_tw: 白色名牌在左邊。
+- id: s03
+  image: images/0805/s03.webp
+  visual_zh_tw: 優希一手指向白圓名牌詢價，店員立在桌子側邊。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak
+    low tables, continuous windows with sage frames, and cream plaster. Keep required hands, action and learning
+    cues high in the landscape frame. One side table of a café craft stall with simple ivory linen, exactly two
+    luggage tags: plain white round tag and blue square tag. Short readable price cards permitted only when named:
+    white 100 and blue 200. Both blank tags remain free of lettering. The clerk is a Japanese woman with a dark
+    low ponytail, an ivory top, a russet apron, dark trousers and dark loafers. Yuki is a Japanese woman in her
+    late twenties with a dark bob, a pale blue-gray cardigan, dark trousers and cream flats. Yuki asks about the
+    white round tag, pointing with one arm. Clerk stands to the right, full body separate from side table. Blue
+    tag next to white, both remain inside open tray. Only the figures named in this shot appear. Keep action,
+    hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the
+    bottom. No blank strip, white matte, captions, logos or watermarks. Show each person once with physically
+    supported feet or seat contact. Natural connected wrists and ankles. Keep ground and furniture edges outside
+    human silhouettes whenever possible. Overlap only with clear depth; no floor, step, furniture, merchandise,
+    or clothes appear to slice a body. Intentional camera crops must run to the outer image edge.'
+  continuity:
+    characters:
+    - clerk
+    - yuki
+    location: neighborhood café
+    time: afternoon
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top, a russet apron, dark trousers and
+      dark loafers.
+    - Yuki is a Japanese woman in her late twenties with a dark bob, a pale blue-gray cardigan, dark trousers
+      and cream flats.
+    location_details:
+    - 'Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak low tables, continuous windows with sage
+      frames, and cream plaster. Keep required hands, action and learning cues high in the landscape frame. One
+      side table of a café craft stall with simple ivory linen, exactly two luggage tags: plain white round tag
+      and blue square tag. Short readable price cards permitted only when named: white 100 and blue 200. Both
+      blank tags remain free of lettering.'
+    carry_over:
+    - 優希一手指向白圓名牌詢價，店員立在桌子側邊。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ユキはしろいなふだをみます。
+    romaji: Yuki wa shiroi nafuda o mimasu.
+    translation_zh_tw: 優希看著白色名牌。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: ユキはみせのひとにききます。
+    romaji: Yuki wa mise no hito ni kikimasu.
+    translation_zh_tw: 優希問店員。
+  - id: s03-l03
+    speaker: yuki
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いくら
+      romaji: ikura
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: しろいなふだはいくらですか。
+    romaji: Shiroi nafuda wa ikura desu ka.
+    translation_zh_tw: 白色名牌多少錢？
+- id: s04
+  image: images/0805/s04.webp
+  visual_zh_tw: 店員把 100 小牌放在白牌前，把 200 小牌放在藍牌前。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak
+    low tables, continuous windows with sage frames, and cream plaster. Keep required hands, action and learning
+    cues high in the landscape frame. One side table of a café craft stall with simple ivory linen, exactly two
+    luggage tags: plain white round tag and blue square tag. Short readable price cards permitted only when named:
+    white 100 and blue 200. Both blank tags remain free of lettering. The clerk is a Japanese woman with a dark
+    low ponytail, an ivory top, a russet apron, dark trousers and dark loafers. Yuki is a Japanese woman in her
+    late twenties with a dark bob, a pale blue-gray cardigan, dark trousers and cream flats. Close-up side of
+    display. One white round blank tag above a small card reading 100; one blue square blank tag above a separate
+    small card reading 200. Clerk''s one attached hand finishes setting the 200 card, cropped at image edge. No
+    other writing. Only the figures named in this shot appear. Keep action, hands and essential objects entirely
+    above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white matte,
+    captions, logos or watermarks. Show each person once with physically supported feet or seat contact. Natural
+    connected wrists and ankles. Keep ground and furniture edges outside human silhouettes whenever possible.
+    Overlap only with clear depth; no floor, step, furniture, merchandise, or clothes appear to slice a body.
+    Intentional camera crops must run to the outer image edge.'
+  continuity:
+    characters:
+    - clerk
+    - yuki
+    location: neighborhood café
+    time: afternoon
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top, a russet apron, dark trousers and
+      dark loafers.
+    - Yuki is a Japanese woman in her late twenties with a dark bob, a pale blue-gray cardigan, dark trousers
+      and cream flats.
+    location_details:
+    - 'Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak low tables, continuous windows with sage
+      frames, and cream plaster. Keep required hands, action and learning cues high in the landscape frame. One
+      side table of a café craft stall with simple ivory linen, exactly two luggage tags: plain white round tag
+      and blue square tag. Short readable price cards permitted only when named: white 100 and blue 200. Both
+      blank tags remain free of lettering.'
+    carry_over:
+    - 店員把 100 小牌放在白牌前，把 200 小牌放在藍牌前。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 百円
+      romaji: hyakuen
+      reading: ひゃくえん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 値札
+      romaji: nefuda
+      reading: ねふだ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: みせのひとはしろいなふだのまえにひゃくえんのねふだをおきます。
+    romaji: Mise no hito wa shiroi nafuda no mae ni hyakuen no nefuda o okimasu.
+    translation_zh_tw: 店員在白色名牌前放一張寫著一百日圓的紙。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 二百円
+      romaji: nihyakuen
+      reading: にひゃくえん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 値札
+      romaji: nefuda
+      reading: ねふだ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: あおいなふだのまえににひゃくえんのねふだをおきます。
+    romaji: Aoi nafuda no mae ni nihyakuen no nefuda o okimasu.
+    translation_zh_tw: 在藍色名牌前放一張寫著兩百日圓的紙。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 値札
+      romaji: nefuda
+      reading: ねふだ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ユキはみぎとひだりのねふだをみます。
+    romaji: Yuki wa migi to hidari no nefuda o mimasu.
+    translation_zh_tw: 優希看了左右兩張價格牌。
+- id: s05
+  image: images/0805/s05.webp
+  visual_zh_tw: 優希對店員指著較便宜的白牌，價格卡保持原位。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak
+    low tables, continuous windows with sage frames, and cream plaster. Keep required hands, action and learning
+    cues high in the landscape frame. One side table of a café craft stall with simple ivory linen, exactly two
+    luggage tags: plain white round tag and blue square tag. Short readable price cards permitted only when named:
+    white 100 and blue 200. Both blank tags remain free of lettering. The clerk is a Japanese woman with a dark
+    low ponytail, an ivory top, a russet apron, dark trousers and dark loafers. Yuki is a Japanese woman in her
+    late twenties with a dark bob, a pale blue-gray cardigan, dark trousers and cream flats. Both stand on open
+    floor at sides of display, Yuki tilts palm toward white round tag marked 100. Blue 200 arrangement stays in
+    tray. All meaningful objects high in framing. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Show each person once with physically supported
+    feet or seat contact. Natural connected wrists and ankles. Keep ground and furniture edges outside human silhouettes
+    whenever possible. Overlap only with clear depth; no floor, step, furniture, merchandise, or clothes appear
+    to slice a body. Intentional camera crops must run to the outer image edge.'
+  continuity:
+    characters:
+    - clerk
+    - yuki
+    location: neighborhood café
+    time: afternoon
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top, a russet apron, dark trousers and
+      dark loafers.
+    - Yuki is a Japanese woman in her late twenties with a dark bob, a pale blue-gray cardigan, dark trousers
+      and cream flats.
+    location_details:
+    - 'Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak low tables, continuous windows with sage
+      frames, and cream plaster. Keep required hands, action and learning cues high in the landscape frame. One
+      side table of a café craft stall with simple ivory linen, exactly two luggage tags: plain white round tag
+      and blue square tag. Short readable price cards permitted only when named: white 100 and blue 200. Both
+      blank tags remain free of lettering.'
+    carry_over:
+    - 優希對店員指著較便宜的白牌，價格卡保持原位。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 百円
+      romaji: hyakuen
+      reading: ひゃくえん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: しろいなふだはひゃくえんです。
+    romaji: Shiroi nafuda wa hyakuen desu.
+    translation_zh_tw: 白色名牌是一百日圓。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: より
+      romaji: yori
+      space_after: true
+    - text: 安い
+      romaji: yasui
+      reading: やすい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あおいなふだよりやすいです。
+    romaji: Aoi nafuda yori yasui desu.
+    translation_zh_tw: 比藍色名牌便宜。
+  - id: s05-l03
+    speaker: yuki
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: しろいなふだにします。
+    romaji: Shiroi nafuda ni shimasu.
+    translation_zh_tw: 我選白色名牌。
+- id: s06
+  image: images/0805/s06.webp
+  visual_zh_tw: 優希用小奶油白錢包取出一枚硬幣給店員，桌上仍看得見兩個名牌。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak
+    low tables, continuous windows with sage frames, and cream plaster. Keep required hands, action and learning
+    cues high in the landscape frame. One side table of a café craft stall with simple ivory linen, exactly two
+    luggage tags: plain white round tag and blue square tag. Short readable price cards permitted only when named:
+    white 100 and blue 200. Both blank tags remain free of lettering. The clerk is a Japanese woman with a dark
+    low ponytail, an ivory top, a russet apron, dark trousers and dark loafers. Yuki is a Japanese woman in her
+    late twenties with a dark bob, a pale blue-gray cardigan, dark trousers and cream flats. Precisely one plain
+    coin between Yuki and the clerk in a low open payment tray. Yuki holds one cream wallet. Both women stand
+    clear of the table edge. Both luggage tags still on tray. Only the figures named in this shot appear. Keep
+    action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Show each person once with physically
+    supported feet or seat contact. Natural connected wrists and ankles. Keep ground and furniture edges outside
+    human silhouettes whenever possible. Overlap only with clear depth; no floor, step, furniture, merchandise,
+    or clothes appear to slice a body. Intentional camera crops must run to the outer image edge.'
+  continuity:
+    characters:
+    - clerk
+    - yuki
+    location: neighborhood café
+    time: afternoon
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top, a russet apron, dark trousers and
+      dark loafers.
+    - Yuki is a Japanese woman in her late twenties with a dark bob, a pale blue-gray cardigan, dark trousers
+      and cream flats.
+    location_details:
+    - 'Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak low tables, continuous windows with sage
+      frames, and cream plaster. Keep required hands, action and learning cues high in the landscape frame. One
+      side table of a café craft stall with simple ivory linen, exactly two luggage tags: plain white round tag
+      and blue square tag. Short readable price cards permitted only when named: white 100 and blue 200. Both
+      blank tags remain free of lettering.'
+    carry_over:
+    - 優希用小奶油白錢包取出一枚硬幣給店員，桌上仍看得見兩個名牌。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 財布
+      romaji: saifu
+      reading: さいふ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: ユキはさいふをだします。
+    romaji: Yuki wa saifu o dashimasu.
+    translation_zh_tw: 優希拿出錢包。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 財布
+      romaji: Saifu
+      reading: さいふ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 百円
+      romaji: hyakuen
+      reading: ひゃくえん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: さいふからひゃくえんをだします。
+    romaji: Saifu kara hyakuen o dashimasu.
+    translation_zh_tw: 她從錢包裡拿出一百日圓。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: お金
+      romaji: okane
+      reading: おかね
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 払います。
+      romaji: haraimasu.
+      reading: はらいます
+    spoken: しろいなふだのおかねをはらいます。
+    romaji: Shiroi nafuda no okane o haraimasu.
+    translation_zh_tw: 她付了白色名牌的錢。
+- id: s07
+  image: images/0805/s07.webp
+  visual_zh_tw: 優希把白圓名牌扣在米色包帶上，藍方名牌還留在桌上。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak
+    low tables, continuous windows with sage frames, and cream plaster. Keep required hands, action and learning
+    cues high in the landscape frame. One side table of a café craft stall with simple ivory linen, exactly two
+    luggage tags: plain white round tag and blue square tag. Short readable price cards permitted only when named:
+    white 100 and blue 200. Both blank tags remain free of lettering. The clerk is a Japanese woman with a dark
+    low ponytail, an ivory top, a russet apron, dark trousers and dark loafers. Yuki is a Japanese woman in her
+    late twenties with a dark bob, a pale blue-gray cardigan, dark trousers and cream flats. Close-up of Yuki''s
+    hands securing one round white tag to her beige tote handle. Blue square tag stays on the table beside its
+    own price card, outside the box. Only one white tag and no ambiguous overlap. Clean wrists. Only the figures
+    named in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with
+    full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Show
+    each person once with physically supported feet or seat contact. Natural connected wrists and ankles. Keep
+    ground and furniture edges outside human silhouettes whenever possible. Overlap only with clear depth; no
+    floor, step, furniture, merchandise, or clothes appear to slice a body. Intentional camera crops must run
+    to the outer image edge.'
+  continuity:
+    characters:
+    - clerk
+    - yuki
+    location: neighborhood café
+    time: afternoon
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top, a russet apron, dark trousers and
+      dark loafers.
+    - Yuki is a Japanese woman in her late twenties with a dark bob, a pale blue-gray cardigan, dark trousers
+      and cream flats.
+    location_details:
+    - 'Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak low tables, continuous windows with sage
+      frames, and cream plaster. Keep required hands, action and learning cues high in the landscape frame. One
+      side table of a café craft stall with simple ivory linen, exactly two luggage tags: plain white round tag
+      and blue square tag. Short readable price cards permitted only when named: white 100 and blue 200. Both
+      blank tags remain free of lettering.'
+    carry_over:
+    - 優希把白圓名牌扣在米色包帶上，藍方名牌還留在桌上。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 渡します。
+      romaji: watashimasu.
+      reading: わたします
+    spoken: みせのひとはしろいなふだをわたします。
+    romaji: Mise no hito wa shiroi nafuda o watashimasu.
+    translation_zh_tw: 店員把白色名牌交給她。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: つけます。
+      romaji: tsukemasu.
+    spoken: ユキはなふだをかばんにつけます。
+    romaji: Yuki wa nafuda o kaban ni tsukemasu.
+    translation_zh_tw: 優希把名牌掛到包包上。
+  - id: s07-l03
+    speaker: yuki
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 分かります。
+      romaji: wakarimasu.
+      reading: わかります
+    spoken: これでわたしのかばんがわかります。
+    romaji: Kore de watashi no kaban ga wakarimasu.
+    translation_zh_tw: 這樣就能認出我的包包了。
+- id: s08
+  image: images/0805/s08.webp
+  visual_zh_tw: 優希帶著白圓名牌包走到出口，店員把桌上的藍方名牌放進盒裡。
+  image_prompt_en: 'Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak
+    low tables, continuous windows with sage frames, and cream plaster. Keep required hands, action and learning
+    cues high in the landscape frame. One side table of a café craft stall with simple ivory linen, exactly two
+    luggage tags: plain white round tag and blue square tag. Short readable price cards permitted only when named:
+    white 100 and blue 200. Both blank tags remain free of lettering. The clerk is a Japanese woman with a dark
+    low ponytail, an ivory top, a russet apron, dark trousers and dark loafers. Yuki is a Japanese woman in her
+    late twenties with a dark bob, a pale blue-gray cardigan, dark trousers and cream flats. Wide door view. Yuki
+    stands on level floor near exit, holding her bag with white round tag; clerk at side table puts blue square
+    tag back inside box. Feet not hidden by furniture. Only the figures named in this shot appear. Keep action,
+    hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the
+    bottom. No blank strip, white matte, captions, logos or watermarks. Show each person once with physically
+    supported feet or seat contact. Natural connected wrists and ankles. Keep ground and furniture edges outside
+    human silhouettes whenever possible. Overlap only with clear depth; no floor, step, furniture, merchandise,
+    or clothes appear to slice a body. Intentional camera crops must run to the outer image edge.'
+  continuity:
+    characters:
+    - clerk
+    - yuki
+    location: neighborhood café
+    time: afternoon
+    character_details:
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top, a russet apron, dark trousers and
+      dark loafers.
+    - Yuki is a Japanese woman in her late twenties with a dark bob, a pale blue-gray cardigan, dark trousers
+      and cream flats.
+    location_details:
+    - 'Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak low tables, continuous windows with sage
+      frames, and cream plaster. Keep required hands, action and learning cues high in the landscape frame. One
+      side table of a café craft stall with simple ivory linen, exactly two luggage tags: plain white round tag
+      and blue square tag. Short readable price cards permitted only when named: white 100 and blue 200. Both
+      blank tags remain free of lettering.'
+    carry_over:
+    - 優希帶著白圓名牌包走到出口，店員把桌上的藍方名牌放進盒裡。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: ユキはしろいなふだのかばんをもちます。
+    romaji: Yuki wa shiroi nafuda no kaban o mochimasu.
+    translation_zh_tw: 優希拿起掛白色名牌的包包。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: みせのひとはあおいなふだをばこにいれます。
+    romaji: Mise no hito wa aoi nafuda o bako ni iremasu.
+    translation_zh_tw: 店員把藍色名牌放進盒裡。
+  - id: s08-l03
+    speaker: yuki
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: して
+      romaji: shite
+      space_after: true
+    - text: よかった
+      romaji: yokatta
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: しろいなふだにしてよかったです。
+    romaji: Shiroi nafuda ni shite yokatta desu.
+    translation_zh_tw: 還好選了白色名牌。
