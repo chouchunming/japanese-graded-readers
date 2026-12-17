@@ -1,0 +1,1004 @@
+schema_version: 3
+id: 0803
+batch: batch-0081
+level: 0C
+slug: pokketo-no-saifu
+title: ポケットの 中の 財布
+summary_zh_tw: 鄰居在咖啡店準備付錢，自己的包包裡卻看不到錢包。她想起外側口袋，找到紅色錢包後順利付款。
+speakers:
+- narrator
+vocabulary:
+- surface: かばん
+  lemma: かばん
+  reading: かばん
+  romaji: kaban
+  translation_zh_tw: 包包
+  scene_id: s01
+  spans:
+  - text: かばん
+    romaji: kaban
+- surface: 名札
+  lemma: 名札
+  reading: なふだ
+  romaji: nafuda
+  translation_zh_tw: 名牌
+  scene_id: s05
+  spans:
+  - text: 名札
+    romaji: nafuda
+    reading: なふだ
+- surface: 財布
+  lemma: 財布
+  reading: さいふ
+  romaji: saifu
+  translation_zh_tw: 錢包
+  scene_id: s06
+  spans:
+  - text: 財布
+    romaji: saifu
+    reading: さいふ
+- surface: 聞きます
+  lemma: 聞く
+  reading: ききます
+  romaji: kikimasu
+  translation_zh_tw: 詢問
+  scene_id: s04
+  spans:
+  - text: 聞きます
+    romaji: kikimasu
+    reading: ききます
+- surface: ポケット
+  lemma: ポケット
+  reading: ポケット
+  romaji: poketto
+  translation_zh_tw: 口袋
+  scene_id: s07
+  spans:
+  - text: ポケット
+    romaji: poketto
+lexical_exceptions:
+- lemma: よく
+  reason: 近景中仔細翻轉包包看名牌。
+  supporting_scene_ids:
+  - s05
+- lemma: カフェ
+  reason: 咖啡杯與店內的木桌椅交代情境。
+  supporting_scene_ids:
+  - s01
+- lemma: ハンカチ
+  reason: 開口內唯一可見的白色物品是折好的手帕。
+  supporting_scene_ids:
+  - s02
+- lemma: ポケット
+  reason: 同一個外側小口袋從未打開到拉開，讓錢包現身。
+  supporting_scene_ids:
+  - s05
+  - s06
+  - s07
+- lemma: 名札
+  reason: 以包包上可見的名牌做辨認線索。
+  supporting_scene_ids:
+  - s03
+  - s05
+- lemma: 払う
+  reason: 她從錢包拿錢交給店員。
+  supporting_scene_ids:
+  - s08
+- lemma: 指す
+  reason: 店員指著女士先前的靠窗座位。
+  supporting_scene_ids:
+  - s04
+scenes:
+- id: s01
+  image: images/0803/s01.webp
+  visual_zh_tw: 鄰居站在長凳旁，身旁兩個褐色包包，另一個在較遠處。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak
+    low tables, continuous windows with sage frames, and cream plaster. Keep required hands, action and learning
+    cues high in the landscape frame. A neighbor wearing oatmeal jacket has a tan canvas tote with a small outer
+    pocket and a green oval blank tag. A similar tan tote with no outer pocket remains shut farther away. Red
+    wallet starts entirely hidden. The neighbor is a Japanese woman in her early sixties with a silver-streaked
+    bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats. Wide entrance-side shot. Neighbor
+    beside nearest end of low bench; two tan closed totes spaced far apart. Her tote's pocket and green tag are
+    away from camera. Clear seated bench shape and floor. Only the figures named in this shot appear. Keep action,
+    hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the
+    bottom. No blank strip, white matte, captions, logos or watermarks. Show each person once with physically
+    supported feet or seat contact. Natural connected wrists and ankles. Keep ground and furniture edges outside
+    human silhouettes whenever possible. Overlap only with clear depth; no floor, step, furniture, merchandise,
+    or clothes appear to slice a body. Intentional camera crops must run to the outer image edge.
+  continuity:
+    characters:
+    - neighbor
+    location: neighborhood café
+    time: afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak low tables, continuous windows with sage
+      frames, and cream plaster. Keep required hands, action and learning cues high in the landscape frame. A
+      neighbor wearing oatmeal jacket has a tan canvas tote with a small outer pocket and a green oval blank tag.
+      A similar tan tote with no outer pocket remains shut farther away. Red wallet starts entirely hidden.
+    carry_over:
+    - 鄰居站在長凳旁，身旁兩個褐色包包，另一個在較遠處。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 人
+      romaji: Hito
+      reading: ひと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: カフェ
+      romaji: kafe
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: ひとがカフェにきます。
+    romaji: Hito ga kafe ni kimasu.
+    translation_zh_tw: 有個人來到咖啡店。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: いす
+      romaji: Isu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いすのうえにかばんがふたつあります。
+    romaji: Isu no ue ni kaban ga futatsu arimasu.
+    translation_zh_tw: 椅子上有兩個包包。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 同じ
+      romaji: Onaji
+      reading: おなじ
+      space_after: true
+    - text: 茶色
+      romaji: chairo
+      reading: ちゃいろ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おなじちゃいろです。
+    romaji: Onaji chairo desu.
+    translation_zh_tw: 兩個都是棕色的。
+- id: s02
+  image: images/0803/s02.webp
+  visual_zh_tw: 她在長凳旁打開自己的包包，袋內只有一塊白手帕。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak
+    low tables, continuous windows with sage frames, and cream plaster. Keep required hands, action and learning
+    cues high in the landscape frame. A neighbor wearing oatmeal jacket has a tan canvas tote with a small outer
+    pocket and a green oval blank tag. A similar tan tote with no outer pocket remains shut farther away. Red
+    wallet starts entirely hidden. The neighbor is a Japanese woman in her early sixties with a silver-streaked
+    bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats. Medium side close-up. Neighbor looks
+    into the top of her near bag. Only a single white folded handkerchief is visible deep inside; wallet absent.
+    The other bag remains fully closed at far end. Only the figures named in this shot appear. Keep action, hands
+    and essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom.
+    No blank strip, white matte, captions, logos or watermarks. Show each person once with physically supported
+    feet or seat contact. Natural connected wrists and ankles. Keep ground and furniture edges outside human silhouettes
+    whenever possible. Overlap only with clear depth; no floor, step, furniture, merchandise, or clothes appear
+    to slice a body. Intentional camera crops must run to the outer image edge.
+  continuity:
+    characters:
+    - neighbor
+    location: neighborhood café
+    time: afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak low tables, continuous windows with sage
+      frames, and cream plaster. Keep required hands, action and learning cues high in the landscape frame. A
+      neighbor wearing oatmeal jacket has a tan canvas tote with a small outer pocket and a green oval blank tag.
+      A similar tan tote with no outer pocket remains shut farther away. Red wallet starts entirely hidden.
+    carry_over:
+    - 她在長凳旁打開自己的包包，袋內只有一塊白手帕。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: その
+      romaji: Sono
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けます。
+      romaji: akemasu.
+      reading: あけます
+    spoken: そのひとはちかくのかばんをあけます。
+    romaji: Sono hito wa chikaku no kaban o akemasu.
+    translation_zh_tw: 女士打開比較近的包包。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: ハンカチ
+      romaji: hankachi
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しろいハンカチがあります。
+    romaji: Shiroi hankachi ga arimasu.
+    translation_zh_tw: 裡面有一條白手帕。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: でも、
+      romaji: Demo,
+      space_after: true
+    - text: 財布
+      romaji: saifu
+      reading: さいふ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: でも、さいふはありません。
+    romaji: Demo, saifu wa arimasen.
+    translation_zh_tw: 可是沒有錢包。
+- id: s03
+  image: images/0803/s03.webp
+  visual_zh_tw: 她手扶在長凳較近的一端，眼睛看向遠處沒開的包包。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak
+    low tables, continuous windows with sage frames, and cream plaster. Keep required hands, action and learning
+    cues high in the landscape frame. A neighbor wearing oatmeal jacket has a tan canvas tote with a small outer
+    pocket and a green oval blank tag. A similar tan tote with no outer pocket remains shut farther away. Red
+    wallet starts entirely hidden. The neighbor is a Japanese woman in her early sixties with a silver-streaked
+    bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats. Neighbor looks from opened near
+    bag to far closed bag, both hands clearly visible without touching the other bag. Wallet hidden; no fingers
+    intersect furniture. Only the figures named in this shot appear. Keep action, hands and essential objects
+    entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No blank strip, white
+    matte, captions, logos or watermarks. Show each person once with physically supported feet or seat contact.
+    Natural connected wrists and ankles. Keep ground and furniture edges outside human silhouettes whenever possible.
+    Overlap only with clear depth; no floor, step, furniture, merchandise, or clothes appear to slice a body.
+    Intentional camera crops must run to the outer image edge.
+  continuity:
+    characters:
+    - neighbor
+    location: neighborhood café
+    time: afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak low tables, continuous windows with sage
+      frames, and cream plaster. Keep required hands, action and learning cues high in the landscape frame. A
+      neighbor wearing oatmeal jacket has a tan canvas tote with a small outer pocket and a green oval blank tag.
+      A similar tan tote with no outer pocket remains shut farther away. Red wallet starts entirely hidden.
+    carry_over:
+    - 她手扶在長凳較近的一端，眼睛看向遠處沒開的包包。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: その
+      romaji: Sono
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: そのひとはもうひとつのかばんをみます。
+    romaji: Sono hito wa mō hitotsu no kaban o mimasu.
+    translation_zh_tw: 女士看向另一個包包。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 緑
+      romaji: Midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: なら、
+      romaji: nara,
+      space_after: true
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みどりのなふだなら、わたしのかばんです。
+    romaji: Midori no nafuda nara, watashi no kaban desu.
+    translation_zh_tw: 如果有綠色名牌，就是她自己的包包。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: わたし
+      romaji: Watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: なら、
+      romaji: nara,
+      space_after: true
+    - text: 財布
+      romaji: saifu
+      reading: さいふ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: わたしのかばんなら、さいふがあります。
+    romaji: Watashi no kaban nara, saifu ga arimasu.
+    translation_zh_tw: 如果是她自己的包包，裡面就有錢包。
+- id: s04
+  image: images/0803/s04.webp
+  visual_zh_tw: 店員走到長凳旁，女士問她自己原先坐在哪裡。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak
+    low tables, continuous windows with sage frames, and cream plaster. Keep required hands, action and learning
+    cues high in the landscape frame. A neighbor wearing oatmeal jacket has a tan canvas tote with a small outer
+    pocket and a green oval blank tag. A similar tan tote with no outer pocket remains shut farther away. Red
+    wallet starts entirely hidden. The neighbor is a Japanese woman in her early sixties with a silver-streaked
+    bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats. The clerk is a Japanese woman with
+    a dark low ponytail, an ivory top, a russet apron, dark trousers and dark loafers. Both stand in the open
+    aisle and face one another; neighbor's open palm points toward the near chair set by the window. Open near
+    tote and closed far tote still on bench. No wallet visible. Only the figures named in this shot appear. Keep
+    action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Show each person once with physically
+    supported feet or seat contact. Natural connected wrists and ankles. Keep ground and furniture edges outside
+    human silhouettes whenever possible. Overlap only with clear depth; no floor, step, furniture, merchandise,
+    or clothes appear to slice a body. Intentional camera crops must run to the outer image edge.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: neighborhood café
+    time: afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top, a russet apron, dark trousers and
+      dark loafers.
+    location_details:
+    - Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak low tables, continuous windows with sage
+      frames, and cream plaster. Keep required hands, action and learning cues high in the landscape frame. A
+      neighbor wearing oatmeal jacket has a tan canvas tote with a small outer pocket and a green oval blank tag.
+      A similar tan tote with no outer pocket remains shut farther away. Red wallet starts entirely hidden.
+    carry_over:
+    - 店員走到長凳旁，女士問她自己原先坐在哪裡。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: その
+      romaji: Sono
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: そのひとはみせのひとにききます。
+    romaji: Sono hito wa mise no hito ni kikimasu.
+    translation_zh_tw: 女士詢問店員。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: どこ
+      romaji: Doko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って
+      romaji: suwatte
+      reading: すわって
+      space_after: true
+    - text: いました
+      romaji: imashita
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: どこにすわっていましたか。
+    romaji: Doko ni suwatte imashita ka.
+    translation_zh_tw: 我剛才坐在哪裡？
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 指します。
+      romaji: sashimasu.
+      reading: さします
+    spoken: みせのひとはまどのそばをさします。
+    romaji: Mise no hito wa mado no soba o sashimasu.
+    translation_zh_tw: 店員指向窗邊。
+- id: s05
+  image: images/0803/s05.webp
+  visual_zh_tw: 她轉動自己近端的包包，讓橢圓綠名牌和外袋朝向自己。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak
+    low tables, continuous windows with sage frames, and cream plaster. Keep required hands, action and learning
+    cues high in the landscape frame. A neighbor wearing oatmeal jacket has a tan canvas tote with a small outer
+    pocket and a green oval blank tag. A similar tan tote with no outer pocket remains shut farther away. Red
+    wallet starts entirely hidden. The neighbor is a Japanese woman in her early sixties with a silver-streaked
+    bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats. Medium waist-high shot. Neighbor
+    turns her near tote on the bench to face its one olive oval tag and sewn outer pocket. Far tote stays closed
+    and separate, no tag. Main opening still open. No wallet visible. Only the figures named in this shot appear.
+    Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed natural foreground
+    to the bottom. No blank strip, white matte, captions, logos or watermarks. Show each person once with physically
+    supported feet or seat contact. Natural connected wrists and ankles. Keep ground and furniture edges outside
+    human silhouettes whenever possible. Overlap only with clear depth; no floor, step, furniture, merchandise,
+    or clothes appear to slice a body. Intentional camera crops must run to the outer image edge.
+  continuity:
+    characters:
+    - neighbor
+    location: neighborhood café
+    time: afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak low tables, continuous windows with sage
+      frames, and cream plaster. Keep required hands, action and learning cues high in the landscape frame. A
+      neighbor wearing oatmeal jacket has a tan canvas tote with a small outer pocket and a green oval blank tag.
+      A similar tan tote with no outer pocket remains shut farther away. Red wallet starts entirely hidden.
+    carry_over:
+    - 她轉動自己近端的包包，讓橢圓綠名牌和外袋朝向自己。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 近く
+      romaji: Chikaku
+      reading: ちかく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: よく
+      romaji: yoku
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ちかくのかばんをよくみます。
+    romaji: Chikaku no kaban o yoku mimasu.
+    translation_zh_tw: 她仔細看看比較近的包包。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 緑
+      romaji: Midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 名札
+      romaji: nafuda
+      reading: なふだ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みどりのなふだがあります。
+    romaji: Midori no nafuda ga arimasu.
+    translation_zh_tw: 包包上有一個綠色名牌。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 外
+      romaji: Soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: ポケット
+      romaji: poketto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: そとにちいさいポケットがあります。
+    romaji: Soto ni chiisai poketto ga arimasu.
+    translation_zh_tw: 外面有一個小口袋。
+- id: s06
+  image: images/0803/s06.webp
+  visual_zh_tw: 她拉開同一個包包的外袋，看到紅錢包在袋中。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak
+    low tables, continuous windows with sage frames, and cream plaster. Keep required hands, action and learning
+    cues high in the landscape frame. A neighbor wearing oatmeal jacket has a tan canvas tote with a small outer
+    pocket and a green oval blank tag. A similar tan tote with no outer pocket remains shut farther away. Red
+    wallet starts entirely hidden. The neighbor is a Japanese woman in her early sixties with a silver-streaked
+    bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats. Close-up of the near tan tote with
+    the same olive oval tag; one hand gently opens the outer pocket, a single red wallet visible just inside.
+    A usefully large, simple red rectangle. Body and arms cropped only at frame edges. Only the figures named
+    in this shot appear. Keep action, hands and essential objects entirely above the lower 42 percent, with full-bleed
+    natural foreground to the bottom. No blank strip, white matte, captions, logos or watermarks. Show each person
+    once with physically supported feet or seat contact. Natural connected wrists and ankles. Keep ground and
+    furniture edges outside human silhouettes whenever possible. Overlap only with clear depth; no floor, step,
+    furniture, merchandise, or clothes appear to slice a body. Intentional camera crops must run to the outer
+    image edge.
+  continuity:
+    characters:
+    - neighbor
+    location: neighborhood café
+    time: afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak low tables, continuous windows with sage
+      frames, and cream plaster. Keep required hands, action and learning cues high in the landscape frame. A
+      neighbor wearing oatmeal jacket has a tan canvas tote with a small outer pocket and a green oval blank tag.
+      A similar tan tote with no outer pocket remains shut farther away. Red wallet starts entirely hidden.
+    carry_over:
+    - 她拉開同一個包包的外袋，看到紅錢包在袋中。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ポケット
+      romaji: Poketto
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ポケットのなかをみます。
+    romaji: Poketto no naka o mimasu.
+    translation_zh_tw: 她往口袋裡看。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: 財布
+      romaji: saifu
+      reading: さいふ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あかいさいふがあります。
+    romaji: Akai saifu ga arimasu.
+    translation_zh_tw: 裡面有一個紅色錢包。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: かばん
+      romaji: Kaban
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ポケット
+      romaji: poketto
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ありました。
+      romaji: arimashita.
+    spoken: かばんのそとのポケットにありました。
+    romaji: Kaban no soto no poketto ni arimashita.
+    translation_zh_tw: 原來在包包外側的口袋裡。
+- id: s07
+  image: images/0803/s07.webp
+  visual_zh_tw: 女士從外袋拿出錢包，外袋和綠名牌仍看得見。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak
+    low tables, continuous windows with sage frames, and cream plaster. Keep required hands, action and learning
+    cues high in the landscape frame. A neighbor wearing oatmeal jacket has a tan canvas tote with a small outer
+    pocket and a green oval blank tag. A similar tan tote with no outer pocket remains shut farther away. Red
+    wallet starts entirely hidden. The neighbor is a Japanese woman in her early sixties with a silver-streaked
+    bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats. Medium standing side view. Neighbor
+    holds red wallet up from outer pocket of her tan bag with one hand. Clear zipper and green tag, realistic
+    wrist connection. Other bag out of frame. Only the figures named in this shot appear. Keep action, hands and
+    essential objects entirely above the lower 42 percent, with full-bleed natural foreground to the bottom. No
+    blank strip, white matte, captions, logos or watermarks. Show each person once with physically supported feet
+    or seat contact. Natural connected wrists and ankles. Keep ground and furniture edges outside human silhouettes
+    whenever possible. Overlap only with clear depth; no floor, step, furniture, merchandise, or clothes appear
+    to slice a body. Intentional camera crops must run to the outer image edge.
+  continuity:
+    characters:
+    - neighbor
+    location: neighborhood café
+    time: afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak low tables, continuous windows with sage
+      frames, and cream plaster. Keep required hands, action and learning cues high in the landscape frame. A
+      neighbor wearing oatmeal jacket has a tan canvas tote with a small outer pocket and a green oval blank tag.
+      A similar tan tote with no outer pocket remains shut farther away. Red wallet starts entirely hidden.
+    carry_over:
+    - 女士從外袋拿出錢包，外袋和綠名牌仍看得見。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: その
+      romaji: Sono
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 財布
+      romaji: saifu
+      reading: さいふ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ポケット
+      romaji: poketto
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: そのひとはさいふをポケットからだします。
+    romaji: Sono hito wa saifu o poketto kara dashimasu.
+    translation_zh_tw: 女士從口袋裡拿出錢包。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: 財布
+      romaji: saifu
+      reading: さいふ
+      space_after: true
+    - text: なら、
+      romaji: nara,
+      space_after: true
+    - text: わたし
+      romaji: watashi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 財布
+      romaji: saifu
+      reading: さいふ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あかいさいふなら、わたしのさいふです。
+    romaji: Akai saifu nara, watashi no saifu desu.
+    translation_zh_tw: 這個紅色錢包就是她自己的。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: その
+      romaji: Sono
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 笑います。
+      romaji: waraimasu.
+      reading: わらいます
+    spoken: そのひとはわらいます。
+    romaji: Sono hito wa waraimasu.
+    translation_zh_tw: 女士微微一笑。
+- id: s08
+  image: images/0803/s08.webp
+  visual_zh_tw: 女士拿紅色錢包在收銀台前付款，自己的包包在她的身側。
+  image_prompt_en: Original warm Japanese picture-book editorial illustration, realistic proportions and textured
+    soft color. Landscape 16:9 single still. Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak
+    low tables, continuous windows with sage frames, and cream plaster. Keep required hands, action and learning
+    cues high in the landscape frame. A neighbor wearing oatmeal jacket has a tan canvas tote with a small outer
+    pocket and a green oval blank tag. A similar tan tote with no outer pocket remains shut farther away. Red
+    wallet starts entirely hidden. The neighbor is a Japanese woman in her early sixties with a silver-streaked
+    bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats. The clerk is a Japanese woman with
+    a dark low ponytail, an ivory top, a russet apron, dark trousers and dark loafers. From side of café counter,
+    neighbor stands in front and has one red wallet and one plain coin at countertop. Clerk stands behind plane
+    with clear depth and clear uncut bodies. Neighbor's green-tag tote beside her. No other bag in frame. Only
+    the figures named in this shot appear. Keep action, hands and essential objects entirely above the lower 42
+    percent, with full-bleed natural foreground to the bottom. No blank strip, white matte, captions, logos or
+    watermarks. Show each person once with physically supported feet or seat contact. Natural connected wrists
+    and ankles. Keep ground and furniture edges outside human silhouettes whenever possible. Overlap only with
+    clear depth; no floor, step, furniture, merchandise, or clothes appear to slice a body. Intentional camera
+    crops must run to the outer image edge.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: neighborhood café
+    time: afternoon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    - The clerk is a Japanese woman with a dark low ponytail, an ivory top, a russet apron, dark trousers and
+      dark loafers.
+    location_details:
+    - Quiet neighborhood Japanese café. Flat honey-oak floor, pale oak low tables, continuous windows with sage
+      frames, and cream plaster. Keep required hands, action and learning cues high in the landscape frame. A
+      neighbor wearing oatmeal jacket has a tan canvas tote with a small outer pocket and a green oval blank tag.
+      A similar tan tote with no outer pocket remains shut farther away. Red wallet starts entirely hidden.
+    carry_over:
+    - 女士拿紅色錢包在收銀台前付款，自己的包包在她的身側。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: その
+      romaji: Sono
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 財布
+      romaji: saifu
+      reading: さいふ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: そのひとはさいふをもってみせのひとのところへいきます。
+    romaji: Sono hito wa saifu o motte mise no hito no tokoro e ikimasu.
+    translation_zh_tw: 女士拿著錢包走到店員那裡。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: 財布
+      romaji: saifu
+      reading: さいふ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: お金
+      romaji: okane
+      reading: おかね
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: あかいさいふからおかねをだします。
+    romaji: Akai saifu kara okane o dashimasu.
+    translation_zh_tw: 她從紅色錢包拿出錢。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: コーヒー
+      romaji: Kōhii
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: お金
+      romaji: okane
+      reading: おかね
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 払います。
+      romaji: haraimasu.
+      reading: はらいます
+    spoken: コーヒーのおかねをはらいます。
+    romaji: Kōhii no okane o haraimasu.
+    translation_zh_tw: 她付了咖啡的錢。
