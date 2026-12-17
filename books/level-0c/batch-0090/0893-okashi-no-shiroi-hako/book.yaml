@@ -1,0 +1,999 @@
+schema_version: 3
+id: 0893
+batch: batch-0090
+level: 0C
+slug: okashi-no-shiroi-hako
+title: お菓子なら 白い 箱です
+summary_zh_tw: 鄰居臨時來訪想確認點心是否要送到餐桌。她發現點心盒已從架子移到桌上，米娜打開白盒後找到裡面的餅乾。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 客
+  reading: きゃく
+  lemma: 客
+  romaji: kyaku
+  spans:
+  - text: 客
+    romaji: kyaku
+    reading: きゃく
+  translation_zh_tw: 客人
+  scene_id: s01
+- surface: お茶
+  reading: おちゃ
+  lemma: 茶
+  romaji: ocha
+  spans:
+  - text: お茶
+    romaji: ocha
+    reading: おちゃ
+  translation_zh_tw: 茶
+  scene_id: s07
+- surface: お菓子
+  reading: おかし
+  lemma: 菓子
+  romaji: okashi
+  spans:
+  - text: お菓子
+    romaji: okashi
+    reading: おかし
+  translation_zh_tw: 點心
+  scene_id: s06
+- surface: 使います
+  reading: つかいます
+  lemma: 使う
+  romaji: tsukaimasu
+  spans:
+  - text: 使います
+    romaji: tsukaimasu
+    reading: つかいます
+  translation_zh_tw: 使用
+  scene_id: s07
+- surface: 箱
+  reading: はこ
+  lemma: 箱
+  romaji: hako
+  spans:
+  - text: 箱
+    romaji: hako
+    reading: はこ
+  translation_zh_tw: 箱子
+  scene_id: s03
+lexical_exceptions:
+- lemma: 近所
+  reason: 臨時來米娜家的鄰居在玄關及餐桌旁。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: お客さん
+  reason: 臨時到門邊的客人是鄰居。
+  supporting_scene_ids:
+  - s01
+  - s08
+- lemma: お菓子
+  reason: 點心只有兩塊，從白盒移到盤上。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: お茶
+  reason: 稍後把一杯茶放在裝點心的藍盤旁。
+  supporting_scene_ids:
+  - s07
+- lemma: テーブル
+  reason: 搬到桌上的白盒和紅盒裝不同東西。
+  supporting_scene_ids:
+  - s04
+scenes:
+- id: s01
+  image: images/0893/s01.webp
+  visual_zh_tw: 鄰居在米娜家門口站著，米娜把門打開迎接她。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial watercolor and pencil, subtle paper grain, muted
+    palette and natural mature adult proportions. Single full-bleed landscape 16:9 moment, quiet realistic depth
+    and clear silhouettes.  Mina’s home after unplanned neighbor visit. One tall pale oak shelf and dining table.
+    Exactly two lidded paper boxes: strong red small box on table contains four folded napkins, white square
+    box initially moved from shelf to table by Mina earlier contains two round butter cookies. Neighbor in oatmeal
+    cardigan. Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan,
+    ivory top, navy trousers. Japanese older adult woman with a silver-streaked straight bob, oatmeal cardigan
+    and olive trousers. Wide domestic entry, older visitor one grounded pace outside, Mina opening door from
+    inside. No cups or snacks visible yet. Keep faces and the teaching action high enough for guide captions,
+    without drawing a caption band. Use continuous foreground to the lower edge. Show only the bodies and props
+    explicitly required. Each person has connected limbs and clear ground or seat support. Every visible foot
+    meets its stated floor, stair or pavement, each hand belongs to a visible arm, and no hard object cuts through
+    a body. An intentional detail view can crop only at the outer image edge. No logos, watermarks or added
+    text. Add a short numeral only if this shot explicitly requires it.'
+  continuity:
+    characters:
+    - mina
+    - neighbor
+    location: small home entry and dining room
+    time: daytime
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan, ivory
+      top, navy trousers.
+    - Japanese older adult woman with a silver-streaked straight bob, oatmeal cardigan and olive trousers.
+    location_details:
+    - 'Mina’s home after unplanned neighbor visit. One tall pale oak shelf and dining table. Exactly two lidded
+      paper boxes: strong red small box on table contains four folded napkins, white square box initially moved
+      from shelf to table by Mina earlier contains two round butter cookies. Neighbor in oatmeal cardigan.'
+    carry_over:
+    - 鄰居在米娜家門口站著，米娜把門打開迎接她。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: お客さん
+      romaji: okyakusan
+      reading: おきゃくさん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: ミナのいえにおきゃくさんがきます。
+    romaji: Mina no ie ni okyakusan ga kimasu.
+    translation_zh_tw: 米娜家來了客人。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きんじょのひとです。
+    romaji: Kinjo no hito desu.
+    translation_zh_tw: 是鄰居。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 玄関
+      romaji: genkan
+      reading: げんかん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けます。
+      romaji: akemasu.
+      reading: あけます
+    spoken: ミナはげんかんのドアをあけます。
+    romaji: Mina wa genkan no doa o akemasu.
+    translation_zh_tw: 米娜打開玄關的門。
+- id: s02
+  image: images/0893/s02.webp
+  visual_zh_tw: 鄰居進到餐桌旁，米娜看向另一側原本放點心的木架。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial watercolor and pencil, subtle paper grain, muted
+    palette and natural mature adult proportions. Single full-bleed landscape 16:9 moment, quiet realistic depth
+    and clear silhouettes.  Mina’s home after unplanned neighbor visit. One tall pale oak shelf and dining table.
+    Exactly two lidded paper boxes: strong red small box on table contains four folded napkins, white square
+    box initially moved from shelf to table by Mina earlier contains two round butter cookies. Neighbor in oatmeal
+    cardigan. Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan,
+    ivory top, navy trousers. Japanese older adult woman with a silver-streaked straight bob, oatmeal cardigan
+    and olive trousers. Wide, both adults on clean floor, Mina pointing to vacant shelf spot and guest looking.
+    Table boxes out of frame. Keep faces and the teaching action high enough for guide captions, without drawing
+    a caption band. Use continuous foreground to the lower edge. Show only the bodies and props explicitly required.
+    Each person has connected limbs and clear ground or seat support. Every visible foot meets its stated floor,
+    stair or pavement, each hand belongs to a visible arm, and no hard object cuts through a body. An intentional
+    detail view can crop only at the outer image edge. No logos, watermarks or added text. Add a short numeral
+    only if this shot explicitly requires it.'
+  continuity:
+    characters:
+    - mina
+    - neighbor
+    location: small home entry and dining room
+    time: daytime
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan, ivory
+      top, navy trousers.
+    - Japanese older adult woman with a silver-streaked straight bob, oatmeal cardigan and olive trousers.
+    location_details:
+    - 'Mina’s home after unplanned neighbor visit. One tall pale oak shelf and dining table. Exactly two lidded
+      paper boxes: strong red small box on table contains four folded napkins, white square box initially moved
+      from shelf to table by Mina earlier contains two round butter cookies. Neighbor in oatmeal cardigan.'
+    carry_over:
+    - 鄰居進到餐桌旁，米娜看向另一側原本放點心的木架。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: お菓子
+      romaji: okashi
+      reading: おかし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出したい
+      romaji: dashitai
+      reading: だしたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ミナはおかしをだしたいです。
+    romaji: Mina wa okashi o dashitai desu.
+    translation_zh_tw: 米娜想拿點心出來。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: お菓子
+      romaji: Okashi
+      reading: おかし
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ありました。
+      romaji: arimashita.
+    spoken: おかしはたなのうえにありました。
+    romaji: Okashi wa tana no ue ni arimashita.
+    translation_zh_tw: 點心本來在架子上。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: きんじょのひとはたなをみます。
+    romaji: Kinjo no hito wa tana o mimasu.
+    translation_zh_tw: 鄰居看看架子。
+- id: s03
+  image: images/0893/s03.webp
+  visual_zh_tw: 兩人站在空木架前，鄰居指向原本放白盒的地方。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial watercolor and pencil, subtle paper grain, muted
+    palette and natural mature adult proportions. Single full-bleed landscape 16:9 moment, quiet realistic depth
+    and clear silhouettes.  Mina’s home after unplanned neighbor visit. One tall pale oak shelf and dining table.
+    Exactly two lidded paper boxes: strong red small box on table contains four folded napkins, white square
+    box initially moved from shelf to table by Mina earlier contains two round butter cookies. Neighbor in oatmeal
+    cardigan. Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan,
+    ivory top, navy trousers. Japanese older adult woman with a silver-streaked straight bob, oatmeal cardigan
+    and olive trousers. Medium from side, empty shelf ledge where box would sit, two women standing apart. No
+    boxes in this frame. Keep faces and the teaching action high enough for guide captions, without drawing
+    a caption band. Use continuous foreground to the lower edge. Show only the bodies and props explicitly required.
+    Each person has connected limbs and clear ground or seat support. Every visible foot meets its stated floor,
+    stair or pavement, each hand belongs to a visible arm, and no hard object cuts through a body. An intentional
+    detail view can crop only at the outer image edge. No logos, watermarks or added text. Add a short numeral
+    only if this shot explicitly requires it.'
+  continuity:
+    characters:
+    - mina
+    - neighbor
+    location: small home entry and dining room
+    time: daytime
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan, ivory
+      top, navy trousers.
+    - Japanese older adult woman with a silver-streaked straight bob, oatmeal cardigan and olive trousers.
+    location_details:
+    - 'Mina’s home after unplanned neighbor visit. One tall pale oak shelf and dining table. Exactly two lidded
+      paper boxes: strong red small box on table contains four folded napkins, white square box initially moved
+      from shelf to table by Mina earlier contains two round butter cookies. Neighbor in oatmeal cardigan.'
+    carry_over:
+    - 兩人站在空木架前，鄰居指向原本放白盒的地方。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 棚
+      romaji: Tana
+      reading: たな
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: たなにばこがありません。
+    romaji: Tana ni bako ga arimasen.
+    translation_zh_tw: 架子上沒有盒子。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: きんじょのひとはミナにききます。
+    romaji: Kinjo no hito wa Mina ni kikimasu.
+    translation_zh_tw: 鄰居問米娜。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: お菓子
+      romaji: Okashi
+      reading: おかし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: おかしのばこはどこですか。
+    romaji: Okashi no bako wa doko desu ka.
+    translation_zh_tw: 點心盒在哪裡？
+- id: s04
+  image: images/0893/s04.webp
+  visual_zh_tw: 米娜帶鄰居走到桌旁，桌上有一紅一白兩個關著的盒子。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial watercolor and pencil, subtle paper grain, muted
+    palette and natural mature adult proportions. Single full-bleed landscape 16:9 moment, quiet realistic depth
+    and clear silhouettes.  Mina’s home after unplanned neighbor visit. One tall pale oak shelf and dining table.
+    Exactly two lidded paper boxes: strong red small box on table contains four folded napkins, white square
+    box initially moved from shelf to table by Mina earlier contains two round butter cookies. Neighbor in oatmeal
+    cardigan. Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan,
+    ivory top, navy trousers. Japanese older adult woman with a silver-streaked straight bob, oatmeal cardigan
+    and olive trousers. Wide establishing tabletop, one small red box and one white square box, both closed.
+    Two fully grounded adults with separate natural hands. Keep faces and the teaching action high enough for
+    guide captions, without drawing a caption band. Use continuous foreground to the lower edge. Show only the
+    bodies and props explicitly required. Each person has connected limbs and clear ground or seat support.
+    Every visible foot meets its stated floor, stair or pavement, each hand belongs to a visible arm, and no
+    hard object cuts through a body. An intentional detail view can crop only at the outer image edge. No logos,
+    watermarks or added text. Add a short numeral only if this shot explicitly requires it.'
+  continuity:
+    characters:
+    - mina
+    - neighbor
+    location: small home entry and dining room
+    time: daytime
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan, ivory
+      top, navy trousers.
+    - Japanese older adult woman with a silver-streaked straight bob, oatmeal cardigan and olive trousers.
+    location_details:
+    - 'Mina’s home after unplanned neighbor visit. One tall pale oak shelf and dining table. Exactly two lidded
+      paper boxes: strong red small box on table contains four folded napkins, white square box initially moved
+      from shelf to table by Mina earlier contains two round butter cookies. Neighbor in oatmeal cardigan.'
+    carry_over:
+    - 米娜帶鄰居走到桌旁，桌上有一紅一白兩個關著的盒子。
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: テーブル
+      romaji: tēburu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いまはテーブルのうえです。
+    romaji: Ima wa tēburu no ue desu.
+    translation_zh_tw: 現在在桌上。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふたつのばこがあります。
+    romaji: Futatsu no bako ga arimasu.
+    translation_zh_tw: 有兩個盒子。
+  - id: s04-l03
+    speaker: mina
+    spans:
+    - text: お菓子
+      romaji: Okashi
+      reading: おかし
+      space_after: true
+    - text: なら、
+      romaji: nara,
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おかしなら、しろいばこです。
+    romaji: Okashi nara, shiroi bako desu.
+    translation_zh_tw: 點心的話，在白盒子裡。
+- id: s05
+  image: images/0893/s05.webp
+  visual_zh_tw: 米娜打開小紅盒，裡面只有摺好的餐巾；白盒仍關著。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial watercolor and pencil, subtle paper grain, muted
+    palette and natural mature adult proportions. Single full-bleed landscape 16:9 moment, quiet realistic depth
+    and clear silhouettes.  Mina’s home after unplanned neighbor visit. One tall pale oak shelf and dining table.
+    Exactly two lidded paper boxes: strong red small box on table contains four folded napkins, white square
+    box initially moved from shelf to table by Mina earlier contains two round butter cookies. Neighbor in oatmeal
+    cardigan. Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan,
+    ivory top, navy trousers. Japanese older adult woman with a silver-streaked straight bob, oatmeal cardigan
+    and olive trousers. Elevated medium with Mina lifting single red lid, four folded cream napkins inside.
+    White box stays closed. Neighbor watching with hands separate. Keep faces and the teaching action high enough
+    for guide captions, without drawing a caption band. Use continuous foreground to the lower edge. Show only
+    the bodies and props explicitly required. Each person has connected limbs and clear ground or seat support.
+    Every visible foot meets its stated floor, stair or pavement, each hand belongs to a visible arm, and no
+    hard object cuts through a body. An intentional detail view can crop only at the outer image edge. No logos,
+    watermarks or added text. Add a short numeral only if this shot explicitly requires it.'
+  continuity:
+    characters:
+    - mina
+    - neighbor
+    location: small home entry and dining room
+    time: daytime
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan, ivory
+      top, navy trousers.
+    - Japanese older adult woman with a silver-streaked straight bob, oatmeal cardigan and olive trousers.
+    location_details:
+    - 'Mina’s home after unplanned neighbor visit. One tall pale oak shelf and dining table. Exactly two lidded
+      paper boxes: strong red small box on table contains four folded napkins, white square box initially moved
+      from shelf to table by Mina earlier contains two round butter cookies. Neighbor in oatmeal cardigan.'
+    carry_over:
+    - 米娜打開小紅盒，裡面只有摺好的餐巾；白盒仍關著。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けます。
+      romaji: akemasu.
+      reading: あけます
+    spoken: ミナはあかいばこをあけます。
+    romaji: Mina wa akai bako o akemasu.
+    translation_zh_tw: 米娜打開紅盒。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 入って
+      romaji: haitte
+      reading: はいって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: しろいかみがはいっています。
+    romaji: Shiroi kami ga haitte imasu.
+    translation_zh_tw: 裡面放著白色紙巾。
+  - id: s05-l03
+    speaker: mina
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: なら、
+      romaji: nara,
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: しろいかみなら、あかいばこです。
+    romaji: Shiroi kami nara, akai bako desu.
+    translation_zh_tw: 白色紙巾是在紅盒裡。
+- id: s06
+  image: images/0893/s06.webp
+  visual_zh_tw: 米娜打開白盒，鄰居看到裡面正好有兩塊圓餅乾。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial watercolor and pencil, subtle paper grain, muted
+    palette and natural mature adult proportions. Single full-bleed landscape 16:9 moment, quiet realistic depth
+    and clear silhouettes.  Mina’s home after unplanned neighbor visit. One tall pale oak shelf and dining table.
+    Exactly two lidded paper boxes: strong red small box on table contains four folded napkins, white square
+    box initially moved from shelf to table by Mina earlier contains two round butter cookies. Neighbor in oatmeal
+    cardigan. Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan,
+    ivory top, navy trousers. Japanese older adult woman with a silver-streaked straight bob, oatmeal cardigan
+    and olive trousers. Elevated medium, open white box reveals exactly two round butter biscuits. Red box closed
+    again at left, not opened with white lid. Hands attached from above. Keep faces and the teaching action
+    high enough for guide captions, without drawing a caption band. Use continuous foreground to the lower edge.
+    Show only the bodies and props explicitly required. Each person has connected limbs and clear ground or
+    seat support. Every visible foot meets its stated floor, stair or pavement, each hand belongs to a visible
+    arm, and no hard object cuts through a body. An intentional detail view can crop only at the outer image
+    edge. No logos, watermarks or added text. Add a short numeral only if this shot explicitly requires it.'
+  continuity:
+    characters:
+    - mina
+    - neighbor
+    location: small home entry and dining room
+    time: daytime
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan, ivory
+      top, navy trousers.
+    - Japanese older adult woman with a silver-streaked straight bob, oatmeal cardigan and olive trousers.
+    location_details:
+    - 'Mina’s home after unplanned neighbor visit. One tall pale oak shelf and dining table. Exactly two lidded
+      paper boxes: strong red small box on table contains four folded napkins, white square box initially moved
+      from shelf to table by Mina earlier contains two round butter cookies. Neighbor in oatmeal cardigan.'
+    carry_over:
+    - 米娜打開白盒，鄰居看到裡面正好有兩塊圓餅乾。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 箱
+      romaji: bako
+      reading: ばこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けます。
+      romaji: akemasu.
+      reading: あけます
+    spoken: いまはしろいばこをあけます。
+    romaji: Ima wa shiroi bako o akemasu.
+    translation_zh_tw: 現在打開白盒。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 箱
+      romaji: Bako
+      reading: ばこ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: お菓子
+      romaji: okashi
+      reading: おかし
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ばこのなかにおかしがふたつあります。
+    romaji: Bako no naka ni okashi ga futatsu arimasu.
+    translation_zh_tw: 盒裡有兩個點心。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: お菓子
+      romaji: okashi
+      reading: おかし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: きんじょのひとはおかしをみます。
+    romaji: Kinjo no hito wa okashi o mimasu.
+    translation_zh_tw: 鄰居看看點心。
+- id: s07
+  image: images/0893/s07.webp
+  visual_zh_tw: 米娜用小藍盤裝兩塊餅乾，旁邊擺著一杯茶。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial watercolor and pencil, subtle paper grain, muted
+    palette and natural mature adult proportions. Single full-bleed landscape 16:9 moment, quiet realistic depth
+    and clear silhouettes.  Mina’s home after unplanned neighbor visit. One tall pale oak shelf and dining table.
+    Exactly two lidded paper boxes: strong red small box on table contains four folded napkins, white square
+    box initially moved from shelf to table by Mina earlier contains two round butter cookies. Neighbor in oatmeal
+    cardigan. Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan,
+    ivory top, navy trousers. Japanese older adult woman with a silver-streaked straight bob, oatmeal cardigan
+    and olive trousers. Medium side, Mina places exactly two cookies from white box onto small pale-blue plate.
+    One steaming plain tea cup nearby. Neighbor sits gently on separate chair. Keep faces and the teaching action
+    high enough for guide captions, without drawing a caption band. Use continuous foreground to the lower edge.
+    Show only the bodies and props explicitly required. Each person has connected limbs and clear ground or
+    seat support. Every visible foot meets its stated floor, stair or pavement, each hand belongs to a visible
+    arm, and no hard object cuts through a body. An intentional detail view can crop only at the outer image
+    edge. No logos, watermarks or added text. Add a short numeral only if this shot explicitly requires it.'
+  continuity:
+    characters:
+    - mina
+    - neighbor
+    location: small home entry and dining room
+    time: daytime
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan, ivory
+      top, navy trousers.
+    - Japanese older adult woman with a silver-streaked straight bob, oatmeal cardigan and olive trousers.
+    location_details:
+    - 'Mina’s home after unplanned neighbor visit. One tall pale oak shelf and dining table. Exactly two lidded
+      paper boxes: strong red small box on table contains four folded napkins, white square box initially moved
+      from shelf to table by Mina earlier contains two round butter cookies. Neighbor in oatmeal cardigan.'
+    carry_over:
+    - 米娜用小藍盤裝兩塊餅乾，旁邊擺著一杯茶。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 皿
+      romaji: sara
+      reading: さら
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+    spoken: ミナはあおいさらをつかいます。
+    romaji: Mina wa aoi sara o tsukaimasu.
+    translation_zh_tw: 米娜用藍色盤子。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: お菓子
+      romaji: Okashi
+      reading: おかし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: おかしをふたつおきます。
+    romaji: Okashi o futatsu okimasu.
+    translation_zh_tw: 她放上兩個點心。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 皿
+      romaji: Sara
+      reading: さら
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: さらのそばにおちゃをおきます。
+    romaji: Sara no soba ni ocha o okimasu.
+    translation_zh_tw: 再把茶放在盤旁。
+- id: s08
+  image: images/0893/s08.webp
+  visual_zh_tw: 米娜和鄰居坐在桌旁，白盒空了，點心還在盤上。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial watercolor and pencil, subtle paper grain, muted
+    palette and natural mature adult proportions. Single full-bleed landscape 16:9 moment, quiet realistic depth
+    and clear silhouettes.  Mina’s home after unplanned neighbor visit. One tall pale oak shelf and dining table.
+    Exactly two lidded paper boxes: strong red small box on table contains four folded napkins, white square
+    box initially moved from shelf to table by Mina earlier contains two round butter cookies. Neighbor in oatmeal
+    cardigan. Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan,
+    ivory top, navy trousers. Japanese older adult woman with a silver-streaked straight bob, oatmeal cardigan
+    and olive trousers. Wide at table, both women physically supported by chairs. Two boxes at back, white open
+    empty, snack plate and tea in reach. No added text. Keep faces and the teaching action high enough for guide
+    captions, without drawing a caption band. Use continuous foreground to the lower edge. Show only the bodies
+    and props explicitly required. Each person has connected limbs and clear ground or seat support. Every visible
+    foot meets its stated floor, stair or pavement, each hand belongs to a visible arm, and no hard object cuts
+    through a body. An intentional detail view can crop only at the outer image edge. No logos, watermarks or
+    added text. Add a short numeral only if this shot explicitly requires it.'
+  continuity:
+    characters:
+    - mina
+    - neighbor
+    location: small home entry and dining room
+    time: daytime
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan, ivory
+      top, navy trousers.
+    - Japanese older adult woman with a silver-streaked straight bob, oatmeal cardigan and olive trousers.
+    location_details:
+    - 'Mina’s home after unplanned neighbor visit. One tall pale oak shelf and dining table. Exactly two lidded
+      paper boxes: strong red small box on table contains four folded napkins, white square box initially moved
+      from shelf to table by Mina earlier contains two round butter cookies. Neighbor in oatmeal cardigan.'
+    carry_over:
+    - 米娜和鄰居坐在桌旁，白盒空了，點心還在盤上。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: お客さん
+      romaji: Okyakusan
+      reading: おきゃくさん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: おきゃくさんはいすにすわります。
+    romaji: Okyakusan wa isu ni suwarimasu.
+    translation_zh_tw: 客人坐在椅子上。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 箱
+      romaji: Bako
+      reading: ばこ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: お菓子
+      romaji: okashi
+      reading: おかし
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ばこにはもうおかしがありません。
+    romaji: Bako ni wa mō okashi ga arimasen.
+    translation_zh_tw: 盒子裡已經沒有點心了。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 皿
+      romaji: sara
+      reading: さら
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いまはあおいさらのうえです。
+    romaji: Ima wa aoi sara no ue desu.
+    translation_zh_tw: 現在在藍色盤子上。
