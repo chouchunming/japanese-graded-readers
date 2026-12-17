@@ -1,0 +1,1061 @@
+schema_version: 3
+id: '0755'
+batch: batch-0076
+level: 0C
+slug: kaban-kara-kikoeta-oto
+title: かばんから 聞こえた 音
+summary_zh_tw: 店員回家後想回覆喝茶和散步的兩個邀約，卻找不到手機。她試著用家裡的電話打給自己的手機，聽見玄關提袋裡的鈴聲，拿回手機後才回覆朋友。
+speakers:
+- narrator
+vocabulary:
+- surface: 電話
+  lemma: 電話
+  reading: でんわ
+  romaji: denwa
+  translation_zh_tw: 電話
+  scene_id: s04
+  spans:
+  - text: 電話
+    romaji: denwa
+    reading: でんわ
+- surface: かばん
+  lemma: かばん
+  reading: かばん
+  romaji: kaban
+  translation_zh_tw: 包包
+  scene_id: s05
+  spans:
+  - text: かばん
+    romaji: kaban
+- surface: 音
+  lemma: 音
+  reading: おと
+  romaji: oto
+  translation_zh_tw: 聲音
+  scene_id: s05
+  spans:
+  - text: 音
+    romaji: oto
+    reading: おと
+- surface: 探します
+  lemma: 探す
+  reading: さがします
+  romaji: sagashimasu
+  translation_zh_tw: 尋找
+  scene_id: s03
+  spans:
+  - text: 探します
+    romaji: sagashimasu
+    reading: さがします
+- surface: 予定
+  lemma: 予定
+  reading: よてい
+  romaji: yotei
+  translation_zh_tw: 安排、約會
+  scene_id: s02
+  spans:
+  - text: 予定
+    romaji: yotei
+    reading: よてい
+lexical_exceptions:
+- lemma: カレンダー
+  reason: 桌上唯一紙本用茶杯和鞋子的圖示顯示兩個邀約。
+  supporting_scene_ids:
+  - s02
+  - s08
+- lemma: 携帯
+  reason: 小而扁的個人手機與家裡有線電話分開辨認。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: かける
+  reason: 先打給自己的手機，後來用找到的手機回電。
+  supporting_scene_ids:
+  - s04
+  - s07
+- lemma: 聞こえる
+  reason: 從入口提袋下方傳來手機鈴聲，女主角轉頭尋聲。
+  supporting_scene_ids:
+  - s05
+- lemma: 鳴る
+  reason: 從提袋裡傳出的手機鈴聲讓她找到手機。
+  supporting_scene_ids:
+  - s05
+- lemma: 茶
+  reason: 茶杯圖樣代表喝茶邀約，校對通話所指的是同一份。
+  supporting_scene_ids:
+  - s02
+  - s07
+- lemma: 自分
+  reason: 有線家用電話啟動通話，另一頭是她本人放進提袋的手機。
+  supporting_scene_ids:
+  - s04
+scenes:
+- id: s01
+  image: images/0755/s01.webp
+  visual_zh_tw: 店員回家後，在玄關把棕色提袋放到矮椅下。手機還在袋裡，畫面沒看到它。
+  image_prompt_en: One modest home with an oak desk in the main room and an entry bench with one closed dark brown
+    tote under it. One flat landing floor throughout, the entry bench's separating legs always distinct. Avoid
+    phone names or numbers in all views. A Japanese woman with dark hair tied at the nape, soft warm gray sweater
+    and moss trousers at home. No apron or store clothing. Wearing home gray sweater, worker bends at entry bench
+    with one closed brown fabric tote resting on flat wood beneath seat. Keep front bench edge above bent knee
+    surfaces, both shoes and rear slope on continuous level floor. No telephone visible.  One original warm Japanese
+    lifestyle editorial illustration, landscape 16:9, quiet ochre and paper grain. Keep the named action, face,
+    hand gesture, and teaching object above the lower caption region with natural full-bleed foreground. Trace
+    the positions of all visible wrists, ankles and knees. People stand on the named floor, pavement or step with
+    plausible shoe contact, or sit with the pictured seat bearing their weight. Screen any foreground overlaps
+    so the depth and connected limbs are unambiguous. No limb enters a solid surface or ends inside the image,
+    attached hands only, and close framing ends at an actual canvas edge. Only named figures and props for this
+    exact instant. No split views, pseudo-lettering, logos, invented text, watermarks, or captions.
+  continuity:
+    characters: &id001
+    - clerk
+    location: worker’s apartment with a living room and a low entry bench
+    time: one quiet evening after work
+    character_details:
+    - A Japanese woman with dark hair tied at the nape, soft warm gray sweater and moss trousers at home. No apron
+      or store clothing.
+    location_details:
+    - One modest home with an oak desk in the main room and an entry bench with one closed dark brown tote under
+      it. One flat landing floor throughout, the entry bench's separating legs always distinct. Avoid phone names
+      or numbers in all views.
+    carry_over:
+    - 店員回家後，在玄關把棕色提袋放到矮椅下。手機還在袋裡，畫面沒看到它。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 帰りました。
+      romaji: kaerimashita.
+      reading: かえりました
+    spoken: てんいんはいえにかえりました。
+    romaji: Ten'in wa ie ni kaerimashita.
+    translation_zh_tw: 店員回到家。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 入り口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: いりぐちのいすのしたにかばんをおきます。
+    romaji: Iriguchi no isu no shita ni kaban o okimasu.
+    translation_zh_tw: 她把包包放到玄關椅子下面。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: それ
+      romaji: Sore
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: へや
+      romaji: heya
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: それからへやのなかにはいります。
+    romaji: Sore kara heya no naka ni hairimasu.
+    translation_zh_tw: 接著她走進房間。
+- id: s02
+  image: images/0755/s02.webp
+  visual_zh_tw: 她在房裡看到行事曆上的杯子和鞋圖示，想回覆喝茶和散步的兩位朋友。桌面沒有手機。
+  image_prompt_en: 'One modest home with an oak desk in the main room and an entry bench with one closed dark
+    brown tote under it. One flat landing floor throughout, the entry bench''s separating legs always distinct.
+    Avoid phone names or numbers in all views. A Japanese woman with dark hair tied at the nape, soft warm gray
+    sweater and moss trousers at home. No apron or store clothing. Interior desk with one paper calendar, two
+    small drawn pictograms only: blue teacup and tan walking shoe on separate cells. Worker standing beside desk
+    with clear grounded stance, no mobile, landline obscured beyond this camera edge. Entry tote not visibly on
+    desk.  One original warm Japanese lifestyle editorial illustration, landscape 16:9, quiet ochre and paper
+    grain. Keep the named action, face, hand gesture, and teaching object above the lower caption region with
+    natural full-bleed foreground. Trace the positions of all visible wrists, ankles and knees. People stand on
+    the named floor, pavement or step with plausible shoe contact, or sit with the pictured seat bearing their
+    weight. Screen any foreground overlaps so the depth and connected limbs are unambiguous. No limb enters a
+    solid surface or ends inside the image, attached hands only, and close framing ends at an actual canvas edge.
+    Only named figures and props for this exact instant. No split views, pseudo-lettering, logos, invented text,
+    watermarks, or captions.'
+  continuity:
+    characters: *id001
+    location: worker’s apartment with a living room and a low entry bench
+    time: one quiet evening after work
+    character_details:
+    - A Japanese woman with dark hair tied at the nape, soft warm gray sweater and moss trousers at home. No apron
+      or store clothing.
+    location_details:
+    - One modest home with an oak desk in the main room and an entry bench with one closed dark brown tote under
+      it. One flat landing floor throughout, the entry bench's separating legs always distinct. Avoid phone names
+      or numbers in all views.
+    carry_over:
+    - 她在房裡看到行事曆上的杯子和鞋圖示，想回覆喝茶和散步的兩位朋友。桌面沒有手機。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カレンダー
+      romaji: karendā
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 予定
+      romaji: yotei
+      reading: よてい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえのカレンダーにふたつのよていがあります。
+    romaji: Tsukue no karendā ni futatsu no yotei ga arimasu.
+    translation_zh_tw: 桌上的行事曆有兩個邀約。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 一つ
+      romaji: Hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: お茶、
+      romaji: ocha,
+      reading: おちゃ
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ひとつはおちゃ、ひとつはこうえんです。
+    romaji: Hitotsu wa ocha, hitotsu wa kōen desu.
+    translation_zh_tw: 一個約喝茶，一個約去公園。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 携帯
+      romaji: keitai
+      reading: けいたい
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 友だち
+      romaji: tomodachi
+      reading: ともだち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 電話
+      romaji: denwa
+      reading: でんわ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: したい
+      romaji: shitai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: てんいんはけいたいでともだちにでんわをしたいです。
+    romaji: Ten'in wa keitai de tomodachi ni denwa o shitai desu.
+    translation_zh_tw: 店員想用手機打電話給朋友。
+- id: s03
+  image: images/0755/s03.webp
+  visual_zh_tw: 她先找桌上，再查看桌下矮架。桌下空間清楚，沒有出現手機。
+  image_prompt_en: One modest home with an oak desk in the main room and an entry bench with one closed dark brown
+    tote under it. One flat landing floor throughout, the entry bench's separating legs always distinct. Avoid
+    phone names or numbers in all views. A Japanese woman with dark hair tied at the nape, soft warm gray sweater
+    and moss trousers at home. No apron or store clothing. Worker bends beside horizontal desk to see a small
+    open shelf under tabletop. Both shoes planted on flat landing floor, one natural hand rests on own thigh,
+    other on actual shelf top without penetrating wood. No phone or entryway visible.  One original warm Japanese
+    lifestyle editorial illustration, landscape 16:9, quiet ochre and paper grain. Keep the named action, face,
+    hand gesture, and teaching object above the lower caption region with natural full-bleed foreground. Trace
+    the positions of all visible wrists, ankles and knees. People stand on the named floor, pavement or step with
+    plausible shoe contact, or sit with the pictured seat bearing their weight. Screen any foreground overlaps
+    so the depth and connected limbs are unambiguous. No limb enters a solid surface or ends inside the image,
+    attached hands only, and close framing ends at an actual canvas edge. Only named figures and props for this
+    exact instant. No split views, pseudo-lettering, logos, invented text, watermarks, or captions.
+  continuity:
+    characters: *id001
+    location: worker’s apartment with a living room and a low entry bench
+    time: one quiet evening after work
+    character_details:
+    - A Japanese woman with dark hair tied at the nape, soft warm gray sweater and moss trousers at home. No apron
+      or store clothing.
+    location_details:
+    - One modest home with an oak desk in the main room and an entry bench with one closed dark brown tote under
+      it. One flat landing floor throughout, the entry bench's separating legs always distinct. Avoid phone names
+      or numbers in all views.
+    carry_over:
+    - 她先找桌上，再查看桌下矮架。桌下空間清楚，沒有出現手機。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 携帯
+      romaji: keitai
+      reading: けいたい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 探します。
+      romaji: sagashimasu.
+      reading: さがします
+    spoken: てんいんはけいたいをさがします。
+    romaji: Ten'in wa keitai o sagashimasu.
+    translation_zh_tw: 店員開始找手機。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: つくえのうえとしたをみてみます。
+    romaji: Tsukue no ue to shita o mite mimasu.
+    translation_zh_tw: 她試著看看桌上和桌下。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 携帯
+      romaji: Keitai
+      reading: けいたい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どちら
+      romaji: dochira
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: けいたいはどちらにもありません。
+    romaji: Keitai wa dochira ni mo arimasen.
+    translation_zh_tw: 兩個地方都沒有。
+- id: s04
+  image: images/0755/s04.webp
+  visual_zh_tw: 她到矮櫃旁拿起有線電話，第一次出現簡單米色話筒和卷線。手機沒有在這張圖出現。
+  image_prompt_en: One modest home with an oak desk in the main room and an entry bench with one closed dark brown
+    tote under it. One flat landing floor throughout, the entry bench's separating legs always distinct. Avoid
+    phone names or numbers in all views. A Japanese woman with dark hair tied at the nape, soft warm gray sweater
+    and moss trousers at home. No apron or store clothing. First show single ivory landline receiver attached
+    by one sensible coiled cord to one rest unit on separate low cabinet. Woman holds receiver by ear and touches
+    simple keys with one index connected via natural wrist; no readable digits are necessary. Bare counter and
+    steady footwear.  One original warm Japanese lifestyle editorial illustration, landscape 16:9, quiet ochre
+    and paper grain. Keep the named action, face, hand gesture, and teaching object above the lower caption region
+    with natural full-bleed foreground. Trace the positions of all visible wrists, ankles and knees. People stand
+    on the named floor, pavement or step with plausible shoe contact, or sit with the pictured seat bearing their
+    weight. Screen any foreground overlaps so the depth and connected limbs are unambiguous. No limb enters a
+    solid surface or ends inside the image, attached hands only, and close framing ends at an actual canvas edge.
+    Only named figures and props for this exact instant. No split views, pseudo-lettering, logos, invented text,
+    watermarks, or captions.
+  continuity:
+    characters: *id001
+    location: worker’s apartment with a living room and a low entry bench
+    time: one quiet evening after work
+    character_details:
+    - A Japanese woman with dark hair tied at the nape, soft warm gray sweater and moss trousers at home. No apron
+      or store clothing.
+    location_details:
+    - One modest home with an oak desk in the main room and an entry bench with one closed dark brown tote under
+      it. One flat landing floor throughout, the entry bench's separating legs always distinct. Avoid phone names
+      or numbers in all views.
+    carry_over:
+    - 她到矮櫃旁拿起有線電話，第一次出現簡單米色話筒和卷線。手機沒有在這張圖出現。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: へや
+      romaji: Heya
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電話
+      romaji: denwa
+      reading: でんわ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: へやにはいえのでんわがあります。
+    romaji: Heya ni wa ie no denwa ga arimasu.
+    translation_zh_tw: 房裡有一支家用電話。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電話
+      romaji: denwa
+      reading: でんわ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使って
+      romaji: tsukatte
+      reading: つかって
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: てんいんはいえのでんわをつかってみます。
+    romaji: Ten'in wa ie no denwa o tsukatte mimasu.
+    translation_zh_tw: 店員試著用家用電話。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 自分
+      romaji: Jibun
+      reading: じぶん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 携帯
+      romaji: keitai
+      reading: けいたい
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: かけます。
+      romaji: kakemasu.
+    spoken: じぶんのけいたいにかけます。
+    romaji: Jibun no keitai ni kakemasu.
+    translation_zh_tw: 她打給自己的手機。
+- id: s05
+  image: images/0755/s05.webp
+  visual_zh_tw: 她拿著話筒轉頭聽向玄關，矮椅下方可看見原先闔著的棕提袋。手機仍不外露。
+  image_prompt_en: One modest home with an oak desk in the main room and an entry bench with one closed dark brown
+    tote under it. One flat landing floor throughout, the entry bench's separating legs always distinct. Avoid
+    phone names or numbers in all views. A Japanese woman with dark hair tied at the nape, soft warm gray sweater
+    and moss trousers at home. No apron or store clothing. From low cabinet to entry bench in depth. Worker holds
+    attached ivory receiver near same cabinet, one hand on earpiece, head turned toward a brown closed tote firmly
+    on floor beneath seat. No illuminated device or phone visible through opaque bag, no sound glyphs. One moment.  One
+    original warm Japanese lifestyle editorial illustration, landscape 16:9, quiet ochre and paper grain. Keep
+    the named action, face, hand gesture, and teaching object above the lower caption region with natural full-bleed
+    foreground. Trace the positions of all visible wrists, ankles and knees. People stand on the named floor,
+    pavement or step with plausible shoe contact, or sit with the pictured seat bearing their weight. Screen any
+    foreground overlaps so the depth and connected limbs are unambiguous. No limb enters a solid surface or ends
+    inside the image, attached hands only, and close framing ends at an actual canvas edge. Only named figures
+    and props for this exact instant. No split views, pseudo-lettering, logos, invented text, watermarks, or captions.
+  continuity:
+    characters: *id001
+    location: worker’s apartment with a living room and a low entry bench
+    time: one quiet evening after work
+    character_details:
+    - A Japanese woman with dark hair tied at the nape, soft warm gray sweater and moss trousers at home. No apron
+      or store clothing.
+    location_details:
+    - One modest home with an oak desk in the main room and an entry bench with one closed dark brown tote under
+      it. One flat landing floor throughout, the entry bench's separating legs always distinct. Avoid phone names
+      or numbers in all views.
+    carry_over:
+    - 她拿著話筒轉頭聽向玄關，矮椅下方可看見原先闔著的棕提袋。手機仍不外露。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 入り口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ほう
+      romaji: hō
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 聞こえます。
+      romaji: kikoemasu.
+      reading: きこえます
+    spoken: いりぐちのほうからちいさいおとがきこえます。
+    romaji: Iriguchi no hō kara chiisai oto ga kikoemasu.
+    translation_zh_tw: 玄關那一頭傳來小小的鈴聲。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: いす
+      romaji: Isu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 鳴っています。
+      romaji: natteimasu.
+      reading: なっています
+    spoken: いすのしたのかばんでおとがなっています。
+    romaji: Isu no shita no kaban de oto ga natteimasu.
+    translation_zh_tw: 椅子下的包包正在發出聲音。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電話
+      romaji: denwa
+      reading: でんわ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: てんいんはいえのでんわをおきます。
+    romaji: Ten'in wa ie no denwa o okimasu.
+    translation_zh_tw: 店員把家用電話掛回去。
+- id: s06
+  image: images/0755/s06.webp
+  visual_zh_tw: 她在玄關椅旁蹲下打開提袋，這才首次拿出黑色手機。兩隻腳都在椅子一側的平地。
+  image_prompt_en: One modest home with an oak desk in the main room and an entry bench with one closed dark brown
+    tote under it. One flat landing floor throughout, the entry bench's separating legs always distinct. Avoid
+    phone names or numbers in all views. A Japanese woman with dark hair tied at the nape, soft warm gray sweater
+    and moss trousers at home. No apron or store clothing. First reveal distinct graphite smartphone in home worker's
+    hand, becoming visible from actual opened brown tote on stable floor. Crouch outside supporting bench legs
+    with both feet flat and lit, natural wrists separate from bag seam. Handset stays out of this shot.  One original
+    warm Japanese lifestyle editorial illustration, landscape 16:9, quiet ochre and paper grain. Keep the named
+    action, face, hand gesture, and teaching object above the lower caption region with natural full-bleed foreground.
+    Trace the positions of all visible wrists, ankles and knees. People stand on the named floor, pavement or
+    step with plausible shoe contact, or sit with the pictured seat bearing their weight. Screen any foreground
+    overlaps so the depth and connected limbs are unambiguous. No limb enters a solid surface or ends inside the
+    image, attached hands only, and close framing ends at an actual canvas edge. Only named figures and props
+    for this exact instant. No split views, pseudo-lettering, logos, invented text, watermarks, or captions.
+  continuity:
+    characters: *id001
+    location: worker’s apartment with a living room and a low entry bench
+    time: one quiet evening after work
+    character_details:
+    - A Japanese woman with dark hair tied at the nape, soft warm gray sweater and moss trousers at home. No apron
+      or store clothing.
+    location_details:
+    - One modest home with an oak desk in the main room and an entry bench with one closed dark brown tote under
+      it. One flat landing floor throughout, the entry bench's separating legs always distinct. Avoid phone names
+      or numbers in all views.
+    carry_over:
+    - 她在玄關椅旁蹲下打開提袋，這才首次拿出黑色手機。兩隻腳都在椅子一側的平地。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: てんいんはいすのそばへいきます。
+    romaji: Ten'in wa isu no soba e ikimasu.
+    translation_zh_tw: 店員走到玄關椅子旁。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: かばん
+      romaji: Kaban
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開ける
+      romaji: akeru
+      reading: あける
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 携帯
+      romaji: keitai
+      reading: けいたい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えました。
+      romaji: miemashita.
+      reading: みえました
+    spoken: かばんをあけると、けいたいがみえました。
+    romaji: Kaban o akeru to, keitai ga miemashita.
+    translation_zh_tw: 她打開包包，終於看到手機。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 携帯
+      romaji: Keitai
+      reading: けいたい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: けいたいをてにとります。
+    romaji: Keitai o te ni torimasu.
+    translation_zh_tw: 她把手機拿到手上。
+- id: s07
+  image: images/0755/s07.webp
+  visual_zh_tw: 她已坐在矮椅上，用剛拿回的手機回第一位朋友電話。家裡的有線電話留在另一個房間。
+  image_prompt_en: One modest home with an oak desk in the main room and an entry bench with one closed dark brown
+    tote under it. One flat landing floor throughout, the entry bench's separating legs always distinct. Avoid
+    phone names or numbers in all views. A Japanese woman with dark hair tied at the nape, soft warm gray sweater
+    and moss trousers at home. No apron or store clothing. At entry bench, woman physically seated with both feet
+    on continuous floor, makes one normal call on distinct charcoal smartphone. Brown tote still open beneath
+    end of bench. No visible cord here, device screen facing ear, no secondary phone.  One original warm Japanese
+    lifestyle editorial illustration, landscape 16:9, quiet ochre and paper grain. Keep the named action, face,
+    hand gesture, and teaching object above the lower caption region with natural full-bleed foreground. Trace
+    the positions of all visible wrists, ankles and knees. People stand on the named floor, pavement or step with
+    plausible shoe contact, or sit with the pictured seat bearing their weight. Screen any foreground overlaps
+    so the depth and connected limbs are unambiguous. No limb enters a solid surface or ends inside the image,
+    attached hands only, and close framing ends at an actual canvas edge. Only named figures and props for this
+    exact instant. No split views, pseudo-lettering, logos, invented text, watermarks, or captions.
+  continuity:
+    characters: *id001
+    location: worker’s apartment with a living room and a low entry bench
+    time: one quiet evening after work
+    character_details:
+    - A Japanese woman with dark hair tied at the nape, soft warm gray sweater and moss trousers at home. No apron
+      or store clothing.
+    location_details:
+    - One modest home with an oak desk in the main room and an entry bench with one closed dark brown tote under
+      it. One flat landing floor throughout, the entry bench's separating legs always distinct. Avoid phone names
+      or numbers in all views.
+    carry_over:
+    - 她已坐在矮椅上，用剛拿回的手機回第一位朋友電話。家裡的有線電話留在另一個房間。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 携帯
+      romaji: keitai
+      reading: けいたい
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 友だち
+      romaji: tomodachi
+      reading: ともだち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 電話
+      romaji: denwa
+      reading: でんわ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かけます。
+      romaji: kakemasu.
+    spoken: てんいんはけいたいでおちゃのともだちにでんわをかけます。
+    romaji: Ten'in wa keitai de ocha no tomodachi ni denwa o kakemasu.
+    translation_zh_tw: 店員用手機打給約喝茶的朋友。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 少し
+      romaji: Sukoshi
+      reading: すこし
+      space_after: true
+    - text: 待つ
+      romaji: matsu
+      reading: まつ
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 友だち
+      romaji: tomodachi
+      reading: ともだち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: すこしまつと、ともだちがでます。
+    romaji: Sukoshi matsu to, tomodachi ga demasu.
+    translation_zh_tw: 稍等一下，朋友接了電話。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 公園
+      romaji: Kōen
+      reading: こうえん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 友だち
+      romaji: tomodachi
+      reading: ともだち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 電話
+      romaji: denwa
+      reading: でんわ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: こうえんのともだちにもでんわをします。
+    romaji: Kōen no tomodachi ni mo denwa o shimasu.
+    translation_zh_tw: 她也打給約去公園的朋友。
+- id: s08
+  image: images/0755/s08.webp
+  visual_zh_tw: 兩位朋友都回覆後，她回到矮桌前，把手機放到行事曆旁。
+  image_prompt_en: One modest home with an oak desk in the main room and an entry bench with one closed dark brown
+    tote under it. One flat landing floor throughout, the entry bench's separating legs always distinct. Avoid
+    phone names or numbers in all views. A Japanese woman with dark hair tied at the nape, soft warm gray sweater
+    and moss trousers at home. No apron or store clothing. Final shot at oak desk with one phone resting flat
+    beside same paper calendar pictograms. Woman of same appearance seated supported, hands near calendar only,
+    no handset and no tote confused behind her. Quiet light and no extra visual type.  One original warm Japanese
+    lifestyle editorial illustration, landscape 16:9, quiet ochre and paper grain. Keep the named action, face,
+    hand gesture, and teaching object above the lower caption region with natural full-bleed foreground. Trace
+    the positions of all visible wrists, ankles and knees. People stand on the named floor, pavement or step with
+    plausible shoe contact, or sit with the pictured seat bearing their weight. Screen any foreground overlaps
+    so the depth and connected limbs are unambiguous. No limb enters a solid surface or ends inside the image,
+    attached hands only, and close framing ends at an actual canvas edge. Only named figures and props for this
+    exact instant. No split views, pseudo-lettering, logos, invented text, watermarks, or captions.
+  continuity:
+    characters: *id001
+    location: worker’s apartment with a living room and a low entry bench
+    time: one quiet evening after work
+    character_details:
+    - A Japanese woman with dark hair tied at the nape, soft warm gray sweater and moss trousers at home. No apron
+      or store clothing.
+    location_details:
+    - One modest home with an oak desk in the main room and an entry bench with one closed dark brown tote under
+      it. One flat landing floor throughout, the entry bench's separating legs always distinct. Avoid phone names
+      or numbers in all views.
+    carry_over:
+    - 兩位朋友都回覆後，她回到矮桌前，把手機放到行事曆旁。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 予定
+      romaji: yotei
+      reading: よてい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 話す
+      romaji: hanasu
+      reading: はなす
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できました。
+      romaji: dekimashita.
+    spoken: ふたつのよていをはなすことができました。
+    romaji: Futatsu no yotei o hanasu koto ga dekimashita.
+    translation_zh_tw: 她順利和兩位朋友確認了安排。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 店員
+      romaji: Ten'in
+      reading: てんいん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: カレンダー
+      romaji: karendā
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 携帯
+      romaji: keitai
+      reading: けいたい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: てんいんはカレンダーのそばにけいたいをおきます。
+    romaji: Ten'in wa karendā no soba ni keitai o okimasu.
+    translation_zh_tw: 店員把手機放在行事曆旁。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: なら
+      romaji: nara
+      space_after: true
+    - text: すぐ
+      romaji: sugu
+      space_after: true
+    - text: 見つかります。
+      romaji: mitsukarimasu.
+      reading: みつかります
+    spoken: これならすぐみつかります。
+    romaji: Kore nara sugu mitsukarimasu.
+    translation_zh_tw: 放在這裡就能馬上找到了。
