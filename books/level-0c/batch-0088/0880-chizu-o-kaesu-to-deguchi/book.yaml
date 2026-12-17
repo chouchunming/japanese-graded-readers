@@ -1,0 +1,994 @@
+schema_version: 3
+id: 0880
+batch: batch-0088
+level: 0C
+slug: chizu-o-kaesu-to-deguchi
+title: 地図を なおして 出口へ
+summary_zh_tw: 閉館前米娜把館內圖上下拿反，才會一直找錯門。優希帶她看展櫃和時鐘對照地圖，轉正後找到出口。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: 時計
+  reading: とけい
+  lemma: 時計
+  romaji: tokei
+  spans:
+  - text: 時計
+    romaji: tokei
+    reading: とけい
+  translation_zh_tw: 時鐘
+  scene_id: s01
+- surface: 出口
+  reading: でぐち
+  lemma: 出口
+  romaji: deguchi
+  spans:
+  - text: 出口
+    romaji: deguchi
+    reading: でぐち
+  translation_zh_tw: 出口
+  scene_id: s07
+- surface: 展示
+  reading: てんじ
+  lemma: 展示
+  romaji: tenji
+  spans:
+  - text: 展示
+    romaji: tenji
+    reading: てんじ
+  translation_zh_tw: 展覽；展品
+  scene_id: s02
+- surface: 待ちます
+  reading: まちます
+  lemma: 待つ
+  romaji: machimasu
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+  translation_zh_tw: 等待
+  scene_id: s08
+- surface: 地図
+  reading: ちず
+  lemma: 地図
+  romaji: chizu
+  spans:
+  - text: 地図
+    romaji: chizu
+    reading: ちず
+  translation_zh_tw: 地圖
+  scene_id: s03
+lexical_exceptions:
+- lemma: 閉館
+  reason: 兩人因為快閉館，需要找到可以出去的路。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s08
+- lemma: 出口
+  reason: 真正出口是大廳右側的藍門。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 回す
+  reason: 同一張館內圖轉正後，一次對應時鐘與藍門。
+  supporting_scene_ids:
+  - s05
+- lemma: 次
+  reason: 兩人走對出口後，米娜記住下次先對照時鐘和地圖。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/0880/s01.webp
+  visual_zh_tw: 米娜與優希抬頭看展櫃上面的圓鐘，快要五點。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial watercolor and pencil, subtle paper grain, muted
+    palette and natural mature adult proportions. Single full-bleed landscape 16:9 moment, quiet realistic depth
+    and clear silhouettes.  Quiet museum junction, pale tile, one blue-green ceramic model boat in low glass
+    case on left, a round large clock fixed above the exhibit side, a cream staff door on left, and actual blue
+    exit ahead and right with running-man pictogram. Mina has one folded ivory floor plan mapping a red round
+    clock disc upper left and blue door symbol lower right when upright. Mina, Japanese adult woman, shoulder-length
+    side-parted dark brown hair, muted mustard cardigan, ivory top, navy trousers. Yuki, Japanese adult woman
+    with a chin-length neat black bob, pale blue-gray cardigan, charcoal trousers. Wide same-direction orientation:
+    large ivory clock near five, blue-green boat below in case on left, two grounded adults at junction. Keep
+    faces and the teaching action high enough for guide captions, without drawing a caption band. Use continuous
+    foreground to the lower edge. Show only the bodies and props explicitly required. Each person has connected
+    limbs and clear ground or seat support. Every visible foot meets its stated floor, stair or pavement, each
+    hand belongs to a visible arm, and no hard object cuts through a body. An intentional detail view can crop
+    only at the outer image edge. No logos, watermarks or added text. Add a short numeral only if this shot
+    explicitly requires it.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: small neighborhood museum
+    time: daytime
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan, ivory
+      top, navy trousers.
+    - Yuki, Japanese adult woman with a chin-length neat black bob, pale blue-gray cardigan, charcoal trousers.
+    location_details:
+    - Quiet museum junction, pale tile, one blue-green ceramic model boat in low glass case on left, a round
+      large clock fixed above the exhibit side, a cream staff door on left, and actual blue exit ahead and right
+      with running-man pictogram. Mina has one folded ivory floor plan mapping a red round clock disc upper
+      left and blue door symbol lower right when upright.
+    carry_over:
+    - 米娜與優希抬頭看展櫃上面的圓鐘，快要五點。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナとユキはとけいをみます。
+    romaji: Mina to Yuki wa tokei o mimasu.
+    translation_zh_tw: 米娜和優希看著時鐘。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: すぐ
+      romaji: sugu
+      space_after: true
+    - text: 閉館
+      romaji: heikan
+      reading: へいかん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: もうすぐへいかんです。
+    romaji: Mō sugu heikan desu.
+    translation_zh_tw: 快要閉館了。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いっしょ
+      romaji: issho
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 帰ります。
+      romaji: kaerimasu.
+      reading: かえります
+    spoken: ふたりはいっしょにかえります。
+    romaji: Futari wa issho ni kaerimasu.
+    translation_zh_tw: 兩人一起回去。
+- id: s02
+  image: images/0880/s02.webp
+  visual_zh_tw: 兩人站在玻璃船模小展櫃前，米娜拿著摺疊的小圖。
+  image_prompt_en: Original warm Japanese lifestyle editorial watercolor and pencil, subtle paper grain, muted
+    palette and natural mature adult proportions. Single full-bleed landscape 16:9 moment, quiet realistic depth
+    and clear silhouettes.  Quiet museum junction, pale tile, one blue-green ceramic model boat in low glass
+    case on left, a round large clock fixed above the exhibit side, a cream staff door on left, and actual blue
+    exit ahead and right with running-man pictogram. Mina has one folded ivory floor plan mapping a red round
+    clock disc upper left and blue door symbol lower right when upright. Mina, Japanese adult woman, shoulder-length
+    side-parted dark brown hair, muted mustard cardigan, ivory top, navy trousers. Yuki, Japanese adult woman
+    with a chin-length neat black bob, pale blue-gray cardigan, charcoal trousers. Medium-wide with single realistic
+    blue-green boat model and two women. Mina has one folded ivory map in hand, no leg overlaps with case. Keep
+    faces and the teaching action high enough for guide captions, without drawing a caption band. Use continuous
+    foreground to the lower edge. Show only the bodies and props explicitly required. Each person has connected
+    limbs and clear ground or seat support. Every visible foot meets its stated floor, stair or pavement, each
+    hand belongs to a visible arm, and no hard object cuts through a body. An intentional detail view can crop
+    only at the outer image edge. No logos, watermarks or added text. Add a short numeral only if this shot
+    explicitly requires it.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: small neighborhood museum
+    time: daytime
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan, ivory
+      top, navy trousers.
+    - Yuki, Japanese adult woman with a chin-length neat black bob, pale blue-gray cardigan, charcoal trousers.
+    location_details:
+    - Quiet museum junction, pale tile, one blue-green ceramic model boat in low glass case on left, a round
+      large clock fixed above the exhibit side, a cream staff door on left, and actual blue exit ahead and right
+      with running-man pictogram. Mina has one folded ivory floor plan mapping a red round clock disc upper
+      left and blue door symbol lower right when upright.
+    carry_over:
+    - 兩人站在玻璃船模小展櫃前，米娜拿著摺疊的小圖。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 船
+      romaji: Fune
+      reading: ふね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 展示
+      romaji: tenji
+      reading: てんじ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふねのてんじがひだりにあります。
+    romaji: Fune no tenji ga hidari ni arimasu.
+    translation_zh_tw: 左邊是船的展品。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: すぐ
+      romaji: sugu
+      space_after: true
+    - text: 閉館
+      romaji: heikan
+      reading: へいかん
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: が、
+      romaji: ga,
+      space_after: true
+    - text: 出口
+      romaji: deguchi
+      reading: でぐち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 分かりません。
+      romaji: wakarimasen.
+      reading: わかりません
+    spoken: もうすぐへいかんですが、でぐちがわかりません。
+    romaji: Mō sugu heikan desu ga, deguchi ga wakarimasen.
+    translation_zh_tw: 快要閉館了，可是我不知道出口在哪。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: ミナはちずをだします。
+    romaji: Mina wa chizu o dashimasu.
+    translation_zh_tw: 米娜拿出地圖。
+- id: s03
+  image: images/0880/s03.webp
+  visual_zh_tw: 米娜打開地圖，紙上紅色圓鐘在右下、藍門圖示在左上。
+  image_prompt_en: Original warm Japanese lifestyle editorial watercolor and pencil, subtle paper grain, muted
+    palette and natural mature adult proportions. Single full-bleed landscape 16:9 moment, quiet realistic depth
+    and clear silhouettes.  Quiet museum junction, pale tile, one blue-green ceramic model boat in low glass
+    case on left, a round large clock fixed above the exhibit side, a cream staff door on left, and actual blue
+    exit ahead and right with running-man pictogram. Mina has one folded ivory floor plan mapping a red round
+    clock disc upper left and blue door symbol lower right when upright. Mina, Japanese adult woman, shoulder-length
+    side-parted dark brown hair, muted mustard cardigan, ivory top, navy trousers. Yuki, Japanese adult woman
+    with a chin-length neat black bob, pale blue-gray cardigan, charcoal trousers. Over-the-shoulder medium
+    closeup, exactly one open upturned map with red clock disc lower right and one upside-down blue door symbol
+    upper left. Two connected hands hold outer map sides. Exhibition front visible behind, no mirror. Keep faces
+    and the teaching action high enough for guide captions, without drawing a caption band. Use continuous foreground
+    to the lower edge. Show only the bodies and props explicitly required. Each person has connected limbs and
+    clear ground or seat support. Every visible foot meets its stated floor, stair or pavement, each hand belongs
+    to a visible arm, and no hard object cuts through a body. An intentional detail view can crop only at the
+    outer image edge. No logos, watermarks or added text. Add a short numeral only if this shot explicitly requires
+    it.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: small neighborhood museum
+    time: daytime
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan, ivory
+      top, navy trousers.
+    - Yuki, Japanese adult woman with a chin-length neat black bob, pale blue-gray cardigan, charcoal trousers.
+    location_details:
+    - Quiet museum junction, pale tile, one blue-green ceramic model boat in low glass case on left, a round
+      large clock fixed above the exhibit side, a cream staff door on left, and actual blue exit ahead and right
+      with running-man pictogram. Mina has one folded ivory floor plan mapping a red round clock disc upper
+      left and blue door symbol lower right when upright.
+    carry_over:
+    - 米娜打開地圖，紙上紅色圓鐘在右下、藍門圖示在左上。
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: まず、
+      romaji: Mazu,
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: まず、ちずをみてみます。
+    romaji: Mazu, chizu o mite mimasu.
+    translation_zh_tw: 我先看看地圖。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 出口
+      romaji: deguchi
+      reading: でぐち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ちずではでぐちがひだりにあります。
+    romaji: Chizu de wa deguchi ga hidari ni arimasu.
+    translation_zh_tw: 在這張圖上，出口在左邊。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: すぐ
+      romaji: sugu
+      space_after: true
+    - text: 閉館
+      romaji: heikan
+      reading: へいかん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: もうすぐへいかんです。
+    romaji: Mō sugu heikan desu.
+    translation_zh_tw: 快要閉館了。
+- id: s04
+  image: images/0880/s04.webp
+  visual_zh_tw: 米娜拿著反向的圖指向左邊白門，優希看向牆上圓鐘。
+  image_prompt_en: Original warm Japanese lifestyle editorial watercolor and pencil, subtle paper grain, muted
+    palette and natural mature adult proportions. Single full-bleed landscape 16:9 moment, quiet realistic depth
+    and clear silhouettes.  Quiet museum junction, pale tile, one blue-green ceramic model boat in low glass
+    case on left, a round large clock fixed above the exhibit side, a cream staff door on left, and actual blue
+    exit ahead and right with running-man pictogram. Mina has one folded ivory floor plan mapping a red round
+    clock disc upper left and blue door symbol lower right when upright. Mina, Japanese adult woman, shoulder-length
+    side-parted dark brown hair, muted mustard cardigan, ivory top, navy trousers. Yuki, Japanese adult woman
+    with a chin-length neat black bob, pale blue-gray cardigan, charcoal trousers. Wide with cream staff door
+    left and red map disc still lower right, real clock high left. Yuki compares printed map with clock. Mina
+    supports map with one hand and gestures with other. Keep faces and the teaching action high enough for guide
+    captions, without drawing a caption band. Use continuous foreground to the lower edge. Show only the bodies
+    and props explicitly required. Each person has connected limbs and clear ground or seat support. Every visible
+    foot meets its stated floor, stair or pavement, each hand belongs to a visible arm, and no hard object cuts
+    through a body. An intentional detail view can crop only at the outer image edge. No logos, watermarks or
+    added text. Add a short numeral only if this shot explicitly requires it.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: small neighborhood museum
+    time: daytime
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan, ivory
+      top, navy trousers.
+    - Yuki, Japanese adult woman with a chin-length neat black bob, pale blue-gray cardigan, charcoal trousers.
+    location_details:
+    - Quiet museum junction, pale tile, one blue-green ceramic model boat in low glass case on left, a round
+      large clock fixed above the exhibit side, a cream staff door on left, and actual blue exit ahead and right
+      with running-man pictogram. Mina has one folded ivory floor plan mapping a red round clock disc upper
+      left and blue door symbol lower right when upright.
+    carry_over:
+    - 米娜拿著反向的圖指向左邊白門，優希看向牆上圓鐘。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナはひだりのしろいドアをみます。
+    romaji: Mina wa hidari no shiroi doa o mimasu.
+    translation_zh_tw: 米娜看向左邊的白門。
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 出る
+      romaji: deru
+      reading: でる
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます
+      romaji: dekimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ここからでることができますか。
+    romaji: Koko kara deru koto ga dekimasu ka.
+    translation_zh_tw: 可以從這裡出去嗎？
+  - id: s04-l03
+    speaker: yuki
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 近い
+      romaji: chikai
+      reading: ちかい
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: が、
+      romaji: ga,
+      space_after: true
+    - text: 出口
+      romaji: deguchi
+      reading: でぐち
+      space_after: true
+    - text: では
+      romaji: deha
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: しろいドアはちかいですが、でぐちではありません。
+    romaji: Shiroi doa wa chikai desu ga, deguchi deha arimasen.
+    translation_zh_tw: 白門雖然近，但不是出口。
+- id: s05
+  image: images/0880/s05.webp
+  visual_zh_tw: 優希伸手指向上方的圓鐘，米娜轉正圖，圖上的鐘回到左上。
+  image_prompt_en: Original warm Japanese lifestyle editorial watercolor and pencil, subtle paper grain, muted
+    palette and natural mature adult proportions. Single full-bleed landscape 16:9 moment, quiet realistic depth
+    and clear silhouettes.  Quiet museum junction, pale tile, one blue-green ceramic model boat in low glass
+    case on left, a round large clock fixed above the exhibit side, a cream staff door on left, and actual blue
+    exit ahead and right with running-man pictogram. Mina has one folded ivory floor plan mapping a red round
+    clock disc upper left and blue door symbol lower right when upright. Mina, Japanese adult woman, shoulder-length
+    side-parted dark brown hair, muted mustard cardigan, ivory top, navy trousers. Yuki, Japanese adult woman
+    with a chin-length neat black bob, pale blue-gray cardigan, charcoal trousers. Medium from above and over
+    shoulder, Mina turns same single sheet one half-turn, accurate clock disc now upper left, blue exit symbol
+    lower right and upright. Yuki’s one attached hand indicates matching real round clock above gallery left.
+    Keep faces and the teaching action high enough for guide captions, without drawing a caption band. Use continuous
+    foreground to the lower edge. Show only the bodies and props explicitly required. Each person has connected
+    limbs and clear ground or seat support. Every visible foot meets its stated floor, stair or pavement, each
+    hand belongs to a visible arm, and no hard object cuts through a body. An intentional detail view can crop
+    only at the outer image edge. No logos, watermarks or added text. Add a short numeral only if this shot
+    explicitly requires it.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: small neighborhood museum
+    time: daytime
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan, ivory
+      top, navy trousers.
+    - Yuki, Japanese adult woman with a chin-length neat black bob, pale blue-gray cardigan, charcoal trousers.
+    location_details:
+    - Quiet museum junction, pale tile, one blue-green ceramic model boat in low glass case on left, a round
+      large clock fixed above the exhibit side, a cream staff door on left, and actual blue exit ahead and right
+      with running-man pictogram. Mina has one folded ivory floor plan mapping a red round clock disc upper
+      left and blue door symbol lower right when upright.
+    carry_over:
+    - 優希伸手指向上方的圓鐘，米娜轉正圖，圖上的鐘回到左上。
+  lines:
+  - id: s05-l01
+    speaker: yuki
+    spans:
+    - text: あそこ
+      romaji: Asoko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あそこにとけいがあります。
+    romaji: Asoko ni tokei ga arimasu.
+    translation_zh_tw: 時鐘在那裡。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 回して
+      romaji: mawashite
+      reading: まわして
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: ミナはちずをまわしてみます。
+    romaji: Mina wa chizu o mawashite mimasu.
+    translation_zh_tw: 米娜試著轉一下地圖。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 出口
+      romaji: Deguchi
+      reading: でぐち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なります。
+      romaji: narimasu.
+    spoken: でぐちがみぎになります。
+    romaji: Deguchi ga migi ni narimasu.
+    translation_zh_tw: 出口變到右邊。
+- id: s06
+  image: images/0880/s06.webp
+  visual_zh_tw: 拿著轉正地圖的米娜和優希往右走道走，藍門在視線前方。
+  image_prompt_en: Original warm Japanese lifestyle editorial watercolor and pencil, subtle paper grain, muted
+    palette and natural mature adult proportions. Single full-bleed landscape 16:9 moment, quiet realistic depth
+    and clear silhouettes.  Quiet museum junction, pale tile, one blue-green ceramic model boat in low glass
+    case on left, a round large clock fixed above the exhibit side, a cream staff door on left, and actual blue
+    exit ahead and right with running-man pictogram. Mina has one folded ivory floor plan mapping a red round
+    clock disc upper left and blue door symbol lower right when upright. Mina, Japanese adult woman, shoulder-length
+    side-parted dark brown hair, muted mustard cardigan, ivory top, navy trousers. Yuki, Japanese adult woman
+    with a chin-length neat black bob, pale blue-gray cardigan, charcoal trousers. Wide with grounded moving
+    silhouettes. Blue door physically in right corridor, one visible symbol matches corrected map. Mina holds
+    map steadily, no duplicate paper. Keep faces and the teaching action high enough for guide captions, without
+    drawing a caption band. Use continuous foreground to the lower edge. Show only the bodies and props explicitly
+    required. Each person has connected limbs and clear ground or seat support. Every visible foot meets its
+    stated floor, stair or pavement, each hand belongs to a visible arm, and no hard object cuts through a body.
+    An intentional detail view can crop only at the outer image edge. No logos, watermarks or added text. Add
+    a short numeral only if this shot explicitly requires it.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: small neighborhood museum
+    time: daytime
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan, ivory
+      top, navy trousers.
+    - Yuki, Japanese adult woman with a chin-length neat black bob, pale blue-gray cardigan, charcoal trousers.
+    location_details:
+    - Quiet museum junction, pale tile, one blue-green ceramic model boat in low glass case on left, a round
+      large clock fixed above the exhibit side, a cream staff door on left, and actual blue exit ahead and right
+      with running-man pictogram. Mina has one folded ivory floor plan mapping a red round clock disc upper
+      left and blue door symbol lower right when upright.
+    carry_over:
+    - 拿著轉正地圖的米娜和優希往右走道走，藍門在視線前方。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 歩いて
+      romaji: aruite
+      reading: あるいて
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: ふたりはみぎへあるいてみます。
+    romaji: Futari wa migi e aruite mimasu.
+    translation_zh_tw: 兩人試著往右走。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: あおいドアがみえます。
+    romaji: Aoi doa ga miemasu.
+    translation_zh_tw: 看得見一扇藍門。
+  - id: s06-l03
+    speaker: yuki
+    spans:
+    - text: 出口
+      romaji: Deguchi
+      reading: でぐち
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あの
+      romaji: ano
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: でぐちはあのドアです。
+    romaji: Deguchi wa ano doa desu.
+    translation_zh_tw: 出口就是那扇門。
+- id: s07
+  image: images/0880/s07.webp
+  visual_zh_tw: 米娜站在真正的藍門出口前，優希在旁確認門上圖示。
+  image_prompt_en: Original warm Japanese lifestyle editorial watercolor and pencil, subtle paper grain, muted
+    palette and natural mature adult proportions. Single full-bleed landscape 16:9 moment, quiet realistic depth
+    and clear silhouettes.  Quiet museum junction, pale tile, one blue-green ceramic model boat in low glass
+    case on left, a round large clock fixed above the exhibit side, a cream staff door on left, and actual blue
+    exit ahead and right with running-man pictogram. Mina has one folded ivory floor plan mapping a red round
+    clock disc upper left and blue door symbol lower right when upright. Mina, Japanese adult woman, shoulder-length
+    side-parted dark brown hair, muted mustard cardigan, ivory top, navy trousers. Yuki, Japanese adult woman
+    with a chin-length neat black bob, pale blue-gray cardigan, charcoal trousers. Medium-wide, both women stand
+    clear of blue door threshold and each other. Same blue exit and symbol shown distinctly; map folded in Mina's
+    hand. Keep faces and the teaching action high enough for guide captions, without drawing a caption band.
+    Use continuous foreground to the lower edge. Show only the bodies and props explicitly required. Each person
+    has connected limbs and clear ground or seat support. Every visible foot meets its stated floor, stair or
+    pavement, each hand belongs to a visible arm, and no hard object cuts through a body. An intentional detail
+    view can crop only at the outer image edge. No logos, watermarks or added text. Add a short numeral only
+    if this shot explicitly requires it.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: small neighborhood museum
+    time: daytime
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan, ivory
+      top, navy trousers.
+    - Yuki, Japanese adult woman with a chin-length neat black bob, pale blue-gray cardigan, charcoal trousers.
+    location_details:
+    - Quiet museum junction, pale tile, one blue-green ceramic model boat in low glass case on left, a round
+      large clock fixed above the exhibit side, a cream staff door on left, and actual blue exit ahead and right
+      with running-man pictogram. Mina has one folded ivory floor plan mapping a red round clock disc upper
+      left and blue door symbol lower right when upright.
+    carry_over:
+    - 米娜站在真正的藍門出口前，優希在旁確認門上圖示。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 出口
+      romaji: deguchi
+      reading: でぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 立ちます。
+      romaji: tachimasu.
+      reading: たちます
+    spoken: ミナはあおいでぐちのまえにたちます。
+    romaji: Mina wa aoi deguchi no mae ni tachimasu.
+    translation_zh_tw: 米娜站在藍色出口前。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 出る
+      romaji: deru
+      reading: でる
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます
+      romaji: dekimasu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: ここからでることができますね。
+    romaji: Koko kara deru koto ga dekimasu ne.
+    translation_zh_tw: 從這裡就可以出去了吧。
+  - id: s07-l03
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい。ここです。
+    romaji: Hai. Koko desu.
+    translation_zh_tw: 對，就是這裡。
+- id: s08
+  image: images/0880/s08.webp
+  visual_zh_tw: 米娜與優希走出藍門，在外面的平地停下等同行的人。
+  image_prompt_en: Original warm Japanese lifestyle editorial watercolor and pencil, subtle paper grain, muted
+    palette and natural mature adult proportions. Single full-bleed landscape 16:9 moment, quiet realistic depth
+    and clear silhouettes.  Quiet museum junction, pale tile, one blue-green ceramic model boat in low glass
+    case on left, a round large clock fixed above the exhibit side, a cream staff door on left, and actual blue
+    exit ahead and right with running-man pictogram. Mina has one folded ivory floor plan mapping a red round
+    clock disc upper left and blue door symbol lower right when upright. Mina, Japanese adult woman, shoulder-length
+    side-parted dark brown hair, muted mustard cardigan, ivory top, navy trousers. Yuki, Japanese adult woman
+    with a chin-length neat black bob, pale blue-gray cardigan, charcoal trousers. Wide of outside lobby level
+    flat paving, two women standing beside blue exit out of the way. One folded map only. Keep faces and the
+    teaching action high enough for guide captions, without drawing a caption band. Use continuous foreground
+    to the lower edge. Show only the bodies and props explicitly required. Each person has connected limbs and
+    clear ground or seat support. Every visible foot meets its stated floor, stair or pavement, each hand belongs
+    to a visible arm, and no hard object cuts through a body. An intentional detail view can crop only at the
+    outer image edge. No logos, watermarks or added text. Add a short numeral only if this shot explicitly requires
+    it.
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: small neighborhood museum
+    time: daytime
+    character_details:
+    - Mina, Japanese adult woman, shoulder-length side-parted dark brown hair, muted mustard cardigan, ivory
+      top, navy trousers.
+    - Yuki, Japanese adult woman with a chin-length neat black bob, pale blue-gray cardigan, charcoal trousers.
+    location_details:
+    - Quiet museum junction, pale tile, one blue-green ceramic model boat in low glass case on left, a round
+      large clock fixed above the exhibit side, a cream staff door on left, and actual blue exit ahead and right
+      with running-man pictogram. Mina has one folded ivory floor plan mapping a red round clock disc upper
+      left and blue door symbol lower right when upright.
+    carry_over:
+    - 米娜與優希走出藍門，在外面的平地停下等同行的人。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 閉館
+      romaji: Heikan
+      reading: へいかん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: へいかんのまえにそとへでます。
+    romaji: Heikan no mae ni soto e demasu.
+    translation_zh_tw: 兩人在閉館前走出來。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 出口
+      romaji: Deguchi
+      reading: でぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 友だち
+      romaji: tomodachi
+      reading: ともだち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: でぐちのそとでともだちをまちます。
+    romaji: Deguchi no soto de tomodachi o machimasu.
+    translation_zh_tw: 她們在出口外等朋友。
+  - id: s08-l03
+    speaker: mina
+    spans:
+    - text: 次
+      romaji: Tsugi
+      reading: つぎ
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: つぎもとけいとちずをみます。
+    romaji: Tsugi mo tokei to chizu o mimasu.
+    translation_zh_tw: 下次也要一起看時鐘和地圖。

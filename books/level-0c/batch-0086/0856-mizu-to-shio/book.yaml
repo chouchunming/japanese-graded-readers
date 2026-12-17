@@ -1,0 +1,992 @@
+schema_version: 3
+id: 0856
+batch: batch-0086
+level: 0C
+slug: mizu-to-shio
+title: 水と 塩
+summary_zh_tw: 鄰居試喝太鹹的湯，對照一杯清水和一杯加了少許鹽的水。攪拌後兩杯外觀相近，最後她只用沒有加鹽的清水調整湯。
+speakers:
+- narrator
+vocabulary:
+- surface: 水
+  reading: みず
+  lemma: 水
+  romaji: mizu
+  spans:
+  - text: 水
+    romaji: mizu
+    reading: みず
+  translation_zh_tw: 水
+  scene_id: s03
+- surface: 塩
+  reading: しお
+  lemma: 塩
+  romaji: shio
+  spans:
+  - text: 塩
+    romaji: shio
+    reading: しお
+  translation_zh_tw: 鹽
+  scene_id: s02
+- surface: スープ
+  reading: スープ
+  lemma: スープ
+  romaji: sūpu
+  spans:
+  - text: スープ
+    romaji: sūpu
+  translation_zh_tw: 湯
+  scene_id: s01
+- surface: 行きます
+  reading: いきます
+  lemma: 行く
+  romaji: ikimasu
+  spans:
+  - text: 行きます
+    romaji: ikimasu
+    reading: いきます
+  translation_zh_tw: 去
+  scene_id: s01
+- surface: 白い
+  reading: しろい
+  lemma: 白い
+  romaji: shiroi
+  spans:
+  - text: 白い
+    romaji: shiroi
+    reading: しろい
+  translation_zh_tw: 白色的
+  scene_id: s04
+lexical_exceptions:
+- lemma: スープ
+  reason: 以可見的「湯」為提示。鄰居走到廚房，檯上有一碗湯；鄰居站在檯面側邊，看裝白鹽的透明罐。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s07
+  - s08
+- lemma: しおからい
+  reason: 鄰居走到廚房，檯上有一碗湯；鄰居站在桌旁再試喝灰碗的一口湯，藍杯水線較低，紅杯沒有動。
+  supporting_scene_ids:
+  - s01
+  - s08
+- lemma: まぜる
+  reason: 鄰居拿小匙攪拌紅杯，杯底的白鹽變少，藍杯不動；鄰居從藍底杯往灰碗倒少許清水，紅杯還放在旁邊。
+  supporting_scene_ids:
+  - s05
+  - s07
+scenes:
+- id: s01
+  image: images/0856/s01.webp
+  visual_zh_tw: 鄰居走到廚房，檯上有一碗湯。
+  image_prompt_en: 'Original warm Japanese adult lifestyle editorial watercolor and colored pencil, warm ivory paper
+    grain, soft natural light, mature natural proportions. A single wide full-bleed 16:9 moment. One pale home worktop
+    with gray ceramic bowl of soup and a small clear salt jar. Two transparent tumblers: one with a blue base for
+    plain water, one with a red base for salt water. Never change these relative positions, blue left and red right.
+    An older Japanese woman with a silver-streaked bob, oatmeal jacket, moss green scarf, charcoal trousers and brown
+    walking shoes. Quiet wide kitchen with pale floor and gray bowl on safe counter, older woman approaches, hands
+    empty. No cups visible yet. Draw only the listed figures and required objects. Arms connected to shoulders and
+    wrists, natural grips, visible feet on their actual floor or path and seated hips supported by the actual seat.
+    No solid object or horizontal floor intersecting a body; incidental occlusion physically clear. The face, action
+    and teaching object stay high in the frame above the lower 42 percent, with continuous scene to the lower edge.
+    No writing unless specified, captions, logos, watermarks, duplicate props, inset panels or extra people.'
+  continuity:
+    characters:
+    - neighbor
+    location: home kitchen comparison of two water cups
+    time: daytime
+    character_details:
+    - An older Japanese woman with a silver-streaked bob, oatmeal jacket, moss green scarf, charcoal trousers and
+      brown walking shoes.
+    location_details:
+    - 'One pale home worktop with gray ceramic bowl of soup and a small clear salt jar. Two transparent tumblers:
+      one with a blue base for plain water, one with a red base for salt water. Never change these relative positions,
+      blue left and red right.'
+    carry_over:
+    - 鄰居走到廚房，檯上有一碗湯。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 近く
+      romaji: Chikaku
+      reading: ちかく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 住む
+      romaji: sumu
+      reading: すむ
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 台所
+      romaji: daidokoro
+      reading: だいどころ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ちかくにすむひとはだいどころへいきます。
+    romaji: Chikaku ni sumu hito wa daidokoro e ikimasu.
+    translation_zh_tw: 住在附近的人走到廚房。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: スープ
+      romaji: sūpu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえのうえにスープがあります。
+    romaji: Tsukue no ue ni sūpu ga arimasu.
+    translation_zh_tw: 檯面上有湯。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: スープ
+      romaji: Sūpu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲む
+      romaji: nomu
+      reading: のむ
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: しおからい
+      romaji: shiokarai
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: スープをのむと、しおからいです。
+    romaji: Sūpu o nomu to, shiokarai desu.
+    translation_zh_tw: 喝一口，發現湯很鹹。
+- id: s02
+  image: images/0856/s02.webp
+  visual_zh_tw: 鄰居站在檯面側邊，看裝白鹽的透明罐。
+  image_prompt_en: 'Original warm Japanese adult lifestyle editorial watercolor and colored pencil, warm ivory paper
+    grain, soft natural light, mature natural proportions. A single wide full-bleed 16:9 moment. One pale home worktop
+    with gray ceramic bowl of soup and a small clear salt jar. Two transparent tumblers: one with a blue base for
+    plain water, one with a red base for salt water. Never change these relative positions, blue left and red right.
+    An older Japanese woman with a silver-streaked bob, oatmeal jacket, moss green scarf, charcoal trousers and brown
+    walking shoes. Clothed figure at counter end, glass jar on wood showing white grains inside, closed. Gray bowl
+    sits nearby. No cups introduced. Draw only the listed figures and required objects. Arms connected to shoulders
+    and wrists, natural grips, visible feet on their actual floor or path and seated hips supported by the actual
+    seat. No solid object or horizontal floor intersecting a body; incidental occlusion physically clear. The face,
+    action and teaching object stay high in the frame above the lower 42 percent, with continuous scene to the lower
+    edge. No writing unless specified, captions, logos, watermarks, duplicate props, inset panels or extra people.'
+  continuity:
+    characters:
+    - neighbor
+    location: home kitchen comparison of two water cups
+    time: daytime
+    character_details:
+    - An older Japanese woman with a silver-streaked bob, oatmeal jacket, moss green scarf, charcoal trousers and
+      brown walking shoes.
+    location_details:
+    - 'One pale home worktop with gray ceramic bowl of soup and a small clear salt jar. Two transparent tumblers:
+      one with a blue base for plain water, one with a red base for salt water. Never change these relative positions,
+      blue left and red right.'
+    carry_over:
+    - 鄰居站在檯面側邊，看裝白鹽的透明罐。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: スープ
+      romaji: Sūpu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 塩
+      romaji: shio
+      reading: しお
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 入って
+      romaji: haitte
+      reading: はいって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: スープにしおがはいっています。
+    romaji: Sūpu ni shio ga haitte imasu.
+    translation_zh_tw: 湯裡有鹽。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 塩
+      romaji: shio
+      reading: しお
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえにしろいしおがあります。
+    romaji: Tsukue ni shiroi shio ga arimasu.
+    translation_zh_tw: 檯面上也有白鹽。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 近く
+      romaji: Chikaku
+      reading: ちかく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 住む
+      romaji: sumu
+      reading: すむ
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 塩
+      romaji: shio
+      reading: しお
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ちかくにすむひとはしおをみます。
+    romaji: Chikaku ni sumu hito wa shio o mimasu.
+    translation_zh_tw: 住在附近的人看看鹽。
+- id: s03
+  image: images/0856/s03.webp
+  visual_zh_tw: 鄰居將一藍底和一紅底透明杯放在檯面，裡頭都裝同量的水。
+  image_prompt_en: 'Original warm Japanese adult lifestyle editorial watercolor and colored pencil, warm ivory paper
+    grain, soft natural light, mature natural proportions. A single wide full-bleed 16:9 moment. One pale home worktop
+    with gray ceramic bowl of soup and a small clear salt jar. Two transparent tumblers: one with a blue base for
+    plain water, one with a red base for salt water. Never change these relative positions, blue left and red right.
+    An older Japanese woman with a silver-streaked bob, oatmeal jacket, moss green scarf, charcoal trousers and brown
+    walking shoes. Raised medium with precisely two transparent tumblers with colored glass bases, blue left and red
+    right, same fill line, salt jar to far right. Gray bowl safely back. Draw only the listed figures and required
+    objects. Arms connected to shoulders and wrists, natural grips, visible feet on their actual floor or path and
+    seated hips supported by the actual seat. No solid object or horizontal floor intersecting a body; incidental
+    occlusion physically clear. The face, action and teaching object stay high in the frame above the lower 42 percent,
+    with continuous scene to the lower edge. No writing unless specified, captions, logos, watermarks, duplicate props,
+    inset panels or extra people.'
+  continuity:
+    characters:
+    - neighbor
+    location: home kitchen comparison of two water cups
+    time: daytime
+    character_details:
+    - An older Japanese woman with a silver-streaked bob, oatmeal jacket, moss green scarf, charcoal trousers and
+      brown walking shoes.
+    location_details:
+    - 'One pale home worktop with gray ceramic bowl of soup and a small clear salt jar. Two transparent tumblers:
+      one with a blue base for plain water, one with a red base for salt water. Never change these relative positions,
+      blue left and red right.'
+    carry_over:
+    - 鄰居將一藍底和一紅底透明杯放在檯面，裡頭都裝同量的水。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出します。
+      romaji: dashimasu.
+      reading: だします
+    spoken: ふたつのコップをだします。
+    romaji: Futatsu no koppu o dashimasu.
+    translation_zh_tw: 她拿出兩個杯子。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: あおいコップにみずをいれます。
+    romaji: Aoi koppu ni mizu o iremasu.
+    translation_zh_tw: 藍杯裝水。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: にも
+      romaji: nimo
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: あかいコップにもみずをいれます。
+    romaji: Akai koppu nimo mizu o iremasu.
+    translation_zh_tw: 紅杯也裝水。
+- id: s04
+  image: images/0856/s04.webp
+  visual_zh_tw: 一小撮白鹽從小匙落進紅底杯裡，藍底杯不加東西。
+  image_prompt_en: 'Original warm Japanese adult lifestyle editorial watercolor and colored pencil, warm ivory paper
+    grain, soft natural light, mature natural proportions. A single wide full-bleed 16:9 moment. One pale home worktop
+    with gray ceramic bowl of soup and a small clear salt jar. Two transparent tumblers: one with a blue base for
+    plain water, one with a red base for salt water. Never change these relative positions, blue left and red right.
+    An older Japanese woman with a silver-streaked bob, oatmeal jacket, moss green scarf, charcoal trousers and brown
+    walking shoes. Object close-up, one spoon connected to hand from frame edge, white salt grains visibly fall only
+    into red-base glass, blue base left untouched. Draw only the listed figures and required objects. Arms connected
+    to shoulders and wrists, natural grips, visible feet on their actual floor or path and seated hips supported by
+    the actual seat. No solid object or horizontal floor intersecting a body; incidental occlusion physically clear.
+    The face, action and teaching object stay high in the frame above the lower 42 percent, with continuous scene
+    to the lower edge. No writing unless specified, captions, logos, watermarks, duplicate props, inset panels or
+    extra people.'
+  continuity:
+    characters:
+    - neighbor
+    location: home kitchen comparison of two water cups
+    time: daytime
+    character_details:
+    - An older Japanese woman with a silver-streaked bob, oatmeal jacket, moss green scarf, charcoal trousers and
+      brown walking shoes.
+    location_details:
+    - 'One pale home worktop with gray ceramic bowl of soup and a small clear salt jar. Two transparent tumblers:
+      one with a blue base for plain water, one with a red base for salt water. Never change these relative positions,
+      blue left and red right.'
+    carry_over:
+    - 一小撮白鹽從小匙落進紅底杯裡，藍底杯不加東西。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 塩
+      romaji: shio
+      reading: しお
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: あかいコップにしろいしおをすこしいれます。
+    romaji: Akai koppu ni shiroi shio o sukoshi iremasu.
+    translation_zh_tw: 她在紅杯裡加一點白鹽。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 塩
+      romaji: shio
+      reading: しお
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 入れません。
+      romaji: iremasen.
+      reading: いれません
+    spoken: あおいコップにしおはいれません。
+    romaji: Aoi koppu ni shio wa iremasen.
+    translation_zh_tw: 藍杯不加鹽。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 底
+      romaji: soko
+      reading: そこ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 塩
+      romaji: shio
+      reading: しお
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: あかいコップのそこにしおがみえます。
+    romaji: Akai koppu no soko ni shio ga miemasu.
+    translation_zh_tw: 看得到紅杯底的鹽。
+- id: s05
+  image: images/0856/s05.webp
+  visual_zh_tw: 鄰居拿小匙攪拌紅杯，杯底的白鹽變少，藍杯不動。
+  image_prompt_en: 'Original warm Japanese adult lifestyle editorial watercolor and colored pencil, warm ivory paper
+    grain, soft natural light, mature natural proportions. A single wide full-bleed 16:9 moment. One pale home worktop
+    with gray ceramic bowl of soup and a small clear salt jar. Two transparent tumblers: one with a blue base for
+    plain water, one with a red base for salt water. Never change these relative positions, blue left and red right.
+    An older Japanese woman with a silver-streaked bob, oatmeal jacket, moss green scarf, charcoal trousers and brown
+    walking shoes. Medium tabletop, stirring red glass with one hand while blue stays apart. Faint cloud swirl near
+    red base fading, no noticeable difference in color. Draw only the listed figures and required objects. Arms connected
+    to shoulders and wrists, natural grips, visible feet on their actual floor or path and seated hips supported by
+    the actual seat. No solid object or horizontal floor intersecting a body; incidental occlusion physically clear.
+    The face, action and teaching object stay high in the frame above the lower 42 percent, with continuous scene
+    to the lower edge. No writing unless specified, captions, logos, watermarks, duplicate props, inset panels or
+    extra people.'
+  continuity:
+    characters:
+    - neighbor
+    location: home kitchen comparison of two water cups
+    time: daytime
+    character_details:
+    - An older Japanese woman with a silver-streaked bob, oatmeal jacket, moss green scarf, charcoal trousers and
+      brown walking shoes.
+    location_details:
+    - 'One pale home worktop with gray ceramic bowl of soup and a small clear salt jar. Two transparent tumblers:
+      one with a blue base for plain water, one with a red base for salt water. Never change these relative positions,
+      blue left and red right.'
+    carry_over:
+    - 鄰居拿小匙攪拌紅杯，杯底的白鹽變少，藍杯不動。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: まぜます。
+      romaji: mazemasu.
+    spoken: あかいコップのみずをまぜます。
+    romaji: Akai koppu no mizu o mazemasu.
+    translation_zh_tw: 她攪拌紅杯的水。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 塩
+      romaji: shio
+      reading: しお
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えなく
+      romaji: mienaku
+      reading: みえなく
+      space_after: true
+    - text: なります。
+      romaji: narimasu.
+    spoken: しろいしおがみえなくなります。
+    romaji: Shiroi shio ga mienaku narimasu.
+    translation_zh_tw: 白鹽逐漸看不見了。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: 色
+      romaji: iro
+      reading: いろ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なります。
+      romaji: narimasu.
+    spoken: ふたつのみずはおなじいろになります。
+    romaji: Futatsu no mizu wa onaji iro ni narimasu.
+    translation_zh_tw: 兩杯水看起來是同一種顏色。
+- id: s06
+  image: images/0856/s06.webp
+  visual_zh_tw: 鄰居拿起左邊藍底杯，紅底杯穩穩留在檯上。
+  image_prompt_en: 'Original warm Japanese adult lifestyle editorial watercolor and colored pencil, warm ivory paper
+    grain, soft natural light, mature natural proportions. A single wide full-bleed 16:9 moment. One pale home worktop
+    with gray ceramic bowl of soup and a small clear salt jar. Two transparent tumblers: one with a blue base for
+    plain water, one with a red base for salt water. Never change these relative positions, blue left and red right.
+    An older Japanese woman with a silver-streaked bob, oatmeal jacket, moss green scarf, charcoal trousers and brown
+    walking shoes. Side close-medium, woman lifts blue base clear glass from left, red-base untouched glass sits level
+    on right. Salt remains apart. Draw only the listed figures and required objects. Arms connected to shoulders and
+    wrists, natural grips, visible feet on their actual floor or path and seated hips supported by the actual seat.
+    No solid object or horizontal floor intersecting a body; incidental occlusion physically clear. The face, action
+    and teaching object stay high in the frame above the lower 42 percent, with continuous scene to the lower edge.
+    No writing unless specified, captions, logos, watermarks, duplicate props, inset panels or extra people.'
+  continuity:
+    characters:
+    - neighbor
+    location: home kitchen comparison of two water cups
+    time: daytime
+    character_details:
+    - An older Japanese woman with a silver-streaked bob, oatmeal jacket, moss green scarf, charcoal trousers and
+      brown walking shoes.
+    location_details:
+    - 'One pale home worktop with gray ceramic bowl of soup and a small clear salt jar. Two transparent tumblers:
+      one with a blue base for plain water, one with a red base for salt water. Never change these relative positions,
+      blue left and red right.'
+    carry_over:
+    - 鄰居拿起左邊藍底杯，紅底杯穩穩留在檯上。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: には
+      romaji: niha
+      space_after: true
+    - text: 塩
+      romaji: shio
+      reading: しお
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あかいコップのみずにはしおがあります。
+    romaji: Akai koppu no mizu niha shio ga arimasu.
+    translation_zh_tw: 紅杯的水裡有鹽。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 塩
+      romaji: shio
+      reading: しお
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: あおいコップのみずにしおはありません。
+    romaji: Aoi koppu no mizu ni shio wa arimasen.
+    translation_zh_tw: 藍杯的水裡沒有鹽。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 近く
+      romaji: Chikaku
+      reading: ちかく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 住む
+      romaji: sumu
+      reading: すむ
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: ちかくにすむひとはあおいコップをとります。
+    romaji: Chikaku ni sumu hito wa aoi koppu o torimasu.
+    translation_zh_tw: 住在附近的人拿起藍杯。
+- id: s07
+  image: images/0856/s07.webp
+  visual_zh_tw: 鄰居從藍底杯往灰碗倒少許清水，紅杯還放在旁邊。
+  image_prompt_en: 'Original warm Japanese adult lifestyle editorial watercolor and colored pencil, warm ivory paper
+    grain, soft natural light, mature natural proportions. A single wide full-bleed 16:9 moment. One pale home worktop
+    with gray ceramic bowl of soup and a small clear salt jar. Two transparent tumblers: one with a blue base for
+    plain water, one with a red base for salt water. Never change these relative positions, blue left and red right.
+    An older Japanese woman with a silver-streaked bob, oatmeal jacket, moss green scarf, charcoal trousers and brown
+    walking shoes. Side view with small slow stream from blue-base cup into separate gray bowl. Only one stream, no
+    spill or stove. Draw only the listed figures and required objects. Arms connected to shoulders and wrists, natural
+    grips, visible feet on their actual floor or path and seated hips supported by the actual seat. No solid object
+    or horizontal floor intersecting a body; incidental occlusion physically clear. The face, action and teaching
+    object stay high in the frame above the lower 42 percent, with continuous scene to the lower edge. No writing
+    unless specified, captions, logos, watermarks, duplicate props, inset panels or extra people.'
+  continuity:
+    characters:
+    - neighbor
+    location: home kitchen comparison of two water cups
+    time: daytime
+    character_details:
+    - An older Japanese woman with a silver-streaked bob, oatmeal jacket, moss green scarf, charcoal trousers and
+      brown walking shoes.
+    location_details:
+    - 'One pale home worktop with gray ceramic bowl of soup and a small clear salt jar. Two transparent tumblers:
+      one with a blue base for plain water, one with a red base for salt water. Never change these relative positions,
+      blue left and red right.'
+    carry_over:
+    - 鄰居從藍底杯往灰碗倒少許清水，紅杯還放在旁邊。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: スープ
+      romaji: sūpu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: あおいコップのみずをスープにすこしいれます。
+    romaji: Aoi koppu no mizu o sūpu ni sukoshi iremasu.
+    translation_zh_tw: 她往湯裡加一點藍杯的水。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 使いません。
+      romaji: tsukaimasen.
+      reading: つかいません
+    spoken: あかいコップのみずはつかいません。
+    romaji: Akai koppu no mizu wa tsukaimasen.
+    translation_zh_tw: 不用紅杯的水。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 近く
+      romaji: Chikaku
+      reading: ちかく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 住む
+      romaji: sumu
+      reading: すむ
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: スープ
+      romaji: sūpu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: まぜます。
+      romaji: mazemasu.
+    spoken: ちかくにすむひとはスープをまぜます。
+    romaji: Chikaku ni sumu hito wa sūpu o mazemasu.
+    translation_zh_tw: 住在附近的人攪拌湯。
+- id: s08
+  image: images/0856/s08.webp
+  visual_zh_tw: 鄰居站在桌旁再試喝灰碗的一口湯，藍杯水線較低，紅杯沒有動。
+  image_prompt_en: 'Original warm Japanese adult lifestyle editorial watercolor and colored pencil, warm ivory paper
+    grain, soft natural light, mature natural proportions. A single wide full-bleed 16:9 moment. One pale home worktop
+    with gray ceramic bowl of soup and a small clear salt jar. Two transparent tumblers: one with a blue base for
+    plain water, one with a red base for salt water. Never change these relative positions, blue left and red right.
+    An older Japanese woman with a silver-streaked bob, oatmeal jacket, moss green scarf, charcoal trousers and brown
+    walking shoes. Medium side tasting with fresh spoon, blue cup visibly less full than red. Feet and side counter
+    support clearly legible. Draw only the listed figures and required objects. Arms connected to shoulders and wrists,
+    natural grips, visible feet on their actual floor or path and seated hips supported by the actual seat. No solid
+    object or horizontal floor intersecting a body; incidental occlusion physically clear. The face, action and teaching
+    object stay high in the frame above the lower 42 percent, with continuous scene to the lower edge. No writing
+    unless specified, captions, logos, watermarks, duplicate props, inset panels or extra people.'
+  continuity:
+    characters:
+    - neighbor
+    location: home kitchen comparison of two water cups
+    time: daytime
+    character_details:
+    - An older Japanese woman with a silver-streaked bob, oatmeal jacket, moss green scarf, charcoal trousers and
+      brown walking shoes.
+    location_details:
+    - 'One pale home worktop with gray ceramic bowl of soup and a small clear salt jar. Two transparent tumblers:
+      one with a blue base for plain water, one with a red base for salt water. Never change these relative positions,
+      blue left and red right.'
+    carry_over:
+    - 鄰居站在桌旁再試喝灰碗的一口湯，藍杯水線較低，紅杯沒有動。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: スープ
+      romaji: Sūpu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 飲みます。
+      romaji: nomimasu.
+      reading: のみます
+    spoken: スープをすこしのみます。
+    romaji: Sūpu o sukoshi nomimasu.
+    translation_zh_tw: 她試喝一點湯。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: ほど
+      romaji: hodo
+      space_after: true
+    - text: しおからく
+      romaji: shiokaraku
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: まえほどしおからくありません。
+    romaji: Mae hodo shiokaraku arimasen.
+    translation_zh_tw: 沒有剛才那麼鹹了。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえにふたつのコップがあります。
+    romaji: Tsukue ni futatsu no koppu ga arimasu.
+    translation_zh_tw: 檯面上仍有兩個杯子。
