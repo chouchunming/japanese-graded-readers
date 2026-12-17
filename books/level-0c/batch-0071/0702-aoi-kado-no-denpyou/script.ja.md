@@ -6,9 +6,9 @@
 
 *Hiru, Yuki wa Mina no ie ni kimasu.*
 
-赤い（あかい）箱（ばこ）は朝（あさ）に来た（きた）荷物（にもつ）です。
+赤い（あかい）テープの箱（ばこ）は、朝（あさ）に来た（きた）荷物（にもつ）です。
 
-*Akai bako wa asa ni kita nimotsu desu.*
+*Akai tēpu no bako wa, asa ni kita nimotsu desu.*
 
 ミナは、もう一つ（ひとつ）の荷物（にもつ）を待って（まって）います。
 
@@ -30,9 +30,9 @@
 
 ## s03
 
-ユキは、棚（たな）の赤い（あかい）箱（ばこ）を見ます。（みます）
+ユキは、棚（たな）の赤い（あかい）テープの箱（ばこ）を見ます。（みます）
 
-*Yuki wa, tana no akai bako o mimasu.*
+*Yuki wa, tana no akai tēpu no bako o mimasu.*
 
 赤い（あかい）伝票（でんぴょう）は、この箱（ばこ）の伝票（でんぴょう）ですか。
 

@@ -66,6 +66,11 @@ lexical_exceptions:
   supporting_scene_ids:
   - s02
   - s08
+- lemma: テープ
+  reason: 架上的棕紙箱有明確的斜紅膠帶，不是紅色箱體。
+  supporting_scene_ids:
+  - s01
+  - s03
 - lemma: 荷物
   reason: 架上紅膠帶紙箱已到；待收的第二件則由藍色配送單與電話確認。
   supporting_scene_ids:
@@ -160,12 +165,18 @@ scenes:
       romaji: Akai
       reading: あかい
       space_after: true
+    - text: テープ
+      romaji: tēpu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
     - text: 箱
       romaji: bako
       reading: ばこ
       space_after: true
-    - text: は
-      romaji: wa
+    - text: は、
+      romaji: wa,
       space_after: true
     - text: 朝
       romaji: asa
@@ -184,9 +195,9 @@ scenes:
       space_after: true
     - text: です。
       romaji: desu.
-    spoken: あかいばこはあさにきたにもつです。
-    romaji: Akai bako wa asa ni kita nimotsu desu.
-    translation_zh_tw: 紅色箱子是早上送到的包裹。
+    spoken: あかいテープのばこは、あさにきたにもつです。
+    romaji: Akai tēpu no bako wa, asa ni kita nimotsu desu.
+    translation_zh_tw: 貼紅膠帶的箱子是早上送到的包裹。
   - id: s01-l03
     speaker: narrator
     spans:
@@ -409,6 +420,12 @@ scenes:
       romaji: akai
       reading: あかい
       space_after: true
+    - text: テープ
+      romaji: tēpu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
     - text: 箱
       romaji: bako
       reading: ばこ
@@ -419,9 +436,9 @@ scenes:
     - text: 見ます。
       romaji: mimasu.
       reading: みます
-    spoken: ユキは、たなのあかいばこをみます。
-    romaji: Yuki wa, tana no akai bako o mimasu.
-    translation_zh_tw: 優希看了看架上的紅色箱子。
+    spoken: ユキは、たなのあかいテープのばこをみます。
+    romaji: Yuki wa, tana no akai tēpu no bako o mimasu.
+    translation_zh_tw: 優希看了看架上貼紅膠帶的包裹。
   - id: s03-l02
     speaker: yuki
     spans:
