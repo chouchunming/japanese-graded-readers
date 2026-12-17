@@ -1,0 +1,1156 @@
+schema_version: 3
+id: '0777'
+batch: batch-0078
+level: 0C
+slug: seki-no-chizu-o-minagara
+title: 席の 地図を 見ながら
+summary_zh_tw: 女士看不出自己的位置在窗邊哪一排，請工作人員一起看簡圖。她沿同一條走道比對座位記號，找到自己的座位才坐下。
+speakers:
+- narrator
+vocabulary:
+- surface: 席
+  reading: せき
+  lemma: 席
+  romaji: seki
+  spans:
+  - text: 席
+    romaji: seki
+    reading: せき
+  translation_zh_tw: 座位
+  scene_id: s01
+- surface: 窓
+  reading: まど
+  lemma: 窓
+  romaji: mado
+  spans:
+  - text: 窓
+    romaji: mado
+    reading: まど
+  translation_zh_tw: 窗戶
+  scene_id: s03
+- surface: 通路
+  reading: つうろ
+  lemma: 通路
+  romaji: tsūro
+  spans:
+  - text: 通路
+    romaji: tsūro
+    reading: つうろ
+  translation_zh_tw: 走道
+  scene_id: s04
+- surface: 使います
+  reading: つかいます
+  lemma: 使う
+  romaji: tsukaimasu
+  spans:
+  - text: 使います
+    romaji: tsukaimasu
+    reading: つかいます
+  translation_zh_tw: 使用
+  scene_id: s06
+- surface: 地図
+  reading: ちず
+  lemma: 地図
+  romaji: chizu
+  spans:
+  - text: 地図
+    romaji: chizu
+    reading: ちず
+  translation_zh_tw: 地圖、平面圖
+  scene_id: s02
+lexical_exceptions:
+- lemma: 女
+  reason: 女士一直拿同一張座位圖尋位。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: ホール
+  reason: 全段位於同一小型表演廳，工作人員只陪同指路。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s06
+  - s07
+- lemma: 席
+  reason: 圖上圈與實體靠窗座一致，確認後才坐下。
+  supporting_scene_ids:
+  - s01
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 丸
+  reason: 藍圓在紙上與椅面對應，坐前由工作人員收掉。
+  supporting_scene_ids:
+  - s03
+  - s05
+  - s07
+- lemma: 通路
+  reason: 兩人沿空走道行走。
+  supporting_scene_ids:
+  - s04
+- lemma: 広げる
+  reason: 座位圖第一次攤開後才看得見藍色記號。
+  supporting_scene_ids:
+  - s02
+- lemma: 指す
+  reason: 工作人員的手指指向紙上靠窗處。
+  supporting_scene_ids:
+  - s03
+- lemma: お礼
+  reason: 確認座位後女士面向工作人員道謝。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/0777/s01.webp
+  visual_zh_tw: 女士在門邊拿著摺起的座位圖，還不確定要往哪排。
+  image_prompt_en: Original warm Japanese adult editorial watercolor with pencil, readable silhouettes and
+    realistic adult proportions. Single wide 16:9 moment, no lettering, captions, logos or watermarks unless
+    specifically required. This is a small fictional recital hall with oak chairs, a broad left window and
+    one open right aisle. The neighbor is a Japanese woman in her early sixties, with short silver-streaked
+    hair, an oatmeal jacket, an olive scarf, charcoal trousers and flat brown shoes. The clerk is a middle-aged
+    Japanese adult with neat black hair, a plain oatmeal shirt and dark green cotton apron. Show footwear
+    only from an open angle with the correct clear floor or hide it completely behind the solid counter.
+    Neighbor with one folded sheet in grounded open entrance. Attendant approaches from an open side, both
+    hands attached. Keep the action, hands and required learning cues above the lower 42 percent. Show only
+    the objects explicitly introduced by this scene. Keep each standing or seated person firmly supported
+    by the described floor, step or chair, with natural shadows and attached limbs. Trace hands and feet
+    against all surrounding furniture. Do not let counters, floor, goods, chairs or other solid objects cut
+    into bodies. When the viewpoint naturally crops a limb, it runs to the outer image edge. No duplicate
+    people or props.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: fictional performance hall
+    time: daytime
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties, with short silver-streaked hair, an oatmeal
+      jacket, an olive scarf, charcoal trousers and flat brown shoes.
+    - The clerk is a middle-aged Japanese adult with neat black hair, a plain oatmeal shirt and dark green
+      cotton apron. Show footwear only from an open angle with the correct clear floor or hide it completely
+      behind the solid counter.
+    location_details:
+    - Small fictional recital hall with two marked rows of oak chairs by a broad left window, one right aisle,
+      and a plain three-row diagram without writing. Neighbor brings the diagram folded, opens s02. Her actual
+      marked seat has one removable blue disk; visible with correct row only from s05. No brands.
+    carry_over:
+    - 女士在門邊拿著摺起的座位圖，還不確定要往哪排。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ホール
+      romaji: hōru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 入り口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: おんなのひとはホールのいりぐちにきました。
+    romaji: Onnanohito wa hōru no iriguchi ni kimashita.
+    translation_zh_tw: 女士來到表演廳入口。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 手
+      romaji: Te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: てにせきのちずをもっています。
+    romaji: Te ni seki no chizu o motte imasu.
+    translation_zh_tw: 她手上拿著座位圖。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 座る
+      romaji: suwaru
+      reading: すわる
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 探して
+      romaji: sagashite
+      reading: さがして
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: おんなのひとはまだすわるせきをさがしています。
+    romaji: Onnanohito wa mada suwaru seki o sagashite imasu.
+    translation_zh_tw: 女士還在找要坐的位置。
+- id: s02
+  image: images/0777/s02.webp
+  visual_zh_tw: 她沿摺線第一次展開圖，請工作人員陪她確認。
+  image_prompt_en: Original warm Japanese adult editorial watercolor with pencil, readable silhouettes and
+    realistic adult proportions. Single wide 16:9 moment, no lettering, captions, logos or watermarks unless
+    specifically required. This is a small fictional recital hall with oak chairs, a broad left window and
+    one open right aisle. The neighbor is a Japanese woman in her early sixties, with short silver-streaked
+    hair, an oatmeal jacket, an olive scarf, charcoal trousers and flat brown shoes. The clerk is a middle-aged
+    Japanese adult with neat black hair, a plain oatmeal shirt and dark green cotton apron. Show footwear
+    only from an open angle with the correct clear floor or hide it completely behind the solid counter.
+    Neighbor opens diagram with at-chest grip and the attendant looks from the side. A single blue round
+    mark appears on the correct location on the diagram. Keep the action, hands and required learning cues
+    above the lower 42 percent. Show only the objects explicitly introduced by this scene. Keep each standing
+    or seated person firmly supported by the described floor, step or chair, with natural shadows and attached
+    limbs. Trace hands and feet against all surrounding furniture. Do not let counters, floor, goods, chairs
+    or other solid objects cut into bodies. When the viewpoint naturally crops a limb, it runs to the outer
+    image edge. No duplicate people or props.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: fictional performance hall
+    time: daytime
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties, with short silver-streaked hair, an oatmeal
+      jacket, an olive scarf, charcoal trousers and flat brown shoes.
+    - The clerk is a middle-aged Japanese adult with neat black hair, a plain oatmeal shirt and dark green
+      cotton apron. Show footwear only from an open angle with the correct clear floor or hide it completely
+      behind the solid counter.
+    location_details:
+    - Small fictional recital hall with two marked rows of oak chairs by a broad left window, one right aisle,
+      and a plain three-row diagram without writing. Neighbor brings the diagram folded, opens s02. Her actual
+      marked seat has one removable blue disk; visible with correct row only from s05. No brands.
+    carry_over:
+    - 她沿摺線第一次展開圖，請工作人員陪她確認。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 広げます。
+      romaji: hirogemasu.
+      reading: ひろげます
+    spoken: おんなのひとはちずをひろげます。
+    romaji: Onnanohito wa chizu o hirogemasu.
+    translation_zh_tw: 女士把座位圖攤開。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 「いっしょ
+      romaji: Issho
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: ください」
+      romaji: kudasai
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: ホール
+      romaji: hōru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 言います。
+      romaji: iimasu.
+      reading: いいます
+    spoken: 「いっしょにみてください」とホールのひとにいいます。
+    romaji: Issho ni mite kudasai to hōru no hito ni iimasu.
+    translation_zh_tw: 她請工作人員一起看。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: ホール
+      romaji: Hōru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ホールのひとはちずをみます。
+    romaji: Hōru no hito wa chizu o mimasu.
+    translation_zh_tw: 工作人員查看圖。
+- id: s03
+  image: images/0777/s03.webp
+  visual_zh_tw: 工作人員在圖上指出靠窗的藍色圓記號。
+  image_prompt_en: Original warm Japanese adult editorial watercolor with pencil, readable silhouettes and
+    realistic adult proportions. Single wide 16:9 moment, no lettering, captions, logos or watermarks unless
+    specifically required. This is a small fictional recital hall with oak chairs, a broad left window and
+    one open right aisle. The neighbor is a Japanese woman in her early sixties, with short silver-streaked
+    hair, an oatmeal jacket, an olive scarf, charcoal trousers and flat brown shoes. The clerk is a middle-aged
+    Japanese adult with neat black hair, a plain oatmeal shirt and dark green cotton apron. Show footwear
+    only from an open angle with the correct clear floor or hide it completely behind the solid counter.
+    Clerk points to one blue circle printed next to a simple window icon on the same sheet. The camera frames
+    only the two people and their diagram. Keep the action, hands and required learning cues above the lower
+    42 percent. Show only the objects explicitly introduced by this scene. Keep each standing or seated person
+    firmly supported by the described floor, step or chair, with natural shadows and attached limbs. Trace
+    hands and feet against all surrounding furniture. Do not let counters, floor, goods, chairs or other
+    solid objects cut into bodies. When the viewpoint naturally crops a limb, it runs to the outer image
+    edge. No duplicate people or props.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: fictional performance hall
+    time: daytime
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties, with short silver-streaked hair, an oatmeal
+      jacket, an olive scarf, charcoal trousers and flat brown shoes.
+    - The clerk is a middle-aged Japanese adult with neat black hair, a plain oatmeal shirt and dark green
+      cotton apron. Show footwear only from an open angle with the correct clear floor or hide it completely
+      behind the solid counter.
+    location_details:
+    - Small fictional recital hall with two marked rows of oak chairs by a broad left window, one right aisle,
+      and a plain three-row diagram without writing. Neighbor brings the diagram folded, opens s02. Her actual
+      marked seat has one removable blue disk; visible with correct row only from s05. No brands.
+    carry_over:
+    - 工作人員在圖上指出靠窗的藍色圓記號。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ちずのひだりにまどのえがあります。
+    romaji: Chizu no hidari ni mado no e ga arimasu.
+    translation_zh_tw: 圖的左邊是窗戶的圖案。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 丸
+      romaji: maru
+      reading: まる
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まどのそばにあおいまるがあります。
+    romaji: Mado no soba ni aoi maru ga arimasu.
+    translation_zh_tw: 窗的旁邊有個藍圓。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: ホール
+      romaji: Hōru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 丸
+      romaji: maru
+      reading: まる
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 指します。
+      romaji: sashimasu.
+      reading: さします
+    spoken: ホールのひとはあおいまるをさします。
+    romaji: Hōru no hito wa aoi maru o sashimasu.
+    translation_zh_tw: 工作人員指著藍圓。
+- id: s04
+  image: images/0777/s04.webp
+  visual_zh_tw: 女士看著圖和工作人員一起在走道上慢慢走。
+  image_prompt_en: Original warm Japanese adult editorial watercolor with pencil, readable silhouettes and
+    realistic adult proportions. Single wide 16:9 moment, no lettering, captions, logos or watermarks unless
+    specifically required. This is a small fictional recital hall with oak chairs, a broad left window and
+    one open right aisle. The neighbor is a Japanese woman in her early sixties, with short silver-streaked
+    hair, an oatmeal jacket, an olive scarf, charcoal trousers and flat brown shoes. The clerk is a middle-aged
+    Japanese adult with neat black hair, a plain oatmeal shirt and dark green cotton apron. Show footwear
+    only from an open angle with the correct clear floor or hide it completely behind the solid counter.
+    They walk along the single clear right aisle. Diagram held at upper chest where she can glance without
+    lowering head too far. There is no equipment in footpath. Keep the action, hands and required learning
+    cues above the lower 42 percent. Show only the objects explicitly introduced by this scene. Keep each
+    standing or seated person firmly supported by the described floor, step or chair, with natural shadows
+    and attached limbs. Trace hands and feet against all surrounding furniture. Do not let counters, floor,
+    goods, chairs or other solid objects cut into bodies. When the viewpoint naturally crops a limb, it runs
+    to the outer image edge. No duplicate people or props.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: fictional performance hall
+    time: daytime
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties, with short silver-streaked hair, an oatmeal
+      jacket, an olive scarf, charcoal trousers and flat brown shoes.
+    - The clerk is a middle-aged Japanese adult with neat black hair, a plain oatmeal shirt and dark green
+      cotton apron. Show footwear only from an open angle with the correct clear floor or hide it completely
+      behind the solid counter.
+    location_details:
+    - Small fictional recital hall with two marked rows of oak chairs by a broad left window, one right aisle,
+      and a plain three-row diagram without writing. Neighbor brings the diagram folded, opens s02. Her actual
+      marked seat has one removable blue disk; visible with correct row only from s05. No brands.
+    carry_over:
+    - 女士看著圖和工作人員一起在走道上慢慢走。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 通路
+      romaji: tsūro
+      reading: つうろ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: ふたりはつうろにはいります。
+    romaji: Futari wa tsūro ni hairimasu.
+    translation_zh_tw: 兩人走進走道。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ながら、
+      romaji: minagara,
+      reading: みながら
+      space_after: true
+    - text: 通路
+      romaji: tsūro
+      reading: つうろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: おんなのひとはちずをみながら、つうろをあるきます。
+    romaji: Onnanohito wa chizu o minagara, tsūro o arukimasu.
+    translation_zh_tw: 女士一邊看圖，一邊沿著走道走。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: ホール
+      romaji: Hōru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: その
+      romaji: sono
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ホールのひとはそのまえをあるきます。
+    romaji: Hōru no hito wa sono mae o arukimasu.
+    translation_zh_tw: 工作人員在前面走。
+- id: s05
+  image: images/0777/s05.webp
+  visual_zh_tw: 兩人停在第二排，第一次看見靠窗椅上的藍圓標記。
+  image_prompt_en: Original warm Japanese adult editorial watercolor with pencil, readable silhouettes and
+    realistic adult proportions. Single wide 16:9 moment, no lettering, captions, logos or watermarks unless
+    specifically required. This is a small fictional recital hall with oak chairs, a broad left window and
+    one open right aisle. The neighbor is a Japanese woman in her early sixties, with short silver-streaked
+    hair, an oatmeal jacket, an olive scarf, charcoal trousers and flat brown shoes. The clerk is a middle-aged
+    Japanese adult with neat black hair, a plain oatmeal shirt and dark green cotton apron. Show footwear
+    only from an open angle with the correct clear floor or hide it completely behind the solid counter.
+    At the correct row show the first actual blue disk seated flat on wood chair nearest window. Both stand
+    off the wooden chair frames. Keep the action, hands and required learning cues above the lower 42 percent.
+    Show only the objects explicitly introduced by this scene. Keep each standing or seated person firmly
+    supported by the described floor, step or chair, with natural shadows and attached limbs. Trace hands
+    and feet against all surrounding furniture. Do not let counters, floor, goods, chairs or other solid
+    objects cut into bodies. When the viewpoint naturally crops a limb, it runs to the outer image edge.
+    No duplicate people or props.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: fictional performance hall
+    time: daytime
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties, with short silver-streaked hair, an oatmeal
+      jacket, an olive scarf, charcoal trousers and flat brown shoes.
+    - The clerk is a middle-aged Japanese adult with neat black hair, a plain oatmeal shirt and dark green
+      cotton apron. Show footwear only from an open angle with the correct clear floor or hide it completely
+      behind the solid counter.
+    location_details:
+    - Small fictional recital hall with two marked rows of oak chairs by a broad left window, one right aisle,
+      and a plain three-row diagram without writing. Neighbor brings the diagram folded, opens s02. Her actual
+      marked seat has one removable blue disk; visible with correct row only from s05. No brands.
+    carry_over:
+    - 兩人停在第二排，第一次看見靠窗椅上的藍圓標記。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 丸
+      romaji: maru
+      reading: まる
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まどのそばのいすにあおいまるがあります。
+    romaji: Mado no soba no isu ni aoi maru ga arimasu.
+    translation_zh_tw: 靠窗椅子有一個藍圓。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 青
+      romaji: ao
+      reading: あお
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 青
+      romaji: ao
+      reading: あお
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: おんなのひとはちずのあおといすのあおをみます。
+    romaji: Onnanohito wa chizu no ao to isu no ao o mimasu.
+    translation_zh_tw: 女士比對圖上和椅子上的藍色。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 色
+      romaji: Iro
+      reading: いろ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いろはおなじです。
+    romaji: Iro wa onaji desu.
+    translation_zh_tw: 顏色是一樣的。
+- id: s06
+  image: images/0777/s06.webp
+  visual_zh_tw: 女士問是不是這個座位，工作人員示意正確。
+  image_prompt_en: Original warm Japanese adult editorial watercolor with pencil, readable silhouettes and
+    realistic adult proportions. Single wide 16:9 moment, no lettering, captions, logos or watermarks unless
+    specifically required. This is a small fictional recital hall with oak chairs, a broad left window and
+    one open right aisle. The neighbor is a Japanese woman in her early sixties, with short silver-streaked
+    hair, an oatmeal jacket, an olive scarf, charcoal trousers and flat brown shoes. The clerk is a middle-aged
+    Japanese adult with neat black hair, a plain oatmeal shirt and dark green cotton apron. Show footwear
+    only from an open angle with the correct clear floor or hide it completely behind the solid counter.
+    Neighbor asks while still holding diagram, attendant gives open palm confirmation toward the marked chair.
+    Both clear of chair seat and path. Keep the action, hands and required learning cues above the lower
+    42 percent. Show only the objects explicitly introduced by this scene. Keep each standing or seated person
+    firmly supported by the described floor, step or chair, with natural shadows and attached limbs. Trace
+    hands and feet against all surrounding furniture. Do not let counters, floor, goods, chairs or other
+    solid objects cut into bodies. When the viewpoint naturally crops a limb, it runs to the outer image
+    edge. No duplicate people or props.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: fictional performance hall
+    time: daytime
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties, with short silver-streaked hair, an oatmeal
+      jacket, an olive scarf, charcoal trousers and flat brown shoes.
+    - The clerk is a middle-aged Japanese adult with neat black hair, a plain oatmeal shirt and dark green
+      cotton apron. Show footwear only from an open angle with the correct clear floor or hide it completely
+      behind the solid counter.
+    location_details:
+    - Small fictional recital hall with two marked rows of oak chairs by a broad left window, one right aisle,
+      and a plain three-row diagram without writing. Neighbor brings the diagram folded, opens s02. Her actual
+      marked seat has one removable blue disk; visible with correct row only from s05. No brands.
+    carry_over:
+    - 女士問是不是這個座位，工作人員示意正確。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 「この
+      romaji: Kono
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か」
+      romaji: ka
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: 「このせきでいいですか」とききます。
+    romaji: Kono seki de ii desu ka to kikimasu.
+    translation_zh_tw: 她問：「坐這個位子可以嗎？」
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: ホール
+      romaji: Hōru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 「はい、
+      romaji: hai,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使って
+      romaji: tsukatte
+      reading: つかって
+      space_after: true
+    - text: ください」
+      romaji: kudasai
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 言います。
+      romaji: iimasu.
+      reading: いいます
+    spoken: ホールのひとは「はい、このせきをつかってください」といいます。
+    romaji: Hōru no hito wa hai, kono seki o tsukatte kudasai to iimasu.
+    translation_zh_tw: 工作人員說：「對，請用這個位子。」
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ホール
+      romaji: hōru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: お礼
+      romaji: orei
+      reading: おれい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 言います。
+      romaji: iimasu.
+      reading: いいます
+    spoken: おんなのひとはホールのひとにおれいをいいます。
+    romaji: Onnanohito wa hōru no hito ni orei o iimasu.
+    translation_zh_tw: 女士向工作人員道謝。
+- id: s07
+  image: images/0777/s07.webp
+  visual_zh_tw: 工作人員收起藍圓標記，女士把摺回的圖放進包。
+  image_prompt_en: Original warm Japanese adult editorial watercolor with pencil, readable silhouettes and
+    realistic adult proportions. Single wide 16:9 moment, no lettering, captions, logos or watermarks unless
+    specifically required. This is a small fictional recital hall with oak chairs, a broad left window and
+    one open right aisle. The neighbor is a Japanese woman in her early sixties, with short silver-streaked
+    hair, an oatmeal jacket, an olive scarf, charcoal trousers and flat brown shoes. The clerk is a middle-aged
+    Japanese adult with neat black hair, a plain oatmeal shirt and dark green cotton apron. Show footwear
+    only from an open angle with the correct clear floor or hide it completely behind the solid counter.
+    Attendant lifts removable blue disk only once, neighbor folds diagram and slides in her tote. Nothing
+    stays on seat or in walkway. Keep the action, hands and required learning cues above the lower 42 percent.
+    Show only the objects explicitly introduced by this scene. Keep each standing or seated person firmly
+    supported by the described floor, step or chair, with natural shadows and attached limbs. Trace hands
+    and feet against all surrounding furniture. Do not let counters, floor, goods, chairs or other solid
+    objects cut into bodies. When the viewpoint naturally crops a limb, it runs to the outer image edge.
+    No duplicate people or props.
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: fictional performance hall
+    time: daytime
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties, with short silver-streaked hair, an oatmeal
+      jacket, an olive scarf, charcoal trousers and flat brown shoes.
+    - The clerk is a middle-aged Japanese adult with neat black hair, a plain oatmeal shirt and dark green
+      cotton apron. Show footwear only from an open angle with the correct clear floor or hide it completely
+      behind the solid counter.
+    location_details:
+    - Small fictional recital hall with two marked rows of oak chairs by a broad left window, one right aisle,
+      and a plain three-row diagram without writing. Neighbor brings the diagram folded, opens s02. Her actual
+      marked seat has one removable blue disk; visible with correct row only from s05. No brands.
+    carry_over:
+    - 工作人員收起藍圓標記，女士把摺回的圖放進包。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ホール
+      romaji: Hōru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 丸
+      romaji: maru
+      reading: まる
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: ホールのひとはいすのあおいまるをとります。
+    romaji: Hōru no hito wa isu no aoi maru o torimasu.
+    translation_zh_tw: 工作人員取下椅上的藍圓。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: おんなのひとはちずをかばんにいれます。
+    romaji: Onnanohito wa chizu o kaban ni iremasu.
+    translation_zh_tw: 女士把座位圖放進包裡。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 何
+      romaji: nani
+      reading: なに
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: いまはいすのうえになにもありません。
+    romaji: Ima wa isu no ue ni nani mo arimasen.
+    translation_zh_tw: 現在椅面上沒有東西。
+- id: s08
+  image: images/0777/s08.webp
+  visual_zh_tw: 女士在靠窗處坐下，圖和標記都已收好。
+  image_prompt_en: Original warm Japanese adult editorial watercolor with pencil, readable silhouettes and
+    realistic adult proportions. Single wide 16:9 moment, no lettering, captions, logos or watermarks unless
+    specifically required. This is a small fictional recital hall with oak chairs, a broad left window and
+    one open right aisle. The neighbor is a Japanese woman in her early sixties, with short silver-streaked
+    hair, an oatmeal jacket, an olive scarf, charcoal trousers and flat brown shoes. Neighbor seated with
+    clear thigh support and two shoes on the floor. Calm light through the window and an open aisle. Keep
+    the action, hands and required learning cues above the lower 42 percent. Show only the objects explicitly
+    introduced by this scene. Keep each standing or seated person firmly supported by the described floor,
+    step or chair, with natural shadows and attached limbs. Trace hands and feet against all surrounding
+    furniture. Do not let counters, floor, goods, chairs or other solid objects cut into bodies. When the
+    viewpoint naturally crops a limb, it runs to the outer image edge. No duplicate people or props.
+  continuity:
+    characters:
+    - neighbor
+    location: fictional performance hall
+    time: daytime
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties, with short silver-streaked hair, an oatmeal
+      jacket, an olive scarf, charcoal trousers and flat brown shoes.
+    location_details:
+    - Small fictional recital hall with two marked rows of oak chairs by a broad left window, one right aisle,
+      and a plain three-row diagram without writing. Neighbor brings the diagram folded, opens s02. Her actual
+      marked seat has one removable blue disk; visible with correct row only from s05. No brands.
+    carry_over:
+    - 女士在靠窗處坐下，圖和標記都已收好。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 女の人
+      romaji: Onnanohito
+      reading: おんなのひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: おんなのひとはまどのそばのせきにすわります。
+    romaji: Onnanohito wa mado no soba no seki ni suwarimasu.
+    translation_zh_tw: 女士在靠窗位置坐下。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: ここからはまどとまえのいすがみえます。
+    romaji: Koko kara wa mado to mae no isu ga miemasu.
+    translation_zh_tw: 從這裡看得到窗戶和前面的椅子。

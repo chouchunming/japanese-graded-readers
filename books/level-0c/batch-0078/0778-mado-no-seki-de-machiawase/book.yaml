@@ -1,0 +1,988 @@
+schema_version: 3
+id: 0778
+batch: batch-0078
+level: 0C
+slug: mado-no-seki-de-machiawase
+title: 窓の そばで 待ちます
+summary_zh_tw: 健與朋友約好在表演廳見面，看著窗邊椅子的圖案找等人區，確認進場通道後，和到達的朋友一起使用後排座位。
+speakers:
+- narrator
+- ken
+vocabulary:
+- surface: 席
+  reading: せき
+  lemma: 席
+  romaji: seki
+  spans:
+  - text: 席
+    romaji: seki
+    reading: せき
+  translation_zh_tw: 座位
+  scene_id: s07
+- surface: 窓
+  reading: まど
+  lemma: 窓
+  romaji: mado
+  spans:
+  - text: 窓
+    romaji: mado
+    reading: まど
+  translation_zh_tw: 窗戶
+  scene_id: s02
+- surface: 通路
+  reading: つうろ
+  lemma: 通路
+  romaji: tsūro
+  spans:
+  - text: 通路
+    romaji: tsūro
+    reading: つうろ
+  translation_zh_tw: 走道
+  scene_id: s03
+- surface: 使います
+  reading: つかいます
+  lemma: 使う
+  romaji: tsukaimasu
+  spans:
+  - text: 使います
+    romaji: tsukaimasu
+    reading: つかいます
+  translation_zh_tw: 使用
+  scene_id: s08
+- surface: 待ちます
+  reading: まちます
+  lemma: 待つ
+  romaji: machimasu
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+  translation_zh_tw: 等待
+  scene_id: s05
+lexical_exceptions:
+- lemma: ホール
+  reason: 同一個表演廳包括外側入口、窗邊等候區與內側後排座。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s07
+  - s02
+- lemma: 通路
+  reason: 單一走道連接窗邊長椅及後排座位。
+  supporting_scene_ids:
+  - s03
+  - s05
+  - s06
+  - s07
+- lemma: 席
+  reason: 兩個後排位子等朋友到後才一同使用。
+  supporting_scene_ids:
+  - s06
+  - s07
+  - s08
+- lemma: 上げる
+  reason: 健起身把一隻手抬起向朋友示意。
+  supporting_scene_ids:
+  - s06
+- lemma: 空く
+  reason: 兩個後排位子在兩人坐下前均為空位。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/0778/s01.webp
+  visual_zh_tw: 健站在表演廳入口，朋友還沒到。
+  image_prompt_en: Original warm Japanese adult editorial watercolor with pencil, readable silhouettes and
+    realistic adult proportions. Single wide 16:9 moment, no lettering, captions, logos or watermarks unless
+    specifically required. This is a fictional community performance hall with flat stone entry, windowed
+    foyer and a separate recital room. Ken is a young Japanese adult man with short dark hair, an olive work
+    jacket, dark straight trousers, brown walking shoes and an amber backpack. Ken stops outside a plain
+    wood public entrance on a flat stone pavement; single amber backpack strapped to his body. Keep the action,
+    hands and required learning cues above the lower 42 percent. Show only the objects explicitly introduced
+    by this scene. Keep each standing or seated person firmly supported by the described floor, step or chair,
+    with natural shadows and attached limbs. Trace hands and feet against all surrounding furniture. Do not
+    let counters, floor, goods, chairs or other solid objects cut into bodies. When the viewpoint naturally
+    crops a limb, it runs to the outer image edge. No duplicate people or props.
+  continuity:
+    characters:
+    - ken
+    location: fictional performance hall
+    time: daytime
+    character_details:
+    - Ken is a young Japanese adult man with short dark hair, an olive work jacket, dark straight trousers,
+      brown walking shoes and an amber backpack.
+    location_details:
+    - Fictional single-story hall, distinct welcome foyer with window-side gray bench, room entrance visible
+      from foyer, two open rear seats in fixed row. A single unlettered sign with a window and bench graphic
+      appears from s02, no duplicate arrows.
+    carry_over:
+    - 健站在表演廳入口，朋友還沒到。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ホール
+      romaji: hōru
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ケンはホールにきました。
+    romaji: Ken wa hōru ni kimashita.
+    translation_zh_tw: 健來到表演廳。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 友だち
+      romaji: Tomodachi
+      reading: ともだち
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 来て
+      romaji: kite
+      reading: きて
+      space_after: true
+    - text: いません。
+      romaji: imasen.
+    spoken: ともだちはまだきていません。
+    romaji: Tomodachi wa mada kite imasen.
+    translation_zh_tw: 朋友還沒到。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 友だち
+      romaji: tomodachi
+      reading: ともだち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 待つ
+      romaji: matsu
+      reading: まつ
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 探します。
+      romaji: sagashimasu.
+      reading: さがします
+    spoken: ケンはともだちをまつところをさがします。
+    romaji: Ken wa tomodachi o matsu tokoro o sagashimasu.
+    translation_zh_tw: 健找個地方等朋友。
+- id: s02
+  image: images/0778/s02.webp
+  visual_zh_tw: 入口裡第一次出現一個窗戶與長椅的圖案牌。
+  image_prompt_en: Original warm Japanese adult editorial watercolor with pencil, readable silhouettes and
+    realistic adult proportions. Single wide 16:9 moment, no lettering, captions, logos or watermarks unless
+    specifically required. This is a fictional community performance hall with flat stone entry, windowed
+    foyer and a separate recital room. Ken is a young Japanese adult man with short dark hair, an olive work
+    jacket, dark straight trousers, brown walking shoes and an amber backpack. Show exactly one friendly
+    sign depicting a window and a bench, no letters, safely on wall above head height. Shoes grounded in
+    entry. Keep the action, hands and required learning cues above the lower 42 percent. Show only the objects
+    explicitly introduced by this scene. Keep each standing or seated person firmly supported by the described
+    floor, step or chair, with natural shadows and attached limbs. Trace hands and feet against all surrounding
+    furniture. Do not let counters, floor, goods, chairs or other solid objects cut into bodies. When the
+    viewpoint naturally crops a limb, it runs to the outer image edge. No duplicate people or props.
+  continuity:
+    characters:
+    - ken
+    location: fictional performance hall
+    time: daytime
+    character_details:
+    - Ken is a young Japanese adult man with short dark hair, an olive work jacket, dark straight trousers,
+      brown walking shoes and an amber backpack.
+    location_details:
+    - Fictional single-story hall, distinct welcome foyer with window-side gray bench, room entrance visible
+      from foyer, two open rear seats in fixed row. A single unlettered sign with a window and bench graphic
+      appears from s02, no duplicate arrows.
+    carry_over:
+    - 入口裡第一次出現一個窗戶與長椅的圖案牌。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 入り口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いりぐちにえがひとつあります。
+    romaji: Iriguchi ni e ga hitotsu arimasu.
+    translation_zh_tw: 入口有一個圖案。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まどとながいいすのえです。
+    romaji: Mado to nagai isu no e desu.
+    translation_zh_tw: 畫的是窗戶與長椅。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: ホール
+      romaji: hōru
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: ケンはいすのえをみて、ホールにはいります。
+    romaji: Ken wa isu no e o mite, hōru ni hairimasu.
+    translation_zh_tw: 健看著椅子圖案，走進廳裡。
+- id: s03
+  image: images/0778/s03.webp
+  visual_zh_tw: 健一邊看窗戶，一邊在平坦走道上前進。
+  image_prompt_en: Original warm Japanese adult editorial watercolor with pencil, readable silhouettes and
+    realistic adult proportions. Single wide 16:9 moment, no lettering, captions, logos or watermarks unless
+    specifically required. This is a fictional community performance hall with flat stone entry, windowed
+    foyer and a separate recital room. Ken is a young Japanese adult man with short dark hair, an olive work
+    jacket, dark straight trousers, brown walking shoes and an amber backpack. Window visible down foyer;
+    Ken indoors walking safely toward it and glancing at it with upright posture. Camera stays behind him
+    until the niche. Keep the action, hands and required learning cues above the lower 42 percent. Show only
+    the objects explicitly introduced by this scene. Keep each standing or seated person firmly supported
+    by the described floor, step or chair, with natural shadows and attached limbs. Trace hands and feet
+    against all surrounding furniture. Do not let counters, floor, goods, chairs or other solid objects cut
+    into bodies. When the viewpoint naturally crops a limb, it runs to the outer image edge. No duplicate
+    people or props.
+  continuity:
+    characters:
+    - ken
+    location: fictional performance hall
+    time: daytime
+    character_details:
+    - Ken is a young Japanese adult man with short dark hair, an olive work jacket, dark straight trousers,
+      brown walking shoes and an amber backpack.
+    location_details:
+    - Fictional single-story hall, distinct welcome foyer with window-side gray bench, room entrance visible
+      from foyer, two open rear seats in fixed row. A single unlettered sign with a window and bench graphic
+      appears from s02, no duplicate arrows.
+    carry_over:
+    - 健一邊看窗戶，一邊在平坦走道上前進。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ホール
+      romaji: Hōru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: 通路
+      romaji: tsūro
+      reading: つうろ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ホールのなかにながいつうろがあります。
+    romaji: Hōru no naka ni nagai tsūro ga arimasu.
+    translation_zh_tw: 表演廳裡有一條長走道。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ながら、
+      romaji: minagara,
+      reading: みながら
+      space_after: true
+    - text: 通路
+      romaji: tsūro
+      reading: つうろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ケンはまどをみながら、つうろをあるきます。
+    romaji: Ken wa mado o minagara, tsūro o arukimasu.
+    translation_zh_tw: 健一邊看窗戶，一邊沿走道走。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: まどのちかくまできました。
+    romaji: Mado no chikaku made kimashita.
+    translation_zh_tw: 他走到窗戶附近了。
+- id: s04
+  image: images/0778/s04.webp
+  visual_zh_tw: 窗邊長椅第一次看清，健站在長椅側前方。
+  image_prompt_en: Original warm Japanese adult editorial watercolor with pencil, readable silhouettes and
+    realistic adult proportions. Single wide 16:9 moment, no lettering, captions, logos or watermarks unless
+    specifically required. This is a fictional community performance hall with flat stone entry, windowed
+    foyer and a separate recital room. Ken is a young Japanese adult man with short dark hair, an olive work
+    jacket, dark straight trousers, brown walking shoes and an amber backpack. Reveal one gray bench below
+    foyer window, Ken stands clearly beside rather than inside it. Interior hall door remains visible down
+    short passage. Keep the action, hands and required learning cues above the lower 42 percent. Show only
+    the objects explicitly introduced by this scene. Keep each standing or seated person firmly supported
+    by the described floor, step or chair, with natural shadows and attached limbs. Trace hands and feet
+    against all surrounding furniture. Do not let counters, floor, goods, chairs or other solid objects cut
+    into bodies. When the viewpoint naturally crops a limb, it runs to the outer image edge. No duplicate
+    people or props.
+  continuity:
+    characters:
+    - ken
+    location: fictional performance hall
+    time: daytime
+    character_details:
+    - Ken is a young Japanese adult man with short dark hair, an olive work jacket, dark straight trousers,
+      brown walking shoes and an amber backpack.
+    location_details:
+    - Fictional single-story hall, distinct welcome foyer with window-side gray bench, room entrance visible
+      from foyer, two open rear seats in fixed row. A single unlettered sign with a window and bench graphic
+      appears from s02, no duplicate arrows.
+    carry_over:
+    - 窗邊長椅第一次看清，健站在長椅側前方。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まどのしたにながいいすがあります。
+    romaji: Mado no shita ni nagai isu ga arimasu.
+    translation_zh_tw: 窗戶下面有張長椅。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 入り口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: いりぐちのえとおなじいすです。
+    romaji: Iriguchi no e to onaji isu desu.
+    translation_zh_tw: 和入口畫的是同樣的椅子。
+  - id: s04-l03
+    speaker: ken
+    spans:
+    - text: ここで
+      romaji: Kokode
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: ここでまちます。
+    romaji: Kokode machimasu.
+    translation_zh_tw: 我在這裡等。
+- id: s05
+  image: images/0778/s05.webp
+  visual_zh_tw: 健在窗邊長椅坐下，留空的旁側與通道路徑清楚。
+  image_prompt_en: Original warm Japanese adult editorial watercolor with pencil, readable silhouettes and
+    realistic adult proportions. Single wide 16:9 moment, no lettering, captions, logos or watermarks unless
+    specifically required. This is a fictional community performance hall with flat stone entry, windowed
+    foyer and a separate recital room. Ken is a young Japanese adult man with short dark hair, an olive work
+    jacket, dark straight trousers, brown walking shoes and an amber backpack. Ken rests on the bench, grounded
+    feet and amber backpack on lap. Open foyer exit is fully visible and clear of belongings. Keep the action,
+    hands and required learning cues above the lower 42 percent. Show only the objects explicitly introduced
+    by this scene. Keep each standing or seated person firmly supported by the described floor, step or chair,
+    with natural shadows and attached limbs. Trace hands and feet against all surrounding furniture. Do not
+    let counters, floor, goods, chairs or other solid objects cut into bodies. When the viewpoint naturally
+    crops a limb, it runs to the outer image edge. No duplicate people or props.
+  continuity:
+    characters:
+    - ken
+    location: fictional performance hall
+    time: daytime
+    character_details:
+    - Ken is a young Japanese adult man with short dark hair, an olive work jacket, dark straight trousers,
+      brown walking shoes and an amber backpack.
+    location_details:
+    - Fictional single-story hall, distinct welcome foyer with window-side gray bench, room entrance visible
+      from foyer, two open rear seats in fixed row. A single unlettered sign with a window and bench graphic
+      appears from s02, no duplicate arrows.
+    carry_over:
+    - 健在窗邊長椅坐下，留空的旁側與通道路徑清楚。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: ケンはながいいすにすわります。
+    romaji: Ken wa nagai isu ni suwarimasu.
+    translation_zh_tw: 健坐到長椅上。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 座った
+      romaji: Suwatta
+      reading: すわった
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 入り口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: すわったところからいりぐちがみえます。
+    romaji: Suwatta tokoro kara iriguchi ga miemasu.
+    translation_zh_tw: 坐在這裡看得到入口。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 通路
+      romaji: Tsūro
+      reading: つうろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ながら、
+      romaji: minagara,
+      reading: みながら
+      space_after: true
+    - text: 友だち
+      romaji: tomodachi
+      reading: ともだち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: つうろをみながら、ともだちをまちます。
+    romaji: Tsūro o minagara, tomodachi o machimasu.
+    translation_zh_tw: 他一邊看走道，一邊等朋友。
+- id: s06
+  image: images/0778/s06.webp
+  visual_zh_tw: 朋友從入口走來，健站起來揮手。
+  image_prompt_en: Original warm Japanese adult editorial watercolor with pencil, readable silhouettes and
+    realistic adult proportions. Single wide 16:9 moment, no lettering, captions, logos or watermarks unless
+    specifically required. This is a fictional community performance hall with flat stone entry, windowed
+    foyer and a separate recital room. Ken is a young Japanese adult man with short dark hair, an olive work
+    jacket, dark straight trousers, brown walking shoes and an amber backpack. The visitor is Ken’s Japanese
+    adult friend with a short black haircut, navy cardigan, cream shirt, gray slacks and canvas shoes. Single
+    adult friend arrives by public door. Ken stands safely clear of bench and waves exactly one hand, feet
+    supported. Keep the action, hands and required learning cues above the lower 42 percent. Show only the
+    objects explicitly introduced by this scene. Keep each standing or seated person firmly supported by
+    the described floor, step or chair, with natural shadows and attached limbs. Trace hands and feet against
+    all surrounding furniture. Do not let counters, floor, goods, chairs or other solid objects cut into
+    bodies. When the viewpoint naturally crops a limb, it runs to the outer image edge. No duplicate people
+    or props.
+  continuity:
+    characters:
+    - ken
+    - friend
+    location: fictional performance hall
+    time: daytime
+    character_details:
+    - Ken is a young Japanese adult man with short dark hair, an olive work jacket, dark straight trousers,
+      brown walking shoes and an amber backpack.
+    - The visitor is Ken’s Japanese adult friend with a short black haircut, navy cardigan, cream shirt,
+      gray slacks and canvas shoes.
+    location_details:
+    - Fictional single-story hall, distinct welcome foyer with window-side gray bench, room entrance visible
+      from foyer, two open rear seats in fixed row. A single unlettered sign with a window and bench graphic
+      appears from s02, no duplicate arrows.
+    carry_over:
+    - 朋友從入口走來，健站起來揮手。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 友だち
+      romaji: Tomodachi
+      reading: ともだち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 通路
+      romaji: tsūro
+      reading: つうろ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ともだちがつうろからきました。
+    romaji: Tomodachi ga tsūro kara kimashita.
+    translation_zh_tw: 朋友沿走道過來了。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 立って、
+      romaji: tatte,
+      reading: たって
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 上げます。
+      romaji: agemasu.
+      reading: あげます
+    spoken: ケンはたって、てをあげます。
+    romaji: Ken wa tatte, te o agemasu.
+    translation_zh_tw: 健站起來，抬手打招呼。
+  - id: s06-l03
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きましょう。
+      romaji: ikimashō.
+      reading: いきましょう
+    spoken: ここからせきへいきましょう。
+    romaji: Koko kara seki e ikimashō.
+    translation_zh_tw: 我們從這裡去座位吧。
+- id: s07
+  image: images/0778/s07.webp
+  visual_zh_tw: 兩人一起沿空走道往後排，首次看見兩個並排空位。
+  image_prompt_en: Original warm Japanese adult editorial watercolor with pencil, readable silhouettes and
+    realistic adult proportions. Single wide 16:9 moment, no lettering, captions, logos or watermarks unless
+    specifically required. This is a fictional community performance hall with flat stone entry, windowed
+    foyer and a separate recital room. Ken is a young Japanese adult man with short dark hair, an olive work
+    jacket, dark straight trousers, brown walking shoes and an amber backpack. The visitor is Ken’s Japanese
+    adult friend with a short black haircut, navy cardigan, cream shirt, gray slacks and canvas shoes. Two
+    friends walk into main room through open entrance. The two empty rear seats are established first here,
+    with walkable clearance. Keep the action, hands and required learning cues above the lower 42 percent.
+    Show only the objects explicitly introduced by this scene. Keep each standing or seated person firmly
+    supported by the described floor, step or chair, with natural shadows and attached limbs. Trace hands
+    and feet against all surrounding furniture. Do not let counters, floor, goods, chairs or other solid
+    objects cut into bodies. When the viewpoint naturally crops a limb, it runs to the outer image edge.
+    No duplicate people or props.
+  continuity:
+    characters:
+    - ken
+    - friend
+    location: fictional performance hall
+    time: daytime
+    character_details:
+    - Ken is a young Japanese adult man with short dark hair, an olive work jacket, dark straight trousers,
+      brown walking shoes and an amber backpack.
+    - The visitor is Ken’s Japanese adult friend with a short black haircut, navy cardigan, cream shirt,
+      gray slacks and canvas shoes.
+    location_details:
+    - Fictional single-story hall, distinct welcome foyer with window-side gray bench, room entrance visible
+      from foyer, two open rear seats in fixed row. A single unlettered sign with a window and bench graphic
+      appears from s02, no duplicate arrows.
+    carry_over:
+    - 兩人一起沿空走道往後排，首次看見兩個並排空位。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 通路
+      romaji: tsūro
+      reading: つうろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ふたりはつうろをあるきます。
+    romaji: Futari wa tsūro o arukimasu.
+    translation_zh_tw: 兩人沿走道走。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: ホール
+      romaji: Hōru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 後ろ
+      romaji: ushiro
+      reading: うしろ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 空いて
+      romaji: aite
+      reading: あいて
+      space_after: true
+    - text: いる
+      romaji: iru
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ホールのうしろにあいているせきがふたつあります。
+    romaji: Hōru no ushiro ni aite iru seki ga futatsu arimasu.
+    translation_zh_tw: 表演廳後方有兩個空位。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ケンはみぎのせきをみます。
+    romaji: Ken wa migi no seki o mimasu.
+    translation_zh_tw: 健看著右邊的位子。
+- id: s08
+  image: images/0778/s08.webp
+  visual_zh_tw: 兩人坐在後排，看著前方。
+  image_prompt_en: Original warm Japanese adult editorial watercolor with pencil, readable silhouettes and
+    realistic adult proportions. Single wide 16:9 moment, no lettering, captions, logos or watermarks unless
+    specifically required. This is a fictional community performance hall with flat stone entry, windowed
+    foyer and a separate recital room. Ken is a young Japanese adult man with short dark hair, an olive work
+    jacket, dark straight trousers, brown walking shoes and an amber backpack. The visitor is Ken’s Japanese
+    adult friend with a short black haircut, navy cardigan, cream shirt, gray slacks and canvas shoes. Both
+    seated with grounded shoes and full seat support in the last row. Only clear aisle and forward view in
+    this framing. Keep the action, hands and required learning cues above the lower 42 percent. Show only
+    the objects explicitly introduced by this scene. Keep each standing or seated person firmly supported
+    by the described floor, step or chair, with natural shadows and attached limbs. Trace hands and feet
+    against all surrounding furniture. Do not let counters, floor, goods, chairs or other solid objects cut
+    into bodies. When the viewpoint naturally crops a limb, it runs to the outer image edge. No duplicate
+    people or props.
+  continuity:
+    characters:
+    - ken
+    - friend
+    location: fictional performance hall
+    time: daytime
+    character_details:
+    - Ken is a young Japanese adult man with short dark hair, an olive work jacket, dark straight trousers,
+      brown walking shoes and an amber backpack.
+    - The visitor is Ken’s Japanese adult friend with a short black haircut, navy cardigan, cream shirt,
+      gray slacks and canvas shoes.
+    location_details:
+    - Fictional single-story hall, distinct welcome foyer with window-side gray bench, room entrance visible
+      from foyer, two open rear seats in fixed row. A single unlettered sign with a window and bench graphic
+      appears from s02, no duplicate arrows.
+    carry_over:
+    - 兩人坐在後排，看著前方。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 友だち
+      romaji: tomodachi
+      reading: ともだち
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 後ろ
+      romaji: ushiro
+      reading: うしろ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+    spoken: ケンとともだちはうしろのせきをつかいます。
+    romaji: Ken to tomodachi wa ushiro no seki o tsukaimasu.
+    translation_zh_tw: 健和朋友坐在後排。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 後ろ
+      romaji: ushiro
+      reading: うしろ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: いっしょ
+      romaji: issho
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ふたりはうしろのせきから、いっしょにまえをみます。
+    romaji: Futari wa ushiro no seki kara, issho ni mae o mimasu.
+    translation_zh_tw: 兩人在後排座位一起看向前方。
