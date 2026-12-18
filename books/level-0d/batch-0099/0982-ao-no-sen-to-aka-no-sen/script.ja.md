@@ -22,13 +22,13 @@
 
 ## s03
 
-青い（あおい）線（せん）の左（ひだり）にはライトがあって、右（みぎ）には電池（でんち）があります。
+青い（あおい）線（せん）は左（ひだり）の電池（でんち）から、ライトの方（ほう）へ行きます。（いきます）
 
-*Aoi sen no hidari ni wa raito ga atte, migi ni wa denchi ga arimasu.*
+*Aoi sen wa hidari no denchi kara, raito no hō e ikimasu.*
 
-赤い（あかい）線（せん）は電池（でんち）から、スイッチの方（ほう）へ行きます。（いきます）
+赤い（あかい）線（せん）はライトのそばから、スイッチの方（ほう）へ行きます。（いきます）
 
-*Akai sen wa denchi kara, suitchi no hō e ikimasu.*
+*Akai sen wa raito no soba kara, suitchi no hō e ikimasu.*
 
 ## s04
 
