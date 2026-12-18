@@ -76,6 +76,6 @@
 
 *Mae no raito, ushiro no ōkii tokoro, fukuro no nai ami.*
 
-ごみの車（くるま）が何（なん）をするか、絵（え）と車（くるま）を見て（みて）分かります。（わかります）
+ごみの車（くるま）が何（なに）をするか、絵（え）と車（くるま）を見て（みて）分かります。（わかります）
 
-*Gomi no kuruma ga nan o suru ka, e to kuruma o mite wakarimasu.*
+*Gomi no kuruma ga nani o suru ka, e to kuruma o mite wakarimasu.*

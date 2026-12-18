@@ -26,9 +26,9 @@
 
 *Fukuro o oku mae ni, fukuro no ue o mimasu.*
 
-袋（ふくろ）の口（くち）が少し（すこし）開いて（ひらいて）います。ケンは口（くち）を閉めます。（しめます）
+袋（ふくろ）の口（くち）が少し（すこし）開いて（あいて）います。ケンは口（くち）を閉めます。（しめます）
 
-*Fukuro no kuchi ga sukoshi hiraite imasu. Ken wa kuchi o shimemasu.*
+*Fukuro no kuchi ga sukoshi aite imasu. Ken wa kuchi o shimemasu.*
 
 ## s04
 

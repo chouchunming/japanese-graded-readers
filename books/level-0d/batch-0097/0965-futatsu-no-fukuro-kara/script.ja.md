@@ -2,13 +2,13 @@
 
 ## s01
 
-店（みせ）の人（ひと）が二つ（ふたつ）の袋（ふくろ）と小さい（ちいさい）箱（ばこ）を持って（もって）来ます。（きます）
+店（みせ）の人（ひと）が二つ（ふたつ）の袋（ふくろ）と小さい（ちいさい）箱（はこ）を持って（もって）来ます。（きます）
 
-*Mise no hito ga futatsu no fukuro to chiisai bako o motte kimasu.*
+*Mise no hito ga futatsu no fukuro to chiisai hako o motte kimasu.*
 
-箱（ばこ）の中（なか）には、店（みせ）で出た（でた）小さい（ちいさい）紙（かみ）のごみがあります。
+箱（はこ）の中（なか）には、店（みせ）で出た（でた）小さい（ちいさい）紙（かみ）のごみがあります。
 
-*Bako no naka ni wa, mise de deta chiisai kami no gomi ga arimasu.*
+*Hako no naka ni wa, mise de deta chiisai kami no gomi ga arimasu.*
 
 ## s02
 
@@ -84,6 +84,6 @@
 
 *Aoi hi made, kono fukuro o mise no naka ni okimasu.*
 
-青い（あおい）袋（ふくろ）の中（なか）には何（なん）も入って（はいって）いません。
+青い（あおい）袋（ふくろ）の中（なか）には何（なに）も入って（はいって）いません。
 
-*Aoi fukuro no naka ni wa nan mo haitte imasen.*
+*Aoi fukuro no naka ni wa nani mo haitte imasen.*

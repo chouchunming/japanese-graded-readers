@@ -48,7 +48,7 @@
 
 少し（すこし）すると、大きい（おおきい）音（おと）がして、それから音（おと）が小さく（ちいさく）なります。
 
-*Sukoshi suruto, ōkii oto ga shite, sore kara oto ga chiisaku narimasu.*
+*Sukoshi suru to, ōkii oto ga shite, sore kara oto ga chiisaku narimasu.*
 
 ## s06
 
