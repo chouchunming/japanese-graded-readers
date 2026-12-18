@@ -1,0 +1,1024 @@
+schema_version: 3
+id: 0987
+batch: batch-0099
+level: 0D
+slug: kuroi-raito-to-shiroi-raito
+title: 黒い ライトと 白い ライト
+summary_zh_tw: 鄰居請畫面外的人幫忙找照書用的小燈。看見黑色小燈能照亮桌面，她推測它放到床邊也會好用。
+speakers:
+- narrator
+vocabulary:
+- surface: 電気
+  reading: でんき
+  lemma: 電気
+  romaji: denki
+  spans:
+  - text: 電気
+    romaji: denki
+    reading: でんき
+  translation_zh_tw: 電
+  scene_id: s08
+- surface: スイッチ
+  reading: スイッチ
+  lemma: スイッチ
+  romaji: suitchi
+  spans:
+  - text: スイッチ
+    romaji: suitchi
+  translation_zh_tw: 開關
+  scene_id: s03
+- surface: 電池
+  reading: でんち
+  lemma: 電池
+  romaji: denchi
+  spans:
+  - text: 電池
+    romaji: denchi
+    reading: でんち
+  translation_zh_tw: 電池
+  scene_id: s03
+- surface: 光
+  reading: ひかり
+  lemma: 光
+  romaji: hikari
+  spans:
+  - text: 光
+    romaji: hikari
+    reading: ひかり
+  translation_zh_tw: 光
+  scene_id: s05
+- surface: つきます
+  reading: つきます
+  lemma: つく
+  romaji: tsukimasu
+  spans:
+  - text: つきます
+    romaji: tsukimasu
+  translation_zh_tw: 亮起
+  scene_id: s04
+lexical_exceptions:
+- lemma: 光
+  reason: 黑燈照亮桌面與床頭的書，白燈在未開啟時沒有光束。
+  supporting_scene_ids:
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 読める
+  reason: 黑燈照亮桌面與床頭翻開的書頁，因此可以讀書。
+  supporting_scene_ids:
+  - s05
+  - s08
+- lemma: つく
+  reason: 黑燈扳下開關即亮，拿到床邊仍保持亮著。
+  supporting_scene_ids:
+  - s04
+  - s07
+scenes:
+- id: s01
+  image: images/0987/s01.webp
+  visual_zh_tw: 鄰居在暗下來的房間裡找小燈。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Home at dusk, dry oak table, one
+    black working and one white intentionally switched-off intact battery lantern. Neighbor is only visible person,
+    requests directed out of frame. Paperback, bedside table and easy-to-operate exterior switch. Never open housing.
+    The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+    dark trousers. Neighbor on clear wooden floor beside book table, dusk at closed window, two intact battery lanterns
+    at far side, both off. Show only the stated cast. Standing figures stand with connected feet planted on the
+    clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with physically
+    plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces
+    and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative
+    text.
+  continuity:
+    characters: &id001
+    - neighbor
+    location: home
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Home at dusk, dry oak table, one black working and one white intentionally switched-off intact battery lantern.
+      Neighbor is only visible person, requests directed out of frame. Paperback, bedside table and easy-to-operate
+      exterior switch. Never open housing.
+    carry_over:
+    - 鄰居在暗下來的房間裡找小燈。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 夜、
+      romaji: Yoru,
+      reading: よる
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 暗く
+      romaji: kuraku
+      reading: くらく
+      space_after: true
+    - text: なります。
+      romaji: narimasu.
+    spoken: よる、へやのなかがすこしくらくなります。
+    romaji: Yoru, heya no naka ga sukoshi kuraku narimasu.
+    translation_zh_tw: 傍晚，房裡暗了一些。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 近く
+      romaji: Chikaku
+      reading: ちかく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読む
+      romaji: yomu
+      reading: よむ
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: ライト
+      romaji: raito
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 探します。
+      romaji: sagashimasu.
+      reading: さがします
+    spoken: ちかくのいえのひとは、ほんをよむちいさいライトをさがします。
+    romaji: Chikaku no ie no hito wa, hon o yomu chiisai raito o sagashimasu.
+    translation_zh_tw: 鄰居在找一盞能看書的小燈。
+- id: s02
+  image: images/0987/s02.webp
+  visual_zh_tw: 鄰居向畫外詢問桌上的黑燈和白燈。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Home at dusk, dry oak table, one
+    black working and one white intentionally switched-off intact battery lantern. Neighbor is only visible person,
+    requests directed out of frame. Paperback, bedside table and easy-to-operate exterior switch. Never open housing.
+    The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+    dark trousers. Grounded neighbor gestures to two different intact lanterns and looks to implied helper outside
+    frame, no stray limbs. Show only the stated cast. Standing figures stand with connected feet planted on the
+    clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with physically
+    plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces
+    and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative
+    text.
+  continuity:
+    characters: *id001
+    location: home
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Home at dusk, dry oak table, one black working and one white intentionally switched-off intact battery lantern.
+      Neighbor is only visible person, requests directed out of frame. Paperback, bedside table and easy-to-operate
+      exterior switch. Never open housing.
+    carry_over:
+    - 鄰居向畫外詢問桌上的黑燈和白燈。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: あの、
+      romaji: Ano,
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: ライト
+      romaji: raito
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 黒い
+      romaji: kuroi
+      reading: くろい
+      space_after: true
+    - text: ライト
+      romaji: raito
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: あの、つくえにしろいライトとくろいライトがありますか。
+    romaji: Ano, tsukue ni shiroi raito to kuroi raito ga arimasu ka.
+    translation_zh_tw: 請問桌上是不是有一盞白燈和一盞黑燈？
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 目
+      romaji: Me
+      reading: め
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 暗い
+      romaji: kurai
+      reading: くらい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: ライト
+      romaji: Raito
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見える
+      romaji: mieru
+      reading: みえる
+      space_after: true
+    - text: でしょう。
+      romaji: deshō.
+    spoken: めのまえがくらいです。ライトがあると、ほんがみえるでしょう。
+    romaji: Me no mae ga kurai desu. Raito ga aru to, hon ga mieru deshō.
+    translation_zh_tw: 眼前有點暗。有燈的話，應該就看得見書。
+- id: s03
+  image: images/0987/s03.webp
+  visual_zh_tw: 桌上兩盞燈各有一個外側開關。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Home at dusk, dry oak table, one
+    black working and one white intentionally switched-off intact battery lantern. Neighbor is only visible person,
+    requests directed out of frame. Paperback, bedside table and easy-to-operate exterior switch. Never open housing.
+    The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+    dark trousers. Same room, neighbor at table looks down at two intact lanterns; bold obvious external switches
+    and closed housing, no wiring. Show only the stated cast. Standing figures stand with connected feet planted
+    on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text.
+  continuity:
+    characters: *id001
+    location: home
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Home at dusk, dry oak table, one black working and one white intentionally switched-off intact battery lantern.
+      Neighbor is only visible person, requests directed out of frame. Paperback, bedside table and easy-to-operate
+      exterior switch. Never open housing.
+    carry_over:
+    - 桌上兩盞燈各有一個外側開關。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: ライト
+      romaji: raito
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 黒い
+      romaji: kuroi
+      reading: くろい
+      space_after: true
+    - text: ライト
+      romaji: raito
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえのうえには、しろいライトとくろいライトがあります。
+    romaji: Tsukue no ue ni wa, shiroi raito to kuroi raito ga arimasu.
+    translation_zh_tw: 桌上有一盞白燈和一盞黑燈。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: ライト
+      romaji: raito
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 黒い
+      romaji: kuroi
+      reading: くろい
+      space_after: true
+    - text: ライト
+      romaji: raito
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 電池
+      romaji: denchi
+      reading: でんち
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+      space_after: true
+    - text: 外
+      romaji: Soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: スイッチ
+      romaji: suitchi
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しろいライトもくろいライトもでんちでつかいます。そとにスイッチがあります。
+    romaji: Shiroi raito mo kuroi raito mo denchi de tsukaimasu. Soto ni suitchi ga arimasu.
+    translation_zh_tw: 兩盞都是電池燈，開關在外側。
+- id: s04
+  image: images/0987/s04.webp
+  visual_zh_tw: 鄰居打開黑燈，和畫外的人一起看桌面變亮。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Home at dusk, dry oak table, one
+    black working and one white intentionally switched-off intact battery lantern. Neighbor is only visible person,
+    requests directed out of frame. Paperback, bedside table and easy-to-operate exterior switch. Never open housing.
+    The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+    dark trousers. Neighbor's sightline to offscreen helper while her hand works only black lantern exterior switch,
+    lamp creates soft small pool on table. Show only the stated cast. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: home
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Home at dusk, dry oak table, one black working and one white intentionally switched-off intact battery lantern.
+      Neighbor is only visible person, requests directed out of frame. Paperback, bedside table and easy-to-operate
+      exterior switch. Never open housing.
+    carry_over:
+    - 鄰居打開黑燈，和畫外的人一起看桌面變亮。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 黒い
+      romaji: Kuroi
+      reading: くろい
+      space_after: true
+    - text: スイッチ
+      romaji: suitchi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: する
+      romaji: suru
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 黒い
+      romaji: kuroi
+      reading: くろい
+      space_after: true
+    - text: ライト
+      romaji: raito
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: つきます。
+      romaji: tsukimasu.
+    spoken: くろいスイッチをしたにすると、くろいライトがつきます。
+    romaji: Kuroi suitchi o shita ni suru to, kuroi raito ga tsukimasu.
+    translation_zh_tw: 把黑色開關扳下去，黑燈就亮了。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: あ、
+      romaji: A,
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 明るく
+      romaji: akaruku
+      reading: あかるく
+      space_after: true
+    - text: なりました。
+      romaji: narimashita.
+      space_after: true
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます
+      romaji: miemasu
+      reading: みえます
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: あ、つくえがあかるくなりました。ここのほんがみえますか。
+    romaji: A, tsukue ga akaruku narimashita. Koko no hon ga miemasu ka.
+    translation_zh_tw: 啊，桌面變亮了。看得到這本書嗎？
+- id: s05
+  image: images/0987/s05.webp
+  visual_zh_tw: 她把書移進黑燈照亮的範圍，確認字看得見。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Home at dusk, dry oak table, one
+    black working and one white intentionally switched-off intact battery lantern. Neighbor is only visible person,
+    requests directed out of frame. Paperback, bedside table and easy-to-operate exterior switch. Never open housing.
+    The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+    dark trousers. Grounded neighbor sets open paperback in black battery lantern pool of light, white lantern remains
+    off, no lettering legibility needed. Show only the stated cast. Standing figures stand with connected feet planted
+    on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text.
+  continuity:
+    characters: *id001
+    location: home
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Home at dusk, dry oak table, one black working and one white intentionally switched-off intact battery lantern.
+      Neighbor is only visible person, requests directed out of frame. Paperback, bedside table and easy-to-operate
+      exterior switch. Never open housing.
+    carry_over:
+    - 她把書移進黑燈照亮的範圍，確認字看得見。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 黒い
+      romaji: Kuroi
+      reading: くろい
+      space_after: true
+    - text: ライト
+      romaji: raito
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 光
+      romaji: hikari
+      reading: ひかり
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 来て
+      romaji: kite
+      reading: きて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: くろいライトのひかりは、つくえのほんまできています。
+    romaji: Kuroi raito no hikari wa, tsukue no hon made kite imasu.
+    translation_zh_tw: 黑燈的光照到桌上的書。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: ライト
+      romaji: raito
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 明るい
+      romaji: akarui
+      reading: あかるい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: だから、
+      romaji: Dakara,
+      space_after: true
+    - text: ベッド
+      romaji: beddo
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 読める
+      romaji: yomeru
+      reading: よめる
+      space_after: true
+    - text: でしょう。
+      romaji: deshō.
+    spoken: このライトはあかるいです。だから、ベッドでもほんがよめるでしょう。
+    romaji: Kono raito wa akarui desu. Dakara, beddo de mo hon ga yomeru deshō.
+    translation_zh_tw: 這盞燈夠亮，放到床邊應該也能看書。
+- id: s06
+  image: images/0987/s06.webp
+  visual_zh_tw: 鄰居謝謝畫外幫忙的人，拿走黑燈。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Home at dusk, dry oak table, one
+    black working and one white intentionally switched-off intact battery lantern. Neighbor is only visible person,
+    requests directed out of frame. Paperback, bedside table and easy-to-operate exterior switch. Never open housing.
+    The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+    dark trousers. Neighbor holds one rigid black lantern by its intended handle with one connected hand and paperback
+    in other, thanks offscreen helper from a clear walkway. Show only the stated cast. Standing figures stand with
+    connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: home
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Home at dusk, dry oak table, one black working and one white intentionally switched-off intact battery lantern.
+      Neighbor is only visible person, requests directed out of frame. Paperback, bedside table and easy-to-operate
+      exterior switch. Never open housing.
+    carry_over:
+    - 鄰居謝謝畫外幫忙的人，拿走黑燈。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ありがとう
+      romaji: Arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+      space_after: true
+    - text: 黒い
+      romaji: Kuroi
+      reading: くろい
+      space_after: true
+    - text: ライト
+      romaji: raito
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ありがとうございます。くろいライトとほんをもっていきます。
+    romaji: Arigatō gozaimasu. Kuroi raito to hon o motte ikimasu.
+    translation_zh_tw: 謝謝。我把黑燈和書拿過去。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 光
+      romaji: Hikari
+      reading: ひかり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: ので、
+      romaji: node,
+      space_after: true
+    - text: ベッド
+      romaji: beddo
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: ひかりがあるので、ベッドのそばのつくえまでみえます。
+    romaji: Hikari ga aru node, beddo no soba no tsukue made miemasu.
+    translation_zh_tw: 有燈光照著，床邊的小桌也看得見。
+- id: s07
+  image: images/0987/s07.webp
+  visual_zh_tw: 黑燈放在床頭桌，鄰居坐下打開書。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Home at dusk, dry oak table, one
+    black working and one white intentionally switched-off intact battery lantern. Neighbor is only visible person,
+    requests directed out of frame. Paperback, bedside table and easy-to-operate exterior switch. Never open housing.
+    The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+    dark trousers. Neighbor seated stably on bed edge, both feet flat, intact black battery lamp on separate bedside
+    table lights open book. Show only the stated cast. Standing figures stand with connected feet planted on the
+    clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with physically
+    plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces
+    and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative
+    text.
+  continuity:
+    characters: *id001
+    location: home
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Home at dusk, dry oak table, one black working and one white intentionally switched-off intact battery lantern.
+      Neighbor is only visible person, requests directed out of frame. Paperback, bedside table and easy-to-operate
+      exterior switch. Never open housing.
+    carry_over:
+    - 黑燈放在床頭桌，鄰居坐下打開書。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ベッド
+      romaji: Beddo
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ライト
+      romaji: raito
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 置く
+      romaji: oku
+      reading: おく
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 明るく
+      romaji: akaruku
+      reading: あかるく
+      space_after: true
+    - text: なります。
+      romaji: narimasu.
+    spoken: ベッドのそばにライトをおくと、ほんのうえがあかるくなります。
+    romaji: Beddo no soba ni raito o oku to, hon no ue ga akaruku narimasu.
+    translation_zh_tw: 一把小燈放到床邊，光就照到書上。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 黒い
+      romaji: Kuroi
+      reading: くろい
+      space_after: true
+    - text: ライト
+      romaji: raito
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: ついて
+      romaji: tsuite
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: つくえのうえとおなじです。くろいライトはここでもついています。
+    romaji: Tsukue no ue to onaji desu. Kuroi raito wa koko de mo tsuite imasu.
+    translation_zh_tw: 和放在桌上一樣，黑燈在這裡也亮著。
+- id: s08
+  image: images/0987/s08.webp
+  visual_zh_tw: 鄰居坐在床沿看書，床頭桌亮著，白燈仍在房間另一側。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Home at dusk, dry oak table, one
+    black working and one white intentionally switched-off intact battery lantern. Neighbor is only visible person,
+    requests directed out of frame. Paperback, bedside table and easy-to-operate exterior switch. Never open housing.
+    The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+    dark trousers. Wide closing, neighbor sitting with grounded feet reading, black lantern lit on bedside table,
+    white unlit lantern distant at old table. Show only the stated cast. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: home
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Home at dusk, dry oak table, one black working and one white intentionally switched-off intact battery lantern.
+      Neighbor is only visible person, requests directed out of frame. Paperback, bedside table and easy-to-operate
+      exterior switch. Never open housing.
+    carry_over:
+    - 鄰居坐在床沿看書，床頭桌亮著，白燈仍在房間另一側。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 電気
+      romaji: denki
+      reading: でんき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 光
+      romaji: hikari
+      reading: ひかり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: ので、
+      romaji: node,
+      space_after: true
+    - text: ゆっくり
+      romaji: yukkuri
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読めます。
+      romaji: yomemasu.
+      reading: よめます
+    spoken: ここではでんきのひかりがあるので、ゆっくりほんをよめます。
+    romaji: Koko de wa denki no hikari ga aru node, yukkuri hon o yomemasu.
+    translation_zh_tw: 這裡有燈照著，她可以慢慢看書。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: ライト
+      romaji: raito
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置いて、
+      romaji: oite,
+      reading: おいて
+      space_after: true
+    - text: 黒い
+      romaji: kuroi
+      reading: くろい
+      space_after: true
+    - text: ライト
+      romaji: raito
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ベッド
+      romaji: beddo
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+    spoken: しろいライトはつくえにおいて、くろいライトはベッドでつかいます。
+    romaji: Shiroi raito wa tsukue ni oite, kuroi raito wa beddo de tsukaimasu.
+    translation_zh_tw: 白燈留在原來的桌上，黑燈放床邊用。

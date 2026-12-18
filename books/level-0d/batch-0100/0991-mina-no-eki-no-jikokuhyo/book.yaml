@@ -1,0 +1,1005 @@
+schema_version: 3
+id: 0991
+batch: batch-0100
+level: 0D
+slug: mina-no-eki-no-jikokuhyo
+title: ミナの 駅の 時刻表
+summary_zh_tw: 米娜第一次在這座虛構車站認出時刻表。她比較時刻表和車站時鐘，確認還要等多久才出發。
+speakers:
+- narrator
+vocabulary:
+- surface: 時刻表
+  reading: じこくひょう
+  lemma: 時刻表
+  romaji: jikokuhyō
+  spans:
+  - text: 時刻表
+    romaji: jikokuhyō
+    reading: じこくひょう
+  translation_zh_tw: 時刻表
+  scene_id: s02
+- surface: 電車
+  reading: でんしゃ
+  lemma: 電車
+  romaji: densha
+  spans:
+  - text: 電車
+    romaji: densha
+    reading: でんしゃ
+  translation_zh_tw: 列車
+  scene_id: s02
+- surface: 時計
+  reading: とけい
+  lemma: 時計
+  romaji: tokei
+  spans:
+  - text: 時計
+    romaji: tokei
+    reading: とけい
+  translation_zh_tw: 時鐘
+  scene_id: s01
+- surface: 待ちます
+  reading: まちます
+  lemma: 待つ
+  romaji: machimasu
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+  translation_zh_tw: 等候
+  scene_id: s05
+lexical_exceptions:
+- lemma: 時
+  reason: 站鐘指向十點整。
+  supporting_scene_ids:
+  - s04
+- lemma: 十時十分
+  reason: 藍線首班時間與月台時鐘互相對照。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+  - s07
+- lemma: 十時四十分
+  reason: 時刻表第二列清楚列出稍晚班次。
+  supporting_scene_ids:
+  - s03
+  - s05
+- lemma: 開く
+  reason: 列車停妥後，車門打開，米娜從門口上車。
+  supporting_scene_ids:
+  - s07
+  - s08
+scenes:
+- id: s01
+  image: images/0991/s01.webp
+  visual_zh_tw: 米娜拿著車票走到虛構小站。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional Hoshikawa railway station,
+    quiet light oak lobby, only Mina shown. Large simple printed timetable has blue branch with next departure 10:10
+    and following 10:40; station clock progresses 10:00 to 10:10. No operator brands or connection to real schedules.
+    Platform action behind tactile edge strip. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown
+    hair, mustard cardigan, ivory top, navy trousers. Wide view, Mina approaches unbranded railway entrance holding
+    one plain ticket, level dry path and no other people. Show only the stated cast. Standing figures stand with
+    connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: &id001
+    - mina
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Fictional Hoshikawa railway station, quiet light oak lobby, only Mina shown. Large simple printed timetable
+      has blue branch with next departure 10:10 and following 10:40; station clock progresses 10:00 to 10:10. No
+      operator brands or connection to real schedules. Platform action behind tactile edge strip.
+    carry_over:
+    - 米娜拿著車票走到虛構小站。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 朝、
+      romaji: Asa,
+      reading: あさ
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: あさ、ミナはきっぷをもって、ちいさいえきにきます。
+    romaji: Asa, Mina wa kippu o motte, chiisai eki ni kimasu.
+    translation_zh_tw: 早上，米娜拿著車票來到小站。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 駅
+      romaji: Eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: えきのなかにはおおきいとけいと、あおいえのあるかみがあります。
+    romaji: Eki no naka ni wa ōkii tokei to, aoi e no aru kami ga arimasu.
+    translation_zh_tw: 站裡有一座大時鐘和一張有藍色圖案的紙。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: その
+      romaji: sono
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ミナはそのかみのまえにいきます。
+    romaji: Mina wa sono kami no mae ni ikimasu.
+    translation_zh_tw: 米娜走到那張紙前。
+- id: s02
+  image: images/0991/s02.webp
+  visual_zh_tw: 米娜看著有電車圖和時間數字的看板。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional Hoshikawa railway station,
+    quiet light oak lobby, only Mina shown. Large simple printed timetable has blue branch with next departure 10:10
+    and following 10:40; station clock progresses 10:00 to 10:10. No operator brands or connection to real schedules.
+    Platform action behind tactile edge strip. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown
+    hair, mustard cardigan, ivory top, navy trousers. Mina visibly on lobby floor beside a simple board with one
+    blue train glyph and two large departure clock numerals, no other text. Show only the stated cast. Standing
+    figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported.
+    Show connected hands at the action, with physically plausible grips. Furniture and architecture never intersect
+    a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Fictional Hoshikawa railway station, quiet light oak lobby, only Mina shown. Large simple printed timetable
+      has blue branch with next departure 10:10 and following 10:40; station clock progresses 10:00 to 10:10. No
+      operator brands or connection to real schedules. Platform action behind tactile edge strip.
+    carry_over:
+    - 米娜看著有電車圖和時間數字的看板。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 紙
+      romaji: Kami
+      reading: かみ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: たくさん
+      romaji: takusan
+      space_after: true
+    - text: 書いて
+      romaji: kaite
+      reading: かいて
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: かみには、でんしゃのえとじかんがたくさんかいてあります。
+    romaji: Kami ni wa, densha no e to jikan ga takusan kaite arimasu.
+    translation_zh_tw: 紙上有列車圖案和好幾個時間。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 電車
+      romaji: Densha
+      reading: でんしゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 出る
+      romaji: deru
+      reading: でる
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 時刻表
+      romaji: jikokuhyō
+      reading: じこくひょう
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: いいます。
+      romaji: iimasu.
+    spoken: でんしゃがでるじかんのこのかみは、じこくひょうといいます。
+    romaji: Densha ga deru jikan no kono kami wa, jikokuhyō to iimasu.
+    translation_zh_tw: 這張寫著列車出發時間的紙叫做時刻表。
+- id: s03
+  image: images/0991/s03.webp
+  visual_zh_tw: 她在時刻表上找到十點十分和十點四十分。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional Hoshikawa railway station,
+    quiet light oak lobby, only Mina shown. Large simple printed timetable has blue branch with next departure 10:10
+    and following 10:40; station clock progresses 10:00 to 10:10. No operator brands or connection to real schedules.
+    Platform action behind tactile edge strip. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown
+    hair, mustard cardigan, ivory top, navy trousers. Medium-wide with Mina and timetable, display only exact short
+    numerals 10:10 and 10:40 next to blue rail icon. Show only the stated cast. Standing figures stand with connected
+    feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the
+    action, with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end
+    at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Fictional Hoshikawa railway station, quiet light oak lobby, only Mina shown. Large simple printed timetable
+      has blue branch with next departure 10:10 and following 10:40; station clock progresses 10:00 to 10:10. No
+      operator brands or connection to real schedules. Platform action behind tactile edge strip.
+    carry_over:
+    - 她在時刻表上找到十點十分和十點四十分。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 十時
+      romaji: jūji
+      reading: じゅうじ
+      space_after: true
+    - text: 十分
+      romaji: juppun
+      reading: じゅっぷん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 十時
+      romaji: jūji
+      reading: じゅうじ
+      space_after: true
+    - text: 四十分
+      romaji: yonjuppun
+      reading: よんじゅっぷん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見つけます。
+      romaji: mitsukemasu.
+      reading: みつけます
+    spoken: ミナはあおいえのみぎに、じゅうじじゅっぷんとじゅうじよんじゅっぷんをみつけます。
+    romaji: Mina wa aoi e no migi ni, jūji juppun to jūji yonjuppun o mitsukemasu.
+    translation_zh_tw: 米娜在藍色圖案右邊看到十點十分和十點四十分。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 出る
+      romaji: deru
+      reading: でる
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ふたつは、このえきからでるでんしゃのじかんです。
+    romaji: Futatsu wa, kono eki kara deru densha no jikan desu.
+    translation_zh_tw: 這是從這個站出發的兩班列車時間。
+- id: s04
+  image: images/0991/s04.webp
+  visual_zh_tw: 米娜確認牆上的時鐘現在指向十點整。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional Hoshikawa railway station,
+    quiet light oak lobby, only Mina shown. Large simple printed timetable has blue branch with next departure 10:10
+    and following 10:40; station clock progresses 10:00 to 10:10. No operator brands or connection to real schedules.
+    Platform action behind tactile edge strip. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown
+    hair, mustard cardigan, ivory top, navy trousers. Wide side view, Mina glances upward to station clock showing
+    10:00; separate timetable visible lower and to side. Show only the stated cast. Standing figures stand with
+    connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Fictional Hoshikawa railway station, quiet light oak lobby, only Mina shown. Large simple printed timetable
+      has blue branch with next departure 10:10 and following 10:40; station clock progresses 10:00 to 10:10. No
+      operator brands or connection to real schedules. Platform action behind tactile edge strip.
+    carry_over:
+    - 米娜確認牆上的時鐘現在指向十點整。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見る
+      romaji: miru
+      reading: みる
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 今
+      romaji: ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 十時
+      romaji: jūji
+      reading: じゅうじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: とけいをみると、いまはじゅうじです。
+    romaji: Tokei o miru to, ima wa jūji desu.
+    translation_zh_tw: 她看了看時鐘，現在是十點。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 十時
+      romaji: Jūji
+      reading: じゅうじ
+      space_after: true
+    - text: 十分
+      romaji: juppun
+      reading: じゅっぷん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 来て
+      romaji: kite
+      reading: きて
+      space_after: true
+    - text: いません。
+      romaji: imasen.
+    spoken: じゅうじじゅっぷんのでんしゃはまだきていません。
+    romaji: Jūji juppun no densha wa mada kite imasen.
+    translation_zh_tw: 十點十分那班車還沒來。
+- id: s05
+  image: images/0991/s05.webp
+  visual_zh_tw: 她先到候車長凳坐下。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional Hoshikawa railway station,
+    quiet light oak lobby, only Mina shown. Large simple printed timetable has blue branch with next departure 10:10
+    and following 10:40; station clock progresses 10:00 to 10:10. No operator brands or connection to real schedules.
+    Platform action behind tactile edge strip. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown
+    hair, mustard cardigan, ivory top, navy trousers. Mina sits at bench with natural seat contact and planted feet,
+    ticket visible, timetable with 10:10 stays behind her above scene. Show only the stated cast. Standing figures
+    stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show
+    connected hands at the action, with physically plausible grips. Furniture and architecture never intersect a
+    silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Fictional Hoshikawa railway station, quiet light oak lobby, only Mina shown. Large simple printed timetable
+      has blue branch with next departure 10:10 and following 10:40; station clock progresses 10:00 to 10:10. No
+      operator brands or connection to real schedules. Platform action behind tactile edge strip.
+    carry_over:
+    - 她先到候車長凳坐下。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ホーム
+      romaji: hōmu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って
+      romaji: suwatte
+      reading: すわって
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: ミナはホームのベンチにすわってまちます。
+    romaji: Mina wa hōmu no benchi ni suwatte machimasu.
+    translation_zh_tw: 米娜在月台長凳坐下等候。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 十時
+      romaji: Jūji
+      reading: じゅうじ
+      space_after: true
+    - text: 四十分
+      romaji: yonjuppun
+      reading: よんじゅっぷん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: より、
+      romaji: yori,
+      space_after: true
+    - text: 十時
+      romaji: jūji
+      reading: じゅうじ
+      space_after: true
+    - text: 十分
+      romaji: juppun
+      reading: じゅっぷん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 早い
+      romaji: hayai
+      reading: はやい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: じゅうじよんじゅっぷんのでんしゃより、じゅうじじゅっぷんのでんしゃのほうがはやいです。
+    romaji: Jūji yonjuppun no densha yori, jūji juppun no densha no hō ga hayai desu.
+    translation_zh_tw: 十點十分的車比十點四十分的車早。
+- id: s06
+  image: images/0991/s06.webp
+  visual_zh_tw: 米娜聽到聲音，在安全線內站起來看。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional Hoshikawa railway station,
+    quiet light oak lobby, only Mina shown. Large simple printed timetable has blue branch with next departure 10:10
+    and following 10:40; station clock progresses 10:00 to 10:10. No operator brands or connection to real schedules.
+    Platform action behind tactile edge strip. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown
+    hair, mustard cardigan, ivory top, navy trousers. Wide empty platform with Mina stably standing on the waiting
+    side well behind yellow tactile strip; blue train approaching slowly far ahead. Show only the stated cast. Standing
+    figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported.
+    Show connected hands at the action, with physically plausible grips. Furniture and architecture never intersect
+    a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Fictional Hoshikawa railway station, quiet light oak lobby, only Mina shown. Large simple printed timetable
+      has blue branch with next departure 10:10 and following 10:40; station clock progresses 10:00 to 10:10. No
+      operator brands or connection to real schedules. Platform action behind tactile edge strip.
+    carry_over:
+    - 米娜聽到聲音，在安全線內站起來看。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 少し
+      romaji: Sukoshi
+      reading: すこし
+      space_after: true
+    - text: する
+      romaji: suru
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: すこしすると、ミナはでんしゃのおとをききます。
+    romaji: Sukoshi suru to, Mina wa densha no oto o kikimasu.
+    translation_zh_tw: 過了一會兒，米娜聽到了列車聲。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 立ちます
+      romaji: tachimasu
+      reading: たちます
+      space_after: true
+    - text: が、
+      romaji: ga,
+      space_after: true
+    - text: ホーム
+      romaji: hōmu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: ミナはベンチからたちますが、ホームのなかでまちます。
+    romaji: Mina wa benchi kara tachimasu ga, hōmu no naka de machimasu.
+    translation_zh_tw: 米娜從長凳起身，留在月台的候車區等候。
+- id: s07
+  image: images/0991/s07.webp
+  visual_zh_tw: 米娜站在候車區，看停好的藍色列車和接近十點十分的鐘。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional Hoshikawa railway station,
+    quiet light oak lobby, only Mina shown. Large simple printed timetable has blue branch with next departure 10:10
+    and following 10:40; station clock progresses 10:00 to 10:10. No operator brands or connection to real schedules.
+    Platform action behind tactile edge strip. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown
+    hair, mustard cardigan, ivory top, navy trousers. Train stationary with doors open behind tactile strip; Mina
+    stays back and checks clock reading 10:09; no logos or other people. Show only the stated cast. Standing figures
+    stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show
+    connected hands at the action, with physically plausible grips. Furniture and architecture never intersect a
+    silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Fictional Hoshikawa railway station, quiet light oak lobby, only Mina shown. Large simple printed timetable
+      has blue branch with next departure 10:10 and following 10:40; station clock progresses 10:00 to 10:10. No
+      operator brands or connection to real schedules. Platform action behind tactile edge strip.
+    carry_over:
+    - 米娜站在候車區，看停好的藍色列車和接近十點十分的鐘。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ホーム
+      romaji: hōmu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 止まって、
+      romaji: tomatte,
+      reading: とまって
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 開きます。
+      romaji: akimasu.
+      reading: あきます
+    spoken: あおいでんしゃがホームにとまって、ドアがあきます。
+    romaji: Aoi densha ga hōmu ni tomatte, doa ga akimasu.
+    translation_zh_tw: 藍色列車停在月台，車門打開了。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: すぐ
+      romaji: sugu
+      space_after: true
+    - text: 十時
+      romaji: jūji
+      reading: じゅうじ
+      space_after: true
+    - text: 十分
+      romaji: juppun
+      reading: じゅっぷん
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 時刻表
+      romaji: Jikokuhyō
+      reading: じこくひょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: とけいはもうすぐじゅうじじゅっぷんです。じこくひょうのじかんです。
+    romaji: Tokei wa mō sugu jūji juppun desu. Jikokuhyō no jikan desu.
+    translation_zh_tw: 快十點十分了，這就是時刻表上的時間。
+- id: s08
+  image: images/0991/s08.webp
+  visual_zh_tw: 米娜從已停穩的車門走進藍色列車。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional Hoshikawa railway station,
+    quiet light oak lobby, only Mina shown. Large simple printed timetable has blue branch with next departure 10:10
+    and following 10:40; station clock progresses 10:00 to 10:10. No operator brands or connection to real schedules.
+    Platform action behind tactile edge strip. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown
+    hair, mustard cardigan, ivory top, navy trousers. Full view of safe boarding after train stopped, Mina steps
+    across narrow flush threshold at door, full limbs visible, no other passengers. Show only the stated cast. Standing
+    figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported.
+    Show connected hands at the action, with physically plausible grips. Furniture and architecture never intersect
+    a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Fictional Hoshikawa railway station, quiet light oak lobby, only Mina shown. Large simple printed timetable
+      has blue branch with next departure 10:10 and following 10:40; station clock progresses 10:00 to 10:10. No
+      operator brands or connection to real schedules. Platform action behind tactile edge strip.
+    carry_over:
+    - 米娜從已停穩的車門走進藍色列車。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 開いた
+      romaji: aita
+      reading: あいた
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: ミナはあいたドアから、あおいでんしゃのなかにはいります。
+    romaji: Mina wa aita doa kara, aoi densha no naka ni hairimasu.
+    translation_zh_tw: 米娜從打開的門走進藍色列車。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: つぎ
+      romaji: Tsugi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来たら、
+      romaji: kitara,
+      reading: きたら
+      space_after: true
+    - text: まず
+      romaji: mazu
+      space_after: true
+    - text: 時刻表
+      romaji: jikokuhyō
+      reading: じこくひょう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: つぎにこのえきにきたら、まずじこくひょうをみます。
+    romaji: Tsugi ni kono eki ni kitara, mazu jikokuhyō o mimasu.
+    translation_zh_tw: 下次再來這站，她會先看時刻表。

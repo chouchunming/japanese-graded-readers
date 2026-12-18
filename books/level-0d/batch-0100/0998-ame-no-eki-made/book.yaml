@@ -1,0 +1,1039 @@
+schema_version: 3
+id: 0998
+batch: batch-0100
+level: 0D
+slug: ame-no-eki-made
+title: 雨の 日に 駅まで 歩きます
+summary_zh_tw: 健下雨天步行到虛構車站，發現近路入口關閉。他沿遮雨步道找到另一個入口，先收傘，再到月台等車。
+speakers:
+- narrator
+vocabulary:
+- surface: 時刻表
+  reading: じこくひょう
+  lemma: 時刻表
+  romaji: jikokuhyō
+  spans:
+  - text: 時刻表
+    romaji: jikokuhyō
+    reading: じこくひょう
+  translation_zh_tw: 時刻表
+  scene_id: s06
+- surface: 電車
+  reading: でんしゃ
+  lemma: 電車
+  romaji: densha
+  spans:
+  - text: 電車
+    romaji: densha
+    reading: でんしゃ
+  translation_zh_tw: 列車
+  scene_id: s06
+- surface: 時計
+  reading: とけい
+  lemma: 時計
+  romaji: tokei
+  spans:
+  - text: 時計
+    romaji: tokei
+    reading: とけい
+  translation_zh_tw: 時鐘
+  scene_id: s06
+- surface: 待ちます
+  reading: まちます
+  lemma: 待つ
+  romaji: machimasu
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+  translation_zh_tw: 等候
+  scene_id: s07
+- surface: 傘
+  reading: かさ
+  lemma: 傘
+  romaji: kasa
+  spans:
+  - text: 傘
+    romaji: kasa
+    reading: かさ
+  translation_zh_tw: 雨傘
+  scene_id: s01
+lexical_exceptions:
+- lemma: 屋根
+  reason: 右邊步道和長凳都有明顯遮雨的屋頂。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+  - s07
+- lemma: 降る
+  reason: 室外看得到雨點和積水，健在進遮雨區之前一直撐傘。
+  supporting_scene_ids:
+  - s01
+  - s03
+- lemma: さす
+  reason: 健舉起打開的橘傘，走過有雨的人行道。
+  supporting_scene_ids:
+  - s01
+- lemma: 九時三十分
+  reason: 告示顯示九點半的藍線班次，等車時車站鐘快到九點半。
+  supporting_scene_ids:
+  - s06
+  - s07
+  - s08
+scenes:
+- id: s01
+  image: images/0998/s01.webp
+  visual_zh_tw: 健撐著傘從家往車站步行。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional station on wet morning.
+    Ken carries single muted ochre umbrella. One closed entrance by puddle, covered side walkway with clear blue
+    entrance icon; printed 9:30 train and clock near 9:29. No emergency conditions, no real location, no umbrella
+    open indoors. Platform behind tactile line. Ken, Japanese man aged 31, short black hair, moss-green overshirt,
+    beige T-shirt, charcoal trousers. Ken holds single open ochre umbrella by shaft with connected hand, on wet
+    sidewalk with shoes planted securely, small station ahead. Show only the stated cast. Standing figures stand
+    with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: &id001
+    - ken
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - Fictional station on wet morning. Ken carries single muted ochre umbrella. One closed entrance by puddle,
+      covered side walkway with clear blue entrance icon; printed 9:30 train and clock near 9:29. No emergency conditions,
+      no real location, no umbrella open indoors. Platform behind tactile line.
+    carry_over:
+    - 健撐著傘從家往車站步行。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 朝、
+      romaji: Asa,
+      reading: あさ
+      space_after: true
+    - text: 雨
+      romaji: ame
+      reading: あめ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 降って
+      romaji: futte
+      reading: ふって
+      space_after: true
+    - text: いる
+      romaji: iru
+      space_after: true
+    - text: ので、
+      romaji: node,
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 傘
+      romaji: kasa
+      reading: かさ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: あさ、あめがふっているので、ケンはかさをもっていえをでます。
+    romaji: Asa, ame ga futte iru node, Ken wa kasa o motte ie o demasu.
+    translation_zh_tw: 早上下著雨，健帶著傘出門。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 駅
+      romaji: Eki
+      reading: えき
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を、
+      romaji: o,
+      space_after: true
+    - text: 傘
+      romaji: kasa
+      reading: かさ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: さして
+      romaji: sashite
+      space_after: true
+    - text: ゆっくり
+      romaji: yukkuri
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: えきまでのみちを、かさをさしてゆっくりあるきます。
+    romaji: Eki made no michi o, kasa o sashite yukkuri arukimasu.
+    translation_zh_tw: 他撐著傘，沿著去車站的路慢慢走。
+- id: s02
+  image: images/0998/s02.webp
+  visual_zh_tw: 健抵達常走的左入口，門關著。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional station on wet morning.
+    Ken carries single muted ochre umbrella. One closed entrance by puddle, covered side walkway with clear blue
+    entrance icon; printed 9:30 train and clock near 9:29. No emergency conditions, no real location, no umbrella
+    open indoors. Platform behind tactile line. Ken, Japanese man aged 31, short black hair, moss-green overshirt,
+    beige T-shirt, charcoal trousers. Grounded Ken outside closed left station entrance, umbrella held clear of
+    door, small puddle remains beside sidewalk not under feet. Show only the stated cast. Standing figures stand
+    with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - Fictional station on wet morning. Ken carries single muted ochre umbrella. One closed entrance by puddle,
+      covered side walkway with clear blue entrance icon; printed 9:30 train and clock near 9:29. No emergency conditions,
+      no real location, no umbrella open indoors. Platform behind tactile line.
+    carry_over:
+    - 健抵達常走的左入口，門關著。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 駅
+      romaji: Eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来る
+      romaji: kuru
+      reading: くる
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 入り口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 閉まって
+      romaji: shimatte
+      reading: しまって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: えきにくると、ひだりのいりぐちのドアがしまっています。
+    romaji: Eki ni kuru to, hidari no iriguchi no doa ga shimatte imasu.
+    translation_zh_tw: 到了車站，左側入口的門關著。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 入れない
+      romaji: hairenai
+      reading: はいれない
+      space_after: true
+    - text: ので、
+      romaji: node,
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ひだりからははいれないので、ケンはみちのみぎをみます。
+    romaji: Hidari kara wa hairenai node, Ken wa michi no migi o mimasu.
+    translation_zh_tw: 左邊進不去，健往路的右側看。
+- id: s03
+  image: images/0998/s03.webp
+  visual_zh_tw: 健站在路口，看見右側有屋頂步道和藍色入口圖。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional station on wet morning.
+    Ken carries single muted ochre umbrella. One closed entrance by puddle, covered side walkway with clear blue
+    entrance icon; printed 9:30 train and clock near 9:29. No emergency conditions, no real location, no umbrella
+    open indoors. Platform behind tactile line. Ken, Japanese man aged 31, short black hair, moss-green overshirt,
+    beige T-shirt, charcoal trousers. Ken outside at route fork, sees sheltered walkway and blue entry arrow icon
+    across a continuous sidewalk, no road crossing. Show only the stated cast. Standing figures stand with connected
+    feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the
+    action, with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end
+    at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - Fictional station on wet morning. Ken carries single muted ochre umbrella. One closed entrance by puddle,
+      covered side walkway with clear blue entrance icon; printed 9:30 train and clock near 9:29. No emergency conditions,
+      no real location, no umbrella open indoors. Platform behind tactile line.
+    carry_over:
+    - 健站在路口，看見右側有屋頂步道和藍色入口圖。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 屋根
+      romaji: yane
+      reading: やね
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 入り口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: みぎのみちにはやねがあります。あおいえのいりぐちもみえます。
+    romaji: Migi no michi ni wa yane ga arimasu. Aoi e no iriguchi mo miemasu.
+    translation_zh_tw: 右邊的步道有屋頂，也看得到有藍色圖案的入口。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 雨
+      romaji: Ame
+      reading: あめ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 降って
+      romaji: futte
+      reading: ふって
+      space_after: true
+    - text: いる
+      romaji: iru
+      space_after: true
+    - text: ので、
+      romaji: node,
+      space_after: true
+    - text: 屋根
+      romaji: yane
+      reading: やね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: あめがふっているので、やねのしたのみちをいきます。
+    romaji: Ame ga futte iru node, yane no shita no michi o ikimasu.
+    translation_zh_tw: 因為下著雨，他走有屋頂的步道。
+- id: s04
+  image: images/0998/s04.webp
+  visual_zh_tw: 健走進遮雨處，在門外停下來收傘。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional station on wet morning.
+    Ken carries single muted ochre umbrella. One closed entrance by puddle, covered side walkway with clear blue
+    entrance icon; printed 9:30 train and clock near 9:29. No emergency conditions, no real location, no umbrella
+    open indoors. Platform behind tactile line. Ken, Japanese man aged 31, short black hair, moss-green overshirt,
+    beige T-shirt, charcoal trousers. Ken firmly planted under roof before entry, lowers and closes singular ochre
+    umbrella outside; no metal pole crossing silhouette. Show only the stated cast. Standing figures stand with
+    connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - Fictional station on wet morning. Ken carries single muted ochre umbrella. One closed entrance by puddle,
+      covered side walkway with clear blue entrance icon; printed 9:30 train and clock near 9:29. No emergency conditions,
+      no real location, no umbrella open indoors. Platform behind tactile line.
+    carry_over:
+    - 健走進遮雨處，在門外停下來收傘。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 屋根
+      romaji: Yane
+      reading: やね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来る
+      romaji: kuru
+      reading: くる
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 雨
+      romaji: ame
+      reading: あめ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来ません。
+      romaji: kimasen.
+      reading: きません
+    spoken: やねのしたにくると、うえからあめがきません。
+    romaji: Yane no shita ni kuru to, ue kara ame ga kimasen.
+    translation_zh_tw: 走到屋頂下方，雨就不會從頭上淋下來。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: ドア
+      romaji: Doa
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 傘
+      romaji: kasa
+      reading: かさ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 閉めて
+      romaji: shimete
+      reading: しめて
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: ドアのまえで、ケンはかさをしめててにもちます。
+    romaji: Doa no mae de, Ken wa kasa o shimete te ni mochimasu.
+    translation_zh_tw: 健在門前收傘，拿在手上。
+- id: s05
+  image: images/0998/s05.webp
+  visual_zh_tw: 健拿著收好的傘，從右邊入口進站。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional station on wet morning.
+    Ken carries single muted ochre umbrella. One closed entrance by puddle, covered side walkway with clear blue
+    entrance icon; printed 9:30 train and clock near 9:29. No emergency conditions, no real location, no umbrella
+    open indoors. Platform behind tactile line. Ken, Japanese man aged 31, short black hair, moss-green overshirt,
+    beige T-shirt, charcoal trousers. Frame Ken safely stepping across flat open threshold, closed umbrella pointed
+    naturally down, same blue entrance marker and awning seen outside. Show only the stated cast. Standing figures
+    stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show
+    connected hands at the action, with physically plausible grips. Furniture and architecture never intersect a
+    silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - Fictional station on wet morning. Ken carries single muted ochre umbrella. One closed entrance by puddle,
+      covered side walkway with clear blue entrance icon; printed 9:30 train and clock near 9:29. No emergency conditions,
+      no real location, no umbrella open indoors. Platform behind tactile line.
+    carry_over:
+    - 健拿著收好的傘，從右邊入口進站。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: ので、
+      romaji: node,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: あおいえがあるので、このドアからえきのなかにはいります。
+    romaji: Aoi e ga aru node, kono doa kara eki no naka ni hairimasu.
+    translation_zh_tw: 認出藍色圖案後，他就從這扇門進站。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 駅
+      romaji: Eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: も、
+      romaji: mo,
+      space_after: true
+    - text: 屋根
+      romaji: yane
+      reading: やね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: えきのなかからも、やねのしたのみちがみえます。
+    romaji: Eki no naka kara mo, yane no shita no michi ga miemasu.
+    translation_zh_tw: 從車站裡也看得見有屋頂的步道。
+- id: s06
+  image: images/0998/s06.webp
+  visual_zh_tw: 他看時刻表，確認藍線車是九點半。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional station on wet morning.
+    Ken carries single muted ochre umbrella. One closed entrance by puddle, covered side walkway with clear blue
+    entrance icon; printed 9:30 train and clock near 9:29. No emergency conditions, no real location, no umbrella
+    open indoors. Platform behind tactile line. Ken, Japanese man aged 31, short black hair, moss-green overshirt,
+    beige T-shirt, charcoal trousers. Medium-wide of grounded Ken next to blue 9:30 printed schedule, closed umbrella
+    in hand, visible station wall clock shows 9:25. Show only the stated cast. Standing figures stand with connected
+    feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the
+    action, with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end
+    at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - Fictional station on wet morning. Ken carries single muted ochre umbrella. One closed entrance by puddle,
+      covered side walkway with clear blue entrance icon; printed 9:30 train and clock near 9:29. No emergency conditions,
+      no real location, no umbrella open indoors. Platform behind tactile line.
+    carry_over:
+    - 他看時刻表，確認藍線車是九點半。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 改札
+      romaji: kaisatsu
+      reading: かいさつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: 時刻表
+      romaji: jikokuhyō
+      reading: じこくひょう
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ケンはかいさつのまえで、じこくひょうととけいをみます。
+    romaji: Ken wa kaisatsu no mae de, jikokuhyō to tokei o mimasu.
+    translation_zh_tw: 健在剪票口前看時刻表與時鐘。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 九時
+      romaji: kuji
+      reading: くじ
+      space_after: true
+    - text: 三十分
+      romaji: sanjuppun
+      reading: さんじゅっぷん
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: まだ
+      romaji: Mada
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あおいでんしゃはくじさんじゅっぷんです。まだじかんがあります。
+    romaji: Aoi densha wa kuji sanjuppun desu. Mada jikan ga arimasu.
+    translation_zh_tw: 藍線列車是九點半，還有時間。
+- id: s07
+  image: images/0998/s07.webp
+  visual_zh_tw: 健在有頂的月台長凳坐著等車。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional station on wet morning.
+    Ken carries single muted ochre umbrella. One closed entrance by puddle, covered side walkway with clear blue
+    entrance icon; printed 9:30 train and clock near 9:29. No emergency conditions, no real location, no umbrella
+    open indoors. Platform behind tactile line. Ken, Japanese man aged 31, short black hair, moss-green overshirt,
+    beige T-shirt, charcoal trousers. Ken sits visibly supported on dry sheltered bench far behind tactile paving,
+    folded umbrella rests by shoe still held. Clock reads 9:29. Show only the stated cast. Standing figures stand
+    with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - Fictional station on wet morning. Ken carries single muted ochre umbrella. One closed entrance by puddle,
+      covered side walkway with clear blue entrance icon; printed 9:30 train and clock near 9:29. No emergency conditions,
+      no real location, no umbrella open indoors. Platform behind tactile line.
+    carry_over:
+    - 健在有頂的月台長凳坐著等車。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ホーム
+      romaji: Hōmu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 屋根
+      romaji: yane
+      reading: やね
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: ので、
+      romaji: node,
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って
+      romaji: suwatte
+      reading: すわって
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: ホームにもやねがあるので、ベンチにすわってまちます。
+    romaji: Hōmu ni mo yane ga aru node, benchi ni suwatte machimasu.
+    translation_zh_tw: 月台也有屋頂，健坐在長凳上等。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: すぐ
+      romaji: sugu
+      space_after: true
+    - text: 九時
+      romaji: kuji
+      reading: くじ
+      space_after: true
+    - text: 三十分
+      romaji: sanjuppun
+      reading: さんじゅっぷん
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 傘
+      romaji: Kasa
+      reading: かさ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 閉めて
+      romaji: shimete
+      reading: しめて
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: とけいはもうすぐくじさんじゅっぷんです。かさはしめてあります。
+    romaji: Tokei wa mō sugu kuji sanjuppun desu. Kasa wa shimete arimasu.
+    translation_zh_tw: 時鐘快到九點半，傘已經收好了。
+- id: s08
+  image: images/0998/s08.webp
+  visual_zh_tw: 藍車在雨中停妥開門，健拿著收好的傘上車。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional station on wet morning.
+    Ken carries single muted ochre umbrella. One closed entrance by puddle, covered side walkway with clear blue
+    entrance icon; printed 9:30 train and clock near 9:29. No emergency conditions, no real location, no umbrella
+    open indoors. Platform behind tactile line. Ken, Japanese man aged 31, short black hair, moss-green overshirt,
+    beige T-shirt, charcoal trousers. Stationary blue train with open door and roof above, Ken safely boards along
+    flat level path with folded ochre umbrella, no extraneous figures. Show only the stated cast. Standing figures
+    stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show
+    connected hands at the action, with physically plausible grips. Furniture and architecture never intersect a
+    silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - Fictional station on wet morning. Ken carries single muted ochre umbrella. One closed entrance by puddle,
+      covered side walkway with clear blue entrance icon; printed 9:30 train and clock near 9:29. No emergency conditions,
+      no real location, no umbrella open indoors. Platform behind tactile line.
+    carry_over:
+    - 藍車在雨中停妥開門，健拿著收好的傘上車。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 電車
+      romaji: Densha
+      reading: でんしゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来て
+      romaji: kite
+      reading: きて
+      space_after: true
+    - text: 止まった
+      romaji: tomatta
+      reading: とまった
+      space_after: true
+    - text: ので、
+      romaji: node,
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 傘
+      romaji: kasa
+      reading: かさ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: でんしゃがきてとまったので、ケンはかさをもってなかにはいります。
+    romaji: Densha ga kite tomatta node, Ken wa kasa o motte naka ni hairimasu.
+    translation_zh_tw: 列車進站停好，健便拿著傘上車。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 九時
+      romaji: Kuji
+      reading: くじ
+      space_after: true
+    - text: 三十分
+      romaji: sanjuppun
+      reading: さんじゅっぷん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 雨
+      romaji: ame
+      reading: あめ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: くじさんじゅっぷんのでんしゃのまどから、あめのえきがみえます。
+    romaji: Kuji sanjuppun no densha no mado kara, ame no eki ga miemasu.
+    translation_zh_tw: 從九點半這班車的窗戶，可以看見雨中的車站。

@@ -1,0 +1,1013 @@
+schema_version: 3
+id: 0996
+batch: batch-0100
+level: 0D
+slug: tokei-no-hari-to-asa-no-densha
+title: 時計の 針と 朝の 電車
+summary_zh_tw: 鄰居從時刻表認出八點的班次，再觀察時鐘的分針如何從接近八點走到整點。
+speakers:
+- narrator
+vocabulary:
+- surface: 時刻表
+  reading: じこくひょう
+  lemma: 時刻表
+  romaji: jikokuhyō
+  spans:
+  - text: 時刻表
+    romaji: jikokuhyō
+    reading: じこくひょう
+  translation_zh_tw: 時刻表
+  scene_id: s03
+- surface: 電車
+  reading: でんしゃ
+  lemma: 電車
+  romaji: densha
+  spans:
+  - text: 電車
+    romaji: densha
+    reading: でんしゃ
+  translation_zh_tw: 列車
+  scene_id: s01
+- surface: 時計
+  reading: とけい
+  lemma: 時計
+  romaji: tokei
+  spans:
+  - text: 時計
+    romaji: tokei
+    reading: とけい
+  translation_zh_tw: 時鐘
+  scene_id: s01
+- surface: 待ちます
+  reading: まちます
+  lemma: 待つ
+  romaji: machimasu
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+  translation_zh_tw: 等候
+  scene_id: s04
+- surface: 針
+  reading: はり
+  lemma: 針
+  romaji: hari
+  spans:
+  - text: 針
+    romaji: hari
+    reading: はり
+  translation_zh_tw: 指針
+  scene_id: s02
+lexical_exceptions:
+- lemma: 針
+  reason: 鐘面上清楚區分長針與短針，分針逐漸移到頂端。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+- lemma: 時
+  reason: 時刻表的一班八點整和大時鐘對應。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+- lemma: 開く
+  reason: 八點列車停妥後車門打開。
+  supporting_scene_ids:
+  - s07
+- lemma: 八時三十分
+  reason: 告示另一班車在八點半，與第一班分開。
+  supporting_scene_ids:
+  - s03
+- lemma: 七時五十五分
+  reason: 一開始時鐘在七點五十五分，尚未到八點。
+  supporting_scene_ids:
+  - s02
+  - s04
+scenes:
+- id: s01
+  image: images/0996/s01.webp
+  visual_zh_tw: 鄰居一早來到虛構車站，抬頭看看大鐘。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional railway stop with clearly
+    legible analog clock; first 7:55, then 7:58, then 8:00. One line on timetable 8:00 and 8:30; local train blue,
+    visibly stationary at the end. Only neighbor. Physical distance behind tactile strip maintained. The neighbor,
+    Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf, dark trousers.
+    Neighbor stands grounded near entrance, analog clock shows 7:55, print timetable visible lower, no crowds. Show
+    only the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated
+    figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: &id001
+    - neighbor
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Fictional railway stop with clearly legible analog clock; first 7:55, then 7:58, then 8:00. One line on timetable
+      8:00 and 8:30; local train blue, visibly stationary at the end. Only neighbor. Physical distance behind tactile
+      strip maintained.
+    carry_over:
+    - 鄰居一早來到虛構車站，抬頭看看大鐘。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 朝、
+      romaji: Asa,
+      reading: あさ
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: あさ、ちかくのいえのひとは、ちいさいえきにきました。
+    romaji: Asa, chikaku no ie no hito wa, chiisai eki ni kimashita.
+    translation_zh_tw: 早上，附近住戶來到小站。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 八時
+      romaji: Hachiji
+      reading: はちじ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗ります。
+      romaji: norimasu.
+      reading: のります
+      space_after: true
+    - text: 駅
+      romaji: Eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: はちじのでんしゃにのります。えきのうえにおおきいとけいがあります。
+    romaji: Hachiji no densha ni norimasu. Eki no ue ni ōkii tokei ga arimasu.
+    translation_zh_tw: 她要搭八點的列車。車站高處掛著一座大鐘。
+- id: s02
+  image: images/0996/s02.webp
+  visual_zh_tw: 鄰居先看長短針；鐘還沒到八點。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional railway stop with clearly
+    legible analog clock; first 7:55, then 7:58, then 8:00. One line on timetable 8:00 and 8:30; local train blue,
+    visibly stationary at the end. Only neighbor. Physical distance behind tactile strip maintained. The neighbor,
+    Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf, dark trousers.
+    Medium-wide from lobby side, neighbor sees 7:55 analog clock; minute hand at 11, hour just before 8, clocks
+    distinct. Show only the stated cast. Standing figures stand with connected feet planted on the clear floor or
+    pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Fictional railway stop with clearly legible analog clock; first 7:55, then 7:58, then 8:00. One line on timetable
+      8:00 and 8:30; local train blue, visibly stationary at the end. Only neighbor. Physical distance behind tactile
+      strip maintained.
+    carry_over:
+    - 鄰居先看長短針；鐘還沒到八點。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: まず、
+      romaji: Mazu,
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 短い
+      romaji: mijikai
+      reading: みじかい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: まず、とけいのながいはりとみじかいはりをみます。
+    romaji: Mazu, tokei no nagai hari to mijikai hari o mimasu.
+    translation_zh_tw: 首先看到鐘的長針和短針。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: 五十五分
+      romaji: gojūgofun
+      reading: ごじゅうごふん
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 八時
+      romaji: Hachiji
+      reading: はちじ
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いまはしちじごじゅうごふんです。はちじまですこしあります。
+    romaji: Ima wa shichiji gojūgofun desu. Hachiji made sukoshi arimasu.
+    translation_zh_tw: 現在是七點五十五分。離八點還有一點時間。
+- id: s03
+  image: images/0996/s03.webp
+  visual_zh_tw: 鄰居站在時刻表前，接著確認八點那班車。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional railway stop with clearly
+    legible analog clock; first 7:55, then 7:58, then 8:00. One line on timetable 8:00 and 8:30; local train blue,
+    visibly stationary at the end. Only neighbor. Physical distance behind tactile strip maintained. The neighbor,
+    Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf, dark trousers.
+    Grounded neighbor points toward clear 8:00 and 8:30 print rows, clock 7:55 at a distance, route symbols simple.
+    Show only the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement;
+    seated figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Fictional railway stop with clearly legible analog clock; first 7:55, then 7:58, then 8:00. One line on timetable
+      8:00 and 8:30; local train blue, visibly stationary at the end. Only neighbor. Physical distance behind tactile
+      strip maintained.
+    carry_over:
+    - 鄰居站在時刻表前，接著確認八點那班車。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: つぎ
+      romaji: Tsugi
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: 時刻表
+      romaji: jikokuhyō
+      reading: じこくひょう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: つぎに、とけいのしたにあるじこくひょうをみます。
+    romaji: Tsugi ni, tokei no shita ni aru jikokuhyō o mimasu.
+    translation_zh_tw: 接著看看時鐘下方的時刻表。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 八時
+      romaji: Hachiji
+      reading: はちじ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 八時
+      romaji: hachiji
+      reading: はちじ
+      space_after: true
+    - text: 三十分
+      romaji: sanjuppun
+      reading: さんじゅっぷん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: 乗る
+      romaji: Noru
+      reading: のる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 八時
+      romaji: hachiji
+      reading: はちじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はちじとはちじさんじゅっぷんのでんしゃがあります。のるのははちじです。
+    romaji: Hachiji to hachiji sanjuppun no densha ga arimasu. Noru no wa hachiji desu.
+    translation_zh_tw: 有八點和八點半的車。她要搭八點那班。
+- id: s04
+  image: images/0996/s04.webp
+  visual_zh_tw: 她在人行區找長凳坐下，繼續看大鐘。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional railway stop with clearly
+    legible analog clock; first 7:55, then 7:58, then 8:00. One line on timetable 8:00 and 8:30; local train blue,
+    visibly stationary at the end. Only neighbor. Physical distance behind tactile strip maintained. The neighbor,
+    Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf, dark trousers.
+    Neighbor sits on legible supported bench with both feet flat well behind platform edge; minute hand moves visibly
+    clockwise toward top from 7:55. Show only the stated cast. Standing figures stand with connected feet planted
+    on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Fictional railway stop with clearly legible analog clock; first 7:55, then 7:58, then 8:00. One line on timetable
+      8:00 and 8:30; local train blue, visibly stationary at the end. Only neighbor. Physical distance behind tactile
+      strip maintained.
+    carry_over:
+    - 她在人行區找長凳坐下，繼續看大鐘。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 人
+      romaji: Hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って、
+      romaji: suwatte,
+      reading: すわって
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ながら
+      romaji: minagara
+      reading: みながら
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: ひとはえきのベンチにすわって、とけいをみながらまちます。
+    romaji: Hito wa eki no benchi ni suwatte, tokei o minagara machimasu.
+    translation_zh_tw: 鄰居坐在車站長凳上，邊看鐘邊等。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 七時
+      romaji: Shichiji
+      reading: しちじ
+      space_after: true
+    - text: 五十五分
+      romaji: gojūgofun
+      reading: ごじゅうごふん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ありました。
+      romaji: arimashita.
+    spoken: しちじごじゅうごふんには、ながいはりはうえのひだりにありました。
+    romaji: Shichiji gojūgofun ni wa, nagai hari wa ue no hidari ni arimashita.
+    translation_zh_tw: 七點五十五分時，長針還在鐘面左上方。
+- id: s05
+  image: images/0996/s05.webp
+  visual_zh_tw: 長針逐漸接近鐘面頂端，短針快指到八。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional railway stop with clearly
+    legible analog clock; first 7:55, then 7:58, then 8:00. One line on timetable 8:00 and 8:30; local train blue,
+    visibly stationary at the end. Only neighbor. Physical distance behind tactile strip maintained. The neighbor,
+    Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf, dark trousers.
+    At 7:58, neighbor remains seated and looks up at analog face; long hand close to top, short near eight; train
+    still distant. Show only the stated cast. Standing figures stand with connected feet planted on the clear floor
+    or pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Fictional railway stop with clearly legible analog clock; first 7:55, then 7:58, then 8:00. One line on timetable
+      8:00 and 8:30; local train blue, visibly stationary at the end. Only neighbor. Physical distance behind tactile
+      strip maintained.
+    carry_over:
+    - 長針逐漸接近鐘面頂端，短針快指到八。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 少し
+      romaji: Sukoshi
+      reading: すこし
+      space_after: true
+    - text: する
+      romaji: suru
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: なります。
+      romaji: narimasu.
+    spoken: すこしすると、ながいはりがとけいのうえにちかくなります。
+    romaji: Sukoshi suru to, nagai hari ga tokei no ue ni chikaku narimasu.
+    translation_zh_tw: 過了一會兒，長針更靠近鐘面頂端。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 短い
+      romaji: Mijikai
+      reading: みじかい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 動いて、
+      romaji: ugoite,
+      reading: うごいて
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: すぐ
+      romaji: sugu
+      space_after: true
+    - text: 八時
+      romaji: hachiji
+      reading: はちじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みじかいはりもすこしうごいて、もうすぐはちじです。
+    romaji: Mijikai hari mo sukoshi ugoite, mō sugu hachiji desu.
+    translation_zh_tw: 短針也動了一點，快八點了。
+- id: s06
+  image: images/0996/s06.webp
+  visual_zh_tw: 鄰居最後再比對時刻表與正好八點的鐘。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional railway stop with clearly
+    legible analog clock; first 7:55, then 7:58, then 8:00. One line on timetable 8:00 and 8:30; local train blue,
+    visibly stationary at the end. Only neighbor. Physical distance behind tactile strip maintained. The neighbor,
+    Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf, dark trousers.
+    Analog face 8:00, neighbor now standing carefully back from track, printed 8:00 row in near view. Train stops
+    at platform in background. Show only the stated cast. Standing figures stand with connected feet planted on
+    the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Fictional railway stop with clearly legible analog clock; first 7:55, then 7:58, then 8:00. One line on timetable
+      8:00 and 8:30; local train blue, visibly stationary at the end. Only neighbor. Physical distance behind tactile
+      strip maintained.
+    carry_over:
+    - 鄰居最後再比對時刻表與正好八點的鐘。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: さいご
+      romaji: Saigo
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 止まった
+      romaji: tomatta
+      reading: とまった
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: さいごに、とまったでんしゃととけいをみます。
+    romaji: Saigo ni, tomatta densha to tokei o mimasu.
+    translation_zh_tw: 最後看看停妥的列車和時鐘。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 長い
+      romaji: Nagai
+      reading: ながい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来て、
+      romaji: kite,
+      reading: きて
+      space_after: true
+    - text: 今
+      romaji: ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 時刻表
+      romaji: jikokuhyō
+      reading: じこくひょう
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: 八時
+      romaji: hachiji
+      reading: はちじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ながいはりがうえにきて、いまはじこくひょうとおなじはちじです。
+    romaji: Nagai hari ga ue ni kite, ima wa jikokuhyō to onaji hachiji desu.
+    translation_zh_tw: 長針已到頂端。現在就是時刻表上的八點。
+- id: s07
+  image: images/0996/s07.webp
+  visual_zh_tw: 鄰居站在安全線內，看到列車停好開門，長針已在頂端。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional railway stop with clearly
+    legible analog clock; first 7:55, then 7:58, then 8:00. One line on timetable 8:00 and 8:30; local train blue,
+    visibly stationary at the end. Only neighbor. Physical distance behind tactile strip maintained. The neighbor,
+    Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf, dark trousers.
+    Empty fiction platform, blue train stopped doors open, woman remains momentarily behind safety line, analog
+    clock 8:00. Show only the stated cast. Standing figures stand with connected feet planted on the clear floor
+    or pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Fictional railway stop with clearly legible analog clock; first 7:55, then 7:58, then 8:00. One line on timetable
+      8:00 and 8:30; local train blue, visibly stationary at the end. Only neighbor. Physical distance behind tactile
+      strip maintained.
+    carry_over:
+    - 鄰居站在安全線內，看到列車停好開門，長針已在頂端。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 八時
+      romaji: Hachiji
+      reading: はちじ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ホーム
+      romaji: hōmu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 止まって、
+      romaji: tomatte,
+      reading: とまって
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 開きます。
+      romaji: akimasu.
+      reading: あきます
+    spoken: はちじのでんしゃがホームにとまって、ドアがあきます。
+    romaji: Hachiji no densha ga hōmu ni tomatte, doa ga akimasu.
+    translation_zh_tw: 八點的列車停在月台上，車門開了。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: とけいのながいはりは、もううえのひだりにはありません。
+    romaji: Tokei no nagai hari wa, mō ue no hidari ni wa arimasen.
+    translation_zh_tw: 時鐘的長針已經離開左上方。
+- id: s08
+  image: images/0996/s08.webp
+  visual_zh_tw: 鄰居拿著票走進已停好的列車。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional railway stop with clearly
+    legible analog clock; first 7:55, then 7:58, then 8:00. One line on timetable 8:00 and 8:30; local train blue,
+    visibly stationary at the end. Only neighbor. Physical distance behind tactile strip maintained. The neighbor,
+    Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf, dark trousers.
+    Safe level boarding, visible connected hands and feet, neighbor holds plain ticket, last view of station and
+    clock above. Show only the stated cast. Standing figures stand with connected feet planted on the clear floor
+    or pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Fictional railway stop with clearly legible analog clock; first 7:55, then 7:58, then 8:00. One line on timetable
+      8:00 and 8:30; local train blue, visibly stationary at the end. Only neighbor. Physical distance behind tactile
+      strip maintained.
+    carry_over:
+    - 鄰居拿著票走進已停好的列車。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 人
+      romaji: Hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 止まった
+      romaji: tomatta
+      reading: とまった
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: ひとはきっぷをもって、とまったでんしゃのなかへはいります。
+    romaji: Hito wa kippu o motte, tomatta densha no naka e hairimasu.
+    translation_zh_tw: 鄰居拿著車票，走進停好的列車。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 時刻表
+      romaji: Jikokuhyō
+      reading: じこくひょう
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: どの
+      romaji: dono
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗る
+      romaji: noru
+      reading: のる
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 分かりました。
+      romaji: wakarimashita.
+      reading: わかりました
+    spoken: じこくひょうととけいをみて、どのでんしゃにのるかがわかりました。
+    romaji: Jikokuhyō to tokei o mite, dono densha ni noru ka ga wakarimashita.
+    translation_zh_tw: 看過時刻表和時鐘，她就知道該搭哪班車了。

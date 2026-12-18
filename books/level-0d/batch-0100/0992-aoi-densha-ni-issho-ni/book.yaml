@@ -1,0 +1,1027 @@
+schema_version: 3
+id: 0992
+batch: batch-0100
+level: 0D
+slug: aoi-densha-ni-issho-ni
+title: 青い 電車に いっしょに
+summary_zh_tw: 米娜和由紀約好搭藍線去公園。兩人從時刻表確認線路與時間，又比對站牌，才在正確的月台上車。
+speakers:
+- mina
+- yuki
+- narrator
+vocabulary:
+- surface: 時刻表
+  reading: じこくひょう
+  lemma: 時刻表
+  romaji: jikokuhyō
+  spans:
+  - text: 時刻表
+    romaji: jikokuhyō
+    reading: じこくひょう
+  translation_zh_tw: 時刻表
+  scene_id: s03
+- surface: 電車
+  reading: でんしゃ
+  lemma: 電車
+  romaji: densha
+  spans:
+  - text: 電車
+    romaji: densha
+    reading: でんしゃ
+  translation_zh_tw: 列車
+  scene_id: s01
+- surface: 時計
+  reading: とけい
+  lemma: 時計
+  romaji: tokei
+  spans:
+  - text: 時計
+    romaji: tokei
+    reading: とけい
+  translation_zh_tw: 時鐘
+  scene_id: s04
+- surface: 待ちます
+  reading: まちます
+  lemma: 待つ
+  romaji: machimasu
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+  translation_zh_tw: 等候
+  scene_id: s04
+lexical_exceptions:
+- lemma: 時
+  reason: 時刻表的綠列顯示十一點，站鐘在 10:55 接近十一點。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s06
+- lemma: 十一
+  reason: 綠線的 11:00 班次及等候時看到的時鐘都以十一點為對照。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s06
+- lemma: 十分
+  reason: 時刻表的藍列標明十一點十分。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s06
+- lemma: 一番
+  reason: 藍色月台入口有醒目的一號標記。
+  supporting_scene_ids:
+  - s05
+- lemma: 開く
+  reason: 列車停好並打開車門後才上車。
+  supporting_scene_ids:
+  - s07
+- lemma: 分
+  reason: 藍色時刻表的一列寫十一點十分，提供分鐘數的對照。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s06
+scenes:
+- id: s01
+  image: images/0992/s01.webp
+  visual_zh_tw: 米娜在車站大廳向由紀指出藍線圖。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional small station with blue
+    Park Route and green Town Route icon, clearly separated entrances to Platform 1 and 2. Blue train 11:10, green
+    train 11:00. Only Mina and Yuki present. No real route, brand, or schedule. Wait behind tactile strip. Mina,
+    Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers.
+    Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Wide
+    lobby with Mina points at blue tree-and-train icon on simple map, Yuki with cream tote beside her, paved surface
+    visible. Show only the stated cast. Standing figures stand with connected feet planted on the clear floor or
+    pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: &id001
+    - mina
+    - yuki
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Fictional small station with blue Park Route and green Town Route icon, clearly separated entrances to Platform
+      1 and 2. Blue train 11:10, green train 11:00. Only Mina and Yuki present. No real route, brand, or schedule.
+      Wait behind tactile strip.
+    carry_over:
+    - 米娜在車站大廳向由紀指出藍線圖。
+  lines:
+  - id: s01-l01
+    speaker: mina
+    spans:
+    - text: ユキ、
+      romaji: Yuki,
+      space_after: true
+    - text: あの
+      romaji: ano
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+      space_after: true
+    - text: 公園
+      romaji: Kōen
+      reading: こうえん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あの
+      romaji: ano
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ユキ、あのあおいせんをみてください。こうえんはあのせんのほうです。
+    romaji: Yuki, ano aoi sen o mite kudasai. Kōen wa ano sen no hō desu.
+    translation_zh_tw: 由紀，請看那條藍線。公園在那個方向。
+  - id: s01-l02
+    speaker: yuki
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 二人
+      romaji: futari
+      reading: ふたり
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 乗ります
+      romaji: norimasu
+      reading: のります
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: あおいせんのでんしゃに、ふたりでのりますか。
+    romaji: Aoi sen no densha ni, futari de norimasu ka.
+    translation_zh_tw: 我們要一起搭藍線的車嗎？
+- id: s02
+  image: images/0992/s02.webp
+  visual_zh_tw: 兩人對照站內地圖的藍線和綠線。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional small station with blue
+    Park Route and green Town Route icon, clearly separated entrances to Platform 1 and 2. Blue train 11:10, green
+    train 11:00. Only Mina and Yuki present. No real route, brand, or schedule. Wait behind tactile strip. Mina,
+    Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers.
+    Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Both
+    planted beside route map, clear blue track ends at tree icon and green track ends at building icon without text.
+    Show only the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement;
+    seated figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Fictional small station with blue Park Route and green Town Route icon, clearly separated entrances to Platform
+      1 and 2. Blue train 11:10, green train 11:00. Only Mina and Yuki present. No real route, brand, or schedule.
+      Wait behind tactile strip.
+    carry_over:
+    - 兩人對照站內地圖的藍線和綠線。
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: 公園
+      romaji: Kōen
+      reading: こうえん
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 行く
+      romaji: iku
+      reading: いく
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 公園線
+      romaji: kōensen
+      reading: こうえんせん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: いいます。
+      romaji: iimasu.
+    spoken: こうえんまでいくこのせんは、こうえんせんといいます。
+    romaji: Kōen made iku kono sen wa, kōensen to iimasu.
+    translation_zh_tw: 通往公園的這條線叫做公園線。
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: 緑
+      romaji: Midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 公園
+      romaji: Kōen
+      reading: こうえん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません
+      romaji: arimasen
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: みどりのせんはまちのほうです。こうえんのえはありませんね。
+    romaji: Midori no sen wa machi no hō desu. Kōen no e wa arimasen ne.
+    translation_zh_tw: 綠線往市區。沒有公園的圖案呢。
+- id: s03
+  image: images/0992/s03.webp
+  visual_zh_tw: 時刻表上藍線和綠線各有一班不同時間的車。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional small station with blue
+    Park Route and green Town Route icon, clearly separated entrances to Platform 1 and 2. Blue train 11:10, green
+    train 11:00. Only Mina and Yuki present. No real route, brand, or schedule. Wait behind tactile strip. Mina,
+    Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers.
+    Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Large
+    blue row 11:10 and green row 11:00; Mina and Yuki stand on different sides of board fully visible. Show only
+    the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated figures
+    are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture
+    never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20
+    percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Fictional small station with blue Park Route and green Town Route icon, clearly separated entrances to Platform
+      1 and 2. Blue train 11:10, green train 11:00. Only Mina and Yuki present. No real route, brand, or schedule.
+      Wait behind tactile strip.
+    carry_over:
+    - 時刻表上藍線和綠線各有一班不同時間的車。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 時刻表
+      romaji: Jikokuhyō
+      reading: じこくひょう
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: じこくひょうには、みどりのでんしゃとあおいでんしゃのじかんがあります。
+    romaji: Jikokuhyō ni wa, midori no densha to aoi densha no jikan ga arimasu.
+    translation_zh_tw: 時刻表列出綠線和藍線的列車時間。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: 緑
+      romaji: Midori
+      reading: みどり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 十一時
+      romaji: jūichiji
+      reading: じゅういちじ
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: 青
+      romaji: ao
+      reading: あお
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 十一時
+      romaji: jūichiji
+      reading: じゅういちじ
+      space_after: true
+    - text: 十分
+      romaji: juppun
+      reading: じゅっぷん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みどりはじゅういちじで、あおはじゅういちじじゅっぷんです。
+    romaji: Midori wa jūichiji de, ao wa jūichiji juppun desu.
+    translation_zh_tw: 綠線是十一點，藍線是十一點十分。
+- id: s04
+  image: images/0992/s04.webp
+  visual_zh_tw: 由紀看看時鐘，再確認要等藍色那一班。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional small station with blue
+    Park Route and green Town Route icon, clearly separated entrances to Platform 1 and 2. Blue train 11:10, green
+    train 11:00. Only Mina and Yuki present. No real route, brand, or schedule. Wait behind tactile strip. Mina,
+    Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers.
+    Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Yuki
+    tilts head to clock at 10:55, Mina points at blue 11:10 row; their gestures stay physically distinct. Show only
+    the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated figures
+    are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture
+    never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20
+    percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Fictional small station with blue Park Route and green Town Route icon, clearly separated entrances to Platform
+      1 and 2. Blue train 11:10, green train 11:00. Only Mina and Yuki present. No real route, brand, or schedule.
+      Wait behind tactile strip.
+    carry_over:
+    - 由紀看看時鐘，再確認要等藍色那一班。
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: すぐ
+      romaji: sugu
+      space_after: true
+    - text: 十一時
+      romaji: jūichiji
+      reading: じゅういちじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 緑
+      romaji: Midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 早い
+      romaji: hayai
+      reading: はやい
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: とけいはもうすぐじゅういちじです。みどりのでんしゃははやいですね。
+    romaji: Tokei wa mō sugu jūichiji desu. Midori no densha wa hayai desu ne.
+    translation_zh_tw: 時鐘上快十一點了，綠線比較早。
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: でも、
+      romaji: Demo,
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 十一時
+      romaji: Jūichiji
+      reading: じゅういちじ
+      space_after: true
+    - text: 十分
+      romaji: juppun
+      reading: じゅっぷん
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: はい。でも、こうえんはあおいでんしゃです。じゅういちじじゅっぷんまでまちます。
+    romaji: Hai. Demo, kōen wa aoi densha desu. Jūichiji juppun made machimasu.
+    translation_zh_tw: 是啊。可是去公園要搭藍線。我們等到十一點十分。
+- id: s05
+  image: images/0992/s05.webp
+  visual_zh_tw: 米娜和由紀朝藍色圖案的一號月台走。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional small station with blue
+    Park Route and green Town Route icon, clearly separated entrances to Platform 1 and 2. Blue train 11:10, green
+    train 11:00. Only Mina and Yuki present. No real route, brand, or schedule. Wait behind tactile strip. Mina,
+    Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers.
+    Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Full
+    body view at route fork, Mina and Yuki walk toward blue tree sign with number 1. Green route behind on side.
+    Show only the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement;
+    seated figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Fictional small station with blue Park Route and green Town Route icon, clearly separated entrances to Platform
+      1 and 2. Blue train 11:10, green train 11:00. Only Mina and Yuki present. No real route, brand, or schedule.
+      Wait behind tactile strip.
+    carry_over:
+    - 米娜和由紀朝藍色圖案的一號月台走。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+      space_after: true
+    - text: ホーム
+      romaji: Hōmu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 入り口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 一番
+      romaji: ichiban
+      reading: いちばん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふたりはあおいえのほうへあるきます。ホームのいりぐちにいちばんとあります。
+    romaji: Futari wa aoi e no hō e arukimasu. Hōmu no iriguchi ni ichiban to arimasu.
+    translation_zh_tw: 兩人往藍色圖案走。月台入口標著一號。
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: 時刻表
+      romaji: Jikokuhyō
+      reading: じこくひょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: じこくひょうのあおいえとおなじです。ここですね。
+    romaji: Jikokuhyō no aoi e to onaji desu. Koko desu ne.
+    translation_zh_tw: 和時刻表上的藍色圖案一樣，就是這裡吧。
+- id: s06
+  image: images/0992/s06.webp
+  visual_zh_tw: 兩人在月台內的長凳坐下，時鐘接近十一點十分。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional small station with blue
+    Park Route and green Town Route icon, clearly separated entrances to Platform 1 and 2. Blue train 11:10, green
+    train 11:00. Only Mina and Yuki present. No real route, brand, or schedule. Wait behind tactile strip. Mina,
+    Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers.
+    Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Women
+    supported on open bench with feet planted behind tactile strip, platform clock now 11:09, blue train small in
+    distance. Show only the stated cast. Standing figures stand with connected feet planted on the clear floor or
+    pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Fictional small station with blue Park Route and green Town Route icon, clearly separated entrances to Platform
+      1 and 2. Blue train 11:10, green train 11:00. Only Mina and Yuki present. No real route, brand, or schedule.
+      Wait behind tactile strip.
+    carry_over:
+    - 兩人在月台內的長凳坐下，時鐘接近十一點十分。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+      space_after: true
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: すぐ
+      romaji: sugu
+      space_after: true
+    - text: 十一時
+      romaji: jūichiji
+      reading: じゅういちじ
+      space_after: true
+    - text: 十分
+      romaji: juppun
+      reading: じゅっぷん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ふたりはベンチでまちます。とけいはもうすぐじゅういちじじゅっぷんです。
+    romaji: Futari wa benchi de machimasu. Tokei wa mō sugu jūichiji juppun desu.
+    translation_zh_tw: 兩人在長凳上等，時鐘快到十一點十分了。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+      space_after: true
+    - text: 止まる
+      romaji: Tomaru
+      reading: とまる
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待ちましょう。
+      romaji: machimashō.
+      reading: まちましょう
+    spoken: あおいでんしゃがみえます。とまるまでここでまちましょう。
+    romaji: Aoi densha ga miemasu. Tomaru made koko de machimashō.
+    translation_zh_tw: 看得到藍色列車了。等它停好再上車吧。
+- id: s07
+  image: images/0992/s07.webp
+  visual_zh_tw: 藍色列車停下，車身有和月台同樣的公園圖。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional small station with blue
+    Park Route and green Town Route icon, clearly separated entrances to Platform 1 and 2. Blue train 11:10, green
+    train 11:00. Only Mina and Yuki present. No real route, brand, or schedule. Wait behind tactile strip. Mina,
+    Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers.
+    Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Stationary
+    fictional blue train with open doors and tree mark clearly visible, women wait behind the tactile line, no other
+    people. Show only the stated cast. Standing figures stand with connected feet planted on the clear floor or
+    pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Fictional small station with blue Park Route and green Town Route icon, clearly separated entrances to Platform
+      1 and 2. Blue train 11:10, green train 11:00. Only Mina and Yuki present. No real route, brand, or schedule.
+      Wait behind tactile strip.
+    carry_over:
+    - 藍色列車停下，車身有和月台同樣的公園圖。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 電車
+      romaji: Densha
+      reading: でんしゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 止まって、
+      romaji: tomatte,
+      reading: とまって
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 開きます。
+      romaji: akimasu.
+      reading: あきます
+      space_after: true
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 車
+      romaji: kuruma
+      reading: くるま
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: でんしゃがとまって、ドアがあきます。あおいくるまにこうえんのえがあります。
+    romaji: Densha ga tomatte, doa ga akimasu. Aoi kuruma ni kōen no e ga arimasu.
+    translation_zh_tw: 列車停妥，車門開了。藍色車上有公園圖案。
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: true
+    - text: いっしょ
+      romaji: Issho
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗りましょう。
+      romaji: norimashō.
+      reading: のりましょう
+    spoken: これがこうえんのでんしゃですね。いっしょにのりましょう。
+    romaji: Kore ga kōen no densha desu ne. Issho ni norimashō.
+    translation_zh_tw: 這就是去公園的車了吧。我們一起上車吧。
+- id: s08
+  image: images/0992/s08.webp
+  visual_zh_tw: 米娜和由紀上車，由紀向米娜道謝。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional small station with blue
+    Park Route and green Town Route icon, clearly separated entrances to Platform 1 and 2. Blue train 11:10, green
+    train 11:00. Only Mina and Yuki present. No real route, brand, or schedule. Wait behind tactile strip. Mina,
+    Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers.
+    Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Safe
+    boarding from one level platform, Yuki and Mina in sequence at open train doorway; bodies separate from door
+    frame, no other people. Show only the stated cast. Standing figures stand with connected feet planted on the
+    clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with physically
+    plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces
+    and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative
+    text.
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Fictional small station with blue Park Route and green Town Route icon, clearly separated entrances to Platform
+      1 and 2. Blue train 11:10, green train 11:00. Only Mina and Yuki present. No real route, brand, or schedule.
+      Wait behind tactile strip.
+    carry_over:
+    - 米娜和由紀上車，由紀向米娜道謝。
+  lines:
+  - id: s08-l01
+    speaker: yuki
+    spans:
+    - text: ミナ、
+      romaji: Mina,
+      space_after: true
+    - text: ありがとう。
+      romaji: arigatō.
+      space_after: true
+    - text: 時刻表
+      romaji: Jikokuhyō
+      reading: じこくひょう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 分かりました。
+      romaji: wakarimashita.
+      reading: わかりました
+    spoken: ミナ、ありがとう。じこくひょうをみて、でんしゃがわかりました。
+    romaji: Mina, arigatō. Jikokuhyō o mite, densha ga wakarimashita.
+    translation_zh_tw: 米娜，謝謝你。看了時刻表，我知道要搭哪班了。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: つぎ
+      romaji: Tsugi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 来たら、
+      romaji: kitara,
+      reading: きたら
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ましょう。
+      romaji: mimashō.
+      reading: みましょう
+    spoken: つぎにここへきたら、あおいえとじかんをみましょう。
+    romaji: Tsugi ni koko e kitara, aoi e to jikan o mimashō.
+    translation_zh_tw: 下次來，也一起看藍色圖案和時間吧。

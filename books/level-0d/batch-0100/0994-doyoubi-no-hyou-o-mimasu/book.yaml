@@ -1,0 +1,970 @@
+schema_version: 3
+id: 0994
+batch: batch-0100
+level: 0D
+slug: doyoubi-no-hyou-o-mimasu
+title: 土曜日の 表を 見ます
+summary_zh_tw: 健到虛構車站發現平日和週六的時刻表不同。他照順序看日期、車次和時鐘，最後搭上週六的九點半班車。
+speakers:
+- narrator
+vocabulary:
+- surface: 時刻表
+  reading: じこくひょう
+  lemma: 時刻表
+  romaji: jikokuhyō
+  spans:
+  - text: 時刻表
+    romaji: jikokuhyō
+    reading: じこくひょう
+  translation_zh_tw: 時刻表
+  scene_id: s01
+- surface: 電車
+  reading: でんしゃ
+  lemma: 電車
+  romaji: densha
+  spans:
+  - text: 電車
+    romaji: densha
+    reading: でんしゃ
+  translation_zh_tw: 列車
+  scene_id: s02
+- surface: 時計
+  reading: とけい
+  lemma: 時計
+  romaji: tokei
+  spans:
+  - text: 時計
+    romaji: tokei
+    reading: とけい
+  translation_zh_tw: 時鐘
+  scene_id: s04
+- surface: 待ちます
+  reading: まちます
+  lemma: 待つ
+  romaji: machimasu
+  spans:
+  - text: 待ちます
+    romaji: machimasu
+    reading: まちます
+  translation_zh_tw: 等候
+  scene_id: s05
+- surface: 土曜日
+  reading: どようび
+  lemma: 土曜日
+  romaji: doyōbi
+  spans:
+  - text: 土曜日
+    romaji: doyōbi
+    reading: どようび
+  translation_zh_tw: 星期六
+  scene_id: s01
+lexical_exceptions:
+- lemma: 九時十分
+  reason: 平日告示寫九點十分，週六時鐘指向這時仍沒有來車。
+  supporting_scene_ids:
+  - s02
+  - s05
+- lemma: 九時三十分
+  reason: 星期六告示顯示九點半，列車在這時前抵站。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s06
+  - s07
+- lemma: 九時五分
+  reason: 核對時刻時，大時鐘顯示九點零五分。
+  supporting_scene_ids:
+  - s04
+- lemma: 開く
+  reason: 列車停穩後車門打開，健才進去。
+  supporting_scene_ids:
+  - s08
+- lemma: 平日
+  reason: 灰色板的週一到週五用簡單的日曆小圖呈現。
+  supporting_scene_ids:
+  - s02
+  - s03
+scenes:
+- id: s01
+  image: images/0994/s01.webp
+  visual_zh_tw: 健站在小站兩張時刻表前。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional rail station with split
+    timetable panels: weekday white 9:10, Saturday brown 9:30. Today Saturday (simple Japanese 土 or Saturday color
+    icon if required), clock initially 9:05 then 9:29. Only Ken shown. Safety line and level boarding. No real route/operator.
+    Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers. Wide lobby,
+    grounded Ken holds plain rail ticket in one hand. Two distinct timetable notices white and brown with big simple
+    numerals. Show only the stated cast. Standing figures stand with connected feet planted on the clear floor or
+    pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.'
+  continuity:
+    characters: &id001
+    - ken
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - 'Fictional rail station with split timetable panels: weekday white 9:10, Saturday brown 9:30. Today Saturday
+      (simple Japanese 土 or Saturday color icon if required), clock initially 9:05 then 9:29. Only Ken shown. Safety
+      line and level boarding. No real route/operator.'
+    carry_over:
+    - 健站在小站兩張時刻表前。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 土曜日
+      romaji: doyōbi
+      reading: どようび
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 朝、
+      romaji: asa,
+      reading: あさ
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ケンはどようびのあさ、ちいさいえきへいきます。
+    romaji: Ken wa doyōbi no asa, chiisai eki e ikimasu.
+    translation_zh_tw: 星期六早上，健去了小站。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 改札
+      romaji: Kaisatsu
+      reading: かいさつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 時刻表
+      romaji: jikokuhyō
+      reading: じこくひょう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白くて、
+      romaji: shirokute,
+      reading: しろくて
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 茶色
+      romaji: chairo
+      reading: ちゃいろ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: かいさつのまえにじこくひょうがふたつあります。ひだりはしろくて、みぎはちゃいろです。
+    romaji: Kaisatsu no mae ni jikokuhyō ga futatsu arimasu. Hidari wa shirokute, migi wa chairo desu.
+    translation_zh_tw: 剪票口前有兩張時刻表，左右顏一白一棕。
+- id: s02
+  image: images/0994/s02.webp
+  visual_zh_tw: 健先看平日那張，是九點十分。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional rail station with split
+    timetable panels: weekday white 9:10, Saturday brown 9:30. Today Saturday (simple Japanese 土 or Saturday color
+    icon if required), clock initially 9:05 then 9:29. Only Ken shown. Safety line and level boarding. No real route/operator.
+    Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers. Ken near
+    left white timetable points at 9:10 and weekday pictogram, brown Saturday panel with 9:30 offset to right. Show
+    only the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated
+    figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - 'Fictional rail station with split timetable panels: weekday white 9:10, Saturday brown 9:30. Today Saturday
+      (simple Japanese 土 or Saturday color icon if required), clock initially 9:05 then 9:29. Only Ken shown. Safety
+      line and level boarding. No real route/operator.'
+    carry_over:
+    - 健先看平日那張，是九點十分。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: まず、
+      romaji: Mazu,
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時刻表
+      romaji: jikokuhyō
+      reading: じこくひょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+      space_after: true
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 平日
+      romaji: heijitsu
+      reading: へいじつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時刻表
+      romaji: jikokuhyō
+      reading: じこくひょう
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まず、ひだりのじこくひょうのうえをみます。ひだりはへいじつのじこくひょうです。
+    romaji: Mazu, hidari no jikokuhyō no ue o mimasu. Hidari wa heijitsu no jikokuhyō desu.
+    translation_zh_tw: 先看左邊時刻表上方。左邊是平日時刻表。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 九時
+      romaji: kuji
+      reading: くじ
+      space_after: true
+    - text: 十分
+      romaji: juppun
+      reading: じゅっぷん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ひだりのかみには、くじじゅっぷんのでんしゃがあります。
+    romaji: Hidari no kami ni wa, kuji juppun no densha ga arimasu.
+    translation_zh_tw: 左邊寫了九點十分的車。
+- id: s03
+  image: images/0994/s03.webp
+  visual_zh_tw: 健站在右側的星期六時刻表前，看到九點半的班次。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional rail station with split
+    timetable panels: weekday white 9:10, Saturday brown 9:30. Today Saturday (simple Japanese 土 or Saturday color
+    icon if required), clock initially 9:05 then 9:29. Only Ken shown. Safety line and level boarding. No real route/operator.
+    Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers. Ken turns
+    smoothly to brown schedule with Saturday icon and 9:30, white left still visible, no additional body. Show only
+    the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated figures
+    are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture
+    never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20
+    percent. Full-bleed natural foreground. No captions, logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - 'Fictional rail station with split timetable panels: weekday white 9:10, Saturday brown 9:30. Today Saturday
+      (simple Japanese 土 or Saturday color icon if required), clock initially 9:05 then 9:29. Only Ken shown. Safety
+      line and level boarding. No real route/operator.'
+    carry_over:
+    - 健站在右側的星期六時刻表前，看到九點半的班次。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: きょう
+      romaji: Kyō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 平日
+      romaji: heijitsu
+      reading: へいじつ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+      space_after: true
+    - text: 土曜日
+      romaji: Doyōbi
+      reading: どようび
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きょうはへいじつではありません。どようびです。
+    romaji: Kyō wa heijitsu de wa arimasen. Doyōbi desu.
+    translation_zh_tw: 今天不是平日，是星期六。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: つぎ
+      romaji: Tsugi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 土曜日
+      romaji: doyōbi
+      reading: どようび
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時刻表
+      romaji: jikokuhyō
+      reading: じこくひょう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+      space_after: true
+    - text: 電車
+      romaji: Densha
+      reading: でんしゃ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 九時
+      romaji: kuji
+      reading: くじ
+      space_after: true
+    - text: 三十分
+      romaji: sanjuppun
+      reading: さんじゅっぷん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: つぎにみぎのどようびのじこくひょうをみます。でんしゃはくじさんじゅっぷんです。
+    romaji: Tsugi ni migi no doyōbi no jikokuhyō o mimasu. Densha wa kuji sanjuppun desu.
+    translation_zh_tw: 接著看右邊的星期六時刻表。車是九點半。
+- id: s04
+  image: images/0994/s04.webp
+  visual_zh_tw: 健抬頭看站鐘，時間比九點半還早。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional rail station with split
+    timetable panels: weekday white 9:10, Saturday brown 9:30. Today Saturday (simple Japanese 土 or Saturday color
+    icon if required), clock initially 9:05 then 9:29. Only Ken shown. Safety line and level boarding. No real route/operator.
+    Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers. Medium-wide,
+    Ken glances at clearly correct station clock 9:05, brown 9:30 below, no moving minute-hand ambiguity. Show only
+    the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated figures
+    are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture
+    never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20
+    percent. Full-bleed natural foreground. No captions, logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - 'Fictional rail station with split timetable panels: weekday white 9:10, Saturday brown 9:30. Today Saturday
+      (simple Japanese 土 or Saturday color icon if required), clock initially 9:05 then 9:29. Only Ken shown. Safety
+      line and level boarding. No real route/operator.'
+    carry_over:
+    - 健抬頭看站鐘，時間比九點半還早。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: さいご
+      romaji: Saigo
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+      space_after: true
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 九時
+      romaji: kuji
+      reading: くじ
+      space_after: true
+    - text: 五分
+      romaji: gofun
+      reading: ごふん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: さいごに、えきのとけいをみます。いまはくじごふんです。
+    romaji: Saigo ni, eki no tokei o mimasu. Ima wa kuji gofun desu.
+    translation_zh_tw: 最後看車站的時鐘。現在是九點零五分。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 九時
+      romaji: Kuji
+      reading: くじ
+      space_after: true
+    - text: 三十分
+      romaji: sanjuppun
+      reading: さんじゅっぷん
+      space_after: true
+    - text: まで、
+      romaji: made,
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: くじさんじゅっぷんまで、まだじかんがあります。
+    romaji: Kuji sanjuppun made, mada jikan ga arimasu.
+    translation_zh_tw: 離九點半還有一些時間。
+- id: s05
+  image: images/0994/s05.webp
+  visual_zh_tw: 他到月台坐下，九點十分時沒有列車進站。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional rail station with split
+    timetable panels: weekday white 9:10, Saturday brown 9:30. Today Saturday (simple Japanese 土 or Saturday color
+    icon if required), clock initially 9:05 then 9:29. Only Ken shown. Safety line and level boarding. No real route/operator.
+    Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers. Ken supported
+    on bench far back behind safety strip, empty track and platform. Clock reads 9:10, a deliberate time sequence.
+    Show only the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement;
+    seated figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - 'Fictional rail station with split timetable panels: weekday white 9:10, Saturday brown 9:30. Today Saturday
+      (simple Japanese 土 or Saturday color icon if required), clock initially 9:05 then 9:29. Only Ken shown. Safety
+      line and level boarding. No real route/operator.'
+    carry_over:
+    - 他到月台坐下，九點十分時沒有列車進站。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ホーム
+      romaji: hōmu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行って、
+      romaji: itte,
+      reading: いって
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って
+      romaji: suwatte
+      reading: すわって
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: ケンはホームにいって、ベンチにすわってまちます。
+    romaji: Ken wa hōmu ni itte, benchi ni suwatte machimasu.
+    translation_zh_tw: 健走到月台，坐在長凳等候。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 九時
+      romaji: kuji
+      reading: くじ
+      space_after: true
+    - text: 十分
+      romaji: juppun
+      reading: じゅっぷん
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: が、
+      romaji: ga,
+      space_after: true
+    - text: きょう
+      romaji: kyō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来ません。
+      romaji: kimasen.
+      reading: きません
+    spoken: とけいはくじじゅっぷんですが、きょうはまだでんしゃがきません。
+    romaji: Tokei wa kuji juppun desu ga, kyō wa mada densha ga kimasen.
+    translation_zh_tw: 時鐘到了九點十分，但今天這時候還沒車。
+- id: s06
+  image: images/0994/s06.webp
+  visual_zh_tw: 他在月台的同色看板再次確認九點半。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional rail station with split
+    timetable panels: weekday white 9:10, Saturday brown 9:30. Today Saturday (simple Japanese 土 or Saturday color
+    icon if required), clock initially 9:05 then 9:29. Only Ken shown. Safety line and level boarding. No real route/operator.
+    Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers. Ken stands
+    on safe waiting floor by small brown schedule 9:30, station clock later shows 9:25; clearly separated from track.
+    Show only the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement;
+    seated figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - 'Fictional rail station with split timetable panels: weekday white 9:10, Saturday brown 9:30. Today Saturday
+      (simple Japanese 土 or Saturday color icon if required), clock initially 9:05 then 9:29. Only Ken shown. Safety
+      line and level boarding. No real route/operator.'
+    carry_over:
+    - 他在月台的同色看板再次確認九點半。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ホーム
+      romaji: Hōmu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 土曜日
+      romaji: doyōbi
+      reading: どようび
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時刻表
+      romaji: jikokuhyō
+      reading: じこくひょう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ホームにもどようびのじこくひょうがあります。
+    romaji: Hōmu ni mo doyōbi no jikokuhyō ga arimasu.
+    translation_zh_tw: 月台上也有星期六的時刻表。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 九時
+      romaji: kuji
+      reading: くじ
+      space_after: true
+    - text: 三十分
+      romaji: sanjuppun
+      reading: さんじゅっぷん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: ケンはくじさんじゅっぷんのじかんをみて、ここでまちます。
+    romaji: Ken wa kuji sanjuppun no jikan o mite, koko de machimasu.
+    translation_zh_tw: 健再看了一眼九點半的時間，就在這裡等。
+- id: s07
+  image: images/0994/s07.webp
+  visual_zh_tw: 藍車在九點半前停好，健還在月台安全線內。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional rail station with split
+    timetable panels: weekday white 9:10, Saturday brown 9:30. Today Saturday (simple Japanese 土 or Saturday color
+    icon if required), clock initially 9:05 then 9:29. Only Ken shown. Safety line and level boarding. No real route/operator.
+    Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers. Fictional
+    blue train stationary and doors opening; Ken stays safely behind tactile strip and looks at clock nearing 9:30.
+    Show only the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement;
+    seated figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - 'Fictional rail station with split timetable panels: weekday white 9:10, Saturday brown 9:30. Today Saturday
+      (simple Japanese 土 or Saturday color icon if required), clock initially 9:05 then 9:29. Only Ken shown. Safety
+      line and level boarding. No real route/operator.'
+    carry_over:
+    - 藍車在九點半前停好，健還在月台安全線內。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 少し
+      romaji: Sukoshi
+      reading: すこし
+      space_after: true
+    - text: して、
+      romaji: shite,
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来て
+      romaji: kite
+      reading: きて
+      space_after: true
+    - text: 止まります。
+      romaji: tomarimasu.
+      reading: とまります
+    spoken: すこしして、あおいでんしゃがきてとまります。
+    romaji: Sukoshi shite, aoi densha ga kite tomarimasu.
+    translation_zh_tw: 過了一會兒，藍色列車進站停下。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: すぐ
+      romaji: sugu
+      space_after: true
+    - text: 九時
+      romaji: kuji
+      reading: くじ
+      space_after: true
+    - text: 三十分
+      romaji: sanjuppun
+      reading: さんじゅっぷん
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 土曜日
+      romaji: Doyōbi
+      reading: どようび
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: とけいはもうすぐくじさんじゅっぷんです。どようびのでんしゃです。
+    romaji: Tokei wa mō sugu kuji sanjuppun desu. Doyōbi no densha desu.
+    translation_zh_tw: 時鐘快九點半了，是星期六的那班車。
+- id: s08
+  image: images/0994/s08.webp
+  visual_zh_tw: 健確認車門已開，才踏上列車。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional rail station with split
+    timetable panels: weekday white 9:10, Saturday brown 9:30. Today Saturday (simple Japanese 土 or Saturday color
+    icon if required), clock initially 9:05 then 9:29. Only Ken shown. Safety line and level boarding. No real route/operator.
+    Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers. Clear safe
+    step onto stopped train floor through open doorway; Ken whole with no rail or door through body, brown board
+    behind. Show only the stated cast. Standing figures stand with connected feet planted on the clear floor or
+    pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: fictional railway station
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - 'Fictional rail station with split timetable panels: weekday white 9:10, Saturday brown 9:30. Today Saturday
+      (simple Japanese 土 or Saturday color icon if required), clock initially 9:05 then 9:29. Only Ken shown. Safety
+      line and level boarding. No real route/operator.'
+    carry_over:
+    - 健確認車門已開，才踏上列車。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 開いた
+      romaji: aita
+      reading: あいた
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: ケンはあいたドアから、でんしゃのなかへはいります。
+    romaji: Ken wa aita doa kara, densha no naka e hairimasu.
+    translation_zh_tw: 健從打開的車門走進列車。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 月曜日
+      romaji: Getsuyōbi
+      reading: げつようび
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 土曜日
+      romaji: Doyōbi
+      reading: どようび
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: きょう
+      romaji: kyō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: でした。
+      romaji: deshita.
+    spoken: げつようびはひだりのかみです。どようびのきょうはみぎのかみでした。
+    romaji: Getsuyōbi wa hidari no kami desu. Doyōbi no kyō wa migi no kami deshita.
+    translation_zh_tw: 星期一看左邊那張。今天是星期六，所以看右邊那張。
