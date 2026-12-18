@@ -31,6 +31,8 @@ to another language.
   before pushing owner-authorized changes, and get explicit authorization before changing visibility.
 - YouTube uploads use unlisted visibility unless the owner explicitly authorizes another setting.
   Verify the target channel and the authorized visibility by remote read-back.
+- When the YouTube daily quota stops the requested uploads, keep the remaining videos, captions,
+  and thumbnails on the upload schedule and begin the next requested production batch immediately.
 - Preserve unrelated user changes. Never overwrite a different-hash artifact or use destructive
   Git commands to clear work that is not yours.
 
