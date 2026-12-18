@@ -14,6 +14,7 @@
 | 0836–0840 | 19:00 | [日文](0836-0840/ja.srt) · [繁中](0836-0840/zh-TW.srt) | [章節](0836-0840/chapters.txt) | [SHA-256](0836-0840/verification.json) |
 | 0841–0845 | 19:04 | [日文](0841-0845/ja.srt) · [繁中](0841-0845/zh-TW.srt) | [章節](0841-0845/chapters.txt) | [SHA-256](0841-0845/verification.json) |
 | 0846–0850 | 19:04 | [日文](0846-0850/ja.srt) · [繁中](0846-0850/zh-TW.srt) | [章節](0846-0850/chapters.txt) | [SHA-256](0846-0850/verification.json) |
+| 0851–0855 | 18:15 | [日文](0851-0855/ja.srt) · [繁中](0851-0855/zh-TW.srt) | [章節](0851-0855/chapters.txt) | [SHA-256](0851-0855/verification.json) |
 | 0861–0865 | 17:51 | [日文](0861-0865/ja.srt) · [繁中](0861-0865/zh-TW.srt) | [章節](0861-0865/chapters.txt) | [SHA-256](0861-0865/verification.json) |
 | 0866–0870 | 18:28 | [日文](0866-0870/ja.srt) · [繁中](0866-0870/zh-TW.srt) | [章節](0866-0870/chapters.txt) | [SHA-256](0866-0870/verification.json) |
 | 0871–0875 | 17:53 | [日文](0871-0875/ja.srt) · [繁中](0871-0875/zh-TW.srt) | [章節](0871-0875/chapters.txt) | [SHA-256](0871-0875/verification.json) |
@@ -23,7 +24,7 @@
 | 0891–0895 | 17:33 | [日文](0891-0895/ja.srt) · [繁中](0891-0895/zh-TW.srt) | [章節](0891-0895/chapters.txt) | [SHA-256](0891-0895/verification.json) |
 | 0896–0900 | 18:14 | [日文](0896-0900/ja.srt) · [繁中](0896-0900/zh-TW.srt) | [章節](0896-0900/chapters.txt) | [SHA-256](0896-0900/verification.json) |
 
-共 18 部，收錄 90 冊。
+共 19 部，收錄 95 冊。
 
 [讀本目錄](../../books/index/0801-0900.md) · [合輯總目錄](../README.md)
 
