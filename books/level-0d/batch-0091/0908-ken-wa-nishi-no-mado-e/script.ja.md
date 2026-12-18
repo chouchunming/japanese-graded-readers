@@ -4,11 +4,11 @@
 
 ケンは月（つき）が見たい（みたい）ので、カレンダーを持って（もって）来ました。（きました）
 
-*Ken wa tsuki ga mitai no de, karendā o motte kimashita.*
+*Ken wa tsuki ga mitai node, karendā o motte kimashita.*
 
-この部屋（へや）の入口（いりぐち）からは、二（ふた）つの窓（まど）が見えます。（みえます）
+この部屋（へや）の入口（いりぐち）からは、二つ（ふたつ）の窓（まど）が見えます。（みえます）
 
-*Kono heya no iriguchi kara wa, futa tsu no mado ga miemasu.*
+*Kono heya no iriguchi kara wa, futatsu no mado ga miemasu.*
 
 ## s02
 
@@ -18,7 +18,7 @@
 
 建物（たてもの）が近い（ちかい）ので、空（そら）が少し（すこし）しか見えません。（みえません）
 
-*Tatemono ga chikai no de, sora ga sukoshi shika miemasen.*
+*Tatemono ga chikai node, sora ga sukoshi shika miemasen.*
 
 ## s03
 
@@ -28,7 +28,7 @@
 
 空（そら）が広く（ひろく）見える（みえる）ので、西（にし）の窓（まど）へ行きます。（いきます）
 
-*Sora ga hiroku mieru no de, nishi no mado e ikimasu.*
+*Sora ga hiroku mieru node, nishi no mado e ikimasu.*
 
 ## s04
 
@@ -42,9 +42,9 @@
 
 ## s05
 
-屋根（やね）の上（うえ）にはまだ何（なん）も見えない（みえない）ので、そこで待ちます。（まちます）
+屋根（やね）の上（うえ）にはまだ何（なに）も見えない（みえない）ので、そこで待ちます。（まちます）
 
-*Yane no ue ni wa mada nan mo mienai no de, soko de machimasu.*
+*Yane no ue ni wa mada nani mo mienai node, soko de machimasu.*
 
 空（そら）が暗く（くらく）なるまで、窓（まど）のそばにいます。
 
@@ -54,7 +54,7 @@
 
 窓（まど）のそばに椅子（いす）があるので、ケンはそこに座ります。（すわります）
 
-*Mado no soba ni isu ga aru no de, Ken wa soko ni suwarimasu.*
+*Mado no soba ni isu ga aru node, Ken wa soko ni suwarimasu.*
 
 ここに座って（すわって）も、窓（まど）から屋根（やね）の上（うえ）が見えます。（みえます）
 

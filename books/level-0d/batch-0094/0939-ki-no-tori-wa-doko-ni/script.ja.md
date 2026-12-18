@@ -6,13 +6,13 @@
 
 *Asa, ten'in ga mise no mae ni tachimasu.*
 
-屋根（やね）の上（うえ）には小さい（ちいさい）鳥（とり）が一（ひと）羽（わ）います。
+屋根（やね）の上（うえ）には小さい（ちいさい）鳥（とり）が一羽（いちわ）います。
 
-*Yane no ue ni wa chiisai tori ga hito wa imasu.*
+*Yane no ue ni wa chiisai tori ga ichiwa imasu.*
 
-店（みせ）の中（なか）にも、鳥（とり）が一（ひと）羽（わ）います。
+店（みせ）の中（なか）にも、鳥（とり）が一羽（いちわ）います。
 
-*Mise no naka ni mo, tori ga hito wa imasu.*
+*Mise no naka ni mo, tori ga ichiwa imasu.*
 
 ## s02
 
@@ -20,9 +20,9 @@
 
 *Mise no tori wa ki de tsukutta tori desu.*
 
-店員（てんいん）は箱（ばこ）から木（き）の鳥（とり）を出します。（だします）
+店員（てんいん）は箱（はこ）から木（き）の鳥（とり）を出します。（だします）
 
-*Ten'in wa bako kara ki no tori o dashimasu.*
+*Ten'in wa hako kara ki no tori o dashimasu.*
 
 入口（いりぐち）のそばの棚（たな）に鳥（とり）を置きます。（おきます）
 
@@ -36,7 +36,7 @@
 
 入口（いりぐち）が暗い（くらい）ので、木（き）の鳥（とり）がよく見えません。（みえません）
 
-*Iriguchi ga kurai no de, ki no tori ga yoku miemasen.*
+*Iriguchi ga kurai node, ki no tori ga yoku miemasen.*
 
 ドアの後ろ（うしろ）に鳥（とり）が少し（すこし）見えます。（みえます）
 
@@ -48,13 +48,13 @@
 
 *Ten'in wa kurai tana kara ki no tori o torimasu.*
 
-木（き）の絵（え）も一（いち）枚、（まい）棚（たな）から取ります。（とります）
+木（き）の絵（え）も一枚、（いちまい）棚（たな）から取ります。（とります）
 
-*Ki no e mo ichi mai, tana kara torimasu.*
+*Ki no e mo ichimai, tana kara torimasu.*
 
 窓（まど）のそばが明るい（あかるい）ので、そこへ持って（もって）行きます。（いきます）
 
-*Mado no soba ga akarui no de, soko e motte ikimasu.*
+*Mado no soba ga akarui node, soko e motte ikimasu.*
 
 ## s05
 
@@ -78,7 +78,7 @@
 
 窓（まど）のそばは明るい（あかるい）ので、鳥（とり）も絵（え）も見えます。（みえます）
 
-*Mado no soba wa akarui no de, tori mo e mo miemasu.*
+*Mado no soba wa akarui node, tori mo e mo miemasu.*
 
 店員（てんいん）は窓（まど）のそばにします。
 
@@ -100,13 +100,13 @@
 
 ## s08
 
-店員（てんいん）は空（そら）の箱（ばこ）を下（した）の棚（たな）に入れます。（いれます）
+店員（てんいん）は空（から）の箱（はこ）を下（した）の棚（たな）に入れます。（いれます）
 
-*Ten'in wa sora no bako o shita no tana ni iremasu.*
+*Ten'in wa kara no hako o shita no tana ni iremasu.*
 
-木（き）の鳥（とり）は箱（ばこ）には戻しません。（もどしません）
+木（き）の鳥（とり）は箱（はこ）には戻しません。（もどしません）
 
-*Ki no tori wa bako ni wa modoshimasen.*
+*Ki no tori wa hako ni wa modoshimasen.*
 
 木（き）の鳥（とり）は明るい（あかるい）窓（まど）のそばに置きます。（おきます）
 

@@ -6,9 +6,9 @@
 
 *Kinjo no hito wa yoru, mado no soba no isu ni suwatte karendā o mimasu.*
 
-このカレンダーには、三（みっ）つの月（つき）の絵（え）があります。
+このカレンダーには、三つ（みっつ）の月（つき）の絵（え）があります。
 
-*Kono karendā ni wa, mi tsu no tsuki no e ga arimasu.*
+*Kono karendā ni wa, mittsu no tsuki no e ga arimasu.*
 
 ## s02
 
@@ -42,9 +42,9 @@
 
 ## s05
 
-カレンダーを机（つくえ）に置き、（おき）三（みっ）つの月（つき）を左（ひだり）から右（みぎ）へ見ます。（みます）
+カレンダーを机（つくえ）に置き、（おき）三つ（みっつ）の月（つき）を左（ひだり）から右（みぎ）へ見ます。（みます）
 
-*Karendā o tsukue ni oki, mi tsu no tsuki o hidari kara migi e mimasu.*
+*Karendā o tsukue ni oki, mittsu no tsuki o hidari kara migi e mimasu.*
 
 日（ひ）が違う（ちがう）と、月（つき）の白い（しろい）ところも違います。（ちがいます）
 
@@ -76,6 +76,6 @@
 
 *Karendā ni wa, mada sora o mite inai hi no e mo arimasu.*
 
-明日（あした）の空（そら）にも、カレンダーの月（つき）が見えるでしょう（みえるでしょう）か。
+明日（あした）の空（そら）にも、カレンダーの月（つき）が見える（みえる）でしょうか。
 
-*Ashita no sora ni mo, karendā no tsuki ga mierudeshō ka.*
+*Ashita no sora ni mo, karendā no tsuki ga mieru deshō ka.*

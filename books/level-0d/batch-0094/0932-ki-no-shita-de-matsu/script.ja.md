@@ -6,13 +6,13 @@
 
 *Mina to Yuki wa machi no kōen ni kimashita.*
 
-入口（いりぐち）から二（ふた）つの木（き）が見えます。（みえます）
+入口（いりぐち）から二つ（ふたつ）の木（き）が見えます。（みえます）
 
-*Iriguchi kara futa tsu no ki ga miemasu.*
+*Iriguchi kara futatsu no ki ga miemasu.*
 
-お昼（ひる）の前（まえ）に木（き）の下（もと）で会いましょう。（あいましょう）
+お昼（ひる）の前（まえ）に木（き）の下（した）で会いましょう。（あいましょう）
 
-*O hiru no mae ni ki no moto de aimashō.*
+*O hiru no mae ni ki no shita de aimashō.*
 
 ## s02
 
@@ -24,9 +24,9 @@
 
 *Hidari no ki no shita ni wa akai benchi ga arimasu.*
 
-どちらの木（き）の下（もと）で会います（あいます）か。
+どちらの木（き）の下（した）で会います（あいます）か。
 
-*Dochira no ki no moto de aimasu ka.*
+*Dochira no ki no shita de aimasu ka.*
 
 ## s03
 
@@ -108,6 +108,6 @@
 
 *Ashita mo issho ni suzume no koe o kikimashō.*
 
-はい、明日（あした）もこの木（き）の下（もと）で会いましょう。（あいましょう）
+はい、明日（あした）もこの木（き）の下（した）で会いましょう。（あいましょう）
 
-*Hai, ashita mo kono ki no moto de aimashō.*
+*Hai, ashita mo kono ki no shita de aimashō.*

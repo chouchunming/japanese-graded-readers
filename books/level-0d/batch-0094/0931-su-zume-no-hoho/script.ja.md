@@ -6,9 +6,9 @@
 
 *Mina wa asa, machi no chiisai kōen ni ikimasu.*
 
-公園（こうえん）の入口（いりぐち）に一（いち）本（ぽん）の木（き）があります。
+公園（こうえん）の入口（いりぐち）に一本（いっぽん）の木（き）があります。
 
-*Kōen no iriguchi ni ichi pon no ki ga arimasu.*
+*Kōen no iriguchi ni ippon no ki ga arimasu.*
 
 ミナは鳥（とり）の本（ほん）を持って（もって）います。
 

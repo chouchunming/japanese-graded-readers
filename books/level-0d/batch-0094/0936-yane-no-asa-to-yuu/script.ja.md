@@ -10,9 +10,9 @@
 
 *Mazu, asa no yane no shashin o torimasu.*
 
-屋根（やね）の左（ひだり）が明るくて、（あかるくて）右（みぎ）は暗いです。（くらいです）
+屋根（やね）の左（ひだり）が明るくて、（あかるくて）右（みぎ）は暗い（くらい）です。
 
-*Yane no hidari ga akarukute, migi wa kuraidesu.*
+*Yane no hidari ga akarukute, migi wa kurai desu.*
 
 ## s02
 
@@ -20,9 +20,9 @@
 
 *Yane no akarui hō ni tori ga imasu.*
 
-灰色（はいいろ）のハトが一（ひと）羽、（わ）屋根（やね）の上（うえ）にいます。
+灰色（はいいろ）のハトが一羽、（いちわ）屋根（やね）の上（うえ）にいます。
 
-*Haiiro no hato ga hito wa, yane no ue ni imasu.*
+*Haiiro no hato ga ichiwa, yane no ue ni imasu.*
 
 その人（ひと）は屋根（やね）とハトを一緒（いっしょ）に撮ります。（とります）
 
@@ -62,13 +62,13 @@
 
 *Benchi ni suwatte sukoshi machimasu.*
 
-昼（ひる）は屋根（やね）の上（うえ）にハトが二（ふた）羽（わ）来ます。（きます）
+昼（ひる）は屋根（やね）の上（うえ）にハトが二羽（にわ）来ます。（きます）
 
-*Hiru wa yane no ue ni hato ga futa wa kimasu.*
+*Hiru wa yane no ue ni hato ga niwa kimasu.*
 
-昼（ひる）の写真（しゃしん）には二（ふた）羽（わ）のハトがいます。
+昼（ひる）の写真（しゃしん）には二羽（にわ）のハトがいます。
 
-*Hiru no shashin ni wa futa wa no hato ga imasu.*
+*Hiru no shashin ni wa niwa no hato ga imasu.*
 
 ## s06
 
@@ -80,9 +80,9 @@
 
 *Sono hito wa yūgata ni mo onaji tokoro ni tachimasu.*
 
-屋根（やね）の右（みぎ）は明るいです（あかるいです）が、鳥（とり）はいません。
+屋根（やね）の右（みぎ）は明るい（あかるい）ですが、鳥（とり）はいません。
 
-*Yane no migi wa akaruidesu ga, tori wa imasen.*
+*Yane no migi wa akarui desu ga, tori wa imasen.*
 
 ## s07
 
@@ -100,14 +100,14 @@
 
 ## s08
 
-三（さん）枚（まい）の写真（しゃしん）を並べて（ならべて）見ます。（みます）
+三枚（さんまい）の写真（しゃしん）を並べて（ならべて）見ます。（みます）
 
-*San mai no shashin o narabete mimasu.*
+*Sanmai no shashin o narabete mimasu.*
 
 屋根（やね）は同じ（おなじ）ですが、光（ひかり）と鳥（とり）は同じ（おなじ）ではありません。
 
 *Yane wa onaji desu ga, hikari to tori wa onaji de wa arimasen.*
 
-朝（あさ）の写真（しゃしん）ではハトは一（ひと）羽（わ）だけです。
+朝（あさ）の写真（しゃしん）ではハトは一羽（いちわ）だけです。
 
-*Asa no shashin de wa hato wa hito wa dake desu.*
+*Asa no shashin de wa hato wa ichiwa dake desu.*

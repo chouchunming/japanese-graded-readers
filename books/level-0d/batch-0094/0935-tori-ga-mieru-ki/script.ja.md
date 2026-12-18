@@ -6,13 +6,13 @@
 
 *Asa, ten'in wa mise no mado kara soto o mimasu.*
 
-店（みせ）の前（まえ）には二（ふた）つの木（き）があります。
+店（みせ）の前（まえ）には二つ（ふたつ）の木（き）があります。
 
-*Mise no mae ni wa futa tsu no ki ga arimasu.*
+*Mise no mae ni wa futatsu no ki ga arimasu.*
 
-鳥（とり）が見える（みえる）木（き）を一（ひと）つ選びます。（えらびます）
+鳥（とり）が見える（みえる）木（き）を一つ（ひとつ）選びます。（えらびます）
 
-*Tori ga mieru ki o hito tsu erabimasu.*
+*Tori ga mieru ki o hitotsu erabimasu.*
 
 ## s02
 
@@ -24,9 +24,9 @@
 
 *Kono ki wa hikukute, ha ga takusan arimasu.*
 
-葉（は）の後ろ（うしろ）に何（なん）があるか見えません。（みえません）
+葉（は）の後ろ（うしろ）に何（なに）があるか見えません。（みえません）
 
-*Ha no ushiro ni nan ga aru ka miemasen.*
+*Ha no ushiro ni nani ga aru ka miemasen.*
 
 ## s03
 
@@ -38,15 +38,15 @@
 
 *Eda no ushiro ni mise no yane ga miemasu.*
 
-この木（き）には葉（は）が少ないです。（すくないです）
+この木（き）には葉（は）が少ない（すくない）です。
 
-*Kono ki ni wa ha ga sukunaidesu.*
+*Kono ki ni wa ha ga sukunai desu.*
 
 ## s04
 
-左（ひだり）の木（き）の上（うえ）に鳥（とり）が二（ふた）羽（わ）来ます。（きます）
+左（ひだり）の木（き）の上（うえ）に鳥（とり）が二羽（にわ）来ます。（きます）
 
-*Hidari no ki no ue ni tori ga futa wa kimasu.*
+*Hidari no ki no ue ni tori ga niwa kimasu.*
 
 でも、下（した）からは尾（お）が少し（すこし）見える（みえる）だけです。
 
@@ -90,9 +90,9 @@
 
 *Ten'in wa ki to tori no e o dashimasu.*
 
-絵（え）の木（き）には二（ふた）羽（わ）の鳥（とり）がいます。
+絵（え）の木（き）には二羽（にわ）の鳥（とり）がいます。
 
-*E no ki ni wa futa wa no tori ga imasu.*
+*E no ki ni wa niwa no tori ga imasu.*
 
 絵（え）の木（き）は右（みぎ）の木（き）と同じ（おなじ）形（かたち）です。
 

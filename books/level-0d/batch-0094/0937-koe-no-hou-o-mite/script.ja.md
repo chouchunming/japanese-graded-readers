@@ -36,7 +36,7 @@
 
 その人（ひと）は声（こえ）がするので、屋根（やね）を見ます。（みます）
 
-*Sono hito wa koe ga suru no de, yane o mimasu.*
+*Sono hito wa koe ga suru node, yane o mimasu.*
 
 ユキに、一緒（いっしょ）に見ましょう（みましょう）と話します。（はなします）
 
@@ -50,7 +50,7 @@
 
 ここに座って（すわって）もいいですか。
 
-*Koko ni suwatte mo iidesu ka.*
+*Koko ni suwatte mo ii desu ka.*
 
 その人（ひと）は笑って、（わらって）ベンチの左（ひだり）を見ます。（みます）
 
@@ -64,7 +64,7 @@
 
 葉（は）が多い（おおい）ので、ここからは鳥（とり）が見えません。（みえません）
 
-*Ha ga ōi no de, koko kara wa tori ga miemasen.*
+*Ha ga ōi node, koko kara wa tori ga miemasen.*
 
 その人（ひと）は静か（しずか）に声（こえ）を聞きます。（ききます）
 
@@ -82,7 +82,7 @@
 
 屋根（やね）が低い（ひくい）ので、鳥（とり）の顔（かお）まで見えます。（みえます）
 
-*Yane ga hikui no de, tori no kao made miemasu.*
+*Yane ga hikui node, tori no kao made miemasu.*
 
 ## s07
 
@@ -96,7 +96,7 @@
 
 一緒（いっしょ）に待った（まった）ので、見つかりました（みつかりました）ね。
 
-*Issho ni matta no de, mitsukarimashita ne.*
+*Issho ni matta node, mitsukarimashita ne.*
 
 ## s08
 
@@ -108,6 +108,6 @@
 
 *Tori wa mada onaji tokoro ni imasu.*
 
-ありがとう。次（つぎ）は私（わたくし）が声（こえ）を聞いて、（きいて）鳥（とり）を探します。（さがします）
+ありがとう。次（つぎ）は私（わたし）が声（こえ）を聞いて、（きいて）鳥（とり）を探します。（さがします）
 
-*Arigatō. Tsugi wa watakushi ga koe o kiite, tori o sagashimasu.*
+*Arigatō. Tsugi wa watashi ga koe o kiite, tori o sagashimasu.*

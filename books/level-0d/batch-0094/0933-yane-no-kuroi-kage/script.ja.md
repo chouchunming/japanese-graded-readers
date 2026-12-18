@@ -66,9 +66,9 @@
 
 *Kaze de ha ga ugoku to, yane no kuroi katachi mo ugokimasu.*
 
-今（いま）は黒い（くろい）形（かたち）が二（ふた）つ見えます。（みえます）
+今（いま）は黒い（くろい）形（かたち）が二つ（ふたつ）見えます。（みえます）
 
-*Ima wa kuroi katachi ga futa tsu miemasu.*
+*Ima wa kuroi katachi ga futatsu miemasu.*
 
 ## s06
 

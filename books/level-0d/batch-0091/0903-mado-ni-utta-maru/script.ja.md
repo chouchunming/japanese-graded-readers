@@ -36,7 +36,7 @@
 
 でも、窓（まど）の下（した）のほうに白い（しろい）丸（まる）が見えます。（みえます）
 
-*De mo, mado no shita no hō ni shiroi maru ga miemasu.*
+*Demo, mado no shita no hō ni shiroi maru ga miemasu.*
 
 近所（きんじょ）の人（ひと）は月（つき）だと思います。（おもいます）
 
@@ -52,9 +52,9 @@
 
 *Mado no shiroi maru mo migi ni ugokimasu.*
 
-あの丸（まる）はカレンダーの絵でした。（えでした）
+あの丸（まる）はカレンダーの絵（え）でした。
 
-*Ano maru wa karendā no edeshita.*
+*Ano maru wa karendā no e deshita.*
 
 ## s05
 
@@ -110,4 +110,4 @@
 
 窓（まど）の白い（しろい）丸（まる）と空（そら）の月（つき）は同じ（おなじ）ではありませんでした。
 
-*Mado no shiroi maru to sora no tsuki wa onaji de wa arimasendeshita.*
+*Mado no shiroi maru to sora no tsuki wa onaji de wa arimasen deshita.*

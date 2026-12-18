@@ -2,9 +2,9 @@
 
 ## s01
 
-ユキは町（まち）で鳥（とり）の絵（え）を描きたいです。（えがきたいです）
+ユキは町（まち）で鳥（とり）の絵（え）を描きたい（えがきたい）です。
 
-*Yuki wa machi de tori no e o egakitaidesu.*
+*Yuki wa machi de tori no e o egakitai desu.*
 
 ミナと一緒（いっしょ）に、店（みせ）の前（まえ）で鳥（とり）を探します。（さがします）
 
@@ -50,7 +50,7 @@
 
 屋根（やね）の後ろ（うしろ）に行った（いった）ので、ここからは見えません。（みえません）
 
-*Yane no ushiro ni itta no de, koko kara wa miemasen.*
+*Yane no ushiro ni itta node, koko kara wa miemasen.*
 
 紙（かみ）にはまだ木（き）の絵（え）しかありません。
 
@@ -68,7 +68,7 @@
 
 鳥（とり）の声（こえ）がするので、この木（き）の近く（ちかく）にいます。
 
-*Tori no koe ga suru no de, kono ki no chikaku ni imasu.*
+*Tori no koe ga suru node, kono ki no chikaku ni imasu.*
 
 ## s06
 
@@ -88,21 +88,21 @@
 
 ここから顔（かお）が見える（みえる）ので、今、（いま）絵（え）を描きます。（えがきます）
 
-*Koko kara kao ga mieru no de, ima, e o egakimasu.*
+*Koko kara kao ga mieru node, ima, e o egakimasu.*
 
 最後（さいご）に、ユキは紙（かみ）に右（みぎ）の木（き）と鳥（とり）を描きます。（えがきます）
 
 *Saigo ni, Yuki wa kami ni migi no ki to tori o egakimasu.*
 
-木（き）が二（ふた）つある絵（え）になりましたね。
+木（き）が二つ（ふたつ）ある絵（え）になりましたね。
 
-*Ki ga futa tsu aru e ni narimashita ne.*
+*Ki ga futatsu aru e ni narimashita ne.*
 
 ## s08
 
-ユキは二（ふた）つの木（き）と鳥（とり）の絵（え）をミナに見せます。（みせます）
+ユキは二つ（ふたつ）の木（き）と鳥（とり）の絵（え）をミナに見せます。（みせます）
 
-*Yuki wa futa tsu no ki to tori no e o Mina ni misemasu.*
+*Yuki wa futatsu no ki to tori no e o Mina ni misemasu.*
 
 屋根（やね）の右（みぎ）と左、（ひだり）鳥（とり）はどちらにいますか。
 

@@ -48,9 +48,9 @@
 
 *Mina wa shiroi kami ni yane no e o egakimasu.*
 
-紙（かみ）の上（うえ）のほうは何（なん）も描きません。（えがきません）
+紙（かみ）の上（うえ）のほうは何（なに）も描きません。（えがきません）
 
-*Kami no ue no hō wa nan mo egakimasen.*
+*Kami no ue no hō wa nani mo egakimasen.*
 
 月（つき）が見えたら、（みえたら）ここに描きます。（えがきます）
 

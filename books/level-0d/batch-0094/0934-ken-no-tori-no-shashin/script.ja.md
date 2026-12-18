@@ -24,9 +24,9 @@
 
 *Yane no shita wa kurakute, tori ga miemasen.*
 
-赤い（あかい）ベンチの前（まえ）は明るいです。（あかるいです）
+赤い（あかい）ベンチの前（まえ）は明るい（あかるい）です。
 
-*Akai benchi no mae wa akaruidesu.*
+*Akai benchi no mae wa akarui desu.*
 
 ## s03
 
@@ -76,9 +76,9 @@
 
 *Tori ga akarui tokoro de tomarimasu.*
 
-ケンはそこで写真（しゃしん）を一（いち）枚（まい）撮ります。（とります）
+ケンはそこで写真（しゃしん）を一枚（いちまい）撮ります。（とります）
 
-*Ken wa soko de shashin o ichi mai torimasu.*
+*Ken wa soko de shashin o ichimai torimasu.*
 
 白い（しろい）顔（かお）と長い（ながい）尾（お）が見えます。（みえます）
 
@@ -94,9 +94,9 @@
 
 *Shashin de shiroi kao to nagai o ga miemasu.*
 
-この一（いち）枚（まい）にします。
+この一枚（いちまい）にします。
 
-*Kono ichi mai ni shimasu.*
+*Kono ichimai ni shimasu.*
 
 ## s08
 

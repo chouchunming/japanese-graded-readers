@@ -4,11 +4,11 @@
 
 近所（きんじょ）の人（ひと）は月（つき）を見たい（みたい）ので、窓（まど）のそばに立ちます。（たちます）
 
-*Kinjo no hito wa tsuki o mitai no de, mado no soba ni tachimasu.*
+*Kinjo no hito wa tsuki o mitai node, mado no soba ni tachimasu.*
 
 でも、窓（まど）のガラスは部屋（へや）の電気（でんき）で明るい（あかるい）です。
 
-*De mo, mado no garasu wa heya no denki de akarui desu.*
+*Demo, mado no garasu wa heya no denki de akarui desu.*
 
 ## s02
 
@@ -32,13 +32,13 @@
 
 ## s04
 
-窓（まど）のそばとドアのそばに電気（でんき）が一（ひと）つずつあります。
+窓（まど）のそばとドアのそばに電気（でんき）が一つずつ（ひとつずつ）あります。
 
-*Mado no soba to doa no soba ni denki ga hito tsu zutsu arimasu.*
+*Mado no soba to doa no soba ni denki ga hitotsuzutsu arimasu.*
 
 部屋（へや）の中（なか）も見たい（みたい）ので、ドアのそばの電気（でんき）は消しません。（けしません）
 
-*Heya no naka mo mitai no de, doa no soba no denki wa keshimasen.*
+*Heya no naka mo mitai node, doa no soba no denki wa keshimasen.*
 
 ## s05
 
@@ -68,7 +68,7 @@
 
 窓（まど）が暗く（くらく）なったので、絵（え）と同じ（おなじ）細い（ほそい）月（つき）が見える（みえる）と話します。（はなします）
 
-*Mado ga kuraku natta no de, e to onaji hosoi tsuki ga mieru to hanashimasu.*
+*Mado ga kuraku natta node, e to onaji hosoi tsuki ga mieru to hanashimasu.*
 
 ## s08
 

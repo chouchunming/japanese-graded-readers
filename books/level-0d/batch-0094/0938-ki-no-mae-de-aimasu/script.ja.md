@@ -16,17 +16,17 @@
 
 ## s02
 
-鳥（とり）が来る（くる）公園（こうえん）には入口（いりぐち）が二（ふた）つあります。
+鳥（とり）が来る（くる）公園（こうえん）には入口（いりぐち）が二つ（ふたつ）あります。
 
-*Tori ga kuru kōen ni wa iriguchi ga futa tsu arimasu.*
+*Tori ga kuru kōen ni wa iriguchi ga futatsu arimasu.*
 
 駅（えき）に近い（ちかい）入口（いりぐち）は車（くるま）の道（みち）のそばです。
 
 *Eki ni chikai iriguchi wa kuruma no michi no soba desu.*
 
-もう一（ひと）つの入口（いりぐち）は北（きた）にあります。
+もう一つ（ひとつ）の入口（いりぐち）は北（きた）にあります。
 
-*Mō hito tsu no iriguchi wa kita ni arimasu.*
+*Mō hitotsu no iriguchi wa kita ni arimasu.*
 
 ## s03
 
@@ -40,7 +40,7 @@
 
 車（くるま）が多い（おおい）ので、北（きた）の入口（いりぐち）へ行きます。（いきます）
 
-*Kuruma ga ōi no de, kita no iriguchi e ikimasu.*
+*Kuruma ga ōi node, kita no iriguchi e ikimasu.*
 
 ## s04
 
@@ -48,13 +48,13 @@
 
 *Ken wa mise no mae no michi o arukimasu.*
 
-屋根（やね）の下（もと）で立って、（たって）地図（ちず）を見ます。（みます）
+屋根（やね）の下（した）で立って、（たって）地図（ちず）を見ます。（みます）
 
-*Yane no moto de tatte, chizu o mimasu.*
+*Yane no shita de tatte, chizu o mimasu.*
 
-北（きた）の入口（いりぐち）まで道（みち）は一（ひと）つです。
+北（きた）の入口（いりぐち）まで道（みち）は一つ（ひとつ）です。
 
-*Kita no iriguchi made michi wa hito tsu desu.*
+*Kita no iriguchi made michi wa hitotsu desu.*
 
 ## s05
 
@@ -68,7 +68,7 @@
 
 ここは静か（しずか）なので、ここで会いましょう。（あいましょう）
 
-*Koko wa shizuka na no de, koko de aimashō.*
+*Koko wa shizuka na node, koko de aimashō.*
 
 ## s06
 
@@ -76,9 +76,9 @@
 
 *Ken wa ki to benchi no shashin o torimasu.*
 
-入口（いりぐち）が二（ふた）つあるので、写真（しゃしん）を友達（ともだち）に送ります。（おくります）
+入口（いりぐち）が二つ（ふたつ）あるので、写真（しゃしん）を友達（ともだち）に送ります。（おくります）
 
-*Iriguchi ga futa tsu aru no de, shashin o tomodachi ni okurimasu.*
+*Iriguchi ga futatsu aru node, shashin o tomodachi ni okurimasu.*
 
 黄色い（きいろい）ベンチのそばです。
 

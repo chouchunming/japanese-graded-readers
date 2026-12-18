@@ -2,19 +2,19 @@
 
 ## s01
 
-夜、（よる）ミナは窓（まど）のそばでユキに小さい（ちいさい）箱（ばこ）を渡します。（わたします）
+夜、（よる）ミナは窓（まど）のそばでユキに小さい（ちいさい）箱（はこ）を渡します。（わたします）
 
-*Yoru, Mina wa mado no soba de Yuki ni chiisai bako o watashimasu.*
+*Yoru, Mina wa mado no soba de Yuki ni chiisai hako o watashimasu.*
 
-ユキさん、窓（まど）のそばから見た（みた）月（つき）の絵（え）を三（さん）枚（まい）入れました。（いれました）
+ユキさん、窓（まど）のそばから見た（みた）月（つき）の絵（え）を三枚（さんまい）入れました。（いれました）
 
-*Yuki san, mado no soba kara mita tsuki no e o san mai iremashita.*
+*Yuki san, mado no soba kara mita tsuki no e o sanmai iremashita.*
 
 ## s02
 
-ユキが箱（ばこ）を開ける（あける）と、白い（しろい）丸（まる）の絵（え）が見えます。（みえます）
+ユキが箱（はこ）を開ける（あける）と、白い（しろい）丸（まる）の絵（え）が見えます。（みえます）
 
-*Yuki ga bako o akeru to, shiroi maru no e ga miemasu.*
+*Yuki ga hako o akeru to, shiroi maru no e ga miemasu.*
 
 この丸い（まるい）月（つき）は満月（まんげつ）といいますね。
 
@@ -22,13 +22,13 @@
 
 ## s03
 
-箱（ばこ）の中（なか）のいちばん下（した）には、右（みぎ）だけが白い（しろい）細い（ほそい）月（つき）の絵（え）があります。
+箱（はこ）の中（なか）のいちばん下（した）には、右（みぎ）だけが白い（しろい）細い（ほそい）月（つき）の絵（え）があります。
 
-*Bako no naka no ichiban shita ni wa, migi dake ga shiroi hosoi tsuki no e ga arimasu.*
+*Hako no naka no ichiban shita ni wa, migi dake ga shiroi hosoi tsuki no e ga arimasu.*
 
-あれ、上（うえ）に置いた（おいた）三日月（みかづき）の絵（え）が箱（ばこ）の中（なか）のいちばん下（した）にあります。
+あれ、上（うえ）に置いた（おいた）三日月（みかづき）の絵（え）が箱（はこ）の中（なか）のいちばん下（した）にあります。
 
-*Are, ue ni oita mikazuki no e ga bako no naka no ichiban shita ni arimasu.*
+*Are, ue ni oita mikazuki no e ga hako no naka no ichiban shita ni arimasu.*
 
 ## s04
 
@@ -38,13 +38,13 @@
 
 絵（え）の上（うえ）と下（した）が違う（ちがう）ので、カレンダーを見て（みて）並べます。（ならべます）
 
-*E no ue to shita ga chigau no de, karendā o mite narabemasu.*
+*E no ue to shita ga chigau node, karendā o mite narabemasu.*
 
 ## s05
 
-まず、箱（ばこ）から三日月（みかづき）を出して、（だして）左（ひだり）に置きます。（おきます）
+まず、箱（はこ）から三日月（みかづき）を出して、（だして）左（ひだり）に置きます。（おきます）
 
-*Mazu, bako kara mikazuki o dashite, hidari ni okimasu.*
+*Mazu, hako kara mikazuki o dashite, hidari ni okimasu.*
 
 左（ひだり）の絵（え）の細い（ほそい）月（つき）は、カレンダーの左（ひだり）の月（つき）と同じ（おなじ）です。
 
@@ -72,10 +72,10 @@
 
 ## s08
 
-ユキは絵（え）を箱（ばこ）に入れます。（いれます）白くて（しろくて）細い（ほそい）三日月（みかづき）の絵（え）が、今（いま）は上（うえ）にあります。
+ユキは絵（え）を箱（はこ）に入れます。（いれます）白くて（しろくて）細い（ほそい）三日月（みかづき）の絵（え）が、今（いま）は上（うえ）にあります。
 
-*Yuki wa e o bako ni iremasu. Shirokute hosoi mikazuki no e ga, ima wa ue ni arimasu.*
+*Yuki wa e o hako ni iremasu. Shirokute hosoi mikazuki no e ga, ima wa ue ni arimasu.*
 
-ありがとう。家（いえ）でも空（そら）を見（み）ながらこの絵（え）を見ます。（みます）
+ありがとう。家（いえ）でも空（そら）を見ながら（みながら）この絵（え）を見ます。（みます）
 
-*Arigatō. Ie de mo sora o mi nagara kono e o mimasu.*
+*Arigatō. Ie de mo sora o minagara kono e o mimasu.*

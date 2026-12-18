@@ -42,9 +42,9 @@
 
 ## s05
 
-左（ひだり）の木（き）の上（うえ）には、小さい（ちいさい）白い（しろい）雲（くも）が一（ひと）つあります。
+左（ひだり）の木（き）の上（うえ）には、小さい（ちいさい）白い（しろい）雲（くも）が一つ（ひとつ）あります。
 
-*Hidari no ki no ue ni wa, chiisai shiroi kumo ga hito tsu arimasu.*
+*Hidari no ki no ue ni wa, chiisai shiroi kumo ga hitotsu arimasu.*
 
 いつもは木（き）を見ます（みます）が、今日（きょう）は木（き）の上（うえ）の雲（くも）を見ます。（みます）
 
