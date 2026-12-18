@@ -1,0 +1,1224 @@
+schema_version: 3
+id: 0903
+batch: batch-0091
+level: 0D
+slug: mado-ni-utta-maru
+title: 窓に うつった 丸
+summary_zh_tw: 鄰居把桌曆移到窗旁，看見玻璃裡的白色圓圈。她移動月曆破解錯覺，再認出真正的滿月。
+speakers:
+- narrator
+vocabulary:
+- surface: 月
+  lemma: 月
+  reading: つき
+  romaji: tsuki
+  translation_zh_tw: 月亮
+  scene_id: s01
+  spans:
+  - text: 月
+    romaji: tsuki
+    reading: つき
+- surface: 空
+  lemma: 空
+  reading: そら
+  romaji: sora
+  translation_zh_tw: 天空
+  scene_id: s03
+  spans:
+  - text: 空
+    romaji: sora
+    reading: そら
+- surface: カレンダー
+  lemma: カレンダー
+  reading: カレンダー
+  romaji: karendā
+  translation_zh_tw: 月曆
+  scene_id: s01
+  spans:
+  - text: カレンダー
+    romaji: karendā
+- surface: 見ます
+  lemma: 見る
+  reading: みます
+  romaji: mimasu
+  translation_zh_tw: 看
+  scene_id: s01
+  spans:
+  - text: 見ます
+    romaji: mimasu
+    reading: みます
+- surface: 満月
+  lemma: 満月
+  reading: まんげつ
+  romaji: mangetsu
+  translation_zh_tw: 滿月
+  scene_id: s06
+  spans:
+  - text: 満月
+    romaji: mangetsu
+    reading: まんげつ
+lexical_exceptions:
+- lemma: 近所
+  reason: 各幕同一位鄰居在家觀察月相。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s07
+  - s08
+- lemma: 丸
+  reason: 白圓出現在月曆與玻璃上。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s04
+  - s05
+  - s08
+- lemma: 動かす
+  reason: 月曆的位置變動，倒影跟著移動。
+  supporting_scene_ids:
+  - s04
+  - s07
+- lemma: 閉じる
+  reason: 桌上的月曆闔上，玻璃反光消失。
+  supporting_scene_ids:
+  - s05
+- lemma: 丸い
+  reason: 白亮的月面完整呈圓形。
+  supporting_scene_ids:
+  - s06
+- lemma: 今夜
+  reason: 夜景從窗外可見，和同一晚觀察到的月亮直接對應。
+  supporting_scene_ids:
+  - s06
+- lemma: 満月
+  reason: 雲散開後可看見完整的亮面。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/0903/s01.webp
+  visual_zh_tw: 鄰居在離窗較遠的桌旁看月曆。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural palette,
+    adult simplified proportions, landscape 16:9. A flat-floor Japanese room at night, a low wood table beside
+    a broad glazed window and a dark outside sky. Keep the exterior horizon and room layout stable. A single neighbor
+    with a desk calendar whose large white round mark reflects in the plane glass under warm indoor light. The
+    real moon is visible only in the later matching views. early evening. The neighbor is a Japanese woman in
+    her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark
+    flats. The neighbor stands by a light-oak desk away from the window and studies the calendar. Keep faces and
+    comprehension objects above the lower subtitle area. Use recognizable whole silhouettes, natural connected
+    hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface contact. Place furniture
+    edges away from body silhouettes and show believable foreground depth. No additional people or animals, brand
+    marks, captions, decorative writing, blank subtitle panel or borders.
+  continuity:
+    characters:
+    - neighbor
+    location: window at night
+    time: early evening
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - A flat-floor Japanese room at night, a low wood table beside a broad glazed window and a dark outside sky.
+      Keep the exterior horizon and room layout stable.
+    - A single neighbor with a desk calendar whose large white round mark reflects in the plane glass under warm
+      indoor light. The real moon is visible only in the later matching views.
+    carry_over:
+    - The neighbor stands by a light-oak desk away from the window and studies the calendar.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 夜、
+      romaji: yoru,
+      reading: よる
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カレンダー
+      romaji: karendā
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: きんじょのひとはよる、へやのカレンダーをみます。
+    romaji: Kinjo no hito wa yoru, heya no karendā o mimasu.
+    translation_zh_tw: 晚上，鄰居看了看房裡的月曆。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 丸
+      romaji: maru
+      reading: まる
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: きょうのところにしろいまるがあります。
+    romaji: Kyō no tokoro ni shiroi maru ga arimasu.
+    translation_zh_tw: 今天那一格有個白色圓圈。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: カレンダー
+      romaji: Karendā
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 丸
+      romaji: maru
+      reading: まる
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 今日
+      romaji: kyō
+      reading: きょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 月
+      romaji: tsuki
+      reading: つき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: カレンダーのまるは、きょうのつきのえです。
+    romaji: Karendā no maru wa, kyō no tsuki no e desu.
+    translation_zh_tw: 月曆上的圓圈是今天的月亮圖示。
+- id: s02
+  image: images/0903/s02.webp
+  visual_zh_tw: 鄰居把月曆搬到有燈的小桌上。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural palette,
+    adult simplified proportions, landscape 16:9. A flat-floor Japanese room at night, a low wood table beside
+    a broad glazed window and a dark outside sky. Keep the exterior horizon and room layout stable. A single neighbor
+    with a desk calendar whose large white round mark reflects in the plane glass under warm indoor light. The
+    real moon is visible only in the later matching views. same evening. The neighbor is a Japanese woman in her
+    early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats.
+    She sets the open calendar upright under a shaded lamp on the table near the closed window; feet stay clear
+    of the table legs. Keep faces and comprehension objects above the lower subtitle area. Use recognizable whole
+    silhouettes, natural connected hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface
+    contact. Place furniture edges away from body silhouettes and show believable foreground depth. No additional
+    people or animals, brand marks, captions, decorative writing, blank subtitle panel or borders.
+  continuity:
+    characters:
+    - neighbor
+    location: window at night
+    time: same evening
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - A flat-floor Japanese room at night, a low wood table beside a broad glazed window and a dark outside sky.
+      Keep the exterior horizon and room layout stable.
+    - A single neighbor with a desk calendar whose large white round mark reflects in the plane glass under warm
+      indoor light. The real moon is visible only in the later matching views.
+    carry_over:
+    - She sets the open calendar upright under a shaded lamp on the table near the closed window; feet stay clear
+      of the table legs.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 電気
+      romaji: denki
+      reading: でんき
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まどのそばのちいさいつくえにはでんきがあります。
+    romaji: Mado no soba no chiisai tsukue ni wa denki ga arimasu.
+    translation_zh_tw: 窗邊的小桌上有一盞燈。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: カレンダー
+      romaji: karendā
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: そこ
+      romaji: soko
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: きんじょのひとはカレンダーをそこへもっていきます。
+    romaji: Kinjo no hito wa karendā o soko e motte ikimasu.
+    translation_zh_tw: 鄰居把月曆拿到那裡。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 電気
+      romaji: Denki
+      reading: でんき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 明るく
+      romaji: akaruku
+      reading: あかるく
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: でんきのしたではえがあかるくみえます。
+    romaji: Denki no shita de wa e ga akaruku miemasu.
+    translation_zh_tw: 在燈光下，圖案顯得很亮。
+- id: s03
+  image: images/0903/s03.webp
+  visual_zh_tw: 玻璃上反射出圓形，鄰居抬頭看。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural palette,
+    adult simplified proportions, landscape 16:9. A flat-floor Japanese room at night, a low wood table beside
+    a broad glazed window and a dark outside sky. Keep the exterior horizon and room layout stable. A single neighbor
+    with a desk calendar whose large white round mark reflects in the plane glass under warm indoor light. The
+    real moon is visible only in the later matching views. same evening. The neighbor is a Japanese woman in her
+    early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats.
+    From inside, show one diffuse circular reflection in the glass near roof height and the woman looking up.
+    No real moon in this view. Keep faces and comprehension objects above the lower subtitle area. Use recognizable
+    whole silhouettes, natural connected hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface
+    contact. Place furniture edges away from body silhouettes and show believable foreground depth. No additional
+    people or animals, brand marks, captions, decorative writing, blank subtitle panel or borders.
+  continuity:
+    characters:
+    - neighbor
+    location: window at night
+    time: same evening
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - A flat-floor Japanese room at night, a low wood table beside a broad glazed window and a dark outside sky.
+      Keep the exterior horizon and room layout stable.
+    - A single neighbor with a desk calendar whose large white round mark reflects in the plane glass under warm
+      indoor light. The real moon is visible only in the later matching views.
+    carry_over:
+    - From inside, show one diffuse circular reflection in the glass near roof height and the woman looking up.
+      No real moon in this view.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 暗くて、
+      romaji: kurakute,
+      reading: くらくて
+      space_after: true
+    - text: 空
+      romaji: sora
+      reading: そら
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 雲
+      romaji: kumo
+      reading: くも
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まどのそとはくらくて、そらにはくもがあります。
+    romaji: Mado no soto wa kurakute, sora ni wa kumo ga arimasu.
+    translation_zh_tw: 窗外很暗，天上有雲。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: で
+      romaji: De
+      space_after: true
+    - text: も、
+      romaji: mo,
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ほう
+      romaji: hō
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 丸
+      romaji: maru
+      reading: まる
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: でも、まどのしたのほうにしろいまるがみえます。
+    romaji: De mo, mado no shita no hō ni shiroi maru ga miemasu.
+    translation_zh_tw: 可是，窗戶下半部看得見一個白色圓圈。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 月
+      romaji: tsuki
+      reading: つき
+      space_after: true
+    - text: だ
+      romaji: da
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 思います。
+      romaji: omoimasu.
+      reading: おもいます
+    spoken: きんじょのひとはつきだとおもいます。
+    romaji: Kinjo no hito wa tsuki da to omoimasu.
+    translation_zh_tw: 鄰居以為那是月亮。
+- id: s04
+  image: images/0903/s04.webp
+  visual_zh_tw: 鄰居把月曆往桌面右邊移，玻璃中的圓也往右。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural palette,
+    adult simplified proportions, landscape 16:9. A flat-floor Japanese room at night, a low wood table beside
+    a broad glazed window and a dark outside sky. Keep the exterior horizon and room layout stable. A single neighbor
+    with a desk calendar whose large white round mark reflects in the plane glass under warm indoor light. The
+    real moon is visible only in the later matching views. same evening. The neighbor is a Japanese woman in her
+    early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats.
+    From behind one shoulder, show her sliding the calendar right along the tabletop, with its circular reflection
+    shifted sideways in the glass. Keep shoes visible beside the table. Keep faces and comprehension objects above
+    the lower subtitle area. Use recognizable whole silhouettes, natural connected hands and ankles and unambiguous
+    sole-to-floor, seat-to-chair and prop-to-surface contact. Place furniture edges away from body silhouettes
+    and show believable foreground depth. No additional people or animals, brand marks, captions, decorative writing,
+    blank subtitle panel or borders.
+  continuity:
+    characters:
+    - neighbor
+    location: window at night
+    time: same evening
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - A flat-floor Japanese room at night, a low wood table beside a broad glazed window and a dark outside sky.
+      Keep the exterior horizon and room layout stable.
+    - A single neighbor with a desk calendar whose large white round mark reflects in the plane glass under warm
+      indoor light. The real moon is visible only in the later matching views.
+    carry_over:
+    - From behind one shoulder, show her sliding the calendar right along the tabletop, with its circular reflection
+      shifted sideways in the glass. Keep shoes visible beside the table.
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: カレンダー
+      romaji: karendā
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 動かします。
+      romaji: ugokashimasu.
+      reading: うごかします
+    spoken: きんじょのひとはカレンダーをみぎにうごかします。
+    romaji: Kinjo no hito wa karendā o migi ni ugokashimasu.
+    translation_zh_tw: 鄰居把月曆向右移。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 丸
+      romaji: maru
+      reading: まる
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 動きます。
+      romaji: ugokimasu.
+      reading: うごきます
+    spoken: まどのしろいまるもみぎにうごきます。
+    romaji: Mado no shiroi maru mo migi ni ugokimasu.
+    translation_zh_tw: 窗戶上的白色圓圈也向右移了。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: あの
+      romaji: Ano
+      space_after: true
+    - text: 丸
+      romaji: maru
+      reading: まる
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: カレンダー
+      romaji: karendā
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵でした。
+      romaji: edeshita.
+      reading: えでした
+    spoken: あのまるはカレンダーのえでした。
+    romaji: Ano maru wa karendā no edeshita.
+    translation_zh_tw: 原來那個圓圈是月曆上的圖。
+- id: s05
+  image: images/0903/s05.webp
+  visual_zh_tw: 鄰居把月曆平放，玻璃裡的白色圓圈消失。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural palette,
+    adult simplified proportions, landscape 16:9. A flat-floor Japanese room at night, a low wood table beside
+    a broad glazed window and a dark outside sky. Keep the exterior horizon and room layout stable. A single neighbor
+    with a desk calendar whose large white round mark reflects in the plane glass under warm indoor light. The
+    real moon is visible only in the later matching views. same evening. The neighbor is a Japanese woman in her
+    early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats.
+    The calendar is now flat under her hand on the tabletop. Through the same glass, the dark sky shows no round
+    reflection. Keep faces and comprehension objects above the lower subtitle area. Use recognizable whole silhouettes,
+    natural connected hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface contact.
+    Place furniture edges away from body silhouettes and show believable foreground depth. No additional people
+    or animals, brand marks, captions, decorative writing, blank subtitle panel or borders.
+  continuity:
+    characters:
+    - neighbor
+    location: window at night
+    time: same evening
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - A flat-floor Japanese room at night, a low wood table beside a broad glazed window and a dark outside sky.
+      Keep the exterior horizon and room layout stable.
+    - A single neighbor with a desk calendar whose large white round mark reflects in the plane glass under warm
+      indoor light. The real moon is visible only in the later matching views.
+    carry_over:
+    - The calendar is now flat under her hand on the tabletop. Through the same glass, the dark sky shows no round
+      reflection.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: カレンダー
+      romaji: Karendā
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 閉じて
+      romaji: tojite
+      reading: とじて
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: カレンダーをとじてつくえにおきます。
+    romaji: Karendā o tojite tsukue ni okimasu.
+    translation_zh_tw: 她把月曆闔起來放在桌上。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 丸
+      romaji: maru
+      reading: まる
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えなく
+      romaji: mienaku
+      reading: みえなく
+      space_after: true
+    - text: なります。
+      romaji: narimasu.
+    spoken: まどにしろいまるがみえなくなります。
+    romaji: Mado ni shiroi maru ga mienaku narimasu.
+    translation_zh_tw: 窗戶上的白色圓圈不見了。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 笑います。
+      romaji: waraimasu.
+      reading: わらいます
+    spoken: きんじょのひとはすこしわらいます。
+    romaji: Kinjo no hito wa sukoshi waraimasu.
+    translation_zh_tw: 鄰居微微一笑。
+- id: s06
+  image: images/0903/s06.webp
+  visual_zh_tw: 雲散開，真正的圓月出現在屋頂上方。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural palette,
+    adult simplified proportions, landscape 16:9. A flat-floor Japanese room at night, a low wood table beside
+    a broad glazed window and a dark outside sky. Keep the exterior horizon and room layout stable. A single neighbor
+    with a desk calendar whose large white round mark reflects in the plane glass under warm indoor light. The
+    real moon is visible only in the later matching views. later that evening. The neighbor is a Japanese woman
+    in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and
+    dark flats. Only one moon, high beyond the glass, white and full with a few scattered cloud edges well away
+    from it. The neighbor stands beside the flat calendar. Keep faces and comprehension objects above the lower
+    subtitle area. Use recognizable whole silhouettes, natural connected hands and ankles and unambiguous sole-to-floor,
+    seat-to-chair and prop-to-surface contact. Place furniture edges away from body silhouettes and show believable
+    foreground depth. No additional people or animals, brand marks, captions, decorative writing, blank subtitle
+    panel or borders.
+  continuity:
+    characters:
+    - neighbor
+    location: window at night
+    time: later that evening
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - A flat-floor Japanese room at night, a low wood table beside a broad glazed window and a dark outside sky.
+      Keep the exterior horizon and room layout stable.
+    - A single neighbor with a desk calendar whose large white round mark reflects in the plane glass under warm
+      indoor light. The real moon is visible only in the later matching views.
+    carry_over:
+    - Only one moon, high beyond the glass, white and full with a few scattered cloud edges well away from it.
+      The neighbor stands beside the flat calendar.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 空
+      romaji: Sora
+      reading: そら
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: いる
+      romaji: iru
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 雲
+      romaji: kumo
+      reading: くも
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 少なく
+      romaji: sukunaku
+      reading: すくなく
+      space_after: true
+    - text: なります。
+      romaji: narimasu.
+    spoken: そらをみていると、くもがすくなくなります。
+    romaji: Sora o mite iru to, kumo ga sukunaku narimasu.
+    translation_zh_tw: 望著天空時，雲慢慢變少了。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 屋根
+      romaji: Yane
+      reading: やね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 本当
+      romaji: hontō
+      reading: ほんとう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 月
+      romaji: tsuki
+      reading: つき
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: やねのうえにほんとうのつきがみえます。
+    romaji: Yane no ue ni hontō no tsuki ga miemasu.
+    translation_zh_tw: 這次屋頂上方看得見真正的月亮。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 今夜
+      romaji: Kon'ya
+      reading: こんや
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 丸い
+      romaji: marui
+      reading: まるい
+      space_after: true
+    - text: 月
+      romaji: tsuki
+      reading: つき
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 満月
+      romaji: mangetsu
+      reading: まんげつ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: いいます。
+      romaji: iimasu.
+    spoken: こんやのまるいつきはまんげつといいます。
+    romaji: Kon'ya no marui tsuki wa mangetsu to iimasu.
+    translation_zh_tw: 今晚這樣圓圓的月亮叫作滿月。
+- id: s07
+  image: images/0903/s07.webp
+  visual_zh_tw: 鄰居在桌旁拿起月曆，抬頭看著月亮。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural palette,
+    adult simplified proportions, landscape 16:9. A flat-floor Japanese room at night, a low wood table beside
+    a broad glazed window and a dark outside sky. Keep the exterior horizon and room layout stable. A single neighbor
+    with a desk calendar whose large white round mark reflects in the plane glass under warm indoor light. The
+    real moon is visible only in the later matching views. same clear night. The neighbor is a Japanese woman
+    in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and
+    dark flats. The neighbor holds the calendar with both hands low beside her body, keeping it tilted toward
+    the floor so the real moon is the only circle in the glass. Keep faces and comprehension objects above the
+    lower subtitle area. Use recognizable whole silhouettes, natural connected hands and ankles and unambiguous
+    sole-to-floor, seat-to-chair and prop-to-surface contact. Place furniture edges away from body silhouettes
+    and show believable foreground depth. No additional people or animals, brand marks, captions, decorative writing,
+    blank subtitle panel or borders.
+  continuity:
+    characters:
+    - neighbor
+    location: window at night
+    time: same clear night
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - A flat-floor Japanese room at night, a low wood table beside a broad glazed window and a dark outside sky.
+      Keep the exterior horizon and room layout stable.
+    - A single neighbor with a desk calendar whose large white round mark reflects in the plane glass under warm
+      indoor light. The real moon is visible only in the later matching views.
+    carry_over:
+    - The neighbor holds the calendar with both hands low beside her body, keeping it tilted toward the floor
+      so the real moon is the only circle in the glass.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: カレンダー
+      romaji: karendā
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: きんじょのひとはカレンダーをてにとります。
+    romaji: Kinjo no hito wa karendā o te ni torimasu.
+    translation_zh_tw: 鄰居再次拿起月曆。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: も、
+      romaji: mo,
+      space_after: true
+    - text: 月
+      romaji: tsuki
+      reading: つき
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 屋根
+      romaji: yane
+      reading: やね
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: つくえのそばでも、つきはやねのうえにみえます。
+    romaji: Tsukue no soba de mo, tsuki wa yane no ue ni miemasu.
+    translation_zh_tw: 即使站到桌旁，月亮仍在屋頂上方。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 絵
+      romaji: E
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 動かして
+      romaji: ugokashite
+      reading: うごかして
+      space_after: true
+    - text: も、
+      romaji: mo,
+      space_after: true
+    - text: 空
+      romaji: sora
+      reading: そら
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 月
+      romaji: tsuki
+      reading: つき
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 動きません。
+      romaji: ugokimasen.
+      reading: うごきません
+    spoken: えをうごかしても、そらのつきはうごきません。
+    romaji: E o ugokashite mo, sora no tsuki wa ugokimasen.
+    translation_zh_tw: 就算移動圖案，天空中的月亮也不會跟著移動。
+- id: s08
+  image: images/0903/s08.webp
+  visual_zh_tw: 鄰居把月曆放回原處，站著欣賞窗外滿月。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural palette,
+    adult simplified proportions, landscape 16:9. A flat-floor Japanese room at night, a low wood table beside
+    a broad glazed window and a dark outside sky. Keep the exterior horizon and room layout stable. A single neighbor
+    with a desk calendar whose large white round mark reflects in the plane glass under warm indoor light. The
+    real moon is visible only in the later matching views. same clear night. The neighbor is a Japanese woman
+    in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and
+    dark flats. Wide closing shot from the original desk. The calendar stands at its original place and the neighbor
+    looks toward the window from the clear aisle. Keep faces and comprehension objects above the lower subtitle
+    area. Use recognizable whole silhouettes, natural connected hands and ankles and unambiguous sole-to-floor,
+    seat-to-chair and prop-to-surface contact. Place furniture edges away from body silhouettes and show believable
+    foreground depth. No additional people or animals, brand marks, captions, decorative writing, blank subtitle
+    panel or borders.
+  continuity:
+    characters:
+    - neighbor
+    location: window at night
+    time: same clear night
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - A flat-floor Japanese room at night, a low wood table beside a broad glazed window and a dark outside sky.
+      Keep the exterior horizon and room layout stable.
+    - A single neighbor with a desk calendar whose large white round mark reflects in the plane glass under warm
+      indoor light. The real moon is visible only in the later matching views.
+    carry_over:
+    - Wide closing shot from the original desk. The calendar stands at its original place and the neighbor looks
+      toward the window from the clear aisle.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: カレンダー
+      romaji: Karendā
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 戻します。
+      romaji: modoshimasu.
+      reading: もどします
+    spoken: カレンダーはまえのつくえにもどします。
+    romaji: Karendā wa mae no tsukue ni modoshimasu.
+    translation_zh_tw: 她把月曆放回原來那張桌子。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 明るい
+      romaji: akarui
+      reading: あかるい
+      space_after: true
+    - text: 月
+      romaji: tsuki
+      reading: つき
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: きんじょのひとはあかるいつきをまだみています。
+    romaji: Kinjo no hito wa akarui tsuki o mada mite imasu.
+    translation_zh_tw: 鄰居繼續看著明亮的月亮。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 丸
+      romaji: maru
+      reading: まる
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 空
+      romaji: sora
+      reading: そら
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 月
+      romaji: tsuki
+      reading: つき
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありませんでした。
+      romaji: arimasendeshita.
+    spoken: まどのしろいまるとそらのつきはおなじではありませんでした。
+    romaji: Mado no shiroi maru to sora no tsuki wa onaji de wa arimasendeshita.
+    translation_zh_tw: 原來玻璃中的圓圈和天上的月亮是不同的。
