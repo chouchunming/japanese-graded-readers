@@ -13,12 +13,13 @@
 | 0931–0935 | 20:04 | [日文](0931-0935/ja.srt) · [繁中](0931-0935/zh-TW.srt) | [章節](0931-0935/chapters.txt) | [SHA-256](0931-0935/verification.json) |
 | 0936–0940 | 21:21 | [日文](0936-0940/ja.srt) · [繁中](0936-0940/zh-TW.srt) | [章節](0936-0940/chapters.txt) | [SHA-256](0936-0940/verification.json) |
 | 0941–0945 | 21:29 | [日文](0941-0945/ja.srt) · [繁中](0941-0945/zh-TW.srt) | [章節](0941-0945/chapters.txt) | [SHA-256](0941-0945/verification.json) |
+| 0946–0950 | 21:08 | [日文](0946-0950/ja.srt) · [繁中](0946-0950/zh-TW.srt) | [章節](0946-0950/chapters.txt) | [SHA-256](0946-0950/verification.json) |
 | 0961–0965 | 18:48 | [日文](0961-0965/ja.srt) · [繁中](0961-0965/zh-TW.srt) | [章節](0961-0965/chapters.txt) | [SHA-256](0961-0965/verification.json) |
 | 0966–0970 | 19:12 | [日文](0966-0970/ja.srt) · [繁中](0966-0970/zh-TW.srt) | [章節](0966-0970/chapters.txt) | [SHA-256](0966-0970/verification.json) |
 | 0981–0985 | 18:42 | [日文](0981-0985/ja.srt) · [繁中](0981-0985/zh-TW.srt) | [章節](0981-0985/chapters.txt) | [SHA-256](0981-0985/verification.json) |
 | 0986–0990 | 19:39 | [日文](0986-0990/ja.srt) · [繁中](0986-0990/zh-TW.srt) | [章節](0986-0990/chapters.txt) | [SHA-256](0986-0990/verification.json) |
 
-共 13 部，收錄 65 冊。
+共 14 部，收錄 70 冊。
 
 [讀本目錄](../../books/index/0901-1000.md) · [合輯總目錄](../README.md)
 
