@@ -1,0 +1,1082 @@
+schema_version: 3
+id: '1001'
+batch: batch-0101
+level: 0D
+slug: mina-no-aoi-hon
+title: ミナの 青い 本
+summary_zh_tw: 米娜平常先選書，再去借書。今天她靠著封面的湖面圖案挑到一本想讀的書，用借書證辦理借閱，再確認歸還期限。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 本
+  lemma: 本
+  reading: ほん
+  romaji: hon
+  translation_zh_tw: 書
+  scene_id: s01
+  spans:
+  - text: 本
+    romaji: hon
+    reading: ほん
+- surface: カード
+  lemma: カード
+  reading: カード
+  romaji: kādo
+  translation_zh_tw: 卡片
+  scene_id: s05
+  spans:
+  - text: カード
+    romaji: kādo
+- surface: 期限
+  lemma: 期限
+  reading: きげん
+  romaji: kigen
+  translation_zh_tw: 期限
+  scene_id: s06
+  spans:
+  - text: 期限
+    romaji: kigen
+    reading: きげん
+- surface: 選びます
+  lemma: 選ぶ
+  reading: えらびます
+  romaji: erabimasu
+  translation_zh_tw: 選擇
+  scene_id: s02
+  spans:
+  - text: 選びます
+    romaji: erabimasu
+    reading: えらびます
+- surface: 借ります
+  lemma: 借りる
+  reading: かります
+  romaji: karimasu
+  translation_zh_tw: 借用
+  scene_id: s01
+  spans:
+  - text: 借ります
+    romaji: karimasu
+    reading: かります
+lexical_exceptions:
+- lemma: 台
+  reason: 圖書館的借書台或示範桌在畫面可直接辨認。
+  supporting_scene_ids:
+  - s05
+  - s06
+- lemma: カード
+  reason: 圖書館主題詞；有清楚書本圖示的實體借書證。
+  supporting_scene_ids:
+  - s05
+  - s07
+- lemma: 期限
+  reason: 借書主題詞；印在紙條上的還書日期有連續視覺線索。
+  supporting_scene_ids:
+  - s06
+  - s07
+scenes:
+- id: s01
+  image: images/1001/s01.webp
+  visual_zh_tw: 米娜走進圖書館，從入口望見矮書架和窗邊座位。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural palette,
+    adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood library with light oak shelves,
+    level pale linoleum, a low borrowing counter and muted teal accents. Unreadable or blank book spines by default.
+    A real-world library name or logo never appears. One blue hardcover with a lake illustration and one green
+    hardcover with a mountain illustration. A mustard library card and, only after the transaction, a thin white
+    date slip. Keep both picture book covers free of writing. Saturday morning at the library entrance. Mina is
+    a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard cardigan
+    over an ivory shirt, navy trousers and brown flats. Wide establishing view from the lobby. Mina takes a natural
+    step through the wide entrance, both the book display and a chair visible ahead. Keep faces and comprehension
+    objects above the lower subtitle area. Use recognizable whole silhouettes, natural connected hands and ankles
+    and unambiguous sole-to-floor, seat-to-chair and prop-to-surface contact. Place furniture edges away from
+    body silhouettes and show believable foreground depth. No additional people or animals, brand marks, captions,
+    decorative writing, blank subtitle panel or borders.
+  continuity:
+    characters:
+    - mina
+    location: Fictional neighborhood library
+    time: Saturday morning at the library entrance
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt, navy trousers and brown flats.
+    location_details:
+    - Fictional Japanese neighborhood library with light oak shelves, level pale linoleum, a low borrowing counter
+      and muted teal accents. Unreadable or blank book spines by default. A real-world library name or logo never
+      appears.
+    - One blue hardcover with a lake illustration and one green hardcover with a mountain illustration. A mustard
+      library card and, only after the transaction, a thin white date slip. Keep both picture book covers free
+      of writing.
+    carry_over:
+    - Wide establishing view from the lobby. Mina takes a natural step through the wide entrance, both the book
+      display and a chair visible ahead.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: たいてい
+      romaji: taitei
+      space_after: true
+    - text: 土曜日
+      romaji: doyōbi
+      reading: どようび
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 図書館
+      romaji: toshokan
+      reading: としょかん
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ミナはたいていどようびのあさにとしょかんへいきます。
+    romaji: Mina wa taitei doyōbi no asa ni toshokan e ikimasu.
+    translation_zh_tw: 米娜通常在星期六早上去圖書館。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 読む
+      romaji: yomu
+      reading: よむ
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一冊
+      romaji: issatsu
+      reading: いっさつ
+      space_after: true
+    - text: 借ります。
+      romaji: karimasu.
+      reading: かります
+    spoken: きょうはまどのそばでよむほんをいっさつかります。
+    romaji: Kyō wa mado no soba de yomu hon o issatsu karimasu.
+    translation_zh_tw: 今天我要借一本在窗邊讀的書。
+- id: s02
+  image: images/1001/s02.webp
+  visual_zh_tw: 米娜站在矮書架前，看到兩本封面外露的書。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural palette,
+    adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood library with light oak shelves,
+    level pale linoleum, a low borrowing counter and muted teal accents. Unreadable or blank book spines by default.
+    A real-world library name or logo never appears. One blue hardcover with a lake illustration and one green
+    hardcover with a mountain illustration. A mustard library card and, only after the transaction, a thin white
+    date slip. Keep both picture book covers free of writing. same morning at the low book display. Mina is a
+    Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard cardigan over
+    an ivory shirt, navy trousers and brown flats. Look alongside the low display. Lake cover and mountain cover
+    face the aisle, resting fully on their display ledges. Mina stands outside the display with hands relaxed.
+    Keep faces and comprehension objects above the lower subtitle area. Use recognizable whole silhouettes, natural
+    connected hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface contact. Place
+    furniture edges away from body silhouettes and show believable foreground depth. No additional people or animals,
+    brand marks, captions, decorative writing, blank subtitle panel or borders.
+  continuity:
+    characters:
+    - mina
+    location: Fictional neighborhood library
+    time: same morning at the low book display
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt, navy trousers and brown flats.
+    location_details:
+    - Fictional Japanese neighborhood library with light oak shelves, level pale linoleum, a low borrowing counter
+      and muted teal accents. Unreadable or blank book spines by default. A real-world library name or logo never
+      appears.
+    - One blue hardcover with a lake illustration and one green hardcover with a mountain illustration. A mustard
+      library card and, only after the transaction, a thin white date slip. Keep both picture book covers free
+      of writing.
+    carry_over:
+    - Look alongside the low display. Lake cover and mountain cover face the aisle, resting fully on their display
+      ledges. Mina stands outside the display with hands relaxed.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 入口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いりぐちのちかくに、あおいほんとみどりのほんがあります。
+    romaji: Iriguchi no chikaku ni, aoi hon to midori no hon ga arimasu.
+    translation_zh_tw: 入口附近有一本藍色的書和一本綠色的書。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: たいてい
+      romaji: taitei
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選びます。
+      romaji: erabimasu.
+      reading: えらびます
+    spoken: ミナはたいていえをみてから、ほんをえらびます。
+    romaji: Mina wa taitei e o mite kara, hon o erabimasu.
+    translation_zh_tw: 米娜通常先看圖，再挑書。
+- id: s03
+  image: images/1001/s03.webp
+  visual_zh_tw: 米娜拿起藍色封面的書，綠色那本留在架上。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural palette,
+    adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood library with light oak shelves,
+    level pale linoleum, a low borrowing counter and muted teal accents. Unreadable or blank book spines by default.
+    A real-world library name or logo never appears. One blue hardcover with a lake illustration and one green
+    hardcover with a mountain illustration. A mustard library card and, only after the transaction, a thin white
+    date slip. Keep both picture book covers free of writing. same morning choosing the lake cover. Mina is a
+    Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard cardigan over
+    an ivory shirt, navy trousers and brown flats. Medium-wide side view. Mina lifts only the blue book with one
+    hand under the spine and one on its outer edge. The green volume stays on the same display. Keep faces and
+    comprehension objects above the lower subtitle area. Use recognizable whole silhouettes, natural connected
+    hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface contact. Place furniture
+    edges away from body silhouettes and show believable foreground depth. No additional people or animals, brand
+    marks, captions, decorative writing, blank subtitle panel or borders.
+  continuity:
+    characters:
+    - mina
+    location: Fictional neighborhood library
+    time: same morning choosing the lake cover
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt, navy trousers and brown flats.
+    location_details:
+    - Fictional Japanese neighborhood library with light oak shelves, level pale linoleum, a low borrowing counter
+      and muted teal accents. Unreadable or blank book spines by default. A real-world library name or logo never
+      appears.
+    - One blue hardcover with a lake illustration and one green hardcover with a mountain illustration. A mustard
+      library card and, only after the transaction, a thin white date slip. Keep both picture book covers free
+      of writing.
+    carry_over:
+    - Medium-wide side view. Mina lifts only the blue book with one hand under the spine and one on its outer
+      edge. The green volume stays on the same display.
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: あおいほんにはみずのえがあります。きょうはこのほんにします。
+    romaji: Aoi hon ni wa mizu no e ga arimasu. Kyō wa kono hon ni shimasu.
+    translation_zh_tw: 藍色的書上有水的圖案。今天我就選這本。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 緑
+      romaji: Midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: だけ
+      romaji: dake
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: みどりのほんはたなにあります。ミナはあおいほんだけをもちます。
+    romaji: Midori no hon wa tana ni arimasu. Mina wa aoi hon dake o mochimasu.
+    translation_zh_tw: 綠色的書留在架上。米娜只拿著藍色那本。
+- id: s04
+  image: images/1001/s04.webp
+  visual_zh_tw: 米娜坐在窗邊看一頁，書裡畫著湖面及湖旁的樹。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural palette,
+    adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood library with light oak shelves,
+    level pale linoleum, a low borrowing counter and muted teal accents. Unreadable or blank book spines by default.
+    A real-world library name or logo never appears. One blue hardcover with a lake illustration and one green
+    hardcover with a mountain illustration. A mustard library card and, only after the transaction, a thin white
+    date slip. Keep both picture book covers free of writing. same morning reading one page by the window. Mina
+    is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard cardigan
+    over an ivory shirt, navy trousers and brown flats. Seat Mina securely with both shoes planted, reading one
+    open blue volume flat on the nearby table. Painted lake and shoreline trees on the page. Keep faces and comprehension
+    objects above the lower subtitle area. Use recognizable whole silhouettes, natural connected hands and ankles
+    and unambiguous sole-to-floor, seat-to-chair and prop-to-surface contact. Place furniture edges away from
+    body silhouettes and show believable foreground depth. No additional people or animals, brand marks, captions,
+    decorative writing, blank subtitle panel or borders.
+  continuity:
+    characters:
+    - mina
+    location: Fictional neighborhood library
+    time: same morning reading one page by the window
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt, navy trousers and brown flats.
+    location_details:
+    - Fictional Japanese neighborhood library with light oak shelves, level pale linoleum, a low borrowing counter
+      and muted teal accents. Unreadable or blank book spines by default. A real-world library name or logo never
+      appears.
+    - One blue hardcover with a lake illustration and one green hardcover with a mountain illustration. A mustard
+      library card and, only after the transaction, a thin white date slip. Keep both picture book covers free
+      of writing.
+    carry_over:
+    - Seat Mina securely with both shoes planted, reading one open blue volume flat on the nearby table. Painted
+      lake and shoreline trees on the page.
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って、
+      romaji: suwatte,
+      reading: すわって
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 読みます。
+      romaji: yomimasu.
+      reading: よみます
+    spoken: ミナはまどのそばにすわって、ほんをすこしよみます。
+    romaji: Mina wa mado no soba ni suwatte, hon o sukoshi yomimasu.
+    translation_zh_tw: 米娜坐在窗邊，稍微讀了一下。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 本
+      romaji: Hon
+      reading: ほん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ほんのなかにもみずのえがあります。みずのそばにはきがあります。
+    romaji: Hon no naka ni mo mizu no e ga arimasu. Mizu no soba ni wa ki ga arimasu.
+    translation_zh_tw: 書裡也有水的圖案。水邊還有樹。
+- id: s05
+  image: images/1001/s05.webp
+  visual_zh_tw: 米娜把書平放在自助借書台上，再從側背包取出借書證。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural palette,
+    adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood library with light oak shelves,
+    level pale linoleum, a low borrowing counter and muted teal accents. Unreadable or blank book spines by default.
+    A real-world library name or logo never appears. One blue hardcover with a lake illustration and one green
+    hardcover with a mountain illustration. A mustard library card and, only after the transaction, a thin white
+    date slip. Keep both picture book covers free of writing. same morning bringing book to borrowing station.
+    Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+    cardigan over an ivory shirt, navy trousers and brown flats. Three-quarter view beside the freestanding station.
+    The blue book lies flat on its countertop, Mina holds the single mustard card above the surface and her body
+    remains clear of the counter edge. Keep faces and comprehension objects above the lower subtitle area. Use
+    recognizable whole silhouettes, natural connected hands and ankles and unambiguous sole-to-floor, seat-to-chair
+    and prop-to-surface contact. Place furniture edges away from body silhouettes and show believable foreground
+    depth. No additional people or animals, brand marks, captions, decorative writing, blank subtitle panel or
+    borders.
+  continuity:
+    characters:
+    - mina
+    location: Fictional neighborhood library
+    time: same morning bringing book to borrowing station
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt, navy trousers and brown flats.
+    location_details:
+    - Fictional Japanese neighborhood library with light oak shelves, level pale linoleum, a low borrowing counter
+      and muted teal accents. Unreadable or blank book spines by default. A real-world library name or logo never
+      appears.
+    - One blue hardcover with a lake illustration and one green hardcover with a mountain illustration. A mustard
+      library card and, only after the transaction, a thin white date slip. Keep both picture book covers free
+      of writing.
+    carry_over:
+    - Three-quarter view beside the freestanding station. The blue book lies flat on its countertop, Mina holds
+      the single mustard card above the surface and her body remains clear of the counter edge.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 歩いて、
+      romaji: aruite,
+      reading: あるいて
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 台
+      romaji: dai
+      reading: だい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: ミナはいりぐちのちかくまであるいて、ほんをだいのうえにおきます。
+    romaji: Mina wa iriguchi no chikaku made aruite, hon o dai no ue ni okimasu.
+    translation_zh_tw: 米娜走到入口附近，把書放在台面上。
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: 図書館
+      romaji: Toshokan
+      reading: としょかん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カード
+      romaji: kādo
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 使います
+      romaji: tsukaimasu
+      reading: つかいます
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: としょかんのカードもここでつかいますね。
+    romaji: Toshokan no kādo mo koko de tsukaimasu ne.
+    translation_zh_tw: 這裡還要用到借書證呢。
+- id: s06
+  image: images/1001/s06.webp
+  visual_zh_tw: 自助台吐出一張白紙，米娜拿起來對照書和還書日期。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural palette,
+    adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood library with light oak shelves,
+    level pale linoleum, a low borrowing counter and muted teal accents. Unreadable or blank book spines by default.
+    A real-world library name or logo never appears. One blue hardcover with a lake illustration and one green
+    hardcover with a mountain illustration. A mustard library card and, only after the transaction, a thin white
+    date slip. Keep both picture book covers free of writing. same morning taking the return slip. Mina is a Japanese
+    woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory
+    shirt, navy trousers and brown flats. Medium view of a single white date slip just dispensed from the machine.
+    Mina pinches one edge, still holding the mustard card in her other hand. Book supported by counter. Keep faces
+    and comprehension objects above the lower subtitle area. Use recognizable whole silhouettes, natural connected
+    hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface contact. Place furniture
+    edges away from body silhouettes and show believable foreground depth. No additional people or animals, brand
+    marks, captions, decorative writing, blank subtitle panel or borders.
+  continuity:
+    characters:
+    - mina
+    location: Fictional neighborhood library
+    time: same morning taking the return slip
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt, navy trousers and brown flats.
+    location_details:
+    - Fictional Japanese neighborhood library with light oak shelves, level pale linoleum, a low borrowing counter
+      and muted teal accents. Unreadable or blank book spines by default. A real-world library name or logo never
+      appears.
+    - One blue hardcover with a lake illustration and one green hardcover with a mountain illustration. A mustard
+      library card and, only after the transaction, a thin white date slip. Keep both picture book covers free
+      of writing.
+    carry_over:
+    - Medium view of a single white date slip just dispensed from the machine. Mina pinches one edge, still holding
+      the mustard card in her other hand. Book supported by counter.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 本
+      romaji: Hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 借りる
+      romaji: kariru
+      reading: かりる
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 台
+      romaji: dai
+      reading: だい
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: ほんをかりると、だいからちいさいかみがでます。
+    romaji: Hon o kariru to, dai kara chiisai kami ga demasu.
+    translation_zh_tw: 借書後，台子會吐出一張小紙條。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: 紙
+      romaji: Kami
+      reading: かみ
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: いつ
+      romaji: itsu
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 返す
+      romaji: kaesu
+      reading: かえす
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: 書いて
+      romaji: kaite
+      reading: かいて
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 期限
+      romaji: kigen
+      reading: きげん
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: かみに、いつまでにかえすかかいてあります。これがきげんです。
+    romaji: Kami ni, itsu made ni kaesu ka kaite arimasu. Kore ga kigen desu.
+    translation_zh_tw: 紙上寫著最晚要何時還書。這就是期限。
+- id: s07
+  image: images/1001/s07.webp
+  visual_zh_tw: 米娜把紙條夾進藍書，再把借書證收回側背包。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural palette,
+    adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood library with light oak shelves,
+    level pale linoleum, a low borrowing counter and muted teal accents. Unreadable or blank book spines by default.
+    A real-world library name or logo never appears. One blue hardcover with a lake illustration and one green
+    hardcover with a mountain illustration. A mustard library card and, only after the transaction, a thin white
+    date slip. Keep both picture book covers free of writing. same morning packing the borrowed book. Mina is
+    a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard cardigan
+    over an ivory shirt, navy trousers and brown flats. Close medium view. Mina stands beside the station, blue
+    book supported flat on the counter while she puts one edge of the white slip inside. The card goes into a
+    separate bag pocket. Keep faces and comprehension objects above the lower subtitle area. Use recognizable
+    whole silhouettes, natural connected hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface
+    contact. Place furniture edges away from body silhouettes and show believable foreground depth. No additional
+    people or animals, brand marks, captions, decorative writing, blank subtitle panel or borders.
+  continuity:
+    characters:
+    - mina
+    location: Fictional neighborhood library
+    time: same morning packing the borrowed book
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt, navy trousers and brown flats.
+    location_details:
+    - Fictional Japanese neighborhood library with light oak shelves, level pale linoleum, a low borrowing counter
+      and muted teal accents. Unreadable or blank book spines by default. A real-world library name or logo never
+      appears.
+    - One blue hardcover with a lake illustration and one green hardcover with a mountain illustration. A mustard
+      library card and, only after the transaction, a thin white date slip. Keep both picture book covers free
+      of writing.
+    carry_over:
+    - Close medium view. Mina stands beside the station, blue book supported flat on the counter while she puts
+      one edge of the white slip inside. The card goes into a separate bag pocket.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: たいてい
+      romaji: taitei
+      space_after: true
+    - text: 期限
+      romaji: kigen
+      reading: きげん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: ミナはたいていきげんのかみをほんのなかにいれます。
+    romaji: Mina wa taitei kigen no kami o hon no naka ni iremasu.
+    translation_zh_tw: 米娜通常把寫著期限的紙條夾在書裡。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: カード
+      romaji: Kādo
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れないで、
+      romaji: irenaide,
+      reading: いれないで
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 戻します。
+      romaji: modoshimasu.
+      reading: もどします
+    spoken: カードはほんにいれないで、かばんにもどします。
+    romaji: Kādo wa hon ni irenaide, kaban ni modoshimasu.
+    translation_zh_tw: 借書證不放進書裡，而是收回包包。
+- id: s08
+  image: images/1001/s08.webp
+  visual_zh_tw: 米娜抱著藍色的書走向出口，紙條一角仍露在書頁邊。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural palette,
+    adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood library with light oak shelves,
+    level pale linoleum, a low borrowing counter and muted teal accents. Unreadable or blank book spines by default.
+    A real-world library name or logo never appears. One blue hardcover with a lake illustration and one green
+    hardcover with a mountain illustration. A mustard library card and, only after the transaction, a thin white
+    date slip. Keep both picture book covers free of writing. same morning leaving the library. Mina is a Japanese
+    woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory
+    shirt, navy trousers and brown flats. Wide doorway view. Mina holds one blue book close at waist height with
+    a white slip corner visible, and walks toward the light on the same flat floor. Keep faces and comprehension
+    objects above the lower subtitle area. Use recognizable whole silhouettes, natural connected hands and ankles
+    and unambiguous sole-to-floor, seat-to-chair and prop-to-surface contact. Place furniture edges away from
+    body silhouettes and show believable foreground depth. No additional people or animals, brand marks, captions,
+    decorative writing, blank subtitle panel or borders.
+  continuity:
+    characters:
+    - mina
+    location: Fictional neighborhood library
+    time: same morning leaving the library
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt, navy trousers and brown flats.
+    location_details:
+    - Fictional Japanese neighborhood library with light oak shelves, level pale linoleum, a low borrowing counter
+      and muted teal accents. Unreadable or blank book spines by default. A real-world library name or logo never
+      appears.
+    - One blue hardcover with a lake illustration and one green hardcover with a mountain illustration. A mustard
+      library card and, only after the transaction, a thin white date slip. Keep both picture book covers free
+      of writing.
+    carry_over:
+    - Wide doorway view. Mina holds one blue book close at waist height with a white slip corner visible, and
+      walks toward the light on the same flat floor.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 図書館
+      romaji: toshokan
+      reading: としょかん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: ミナはほんをもって、としょかんのそとへでます。
+    romaji: Mina wa hon o motte, toshokan no soto e demasu.
+    translation_zh_tw: 米娜帶著書走出圖書館。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見る
+      romaji: miru
+      reading: みる
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: いつ
+      romaji: itsu
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 返す
+      romaji: kaesu
+      reading: かえす
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: 分かります
+      romaji: wakarimasu
+      reading: わかります
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: このかみをみると、いつほんをかえすかわかりますね。
+    romaji: Kono kami o miru to, itsu hon o kaesu ka wakarimasu ne.
+    translation_zh_tw: 看看這張紙，就知道何時要還書了。
