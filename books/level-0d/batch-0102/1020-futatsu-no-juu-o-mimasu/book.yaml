@@ -1,0 +1,1200 @@
+schema_version: 3
+id: '1020'
+batch: batch-0102
+level: 0D
+slug: futatsu-no-juu-o-mimasu
+title: 二つの 十を 見ます
+summary_zh_tw: 米娜和由紀在虛構街區找十番地。她們先看到商店告示上的十，後來藉太陽和時鐘圖案辨認那是營業時間，最後找到門牌上的十。
+speakers:
+- narrator
+- yuki
+- mina
+vocabulary:
+- surface: 住所
+  lemma: 住所
+  reading: じゅうしょ
+  romaji: jūsho
+  translation_zh_tw: 地址
+  scene_id: s01
+  spans:
+  - text: 住所
+    romaji: jūsho
+    reading: じゅうしょ
+- surface: 番地
+  lemma: 番地
+  reading: ばんち
+  romaji: banchi
+  translation_zh_tw: 地號
+  scene_id: s01
+  spans:
+  - text: 番地
+    romaji: banchi
+    reading: ばんち
+- surface: 地図
+  lemma: 地図
+  reading: ちず
+  romaji: chizu
+  translation_zh_tw: 地圖
+  scene_id: s04
+  spans:
+  - text: 地図
+    romaji: chizu
+    reading: ちず
+- surface: 使います
+  lemma: 使う
+  reading: つかいます
+  romaji: tsukaimasu
+  translation_zh_tw: 使用
+  scene_id: s04
+  spans:
+  - text: 使います
+    romaji: tsukaimasu
+    reading: つかいます
+- surface: 時計
+  lemma: 時計
+  reading: とけい
+  romaji: tokei
+  translation_zh_tw: 時鐘
+  scene_id: s03
+  spans:
+  - text: 時計
+    romaji: tokei
+    reading: とけい
+lexical_exceptions:
+- lemma: 川音
+  reason: 虛構町名川音町的一部分，在地圖和便條中重複。
+  supporting_scene_ids:
+  - s01
+  - s07
+- lemma: 住所
+  reason: 虛構公共地址寫在便條上，與街道地圖和門牌配對。
+  supporting_scene_ids:
+  - s01
+  - s07
+- lemma: 番地
+  reason: 院區內公共場所的虛構地號，數字可直接比較。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s04
+  - s06
+  - s07
+- lemma: 時
+  reason: 營業告示的大號數字十與時鐘圖案連用，區分地址的十。
+  supporting_scene_ids:
+  - s03
+- lemma: 建物
+  reason: 全景可看見有書本圖示的白色公共閱覽室。
+  supporting_scene_ids:
+  - s05
+  - s06
+- lemma: 数字
+  reason: 入口大號數字可與地址便條配對。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/1020/s01.webp
+  visual_zh_tw: 米娜和由紀沿街走，要到十番地的閱覽室讀書。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural
+    palette, adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood with pale brick walks,
+    separated flat pedestrian paths, small trees, low houses and muted blue address plates. Use only fictional
+    building details and the exact story-critical numbers specified for the scene. Fictional 川音町 and two distinct
+    uses of numeral 10 only: a café opening-hours card with clock pictogram and 10, and the public reading room
+    marked 10 below a book pictogram. The two sites must remain physically separate beyond a corner. No real brand,
+    clock timetable date or personal address. morning on a pedestrian street. Mina is a Japanese woman in her
+    late twenties with shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt, navy
+    trousers and brown flats. Yuki is a thirty-year-old Japanese woman with a short dark bob, a pale-blue blouse
+    indoors or a blue-gray coat outside, and a cream tote. Two women walk on the same paved pedestrian area, Mina
+    holds one thin novel, Yuki has folded paper map. Numbered clues not visible at this point. Keep faces and
+    comprehension objects above the lower subtitle area. Use recognizable whole silhouettes, natural connected
+    hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface contact. Place furniture
+    edges away from body silhouettes and show believable foreground depth. No additional people or animals, brand
+    marks, captions, decorative writing, blank subtitle panel or borders. Continuity details are identity and
+    palette references. The shot is the only list of visible props. Keep every later clue, silently held card
+    and unmentioned book out of the current frame.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional neighborhood street
+    time: morning on a pedestrian street
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt, navy trousers and brown flats.
+    - Yuki is a thirty-year-old Japanese woman with a short dark bob, a pale-blue blouse indoors or a blue-gray
+      coat outside, and a cream tote.
+    location_details:
+    - Fictional Japanese neighborhood with pale brick walks, separated flat pedestrian paths, small trees, low
+      houses and muted blue address plates. Use only fictional building details and the exact story-critical numbers
+      specified for the scene.
+    - 'Fictional 川音町 and two distinct uses of numeral 10 only: a café opening-hours card with clock pictogram
+      and 10, and the public reading room marked 10 below a book pictogram. The two sites must remain physically
+      separate beyond a corner. No real brand, clock timetable date or personal address.'
+    carry_over:
+    - Two women walk on the same paved pedestrian area, Mina holds one thin novel, Yuki has folded paper map.
+      Numbered clues not visible at this point.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読み
+      romaji: yomi
+      reading: よみ
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 川音町
+      romaji: kawaotochō
+      reading: かわおとちょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩いて
+      romaji: aruite
+      reading: あるいて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ミナとユキはほんをよみに、かわおとちょうのみちをあるいています。
+    romaji: Mina to Yuki wa hon o yomi ni, kawaotochō no michi o aruite imasu.
+    translation_zh_tw: 米娜和由紀沿著川音町的路走，要去閱覽室讀書。
+  - id: s01-l02
+    speaker: yuki
+    spans:
+    - text: 住所
+      romaji: Jūsho
+      reading: じゅうしょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 十番地
+      romaji: jūbanchi
+      reading: じゅうばんち
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 書いて
+      romaji: kaite
+      reading: かいて
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: じゅうしょのかみには、じゅうばんちとかいてあります。
+    romaji: Jūsho no kami ni wa, jūbanchi to kaite arimasu.
+    translation_zh_tw: 地址紙上寫著十番地。
+- id: s02
+  image: images/1020/s02.webp
+  visual_zh_tw: 兩人在咖啡店窗前停步，看見窗邊告示上的十。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural
+    palette, adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood with pale brick walks,
+    separated flat pedestrian paths, small trees, low houses and muted blue address plates. Use only fictional
+    building details and the exact story-critical numbers specified for the scene. Fictional 川音町 and two distinct
+    uses of numeral 10 only: a café opening-hours card with clock pictogram and 10, and the public reading room
+    marked 10 below a book pictogram. The two sites must remain physically separate beyond a corner. No real brand,
+    clock timetable date or personal address. same morning stopping at a cafe window. Mina is a Japanese woman
+    in her late twenties with shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt,
+    navy trousers and brown flats. Yuki is a thirty-year-old Japanese woman with a short dark bob, a pale-blue
+    blouse indoors or a blue-gray coat outside, and a cream tote. Grounded figures in front of cafe window, disc-shaped
+    clock pictogram and numeral 10 on the inner notice. No public address plaque for this window. Keep faces and
+    comprehension objects above the lower subtitle area. Use recognizable whole silhouettes, natural connected
+    hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface contact. Place furniture
+    edges away from body silhouettes and show believable foreground depth. No additional people or animals, brand
+    marks, captions, decorative writing, blank subtitle panel or borders. Continuity details are identity and
+    palette references. The shot is the only list of visible props. Keep every later clue, silently held card
+    and unmentioned book out of the current frame.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional neighborhood street
+    time: same morning stopping at a cafe window
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt, navy trousers and brown flats.
+    - Yuki is a thirty-year-old Japanese woman with a short dark bob, a pale-blue blouse indoors or a blue-gray
+      coat outside, and a cream tote.
+    location_details:
+    - Fictional Japanese neighborhood with pale brick walks, separated flat pedestrian paths, small trees, low
+      houses and muted blue address plates. Use only fictional building details and the exact story-critical numbers
+      specified for the scene.
+    - 'Fictional 川音町 and two distinct uses of numeral 10 only: a café opening-hours card with clock pictogram
+      and 10, and the public reading room marked 10 below a book pictogram. The two sites must remain physically
+      separate beyond a corner. No real brand, clock timetable date or personal address.'
+    carry_over:
+    - Grounded figures in front of cafe window, disc-shaped clock pictogram and numeral 10 on the inner notice.
+      No public address plaque for this window.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+      space_after: true
+    - text: そこ
+      romaji: Soko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 十
+      romaji: jū
+      reading: じゅう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふたりは、みせのまどのそばのかみをみています。そこにじゅうがあります。
+    romaji: Futari wa, mise no mado no soba no kami o mite imasu. Soko ni jū ga arimasu.
+    translation_zh_tw: 兩人正在看店家窗旁的告示。上面有個十。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 十
+      romaji: jū
+      reading: じゅう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: true
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: でしょう
+      romaji: deshō
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ここにもじゅうがありますね。ここでしょうか。
+    romaji: Koko ni mo jū ga arimasu ne. Koko deshō ka.
+    translation_zh_tw: 這裡也有個十呢。是這裡嗎？
+- id: s03
+  image: images/1020/s03.webp
+  visual_zh_tw: 由紀指向告示上數字十旁的時鐘圖案。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural
+    palette, adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood with pale brick walks,
+    separated flat pedestrian paths, small trees, low houses and muted blue address plates. Use only fictional
+    building details and the exact story-critical numbers specified for the scene. Fictional 川音町 and two distinct
+    uses of numeral 10 only: a café opening-hours card with clock pictogram and 10, and the public reading room
+    marked 10 below a book pictogram. The two sites must remain physically separate beyond a corner. No real brand,
+    clock timetable date or personal address. same morning identifying what the first number means. Mina is a
+    Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard cardigan over
+    an ivory shirt, navy trousers and brown flats. Yuki is a thirty-year-old Japanese woman with a short dark
+    bob, a pale-blue blouse indoors or a blue-gray coat outside, and a cream tote. Yuki points with connected
+    arm toward clock pictogram and the very same 10 in cafe window. Mina holds the address note lower. No added
+    second number. Keep faces and comprehension objects above the lower subtitle area. Use recognizable whole
+    silhouettes, natural connected hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface
+    contact. Place furniture edges away from body silhouettes and show believable foreground depth. No additional
+    people or animals, brand marks, captions, decorative writing, blank subtitle panel or borders. Continuity
+    details are identity and palette references. The shot is the only list of visible props. Keep every later
+    clue, silently held card and unmentioned book out of the current frame.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional neighborhood street
+    time: same morning identifying what the first number means
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt, navy trousers and brown flats.
+    - Yuki is a thirty-year-old Japanese woman with a short dark bob, a pale-blue blouse indoors or a blue-gray
+      coat outside, and a cream tote.
+    location_details:
+    - Fictional Japanese neighborhood with pale brick walks, separated flat pedestrian paths, small trees, low
+      houses and muted blue address plates. Use only fictional building details and the exact story-critical numbers
+      specified for the scene.
+    - 'Fictional 川音町 and two distinct uses of numeral 10 only: a café opening-hours card with clock pictogram
+      and 10, and the public reading room marked 10 below a book pictogram. The two sites must remain physically
+      separate beyond a corner. No real brand, clock timetable date or personal address.'
+    carry_over:
+    - Yuki points with connected arm toward clock pictogram and the very same 10 in cafe window. Mina holds the
+      address note lower. No added second number.
+  lines:
+  - id: s03-l01
+    speaker: yuki
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 十
+      romaji: jū
+      reading: じゅう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 十
+      romaji: jū
+      reading: じゅう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 番地
+      romaji: banchi
+      reading: ばんち
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みせのじゅうはじかんで、かみのじゅうはばんちです。
+    romaji: Mise no jū wa jikan de, kami no jū wa banchi desu.
+    translation_zh_tw: 店家告示的十指時間，紙條的十指地號。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 十時
+      romaji: jūji
+      reading: じゅうじ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まどのかみにはとけいのえもあります。このみせはじゅうじからです。
+    romaji: Mado no kami ni wa tokei no e mo arimasu. Kono mise wa jūji kara desu.
+    translation_zh_tw: 窗邊的告示也畫著時鐘。這家店十點開始營業。
+- id: s04
+  image: images/1020/s04.webp
+  visual_zh_tw: 兩人攤開地圖，看見右轉後的路上畫著書本。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural
+    palette, adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood with pale brick walks,
+    separated flat pedestrian paths, small trees, low houses and muted blue address plates. Use only fictional
+    building details and the exact story-critical numbers specified for the scene. Fictional 川音町 and two distinct
+    uses of numeral 10 only: a café opening-hours card with clock pictogram and 10, and the public reading room
+    marked 10 below a book pictogram. The two sites must remain physically separate beyond a corner. No real brand,
+    clock timetable date or personal address. same morning consulting the map and a book symbol. Mina is a Japanese
+    woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory
+    shirt, navy trousers and brown flats. Yuki is a thirty-year-old Japanese woman with a short dark bob, a pale-blue
+    blouse indoors or a blue-gray coat outside, and a cream tote. Map supported flat on an outdoor ledge with
+    natural connected hands. A book symbol sits after curved corner. Cafe remains behind them, final door not
+    visible. Keep faces and comprehension objects above the lower subtitle area. Use recognizable whole silhouettes,
+    natural connected hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface contact.
+    Place furniture edges away from body silhouettes and show believable foreground depth. No additional people
+    or animals, brand marks, captions, decorative writing, blank subtitle panel or borders. Continuity details
+    are identity and palette references. The shot is the only list of visible props. Keep every later clue, silently
+    held card and unmentioned book out of the current frame.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional neighborhood street
+    time: same morning consulting the map and a book symbol
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt, navy trousers and brown flats.
+    - Yuki is a thirty-year-old Japanese woman with a short dark bob, a pale-blue blouse indoors or a blue-gray
+      coat outside, and a cream tote.
+    location_details:
+    - Fictional Japanese neighborhood with pale brick walks, separated flat pedestrian paths, small trees, low
+      houses and muted blue address plates. Use only fictional building details and the exact story-critical numbers
+      specified for the scene.
+    - 'Fictional 川音町 and two distinct uses of numeral 10 only: a café opening-hours card with clock pictogram
+      and 10, and the public reading room marked 10 below a book pictogram. The two sites must remain physically
+      separate beyond a corner. No real brand, clock timetable date or personal address.'
+    carry_over:
+    - Map supported flat on an outdoor ledge with natural connected hands. A book symbol sits after curved corner.
+      Cafe remains behind them, final door not visible.
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+      space_after: true
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ふたりはちずをつかいます。ちずのみぎにはほんのえがあります。
+    romaji: Futari wa chizu o tsukaimasu. Chizu no migi ni wa hon no e ga arimasu.
+    translation_zh_tw: 兩人用地圖找路。地圖右側畫著書本圖案。
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行く
+      romaji: iku
+      reading: いく
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: だから、
+      romaji: Dakara,
+      space_after: true
+    - text: 十番地
+      romaji: jūbanchi
+      reading: じゅうばんち
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: でしょう。
+      romaji: deshō.
+    spoken: ここからみぎにいくみちです。だから、じゅうばんちはみぎのほうでしょう。
+    romaji: Koko kara migi ni iku michi desu. Dakara, jūbanchi wa migi no hō deshō.
+    translation_zh_tw: 從這裡要走右邊。所以十番地應該在右邊。
+- id: s05
+  image: images/1020/s05.webp
+  visual_zh_tw: 米娜和由紀轉到右側小路，前方出現書本圖案。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural
+    palette, adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood with pale brick walks,
+    separated flat pedestrian paths, small trees, low houses and muted blue address plates. Use only fictional
+    building details and the exact story-critical numbers specified for the scene. Fictional 川音町 and two distinct
+    uses of numeral 10 only: a café opening-hours card with clock pictogram and 10, and the public reading room
+    marked 10 below a book pictogram. The two sites must remain physically separate beyond a corner. No real brand,
+    clock timetable date or personal address. same morning walking around the correct corner. Mina is a Japanese
+    woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory
+    shirt, navy trousers and brown flats. Yuki is a thirty-year-old Japanese woman with a short dark bob, a pale-blue
+    blouse indoors or a blue-gray coat outside, and a cream tote. Wide rightward path from one level sidewalk
+    to another, two isolated adult silhouettes in walking pose. Book icon ahead, door numeral still hidden from
+    view. Keep faces and comprehension objects above the lower subtitle area. Use recognizable whole silhouettes,
+    natural connected hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface contact.
+    Place furniture edges away from body silhouettes and show believable foreground depth. No additional people
+    or animals, brand marks, captions, decorative writing, blank subtitle panel or borders. Continuity details
+    are identity and palette references. The shot is the only list of visible props. Keep every later clue, silently
+    held card and unmentioned book out of the current frame.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional neighborhood street
+    time: same morning walking around the correct corner
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt, navy trousers and brown flats.
+    - Yuki is a thirty-year-old Japanese woman with a short dark bob, a pale-blue blouse indoors or a blue-gray
+      coat outside, and a cream tote.
+    location_details:
+    - Fictional Japanese neighborhood with pale brick walks, separated flat pedestrian paths, small trees, low
+      houses and muted blue address plates. Use only fictional building details and the exact story-critical numbers
+      specified for the scene.
+    - 'Fictional 川音町 and two distinct uses of numeral 10 only: a café opening-hours card with clock pictogram
+      and 10, and the public reading room marked 10 below a book pictogram. The two sites must remain physically
+      separate beyond a corner. No real brand, clock timetable date or personal address.'
+    carry_over:
+    - Wide rightward path from one level sidewalk to another, two isolated adult silhouettes in walking pose.
+      Book icon ahead, door numeral still hidden from view.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ながら、
+      romaji: minagara,
+      reading: みながら
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩いて
+      romaji: aruite
+      reading: あるいて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ふたりはちずをみながら、みぎのみちをあるいています。
+    romaji: Futari wa chizu o minagara, migi no michi o aruite imasu.
+    translation_zh_tw: 兩人一邊看地圖，一邊沿右側路走。
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 建物
+      romaji: tatemono
+      reading: たてもの
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます
+      romaji: miemasu
+      reading: みえます
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: まえにあるしろいたてものに、ほんのえがみえますね。
+    romaji: Mae ni aru shiroi tatemono ni, hon no e ga miemasu ne.
+    translation_zh_tw: 前面的白色建築上，看得見書本圖案呢。
+- id: s06
+  image: images/1020/s06.webp
+  visual_zh_tw: 兩人站到閱覽室前，看到門旁的十與書本圖案。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural
+    palette, adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood with pale brick walks,
+    separated flat pedestrian paths, small trees, low houses and muted blue address plates. Use only fictional
+    building details and the exact story-critical numbers specified for the scene. Fictional 川音町 and two distinct
+    uses of numeral 10 only: a café opening-hours card with clock pictogram and 10, and the public reading room
+    marked 10 below a book pictogram. The two sites must remain physically separate beyond a corner. No real brand,
+    clock timetable date or personal address. same morning reading the public plaque at number ten. Mina is a
+    Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard cardigan over
+    an ivory shirt, navy trousers and brown flats. Yuki is a thirty-year-old Japanese woman with a short dark
+    bob, a pale-blue blouse indoors or a blue-gray coat outside, and a cream tote. White reading-room entry with
+    large 10 and book pictogram. Ground both figures before the threshold. They look to the clue with room to
+    see faces and limbs. Keep faces and comprehension objects above the lower subtitle area. Use recognizable
+    whole silhouettes, natural connected hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface
+    contact. Place furniture edges away from body silhouettes and show believable foreground depth. No additional
+    people or animals, brand marks, captions, decorative writing, blank subtitle panel or borders. Continuity
+    details are identity and palette references. The shot is the only list of visible props. Keep every later
+    clue, silently held card and unmentioned book out of the current frame.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional neighborhood street
+    time: same morning reading the public plaque at number ten
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt, navy trousers and brown flats.
+    - Yuki is a thirty-year-old Japanese woman with a short dark bob, a pale-blue blouse indoors or a blue-gray
+      coat outside, and a cream tote.
+    location_details:
+    - Fictional Japanese neighborhood with pale brick walks, separated flat pedestrian paths, small trees, low
+      houses and muted blue address plates. Use only fictional building details and the exact story-critical numbers
+      specified for the scene.
+    - 'Fictional 川音町 and two distinct uses of numeral 10 only: a café opening-hours card with clock pictogram
+      and 10, and the public reading room marked 10 below a book pictogram. The two sites must remain physically
+      separate beyond a corner. No real brand, clock timetable date or personal address.'
+    carry_over:
+    - White reading-room entry with large 10 and book pictogram. Ground both figures before the threshold. They
+      look to the clue with room to see faces and limbs.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 建物
+      romaji: tatemono
+      reading: たてもの
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も、
+      romaji: mo,
+      space_after: true
+    - text: 十
+      romaji: jū
+      reading: じゅう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 数字
+      romaji: sūji
+      reading: すうじ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しろいたてもののいりぐちにも、じゅうのすうじがあります。
+    romaji: Shiroi tatemono no iriguchi ni mo, jū no sūji ga arimasu.
+    translation_zh_tw: 白色建築的入口也有數字十。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 十
+      romaji: jū
+      reading: じゅう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: でした。
+      romaji: deshita.
+      space_after: true
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 十
+      romaji: jū
+      reading: じゅう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 番地
+      romaji: banchi
+      reading: ばんち
+      space_after: true
+    - text: でしょう。
+      romaji: deshō.
+    spoken: まどのじゅうはじかんでした。ここのじゅうはばんちでしょう。
+    romaji: Mado no jū wa jikan deshita. Koko no jū wa banchi deshō.
+    translation_zh_tw: 窗邊的十是時間。這裡的十應該是地號。
+- id: s07
+  image: images/1020/s07.webp
+  visual_zh_tw: 由紀把紙條拿到閱覽室門牌旁，米娜對照町名和十。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural
+    palette, adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood with pale brick walks,
+    separated flat pedestrian paths, small trees, low houses and muted blue address plates. Use only fictional
+    building details and the exact story-critical numbers specified for the scene. Fictional 川音町 and two distinct
+    uses of numeral 10 only: a café opening-hours card with clock pictogram and 10, and the public reading room
+    marked 10 below a book pictogram. The two sites must remain physically separate beyond a corner. No real brand,
+    clock timetable date or personal address. same morning checking the two parts of the address. Mina is a Japanese
+    woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory
+    shirt, navy trousers and brown flats. Yuki is a thirty-year-old Japanese woman with a short dark bob, a pale-blue
+    blouse indoors or a blue-gray coat outside, and a cream tote. One note with fictional 川音町 and 10 at chest
+    height beside actual public plaque. Show pocket map folded in Mina''s hand. Natural connected wrists. Keep
+    faces and comprehension objects above the lower subtitle area. Use recognizable whole silhouettes, natural
+    connected hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface contact. Place
+    furniture edges away from body silhouettes and show believable foreground depth. No additional people or animals,
+    brand marks, captions, decorative writing, blank subtitle panel or borders. Continuity details are identity
+    and palette references. The shot is the only list of visible props. Keep every later clue, silently held card
+    and unmentioned book out of the current frame.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional neighborhood street
+    time: same morning checking the two parts of the address
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt, navy trousers and brown flats.
+    - Yuki is a thirty-year-old Japanese woman with a short dark bob, a pale-blue blouse indoors or a blue-gray
+      coat outside, and a cream tote.
+    location_details:
+    - Fictional Japanese neighborhood with pale brick walks, separated flat pedestrian paths, small trees, low
+      houses and muted blue address plates. Use only fictional building details and the exact story-critical numbers
+      specified for the scene.
+    - 'Fictional 川音町 and two distinct uses of numeral 10 only: a café opening-hours card with clock pictogram
+      and 10, and the public reading room marked 10 below a book pictogram. The two sites must remain physically
+      separate beyond a corner. No real brand, clock timetable date or personal address.'
+    carry_over:
+    - One note with fictional 川音町 and 10 at chest height beside actual public plaque. Show pocket map folded in
+      Mina's hand. Natural connected wrists.
+  lines:
+  - id: s07-l01
+    speaker: yuki
+    spans:
+    - text: 町
+      romaji: Machi
+      reading: まち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 名前
+      romaji: namae
+      reading: なまえ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 川音町
+      romaji: kawaotochō
+      reading: かわおとちょう
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 番地
+      romaji: banchi
+      reading: ばんち
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 十
+      romaji: jū
+      reading: じゅう
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まちのなまえはかわおとちょうで、ここのばんちはじゅうです。
+    romaji: Machi no namae wa kawaotochō de, koko no banchi wa jū desu.
+    translation_zh_tw: 町名是川音町，這裡的地號是十。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 住所
+      romaji: jūsho
+      reading: じゅうしょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: だ
+      romaji: da
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 分かります。
+      romaji: wakarimasu.
+      reading: わかります
+    spoken: ふたりはじゅうしょのかみといりぐちをみて、おなじだとわかります。
+    romaji: Futari wa jūsho no kami to iriguchi o mite, onaji da to wakarimasu.
+    translation_zh_tw: 兩人核對地址紙與入口，確認是同一處。
+- id: s08
+  image: images/1020/s08.webp
+  visual_zh_tw: 兩人收好地圖和地址紙，笑著走進閱覽室。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural
+    palette, adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood with pale brick walks,
+    separated flat pedestrian paths, small trees, low houses and muted blue address plates. Use only fictional
+    building details and the exact story-critical numbers specified for the scene. Fictional 川音町 and two distinct
+    uses of numeral 10 only: a café opening-hours card with clock pictogram and 10, and the public reading room
+    marked 10 below a book pictogram. The two sites must remain physically separate beyond a corner. No real brand,
+    clock timetable date or personal address. same morning entering together. Mina is a Japanese woman in her
+    late twenties with shoulder-length side-parted dark brown hair, a mustard cardigan over an ivory shirt, navy
+    trousers and brown flats. Yuki is a thirty-year-old Japanese woman with a short dark bob, a pale-blue blouse
+    indoors or a blue-gray coat outside, and a cream tote. Public door open, two women at different depths entering
+    on level floor. Natural calm smiles. Nearby plaques remain unchanged. No unseen shop staff needed. Keep faces
+    and comprehension objects above the lower subtitle area. Use recognizable whole silhouettes, natural connected
+    hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface contact. Place furniture
+    edges away from body silhouettes and show believable foreground depth. No additional people or animals, brand
+    marks, captions, decorative writing, blank subtitle panel or borders. Continuity details are identity and
+    palette references. The shot is the only list of visible props. Keep every later clue, silently held card
+    and unmentioned book out of the current frame.'
+  continuity:
+    characters:
+    - mina
+    - yuki
+    location: Fictional neighborhood street
+    time: same morning entering together
+    character_details:
+    - Mina is a Japanese woman in her late twenties with shoulder-length side-parted dark brown hair, a mustard
+      cardigan over an ivory shirt, navy trousers and brown flats.
+    - Yuki is a thirty-year-old Japanese woman with a short dark bob, a pale-blue blouse indoors or a blue-gray
+      coat outside, and a cream tote.
+    location_details:
+    - Fictional Japanese neighborhood with pale brick walks, separated flat pedestrian paths, small trees, low
+      houses and muted blue address plates. Use only fictional building details and the exact story-critical numbers
+      specified for the scene.
+    - 'Fictional 川音町 and two distinct uses of numeral 10 only: a café opening-hours card with clock pictogram
+      and 10, and the public reading room marked 10 below a book pictogram. The two sites must remain physically
+      separate beyond a corner. No real brand, clock timetable date or personal address.'
+    carry_over:
+    - Public door open, two women at different depths entering on level floor. Natural calm smiles. Nearby plaques
+      remain unchanged. No unseen shop staff needed.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: ふたりはかみとちずをかばんにいれます。
+    romaji: Futari wa kami to chizu o kaban ni iremasu.
+    translation_zh_tw: 兩人把紙條和地圖收進包包。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: 十
+      romaji: Jū
+      reading: じゅう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: ありました
+      romaji: arimashita
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: true
+    - text: 絵
+      romaji: E
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見る
+      romaji: miru
+      reading: みる
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 何
+      romaji: nani
+      reading: なに
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 十
+      romaji: jū
+      reading: じゅう
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: 分かります。
+      romaji: wakarimasu.
+      reading: わかります
+    spoken: じゅうがふたつありましたね。えをみると、なにのじゅうかわかります。
+    romaji: Jū ga futatsu arimashita ne. E o miru to, nani no jū ka wakarimasu.
+    translation_zh_tw: 剛才看到了兩個十呢。看看圖案，就知道兩個十各代表什麼。

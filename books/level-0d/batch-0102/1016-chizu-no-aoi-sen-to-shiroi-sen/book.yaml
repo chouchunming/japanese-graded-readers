@@ -1,0 +1,1169 @@
+schema_version: 3
+id: '1016'
+batch: batch-0102
+level: 0D
+slug: chizu-no-aoi-sen-to-shiroi-sen
+title: 地図の 青い 線と 白い 線
+summary_zh_tw: 同一張地圖上有青白兩條線。鄰居沿虛構的河邊走，發現藍線畫的是河，白線則是行人道。她沿白線找到六番地的公共閱覽處。
+speakers:
+- narrator
+vocabulary:
+- surface: 住所
+  lemma: 住所
+  reading: じゅうしょ
+  romaji: jūsho
+  translation_zh_tw: 地址
+  scene_id: s01
+  spans:
+  - text: 住所
+    romaji: jūsho
+    reading: じゅうしょ
+- surface: 番地
+  lemma: 番地
+  reading: ばんち
+  romaji: banchi
+  translation_zh_tw: 地號
+  scene_id: s01
+  spans:
+  - text: 番地
+    romaji: banchi
+    reading: ばんち
+- surface: 地図
+  lemma: 地図
+  reading: ちず
+  romaji: chizu
+  translation_zh_tw: 地圖
+  scene_id: s01
+  spans:
+  - text: 地図
+    romaji: chizu
+    reading: ちず
+- surface: 使います
+  lemma: 使う
+  reading: つかいます
+  romaji: tsukaimasu
+  translation_zh_tw: 使用
+  scene_id: s06
+  spans:
+  - text: 使います
+    romaji: tsukaimasu
+    reading: つかいます
+- surface: 線
+  lemma: 線
+  reading: せん
+  romaji: sen
+  translation_zh_tw: 線條
+  scene_id: s02
+  spans:
+  - text: 線
+    romaji: sen
+    reading: せん
+lexical_exceptions:
+- lemma: 住所
+  reason: 虛構公共地址寫在便條上，與街道地圖和門牌配對。
+  supporting_scene_ids:
+  - s01
+- lemma: 番地
+  reason: 院區內公共場所的虛構地號，數字可直接比較。
+  supporting_scene_ids:
+  - s01
+  - s07
+- lemma: 近所
+  reason: 鄰居為固定角色，銀灰髮和橄欖圍巾保持一致。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s06
+  - s08
+- lemma: 角
+  reason: 街道交會的轉角用於地圖定位。
+  supporting_scene_ids:
+  - s01
+- lemma: 数字
+  reason: 入口大號數字可與地址便條配對。
+  supporting_scene_ids:
+  - s02
+  - s07
+- lemma: 続く
+  reason: 白線完整延伸到公共門牌六的地圖位置。
+  supporting_scene_ids:
+  - s02
+- lemma: 曲がる
+  reason: 白線和實際步道在同一長凳圖案旁轉彎。
+  supporting_scene_ids:
+  - s05
+- lemma: 先
+  reason: 同一道路上的下一個目標物在前方顯示。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/1016/s01.webp
+  visual_zh_tw: 鄰居站在街道地圖前，手上有一張寫六番地的地址便條。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural
+    palette, adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood with pale brick walks,
+    separated flat pedestrian paths, small trees, low houses and muted blue address plates. Use only fictional
+    building details and the exact story-critical numbers specified for the scene. Palette references only: river
+    blue and walkway white on a public map, low river barrier, a broad paving strip, one little bench and fictional
+    public reading room marked 6. There are no private addresses. Reveal live river or final entrance only in
+    shots that call for them. morning beside the public corner map. The neighbor is a Japanese woman in her early
+    sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats. Full-grounded
+    figure beside a public map post. A brief closeable map fold is not present; this picture is a fixed vertical
+    board. Small 6 address card rests in one hand. Keep faces and comprehension objects above the lower subtitle
+    area. Use recognizable whole silhouettes, natural connected hands and ankles and unambiguous sole-to-floor,
+    seat-to-chair and prop-to-surface contact. Place furniture edges away from body silhouettes and show believable
+    foreground depth. No additional people or animals, brand marks, captions, decorative writing, blank subtitle
+    panel or borders. Continuity details are identity and palette references. The shot is the only list of visible
+    props. Keep every later clue, silently held card and unmentioned book out of the current frame.'
+  continuity:
+    characters:
+    - neighbor
+    location: Fictional neighborhood street
+    time: morning beside the public corner map
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - Fictional Japanese neighborhood with pale brick walks, separated flat pedestrian paths, small trees, low
+      houses and muted blue address plates. Use only fictional building details and the exact story-critical numbers
+      specified for the scene.
+    - 'Palette references only: river blue and walkway white on a public map, low river barrier, a broad paving
+      strip, one little bench and fictional public reading room marked 6. There are no private addresses. Reveal
+      live river or final entrance only in shots that call for them.'
+    carry_over:
+    - Full-grounded figure beside a public map post. A brief closeable map fold is not present; this picture is
+      a fixed vertical board. Small 6 address card rests in one hand.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 六番地
+      romaji: rokubanchi
+      reading: ろくばんち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 住所
+      romaji: jūsho
+      reading: じゅうしょ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: きんじょのひとは、ろくばんちのじゅうしょがあるかみをもってきました。
+    romaji: Kinjo no hito wa, rokubanchi no jūsho ga aru kami o motte kimashita.
+    translation_zh_tw: 鄰居帶著寫六番地地址的紙條來。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 道
+      romaji: Michi
+      reading: みち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 角
+      romaji: kado
+      reading: かど
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: 紙
+      romaji: kami
+      reading: かみ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: みちのかどで、かみをてにもってちずをみています。
+    romaji: Michi no kado de, kami o te ni motte chizu o mite imasu.
+    translation_zh_tw: 她在街角拿著紙條，正在看地圖。
+- id: s02
+  image: images/1016/s02.webp
+  visual_zh_tw: 地圖上有藍線與白線，其中只有白線連向六的位置。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural
+    palette, adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood with pale brick walks,
+    separated flat pedestrian paths, small trees, low houses and muted blue address plates. Use only fictional
+    building details and the exact story-critical numbers specified for the scene. Palette references only: river
+    blue and walkway white on a public map, low river barrier, a broad paving strip, one little bench and fictional
+    public reading room marked 6. There are no private addresses. Reveal live river or final entrance only in
+    shots that call for them. same morning finding the two lines on the board. The neighbor is a Japanese woman
+    in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and
+    dark flats. Side-on medium map shot, one bend in each line with an especially clear white route on pale green.
+    The numeral 6 appears on the right end. No open river view yet. Keep faces and comprehension objects above
+    the lower subtitle area. Use recognizable whole silhouettes, natural connected hands and ankles and unambiguous
+    sole-to-floor, seat-to-chair and prop-to-surface contact. Place furniture edges away from body silhouettes
+    and show believable foreground depth. No additional people or animals, brand marks, captions, decorative writing,
+    blank subtitle panel or borders. Continuity details are identity and palette references. The shot is the only
+    list of visible props. Keep every later clue, silently held card and unmentioned book out of the current frame.'
+  continuity:
+    characters:
+    - neighbor
+    location: Fictional neighborhood street
+    time: same morning finding the two lines on the board
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - Fictional Japanese neighborhood with pale brick walks, separated flat pedestrian paths, small trees, low
+      houses and muted blue address plates. Use only fictional building details and the exact story-critical numbers
+      specified for the scene.
+    - 'Palette references only: river blue and walkway white on a public map, low river barrier, a broad paving
+      strip, one little bench and fictional public reading room marked 6. There are no private addresses. Reveal
+      live river or final entrance only in shots that call for them.'
+    carry_over:
+    - Side-on medium map shot, one bend in each line with an especially clear white route on pale green. The numeral
+      6 appears on the right end. No open river view yet.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ちずにはあおいせんとしろいせんがあります。
+    romaji: Chizu ni wa aoi sen to shiroi sen ga arimasu.
+    translation_zh_tw: 地圖上有藍色和白色兩條線。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 六
+      romaji: roku
+      reading: ろく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 数字
+      romaji: sūji
+      reading: すうじ
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 続いて
+      romaji: tsuzuite
+      reading: つづいて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: あおいせんはながいです。しろいせんはろくのすうじまでつづいています。
+    romaji: Aoi sen wa nagai desu. Shiroi sen wa roku no sūji made tsuzuite imasu.
+    translation_zh_tw: 藍線很長。白線則一直延伸到數字六。
+- id: s03
+  image: images/1016/s03.webp
+  visual_zh_tw: 鄰居在地圖上看到藍線旁的水形圖案，抬頭看向河面方向。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural
+    palette, adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood with pale brick walks,
+    separated flat pedestrian paths, small trees, low houses and muted blue address plates. Use only fictional
+    building details and the exact story-critical numbers specified for the scene. Palette references only: river
+    blue and walkway white on a public map, low river barrier, a broad paving strip, one little bench and fictional
+    public reading room marked 6. There are no private addresses. Reveal live river or final entrance only in
+    shots that call for them. same morning matching the river icon. The neighbor is a Japanese woman in her early
+    sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats. She
+    points at waves on blue map line, not the white route. Real water first visible far beyond the map, with a
+    rail between observer and river. Keep faces and comprehension objects above the lower subtitle area. Use recognizable
+    whole silhouettes, natural connected hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface
+    contact. Place furniture edges away from body silhouettes and show believable foreground depth. No additional
+    people or animals, brand marks, captions, decorative writing, blank subtitle panel or borders. Continuity
+    details are identity and palette references. The shot is the only list of visible props. Keep every later
+    clue, silently held card and unmentioned book out of the current frame.'
+  continuity:
+    characters:
+    - neighbor
+    location: Fictional neighborhood street
+    time: same morning matching the river icon
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - Fictional Japanese neighborhood with pale brick walks, separated flat pedestrian paths, small trees, low
+      houses and muted blue address plates. Use only fictional building details and the exact story-critical numbers
+      specified for the scene.
+    - 'Palette references only: river blue and walkway white on a public map, low river barrier, a broad paving
+      strip, one little bench and fictional public reading room marked 6. There are no private addresses. Reveal
+      live river or final entrance only in shots that call for them.'
+    carry_over:
+    - She points at waves on blue map line, not the white route. Real water first visible far beyond the map,
+      with a rail between observer and river.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 書いて
+      romaji: kaite
+      reading: かいて
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あおいせんのそばには、ちいさいみずのえがかいてあります。
+    romaji: Aoi sen no soba ni wa, chiisai mizu no e ga kaite arimasu.
+    translation_zh_tw: 藍線旁畫著小小的水形圖案。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 川
+      romaji: kawa
+      reading: かわ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: きんじょのひとはちずをみてから、みちのそばのかわをみています。
+    romaji: Kinjo no hito wa chizu o mite kara, michi no soba no kawa o mite imasu.
+    translation_zh_tw: 鄰居看完地圖，接著看路旁的河。
+- id: s04
+  image: images/1016/s04.webp
+  visual_zh_tw: 鄰居朝下望，看到欄杆內側的淺色步道。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural
+    palette, adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood with pale brick walks,
+    separated flat pedestrian paths, small trees, low houses and muted blue address plates. Use only fictional
+    building details and the exact story-critical numbers specified for the scene. Palette references only: river
+    blue and walkway white on a public map, low river barrier, a broad paving strip, one little bench and fictional
+    public reading room marked 6. There are no private addresses. Reveal live river or final entrance only in
+    shots that call for them. same morning seeing the matching white path. The neighbor is a Japanese woman in
+    her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark
+    flats. Wide low sight line to contrast two safe spaces: pale path beneath her stable foot stance and blue
+    river separated by solid railing. Map board in far background. Keep faces and comprehension objects above
+    the lower subtitle area. Use recognizable whole silhouettes, natural connected hands and ankles and unambiguous
+    sole-to-floor, seat-to-chair and prop-to-surface contact. Place furniture edges away from body silhouettes
+    and show believable foreground depth. No additional people or animals, brand marks, captions, decorative writing,
+    blank subtitle panel or borders. Continuity details are identity and palette references. The shot is the only
+    list of visible props. Keep every later clue, silently held card and unmentioned book out of the current frame.'
+  continuity:
+    characters:
+    - neighbor
+    location: Fictional neighborhood street
+    time: same morning seeing the matching white path
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - Fictional Japanese neighborhood with pale brick walks, separated flat pedestrian paths, small trees, low
+      houses and muted blue address plates. Use only fictional building details and the exact story-critical numbers
+      specified for the scene.
+    - 'Palette references only: river blue and walkway white on a public map, low river barrier, a broad paving
+      strip, one little bench and fictional public reading room marked 6. There are no private addresses. Reveal
+      live river or final entrance only in shots that call for them.'
+    carry_over:
+    - 'Wide low sight line to contrast two safe spaces: pale path beneath her stable foot stance and blue river
+      separated by solid railing. Map board in far background.'
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 川
+      romaji: Kawa
+      reading: かわ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青く
+      romaji: aoku
+      reading: あおく
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+      space_after: true
+    - text: 川
+      romaji: Kawa
+      reading: かわ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白く
+      romaji: shiroku
+      reading: しろく
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: かわはあおくみえます。かわのそばのみちはしろくみえます。
+    romaji: Kawa wa aoku miemasu. Kawa no soba no michi wa shiroku miemasu.
+    translation_zh_tw: 河水看起來是藍的，河邊的步道看起來是白的。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ちずにあるしろいせんと、おなじほうにみちがあります。
+    romaji: Chizu ni aru shiroi sen to, onaji hō ni michi ga arimasu.
+    translation_zh_tw: 步道的方向和地圖上的白線一致。
+- id: s05
+  image: images/1016/s05.webp
+  visual_zh_tw: 鄰居再次核對地圖，長凳圖案就在白線轉彎的地方。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural
+    palette, adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood with pale brick walks,
+    separated flat pedestrian paths, small trees, low houses and muted blue address plates. Use only fictional
+    building details and the exact story-critical numbers specified for the scene. Palette references only: river
+    blue and walkway white on a public map, low river barrier, a broad paving strip, one little bench and fictional
+    public reading room marked 6. There are no private addresses. Reveal live river or final entrance only in
+    shots that call for them. same morning comparing a bench on the map. The neighbor is a Japanese woman in her
+    early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats.
+    Shot from behind one shoulder with single finger beside bench icon at the white curve. Side glimpse of actual
+    bench ahead, disconnected visually from river rail. Keep faces and comprehension objects above the lower subtitle
+    area. Use recognizable whole silhouettes, natural connected hands and ankles and unambiguous sole-to-floor,
+    seat-to-chair and prop-to-surface contact. Place furniture edges away from body silhouettes and show believable
+    foreground depth. No additional people or animals, brand marks, captions, decorative writing, blank subtitle
+    panel or borders. Continuity details are identity and palette references. The shot is the only list of visible
+    props. Keep every later clue, silently held card and unmentioned book out of the current frame.'
+  continuity:
+    characters:
+    - neighbor
+    location: Fictional neighborhood street
+    time: same morning comparing a bench on the map
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - Fictional Japanese neighborhood with pale brick walks, separated flat pedestrian paths, small trees, low
+      houses and muted blue address plates. Use only fictional building details and the exact story-critical numbers
+      specified for the scene.
+    - 'Palette references only: river blue and walkway white on a public map, low river barrier, a broad paving
+      strip, one little bench and fictional public reading room marked 6. There are no private addresses. Reveal
+      live river or final entrance only in shots that call for them.'
+    carry_over:
+    - Shot from behind one shoulder with single finger beside bench icon at the white curve. Side glimpse of actual
+      bench ahead, disconnected visually from river rail.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 白い
+      romaji: Shiroi
+      reading: しろい
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 曲がる
+      romaji: magaru
+      reading: まがる
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しろいせんがまがるところに、ベンチのえがあります。
+    romaji: Shiroi sen ga magaru tokoro ni, benchi no e ga arimasu.
+    translation_zh_tw: 白線轉彎的地方畫著長凳圖案。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 本当
+      romaji: Hontō
+      reading: ほんとう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ベンチ
+      romaji: benchi
+      space_after: true
+    - text: も、
+      romaji: mo,
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 曲がる
+      romaji: magaru
+      reading: まがる
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ほんとうのベンチも、しろいみちがまがるところにあります。
+    romaji: Hontō no benchi mo, shiroi michi ga magaru tokoro ni arimasu.
+    translation_zh_tw: 真正的長凳也在白色步道轉彎的地方。
+- id: s06
+  image: images/1016/s06.webp
+  visual_zh_tw: 鄰居循著淺色步道過長凳轉彎，沒有往河岸走。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural
+    palette, adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood with pale brick walks,
+    separated flat pedestrian paths, small trees, low houses and muted blue address plates. Use only fictional
+    building details and the exact story-critical numbers specified for the scene. Palette references only: river
+    blue and walkway white on a public map, low river barrier, a broad paving strip, one little bench and fictional
+    public reading room marked 6. There are no private addresses. Reveal live river or final entrance only in
+    shots that call for them. same morning walking around the bench bend. The neighbor is a Japanese woman in
+    her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark
+    flats. Full support in walking pose on pale path around bench, feet away from the railing. Only one bench,
+    turn aligned with earlier map. Keep faces and comprehension objects above the lower subtitle area. Use recognizable
+    whole silhouettes, natural connected hands and ankles and unambiguous sole-to-floor, seat-to-chair and prop-to-surface
+    contact. Place furniture edges away from body silhouettes and show believable foreground depth. No additional
+    people or animals, brand marks, captions, decorative writing, blank subtitle panel or borders. Continuity
+    details are identity and palette references. The shot is the only list of visible props. Keep every later
+    clue, silently held card and unmentioned book out of the current frame.'
+  continuity:
+    characters:
+    - neighbor
+    location: Fictional neighborhood street
+    time: same morning walking around the bench bend
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - Fictional Japanese neighborhood with pale brick walks, separated flat pedestrian paths, small trees, low
+      houses and muted blue address plates. Use only fictional building details and the exact story-critical numbers
+      specified for the scene.
+    - 'Palette references only: river blue and walkway white on a public map, low river barrier, a broad paving
+      strip, one little bench and fictional public reading room marked 6. There are no private addresses. Reveal
+      live river or final entrance only in shots that call for them.'
+    carry_over:
+    - Full support in walking pose on pale path around bench, feet away from the railing. Only one bench, turn
+      aligned with earlier map.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+      space_after: true
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩いて
+      romaji: aruite
+      reading: あるいて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: きんじょのひとはちずをつかいます。いまはしろいみちをあるいています。
+    romaji: Kinjo no hito wa chizu o tsukaimasu. Ima wa shiroi michi o aruite imasu.
+    translation_zh_tw: 鄰居用地圖找路。現在她正走在白色步道上。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: ベンチ
+      romaji: Benchi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 先
+      romaji: saki
+      reading: さき
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: ベンチのさきでは、みちのみぎにいりぐちがみえます。
+    romaji: Benchi no saki de wa, michi no migi ni iriguchi ga miemasu.
+    translation_zh_tw: 長凳前方，步道右邊看得到入口。
+- id: s07
+  image: images/1016/s07.webp
+  visual_zh_tw: 鄰居對照便條與公共閱覽處門牌上的六。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural
+    palette, adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood with pale brick walks,
+    separated flat pedestrian paths, small trees, low houses and muted blue address plates. Use only fictional
+    building details and the exact story-critical numbers specified for the scene. Palette references only: river
+    blue and walkway white on a public map, low river barrier, a broad paving strip, one little bench and fictional
+    public reading room marked 6. There are no private addresses. Reveal live river or final entrance only in
+    shots that call for them. same morning reading the fictional address plaque. The neighbor is a Japanese woman
+    in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and
+    dark flats. Public reading-room doors and single plain 6 marker. Neighbor stands beside entrance and compares
+    identical numeral on her note. No unrelated plate. Keep faces and comprehension objects above the lower subtitle
+    area. Use recognizable whole silhouettes, natural connected hands and ankles and unambiguous sole-to-floor,
+    seat-to-chair and prop-to-surface contact. Place furniture edges away from body silhouettes and show believable
+    foreground depth. No additional people or animals, brand marks, captions, decorative writing, blank subtitle
+    panel or borders. Continuity details are identity and palette references. The shot is the only list of visible
+    props. Keep every later clue, silently held card and unmentioned book out of the current frame.'
+  continuity:
+    characters:
+    - neighbor
+    location: Fictional neighborhood street
+    time: same morning reading the fictional address plaque
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - Fictional Japanese neighborhood with pale brick walks, separated flat pedestrian paths, small trees, low
+      houses and muted blue address plates. Use only fictional building details and the exact story-critical numbers
+      specified for the scene.
+    - 'Palette references only: river blue and walkway white on a public map, low river barrier, a broad paving
+      strip, one little bench and fictional public reading room marked 6. There are no private addresses. Reveal
+      live river or final entrance only in shots that call for them.'
+    carry_over:
+    - Public reading-room doors and single plain 6 marker. Neighbor stands beside entrance and compares identical
+      numeral on her note. No unrelated plate.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 入口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 六
+      romaji: roku
+      reading: ろく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 数字
+      romaji: sūji
+      reading: すうじ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 書いて
+      romaji: kaite
+      reading: かいて
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いりぐちのまえには、ろくのすうじがかいてあります。
+    romaji: Iriguchi no mae ni wa, roku no sūji ga kaite arimasu.
+    translation_zh_tw: 入口前寫著數字六。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 紙
+      romaji: Kami
+      reading: かみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 番地
+      romaji: banchi
+      reading: ばんち
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 行きたい
+      romaji: ikitai
+      reading: いきたい
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: かみのばんちとおなじです。ここがいきたいところです。
+    romaji: Kami no banchi to onaji desu. Koko ga ikitai tokoro desu.
+    translation_zh_tw: 和紙條上的地號相同。這就是想去的地方。
+- id: s08
+  image: images/1016/s08.webp
+  visual_zh_tw: 鄰居回望河面和白色步道，兩者分別對應地圖上的線。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, subtle paper grain, soft natural
+    palette, adult simplified proportions, landscape 16:9. Fictional Japanese neighborhood with pale brick walks,
+    separated flat pedestrian paths, small trees, low houses and muted blue address plates. Use only fictional
+    building details and the exact story-critical numbers specified for the scene. Palette references only: river
+    blue and walkway white on a public map, low river barrier, a broad paving strip, one little bench and fictional
+    public reading room marked 6. There are no private addresses. Reveal live river or final entrance only in
+    shots that call for them. same morning looking back at both routes. The neighbor is a Japanese woman in her
+    early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats.
+    Wide reverse view from public entrance. One clear white path curves past same bench. Blue river remains slightly
+    lower beyond unbroken rail. No inserted photo frame. Keep faces and comprehension objects above the lower
+    subtitle area. Use recognizable whole silhouettes, natural connected hands and ankles and unambiguous sole-to-floor,
+    seat-to-chair and prop-to-surface contact. Place furniture edges away from body silhouettes and show believable
+    foreground depth. No additional people or animals, brand marks, captions, decorative writing, blank subtitle
+    panel or borders. Continuity details are identity and palette references. The shot is the only list of visible
+    props. Keep every later clue, silently held card and unmentioned book out of the current frame.'
+  continuity:
+    characters:
+    - neighbor
+    location: Fictional neighborhood street
+    time: same morning looking back at both routes
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an
+      olive scarf, charcoal trousers and dark flats.
+    location_details:
+    - Fictional Japanese neighborhood with pale brick walks, separated flat pedestrian paths, small trees, low
+      houses and muted blue address plates. Use only fictional building details and the exact story-critical numbers
+      specified for the scene.
+    - 'Palette references only: river blue and walkway white on a public map, low river barrier, a broad paving
+      strip, one little bench and fictional public reading room marked 6. There are no private addresses. Reveal
+      live river or final entrance only in shots that call for them.'
+    carry_over:
+    - Wide reverse view from public entrance. One clear white path curves past same bench. Blue river remains
+      slightly lower beyond unbroken rail. No inserted photo frame.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 川
+      romaji: kawa
+      reading: かわ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: きんじょのひとはいりぐちから、かわとしろいみちをみています。
+    romaji: Kinjo no hito wa iriguchi kara, kawa to shiroi michi o mite imasu.
+    translation_zh_tw: 鄰居從入口看著河和白色步道。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見る
+      romaji: miru
+      reading: みる
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 川
+      romaji: kawa
+      reading: かわ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 歩く
+      romaji: aruku
+      reading: あるく
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 分かります
+      romaji: wakarimasu
+      reading: わかります
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: ふたつのせんをみると、かわとあるくみちがわかりますね。
+    romaji: Futatsu no sen o miru to, kawa to aruku michi ga wakarimasu ne.
+    translation_zh_tw: 看看兩條線，就分得出河與步道了。
