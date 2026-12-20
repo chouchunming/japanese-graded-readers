@@ -8,11 +8,12 @@
 | 1006–1010 | 19:29 | [日文](1006-1010/ja.srt) · [繁中](1006-1010/zh-TW.srt) | [章節](1006-1010/chapters.txt) | [SHA-256](1006-1010/verification.json) |
 | 1011–1015 | 19:09 | [日文](1011-1015/ja.srt) · [繁中](1011-1015/zh-TW.srt) | [章節](1011-1015/chapters.txt) | [SHA-256](1011-1015/verification.json) |
 | 1016–1020 | 19:20 | [日文](1016-1020/ja.srt) · [繁中](1016-1020/zh-TW.srt) | [章節](1016-1020/chapters.txt) | [SHA-256](1016-1020/verification.json) |
+| 1021–1025 | 19:21 | [日文](1021-1025/ja.srt) · [繁中](1021-1025/zh-TW.srt) | [章節](1021-1025/chapters.txt) | [SHA-256](1021-1025/verification.json) |
 | 1031–1035 | 23:01 | [日文](1031-1035/ja.srt) · [繁中](1031-1035/zh-TW.srt) | [章節](1031-1035/chapters.txt) | [SHA-256](1031-1035/verification.json) |
 | 1061–1065 | 18:51 | [日文](1061-1065/ja.srt) · [繁中](1061-1065/zh-TW.srt) | [章節](1061-1065/chapters.txt) | [SHA-256](1061-1065/verification.json) |
 | 1066–1070 | 18:45 | [日文](1066-1070/ja.srt) · [繁中](1066-1070/zh-TW.srt) | [章節](1066-1070/chapters.txt) | [SHA-256](1066-1070/verification.json) |
 
-共 7 部，收錄 35 冊。
+共 8 部，收錄 40 冊。
 
 [讀本目錄](../../books/index/1001-1100.md) · [合輯總目錄](../README.md)
 
