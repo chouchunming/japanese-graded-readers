@@ -1,0 +1,53 @@
+{
+  "movie": "graded-readers-1146-1150.mp4",
+  "movie_sha256": "5786d33242e929251dac09ece4f3e0c09d384dbb88872e471628326667222bf8",
+  "method": "Native RGB decode, then Pillow BICUBIC resize on both actual and expected",
+  "strict_max_mean_channel_delta": 5,
+  "sample_count": 125,
+  "sections": {
+    "guided": 40,
+    "listening": 40,
+    "crops": 45
+  },
+  "recorded_full_qa_maximum": 1.308,
+  "full_proof_log": "1146-1150-native-rgb-full-check.log",
+  "full_proof_log_sha256": "8bb6833d659b95910c6269b0bdb78c2a8b363b1748e0cdeb0e973a354b5ebfa0",
+  "original_failure": {
+    "book_id": "1146",
+    "section": "listening",
+    "scene_id": "s02",
+    "frame": 3591,
+    "seconds": 119.7,
+    "source_dimensions": [
+      1920,
+      1080
+    ],
+    "decoded_dimensions": [
+      1920,
+      1080
+    ],
+    "comparison_dimensions": [
+      480,
+      270
+    ],
+    "legacy_mean_rgb_delta": [
+      2.6823765432098767,
+      1.4919675925925926,
+      5.590115740740741
+    ],
+    "corrected_mean_rgb_delta": [
+      0.7114583333333333,
+      0.5683101851851852,
+      0.9677777777777777
+    ],
+    "legacy_comparison": "1146-1150-failed-s02-comparison.jpg",
+    "native_comparison": "1146-1150-native-rgb-s02-comparison.jpg",
+    "legacy_comparison_sha256": "6f6c340288021a4b0192cb2eca9d816fa6ec12facfa18e774777d400201385bd",
+    "native_comparison_sha256": "00f59432ddd5d1547bcd93600fdb0f14500d079cc8304dd415324742adce9c71"
+  },
+  "decoded_sheets_sha256": {
+    "1146-1150-contact-sheet.jpg": "d8db5083cc7fa4a586896c15e5d253b09737441128cb0d4c7ac73c13843eb841",
+    "1146-1150-listening-sheet.jpg": "127783ef2868d02d8fe065a2b592082544a876d35d39326a20d0ab18c4fc94d5",
+    "1146-1150-crop-sheet.jpg": "1bd4380a6082fb0603b633313c6b25226cba298ae2f654414c256251c04b8908"
+  }
+}
