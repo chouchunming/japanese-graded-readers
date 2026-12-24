@@ -11,6 +11,9 @@ the first book, the review and production process, and what to adapt for another
 
 - [讀本總目錄](books/README.md) links to the Japanese text, Traditional Chinese translation,
   vocabulary, and original YAML for every book.
+- [插圖備份狀態](books/illustrations-status.md) records the illustration coverage and links to
+  the original-size WebP archive collection. Each book's `images/` directory contains the
+  available browsing-size illustrations and their checksum records.
 - [合輯總目錄](compilations/README.md) links to subtitles, chapter times, and verification records.
 - [各級資料路徑](docs/content/library-layout.md) describes the layout and planned book ranges for Levels 0–4.
 
@@ -72,9 +75,11 @@ These files are deterministic exports and must not be edited independently:
 - `vocabulary.md`
 
 JSON schemas, the Level 0A profile, the project-owned 350-lemma lexicon, and grammar guidance are
-tracked in Git. Generated images, WAV audio, and MP4 video live in the external durable artifact
-store and are referenced by logical name, relative URI, and SHA-256. Credentials, tokens, engine
-binaries, and large media must never be committed.
+tracked in Git. Original-size images, WAV audio, and MP4 video live in the external durable
+artifact store and are referenced by logical name, relative URI, and SHA-256. Published browsing
+images and checksum records are tracked beside each reader, and the original-size WebP files
+are backed up in GitHub Releases. Credentials, tokens, engine binaries, and large media must
+never be committed.
 
 Upload-ready copies are assembled under `output/youtube/` from accepted manifests and tracked
 `title.txt` and `description.txt` sources. These bundles are local deliverables ignored by Git.
