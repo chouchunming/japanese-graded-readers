@@ -1,0 +1,1152 @@
+schema_version: 3
+id: '1126'
+batch: batch-0113
+level: 0D
+slug: ame-no-oto-ga-kawarimasu
+title: 雨の 音が 変わります
+summary_zh_tw: 鄰居在平靜時先查看颱風預報，隨著街上天空逐漸轉暗、雨聲變大，她在離窗戶較遠的室內聆聽，對照官方預報，選擇安全的室內活動。
+speakers:
+- narrator
+vocabulary:
+- surface: 風
+  reading: かぜ
+  lemma: 風
+  romaji: kaze
+  spans:
+  - text: 風
+    romaji: kaze
+    reading: かぜ
+  translation_zh_tw: 風
+  scene_id: s02
+- surface: 雲
+  reading: くも
+  lemma: 雲
+  romaji: kumo
+  spans:
+  - text: 雲
+    romaji: kumo
+    reading: くも
+  translation_zh_tw: 雲
+  scene_id: s01
+- surface: 雨
+  reading: あめ
+  lemma: 雨
+  romaji: ame
+  spans:
+  - text: 雨
+    romaji: ame
+    reading: あめ
+  translation_zh_tw: 雨
+  scene_id: s01
+- surface: 選びます
+  reading: えらびます
+  lemma: 選ぶ
+  romaji: erabimasu
+  spans:
+  - text: 選びます
+    romaji: erabimasu
+    reading: えらびます
+  translation_zh_tw: 選擇
+  scene_id: s04
+- surface: 台風
+  reading: たいふう
+  lemma: 台風
+  romaji: taifū
+  spans:
+  - text: 台風
+    romaji: taifū
+    reading: たいふう
+  translation_zh_tw: 颱風
+  scene_id: s02
+lexical_exceptions:
+- lemma: 台風
+  reason: 鄰居對照官方預報聽到降雨變強，留在室內。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 天気予報
+  reason: 手機畫面上的雲、風、雨預報圖示。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s06
+  - s07
+  - s08
+- lemma: 気象庁
+  reason: 手機用以查閱日本氣象廳官方天氣資訊。
+  supporting_scene_ids:
+  - s02
+  - s06
+  - s08
+- lemma: 情報
+  reason: 在遠離玻璃的室內桌旁查看官方資訊。
+  supporting_scene_ids:
+  - s02
+  - s06
+  - s08
+- lemma: カーテン
+  reason: 風雨加強前將室內窗簾拉上。
+  supporting_scene_ids:
+  - s04
+scenes:
+- id: s01
+  image: images/1126/s01.webp
+  visual_zh_tw: 鄰居在平靜的早晨站在室內，遠處關好的窗外有灰白雲。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Neighbor's quiet inland street-facing
+    home, oak floor and cream walls, central table well away from large closed window. Neighbor only, phone with
+    in-world simple official forecast icons. Early calm cloudy morning visible from inside, afternoon rain strengthens;
+    curtains drawn before wind intensifies. Later changes shown by dimmer light, her indoor listening, official
+    pictograms, no close approach to window or outdoor inspection. One plain book and cup introduced late. The neighbor,
+    Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf, dark trousers.
+    Neighbor stands beside central table some distance from closed window, light gray clouds over street roofs,
+    leaves calm, dry pavement. Phone on table. No severe weather yet. Show only the stated cast. Standing figures
+    stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show
+    connected hands at the action, with physically plausible grips. Furniture and architecture never intersect a
+    silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text. The shot alone specifies visible props, people,
+    and moment; the general continuity context describes identity and palette. Use approved character and location
+    references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle
+    bands.
+  continuity:
+    characters: &id001
+    - neighbor
+    location: neighborhood street
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Neighbor's quiet inland street-facing home, oak floor and cream walls, central table well away from large
+      closed window. Neighbor only, phone with in-world simple official forecast icons. Early calm cloudy morning
+      visible from inside, afternoon rain strengthens; curtains drawn before wind intensifies. Later changes shown
+      by dimmer light, her indoor listening, official pictograms, no close approach to window or outdoor inspection.
+      One plain book and cup introduced late.
+    carry_over:
+    - 鄰居在平靜的早晨站在室內，遠處關好的窗外有灰白雲。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 朝、
+      romaji: Asa,
+      reading: あさ
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 空
+      romaji: sora
+      reading: そら
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: あさ、ちかくのいえのひとはいえのなかからそらをみます。
+    romaji: Asa, chikaku no ie no hito wa ie no naka kara sora o mimasu.
+    translation_zh_tw: 早上，鄰居從家裡看向天空。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 空
+      romaji: Sora
+      reading: そら
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 雲
+      romaji: kumo
+      reading: くも
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: まだ
+      romaji: Mada
+      space_after: true
+    - text: 雨
+      romaji: ame
+      reading: あめ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: そらにはくもがあります。まだあめはありません。
+    romaji: Sora ni wa kumo ga arimasu. Mada ame wa arimasen.
+    translation_zh_tw: 空中有雲，但還沒下雨。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 明るい
+      romaji: akarui
+      reading: あかるい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まどのそとのみちもまだあかるいです。
+    romaji: Mado no soto no michi mo mada akarui desu.
+    translation_zh_tw: 窗外的街道還很明亮。
+- id: s02
+  image: images/1126/s02.webp
+  visual_zh_tw: 她在桌旁查看氣象廳官方預報，知道颱風將來、風雨預計增強。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Neighbor's quiet inland street-facing
+    home, oak floor and cream walls, central table well away from large closed window. Neighbor only, phone with
+    in-world simple official forecast icons. Early calm cloudy morning visible from inside, afternoon rain strengthens;
+    curtains drawn before wind intensifies. Later changes shown by dimmer light, her indoor listening, official
+    pictograms, no close approach to window or outdoor inspection. One plain book and cup introduced late. The neighbor,
+    Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf, dark trousers.
+    Neighbor seated at central table away from window, phone with minimalist on-screen wind and rain forecast icons.
+    Dry floor and connected feet, calm lighting. Show only the stated cast. Standing figures stand with connected
+    feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the
+    action, with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end
+    at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text. The shot alone specifies visible props, people, and moment; the general
+    continuity context describes identity and palette. Use approved character and location references where applicable.
+    No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: neighborhood street
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Neighbor's quiet inland street-facing home, oak floor and cream walls, central table well away from large
+      closed window. Neighbor only, phone with in-world simple official forecast icons. Early calm cloudy morning
+      visible from inside, afternoon rain strengthens; curtains drawn before wind intensifies. Later changes shown
+      by dimmer light, her indoor listening, official pictograms, no close approach to window or outdoor inspection.
+      One plain book and cup introduced late.
+    carry_over:
+    - 她在桌旁查看氣象廳官方預報，知道颱風將來、風雨預計增強。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 気象庁
+      romaji: Kishōchō
+      reading: きしょうちょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 情報
+      romaji: jōhō
+      reading: じょうほう
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: よる
+      romaji: yoru
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 台風
+      romaji: taifū
+      reading: たいふう
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ます。
+      romaji: kimasu.
+      reading: きます
+    spoken: きしょうちょうのじょうほうによると、たいふうがちかくにきます。
+    romaji: Kishōchō no jōhō ni yoru to, taifū ga chikaku ni kimasu.
+    translation_zh_tw: 根據氣象廳資訊，颱風將接近。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 天気予報
+      romaji: Tenkiyohō
+      reading: てんきよほう
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: よる
+      romaji: yoru
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 雨
+      romaji: ame
+      reading: あめ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 風
+      romaji: kaze
+      reading: かぜ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: だんだん
+      romaji: dandan
+      space_after: true
+    - text: 強く
+      romaji: tsuyoku
+      reading: つよく
+      space_after: true
+    - text: なります。
+      romaji: narimasu.
+    spoken: てんきよほうによると、あめとかぜがだんだんつよくなります。
+    romaji: Tenkiyohō ni yoru to, ame to kaze ga dandan tsuyoku narimasu.
+    translation_zh_tw: 根據天氣預報，雨和風會逐漸變強。
+- id: s03
+  image: images/1126/s03.webp
+  visual_zh_tw: 早些時候，她在室內遠處看到雲層愈厚，天光開始變暗。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Neighbor's quiet inland street-facing
+    home, oak floor and cream walls, central table well away from large closed window. Neighbor only, phone with
+    in-world simple official forecast icons. Early calm cloudy morning visible from inside, afternoon rain strengthens;
+    curtains drawn before wind intensifies. Later changes shown by dimmer light, her indoor listening, official
+    pictograms, no close approach to window or outdoor inspection. One plain book and cup introduced late. The neighbor,
+    Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf, dark trousers.
+    Interior view from central table, neighbor looks toward distant closed window; thicker gray clouds over street,
+    dimmer daylight, no strong wind yet, no outdoor person. Show only the stated cast. Standing figures stand with
+    connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text. The shot alone specifies visible props, people, and moment; the general
+    continuity context describes identity and palette. Use approved character and location references where applicable.
+    No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: neighborhood street
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Neighbor's quiet inland street-facing home, oak floor and cream walls, central table well away from large
+      closed window. Neighbor only, phone with in-world simple official forecast icons. Early calm cloudy morning
+      visible from inside, afternoon rain strengthens; curtains drawn before wind intensifies. Later changes shown
+      by dimmer light, her indoor listening, official pictograms, no close approach to window or outdoor inspection.
+      One plain book and cup introduced late.
+    carry_over:
+    - 早些時候，她在室內遠處看到雲層愈厚，天光開始變暗。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 空
+      romaji: Sora
+      reading: そら
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 雲
+      romaji: kumo
+      reading: くも
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: だんだん
+      romaji: dandan
+      space_after: true
+    - text: 多く
+      romaji: ōku
+      reading: おおく
+      space_after: true
+    - text: なります。
+      romaji: narimasu.
+    spoken: そらにくもがだんだんおおくなります。
+    romaji: Sora ni kumo ga dandan ōku narimasu.
+    translation_zh_tw: 空中的雲逐漸變多。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 家
+      romaji: Ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: だんだん
+      romaji: dandan
+      space_after: true
+    - text: 暗く
+      romaji: kuraku
+      reading: くらく
+      space_after: true
+    - text: なります。
+      romaji: narimasu.
+    spoken: いえのなかもだんだんくらくなります。
+    romaji: Ie no naka mo dandan kuraku narimasu.
+    translation_zh_tw: 家裡的光線也逐漸變暗。
+- id: s04
+  image: images/1126/s04.webp
+  visual_zh_tw: 她在風雨尚未增強前拉上窗簾，轉回遠離玻璃的屋內桌旁。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Neighbor's quiet inland street-facing
+    home, oak floor and cream walls, central table well away from large closed window. Neighbor only, phone with
+    in-world simple official forecast icons. Early calm cloudy morning visible from inside, afternoon rain strengthens;
+    curtains drawn before wind intensifies. Later changes shown by dimmer light, her indoor listening, official
+    pictograms, no close approach to window or outdoor inspection. One plain book and cup introduced late. The neighbor,
+    Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf, dark trousers.
+    Before strong wind or rain, neighbor finishes closing plain curtains from inside with connected hand; no reaching
+    outside, no wind or water at glass, central table visible as destination. Show only the stated cast. Standing
+    figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported.
+    Show connected hands at the action, with physically plausible grips. Furniture and architecture never intersect
+    a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text. The shot alone specifies visible props, people,
+    and moment; the general continuity context describes identity and palette. Use approved character and location
+    references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle
+    bands.
+  continuity:
+    characters: *id001
+    location: neighborhood street
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Neighbor's quiet inland street-facing home, oak floor and cream walls, central table well away from large
+      closed window. Neighbor only, phone with in-world simple official forecast icons. Early calm cloudy morning
+      visible from inside, afternoon rain strengthens; curtains drawn before wind intensifies. Later changes shown
+      by dimmer light, her indoor listening, official pictograms, no close approach to window or outdoor inspection.
+      One plain book and cup introduced late.
+    carry_over:
+    - 她在風雨尚未增強前拉上窗簾，轉回遠離玻璃的屋內桌旁。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 風
+      romaji: Kaze
+      reading: かぜ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 雨
+      romaji: ame
+      reading: あめ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 強く
+      romaji: tsuyoku
+      reading: つよく
+      space_after: true
+    - text: なる
+      romaji: naru
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 閉まって
+      romaji: shimatte
+      reading: しまって
+      space_after: true
+    - text: いる
+      romaji: iru
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: カーテン
+      romaji: kāten
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 閉めます。
+      romaji: shimemasu.
+      reading: しめます
+    spoken: かぜとあめがつよくなるまえに、まどがしまっているかみて、カーテンをしめます。
+    romaji: Kaze to ame ga tsuyoku naru mae ni, mado ga shimatte iru ka mite, kāten o shimemasu.
+    translation_zh_tw: 風雨變強之前，確認窗戶關好並拉上窗簾。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 家
+      romaji: Ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待つ
+      romaji: matsu
+      reading: まつ
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選びます。
+      romaji: erabimasu.
+      reading: えらびます
+    spoken: いえのなかでまつところをえらびます。
+    romaji: Ie no naka de matsu tokoro o erabimasu.
+    translation_zh_tw: 她選好在屋內等候的位置。
+- id: s05
+  image: images/1126/s05.webp
+  visual_zh_tw: 接近中午，她坐在室內桌旁，放下書，聽見第一陣雨聲。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Neighbor's quiet inland street-facing
+    home, oak floor and cream walls, central table well away from large closed window. Neighbor only, phone with
+    in-world simple official forecast icons. Early calm cloudy morning visible from inside, afternoon rain strengthens;
+    curtains drawn before wind intensifies. Later changes shown by dimmer light, her indoor listening, official
+    pictograms, no close approach to window or outdoor inspection. One plain book and cup introduced late. The neighbor,
+    Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf, dark trousers.
+    At central table far from drawn curtains, neighbor securely seated with open book and one cup, phone nearby.
+    She tilts head at quiet initial rain heard offscreen. No weather hazard visible. Show only the stated cast.
+    Standing figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly
+    supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture never
+    intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent.
+    Full-bleed natural foreground. No captions, logos, or decorative text. The shot alone specifies visible props,
+    people, and moment; the general continuity context describes identity and palette. Use approved character and
+    location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank
+    subtitle bands.
+  continuity:
+    characters: *id001
+    location: neighborhood street
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Neighbor's quiet inland street-facing home, oak floor and cream walls, central table well away from large
+      closed window. Neighbor only, phone with in-world simple official forecast icons. Early calm cloudy morning
+      visible from inside, afternoon rain strengthens; curtains drawn before wind intensifies. Later changes shown
+      by dimmer light, her indoor listening, official pictograms, no close approach to window or outdoor inspection.
+      One plain book and cup introduced late.
+    carry_over:
+    - 接近中午，她坐在室內桌旁，放下書，聽見第一陣雨聲。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 昼
+      romaji: Hiru
+      reading: ひる
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なる
+      romaji: naru
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 雨
+      romaji: ame
+      reading: あめ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: ひるになると、ちいさいあめのおとがします。
+    romaji: Hiru ni naru to, chiisai ame no oto ga shimasu.
+    translation_zh_tw: 到了中午，傳來輕微雨聲。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 近く
+      romaji: Chikaku
+      reading: ちかく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置いて、
+      romaji: oite,
+      reading: おいて
+      space_after: true
+    - text: 雨
+      romaji: ame
+      reading: あめ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: ちかくのいえのひとはほんをつくえにおいて、あめのおとをききます。
+    romaji: Chikaku no ie no hito wa hon o tsukue ni oite, ame no oto o kikimasu.
+    translation_zh_tw: 鄰居把書放在桌上，聽雨聲。
+- id: s06
+  image: images/1126/s06.webp
+  visual_zh_tw: 雨聲稍後變大，她留在原處查看手機上的強雨預報。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Neighbor's quiet inland street-facing
+    home, oak floor and cream walls, central table well away from large closed window. Neighbor only, phone with
+    in-world simple official forecast icons. Early calm cloudy morning visible from inside, afternoon rain strengthens;
+    curtains drawn before wind intensifies. Later changes shown by dimmer light, her indoor listening, official
+    pictograms, no close approach to window or outdoor inspection. One plain book and cup introduced late. The neighbor,
+    Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf, dark trousers.
+    Same safe seated position, neighbor holds phone with stronger-rain pictogram, book remains flat. Drawn curtains
+    distant, dimmer room light, no approach to window. Show only the stated cast. Standing figures stand with connected
+    feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the
+    action, with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end
+    at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text. The shot alone specifies visible props, people, and moment; the general
+    continuity context describes identity and palette. Use approved character and location references where applicable.
+    No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: neighborhood street
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Neighbor's quiet inland street-facing home, oak floor and cream walls, central table well away from large
+      closed window. Neighbor only, phone with in-world simple official forecast icons. Early calm cloudy morning
+      visible from inside, afternoon rain strengthens; curtains drawn before wind intensifies. Later changes shown
+      by dimmer light, her indoor listening, official pictograms, no close approach to window or outdoor inspection.
+      One plain book and cup introduced late.
+    carry_over:
+    - 雨聲稍後變大，她留在原處查看手機上的強雨預報。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 雨
+      romaji: Ame
+      reading: あめ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: だんだん
+      romaji: dandan
+      space_after: true
+    - text: 大きく
+      romaji: ōkiku
+      reading: おおきく
+      space_after: true
+    - text: なります。
+      romaji: narimasu.
+    spoken: あめのおとはだんだんおおきくなります。
+    romaji: Ame no oto wa dandan ōkiku narimasu.
+    translation_zh_tw: 雨聲逐漸變大。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 気象庁
+      romaji: Kishōchō
+      reading: きしょうちょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 情報
+      romaji: jōhō
+      reading: じょうほう
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: よる
+      romaji: yoru
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 風
+      romaji: kaze
+      reading: かぜ
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 強く
+      romaji: tsuyoku
+      reading: つよく
+      space_after: true
+    - text: なります。
+      romaji: narimasu.
+    spoken: きしょうちょうのじょうほうによると、かぜもつよくなります。
+    romaji: Kishōchō no jōhō ni yoru to, kaze mo tsuyoku narimasu.
+    translation_zh_tw: 根據氣象廳資訊，風也會變強。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 近く
+      romaji: Chikaku
+      reading: ちかく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 雨
+      romaji: ame
+      reading: あめ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 聞いて
+      romaji: kiite
+      reading: きいて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ちかくのいえのひとは、ここであめのおとをきいています。
+    romaji: Chikaku no ie no hito wa, koko de ame no oto o kiite imasu.
+    translation_zh_tw: 鄰居在這裡聽著雨聲。
+- id: s07
+  image: images/1126/s07.webp
+  visual_zh_tw: 鄰居把手機放在手邊，選擇繼續留在室內讀書，不去外面看雨。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Neighbor's quiet inland street-facing
+    home, oak floor and cream walls, central table well away from large closed window. Neighbor only, phone with
+    in-world simple official forecast icons. Early calm cloudy morning visible from inside, afternoon rain strengthens;
+    curtains drawn before wind intensifies. Later changes shown by dimmer light, her indoor listening, official
+    pictograms, no close approach to window or outdoor inspection. One plain book and cup introduced late. The neighbor,
+    Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf, dark trousers.
+    Neighbor seated at same central table, phone within reach beside open book and cup, curtained window distant.
+    No outdoor dangers or water entering home. Show only the stated cast. Standing figures stand with connected
+    feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the
+    action, with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end
+    at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text. The shot alone specifies visible props, people, and moment; the general
+    continuity context describes identity and palette. Use approved character and location references where applicable.
+    No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: neighborhood street
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Neighbor's quiet inland street-facing home, oak floor and cream walls, central table well away from large
+      closed window. Neighbor only, phone with in-world simple official forecast icons. Early calm cloudy morning
+      visible from inside, afternoon rain strengthens; curtains drawn before wind intensifies. Later changes shown
+      by dimmer light, her indoor listening, official pictograms, no close approach to window or outdoor inspection.
+      One plain book and cup introduced late.
+    carry_over:
+    - 鄰居把手機放在手邊，選擇繼續留在室內讀書，不去外面看雨。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 雨
+      romaji: Ame
+      reading: あめ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 風
+      romaji: kaze
+      reading: かぜ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 強い
+      romaji: tsuyoi
+      reading: つよい
+      space_after: true
+    - text: ので、
+      romaji: node,
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 出ません。
+      romaji: demasen.
+      reading: でません
+    spoken: あめとかぜがつよいので、そとにはでません。
+    romaji: Ame to kaze ga tsuyoi node, soto ni wa demasen.
+    translation_zh_tw: 因為風雨很強，所以不出門。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 家
+      romaji: Ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: する
+      romaji: suru
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選びます。
+      romaji: erabimasu.
+      reading: えらびます
+      space_after: true
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読みます。
+      romaji: yomimasu.
+      reading: よみます
+    spoken: いえのなかですることをえらびます。きょうはほんをよみます。
+    romaji: Ie no naka de suru koto o erabimasu. Kyō wa hon o yomimasu.
+    translation_zh_tw: 她選擇在家能做的事，今天讀書。
+- id: s08
+  image: images/1126/s08.webp
+  visual_zh_tw: 她暫停讀書，繼續查看最新官方天氣資訊，等待下一步通知。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Neighbor's quiet inland street-facing
+    home, oak floor and cream walls, central table well away from large closed window. Neighbor only, phone with
+    in-world simple official forecast icons. Early calm cloudy morning visible from inside, afternoon rain strengthens;
+    curtains drawn before wind intensifies. Later changes shown by dimmer light, her indoor listening, official
+    pictograms, no close approach to window or outdoor inspection. One plain book and cup introduced late. The neighbor,
+    Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf, dark trousers.
+    Closing same room, neighbor seated well away from glass with phone in both hands. Book and cup at table, curtains
+    remain drawn, neutral light, no outside all-clear. Show only the stated cast. Standing figures stand with connected
+    feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the
+    action, with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end
+    at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text. The shot alone specifies visible props, people, and moment; the general
+    continuity context describes identity and palette. Use approved character and location references where applicable.
+    No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: neighborhood street
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Neighbor's quiet inland street-facing home, oak floor and cream walls, central table well away from large
+      closed window. Neighbor only, phone with in-world simple official forecast icons. Early calm cloudy morning
+      visible from inside, afternoon rain strengthens; curtains drawn before wind intensifies. Later changes shown
+      by dimmer light, her indoor listening, official pictograms, no close approach to window or outdoor inspection.
+      One plain book and cup introduced late.
+    carry_over:
+    - 她暫停讀書，繼續查看最新官方天氣資訊，等待下一步通知。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 雨
+      romaji: Ame
+      reading: あめ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 強い
+      romaji: tsuyoi
+      reading: つよい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 風
+      romaji: Kaze
+      reading: かぜ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 音
+      romaji: oto
+      reading: おと
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あめはまだつよいです。かぜのおともおおきいです。
+    romaji: Ame wa mada tsuyoi desu. Kaze no oto mo ōkii desu.
+    translation_zh_tw: 雨仍很強，風聲也很大。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 音
+      romaji: Oto
+      reading: おと
+      space_after: true
+    - text: だけ
+      romaji: dake
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 台風
+      romaji: taifū
+      reading: たいふう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 分かりません。
+      romaji: wakarimasen.
+      reading: わかりません
+      space_after: true
+    - text: 気象庁
+      romaji: Kishōchō
+      reading: きしょうちょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 情報
+      romaji: jōhō
+      reading: じょうほう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: おとだけではたいふうのことはわかりません。きしょうちょうのじょうほうをみます。
+    romaji: Oto dake de wa taifū no koto wa wakarimasen. Kishōchō no jōhō o mimasu.
+    translation_zh_tw: 光憑聲音無法了解颱風情況，她查看氣象廳資訊。

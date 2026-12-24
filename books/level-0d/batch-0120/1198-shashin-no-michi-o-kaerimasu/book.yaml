@@ -1,0 +1,1196 @@
+schema_version: 3
+id: '1198'
+batch: batch-0120
+level: 0D
+slug: shashin-no-michi-o-kaerimasu
+title: 写真の 道を 帰ります
+summary_zh_tw: 健離開資料館要往車站，從展出的街道照片和資料館地圖判斷正確出口，向館員確認後沿著同樣的街道抵達車站。
+speakers:
+- narrator
+vocabulary:
+- surface: 町
+  reading: まち
+  lemma: 町
+  romaji: machi
+  spans:
+  - text: 町
+    romaji: machi
+    reading: まち
+  translation_zh_tw: 城鎮
+  scene_id: s01
+- surface: 写真
+  reading: しゃしん
+  lemma: 写真
+  romaji: shashin
+  spans:
+  - text: 写真
+    romaji: shashin
+    reading: しゃしん
+  translation_zh_tw: 照片
+  scene_id: s01
+- surface: 地図
+  reading: ちず
+  lemma: 地図
+  romaji: chizu
+  spans:
+  - text: 地図
+    romaji: chizu
+    reading: ちず
+  translation_zh_tw: 地圖
+  scene_id: s03
+- surface: 使います
+  reading: つかいます
+  lemma: 使う
+  romaji: tsukaimasu
+  spans:
+  - text: 使います
+    romaji: tsukaimasu
+    reading: つかいます
+  translation_zh_tw: 使用
+  scene_id: s03
+lexical_exceptions:
+- lemma: 午後
+  reason: 同一個下午的自然採光維持時間一致。
+  supporting_scene_ids:
+  - s01
+- lemma: 資料館
+  reason: 以展示桌、地圖與歷史照片呈現資料館。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s05
+  - s08
+- lemma: 丸い
+  reason: 館內照片與實際地點的圓形池互相對應。
+  supporting_scene_ids:
+  - s04
+  - s05
+  - s06
+  - s08
+- lemma: 池
+  reason: 照片和實景裡的低矮水池形狀位置一致。
+  supporting_scene_ids:
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 先
+  reason: 路線延伸的遠端可從地圖辨認。
+  supporting_scene_ids:
+  - s06
+- lemma: 通る
+  reason: 以地圖上的移動路線及實際經過的位置呈現。
+  supporting_scene_ids:
+  - s07
+- lemma: 建物
+  reason: 現代照片或地圖可見房屋與較大型建築。
+  supporting_scene_ids:
+  - s07
+- lemma: 遠く
+  reason: 遠景中車輛與人物間的距離可見。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/1198/s01.webp
+  visual_zh_tw: 健看完資料館的城鎮照片，準備去車站。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+    mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional town history
+    museum, pale oak display surfaces, warm white walls and clear level walkways. Old and modern photos depict the
+    same invented town; displays have no readable text. Fictional local museum has broad left public exit opening
+    toward pedestrian path with small stone fountain and railway station beyond; right internal gallery corridor
+    only. Exhibit modern photo shows same fountain and station facade, map shows museum and station on left pedestrian
+    route. No real station branding. The following shot alone determines the current visible cast and prop state.
+    No later clues or extra items. afternoon museum gallery. Ken is a thirty-one-year-old Japanese man with short
+    black hair, a moss-green overshirt, beige T-shirt and charcoal trousers. Ken stands clear beside wall exhibition
+    of modern town photo showing fountain and distant station facade. Frame whole grounded standing legs and feet
+    on a clear floor or pavement, supported seated bodies, physically connected natural hands and joints. Any intentional
+    occlusion is ordinary foreground depth with clear body outlines; never intersect limbs with floors or furniture.
+    Keep all learning objects and faces above lower 20 percent. No additional people, logos, captions, decorative
+    or overlay writing, watermarks, borders.
+  continuity:
+    characters:
+    - ken
+    location: fictional local history museum
+    time: afternoon museum gallery
+    character_details:
+    - Ken is a thirty-one-year-old Japanese man with short black hair, a moss-green overshirt, beige T-shirt and
+      charcoal trousers.
+    location_details:
+    - A modest fictional town history museum, pale oak display surfaces, warm white walls and clear level walkways.
+      Old and modern photos depict the same invented town; displays have no readable text.
+    - Fictional local museum has broad left public exit opening toward pedestrian path with small stone fountain
+      and railway station beyond; right internal gallery corridor only. Exhibit modern photo shows same fountain
+      and station facade, map shows museum and station on left pedestrian route. No real station branding.
+    carry_over:
+    - Ken stands clear beside wall exhibition of modern town photo showing fountain and distant station facade.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 午後、
+      romaji: gogo,
+      reading: ごご
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 資料館
+      romaji: shiryōkan
+      reading: しりょうかん
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ました。
+      romaji: mimashita.
+      reading: みました
+    spoken: ケンはごご、まちのしりょうかんでしゃしんをみました。
+    romaji: Ken wa gogo, machi no shiryōkan de shashin o mimashita.
+    translation_zh_tw: 健下午在城鎮資料館看了照片。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます
+      romaji: ikimasu
+      reading: いきます
+      space_after: true
+    - text: が、
+      romaji: ga,
+      space_after: true
+    - text: どちら
+      romaji: dochira
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 帰る
+      romaji: kaeru
+      reading: かえる
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: 分かりません。
+      romaji: wakarimasen.
+      reading: わかりません
+    spoken: これからえきへいきますが、どちらのいりぐちからかえるかわかりません。
+    romaji: Kore kara eki e ikimasu ga, dochira no iriguchi kara kaeru ka wakarimasen.
+    translation_zh_tw: 接下來要去車站，但還不知道從哪個入口離開。
+- id: s02
+  image: images/1198/s02.webp
+  visual_zh_tw: 健走到展區分岔處，看見左側出口、右側展廳。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+    mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional town history
+    museum, pale oak display surfaces, warm white walls and clear level walkways. Old and modern photos depict the
+    same invented town; displays have no readable text. Fictional local museum has broad left public exit opening
+    toward pedestrian path with small stone fountain and railway station beyond; right internal gallery corridor
+    only. Exhibit modern photo shows same fountain and station facade, map shows museum and station on left pedestrian
+    route. No real station branding. The following shot alone determines the current visible cast and prop state.
+    No later clues or extra items. same afternoon two directions. Ken is a thirty-one-year-old Japanese man with
+    short black hair, a moss-green overshirt, beige T-shirt and charcoal trousers. Ken stands on broad gallery floor
+    at junction, left glazed exit and right interior exhibition corridor, no stairs. Frame whole grounded standing
+    legs and feet on a clear floor or pavement, supported seated bodies, physically connected natural hands and
+    joints. Any intentional occlusion is ordinary foreground depth with clear body outlines; never intersect limbs
+    with floors or furniture. Keep all learning objects and faces above lower 20 percent. No additional people,
+    logos, captions, decorative or overlay writing, watermarks, borders.
+  continuity:
+    characters:
+    - ken
+    location: fictional local history museum
+    time: same afternoon two directions
+    character_details:
+    - Ken is a thirty-one-year-old Japanese man with short black hair, a moss-green overshirt, beige T-shirt and
+      charcoal trousers.
+    location_details:
+    - A modest fictional town history museum, pale oak display surfaces, warm white walls and clear level walkways.
+      Old and modern photos depict the same invented town; displays have no readable text.
+    - Fictional local museum has broad left public exit opening toward pedestrian path with small stone fountain
+      and railway station beyond; right internal gallery corridor only. Exhibit modern photo shows same fountain
+      and station facade, map shows museum and station on left pedestrian route. No real station branding.
+    carry_over:
+    - Ken stands on broad gallery floor at junction, left glazed exit and right interior exhibition corridor, no
+      stairs.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 明るくて、
+      romaji: akarukute,
+      reading: あかるくて
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まえにみちがふたつあります。ひだりはあかるくて、みぎにはしゃしんがあります。
+    romaji: Mae ni michi ga futatsu arimasu. Hidari wa akarukute, migi ni wa shashin ga arimasu.
+    translation_zh_tw: 前面有兩條路。左邊明亮，右邊有照片。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 資料館
+      romaji: shiryōkan
+      reading: しりょうかん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: だから、
+      romaji: Dakara,
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 出る
+      romaji: deru
+      reading: でる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: でしょう。
+      romaji: deshō.
+    spoken: みぎはまだしりょうかんのなかです。だから、ひだりからそとへでるのでしょう。
+    romaji: Migi wa mada shiryōkan no naka desu. Dakara, hidari kara soto e deru no deshō.
+    translation_zh_tw: 右側還在資料館裡。所以應該從左邊出去吧。
+- id: s03
+  image: images/1198/s03.webp
+  visual_zh_tw: 健到小地圖前，找到資料館左方的車站圖案。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+    mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional town history
+    museum, pale oak display surfaces, warm white walls and clear level walkways. Old and modern photos depict the
+    same invented town; displays have no readable text. Fictional local museum has broad left public exit opening
+    toward pedestrian path with small stone fountain and railway station beyond; right internal gallery corridor
+    only. Exhibit modern photo shows same fountain and station facade, map shows museum and station on left pedestrian
+    route. No real station branding. The following shot alone determines the current visible cast and prop state.
+    No later clues or extra items. same afternoon reading orientation map. Ken is a thirty-one-year-old Japanese
+    man with short black hair, a moss-green overshirt, beige T-shirt and charcoal trousers. Ken views pictorial
+    map with museum icon and station train pictogram connected on left side via fountain marker. Frame whole grounded
+    standing legs and feet on a clear floor or pavement, supported seated bodies, physically connected natural hands
+    and joints. Any intentional occlusion is ordinary foreground depth with clear body outlines; never intersect
+    limbs with floors or furniture. Keep all learning objects and faces above lower 20 percent. No additional people,
+    logos, captions, decorative or overlay writing, watermarks, borders.
+  continuity:
+    characters:
+    - ken
+    location: fictional local history museum
+    time: same afternoon reading orientation map
+    character_details:
+    - Ken is a thirty-one-year-old Japanese man with short black hair, a moss-green overshirt, beige T-shirt and
+      charcoal trousers.
+    location_details:
+    - A modest fictional town history museum, pale oak display surfaces, warm white walls and clear level walkways.
+      Old and modern photos depict the same invented town; displays have no readable text.
+    - Fictional local museum has broad left public exit opening toward pedestrian path with small stone fountain
+      and railway station beyond; right internal gallery corridor only. Exhibit modern photo shows same fountain
+      and station facade, map shows museum and station on left pedestrian route. No real station branding.
+    carry_over:
+    - Ken views pictorial map with museum icon and station train pictogram connected on left side via fountain marker.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 入口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+      space_after: true
+    - text: 駅
+      romaji: Eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 資料館
+      romaji: shiryōkan
+      reading: しりょうかん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いりぐちのちかくのちずをつかいます。えきのえはしりょうかんのひだりにあります。
+    romaji: Iriguchi no chikaku no chizu o tsukaimasu. Eki no e wa shiryōkan no hidari ni arimasu.
+    translation_zh_tw: 他利用入口附近的地圖。車站圖案在資料館左邊。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 駅
+      romaji: Eki
+      reading: えき
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: だから、
+      romaji: Dakara,
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 行く
+      romaji: iku
+      reading: いく
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: でしょう。
+      romaji: deshō.
+    spoken: えきはひだりのほうです。だから、ひだりのいりぐちからいくといいでしょう。
+    romaji: Eki wa hidari no hō desu. Dakara, hidari no iriguchi kara iku to ii deshō.
+    translation_zh_tw: 車站在左方。所以從左側入口走應該可以。
+- id: s04
+  image: images/1198/s04.webp
+  visual_zh_tw: 健回望展覽現代照片中的噴水池與車站。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+    mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional town history
+    museum, pale oak display surfaces, warm white walls and clear level walkways. Old and modern photos depict the
+    same invented town; displays have no readable text. Fictional local museum has broad left public exit opening
+    toward pedestrian path with small stone fountain and railway station beyond; right internal gallery corridor
+    only. Exhibit modern photo shows same fountain and station facade, map shows museum and station on left pedestrian
+    route. No real station branding. The following shot alone determines the current visible cast and prop state.
+    No later clues or extra items. same afternoon reviewing modern photograph. Ken is a thirty-one-year-old Japanese
+    man with short black hair, a moss-green overshirt, beige T-shirt and charcoal trousers. Ken points to small
+    fountain landmark in modern town photo, recognizable station building beyond. Frame whole grounded standing
+    legs and feet on a clear floor or pavement, supported seated bodies, physically connected natural hands and
+    joints. Any intentional occlusion is ordinary foreground depth with clear body outlines; never intersect limbs
+    with floors or furniture. Keep all learning objects and faces above lower 20 percent. No additional people,
+    logos, captions, decorative or overlay writing, watermarks, borders.
+  continuity:
+    characters:
+    - ken
+    location: fictional local history museum
+    time: same afternoon reviewing modern photograph
+    character_details:
+    - Ken is a thirty-one-year-old Japanese man with short black hair, a moss-green overshirt, beige T-shirt and
+      charcoal trousers.
+    location_details:
+    - A modest fictional town history museum, pale oak display surfaces, warm white walls and clear level walkways.
+      Old and modern photos depict the same invented town; displays have no readable text.
+    - Fictional local museum has broad left public exit opening toward pedestrian path with small stone fountain
+      and railway station beyond; right internal gallery corridor only. Exhibit modern photo shows same fountain
+      and station facade, map shows museum and station on left pedestrian route. No real station branding.
+    carry_over:
+    - Ken points to small fountain landmark in modern town photo, recognizable station building beyond.
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 町
+      romaji: Machi
+      reading: まち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 今
+      romaji: ima
+      reading: いま
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 丸い
+      romaji: marui
+      reading: まるい
+      space_after: true
+    - text: 池
+      romaji: ike
+      reading: いけ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まちのいまのしゃしんには、えきのまえにちいさいまるいいけがあります。
+    romaji: Machi no ima no shashin ni wa, eki no mae ni chiisai marui ike ga arimasu.
+    translation_zh_tw: 城鎮現在的照片裡，車站前有個小圓形水池。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ながら
+      romaji: minagara
+      reading: みながら
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ちずにもおなじところがあります。これをみながらいきます。
+    romaji: Chizu ni mo onaji tokoro ga arimasu. Kore o minagara ikimasu.
+    translation_zh_tw: 地圖也有相同位置。他要循著它前往。
+- id: s05
+  image: images/1198/s05.webp
+  visual_zh_tw: 健詢問館員，館員指出左側公眾出口。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+    mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional town history
+    museum, pale oak display surfaces, warm white walls and clear level walkways. Old and modern photos depict the
+    same invented town; displays have no readable text. Fictional local museum has broad left public exit opening
+    toward pedestrian path with small stone fountain and railway station beyond; right internal gallery corridor
+    only. Exhibit modern photo shows same fountain and station facade, map shows museum and station on left pedestrian
+    route. No real station branding. The following shot alone determines the current visible cast and prop state.
+    No later clues or extra items. same afternoon checking exit. Ken is a thirty-one-year-old Japanese man with
+    short black hair, a moss-green overshirt, beige T-shirt and charcoal trousers. The employee is a Japanese woman
+    in her thirties with a dark low ponytail, ivory shirt, muted russet apron, dark trousers and practical shoes.
+    Employee and Ken stand beside left glazed exit, employee open hand toward visible exterior pedestrian path.
+    Frame whole grounded standing legs and feet on a clear floor or pavement, supported seated bodies, physically
+    connected natural hands and joints. Any intentional occlusion is ordinary foreground depth with clear body outlines;
+    never intersect limbs with floors or furniture. Keep all learning objects and faces above lower 20 percent.
+    No additional people, logos, captions, decorative or overlay writing, watermarks, borders.
+  continuity:
+    characters:
+    - ken
+    - clerk
+    location: fictional local history museum
+    time: same afternoon checking exit
+    character_details:
+    - Ken is a thirty-one-year-old Japanese man with short black hair, a moss-green overshirt, beige T-shirt and
+      charcoal trousers.
+    - The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron,
+      dark trousers and practical shoes.
+    location_details:
+    - A modest fictional town history museum, pale oak display surfaces, warm white walls and clear level walkways.
+      Old and modern photos depict the same invented town; displays have no readable text.
+    - Fictional local museum has broad left public exit opening toward pedestrian path with small stone fountain
+      and railway station beyond; right internal gallery corridor only. Exhibit modern photo shows same fountain
+      and station facade, map shows museum and station on left pedestrian route. No real station branding.
+    carry_over:
+    - Employee and Ken stand beside left glazed exit, employee open hand toward visible exterior pedestrian path.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 資料館
+      romaji: shiryōkan
+      reading: しりょうかん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: ケンはしりょうかんのひとに、えきはひだりのほうかききます。
+    romaji: Ken wa shiryōkan no hito ni, eki wa hidari no hō ka kikimasu.
+    translation_zh_tw: 健詢問館員車站是否在左方。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: その
+      romaji: Sono
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 出る
+      romaji: deru
+      reading: でる
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 丸い
+      romaji: marui
+      reading: まるい
+      space_after: true
+    - text: 池
+      romaji: ike
+      reading: いけ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見える
+      romaji: mieru
+      reading: みえる
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 言います。
+      romaji: iimasu.
+      reading: いいます
+    spoken: そのひとは、ひだりからでるとまるいいけがみえるといいます。
+    romaji: Sono hito wa, hidari kara deru to marui ike ga mieru to iimasu.
+    translation_zh_tw: 館員說，從左側出去就會看到圓水池。
+- id: s06
+  image: images/1198/s06.webp
+  visual_zh_tw: 健從左門出去，看到照片中的圓水池。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+    mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional town history
+    museum, pale oak display surfaces, warm white walls and clear level walkways. Old and modern photos depict the
+    same invented town; displays have no readable text. Fictional local museum has broad left public exit opening
+    toward pedestrian path with small stone fountain and railway station beyond; right internal gallery corridor
+    only. Exhibit modern photo shows same fountain and station facade, map shows museum and station on left pedestrian
+    route. No real station branding. The following shot alone determines the current visible cast and prop state.
+    No later clues or extra items. same afternoon stepping outside. Ken is a thirty-one-year-old Japanese man with
+    short black hair, a moss-green overshirt, beige T-shirt and charcoal trousers. Ken wholly on sidewalk beyond
+    left public doorway, small round stone fountain ahead, clear supported paving. Frame whole grounded standing
+    legs and feet on a clear floor or pavement, supported seated bodies, physically connected natural hands and
+    joints. Any intentional occlusion is ordinary foreground depth with clear body outlines; never intersect limbs
+    with floors or furniture. Keep all learning objects and faces above lower 20 percent. No additional people,
+    logos, captions, decorative or overlay writing, watermarks, borders.
+  continuity:
+    characters:
+    - ken
+    location: fictional local history museum
+    time: same afternoon stepping outside
+    character_details:
+    - Ken is a thirty-one-year-old Japanese man with short black hair, a moss-green overshirt, beige T-shirt and
+      charcoal trousers.
+    location_details:
+    - A modest fictional town history museum, pale oak display surfaces, warm white walls and clear level walkways.
+      Old and modern photos depict the same invented town; displays have no readable text.
+    - Fictional local museum has broad left public exit opening toward pedestrian path with small stone fountain
+      and railway station beyond; right internal gallery corridor only. Exhibit modern photo shows same fountain
+      and station facade, map shows museum and station on left pedestrian route. No real station branding.
+    carry_over:
+    - Ken wholly on sidewalk beyond left public doorway, small round stone fountain ahead, clear supported paving.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 出る
+      romaji: deru
+      reading: でる
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 丸い
+      romaji: marui
+      reading: まるい
+      space_after: true
+    - text: 池
+      romaji: ike
+      reading: いけ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えました。
+      romaji: miemashita.
+      reading: みえました
+    spoken: ひだりからそとへでると、ちいさいまるいいけがみえました。
+    romaji: Hidari kara soto e deru to, chiisai marui ike ga miemashita.
+    translation_zh_tw: 從左邊出去，便看到小圓形水池。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 写真
+      romaji: Shashin
+      reading: しゃしん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: だから、
+      romaji: Dakara,
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 先
+      romaji: saki
+      reading: さき
+      space_after: true
+    - text: でしょう。
+      romaji: deshō.
+    spoken: しゃしんとおなじところです。だから、えきはこのみちのさきでしょう。
+    romaji: Shashin to onaji tokoro desu. Dakara, eki wa kono michi no saki deshō.
+    translation_zh_tw: 和照片是同個地方。所以車站應該就在前方。
+- id: s07
+  image: images/1198/s07.webp
+  visual_zh_tw: 健沿乾燥人行道經過小水池，前方可見車站。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+    mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional town history
+    museum, pale oak display surfaces, warm white walls and clear level walkways. Old and modern photos depict the
+    same invented town; displays have no readable text. Fictional local museum has broad left public exit opening
+    toward pedestrian path with small stone fountain and railway station beyond; right internal gallery corridor
+    only. Exhibit modern photo shows same fountain and station facade, map shows museum and station on left pedestrian
+    route. No real station branding. The following shot alone determines the current visible cast and prop state.
+    No later clues or extra items. same afternoon walking to station. Ken is a thirty-one-year-old Japanese man
+    with short black hair, a moss-green overshirt, beige T-shirt and charcoal trousers. Ken walks along dry path
+    beside fountain at safe distance, small station facade in background aligned with exhibit photo. Frame whole
+    grounded standing legs and feet on a clear floor or pavement, supported seated bodies, physically connected
+    natural hands and joints. Any intentional occlusion is ordinary foreground depth with clear body outlines; never
+    intersect limbs with floors or furniture. Keep all learning objects and faces above lower 20 percent. No additional
+    people, logos, captions, decorative or overlay writing, watermarks, borders.
+  continuity:
+    characters:
+    - ken
+    location: fictional local history museum
+    time: same afternoon walking to station
+    character_details:
+    - Ken is a thirty-one-year-old Japanese man with short black hair, a moss-green overshirt, beige T-shirt and
+      charcoal trousers.
+    location_details:
+    - A modest fictional town history museum, pale oak display surfaces, warm white walls and clear level walkways.
+      Old and modern photos depict the same invented town; displays have no readable text.
+    - Fictional local museum has broad left public exit opening toward pedestrian path with small stone fountain
+      and railway station beyond; right internal gallery corridor only. Exhibit modern photo shows same fountain
+      and station facade, map shows museum and station on left pedestrian route. No real station branding.
+    carry_over:
+    - Ken walks along dry path beside fountain at safe distance, small station facade in background aligned with
+      exhibit photo.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 池
+      romaji: ike
+      reading: いけ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 通って、
+      romaji: tōtte,
+      reading: とおって
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ケンはいけのそばをとおって、えきのほうへあるきます。
+    romaji: Ken wa ike no soba o tōtte, eki no hō e arukimasu.
+    translation_zh_tw: 健走過水池旁，往車站方向步行。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 少し
+      romaji: Sukoshi
+      reading: すこし
+      space_after: true
+    - text: 歩く
+      romaji: aruku
+      reading: あるく
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 見た
+      romaji: mita
+      reading: みた
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 建物
+      romaji: tatemono
+      reading: たてもの
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えて
+      romaji: miete
+      reading: みえて
+      space_after: true
+    - text: きました。
+      romaji: kimashita.
+    spoken: すこしあるくと、しゃしんでみたえきのまえのたてものがみえてきました。
+    romaji: Sukoshi aruku to, shashin de mita eki no mae no tatemono ga miete kimashita.
+    translation_zh_tw: 稍走一會，就漸漸看見在照片上看到的車站建物。
+- id: s08
+  image: images/1198/s08.webp
+  visual_zh_tw: 健到達車站入口，回望水池方向。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+    mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional town history
+    museum, pale oak display surfaces, warm white walls and clear level walkways. Old and modern photos depict the
+    same invented town; displays have no readable text. Fictional local museum has broad left public exit opening
+    toward pedestrian path with small stone fountain and railway station beyond; right internal gallery corridor
+    only. Exhibit modern photo shows same fountain and station facade, map shows museum and station on left pedestrian
+    route. No real station branding. The following shot alone determines the current visible cast and prop state.
+    No later clues or extra items. same afternoon station arrival. Ken is a thirty-one-year-old Japanese man with
+    short black hair, a moss-green overshirt, beige T-shirt and charcoal trousers. Ken on station entrance pavement,
+    fountain visible back down pedestrian path, no vehicles nearby. Frame whole grounded standing legs and feet
+    on a clear floor or pavement, supported seated bodies, physically connected natural hands and joints. Any intentional
+    occlusion is ordinary foreground depth with clear body outlines; never intersect limbs with floors or furniture.
+    Keep all learning objects and faces above lower 20 percent. No additional people, logos, captions, decorative
+    or overlay writing, watermarks, borders.
+  continuity:
+    characters:
+    - ken
+    location: fictional local history museum
+    time: same afternoon station arrival
+    character_details:
+    - Ken is a thirty-one-year-old Japanese man with short black hair, a moss-green overshirt, beige T-shirt and
+      charcoal trousers.
+    location_details:
+    - A modest fictional town history museum, pale oak display surfaces, warm white walls and clear level walkways.
+      Old and modern photos depict the same invented town; displays have no readable text.
+    - Fictional local museum has broad left public exit opening toward pedestrian path with small stone fountain
+      and railway station beyond; right internal gallery corridor only. Exhibit modern photo shows same fountain
+      and station facade, map shows museum and station on left pedestrian route. No real station branding.
+    carry_over:
+    - Ken on station entrance pavement, fountain visible back down pedestrian path, no vehicles nearby.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 入口
+      romaji: iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 着きました。
+      romaji: tsukimashita.
+      reading: つきました
+      space_after: true
+    - text: 遠く
+      romaji: Tōku
+      reading: とおく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 丸い
+      romaji: marui
+      reading: まるい
+      space_after: true
+    - text: 池
+      romaji: ike
+      reading: いけ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: ケンはえきのいりぐちにつきました。とおくにまるいいけがみえます。
+    romaji: Ken wa eki no iriguchi ni tsukimashita. Tōku ni marui ike ga miemasu.
+    translation_zh_tw: 健抵達車站入口。遠處可看見圓形水池。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 資料館
+      romaji: Shiryōkan
+      reading: しりょうかん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使う
+      romaji: tsukau
+      reading: つかう
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 分かります
+      romaji: wakarimasu
+      reading: わかります
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: しりょうかんのしゃしんとちずをつかうと、まちのみちがわかりますね。
+    romaji: Shiryōkan no shashin to chizu o tsukau to, machi no michi ga wakarimasu ne.
+    translation_zh_tw: 利用資料館照片和地圖，就能了解城鎮道路呢。

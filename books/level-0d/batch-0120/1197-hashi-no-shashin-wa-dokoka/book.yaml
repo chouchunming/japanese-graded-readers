@@ -1,0 +1,1274 @@
+schema_version: 3
+id: '1197'
+batch: batch-0120
+level: 0D
+slug: hashi-no-shashin-wa-dokoka
+title: 橋の 写真は どこか
+summary_zh_tw: 鄰居在資料館看到一張不知拍攝地點的舊橋照片，請館員一起比對兩座橋的地圖，根據山與樹的線索找出拍攝地。
+speakers:
+- narrator
+vocabulary:
+- surface: 町
+  reading: まち
+  lemma: 町
+  romaji: machi
+  spans:
+  - text: 町
+    romaji: machi
+    reading: まち
+  translation_zh_tw: 城鎮
+  scene_id: s01
+- surface: 写真
+  reading: しゃしん
+  lemma: 写真
+  romaji: shashin
+  spans:
+  - text: 写真
+    romaji: shashin
+    reading: しゃしん
+  translation_zh_tw: 照片
+  scene_id: s01
+- surface: 地図
+  reading: ちず
+  lemma: 地図
+  romaji: chizu
+  spans:
+  - text: 地図
+    romaji: chizu
+    reading: ちず
+  translation_zh_tw: 地圖
+  scene_id: s03
+- surface: 使います
+  reading: つかいます
+  lemma: 使う
+  romaji: tsukaimasu
+  spans:
+  - text: 使います
+    romaji: tsukaimasu
+    reading: つかいます
+  translation_zh_tw: 使用
+  scene_id: s03
+lexical_exceptions:
+- lemma: 資料館
+  reason: 以展示桌、地圖與歷史照片呈現資料館。
+  supporting_scene_ids:
+  - s01
+  - s04
+  - s07
+- lemma: 近所
+  reason: 角色為住在附近的鄰居。
+  supporting_scene_ids:
+  - s01
+  - s03
+  - s04
+  - s07
+  - s08
+- lemma: 台
+  reason: 以實際支撐物件的台面呈現。
+  supporting_scene_ids:
+  - s01
+- lemma: 昔
+  reason: 黑白舊照片和現況的對照說明以前。
+  supporting_scene_ids:
+  - s01
+  - s08
+- lemma: とも
+  reason: 兩張地圖呈現同樣的線路。
+  supporting_scene_ids:
+  - s03
+- lemma: さがす
+  reason: 館員依舊照山形尋找相同地點的現代照片。
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/1197/s01.webp
+  visual_zh_tw: 鄰居在資料館拿起一張舊橋照片複本。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+    grain, mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional town history
+    museum, pale oak display surfaces, warm white walls and clear level walkways. Old and modern photos depict the
+    same invented town; displays have no readable text. Visitor-handled old reproduction photo shows narrow bridge
+    with prominent lone tree on left bank and hill to right. Map shows two crossings: northern crossing beside tree
+    and hill right; southern crossing in flat area without tree. Employee helps point at north matching landmark.
+    Current photo nearby shows same northern bridge after rebuilding. The following shot alone determines the current
+    visible cast and prop state. No later clues or extra items. morning museum learning table. The neighbor is a
+    Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal
+    trousers and dark flats. Neighbor stands by stable reading table holding one approved old black-white reproduction,
+    two bridges on large map nearby. Frame whole grounded standing legs and feet on a clear floor or pavement, supported
+    seated bodies, physically connected natural hands and joints. Any intentional occlusion is ordinary foreground
+    depth with clear body outlines; never intersect limbs with floors or furniture. Keep all learning objects and
+    faces above lower 20 percent. No additional people, logos, captions, decorative or overlay writing, watermarks,
+    borders.'
+  continuity:
+    characters:
+    - neighbor
+    location: fictional local history museum
+    time: morning museum learning table
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+      scarf, charcoal trousers and dark flats.
+    location_details:
+    - A modest fictional town history museum, pale oak display surfaces, warm white walls and clear level walkways.
+      Old and modern photos depict the same invented town; displays have no readable text.
+    - 'Visitor-handled old reproduction photo shows narrow bridge with prominent lone tree on left bank and hill
+      to right. Map shows two crossings: northern crossing beside tree and hill right; southern crossing in flat
+      area without tree. Employee helps point at north matching landmark. Current photo nearby shows same northern
+      bridge after rebuilding.'
+    carry_over:
+    - Neighbor stands by stable reading table holding one approved old black-white reproduction, two bridges on
+      large map nearby.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝、
+      romaji: asa,
+      reading: あさ
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 資料館
+      romaji: shiryōkan
+      reading: しりょうかん
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: きんじょのひとはあさ、まちのしりょうかんへきました。
+    romaji: Kinjo no hito wa asa, machi no shiryōkan e kimashita.
+    translation_zh_tw: 鄰居早上來到城鎮資料館。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 台
+      romaji: Dai
+      reading: だい
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 昔
+      romaji: mukashi
+      reading: むかし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あり、
+      romaji: ari,
+      space_after: true
+    - text: 一枚
+      romaji: ichimai
+      reading: いちまい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取って
+      romaji: totte
+      reading: とって
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: だいにむかしのまちのちいさいしゃしんがあり、いちまいをとってみます。
+    romaji: Dai ni mukashi no machi no chiisai shashin ga ari, ichimai o totte mimasu.
+    translation_zh_tw: 台上有以前城鎮的小照片，她拿起一張觀看。
+- id: s02
+  image: images/1197/s02.webp
+  visual_zh_tw: 她在舊照中看到橋、左邊一棵樹及右後方山。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+    grain, mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional town history
+    museum, pale oak display surfaces, warm white walls and clear level walkways. Old and modern photos depict the
+    same invented town; displays have no readable text. Visitor-handled old reproduction photo shows narrow bridge
+    with prominent lone tree on left bank and hill to right. Map shows two crossings: northern crossing beside tree
+    and hill right; southern crossing in flat area without tree. Employee helps point at north matching landmark.
+    Current photo nearby shows same northern bridge after rebuilding. The following shot alone determines the current
+    visible cast and prop state. No later clues or extra items. same morning looking at photo. The neighbor is a
+    Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal
+    trousers and dark flats. Show old reproduction in supported hands, narrow bridge central, lone tree on left
+    bank, hill to right. Frame whole grounded standing legs and feet on a clear floor or pavement, supported seated
+    bodies, physically connected natural hands and joints. Any intentional occlusion is ordinary foreground depth
+    with clear body outlines; never intersect limbs with floors or furniture. Keep all learning objects and faces
+    above lower 20 percent. No additional people, logos, captions, decorative or overlay writing, watermarks, borders.'
+  continuity:
+    characters:
+    - neighbor
+    location: fictional local history museum
+    time: same morning looking at photo
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+      scarf, charcoal trousers and dark flats.
+    location_details:
+    - A modest fictional town history museum, pale oak display surfaces, warm white walls and clear level walkways.
+      Old and modern photos depict the same invented town; displays have no readable text.
+    - 'Visitor-handled old reproduction photo shows narrow bridge with prominent lone tree on left bank and hill
+      to right. Map shows two crossings: northern crossing beside tree and hill right; southern crossing in flat
+      area without tree. Employee helps point at north matching landmark. Current photo nearby shows same northern
+      bridge after rebuilding.'
+    carry_over:
+    - Show old reproduction in supported hands, narrow bridge central, lone tree on left bank, hill to right.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 写真
+      romaji: Shashin
+      reading: しゃしん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 山
+      romaji: yama
+      reading: やま
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: でも
+      romaji: Demo
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: 分かりません。
+      romaji: wakarimasen.
+      reading: わかりません
+    spoken: しゃしんにははしときとやまがあります。でもまちのどこかわかりません。
+    romaji: Shashin ni wa hashi to ki to yama ga arimasu. Demo machi no doko ka wakarimasen.
+    translation_zh_tw: 照片有橋、樹和山，但不知道是城鎮哪裡。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 橋
+      romaji: Hashi
+      reading: はし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 一本
+      romaji: ippon
+      reading: いっぽん
+      space_after: true
+    - text: あって、
+      romaji: atte,
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 山
+      romaji: yama
+      reading: やま
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: はしのひだりにきがいっぽんあって、みぎにはやまがみえます。
+    romaji: Hashi no hidari ni ki ga ippon atte, migi ni wa yama ga miemasu.
+    translation_zh_tw: 橋左有一棵樹，右邊看得到山。
+- id: s03
+  image: images/1197/s03.webp
+  visual_zh_tw: 鄰居走到地圖前，看見河上有兩座橋。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+    grain, mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional town history
+    museum, pale oak display surfaces, warm white walls and clear level walkways. Old and modern photos depict the
+    same invented town; displays have no readable text. Visitor-handled old reproduction photo shows narrow bridge
+    with prominent lone tree on left bank and hill to right. Map shows two crossings: northern crossing beside tree
+    and hill right; southern crossing in flat area without tree. Employee helps point at north matching landmark.
+    Current photo nearby shows same northern bridge after rebuilding. The following shot alone determines the current
+    visible cast and prop state. No later clues or extra items. same morning comparing two bridges on map. The neighbor
+    is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal
+    trousers and dark flats. Neighbor beside freestanding map with northern tree/hill crossing and southern featureless
+    crossing clearly distinguished. Frame whole grounded standing legs and feet on a clear floor or pavement, supported
+    seated bodies, physically connected natural hands and joints. Any intentional occlusion is ordinary foreground
+    depth with clear body outlines; never intersect limbs with floors or furniture. Keep all learning objects and
+    faces above lower 20 percent. No additional people, logos, captions, decorative or overlay writing, watermarks,
+    borders.'
+  continuity:
+    characters:
+    - neighbor
+    location: fictional local history museum
+    time: same morning comparing two bridges on map
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+      scarf, charcoal trousers and dark flats.
+    location_details:
+    - A modest fictional town history museum, pale oak display surfaces, warm white walls and clear level walkways.
+      Old and modern photos depict the same invented town; displays have no readable text.
+    - 'Visitor-handled old reproduction photo shows narrow bridge with prominent lone tree on left bank and hill
+      to right. Map shows two crossings: northern crossing beside tree and hill right; southern crossing in flat
+      area without tree. Employee helps point at north matching landmark. Current photo nearby shows same northern
+      bridge after rebuilding.'
+    carry_over:
+    - Neighbor beside freestanding map with northern tree/hill crossing and southern featureless crossing clearly
+      distinguished.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+      space_after: true
+    - text: 川
+      romaji: Kawa
+      reading: かわ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: きんじょのひとはまちのちずをつかいます。かわのうえにはしがふたつあります。
+    romaji: Kinjo no hito wa machi no chizu o tsukaimasu. Kawa no ue ni hashi ga futatsu arimasu.
+    translation_zh_tw: 鄰居使用城鎮地圖。河上有兩座橋。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: とも
+      romaji: tomo
+      space_after: true
+    - text: 川
+      romaji: kawa
+      reading: かわ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: だから、
+      romaji: Dakara,
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: だけ
+      romaji: dake
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 分からない
+      romaji: wakaranai
+      reading: わからない
+      space_after: true
+    - text: でしょう。
+      romaji: deshō.
+    spoken: ふたつともかわのうえです。だから、はしだけではまだわからないでしょう。
+    romaji: Futatsu tomo kawa no ue desu. Dakara, hashi dake de wa mada wakaranai deshō.
+    translation_zh_tw: 兩座都在河上。所以只看橋應該還無法辨認。
+- id: s04
+  image: images/1197/s04.webp
+  visual_zh_tw: 鄰居請館員一起看手上的照片。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+    grain, mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional town history
+    museum, pale oak display surfaces, warm white walls and clear level walkways. Old and modern photos depict the
+    same invented town; displays have no readable text. Visitor-handled old reproduction photo shows narrow bridge
+    with prominent lone tree on left bank and hill to right. Map shows two crossings: northern crossing beside tree
+    and hill right; southern crossing in flat area without tree. Employee helps point at north matching landmark.
+    Current photo nearby shows same northern bridge after rebuilding. The following shot alone determines the current
+    visible cast and prop state. No later clues or extra items. same morning asking for help. The neighbor is a
+    Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal
+    trousers and dark flats. The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt,
+    muted russet apron, dark trousers and practical shoes. She holds photo reproduction to employee at side of map
+    board, clerk attentively leans slightly, both grounded. Frame whole grounded standing legs and feet on a clear
+    floor or pavement, supported seated bodies, physically connected natural hands and joints. Any intentional occlusion
+    is ordinary foreground depth with clear body outlines; never intersect limbs with floors or furniture. Keep
+    all learning objects and faces above lower 20 percent. No additional people, logos, captions, decorative or
+    overlay writing, watermarks, borders.'
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: fictional local history museum
+    time: same morning asking for help
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+      scarf, charcoal trousers and dark flats.
+    - The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron,
+      dark trousers and practical shoes.
+    location_details:
+    - A modest fictional town history museum, pale oak display surfaces, warm white walls and clear level walkways.
+      Old and modern photos depict the same invented town; displays have no readable text.
+    - 'Visitor-handled old reproduction photo shows narrow bridge with prominent lone tree on left bank and hill
+      to right. Map shows two crossings: northern crossing beside tree and hill right; southern crossing in flat
+      area without tree. Employee helps point at north matching landmark. Current photo nearby shows same northern
+      bridge after rebuilding.'
+    carry_over:
+    - She holds photo reproduction to employee at side of map board, clerk attentively leans slightly, both grounded.
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 資料館
+      romaji: shiryōkan
+      reading: しりょうかん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: いっしょ
+      romaji: issho
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: ください
+      romaji: kudasai
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 言います。
+      romaji: iimasu.
+      reading: いいます
+    spoken: きんじょのひとはしりょうかんのひとに、いっしょにちずをみてくださいといいます。
+    romaji: Kinjo no hito wa shiryōkan no hito ni, issho ni chizu o mite kudasai to iimasu.
+    translation_zh_tw: 鄰居請館員一起看地圖。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: そして、
+      romaji: Soshite,
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: そして、しゃしんのはしはちずのどこかききます。
+    romaji: Soshite, shashin no hashi wa chizu no doko ka kikimasu.
+    translation_zh_tw: 接著詢問照片裡的橋在地圖何處。
+- id: s05
+  image: images/1197/s05.webp
+  visual_zh_tw: 館員指出上方橋左岸的樹圖案。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+    grain, mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional town history
+    museum, pale oak display surfaces, warm white walls and clear level walkways. Old and modern photos depict the
+    same invented town; displays have no readable text. Visitor-handled old reproduction photo shows narrow bridge
+    with prominent lone tree on left bank and hill to right. Map shows two crossings: northern crossing beside tree
+    and hill right; southern crossing in flat area without tree. Employee helps point at north matching landmark.
+    Current photo nearby shows same northern bridge after rebuilding. The following shot alone determines the current
+    visible cast and prop state. No later clues or extra items. same morning first clue tree. The neighbor is a
+    Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal
+    trousers and dark flats. The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt,
+    muted russet apron, dark trousers and practical shoes. Employee points at upper crossing with tree icon on left
+    bank, right hill nearby; lower crossing has no tree. Frame whole grounded standing legs and feet on a clear
+    floor or pavement, supported seated bodies, physically connected natural hands and joints. Any intentional occlusion
+    is ordinary foreground depth with clear body outlines; never intersect limbs with floors or furniture. Keep
+    all learning objects and faces above lower 20 percent. No additional people, logos, captions, decorative or
+    overlay writing, watermarks, borders.'
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: fictional local history museum
+    time: same morning first clue tree
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+      scarf, charcoal trousers and dark flats.
+    - The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron,
+      dark trousers and practical shoes.
+    location_details:
+    - A modest fictional town history museum, pale oak display surfaces, warm white walls and clear level walkways.
+      Old and modern photos depict the same invented town; displays have no readable text.
+    - 'Visitor-handled old reproduction photo shows narrow bridge with prominent lone tree on left bank and hill
+      to right. Map shows two crossings: northern crossing beside tree and hill right; southern crossing in flat
+      area without tree. Employee helps point at north matching landmark. Current photo nearby shows same northern
+      bridge after rebuilding.'
+    carry_over:
+    - Employee points at upper crossing with tree icon on left bank, right hill nearby; lower crossing has no tree.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 写真
+      romaji: Shashin
+      reading: しゃしん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しゃしんのはしのひだりはきです。ちずでもうえのはしのひだりにきがあります。
+    romaji: Shashin no hashi no hidari wa ki desu. Chizu de mo ue no hashi no hidari ni ki ga arimasu.
+    translation_zh_tw: 照片中橋左邊是樹。地圖上方的橋左邊也有樹。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: だから、
+      romaji: Dakara,
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: でしょう。
+      romaji: deshō.
+      space_after: true
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 山
+      romaji: yama
+      reading: やま
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: だから、うえのはしのしゃしんでしょう。ふたりはやまもみます。
+    romaji: Dakara, ue no hashi no shashin deshō. Futari wa yama mo mimasu.
+    translation_zh_tw: 所以應該是上方橋梁的照片。兩人也看看山。
+- id: s06
+  image: images/1197/s06.webp
+  visual_zh_tw: 兩人確認上方橋右後方山圖記與照片一致。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+    grain, mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional town history
+    museum, pale oak display surfaces, warm white walls and clear level walkways. Old and modern photos depict the
+    same invented town; displays have no readable text. Visitor-handled old reproduction photo shows narrow bridge
+    with prominent lone tree on left bank and hill to right. Map shows two crossings: northern crossing beside tree
+    and hill right; southern crossing in flat area without tree. Employee helps point at north matching landmark.
+    Current photo nearby shows same northern bridge after rebuilding. The following shot alone determines the current
+    visible cast and prop state. No later clues or extra items. same morning second clue hill. The neighbor is a
+    Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal
+    trousers and dark flats. The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt,
+    muted russet apron, dark trousers and practical shoes. Clerk and neighbor compare map''s hill right of upper
+    crossing to old print, both held and supported naturally. Frame whole grounded standing legs and feet on a clear
+    floor or pavement, supported seated bodies, physically connected natural hands and joints. Any intentional occlusion
+    is ordinary foreground depth with clear body outlines; never intersect limbs with floors or furniture. Keep
+    all learning objects and faces above lower 20 percent. No additional people, logos, captions, decorative or
+    overlay writing, watermarks, borders.'
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: fictional local history museum
+    time: same morning second clue hill
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+      scarf, charcoal trousers and dark flats.
+    - The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron,
+      dark trousers and practical shoes.
+    location_details:
+    - A modest fictional town history museum, pale oak display surfaces, warm white walls and clear level walkways.
+      Old and modern photos depict the same invented town; displays have no readable text.
+    - 'Visitor-handled old reproduction photo shows narrow bridge with prominent lone tree on left bank and hill
+      to right. Map shows two crossings: northern crossing beside tree and hill right; southern crossing in flat
+      area without tree. Employee helps point at north matching landmark. Current photo nearby shows same northern
+      bridge after rebuilding.'
+    carry_over:
+    - Clerk and neighbor compare map's hill right of upper crossing to old print, both held and supported naturally.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 山
+      romaji: yama
+      reading: やま
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: 写真
+      romaji: Shashin
+      reading: しゃしん
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 山
+      romaji: yama
+      reading: やま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ちずのうえのはしのみぎにはやまがあります。しゃしんでもやまはみぎです。
+    romaji: Chizu no ue no hashi no migi ni wa yama ga arimasu. Shashin de mo yama wa migi desu.
+    translation_zh_tw: 地圖上方橋的右側有山。照片上的山也在右邊。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: だから、
+      romaji: Dakara,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: でしょう。
+      romaji: deshō.
+    spoken: だから、このしゃしんはうえのはしのところのしゃしんでしょう。
+    romaji: Dakara, kono shashin wa ue no hashi no tokoro no shashin deshō.
+    translation_zh_tw: 所以這應該就是上方那座橋的照片。
+- id: s07
+  image: images/1197/s07.webp
+  visual_zh_tw: 館員指向旁邊現代照片，同一棵樹及山仍在。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+    grain, mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional town history
+    museum, pale oak display surfaces, warm white walls and clear level walkways. Old and modern photos depict the
+    same invented town; displays have no readable text. Visitor-handled old reproduction photo shows narrow bridge
+    with prominent lone tree on left bank and hill to right. Map shows two crossings: northern crossing beside tree
+    and hill right; southern crossing in flat area without tree. Employee helps point at north matching landmark.
+    Current photo nearby shows same northern bridge after rebuilding. The following shot alone determines the current
+    visible cast and prop state. No later clues or extra items. same morning current photo confirmation. The neighbor
+    is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal
+    trousers and dark flats. The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt,
+    muted russet apron, dark trousers and practical shoes. Employee shows framed modern photo of upper bridge with
+    tree left and same hill right; old print still held by neighbor. Frame whole grounded standing legs and feet
+    on a clear floor or pavement, supported seated bodies, physically connected natural hands and joints. Any intentional
+    occlusion is ordinary foreground depth with clear body outlines; never intersect limbs with floors or furniture.
+    Keep all learning objects and faces above lower 20 percent. No additional people, logos, captions, decorative
+    or overlay writing, watermarks, borders.'
+  continuity:
+    characters:
+    - neighbor
+    - clerk
+    location: fictional local history museum
+    time: same morning current photo confirmation
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+      scarf, charcoal trousers and dark flats.
+    - The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron,
+      dark trousers and practical shoes.
+    location_details:
+    - A modest fictional town history museum, pale oak display surfaces, warm white walls and clear level walkways.
+      Old and modern photos depict the same invented town; displays have no readable text.
+    - 'Visitor-handled old reproduction photo shows narrow bridge with prominent lone tree on left bank and hill
+      to right. Map shows two crossings: northern crossing beside tree and hill right; southern crossing in flat
+      area without tree. Employee helps point at north matching landmark. Current photo nearby shows same northern
+      bridge after rebuilding.'
+    carry_over:
+    - Employee shows framed modern photo of upper bridge with tree left and same hill right; old print still held
+      by neighbor.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 資料館
+      romaji: Shiryōkan
+      reading: しりょうかん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 今
+      romaji: ima
+      reading: いま
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見せます。
+      romaji: misemasu.
+      reading: みせます
+      space_after: true
+    - text: 同じ
+      romaji: Onaji
+      reading: おなじ
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 山
+      romaji: yama
+      reading: やま
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: しりょうかんのひとは、いまのはしのしゃしんをみせます。おなじきとやまがあります。
+    romaji: Shiryōkan no hito wa, ima no hashi no shashin o misemasu. Onaji ki to yama ga arimasu.
+    translation_zh_tw: 館員展示現在橋的照片。有相同的樹和山。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありがとう
+      romaji: arigatō
+      space_after: true
+    - text: ございます
+      romaji: gozaimasu
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 言って、
+      romaji: itte,
+      reading: いって
+      space_after: true
+    - text: 二枚
+      romaji: nimai
+      reading: にまい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: きんじょのひとはありがとうございますといって、にまいのしゃしんをみます。
+    romaji: Kinjo no hito wa arigatō gozaimasu to itte, nimai no shashin o mimasu.
+    translation_zh_tw: 鄰居說謝謝，看看兩張照片。
+- id: s08
+  image: images/1197/s08.webp
+  visual_zh_tw: 鄰居把舊照片複本放回原台。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+    grain, mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional town history
+    museum, pale oak display surfaces, warm white walls and clear level walkways. Old and modern photos depict the
+    same invented town; displays have no readable text. Visitor-handled old reproduction photo shows narrow bridge
+    with prominent lone tree on left bank and hill to right. Map shows two crossings: northern crossing beside tree
+    and hill right; southern crossing in flat area without tree. Employee helps point at north matching landmark.
+    Current photo nearby shows same northern bridge after rebuilding. The following shot alone determines the current
+    visible cast and prop state. No later clues or extra items. same morning return to learning table. The neighbor
+    is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal
+    trousers and dark flats. Neighbor lays one old reproduction neatly back onto table holder, current wall photograph
+    and map behind. Frame whole grounded standing legs and feet on a clear floor or pavement, supported seated bodies,
+    physically connected natural hands and joints. Any intentional occlusion is ordinary foreground depth with clear
+    body outlines; never intersect limbs with floors or furniture. Keep all learning objects and faces above lower
+    20 percent. No additional people, logos, captions, decorative or overlay writing, watermarks, borders.'
+  continuity:
+    characters:
+    - neighbor
+    location: fictional local history museum
+    time: same morning return to learning table
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+      scarf, charcoal trousers and dark flats.
+    location_details:
+    - A modest fictional town history museum, pale oak display surfaces, warm white walls and clear level walkways.
+      Old and modern photos depict the same invented town; displays have no readable text.
+    - 'Visitor-handled old reproduction photo shows narrow bridge with prominent lone tree on left bank and hill
+      to right. Map shows two crossings: northern crossing beside tree and hill right; southern crossing in flat
+      area without tree. Employee helps point at north matching landmark. Current photo nearby shows same northern
+      bridge after rebuilding.'
+    carry_over:
+    - Neighbor lays one old reproduction neatly back onto table holder, current wall photograph and map behind.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 昔
+      romaji: mukashi
+      reading: むかし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 戻しました。
+      romaji: modoshimashita.
+      reading: もどしました
+    spoken: きんじょのひとはむかしのしゃしんをまえのところへもどしました。
+    romaji: Kinjo no hito wa mukashi no shashin o mae no tokoro e modoshimashita.
+    translation_zh_tw: 鄰居把舊照片放回原位。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 次
+      romaji: Tsugi
+      reading: つぎ
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 写真
+      romaji: shashin
+      reading: しゃしん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: や
+      romaji: ya
+      space_after: true
+    - text: 山
+      romaji: yama
+      reading: やま
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: さがします。
+      romaji: sagashimasu.
+    spoken: つぎもしゃしんとちずできややまをみて、まちのところをさがします。
+    romaji: Tsugi mo shashin to chizu de ki ya yama o mite, machi no tokoro o sagashimasu.
+    translation_zh_tw: 下次也會從照片與地圖看看樹和山，尋找城鎮的位置。
