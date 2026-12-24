@@ -1,0 +1,1188 @@
+schema_version: 3
+id: '1167'
+batch: batch-0117
+level: 0D
+slug: ookii-chizu-o-mite-kudasai
+title: 大きい 地図を 見てください
+summary_zh_tw: 鄰居想搭公車回家但忘記小地圖，請站務員協助在大圖上找到自己家附近的樹橋位置，推測並確認正確路線。
+speakers:
+- narrator
+vocabulary:
+- surface: バス
+  reading: バス
+  lemma: バス
+  romaji: basu
+  spans:
+  - text: バス
+    romaji: basu
+  translation_zh_tw: 公車
+  scene_id: s01
+- surface: 路線
+  reading: ろせん
+  lemma: 路線
+  romaji: rosen
+  spans:
+  - text: 路線
+    romaji: rosen
+    reading: ろせん
+  translation_zh_tw: 路線
+  scene_id: s02
+- surface: 地図
+  reading: ちず
+  lemma: 地図
+  romaji: chizu
+  spans:
+  - text: 地図
+    romaji: chizu
+    reading: ちず
+  translation_zh_tw: 地圖
+  scene_id: s01
+- surface: 聞きます
+  reading: ききます
+  lemma: 聞く
+  romaji: kikimasu
+  spans:
+  - text: 聞きます
+    romaji: kikimasu
+    reading: ききます
+  translation_zh_tw: 聽、詢問
+  scene_id: s03
+lexical_exceptions:
+- lemma: ため
+  reason: 前後畫面的準備行動顯示目的。
+  supporting_scene_ids:
+  - s01
+- lemma: 乗り場
+  reason: 在候車區用位置與顏色辨認公車乘車處。
+  supporting_scene_ids:
+  - s01
+- lemma: 近所
+  reason: 角色為住在附近的鄰居。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s06
+  - s07
+  - s08
+- lemma: おく
+  reason: 地圖完成放入袋中以待下次使用。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/1167/s01.webp
+  visual_zh_tw: 鄰居站在入口旁打開手袋查看，沒有地圖。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+    grain, mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional Japanese
+    bus terminal with flat pedestrian paving, covered waiting shelters, a route-map information stand and physically
+    separated stationary bus bays. Unbranded ordinary city buses. Two routes on fixed wall map: green ends at the
+    tree beside a bridge; red ends at station train icon. Neighbor has empty hands until employee passes one small
+    matching map s06. Green bus only s07 onward. The following shot alone determines the current visible cast and
+    prop state. No later clues or extra items. late afternoon terminal lobby. The neighbor is a Japanese woman in
+    her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark
+    flats. Neighbor stands on flat lobby floor, hand holds bag open, visibly no paper map; wall map distant. Frame
+    whole grounded standing legs and feet on a clear floor or pavement, supported seated bodies, physically connected
+    natural hands and joints. Any intentional occlusion is ordinary foreground depth with clear body outlines; never
+    intersect limbs with floors or furniture. Keep all learning objects and faces above lower 20 percent. No additional
+    people, logos, captions, decorative or overlay writing, watermarks, borders.'
+  continuity:
+    characters:
+    - neighbor
+    location: fictional Japanese bus terminal
+    time: late afternoon terminal lobby
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+      scarf, charcoal trousers and dark flats.
+    location_details:
+    - A modest fictional Japanese bus terminal with flat pedestrian paving, covered waiting shelters, a route-map
+      information stand and physically separated stationary bus bays. Unbranded ordinary city buses.
+    - 'Two routes on fixed wall map: green ends at the tree beside a bridge; red ends at station train icon. Neighbor
+      has empty hands until employee passes one small matching map s06. Green bus only s07 onward.'
+    carry_over:
+    - Neighbor stands on flat lobby floor, hand holds bag open, visibly no paper map; wall map distant.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 帰る
+      romaji: kaeru
+      reading: かえる
+      space_after: true
+    - text: ため
+      romaji: tame
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: 乗り場
+      romaji: noriba
+      reading: のりば
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: きんじょのひとはいえのほうへかえるために、バスのりばへきました。
+    romaji: Kinjo no hito wa ie no hō e kaeru tame ni, basu noriba e kimashita.
+    translation_zh_tw: 鄰居為了回家來到公車總站。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: かばん
+      romaji: Kaban
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます
+      romaji: mimasu
+      reading: みます
+      space_after: true
+    - text: が、
+      romaji: ga,
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 入って
+      romaji: haitte
+      reading: はいって
+      space_after: true
+    - text: いません。
+      romaji: imasen.
+    spoken: かばんのなかをみますが、ちいさいちずがはいっていません。
+    romaji: Kaban no naka o mimasu ga, chiisai chizu ga haitte imasen.
+    translation_zh_tw: 她查看包包裡，卻沒有小地圖。
+- id: s02
+  image: images/1167/s02.webp
+  visual_zh_tw: 她走向大地圖，看到兩條路線。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+    grain, mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional Japanese
+    bus terminal with flat pedestrian paving, covered waiting shelters, a route-map information stand and physically
+    separated stationary bus bays. Unbranded ordinary city buses. Two routes on fixed wall map: green ends at the
+    tree beside a bridge; red ends at station train icon. Neighbor has empty hands until employee passes one small
+    matching map s06. Green bus only s07 onward. The following shot alone determines the current visible cast and
+    prop state. No later clues or extra items. same afternoon fixed map. The neighbor is a Japanese woman in her
+    early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats.
+    She stands to the side of board showing green bridge-tree route and red railway route, finger not yet pointing.
+    Frame whole grounded standing legs and feet on a clear floor or pavement, supported seated bodies, physically
+    connected natural hands and joints. Any intentional occlusion is ordinary foreground depth with clear body outlines;
+    never intersect limbs with floors or furniture. Keep all learning objects and faces above lower 20 percent.
+    No additional people, logos, captions, decorative or overlay writing, watermarks, borders.'
+  continuity:
+    characters:
+    - neighbor
+    location: fictional Japanese bus terminal
+    time: same afternoon fixed map
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+      scarf, charcoal trousers and dark flats.
+    location_details:
+    - A modest fictional Japanese bus terminal with flat pedestrian paving, covered waiting shelters, a route-map
+      information stand and physically separated stationary bus bays. Unbranded ordinary city buses.
+    - 'Two routes on fixed wall map: green ends at the tree beside a bridge; red ends at station train icon. Neighbor
+      has empty hands until employee passes one small matching map s06. Green bus only s07 onward.'
+    carry_over:
+    - She stands to the side of board showing green bridge-tree route and red railway route, finger not yet pointing.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 大きい
+      romaji: Ōkii
+      reading: おおきい
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見る
+      romaji: miru
+      reading: みる
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 路線
+      romaji: rosen
+      reading: ろせん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: 路線
+      romaji: rosen
+      reading: ろせん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: おおきいちずをみると、みどりのろせんとあかいろせんがあります。
+    romaji: Ōkii chizu o miru to, midori no rosen to akai rosen ga arimasu.
+    translation_zh_tw: 看看大地圖，有綠色路線和紅色路線。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 川
+      romaji: kawa
+      reading: かわ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: が、
+      romaji: ga,
+      space_after: true
+    - text: どの
+      romaji: dono
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗る
+      romaji: noru
+      reading: のる
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: 分かりません。
+      romaji: wakarimasen.
+      reading: わかりません
+    spoken: きんじょのひとのいえはかわのちかくですが、どのバスにのるかわかりません。
+    romaji: Kinjo no hito no ie wa kawa no chikaku desu ga, dono basu ni noru ka wakarimasen.
+    translation_zh_tw: 鄰居家在河旁，但她不知道要搭哪班公車。
+- id: s03
+  image: images/1167/s03.webp
+  visual_zh_tw: 鄰居請站務員一起看地圖。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+    grain, mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional Japanese
+    bus terminal with flat pedestrian paving, covered waiting shelters, a route-map information stand and physically
+    separated stationary bus bays. Unbranded ordinary city buses. Two routes on fixed wall map: green ends at the
+    tree beside a bridge; red ends at station train icon. Neighbor has empty hands until employee passes one small
+    matching map s06. Green bus only s07 onward. The following shot alone determines the current visible cast and
+    prop state. No later clues or extra items. same afternoon asking for help. The neighbor is a Japanese woman
+    in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark
+    flats. The terminal employee is a Japanese man in his forties with short black hair, a muted blue work jacket,
+    navy trousers and dark shoes. Both stand by board with clear footing, neighbor opens palm toward map, employee
+    listening. Frame whole grounded standing legs and feet on a clear floor or pavement, supported seated bodies,
+    physically connected natural hands and joints. Any intentional occlusion is ordinary foreground depth with clear
+    body outlines; never intersect limbs with floors or furniture. Keep all learning objects and faces above lower
+    20 percent. No additional people, logos, captions, decorative or overlay writing, watermarks, borders.'
+  continuity:
+    characters:
+    - neighbor
+    - worker
+    location: fictional Japanese bus terminal
+    time: same afternoon asking for help
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+      scarf, charcoal trousers and dark flats.
+    - The terminal employee is a Japanese man in his forties with short black hair, a muted blue work jacket, navy
+      trousers and dark shoes.
+    location_details:
+    - A modest fictional Japanese bus terminal with flat pedestrian paving, covered waiting shelters, a route-map
+      information stand and physically separated stationary bus bays. Unbranded ordinary city buses.
+    - 'Two routes on fixed wall map: green ends at the tree beside a bridge; red ends at station train icon. Neighbor
+      has empty hands until employee passes one small matching map s06. Green bus only s07 onward.'
+    carry_over:
+    - Both stand by board with clear footing, neighbor opens palm toward map, employee listening.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いる
+      romaji: iru
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: いっしょ
+      romaji: issho
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: ください
+      romaji: kudasai
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 言います。
+      romaji: iimasu.
+      reading: いいます
+    spoken: きんじょのひとはちかくにいるひとに、いっしょにちずをみてくださいといいます。
+    romaji: Kinjo no hito wa chikaku ni iru hito ni, issho ni chizu o mite kudasai to iimasu.
+    translation_zh_tw: 鄰居請附近的站務員一起看地圖。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: そして、
+      romaji: Soshite,
+      space_after: true
+    - text: どちら
+      romaji: dochira
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 川
+      romaji: kawa
+      reading: かわ
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 行く
+      romaji: iku
+      reading: いく
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: そして、どちらのバスがかわまでいくかききます。
+    romaji: Soshite, dochira no basu ga kawa made iku ka kikimasu.
+    translation_zh_tw: 接著詢問哪班公車到河邊。
+- id: s04
+  image: images/1167/s04.webp
+  visual_zh_tw: 站務員指出地圖上綠線旁的橋與樹。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+    grain, mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional Japanese
+    bus terminal with flat pedestrian paving, covered waiting shelters, a route-map information stand and physically
+    separated stationary bus bays. Unbranded ordinary city buses. Two routes on fixed wall map: green ends at the
+    tree beside a bridge; red ends at station train icon. Neighbor has empty hands until employee passes one small
+    matching map s06. Green bus only s07 onward. The following shot alone determines the current visible cast and
+    prop state. No later clues or extra items. same afternoon bridge-tree clue. The neighbor is a Japanese woman
+    in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark
+    flats. The terminal employee is a Japanese man in his forties with short black hair, a muted blue work jacket,
+    navy trousers and dark shoes. Employee indicates bridge and large tree icon near green endpoint; neighbor watches.
+    Frame whole grounded standing legs and feet on a clear floor or pavement, supported seated bodies, physically
+    connected natural hands and joints. Any intentional occlusion is ordinary foreground depth with clear body outlines;
+    never intersect limbs with floors or furniture. Keep all learning objects and faces above lower 20 percent.
+    No additional people, logos, captions, decorative or overlay writing, watermarks, borders.'
+  continuity:
+    characters:
+    - neighbor
+    - worker
+    location: fictional Japanese bus terminal
+    time: same afternoon bridge-tree clue
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+      scarf, charcoal trousers and dark flats.
+    - The terminal employee is a Japanese man in his forties with short black hair, a muted blue work jacket, navy
+      trousers and dark shoes.
+    location_details:
+    - A modest fictional Japanese bus terminal with flat pedestrian paving, covered waiting shelters, a route-map
+      information stand and physically separated stationary bus bays. Unbranded ordinary city buses.
+    - 'Two routes on fixed wall map: green ends at the tree beside a bridge; red ends at station train icon. Neighbor
+      has empty hands until employee passes one small matching map s06. Green bus only s07 onward.'
+    carry_over:
+    - Employee indicates bridge and large tree icon near green endpoint; neighbor watches.
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 家
+      romaji: Ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いえのちかくにははしとおおきいきがあります。ちずにもきのえがあります。
+    romaji: Ie no chikaku ni wa hashi to ōkii ki ga arimasu. Chizu ni mo ki no e ga arimasu.
+    translation_zh_tw: 家附近有橋和大樹。地圖上也有樹的圖案。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: だから、
+      romaji: Dakara,
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: でしょう。
+      romaji: deshō.
+    spoken: このきははしのそばです。だから、みどりのバスでしょう。
+    romaji: Kono ki wa hashi no soba desu. Dakara, midori no basu deshō.
+    translation_zh_tw: 這棵樹就在橋旁。因此應該是綠車。
+- id: s05
+  image: images/1167/s05.webp
+  visual_zh_tw: 站務員指出紅線另一端的列車圖記，再確認綠線。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+    grain, mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional Japanese
+    bus terminal with flat pedestrian paving, covered waiting shelters, a route-map information stand and physically
+    separated stationary bus bays. Unbranded ordinary city buses. Two routes on fixed wall map: green ends at the
+    tree beside a bridge; red ends at station train icon. Neighbor has empty hands until employee passes one small
+    matching map s06. Green bus only s07 onward. The following shot alone determines the current visible cast and
+    prop state. No later clues or extra items. same afternoon confirming route. The neighbor is a Japanese woman
+    in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark
+    flats. The terminal employee is a Japanese man in his forties with short black hair, a muted blue work jacket,
+    navy trousers and dark shoes. Attendant indicates red endpoint train icon, then gesture directed toward green
+    line; no contradictory route. Frame whole grounded standing legs and feet on a clear floor or pavement, supported
+    seated bodies, physically connected natural hands and joints. Any intentional occlusion is ordinary foreground
+    depth with clear body outlines; never intersect limbs with floors or furniture. Keep all learning objects and
+    faces above lower 20 percent. No additional people, logos, captions, decorative or overlay writing, watermarks,
+    borders.'
+  continuity:
+    characters:
+    - neighbor
+    - worker
+    location: fictional Japanese bus terminal
+    time: same afternoon confirming route
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+      scarf, charcoal trousers and dark flats.
+    - The terminal employee is a Japanese man in his forties with short black hair, a muted blue work jacket, navy
+      trousers and dark shoes.
+    location_details:
+    - A modest fictional Japanese bus terminal with flat pedestrian paving, covered waiting shelters, a route-map
+      information stand and physically separated stationary bus bays. Unbranded ordinary city buses.
+    - 'Two routes on fixed wall map: green ends at the tree beside a bridge; red ends at station train icon. Neighbor
+      has empty hands until employee passes one small matching map s06. Green bus only s07 onward.'
+    carry_over:
+    - Attendant indicates red endpoint train icon, then gesture directed toward green line; no contradictory route.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 赤い
+      romaji: Akai
+      reading: あかい
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: だから、
+      romaji: Dakara,
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行く
+      romaji: iku
+      reading: いく
+      space_after: true
+    - text: でしょう。
+      romaji: deshō.
+    spoken: あかいせんのちかくにはえきのえがあります。だから、あかいバスはえきへいくでしょう。
+    romaji: Akai sen no chikaku ni wa eki no e ga arimasu. Dakara, akai basu wa eki e iku deshō.
+    translation_zh_tw: 紅線旁有車站圖案。因此紅車應該往車站去。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: その
+      romaji: Sono
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 橋
+      romaji: hashi
+      reading: はし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 行ける
+      romaji: ikeru
+      reading: いける
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 言います。
+      romaji: iimasu.
+      reading: いいます
+    spoken: そのひとは、みどりのバスではしのそばまでいけるといいます。
+    romaji: Sono hito wa, midori no basu de hashi no soba made ikeru to iimasu.
+    translation_zh_tw: 站務員說，搭綠車可以到橋旁。
+- id: s06
+  image: images/1167/s06.webp
+  visual_zh_tw: 站務員遞給鄰居一張小地圖，她伸手接過。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+    grain, mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional Japanese
+    bus terminal with flat pedestrian paving, covered waiting shelters, a route-map information stand and physically
+    separated stationary bus bays. Unbranded ordinary city buses. Two routes on fixed wall map: green ends at the
+    tree beside a bridge; red ends at station train icon. Neighbor has empty hands until employee passes one small
+    matching map s06. Green bus only s07 onward. The following shot alone determines the current visible cast and
+    prop state. No later clues or extra items. same afternoon receiving small map. The neighbor is a Japanese woman
+    in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark
+    flats. The terminal employee is a Japanese man in his forties with short black hair, a muted blue work jacket,
+    navy trousers and dark shoes. Single leaflet exchanged with natural one-hand supporting grip and recipient taking
+    edge; stable floor and distances. Frame whole grounded standing legs and feet on a clear floor or pavement,
+    supported seated bodies, physically connected natural hands and joints. Any intentional occlusion is ordinary
+    foreground depth with clear body outlines; never intersect limbs with floors or furniture. Keep all learning
+    objects and faces above lower 20 percent. No additional people, logos, captions, decorative or overlay writing,
+    watermarks, borders.'
+  continuity:
+    characters:
+    - neighbor
+    - worker
+    location: fictional Japanese bus terminal
+    time: same afternoon receiving small map
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+      scarf, charcoal trousers and dark flats.
+    - The terminal employee is a Japanese man in his forties with short black hair, a muted blue work jacket, navy
+      trousers and dark shoes.
+    location_details:
+    - A modest fictional Japanese bus terminal with flat pedestrian paving, covered waiting shelters, a route-map
+      information stand and physically separated stationary bus bays. Unbranded ordinary city buses.
+    - 'Two routes on fixed wall map: green ends at the tree beside a bridge; red ends at station train icon. Neighbor
+      has empty hands until employee passes one small matching map s06. Green bus only s07 onward.'
+    carry_over:
+    - Single leaflet exchanged with natural one-hand supporting grip and recipient taking edge; stable floor and
+      distances.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: その
+      romaji: Sono
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一枚
+      romaji: ichimai
+      reading: いちまい
+      space_after: true
+    - text: 出して、
+      romaji: dashite,
+      reading: だして
+      space_after: true
+    - text: 近所
+      romaji: kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 渡します。
+      romaji: watashimasu.
+      reading: わたします
+    spoken: そのひとはちいさいちずをいちまいだして、きんじょのひとにわたします。
+    romaji: Sono hito wa chiisai chizu o ichimai dashite, kinjo no hito ni watashimasu.
+    translation_zh_tw: 站務員拿出一張小地圖交給鄰居。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 路線
+      romaji: rosen
+      reading: ろせん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: いつ
+      romaji: itsu
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 分かります
+      romaji: wakarimasu
+      reading: わかります
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: これでみどりのバスのろせんがいつでもわかりますね。
+    romaji: Kore de midori no basu no rosen ga itsu de mo wakarimasu ne.
+    translation_zh_tw: 這樣隨時都能確認綠車路線了呢。
+- id: s07
+  image: images/1167/s07.webp
+  visual_zh_tw: 鄰居站在綠色乘車處前，綠車已經停妥。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+    grain, mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional Japanese
+    bus terminal with flat pedestrian paving, covered waiting shelters, a route-map information stand and physically
+    separated stationary bus bays. Unbranded ordinary city buses. Two routes on fixed wall map: green ends at the
+    tree beside a bridge; red ends at station train icon. Neighbor has empty hands until employee passes one small
+    matching map s06. Green bus only s07 onward. The following shot alone determines the current visible cast and
+    prop state. No later clues or extra items. same afternoon green bay. The neighbor is a Japanese woman in her
+    early sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats.
+    Green bus standing still, boarding door open, neighbor on pedestrian pavement holding folded leaflet. Frame
+    whole grounded standing legs and feet on a clear floor or pavement, supported seated bodies, physically connected
+    natural hands and joints. Any intentional occlusion is ordinary foreground depth with clear body outlines; never
+    intersect limbs with floors or furniture. Keep all learning objects and faces above lower 20 percent. No additional
+    people, logos, captions, decorative or overlay writing, watermarks, borders.'
+  continuity:
+    characters:
+    - neighbor
+    location: fictional Japanese bus terminal
+    time: same afternoon green bay
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+      scarf, charcoal trousers and dark flats.
+    location_details:
+    - A modest fictional Japanese bus terminal with flat pedestrian paving, covered waiting shelters, a route-map
+      information stand and physically separated stationary bus bays. Unbranded ordinary city buses.
+    - 'Two routes on fixed wall map: green ends at the tree beside a bridge; red ends at station train icon. Neighbor
+      has empty hands until employee passes one small matching map s06. Green bus only s07 onward.'
+    carry_over:
+    - Green bus standing still, boarding door open, neighbor on pedestrian pavement holding folded leaflet.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 緑
+      romaji: Midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+      space_after: true
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: みどりのバスがきました。きんじょのひとはちずをかばんにいれます。
+    romaji: Midori no basu ga kimashita. Kinjo no hito wa chizu o kaban ni iremasu.
+    translation_zh_tw: 綠色公車來了。鄰居把地圖收進包包。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 家
+      romaji: Ie
+      reading: いえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 帰ったら、
+      romaji: kaettara,
+      reading: かえったら
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れて
+      romaji: irete
+      reading: いれて
+      space_after: true
+    - text: おきます。
+      romaji: okimasu.
+    spoken: いえにかえったら、ちずをかばんにいれておきます。
+    romaji: Ie ni kaettara, chizu o kaban ni irete okimasu.
+    translation_zh_tw: 回家後，她會把這張地圖留在包包裡。
+- id: s08
+  image: images/1167/s08.webp
+  visual_zh_tw: 鄰居在橋旁站點下車，看到熟悉大樹。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper
+    grain, mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional Japanese
+    bus terminal with flat pedestrian paving, covered waiting shelters, a route-map information stand and physically
+    separated stationary bus bays. Unbranded ordinary city buses. Two routes on fixed wall map: green ends at the
+    tree beside a bridge; red ends at station train icon. Neighbor has empty hands until employee passes one small
+    matching map s06. Green bus only s07 onward. The following shot alone determines the current visible cast and
+    prop state. No later clues or extra items. later bridge stop. The neighbor is a Japanese woman in her early
+    sixties with a silver-streaked bob, an oatmeal jacket, an olive scarf, charcoal trousers and dark flats. Neighbor
+    fully on walkway beside real tree and bridge, stationary green bus at curb. Frame whole grounded standing legs
+    and feet on a clear floor or pavement, supported seated bodies, physically connected natural hands and joints.
+    Any intentional occlusion is ordinary foreground depth with clear body outlines; never intersect limbs with
+    floors or furniture. Keep all learning objects and faces above lower 20 percent. No additional people, logos,
+    captions, decorative or overlay writing, watermarks, borders.'
+  continuity:
+    characters:
+    - neighbor
+    location: fictional Japanese bus terminal
+    time: later bridge stop
+    character_details:
+    - The neighbor is a Japanese woman in her early sixties with a silver-streaked bob, an oatmeal jacket, an olive
+      scarf, charcoal trousers and dark flats.
+    location_details:
+    - A modest fictional Japanese bus terminal with flat pedestrian paving, covered waiting shelters, a route-map
+      information stand and physically separated stationary bus bays. Unbranded ordinary city buses.
+    - 'Two routes on fixed wall map: green ends at the tree beside a bridge; red ends at station train icon. Neighbor
+      has empty hands until employee passes one small matching map s06. Green bus only s07 onward.'
+    carry_over:
+    - Neighbor fully on walkway beside real tree and bridge, stationary green bus at curb.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 緑
+      romaji: Midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 降りた
+      romaji: orita
+      reading: おりた
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: みどりのバスからおりたところは、おおきいきのそばです。
+    romaji: Midori no basu kara orita tokoro wa, ōkii ki no soba desu.
+    translation_zh_tw: 從綠車下車的地方就在大樹旁。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: だから、
+      romaji: Dakara,
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: 近い
+      romaji: chikai
+      reading: ちかい
+      space_after: true
+    - text: でしょう。
+      romaji: deshō.
+      space_after: true
+    - text: 近所
+      romaji: Kinjo
+      reading: きんじょ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: だから、いえはもうちかいでしょう。きんじょのひとはきのほうへあるきます。
+    romaji: Dakara, ie wa mō chikai deshō. Kinjo no hito wa ki no hō e arukimasu.
+    translation_zh_tw: 所以，家應該近了吧。鄰居朝樹的方向走去。
