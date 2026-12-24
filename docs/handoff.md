@@ -111,9 +111,13 @@ a CLI flag.
 ## Build, verify and release
 
 - Put image and audio inputs in a durable media folder. Keep their relative
-  paths, origins and hashes in the manifest. The clone includes scripts,
-  schemas, subtitle examples and some reference artwork. Production images,
-  audio and video must be generated or supplied separately.
+  paths, origins and hashes in the manifest. The clone includes compact
+  per-scene illustrations under each available book's `images/` directory.
+  The per-book `images/illustrations.json` links checksummed archives containing the
+  original-size registered WebP masters. Audio and video are supplied separately.
+  To reuse or publish the illustration layout, follow the
+  [library layout](content/library-layout.md#合輯課程與媒體) and
+  [illustration preparation script](../scripts/publish_book_illustrations.py).
 - Time the preview from the actual spoken audio. A useful beginner format is
   a guided reading pass, a second listening pass with illustrations, and a
   short vocabulary review. Rendering a Japanese example requires FFmpeg,

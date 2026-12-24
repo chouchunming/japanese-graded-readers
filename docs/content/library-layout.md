@@ -30,6 +30,7 @@ Level Start 使用 `S` 加四位數的書號，排在原本的四位數書號前
 | `translation.zh-TW.md`、`vocabulary.md` | 繁中閱讀版和單字表。 |
 | `narration.ja.txt`、`storyboard.yaml` | 配音文字和分鏡匯出。 |
 | `manifest*.json` | 已取得核准的單冊媒體紀錄與檔案校驗值。 |
+| `images/sNN.webp`、`images/illustrations.json` | 每幕可直接瀏覽的 WebP 插圖，及其原尺寸素材、校驗值與下載位置。 |
 
 ## 合輯、課程與媒體
 
@@ -40,6 +41,17 @@ Level Start 使用 `S` 加四位數的書號，排在原本的四位數書號前
 | `catalog/books.yaml` | 有正式狀態紀錄的單冊媒體資料。全館查書入口為 `books/README.md`。 |
 | `reports/` | 製作與審查證據。 |
 | `output/authoring/`、`output/` | 待審原稿與本機製作過程檔案。 |
-| 外部素材庫 `batch-####/`、`compilations/` | 圖片、WAV 和 MP4，按原有批次與合輯路徑管理。 |
+| 外部素材庫 `batch-####/`、`compilations/` | 原尺寸圖片、WAV 和 MP4，按原有批次與合輯路徑管理。 |
+| [GitHub 插圖素材庫](https://github.com/chouchunming/japanese-graded-readers/releases/tag/illustration-masters-v1) | 按級別及批次下載原尺寸 WebP ZIP，壓縮包保留原有素材相對路徑與 SHA-256 清單。 |
+
+每冊的 `images/` 目錄提供最長邊 1280 像素的閱讀用 WebP。原尺寸核准素材可透過
+`images/illustrations.json` 中的下載連結取得。清單記錄各幕的原始 URI、原始及閱讀版
+SHA-256、尺寸和可用性。下載 ZIP 後，將內容解壓到外部素材庫的根目錄，即可依
+`book.yaml` 的相對路徑讀取原尺寸素材。尚缺圖片的幕會保留狀態紀錄。
+
+使用 `scripts/publish_book_illustrations.py prepare` 從外部素材庫準備指定批次的
+閱讀版與原尺寸 ZIP。將 ZIP 上傳至上述 Release 並核對 SHA-256，再用
+`install` 安裝已驗證的批次清單及閱讀版圖片。完成後將單冊圖片和清單推送到
+`main`。新合輯完成時以 `--require-compilation` 只納入已通過成片審查的圖片。
 
 原稿審核通過後移入其單冊目錄。用 `jgr batch export` 產生同目錄的閱讀與製作檔，再用 `uv run python scripts/update_book_index.py` 更新查書入口。

@@ -27,6 +27,10 @@ to another language.
 
 - Never commit MP4, WAV, OAuth tokens, client secrets, engine binaries, or uncompressed source
   imagery. Record external assets by stable logical name, relative URI, and SHA-256.
+- Publish each book's checked illustrations alongside its manuscript in `images/` as compact
+  WebP files. Preserve the exact full-size registered WebP masters in the
+  `illustration-masters-v1` GitHub release, with per-book `images/illustrations.json` linking the archive and
+  recording both checksums. Follow the [library layout](docs/content/library-layout.md).
 - The public GitHub repository is licensed under MIT. Verify the repository and its visibility
   before pushing owner-authorized changes, and get explicit authorization before changing visibility.
 - YouTube uploads use unlisted visibility unless the owner explicitly authorizes another setting.

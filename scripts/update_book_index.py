@@ -28,7 +28,7 @@ def render_indexes(library: Path) -> dict[Path, str]:
 
     overview = [
         "# 日文分級讀本", "",
-        "依書號查閱日文、繁中翻譯及單字。每冊的原稿和閱讀檔都在同一個資料夾。", "",
+        "依書號查閱日文、繁中翻譯及單字。每冊的原稿、閱讀檔與可用插圖都在同一個資料夾。", "",
         "| 書號 | 級別 | 冊數 |", "| --- | --- | ---: |",
     ]
     pages = {}
@@ -57,7 +57,7 @@ def render_indexes(library: Path) -> dict[Path, str]:
                 if not (directory / filename).is_file():
                     raise ValueError(f"Missing reader export: {directory / filename}")
             rows.append(
-                f"| {book.id} | [{title}]({relative}/script.ja.md) | "
+                f"| [{book.id}]({relative}/) | [{title}]({relative}/script.ja.md) | "
                 f"[繁中]({relative}/translation.zh-TW.md) | [單字]({relative}/vocabulary.md) | "
                 f"[YAML]({relative}/book.yaml) |"
             )
