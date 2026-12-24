@@ -14,10 +14,11 @@
 | 1136–1140 | 18:34 | [日文](1136-1140/ja.srt) · [繁中](1136-1140/zh-TW.srt) | [章節](1136-1140/chapters.txt) | [SHA-256](1136-1140/verification.json) |
 | 1141–1145 | 18:58 | [日文](1141-1145/ja.srt) · [繁中](1141-1145/zh-TW.srt) | [章節](1141-1145/chapters.txt) | [SHA-256](1141-1145/verification.json) |
 | 1146–1150 | 18:26 | [日文](1146-1150/ja.srt) · [繁中](1146-1150/zh-TW.srt) | [章節](1146-1150/chapters.txt) | [SHA-256](1146-1150/verification.json) |
+| 1151–1155 | 17:44 | [日文](1151-1155/ja.srt) · [繁中](1151-1155/zh-TW.srt) | [章節](1151-1155/chapters.txt) | [SHA-256](1151-1155/verification.json) |
 | 1161–1165 | 19:35 | [日文](1161-1165/ja.srt) · [繁中](1161-1165/zh-TW.srt) | [章節](1161-1165/chapters.txt) | [SHA-256](1161-1165/verification.json) |
 | 1166–1170 | 20:12 | [日文](1166-1170/ja.srt) · [繁中](1166-1170/zh-TW.srt) | [章節](1166-1170/chapters.txt) | [SHA-256](1166-1170/verification.json) |
 
-共 12 部，收錄 60 冊。
+共 13 部，收錄 65 冊。
 
 [讀本目錄](../../books/index/1101-1200.md) · [合輯總目錄](../README.md)
 
