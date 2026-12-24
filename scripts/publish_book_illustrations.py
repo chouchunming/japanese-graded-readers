@@ -19,7 +19,7 @@ from PIL import Image
 
 from jgr.io import write_stable_json
 from jgr.manifest import sha256_file
-from jgr.models import BookSpec
+from jgr.models import BookSpec, BuildManifest, BuildState
 
 ROOT = Path(__file__).resolve().parents[1]
 RELEASE_TAG = "illustration-masters-v1"
@@ -56,6 +56,25 @@ def book_checksums(directory: Path, batch: str) -> dict[str, set[str]]:
     return known
 
 
+def registered_checksums(review_root: Path) -> dict[str, set[str]]:
+    """Read source-bound, approved illustration manifests from a production workspace."""
+    known: dict[str, set[str]] = defaultdict(set)
+    for path in sorted(review_root.glob("books/level-*/batch-*/*/manifest.json")):
+        source = ROOT / path.relative_to(review_root).parent / "book.yaml"
+        book = read_book(source)
+        record = BuildManifest.model_validate_json(path.read_bytes())
+        if (
+            record.state != BuildState.ASSETS_READY
+            or record.input_sha256.get("book.yaml") != sha256_file(source)
+            or record.book_id != book.id
+            or [output.uri for output in record.outputs] != [scene.image for scene in book.scenes]
+        ):
+            raise ValueError(f"Registered artwork is not bound to the canonical book: {path}")
+        for output in record.outputs:
+            known[f"{book.batch}/{output.uri}"].add(output.sha256)
+    return known
+
+
 def preview(source: bytes) -> tuple[bytes, tuple[int, int], tuple[int, int]]:
     with Image.open(BytesIO(source)) as image:
         if image.format != "WEBP":
@@ -88,7 +107,7 @@ def prepare_batch(
     asset_root: Path,
     work: Path,
     known: dict[str, set[str]],
-    require_compilation: bool,
+    require_recorded_review: bool,
 ) -> Path:
     relative = batch.relative_to(ROOT / "books")
     if len(relative.parts) != 2 or not relative.parts[0].startswith("level-"):
@@ -129,8 +148,8 @@ def prepare_batch(
                         item.update(status="checksum_mismatch", source_sha256=source_hash)
                         scenes.append(item)
                         continue
-                    if require_compilation and source_hash not in known.get(uri, set()):
-                        item["status"] = "awaiting_compilation_review"
+                    if require_recorded_review and source_hash not in known.get(uri, set()):
+                        item["status"] = "awaiting_recorded_review"
                         scenes.append(item)
                         continue
                     content, original_size, published_size = preview(source_data)
@@ -266,7 +285,9 @@ def main() -> None:
     prepare = subcommands.add_parser("prepare")
     prepare.add_argument("--asset-root", type=Path, required=True)
     prepare.add_argument("--work", type=Path, required=True)
-    prepare.add_argument("--require-compilation", action="store_true")
+    evidence = prepare.add_mutually_exclusive_group()
+    evidence.add_argument("--require-compilation", action="store_true")
+    evidence.add_argument("--registered-review-root", type=Path)
     prepare.add_argument("--workers", type=int, default=2)
     prepare.add_argument("batches", nargs="+", type=Path)
     install_parser = subcommands.add_parser("install")
@@ -279,11 +300,17 @@ def main() -> None:
     asset_root = args.asset_root.resolve(strict=True)
     work = args.work.resolve()
     known = archive_checksums()
+    if args.registered_review_root:
+        for uri, hashes in registered_checksums(
+            args.registered_review_root.resolve(strict=True)
+        ).items():
+            known[uri].update(hashes)
+    require_recorded_review = bool(args.require_compilation or args.registered_review_root)
     with ThreadPoolExecutor(max_workers=args.workers) as executor:
         futures = [
             executor.submit(
                 prepare_batch, batch.resolve(), asset_root, work, known,
-                args.require_compilation,
+                require_recorded_review,
             )
             for batch in args.batches
         ]

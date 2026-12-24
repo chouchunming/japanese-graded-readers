@@ -52,6 +52,8 @@ SHA-256、尺寸和可用性。下載 ZIP 後，將內容解壓到外部素材�
 使用 `scripts/publish_book_illustrations.py prepare` 從外部素材庫準備指定批次的
 閱讀版與原尺寸 ZIP。將 ZIP 上傳至上述 Release 並核對 SHA-256，再用
 `install` 安裝已驗證的批次清單及閱讀版圖片。完成後將單冊圖片和清單推送到
-`main`。新合輯完成時以 `--require-compilation` 只納入已通過成片審查的圖片。
+`main`。以 `--registered-review-root` 指定已完成插圖審查與註冊的製作目錄，即可先
+備份經讀本原稿和註冊清單綁定的圖片；新合輯完成時也可用
+`--require-compilation` 只納入已通過成片審查的圖片。
 
 原稿審核通過後移入其單冊目錄。用 `jgr batch export` 產生同目錄的閱讀與製作檔，再用 `uv run python scripts/update_book_index.py` 更新查書入口。
