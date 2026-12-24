@@ -1,0 +1,1124 @@
+schema_version: 3
+id: '1101'
+batch: batch-0111
+level: 0D
+slug: midori-to-akai-bentou
+title: 緑と 赤の 弁当
+summary_zh_tw: 米娜在廚房準備自己的便當，從紅綠蔬菜和白飯的配色判斷哪一格還需要食物，最後確認完整的便當。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 弁当
+  reading: べんとう
+  lemma: 弁当
+  romaji: bentō
+  spans:
+  - text: 弁当
+    romaji: bentō
+    reading: べんとう
+  translation_zh_tw: 便當
+  scene_id: s01
+- surface: 色
+  reading: いろ
+  lemma: 色
+  romaji: iro
+  spans:
+  - text: 色
+    romaji: iro
+    reading: いろ
+  translation_zh_tw: 顏色
+  scene_id: s02
+- surface: 野菜
+  reading: やさい
+  lemma: 野菜
+  romaji: yasai
+  spans:
+  - text: 野菜
+    romaji: yasai
+    reading: やさい
+  translation_zh_tw: 蔬菜
+  scene_id: s02
+- surface: 聞きます
+  reading: ききます
+  lemma: 聞く
+  romaji: kikimasu
+  spans:
+  - text: 聞きます
+    romaji: kikimasu
+    reading: ききます
+  translation_zh_tw: 詢問；聽
+  scene_id: s05
+- surface: ご飯
+  reading: ごはん
+  lemma: ご飯
+  romaji: gohan
+  spans:
+  - text: ご飯
+    romaji: gohan
+    reading: ごはん
+  translation_zh_tw: 白飯
+  scene_id: s01
+lexical_exceptions:
+- lemma: トマト
+  reason: 同一顆顆紅色小番茄從盤中移到便當的一格。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: ブロッコリー
+  reason: 熟透的綠色花椰菜在小盤與便當中清晰可見。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 弁当箱
+  reason: 三格的奶油色便當盒與盒蓋。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+scenes:
+- id: s01
+  image: images/1101/s01.webp
+  visual_zh_tw: 米娜在廚房檯面前打開空的三格便當盒，旁邊放好盒蓋。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Mina's compact apartment kitchen,
+    pale oak cabinetry, ivory counter and navy accents, morning window light at left. Only Mina on screen; she answers
+    an offscreen housemate. A rectangular cream bento box with three simple compartments. Cooked rice, red cherry
+    tomatoes and cooked green broccoli as specified, fully cooled before packing. A clean spoon and lid introduced
+    only in their shots. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan,
+    ivory top, navy trousers. Mina stands on the dry floor beside the counter, opens the empty cream lunchbox; one
+    lid lies flat alongside. Both hands and front of box visible, no food yet. Show only the stated cast. Standing
+    figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported.
+    Show connected hands at the action, with physically plausible grips. Furniture and architecture never intersect
+    a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text. The shot alone specifies visible props, people,
+    and moment; the general continuity context describes identity and palette. Use approved character and location
+    references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle
+    bands.
+  continuity:
+    characters: &id001
+    - mina
+    location: kitchen
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Mina's compact apartment kitchen, pale oak cabinetry, ivory counter and navy accents, morning window light
+      at left. Only Mina on screen; she answers an offscreen housemate. A rectangular cream bento box with three
+      simple compartments. Cooked rice, red cherry tomatoes and cooked green broccoli as specified, fully cooled
+      before packing. A clean spoon and lid introduced only in their shots.
+    carry_over:
+    - 米娜在廚房檯面前打開空的三格便當盒，旁邊放好盒蓋。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 台所
+      romaji: daidokoro
+      reading: だいどころ
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: 今日
+      romaji: kyō
+      reading: きょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 弁当
+      romaji: bentō
+      reading: べんとう
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 作ります。
+      romaji: tsukurimasu.
+      reading: つくります
+    spoken: ミナはあさのだいどころで、きょうのべんとうをつくります。
+    romaji: Mina wa asa no daidokoro de, kyō no bentō o tsukurimasu.
+    translation_zh_tw: 米娜早上在廚房做今天的便當。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 箱
+      romaji: Hako
+      reading: はこ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白くて、
+      romaji: shirokute,
+      reading: しろくて
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 三つ
+      romaji: mittsu
+      reading: みっつ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なって
+      romaji: natte
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: はこはしろくて、なかはみっつになっています。
+    romaji: Hako wa shirokute, naka wa mittsu ni natte imasu.
+    translation_zh_tw: 盒子是白色的，裡頭分成三格。
+  - id: s01-l03
+    speaker: mina
+    spans:
+    - text: 大きい
+      romaji: Ōkii
+      reading: おおきい
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ご飯
+      romaji: gohan
+      reading: ごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 入れたい
+      romaji: iretai
+      reading: いれたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おおきいところにごはんをいれたいです。
+    romaji: Ōkii tokoro ni gohan o iretai desu.
+    translation_zh_tw: 我想把飯放在大格裡。
+- id: s02
+  image: images/1101/s02.webp
+  visual_zh_tw: 她將一盤煮好的綠花椰菜與一盤紅色小番茄並排放在便當盒旁。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Mina's compact apartment kitchen,
+    pale oak cabinetry, ivory counter and navy accents, morning window light at left. Only Mina on screen; she answers
+    an offscreen housemate. A rectangular cream bento box with three simple compartments. Cooked rice, red cherry
+    tomatoes and cooked green broccoli as specified, fully cooled before packing. A clean spoon and lid introduced
+    only in their shots. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan,
+    ivory top, navy trousers. Medium elevated angle beside counter. Two little plates, one with red cherry tomatoes
+    and one with cooked green broccoli, are supported by counter. Open empty bento beside them. Show only the stated
+    cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated figures are
+    visibly supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture
+    never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20
+    percent. Full-bleed natural foreground. No captions, logos, or decorative text. The shot alone specifies visible
+    props, people, and moment; the general continuity context describes identity and palette. Use approved character
+    and location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank
+    subtitle bands.
+  continuity:
+    characters: *id001
+    location: kitchen
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Mina's compact apartment kitchen, pale oak cabinetry, ivory counter and navy accents, morning window light
+      at left. Only Mina on screen; she answers an offscreen housemate. A rectangular cream bento box with three
+      simple compartments. Cooked rice, red cherry tomatoes and cooked green broccoli as specified, fully cooled
+      before packing. A clean spoon and lid introduced only in their shots.
+    carry_over:
+    - 她將一盤煮好的綠花椰菜與一盤紅色小番茄並排放在便當盒旁。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 野菜
+      romaji: Yasai
+      reading: やさい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 色
+      romaji: iro
+      reading: いろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+      space_after: true
+    - text: トマト
+      romaji: Tomato
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 赤
+      romaji: aka
+      reading: あか
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: ブロッコリー
+      romaji: burokkorī
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: やさいのいろをみます。トマトはあかで、ブロッコリーはみどりです。
+    romaji: Yasai no iro o mimasu. Tomato wa aka de, burokkorī wa midori desu.
+    translation_zh_tw: 她看蔬菜的顏色。番茄是紅色，花椰菜是綠色。
+  - id: s02-l02
+    speaker: mina
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 色
+      romaji: iro
+      reading: いろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 弁当
+      romaji: bentō
+      reading: べんとう
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: このふたつのいろをべんとうにいれます。
+    romaji: Kono futatsu no iro o bentō ni iremasu.
+    translation_zh_tw: 我要把這兩種顏色放進便當裡。
+- id: s03
+  image: images/1101/s03.webp
+  visual_zh_tw: 米娜先將白飯裝入大格，比對左右兩小格。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Mina's compact apartment kitchen,
+    pale oak cabinetry, ivory counter and navy accents, morning window light at left. Only Mina on screen; she answers
+    an offscreen housemate. A rectangular cream bento box with three simple compartments. Cooked rice, red cherry
+    tomatoes and cooked green broccoli as specified, fully cooled before packing. A clean spoon and lid introduced
+    only in their shots. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan,
+    ivory top, navy trousers. One large compartment filled with white cooked rice, two small compartments empty.
+    Mina holds a rice spoon above its compartment. Red and green vegetable plates remain at rear. Show only the
+    stated cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated figures
+    are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture
+    never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20
+    percent. Full-bleed natural foreground. No captions, logos, or decorative text. The shot alone specifies visible
+    props, people, and moment; the general continuity context describes identity and palette. Use approved character
+    and location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank
+    subtitle bands.
+  continuity:
+    characters: *id001
+    location: kitchen
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Mina's compact apartment kitchen, pale oak cabinetry, ivory counter and navy accents, morning window light
+      at left. Only Mina on screen; she answers an offscreen housemate. A rectangular cream bento box with three
+      simple compartments. Cooked rice, red cherry tomatoes and cooked green broccoli as specified, fully cooled
+      before packing. A clean spoon and lid introduced only in their shots.
+    carry_over:
+    - 米娜先將白飯裝入大格，比對左右兩小格。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: ご飯
+      romaji: gohan
+      reading: ごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: きょうはしろいごはんをおおきいところにいれます。
+    romaji: Kyō wa shiroi gohan o ōkii tokoro ni iremasu.
+    translation_zh_tw: 今天把白飯放入大格。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ご飯
+      romaji: Gohan
+      reading: ごはん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白
+      romaji: shiro
+      reading: しろ
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 何
+      romaji: nani
+      reading: なに
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ごはんはしろで、みぎとひだりのちいさいところにはなにもありません。
+    romaji: Gohan wa shiro de, migi to hidari no chiisai tokoro ni wa nani mo arimasen.
+    translation_zh_tw: 飯是白色，左右小格還空著。
+- id: s04
+  image: images/1101/s04.webp
+  visual_zh_tw: 她先把紅番茄放進左邊小格裡，右格依舊空著。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Mina's compact apartment kitchen,
+    pale oak cabinetry, ivory counter and navy accents, morning window light at left. Only Mina on screen; she answers
+    an offscreen housemate. A rectangular cream bento box with three simple compartments. Cooked rice, red cherry
+    tomatoes and cooked green broccoli as specified, fully cooled before packing. A clean spoon and lid introduced
+    only in their shots. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan,
+    ivory top, navy trousers. Mina gently places cooled red tomatoes into left small compartment, rice remains in
+    the large compartment and right compartment remains empty. Plate of green broccoli behind. Show only the stated
+    cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated figures are
+    visibly supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture
+    never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20
+    percent. Full-bleed natural foreground. No captions, logos, or decorative text. The shot alone specifies visible
+    props, people, and moment; the general continuity context describes identity and palette. Use approved character
+    and location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank
+    subtitle bands.
+  continuity:
+    characters: *id001
+    location: kitchen
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Mina's compact apartment kitchen, pale oak cabinetry, ivory counter and navy accents, morning window light
+      at left. Only Mina on screen; she answers an offscreen housemate. A rectangular cream bento box with three
+      simple compartments. Cooked rice, red cherry tomatoes and cooked green broccoli as specified, fully cooled
+      before packing. A clean spoon and lid introduced only in their shots.
+    carry_over:
+    - 她先把紅番茄放進左邊小格裡，右格依舊空著。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: トマト
+      romaji: tomato
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: ミナはトマトをひだりのちいさいところにいれます。
+    romaji: Mina wa tomato o hidari no chiisai tokoro ni iremasu.
+    translation_zh_tw: 米娜將番茄放進左邊的小格。
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 赤
+      romaji: aka
+      reading: あか
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 何
+      romaji: nani
+      reading: なに
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: ありません
+      romaji: arimasen
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: ひだりはあかで、みぎにはなにもありませんね。
+    romaji: Hidari wa aka de, migi ni wa nani mo arimasen ne.
+    translation_zh_tw: 左邊是紅色，右邊還什麼都沒有呢。
+- id: s05
+  image: images/1101/s05.webp
+  visual_zh_tw: 她看到綠花椰菜的盤子，舉起一塊準備填右格。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Mina's compact apartment kitchen,
+    pale oak cabinetry, ivory counter and navy accents, morning window light at left. Only Mina on screen; she answers
+    an offscreen housemate. A rectangular cream bento box with three simple compartments. Cooked rice, red cherry
+    tomatoes and cooked green broccoli as specified, fully cooled before packing. A clean spoon and lid introduced
+    only in their shots. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan,
+    ivory top, navy trousers. Medium side view. Mina holds a single broccoli floret above the right compartment
+    with a spoon; red tomatoes and rice remain separated. Other broccoli on its plate. Show only the stated cast.
+    Standing figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly
+    supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture never
+    intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent.
+    Full-bleed natural foreground. No captions, logos, or decorative text. The shot alone specifies visible props,
+    people, and moment; the general continuity context describes identity and palette. Use approved character and
+    location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank
+    subtitle bands.
+  continuity:
+    characters: *id001
+    location: kitchen
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Mina's compact apartment kitchen, pale oak cabinetry, ivory counter and navy accents, morning window light
+      at left. Only Mina on screen; she answers an offscreen housemate. A rectangular cream bento box with three
+      simple compartments. Cooked rice, red cherry tomatoes and cooked green broccoli as specified, fully cooled
+      before packing. A clean spoon and lid introduced only in their shots.
+    carry_over:
+    - 她看到綠花椰菜的盤子，舉起一塊準備填右格。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 家
+      romaji: Ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 台所
+      romaji: daidokoro
+      reading: だいどころ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 弁当
+      romaji: bentō
+      reading: べんとう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 色
+      romaji: iro
+      reading: いろ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どう
+      romaji: dō
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: いえのひとがだいどころのそとから、べんとうのいろはどうですかとききます。
+    romaji: Ie no hito ga daidokoro no soto kara, bentō no iro wa dō desu ka to kikimasu.
+    translation_zh_tw: 家人從廚房外問，便當的顏色怎麼樣？
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: まだ
+      romaji: Mada
+      space_after: true
+    - text: 白
+      romaji: shiro
+      reading: しろ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 赤
+      romaji: aka
+      reading: あか
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 緑
+      romaji: Midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 野菜
+      romaji: yasai
+      reading: やさい
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: まだしろとあかです。みどりのやさいもいれます。
+    romaji: Mada shiro to aka desu. Midori no yasai mo iremasu.
+    translation_zh_tw: 現在只有白色和紅色。我還要放綠色蔬菜。
+- id: s06
+  image: images/1101/s06.webp
+  visual_zh_tw: 米娜將花椰菜放妥，便當盒裡三格呈現白、紅、綠。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Mina's compact apartment kitchen,
+    pale oak cabinetry, ivory counter and navy accents, morning window light at left. Only Mina on screen; she answers
+    an offscreen housemate. A rectangular cream bento box with three simple compartments. Cooked rice, red cherry
+    tomatoes and cooked green broccoli as specified, fully cooled before packing. A clean spoon and lid introduced
+    only in their shots. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan,
+    ivory top, navy trousers. Over-counter angle showing exactly the three completed color sections, Mina stands
+    next to it and puts the spoon down on the nearby plate. Show only the stated cast. Standing figures stand with
+    connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text. The shot alone specifies visible props, people, and moment; the general
+    continuity context describes identity and palette. Use approved character and location references where applicable.
+    No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: kitchen
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Mina's compact apartment kitchen, pale oak cabinetry, ivory counter and navy accents, morning window light
+      at left. Only Mina on screen; she answers an offscreen housemate. A rectangular cream bento box with three
+      simple compartments. Cooked rice, red cherry tomatoes and cooked green broccoli as specified, fully cooled
+      before packing. A clean spoon and lid introduced only in their shots.
+    carry_over:
+    - 米娜將花椰菜放妥，便當盒裡三格呈現白、紅、綠。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ご飯
+      romaji: Gohan
+      reading: ごはん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白
+      romaji: shiro
+      reading: しろ
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 野菜
+      romaji: yasai
+      reading: やさい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 赤
+      romaji: aka
+      reading: あか
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 右
+      romaji: Migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 野菜
+      romaji: yasai
+      reading: やさい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ごはんはしろで、ひだりのやさいはあかです。みぎのやさいはみどりです。
+    romaji: Gohan wa shiro de, hidari no yasai wa aka desu. Migi no yasai wa midori desu.
+    translation_zh_tw: 白飯是白色，左側蔬菜是紅色，右側蔬菜是綠色。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 弁当
+      romaji: bentō
+      reading: べんとう
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 三つ
+      romaji: mittsu
+      reading: みっつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 色
+      romaji: iro
+      reading: いろ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: これでべんとうにみっつのいろがあります。
+    romaji: Kore de bentō ni mittsu no iro ga arimasu.
+    translation_zh_tw: 這樣便當裡就有三種顏色了。
+- id: s07
+  image: images/1101/s07.webp
+  visual_zh_tw: 米娜從上方看完便當，把蓋子拿到盒子上方。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Mina's compact apartment kitchen,
+    pale oak cabinetry, ivory counter and navy accents, morning window light at left. Only Mina on screen; she answers
+    an offscreen housemate. A rectangular cream bento box with three simple compartments. Cooked rice, red cherry
+    tomatoes and cooked green broccoli as specified, fully cooled before packing. A clean spoon and lid introduced
+    only in their shots. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan,
+    ivory top, navy trousers. Mina holds the one cream lid at an angle above the box, still revealing all three
+    colors before closing. Counter corner clearly in front of hips, wrist contact clear. Show only the stated cast.
+    Standing figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly
+    supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture never
+    intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent.
+    Full-bleed natural foreground. No captions, logos, or decorative text. The shot alone specifies visible props,
+    people, and moment; the general continuity context describes identity and palette. Use approved character and
+    location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank
+    subtitle bands.
+  continuity:
+    characters: *id001
+    location: kitchen
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Mina's compact apartment kitchen, pale oak cabinetry, ivory counter and navy accents, morning window light
+      at left. Only Mina on screen; she answers an offscreen housemate. A rectangular cream bento box with three
+      simple compartments. Cooked rice, red cherry tomatoes and cooked green broccoli as specified, fully cooled
+      before packing. A clean spoon and lid introduced only in their shots.
+    carry_over:
+    - 米娜從上方看完便當，把蓋子拿到盒子上方。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 箱
+      romaji: hako
+      reading: はこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 閉める
+      romaji: shimeru
+      reading: しめる
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 弁当
+      romaji: bentō
+      reading: べんとう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナははこをしめるまえに、べんとうのなかをみます。
+    romaji: Mina wa hako o shimeru mae ni, bentō no naka o mimasu.
+    translation_zh_tw: 米娜在蓋上盒子前再看一下便當裡面。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: 赤
+      romaji: Aka
+      reading: あか
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: はい、
+      romaji: Hai,
+      space_after: true
+    - text: できました。
+      romaji: dekimashita.
+    spoken: あかはひだりで、みどりはみぎです。はい、できました。
+    romaji: Aka wa hidari de, midori wa migi desu. Hai, dekimashita.
+    translation_zh_tw: 紅色在左，綠色在右。好，完成了。
+- id: s08
+  image: images/1101/s08.webp
+  visual_zh_tw: 她蓋好便當盒，小心拿起，準備帶出廚房。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Mina's compact apartment kitchen,
+    pale oak cabinetry, ivory counter and navy accents, morning window light at left. Only Mina on screen; she answers
+    an offscreen housemate. A rectangular cream bento box with three simple compartments. Cooked rice, red cherry
+    tomatoes and cooked green broccoli as specified, fully cooled before packing. A clean spoon and lid introduced
+    only in their shots. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan,
+    ivory top, navy trousers. Wide doorway view of Mina holding closed cream box horizontally with both hands, soles
+    on flat flooring; empty plates stay on counter in background. Show only the stated cast. Standing figures stand
+    with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text. The shot alone specifies visible props, people, and moment; the general
+    continuity context describes identity and palette. Use approved character and location references where applicable.
+    No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: kitchen
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Mina's compact apartment kitchen, pale oak cabinetry, ivory counter and navy accents, morning window light
+      at left. Only Mina on screen; she answers an offscreen housemate. A rectangular cream bento box with three
+      simple compartments. Cooked rice, red cherry tomatoes and cooked green broccoli as specified, fully cooled
+      before packing. A clean spoon and lid introduced only in their shots.
+    carry_over:
+    - 她蓋好便當盒，小心拿起，準備帶出廚房。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 弁当
+      romaji: bentō
+      reading: べんとう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 箱
+      romaji: hako
+      reading: はこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 閉めて、
+      romaji: shimete,
+      reading: しめて
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: ミナはべんとうのはこをしめて、ひだりとみぎのてでもちます。
+    romaji: Mina wa bentō no hako o shimete, hidari to migi no te de mochimasu.
+    translation_zh_tw: 米娜蓋上便當盒，用雙手拿著。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 昼
+      romaji: hiru
+      reading: ひる
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 箱
+      romaji: hako
+      reading: はこ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開ける
+      romaji: akeru
+      reading: あける
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: ご飯
+      romaji: gohan
+      reading: ごはん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 野菜
+      romaji: yasai
+      reading: やさい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 色
+      romaji: iro
+      reading: いろ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: きょうのひるにはこをあけると、しろいごはんとこのやさいのいろがみえます。
+    romaji: Kyō no hiru ni hako o akeru to, shiroi gohan to kono yasai no iro ga miemasu.
+    translation_zh_tw: 今天中午打開盒子時，就會看到白飯與這些蔬菜的顏色。

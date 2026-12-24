@@ -1,0 +1,1182 @@
+schema_version: 3
+id: '1165'
+batch: batch-0117
+level: 0D
+slug: nagai-rosen-mijikai-rosen
+title: 長い 路線と 短い 路線
+summary_zh_tw: 站務員比較兩條都到車站的路線，透過繞路與直達的地圖特徵，幫趕時間的旅客選車。
+speakers:
+- narrator
+vocabulary:
+- surface: バス
+  reading: バス
+  lemma: バス
+  romaji: basu
+  spans:
+  - text: バス
+    romaji: basu
+  translation_zh_tw: 公車
+  scene_id: s01
+- surface: 路線
+  reading: ろせん
+  lemma: 路線
+  romaji: rosen
+  spans:
+  - text: 路線
+    romaji: rosen
+    reading: ろせん
+  translation_zh_tw: 路線
+  scene_id: s02
+- surface: 地図
+  reading: ちず
+  lemma: 地図
+  romaji: chizu
+  spans:
+  - text: 地図
+    romaji: chizu
+    reading: ちず
+  translation_zh_tw: 地圖
+  scene_id: s01
+- surface: 聞きます
+  reading: ききます
+  lemma: 聞く
+  romaji: kikimasu
+  spans:
+  - text: 聞きます
+    romaji: kikimasu
+    reading: ききます
+  translation_zh_tw: 聽、詢問
+  scene_id: s03
+lexical_exceptions:
+- lemma: 乗り場
+  reason: 在候車區用位置與顏色辨認公車乘車處。
+  supporting_scene_ids:
+  - s01
+- lemma: 係
+  reason: 站務員在服務桌前指引旅客。
+  supporting_scene_ids:
+  - s01
+  - s04
+  - s06
+  - s08
+- lemma: 台
+  reason: 以實際支撐物件的台面呈現。
+  supporting_scene_ids:
+  - s01
+  - s07
+  - s08
+- lemma: 黄色い
+  reason: 黃色公車、圖示或路線顯示顏色。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s05
+  - s06
+  - s07
+- lemma: 曲がる
+  reason: 地圖上的線有可見彎曲。
+  supporting_scene_ids:
+  - s02
+- lemma: 通る
+  reason: 以地圖上的移動路線及實際經過的位置呈現。
+  supporting_scene_ids:
+  - s02
+- lemma: まっすぐ
+  reason: 直線與繞行曲線在地圖上對比。
+  supporting_scene_ids:
+  - s04
+scenes:
+- id: s01
+  image: images/1165/s01.webp
+  visual_zh_tw: 站務員在資訊台前整理兩條路線的小圖。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+    mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional Japanese bus
+    terminal with flat pedestrian paving, covered waiting shelters, a route-map information stand and physically
+    separated stationary bus bays. Unbranded ordinary city buses. Map shows a straight ochre route to railway station
+    and curved blue route visiting park before the same station. Ticket-free information assistance only. Ochre
+    and blue buses are stationary at separate bays only in final scenes. The following shot alone determines the
+    current visible cast and prop state. No later clues or extra items. morning information desk. The employee is
+    a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron, dark trousers and
+    practical shoes. Employee standing beside desk, two separate route leaflets laid flat, one ochre and one blue.
+    Frame whole grounded standing legs and feet on a clear floor or pavement, supported seated bodies, physically
+    connected natural hands and joints. Any intentional occlusion is ordinary foreground depth with clear body outlines;
+    never intersect limbs with floors or furniture. Keep all learning objects and faces above lower 20 percent.
+    No additional people, logos, captions, decorative or overlay writing, watermarks, borders.
+  continuity:
+    characters:
+    - clerk
+    location: fictional Japanese bus terminal
+    time: morning information desk
+    character_details:
+    - The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron,
+      dark trousers and practical shoes.
+    location_details:
+    - A modest fictional Japanese bus terminal with flat pedestrian paving, covered waiting shelters, a route-map
+      information stand and physically separated stationary bus bays. Unbranded ordinary city buses.
+    - Map shows a straight ochre route to railway station and curved blue route visiting park before the same station.
+      Ticket-free information assistance only. Ochre and blue buses are stationary at separate bays only in final
+      scenes.
+    carry_over:
+    - Employee standing beside desk, two separate route leaflets laid flat, one ochre and one blue.
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: バス
+      romaji: Basu
+      space_after: true
+    - text: 乗り場
+      romaji: noriba
+      reading: のりば
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 聞く
+      romaji: kiku
+      reading: きく
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: バスのりばに、バスのことをきくところがあります。
+    romaji: Basu noriba ni, basu no koto o kiku tokoro ga arimasu.
+    translation_zh_tw: 公車總站有能詢問公車資訊的地方。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 係
+      romaji: Kakari
+      reading: かかり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 今日
+      romaji: kyō
+      reading: きょう
+      space_after: true
+    - text: も、
+      romaji: mo,
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 台
+      romaji: dai
+      reading: だい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置いて
+      romaji: oite
+      reading: おいて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: かかりのひとはきょうも、ちいさいちずをだいのうえにおいています。
+    romaji: Kakari no hito wa kyō mo, chiisai chizu o dai no ue ni oite imasu.
+    translation_zh_tw: 服務人員今天也在台面上放著小地圖。
+- id: s02
+  image: images/1165/s02.webp
+  visual_zh_tw: 站務員檢查黃色短線與藍色長線的終點。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+    mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional Japanese bus
+    terminal with flat pedestrian paving, covered waiting shelters, a route-map information stand and physically
+    separated stationary bus bays. Unbranded ordinary city buses. Map shows a straight ochre route to railway station
+    and curved blue route visiting park before the same station. Ticket-free information assistance only. Ochre
+    and blue buses are stationary at separate bays only in final scenes. The following shot alone determines the
+    current visible cast and prop state. No later clues or extra items. same morning comparing routes. The employee
+    is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron, dark trousers
+    and practical shoes. Close medium side view, two papers on raised table, straight ochre and curved blue line
+    end at train icon. Frame whole grounded standing legs and feet on a clear floor or pavement, supported seated
+    bodies, physically connected natural hands and joints. Any intentional occlusion is ordinary foreground depth
+    with clear body outlines; never intersect limbs with floors or furniture. Keep all learning objects and faces
+    above lower 20 percent. No additional people, logos, captions, decorative or overlay writing, watermarks, borders.
+  continuity:
+    characters:
+    - clerk
+    location: fictional Japanese bus terminal
+    time: same morning comparing routes
+    character_details:
+    - The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron,
+      dark trousers and practical shoes.
+    location_details:
+    - A modest fictional Japanese bus terminal with flat pedestrian paving, covered waiting shelters, a route-map
+      information stand and physically separated stationary bus bays. Unbranded ordinary city buses.
+    - Map shows a straight ochre route to railway station and curved blue route visiting park before the same station.
+      Ticket-free information assistance only. Ochre and blue buses are stationary at separate bays only in final
+      scenes.
+    carry_over:
+    - Close medium side view, two papers on raised table, straight ochre and curved blue line end at train icon.
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 黄色い
+      romaji: Kiiroi
+      reading: きいろい
+      space_after: true
+    - text: 路線
+      romaji: rosen
+      reading: ろせん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 路線
+      romaji: rosen
+      reading: ろせん
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: どちら
+      romaji: dochira
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 行って
+      romaji: itte
+      reading: いって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: きいろいろせんとあおいろせんは、どちらもおなじえきまでいっています。
+    romaji: Kiiroi rosen to aoi rosen wa, dochira mo onaji eki made itte imasu.
+    translation_zh_tw: 黃色與藍色路線都到同一個車站。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: でも、
+      romaji: Demo,
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 通って
+      romaji: tōtte
+      reading: とおって
+      space_after: true
+    - text: 曲がって
+      romaji: magatte
+      reading: まがって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: でも、あおいせんはこうえんのそばをとおってまがっています。
+    romaji: Demo, aoi sen wa kōen no soba o tōtte magatte imasu.
+    translation_zh_tw: 不過，藍線會經過公園旁並轉彎。
+- id: s03
+  image: images/1165/s03.webp
+  visual_zh_tw: 旅客拿著小地圖到資訊台旁發問。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+    mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional Japanese bus
+    terminal with flat pedestrian paving, covered waiting shelters, a route-map information stand and physically
+    separated stationary bus bays. Unbranded ordinary city buses. Map shows a straight ochre route to railway station
+    and curved blue route visiting park before the same station. Ticket-free information assistance only. Ochre
+    and blue buses are stationary at separate bays only in final scenes. The following shot alone determines the
+    current visible cast and prop state. No later clues or extra items. same morning visitor arrives. The employee
+    is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron, dark trousers
+    and practical shoes. The visitor is a Japanese woman in her forties with chin-length black hair, a moss-green
+    jacket and beige trousers. Visitor approaches employee from clear aisle with one folded plain leaflet, neither
+    behind counter. Frame whole grounded standing legs and feet on a clear floor or pavement, supported seated bodies,
+    physically connected natural hands and joints. Any intentional occlusion is ordinary foreground depth with clear
+    body outlines; never intersect limbs with floors or furniture. Keep all learning objects and faces above lower
+    20 percent. No additional people, logos, captions, decorative or overlay writing, watermarks, borders.
+  continuity:
+    characters:
+    - clerk
+    - visitor
+    location: fictional Japanese bus terminal
+    time: same morning visitor arrives
+    character_details:
+    - The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron,
+      dark trousers and practical shoes.
+    - The visitor is a Japanese woman in her forties with chin-length black hair, a moss-green jacket and beige
+      trousers.
+    location_details:
+    - A modest fictional Japanese bus terminal with flat pedestrian paving, covered waiting shelters, a route-map
+      information stand and physically separated stationary bus bays. Unbranded ordinary city buses.
+    - Map shows a straight ochre route to railway station and curved blue route visiting park before the same station.
+      Ticket-free information assistance only. Ochre and blue buses are stationary at separate bays only in final
+      scenes.
+    carry_over:
+    - Visitor approaches employee from clear aisle with one folded plain leaflet, neither behind counter.
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 人
+      romaji: Hito
+      reading: ひと
+      space_after: true
+    - text: が、
+      romaji: ga,
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行く
+      romaji: iku
+      reading: いく
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 聞きます。
+      romaji: kikimasu.
+      reading: ききます
+    spoken: ひとが、えきのほうへいくバスのことをききます。
+    romaji: Hito ga, eki no hō e iku basu no koto o kikimasu.
+    translation_zh_tw: 一位旅客詢問往車站方向的公車。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: その
+      romaji: Sono
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 早く
+      romaji: hayaku
+      reading: はやく
+      space_after: true
+    - text: 行きたい
+      romaji: ikitai
+      reading: いきたい
+      space_after: true
+    - text: ので、
+      romaji: node,
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: そのひとはえきへはやくいきたいので、ふたつのちずをみています。
+    romaji: Sono hito wa eki e hayaku ikitai node, futatsu no chizu o mite imasu.
+    translation_zh_tw: 她想早點到車站，因此正看兩張地圖。
+- id: s04
+  image: images/1165/s04.webp
+  visual_zh_tw: 站務員用手指指出黃色路線，旅客看相同終點。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+    mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional Japanese bus
+    terminal with flat pedestrian paving, covered waiting shelters, a route-map information stand and physically
+    separated stationary bus bays. Unbranded ordinary city buses. Map shows a straight ochre route to railway station
+    and curved blue route visiting park before the same station. Ticket-free information assistance only. Ochre
+    and blue buses are stationary at separate bays only in final scenes. The following shot alone determines the
+    current visible cast and prop state. No later clues or extra items. same morning straight line shown. The employee
+    is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron, dark trousers
+    and practical shoes. The visitor is a Japanese woman in her forties with chin-length black hair, a moss-green
+    jacket and beige trousers. Employee indicates ochre straight route running directly to train icon; visitor stands
+    opposite corner. Frame whole grounded standing legs and feet on a clear floor or pavement, supported seated
+    bodies, physically connected natural hands and joints. Any intentional occlusion is ordinary foreground depth
+    with clear body outlines; never intersect limbs with floors or furniture. Keep all learning objects and faces
+    above lower 20 percent. No additional people, logos, captions, decorative or overlay writing, watermarks, borders.
+  continuity:
+    characters:
+    - clerk
+    - visitor
+    location: fictional Japanese bus terminal
+    time: same morning straight line shown
+    character_details:
+    - The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron,
+      dark trousers and practical shoes.
+    - The visitor is a Japanese woman in her forties with chin-length black hair, a moss-green jacket and beige
+      trousers.
+    location_details:
+    - A modest fictional Japanese bus terminal with flat pedestrian paving, covered waiting shelters, a route-map
+      information stand and physically separated stationary bus bays. Unbranded ordinary city buses.
+    - Map shows a straight ochre route to railway station and curved blue route visiting park before the same station.
+      Ticket-free information assistance only. Ochre and blue buses are stationary at separate bays only in final
+      scenes.
+    carry_over:
+    - Employee indicates ochre straight route running directly to train icon; visitor stands opposite corner.
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 係
+      romaji: Kakari
+      reading: かかり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まず、
+      romaji: mazu,
+      space_after: true
+    - text: 短い
+      romaji: mijikai
+      reading: みじかい
+      space_after: true
+    - text: 黄色い
+      romaji: kiiroi
+      reading: きいろい
+      space_after: true
+    - text: 路線
+      romaji: rosen
+      reading: ろせん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 出して
+      romaji: dashite
+      reading: だして
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: かかりのひとはまず、みじかいきいろいろせんのちずをだしています。
+    romaji: Kakari no hito wa mazu, mijikai kiiroi rosen no chizu o dashite imasu.
+    translation_zh_tw: 服務人員先拿出黃色短路線圖。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 黄色い
+      romaji: Kiiroi
+      reading: きいろい
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: まっすぐ
+      romaji: massugu
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 駅
+      romaji: Eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: きいろいせんはえきまでまっすぐです。えきのえもあります。
+    romaji: Kiiroi sen wa eki made massugu desu. Eki no e mo arimasu.
+    translation_zh_tw: 黃線一路直達車站。還有車站圖案。
+- id: s05
+  image: images/1165/s05.webp
+  visual_zh_tw: 站務員指藍色路線繞過公園的曲線。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+    mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional Japanese bus
+    terminal with flat pedestrian paving, covered waiting shelters, a route-map information stand and physically
+    separated stationary bus bays. Unbranded ordinary city buses. Map shows a straight ochre route to railway station
+    and curved blue route visiting park before the same station. Ticket-free information assistance only. Ochre
+    and blue buses are stationary at separate bays only in final scenes. The following shot alone determines the
+    current visible cast and prop state. No later clues or extra items. same morning longer line shown. The employee
+    is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron, dark trousers
+    and practical shoes. The visitor is a Japanese woman in her forties with chin-length black hair, a moss-green
+    jacket and beige trousers. Blue leaflet beside yellow one, forefinger near park detour, both clearly distinct
+    endpoints. Frame whole grounded standing legs and feet on a clear floor or pavement, supported seated bodies,
+    physically connected natural hands and joints. Any intentional occlusion is ordinary foreground depth with clear
+    body outlines; never intersect limbs with floors or furniture. Keep all learning objects and faces above lower
+    20 percent. No additional people, logos, captions, decorative or overlay writing, watermarks, borders.
+  continuity:
+    characters:
+    - clerk
+    - visitor
+    location: fictional Japanese bus terminal
+    time: same morning longer line shown
+    character_details:
+    - The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron,
+      dark trousers and practical shoes.
+    - The visitor is a Japanese woman in her forties with chin-length black hair, a moss-green jacket and beige
+      trousers.
+    location_details:
+    - A modest fictional Japanese bus terminal with flat pedestrian paving, covered waiting shelters, a route-map
+      information stand and physically separated stationary bus bays. Unbranded ordinary city buses.
+    - Map shows a straight ochre route to railway station and curved blue route visiting park before the same station.
+      Ticket-free information assistance only. Ochre and blue buses are stationary at separate bays only in final
+      scenes.
+    carry_over:
+    - Blue leaflet beside yellow one, forefinger near park detour, both clearly distinct endpoints.
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: そして
+      romaji: Soshite
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見せます。
+      romaji: misemasu.
+      reading: みせます
+      space_after: true
+    - text: 青い
+      romaji: Aoi
+      reading: あおい
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行って
+      romaji: itte
+      reading: いって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: そしてあおいちずもみせます。あおいせんはこうえんのほうへいっています。
+    romaji: Soshite aoi chizu mo misemasu. Aoi sen wa kōen no hō e itte imasu.
+    translation_zh_tw: 然後也給旅客看藍色地圖。藍線往公園方向延伸。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 黄色い
+      romaji: Kiiroi
+      reading: きいろい
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: より
+      romaji: yori
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 線
+      romaji: sen
+      reading: せん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: きいろいせんよりながいです。ふたりはふたつのせんをみています。
+    romaji: Kiiroi sen yori nagai desu. Futari wa futatsu no sen o mite imasu.
+    translation_zh_tw: 比黃線長。兩人正看著這兩條線。
+- id: s06
+  image: images/1165/s06.webp
+  visual_zh_tw: 旅客拿起黃色小圖確認，站務員點頭。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+    mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional Japanese bus
+    terminal with flat pedestrian paving, covered waiting shelters, a route-map information stand and physically
+    separated stationary bus bays. Unbranded ordinary city buses. Map shows a straight ochre route to railway station
+    and curved blue route visiting park before the same station. Ticket-free information assistance only. Ochre
+    and blue buses are stationary at separate bays only in final scenes. The following shot alone determines the
+    current visible cast and prop state. No later clues or extra items. same morning visitor selects shorter route.
+    The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron,
+    dark trousers and practical shoes. The visitor is a Japanese woman in her forties with chin-length black hair,
+    a moss-green jacket and beige trousers. Visitor holds only yellow route leaflet and employee nods, blue leaflet
+    stays supported on table. Frame whole grounded standing legs and feet on a clear floor or pavement, supported
+    seated bodies, physically connected natural hands and joints. Any intentional occlusion is ordinary foreground
+    depth with clear body outlines; never intersect limbs with floors or furniture. Keep all learning objects and
+    faces above lower 20 percent. No additional people, logos, captions, decorative or overlay writing, watermarks,
+    borders.
+  continuity:
+    characters:
+    - clerk
+    - visitor
+    location: fictional Japanese bus terminal
+    time: same morning visitor selects shorter route
+    character_details:
+    - The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron,
+      dark trousers and practical shoes.
+    - The visitor is a Japanese woman in her forties with chin-length black hair, a moss-green jacket and beige
+      trousers.
+    location_details:
+    - A modest fictional Japanese bus terminal with flat pedestrian paving, covered waiting shelters, a route-map
+      information stand and physically separated stationary bus bays. Unbranded ordinary city buses.
+    - Map shows a straight ochre route to railway station and curved blue route visiting park before the same station.
+      Ticket-free information assistance only. Ochre and blue buses are stationary at separate bays only in final
+      scenes.
+    carry_over:
+    - Visitor holds only yellow route leaflet and employee nods, blue leaflet stays supported on table.
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: その
+      romaji: Sono
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 早く
+      romaji: hayaku
+      reading: はやく
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きたい
+      romaji: ikitai
+      reading: いきたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 黄色い
+      romaji: Kiiroi
+      reading: きいろい
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取ります。
+      romaji: torimasu.
+      reading: とります
+    spoken: そのひとははやくえきへいきたいです。きいろいちずをとります。
+    romaji: Sono hito wa hayaku eki e ikitai desu. Kiiroi chizu o torimasu.
+    translation_zh_tw: 旅客想早點到車站，拿起黃色公車地圖。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 係
+      romaji: Kakari
+      reading: かかり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 黄色い
+      romaji: kiiroi
+      reading: きいろい
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来る
+      romaji: kuru
+      reading: くる
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 教えて
+      romaji: oshiete
+      reading: おしえて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: かかりのひとはきいろいバスがくるところをおしえています。
+    romaji: Kakari no hito wa kiiroi basu ga kuru tokoro o oshiete imasu.
+    translation_zh_tw: 服務人員正用手指指出黃色公車的乘車處。
+- id: s07
+  image: images/1165/s07.webp
+  visual_zh_tw: 兩站位各有一台公車停妥，旅客站在黃車乘車處。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+    mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional Japanese bus
+    terminal with flat pedestrian paving, covered waiting shelters, a route-map information stand and physically
+    separated stationary bus bays. Unbranded ordinary city buses. Map shows a straight ochre route to railway station
+    and curved blue route visiting park before the same station. Ticket-free information assistance only. Ochre
+    and blue buses are stationary at separate bays only in final scenes. The following shot alone determines the
+    current visible cast and prop state. No later clues or extra items. same morning at bay entrance. The employee
+    is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron, dark trousers
+    and practical shoes. The visitor is a Japanese woman in her forties with chin-length black hair, a moss-green
+    jacket and beige trousers. Both buses stopped in respective colored bays. Visitor and employee stand on wide
+    pedestrian sidewalk near yellow bay. Frame whole grounded standing legs and feet on a clear floor or pavement,
+    supported seated bodies, physically connected natural hands and joints. Any intentional occlusion is ordinary
+    foreground depth with clear body outlines; never intersect limbs with floors or furniture. Keep all learning
+    objects and faces above lower 20 percent. No additional people, logos, captions, decorative or overlay writing,
+    watermarks, borders.
+  continuity:
+    characters:
+    - clerk
+    - visitor
+    location: fictional Japanese bus terminal
+    time: same morning at bay entrance
+    character_details:
+    - The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron,
+      dark trousers and practical shoes.
+    - The visitor is a Japanese woman in her forties with chin-length black hair, a moss-green jacket and beige
+      trousers.
+    location_details:
+    - A modest fictional Japanese bus terminal with flat pedestrian paving, covered waiting shelters, a route-map
+      information stand and physically separated stationary bus bays. Unbranded ordinary city buses.
+    - Map shows a straight ochre route to railway station and curved blue route visiting park before the same station.
+      Ticket-free information assistance only. Ochre and blue buses are stationary at separate bays only in final
+      scenes.
+    carry_over:
+    - Both buses stopped in respective colored bays. Visitor and employee stand on wide pedestrian sidewalk near
+      yellow bay.
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: バス
+      romaji: Basu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二台
+      romaji: nidai
+      reading: にだい
+      space_after: true
+    - text: 来て
+      romaji: kite
+      reading: きて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+      space_after: true
+    - text: 黄色い
+      romaji: Kiiroi
+      reading: きいろい
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 止まって
+      romaji: tomatte
+      reading: とまって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: バスがにだいきています。きいろいバスはみぎにとまっています。
+    romaji: Basu ga nidai kite imasu. Kiiroi basu wa migi ni tomatte imasu.
+    translation_zh_tw: 兩輛公車已經來了。黃色公車停在右邊。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: その
+      romaji: Sono
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 黄色い
+      romaji: kiiroi
+      reading: きいろい
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 歩いて
+      romaji: aruite
+      reading: あるいて
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: そのひとはきいろいちずをもって、みぎのほうへあるいていきます。
+    romaji: Sono hito wa kiiroi chizu o motte, migi no hō e aruite ikimasu.
+    translation_zh_tw: 旅客拿著黃色地圖，往右邊走去。
+- id: s08
+  image: images/1165/s08.webp
+  visual_zh_tw: 站務員回資訊台，把藍黃兩種圖重新整理好。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, soft natural palette, subtle paper grain,
+    mature simplified adult proportions, clear readable action, landscape 16:9. A modest fictional Japanese bus
+    terminal with flat pedestrian paving, covered waiting shelters, a route-map information stand and physically
+    separated stationary bus bays. Unbranded ordinary city buses. Map shows a straight ochre route to railway station
+    and curved blue route visiting park before the same station. Ticket-free information assistance only. Ochre
+    and blue buses are stationary at separate bays only in final scenes. The following shot alone determines the
+    current visible cast and prop state. No later clues or extra items. later information desk. The employee is
+    a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron, dark trousers and
+    practical shoes. Employee alone at information table, two remaining sample leaflets placed back into separate
+    slots. Frame whole grounded standing legs and feet on a clear floor or pavement, supported seated bodies, physically
+    connected natural hands and joints. Any intentional occlusion is ordinary foreground depth with clear body outlines;
+    never intersect limbs with floors or furniture. Keep all learning objects and faces above lower 20 percent.
+    No additional people, logos, captions, decorative or overlay writing, watermarks, borders.
+  continuity:
+    characters:
+    - clerk
+    location: fictional Japanese bus terminal
+    time: later information desk
+    character_details:
+    - The employee is a Japanese woman in her thirties with a dark low ponytail, ivory shirt, muted russet apron,
+      dark trousers and practical shoes.
+    location_details:
+    - A modest fictional Japanese bus terminal with flat pedestrian paving, covered waiting shelters, a route-map
+      information stand and physically separated stationary bus bays. Unbranded ordinary city buses.
+    - Map shows a straight ochre route to railway station and curved blue route visiting park before the same station.
+      Ticket-free information assistance only. Ochre and blue buses are stationary at separate bays only in final
+      scenes.
+    carry_over:
+    - Employee alone at information table, two remaining sample leaflets placed back into separate slots.
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 係
+      romaji: Kakari
+      reading: かかり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 台
+      romaji: dai
+      reading: だい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 戻って、
+      romaji: modotte,
+      reading: もどって
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 並べて
+      romaji: narabete
+      reading: ならべて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: かかりのひとはだいのところへもどって、ふたつのちずをならべています。
+    romaji: Kakari no hito wa dai no tokoro e modotte, futatsu no chizu o narabete imasu.
+    translation_zh_tw: 服務人員回到台子旁，把兩張地圖並排放好。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 次
+      romaji: Tsugi
+      reading: つぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来る
+      romaji: kuru
+      reading: くる
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: も、
+      romaji: mo,
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 路線
+      romaji: rosen
+      reading: ろせん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: バス
+      romaji: basu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選ぶ
+      romaji: erabu
+      reading: えらぶ
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます。
+      romaji: dekimasu.
+    spoken: つぎにくるひとも、ふたつのろせんをみてからバスをえらぶことができます。
+    romaji: Tsugi ni kuru hito mo, futatsu no rosen o mite kara basu o erabu koto ga dekimasu.
+    translation_zh_tw: 下一位旅客也可以看過兩條路線再選公車。
