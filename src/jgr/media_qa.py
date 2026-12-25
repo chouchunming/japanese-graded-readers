@@ -31,6 +31,7 @@ from jgr.text_render import (
     render_scene_frame,
 )
 from jgr.timeline import Timeline, TimelineCue
+from jgr.validation import beginner_level_requires_romaji
 from jgr.video import VideoBuild, cue_key, plan_frame_spans, timeline_sha256
 from jgr.vocabulary_render import CardState, render_vocabulary_card, render_vocabulary_intro
 
@@ -449,7 +450,8 @@ def _validate_canonical_frames(
                         output_path=output_path,
                         font_bundle=evidence.font_bundle,
                         profile=profile,
-                        show_romaji=evidence.book.level.casefold() != "start",
+                        show_romaji=beginner_level_requires_romaji(evidence.book.level),
+                        picture_first=evidence.book.level.casefold() == "start",
                     )
                 elif cue.kind == "listening_story_line":
                     _, illustration = illustration_for(cue.scene_id)

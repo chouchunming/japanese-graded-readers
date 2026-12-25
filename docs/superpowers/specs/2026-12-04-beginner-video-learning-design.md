@@ -6,7 +6,7 @@
 
 **首批範圍：** `batch-0001` 的十本 Level 0A 讀本
 
-**長期適用範圍：** Level 0A–1D 的初級讀本
+**長期適用範圍：** Level Start 與 Level 0A–1D 的初級讀本（2026-12-25 補充 Level Start）
 
 ## 1. 目的
 
@@ -21,7 +21,7 @@
 - 第一遍速度為 `0.88`，第二遍速度為 `0.96`。
 - 每本預設教五個單字，允許四至六個。
 - 單字卡先顯示圖片、日文、讀音及羅馬字，先播放日文；等待約兩秒後才顯示繁中並重播日文。
-- Level 0A–1D 定義為初級，正文與單字顯示赫本式羅馬字；Level 2 起預設不顯示羅馬字。
+- Level Start 與 Level 0A–1D 定義為初級，導讀正文與單字顯示赫本式羅馬字；Level 2 起預設不顯示羅馬字。
 - 製作名單固定標示 `企画・制作：Vincent Chou／Japanese Graded Readers` 與 `音声：VOICEVOX Nemo`。
 - 既有 `v3` 影片、manifest 證據及雜湊不可覆寫。新版輸出使用 `v4`；若同一路徑已有不同雜湊，必須停止，而不是覆寫。
 
@@ -70,7 +70,7 @@
 
 ### 4.1 顯示範圍
 
-- Level 0A–1D：第一遍故事正文與單字卡必須顯示羅馬字。
+- Level Start 與 Level 0A–1D：第一遍故事正文與單字卡必須顯示羅馬字。Level Start 導讀畫面完整保留插圖，文字排列在圖片下方。
 - Level 2 起：renderer 預設不顯示羅馬字；漢字振假名依該級別規則保留或逐步移除。
 - 第二遍故事、封面、轉場及製作名單不顯示羅馬字。
 
@@ -174,7 +174,7 @@ vocabulary:
 - `surface` 是卡面顯示詞形。
 - `reading`、`romaji`、`lemma` 與 `translation_zh_tw` 均不可空白。
 - `scene_id` 必須指向同一本書的既有場景；卡面重用該場景插圖。
-- Level 0A–1D 的每個故事 line 都必須有 `romaji`。
+- Level Start 與 Level 0A–1D 的每個故事 line 都必須有 `romaji`。
 - schema 升級必須提供完整 migration 與 drift 檢查，不能讓舊 schema 靜默通過後產生缺字成品。
 
 ### 7.2 時間軸
@@ -206,7 +206,7 @@ vocabulary:
 
 以下任一狀況都必須 fail closed，不產生可發布成品或推進 manifest 狀態：
 
-- Level 0A–1D 的故事 line 缺少日文或羅馬字，或任何含漢字的 span 缺少振假名。
+- Level Start 與 Level 0A–1D 的故事 line 缺少日文或羅馬字，或任何含漢字的 span 缺少振假名。
 - 羅馬字空白、含不允許格式，或與人工核准內容產生 drift。
 - 單字少於四個、多於六個、lemma 重複、欄位缺漏或指向不存在的場景。
 - prompt cue／frame 在揭示時間前含有繁中翻譯。

@@ -39,8 +39,9 @@ The current library contains Level 0A and 0B books. The Level 1–4 documents de
 
 ## Beginner learning flow
 
-The planned Level 0–1 beginner contract uses reviewed Modified Hepburn romaji in the guided story
-and vocabulary cards. Level 2 and above omit romaji by default. Each book segment follows this order:
+The beginner contract includes Level Start and Levels 0–1. Use reviewed Modified Hepburn romaji
+in the guided story and vocabulary cards. Level Start guided frames retain the full illustration
+above the aligned text. Level 2 and above omit romaji by default. Each book segment follows this order:
 
 1. 3-second cover with level, book number, Japanese title, and the main illustration.
 2. Guided full story at `speedScale: 0.88`, with illustration and aligned units whose Japanese,

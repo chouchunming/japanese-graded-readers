@@ -16,9 +16,12 @@ from test_curriculum_render import write_valid_project
 from typer.testing import CliRunner
 
 from jgr.cli import app
+from jgr.io import load_book
 from jgr.manifest import sha256_file
+from jgr.media_config import FontBundle, load_video_profile
 from jgr.models import BuildManifest, BuildState
 from jgr.nemo import NemoSpeaker
+from jgr.text_render import render_scene_frame
 from jgr.youtube_bundle import YouTubeBundleResult
 
 runner = CliRunner()
@@ -285,6 +288,28 @@ def test_render_scene_command_writes_a_ruby_frame(tmp_path: Path) -> None:
     output = tmp_path / payload["path"]
     with Image.open(output) as rendered:
         assert rendered.size == (1920, 1080)
+
+
+def test_render_scene_command_includes_level_start_romaji(tmp_path: Path) -> None:
+    book_dir = PROJECT_ROOT / "books/level-start/batch-s0001/S0001-ohayo-gozaimasu"
+    book = load_book(book_dir / "book.yaml")
+    scene = book.scenes[0]
+    source = tmp_path / scene.image
+    source.parent.mkdir(parents=True)
+    Image.new("RGB", (1920, 1080), "#89A9C2").save(source, format="WEBP")
+    expected = render_scene_frame(
+        scene, active_line_id=scene.lines[0].id, illustration_path=source,
+        output_path=tmp_path / "expected.png",
+        font_bundle=FontBundle.from_project_root(PROJECT_ROOT),
+        profile=load_video_profile(PROJECT_ROOT / "config/video.yaml"),
+        picture_first=True,
+    )
+    result = runner.invoke(
+        app, ["render", "scene", str(book_dir), scene.id, scene.lines[0].id,
+              "--artifact-root", str(tmp_path), "--project-root", str(PROJECT_ROOT), "--json"],
+    )
+    assert result.exit_code == 0, result.output
+    assert json.loads(result.stdout)["sha256"] == expected.sha256
 
 
 def test_media_build_emits_private_relative_json(

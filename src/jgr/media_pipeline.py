@@ -62,7 +62,7 @@ from jgr.text_render import (
     render_thumbnail,
 )
 from jgr.timeline import Timeline, TimelineCue, build_timeline
-from jgr.validation import validate_book
+from jgr.validation import beginner_level_requires_romaji, validate_book
 from jgr.video import VideoBuild, cue_key, install_rendered_artifact, render_book_video
 from jgr.vocabulary_render import render_vocabulary_card, render_vocabulary_intro
 
@@ -529,7 +529,8 @@ def _render_frame(
             output_path=output_path,
             font_bundle=font_bundle,
             profile=profile,
-            show_romaji=book.level.casefold() != "start",
+            show_romaji=beginner_level_requires_romaji(book.level),
+            picture_first=book.level.casefold() == "start",
         )
     elif cue.kind == "listening_transition":
         render_intermission(output_path=output_path, font_bundle=font_bundle, profile=profile)

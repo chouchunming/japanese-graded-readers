@@ -16,6 +16,8 @@ from PIL import Image, ImageDraw
 from jgr.io import load_book
 from jgr.manifest import sha256_file
 from jgr.media_config import FontBundle, load_video_profile
+from jgr.media_pipeline import _render_frame
+from jgr.media_qa import FinalQaEvidence, _validate_canonical_frames
 from jgr.models import BuildManifest, BuildState, TransitionEvidence
 from jgr.subtitles import render_srt
 from jgr.text_render import (
@@ -31,6 +33,62 @@ from jgr.video import render_book_video
 from jgr.vocabulary_render import render_vocabulary_card, render_vocabulary_intro
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
+
+def test_level_start_guided_frame_includes_romaji_and_preserves_the_picture(
+    tmp_path: Path,
+) -> None:
+    book = load_book(PROJECT_ROOT / "books/level-start/batch-s0001/S0001-ohayo-gozaimasu/book.yaml")
+    scene = book.scenes[0]
+    line = scene.lines[0]
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    fonts = FontBundle.from_project_root(PROJECT_ROOT)
+    source = tmp_path / "source.png"
+    picture = Image.new("RGB", (1920, 1080), "#89A9C2")
+    ImageDraw.Draw(picture).rectangle((0, 900, 1920, 1080), fill="#A04050")
+    picture.save(source)
+    shared = {
+        "active_line_id": line.id,
+        "illustration_path": source,
+        "font_bundle": fonts,
+        "profile": profile,
+    }
+    expected = render_scene_frame(
+        scene, output_path=tmp_path / "expected.png", picture_first=True, **shared,
+    )
+    assert expected.visible_text == tuple(
+        text for item in scene.lines for text in (item.display_text, item.romaji)
+    )
+    with Image.open(expected.path).convert("RGB") as frame:
+        assert frame.getpixel((960, 600)) == (160, 64, 80)
+
+    cue = TimelineCue(
+        kind="guided_story_line", pass_name="guided_story",
+        scene_id=scene.id, line_id=line.id, active_line_id=line.id,
+        start_ms=0, end_ms=1000,
+    )
+    output = tmp_path / "guided.png"
+    _render_frame(
+        book=book, cue=cue, illustration_paths={scene.image: source},
+        output_path=output, font_bundle=fonts, profile=profile,
+    )
+    assert sha256_file(output) == expected.sha256
+
+    evidence = FinalQaEvidence(
+        book=book, timeline=Timeline(book.id, (cue,), 1000), font_bundle=fonts,
+        illustration_paths={scene.image: source}, frame_paths={f"guided-story:{line.id}": output},
+        audio_paths={}, ja_subtitle_path=tmp_path / "ja.srt",
+        zh_tw_subtitle_path=tmp_path / "zh-TW.srt",
+        thumbnail_path=tmp_path / "thumbnail.jpg", credit_text=EXACT_CREDIT_TEXT,
+    )
+    assert _validate_canonical_frames(evidence, profile) == ()
+    old_frame = render_scene_frame(
+        scene, output_path=tmp_path / "old.png", show_romaji=False, **shared,
+    )
+    legacy_evidence = replace(evidence, frame_paths={f"guided-story:{line.id}": old_frame.path})
+    assert _validate_canonical_frames(legacy_evidence, profile) == (
+        f"frame does not match the canonical renderer: guided-story:{line.id}",
+    )
 
 
 def test_probe_media_reports_the_approved_synthetic_fixture(tmp_path: Path) -> None:

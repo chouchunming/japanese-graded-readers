@@ -60,6 +60,11 @@ separate deliverables. See the [library layout](content/library-layout.md) for b
 paths and the [Start plan](content/level-start-reader-plan.md) for why the same
 phrase recurs across different pictures.
 
+In the Japanese series, Level Start and Levels 0–1 display reviewed Modified Hepburn
+romaji below the Japanese units during the guided pass and vocabulary review.
+The Start layout preserves the entire illustration above the text. Verify the
+pronunciation aids in prepared and decoded frames before accepting a new compilation.
+
 ## Write and review one pilot
 
 1. **Define the first level.** Record the target locale, learner age and prior

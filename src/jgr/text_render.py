@@ -191,10 +191,17 @@ def render_scene_frame(
     font_bundle: FontBundle,
     profile: VideoProfile,
     show_romaji: bool = True,
+    picture_first: bool = False,
 ) -> RenderedImage:
     if active_line_id not in {line.id for line in scene.lines}:
         raise ValueError(f"Unknown active line for {scene.id}: {active_line_id}")
-    if show_romaji:
+    if picture_first or not show_romaji:
+        panel_top = 630 if show_romaji else 2 * profile.height // 3
+        picture_width = profile.width * panel_top // profile.height
+        picture = _fit_canvas(illustration_path, (picture_width, panel_top))
+        canvas = Image.new("RGBA", (profile.width, profile.height), "#FAF6EB")
+        canvas.alpha_composite(picture, ((profile.width - picture_width) // 2, 0))
+    else:
         canvas = _fit_canvas(illustration_path, (profile.width, profile.height))
         overlay = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
         panel_top = 640
@@ -203,12 +210,6 @@ def render_scene_frame(
             fill=(250, 246, 235, 238),
         )
         canvas = Image.alpha_composite(canvas, overlay)
-    else:
-        panel_top = 2 * profile.height // 3
-        picture_width = 2 * profile.width // 3
-        picture = _fit_canvas(illustration_path, (picture_width, panel_top))
-        canvas = Image.new("RGBA", (profile.width, profile.height), "#FAF6EB")
-        canvas.alpha_composite(picture, ((profile.width - picture_width) // 2, 0))
     draw = ImageDraw.Draw(canvas)
     if len(scene.lines) == 1:
         base_size, ruby_size, romaji_size = (48, 22, 20)

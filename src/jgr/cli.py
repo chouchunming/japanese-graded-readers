@@ -43,7 +43,7 @@ from jgr.nemo import (
     NemoError,
 )
 from jgr.text_render import render_scene_frame
-from jgr.validation import ValidationReport, validate_book
+from jgr.validation import ValidationReport, beginner_level_requires_romaji, validate_book
 from jgr.youtube_bundle import (
     YouTubeVisibility,
     build_youtube_bundle,
@@ -306,7 +306,8 @@ def render_scene_command(
         output_path=output_path,
         font_bundle=FontBundle.from_project_root(project_root),
         profile=load_video_profile(project_root / "config" / "video.yaml"),
-        show_romaji=book.level.casefold() != "start",
+        show_romaji=beginner_level_requires_romaji(book.level),
+        picture_first=book.level.casefold() == "start",
     )
     payload = {
         "book_id": book.id,

@@ -49,6 +49,11 @@ to another language.
   `books/level-*/batch-####/####-<slug>/` using the global IDs in the [library layout](docs/content/library-layout.md).
 - Level Start uses `books/level-start/batch-s####/S####-<slug>/` and the visual repetition pattern
   in the [Level Start plan](docs/content/level-start-reader-plan.md).
+- Level Start and Levels 0A–1D require reviewed Modified Hepburn romaji in the guided story
+  and vocabulary cards. Keep the entire picture visible in Level Start guided frames, with
+  romaji aligned below Japanese. Check the actual prepared and decoded frames before accepting
+  any new Level Start compilation, including resumed production. Reuse only guided frames
+  that satisfy this requirement.
 - After adding or updating books, export the affected batch and regenerate `books/README.md` and
   the numbered indexes with `uv run python scripts/update_book_index.py`.
 
