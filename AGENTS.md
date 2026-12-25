@@ -67,6 +67,9 @@ to another language.
   fails review. Correct the illustration or framing and inspect the resulting frames before release.
 - Keep compilation captions, chapter files, and verification records under
   `compilations/<collection-start>-<collection-end>/<episode-start>-<episode-end>/`.
+- The `ことば` / `kotoba` vocabulary introduction must last exactly two seconds per book,
+  as specified in `config/video.yaml`. Check the new compilation's cue durations and replan
+  older prepared timelines in a fresh production workspace before using them in future videos.
 - Before a code checkpoint, run locked install where relevant, Ruff, mypy, pytest, schema drift
   checks, and `git diff --check`, each under the macOS power-protection rule above.
 - Audio, video, GitHub, and YouTube state advances require the evidence required by the manifest;

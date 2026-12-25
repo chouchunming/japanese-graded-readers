@@ -49,7 +49,7 @@ above the aligned text. Level 2 and above omit romaji by default. Each book segm
 3. 2-second `もういちど　ききましょう` transition.
 4. Image-only full-story listening pass at `speedScale: 0.96`; no embedded Japanese, ruby, romaji,
    or Traditional Chinese appears on these frames.
-5. A 7-second `ことば` / `kotoba` introduction followed by four to six 7-second vocabulary
+5. A 2-second `ことば` / `kotoba` introduction followed by four to six 7-second vocabulary
    cards (five by default). Each card uses approximately 58% illustration and 42% text panel. The
    prompt shows progress, Japanese, reading, and romaji and plays the word once; Traditional Chinese
    appears only after that audio ends plus at least 2 seconds, then the same word plays again.

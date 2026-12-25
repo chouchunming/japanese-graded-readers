@@ -548,6 +548,12 @@ def validate_final_evidence(
     errors: list[str] = []
     if evidence.book.id != evidence.timeline.book_id:
         errors.append("book ID does not match QA timeline")
+    if any(
+        cue.kind == "vocabulary_intro"
+        and cue.end_ms - cue.start_ms != round(profile.vocabulary_intro_seconds * 1000)
+        for cue in evidence.timeline.cues
+    ):
+        errors.append("vocabulary introduction duration does not match the video profile")
     expected_frame_keys = tuple(cue_key(cue) for cue in evidence.timeline.cues)
     expected_frames = set(expected_frame_keys)
     if len(expected_frames) != len(expected_frame_keys):

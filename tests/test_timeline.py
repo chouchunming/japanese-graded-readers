@@ -205,20 +205,21 @@ def test_semantic_v4_timeline_is_millisecond_exact_and_monotonic() -> None:
         "vocabulary_reveal",
         "credit",
     ]
-    assert timeline.duration_ms == 57_000
+    assert timeline.duration_ms == 52_000
     assert timeline.cues[1].start_ms == 3_000
     assert timeline.cues[3].start_ms == 9_000
     assert timeline.cues[4].start_ms == 11_000
     assert timeline.cues[6].start_ms == 17_000
-    assert timeline.cues[7].start_ms == 24_000
-    assert timeline.cues[7].audio_start_ms == 24_250
-    assert timeline.cues[7].audio_end_ms == 25_250
-    assert timeline.cues[7].end_ms == 27_250
-    assert timeline.cues[8].start_ms == 27_250
-    assert timeline.cues[8].audio_start_ms == 27_500
-    assert timeline.cues[8].end_ms == 31_000
-    assert timeline.cues[-1].start_ms == 52_000
-    assert timeline.cues[-1].end_ms == 57_000
+    assert timeline.cues[6].end_ms == 19_000
+    assert timeline.cues[7].start_ms == 19_000
+    assert timeline.cues[7].audio_start_ms == 19_250
+    assert timeline.cues[7].audio_end_ms == 20_250
+    assert timeline.cues[7].end_ms == 22_250
+    assert timeline.cues[8].start_ms == 22_250
+    assert timeline.cues[8].audio_start_ms == 22_500
+    assert timeline.cues[8].end_ms == 26_000
+    assert timeline.cues[-1].start_ms == 47_000
+    assert timeline.cues[-1].end_ms == 52_000
     assert timeline.story_cues == (
         timeline.cues[1],
         timeline.cues[2],
@@ -263,7 +264,7 @@ def test_vocabulary_intro_rejects_audio_that_crosses_the_intro_card_boundary() -
     timeline_module = importlib.import_module("jgr.timeline")
     profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
     vocabulary_audio = vocabulary_audio_build()
-    overlong_intro = replace(vocabulary_audio.intro, duration_seconds=7.0)
+    overlong_intro = replace(vocabulary_audio.intro, duration_seconds=1.751)
 
     with pytest.raises(ValueError, match="intro audio cannot fit inside vocabulary intro card"):
         timeline_module.build_timeline(

@@ -64,6 +64,8 @@ In the Japanese series, Level Start and Levels 0–1 display reviewed Modified H
 romaji below the Japanese units during the guided pass and vocabulary review.
 The Start layout preserves the entire illustration above the text. Verify the
 pronunciation aids in prepared and decoded frames before accepting a new compilation.
+In the Japanese production profile, the `ことば` / `kotoba` vocabulary introduction
+lasts two seconds. Verify the cue duration when assembling a compilation.
 
 ## Write and review one pilot
 

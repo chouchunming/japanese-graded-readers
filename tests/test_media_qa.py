@@ -433,6 +433,17 @@ def test_final_evidence_rejects_noncanonical_semantic_states(tmp_path: Path) -> 
     assert audio_paths["vocabulary:01:prompt"] == audio_paths["vocabulary:01:reveal"]
     assert validate_final_evidence(evidence, profile) == ()
 
+    old_intro = replace(
+        timeline,
+        cues=tuple(
+            replace(cue, end_ms=cue.start_ms + 7000) if cue.kind == "vocabulary_intro" else cue
+            for cue in timeline.cues
+        ),
+    )
+    assert "vocabulary introduction duration does not match the video profile" in (
+        validate_final_evidence(replace(evidence, timeline=old_intro), profile)
+    )
+
     text_bearing_listening = replace(
         evidence,
         frame_paths={

@@ -18,7 +18,7 @@ APPROVED_VIDEO_PROFILE: dict[str, int | float | str] = {
     "cover_seconds": 3.0,
     "intermission_seconds": 2.0,
     "credit_seconds": 5.0,
-    "vocabulary_intro_seconds": 7.0,
+    "vocabulary_intro_seconds": 2.0,
     "vocabulary_card_seconds": 7.0,
     "vocabulary_answer_delay_seconds": 2.0,
     "vocabulary_audio_lead_seconds": 0.25,
