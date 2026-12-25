@@ -47,6 +47,9 @@ distance, continuity IDs and approved reference images.
 Inspect every full-resolution image, not just a filename. Confirm character identity, clothing,
 location geometry, visible meaning, object count, anatomy, forbidden text, 16:9 framing and subtitle
 safe area. A different hash at an already registered logical path is a collision, never an overwrite.
+Apply the [living illustration review checklist](illustration-review-checklist.md) to every scene
+and its rendered frames. Record each newly discovered defect category and its acceptance criteria
+in the checklist during the same review, then recheck relevant images in the current batch.
 
 ### Body placement and occlusion
 

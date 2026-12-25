@@ -134,9 +134,11 @@ a CLI flag.
   match the dialogue, and inspect caption and chapter timings. Confirm script
   consistency, legibility, clip boundaries and media rights. Keep a new
   version when an approved input or artifact changes.
-- Apply the [body placement and occlusion check](visual/style-bible.md#body-placement-and-occlusion)
-  to each full-resolution illustration and its rendered frames. Review how
-  people meet the floor and foreground objects before approving those images.
+- Apply the [living illustration review checklist](visual/illustration-review-checklist.md)
+  to each full-resolution illustration and its rendered frames. Check anatomy, body placement,
+  occlusion, object placement and function, and visual continuity. When a new type of defect
+  is discovered, add its acceptance criteria and an example to the checklist during that
+  review and recheck the relevant scenes.
 - For a series, make the first few readers before expanding the curriculum.
   Track repeated phrases and known vocabulary across books. If you make
   compilations, group books by theme and measured duration. This project

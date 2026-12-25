@@ -14,6 +14,9 @@ the first book, the review and production process, and what to adapt for another
 - [插圖備份狀態](books/illustrations-status.md) records the illustration coverage and links to
   the original-size WebP archive collection. Each book's `images/` directory contains the
   available browsing-size illustrations and their checksum records.
+- [插圖審查 Checklist](docs/visual/illustration-review-checklist.md) and
+  [影片修正待辦](reports/visual-corrections/README.md) record the visual review requirements and
+  outstanding video revisions.
 - [合輯總目錄](compilations/README.md) links to subtitles, chapter times, and verification records.
 - [各級資料路徑](docs/content/library-layout.md) describes the layout and planned book ranges for Levels 0–4.
 

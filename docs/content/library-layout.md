@@ -56,4 +56,10 @@ SHA-256、尺寸和可用性。下載 ZIP 後，將內容解壓到外部素材�
 備份經讀本原稿和註冊清單綁定的圖片；新合輯完成時也可用
 `--require-compilation` 只納入已通過成片審查的圖片。
 
+圖片修正時，將原尺寸素材註冊到新的版本化 URI，更新當前 `book.yaml`、分鏡、
+閱讀版及 `images/illustrations.json`。GitHub Releases 新增含修正版及同冊素材的校驗 ZIP。
+既有原尺寸素材及已產製影片的校驗紀錄保留為歷史證據，閱讀版沿用單幕的穩定瀏覽路徑。
+若影片稍後才修正，在 [插圖與影片修正待辦](../../reports/visual-corrections/README.md)
+註明原影片與新插圖的校驗值及待處理狀態。
+
 原稿審核通過後移入其單冊目錄。用 `jgr batch export` 產生同目錄的閱讀與製作檔，再用 `uv run python scripts/update_book_index.py` 更新查書入口。
