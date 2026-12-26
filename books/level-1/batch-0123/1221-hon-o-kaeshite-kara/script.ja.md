@@ -36,9 +36,9 @@
 
 *Ken wa hon o kaeshite, hon no tana no tokoro e ikimasu. Ōkii hon to chiisai hon ga takusan arimasu.*
 
-今日は（きょうは）青い（あおい）本（ほん）がすぐ見えます。（みえます）
+今日（きょう）は青い（あおい）本（ほん）がすぐ見えます。（みえます）
 
-*Kyōha aoi hon ga sugu miemasu.*
+*Kyō wa aoi hon ga sugu miemasu.*
 
 ## s05
 

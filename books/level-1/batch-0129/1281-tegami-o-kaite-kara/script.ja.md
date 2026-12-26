@@ -18,7 +18,7 @@
 
 右（みぎ）の手（て）にペンを持って、（もって）青い（あおい）紙（かみ）の上（うえ）に友達（ともだち）への手紙（てがみ）を書きます。（かきます）
 
-*Migi no te ni pen o motte, aoi kami no ue ni tomodachi heno tegami o kakimasu.*
+*Migi no te ni pen o motte, aoi kami no ue ni tomodachi e no tegami o kakimasu.*
 
 ## s03
 

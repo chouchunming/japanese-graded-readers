@@ -8,7 +8,7 @@
 
 中（なか）には友達（ともだち）への手紙（てがみ）と小さい（ちいさい）本（ほん）が入って（はいって）います。
 
-*Naka ni wa tomodachi heno tegami to chiisai hon ga haitte imasu.*
+*Naka ni wa tomodachi e no tegami to chiisai hon ga haitte imasu.*
 
 ## s02
 
@@ -18,7 +18,7 @@
 
 窓（まど）の外（そと）に赤い（あかい）ポストがあります。でもユキは赤い（あかい）ポストには入れません。（いれません）
 
-*Mado no soto ni akai posuto ga arimasu. Demo Yuki wa akai posuto niha iremasen.*
+*Mado no soto ni akai posuto ga arimasu. Demo Yuki wa akai posuto ni wa iremasen.*
 
 ## s03
 

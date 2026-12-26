@@ -28,7 +28,7 @@
 
 これは私（わたし）のしおりですね。
 
-*Koreha watashi no shiori desu ne.*
+*Kore wa watashi no shiori desu ne.*
 
 ## s04
 

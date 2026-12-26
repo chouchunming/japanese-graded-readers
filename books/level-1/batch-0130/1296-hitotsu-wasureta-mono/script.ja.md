@@ -24,7 +24,7 @@
 
 ミナは公園（こうえん）の方（ほう）ではなく、家（いえ）の方（ほう）に歩きます。（あるきます）家（いえ）はまだ近い（ちかい）です。
 
-*Mina wa kōen no hō deha naku, ie no hō ni arukimasu. Ie wa mada chikai desu.*
+*Mina wa kōen no hō de wa naku, ie no hō ni arukimasu. Ie wa mada chikai desu.*
 
 家（いえ）のドアの前（まえ）に来て、（きて）ドアを開けます。（あけます）
 

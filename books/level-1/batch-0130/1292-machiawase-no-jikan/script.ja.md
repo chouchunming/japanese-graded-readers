@@ -42,7 +42,7 @@
 
 今（いま）はまだ十二時（じゅうにじ）ではありません。ミナはこの時計（とけい）の前（まえ）に行きます。（いきます）
 
-*Ima wa mada jūniji deha arimasen. Mina wa kono tokei no mae ni ikimasu.*
+*Ima wa mada jūniji de wa arimasen. Mina wa kono tokei no mae ni ikimasu.*
 
 ## s05
 

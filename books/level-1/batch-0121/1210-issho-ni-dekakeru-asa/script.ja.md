@@ -76,6 +76,6 @@
 
 *Mina to Yuki wa issho ni ie o demasu. Kādo mo ie no kagi mo kaban no naka ni arimasu.*
 
-今日は（きょうは）駅（えき）の入口（いりぐち）の右（みぎ）で会う（あう）ことも分かりました。（わかりました）二人（ふたり）はにこにこします。
+今日（きょう）は駅（えき）の入口（いりぐち）の右（みぎ）で会う（あう）ことも分かりました。（わかりました）二人（ふたり）はにこにこします。
 
-*Kyōha eki no iriguchi no migi de au koto mo wakarimashita. Futari wa nikoniko shimasu.*
+*Kyō wa eki no iriguchi no migi de au koto mo wakarimashita. Futari wa nikoniko shimasu.*

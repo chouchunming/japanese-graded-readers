@@ -28,7 +28,7 @@
 
 そのふたとお弁当（おべんとう）の箱（ばこ）は同じ（おなじ）大きさ（おおきさ）ではありません。
 
-*Sono futa to obentō no bako wa onaji ōkisa deha arimasen.*
+*Sono futa to obentō no bako wa onaji ōkisa de wa arimasen.*
 
 ## s04
 

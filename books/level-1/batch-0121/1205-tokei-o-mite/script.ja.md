@@ -76,6 +76,6 @@
 
 *Futari wa ie o dete, Mina wa ie no doa o kagi de shimemasu.*
 
-まだ時間（じかん）があります。二人（ふたり）はゆっくり駅（えき）へ歩いて（あるいて）行きます。（いきます）今日は（きょうは）青い（あおい）上着（うわぎ）も地図（ちず）もありますね。
+まだ時間（じかん）があります。二人（ふたり）はゆっくり駅（えき）へ歩いて（あるいて）行きます。（いきます）今日（きょう）は青い（あおい）上着（うわぎ）も地図（ちず）もありますね。
 
-*Mada jikan ga arimasu. Futari wa yukkuri eki e aruite ikimasu. Kyōha aoi uwagi mo chizu mo arimasu ne.*
+*Mada jikan ga arimasu. Futari wa yukkuri eki e aruite ikimasu. Kyō wa aoi uwagi mo chizu mo arimasu ne.*

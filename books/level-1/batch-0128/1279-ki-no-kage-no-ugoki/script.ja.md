@@ -68,7 +68,7 @@
 
 朝（あさ）も昼（ひる）も午後（ごご）も同じ（おなじ）木（き）です。木（き）の影（かげ）の所（ところ）は同じ（おなじ）ではありません。
 
-*Asa mo hiru mo gogo mo onaji ki desu. Ki no kage no tokoro wa onaji deha arimasen.*
+*Asa mo hiru mo gogo mo onaji ki desu. Ki no kage no tokoro wa onaji de wa arimasen.*
 
 ## s08
 

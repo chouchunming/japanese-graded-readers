@@ -28,7 +28,7 @@
 
 紙（かみ）の上（うえ）にはまだ青い（あおい）本（ほん）が少し（すこし）見えます。（みえます）この紙（かみ）では足りません。（たりません）もう少し（すこし）大きい（おおきい）紙（かみ）を使いたい（つかいたい）です。
 
-*Kami no ue ni wa mada aoi hon ga sukoshi miemasu. Kono kami deha tarimasen. Mō sukoshi ōkii kami o tsukaitai desu.*
+*Kami no ue ni wa mada aoi hon ga sukoshi miemasu. Kono kami de wa tarimasen. Mō sukoshi ōkii kami o tsukaitai desu.*
 
 ## s04
 

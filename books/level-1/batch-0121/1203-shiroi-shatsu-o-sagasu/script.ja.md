@@ -24,7 +24,7 @@
 
 青い（あおい）シャツを手（て）に取ります。（とります）これは昨日（きのう）洗った（あらった）シャツです。
 
-*Aoi shatsu o te ni torimasu. Koreha kinō aratta shatsu desu.*
+*Aoi shatsu o te ni torimasu. Kore wa kinō aratta shatsu desu.*
 
 白い（しろい）シャツはありません。青い（あおい）シャツをベッドの上（うえ）に置きます。（おきます）
 
