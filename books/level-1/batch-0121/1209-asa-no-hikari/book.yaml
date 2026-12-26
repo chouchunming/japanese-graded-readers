@@ -1,0 +1,1240 @@
+schema_version: 3
+id: '1209'
+batch: batch-0121
+level: 1A
+slug: asa-no-hikari
+title: 朝の 光
+summary_zh_tw: 鄰居用窗簾開合來觀察光線，示範有光時較容易找到鑰匙。
+speakers:
+- narrator
+vocabulary:
+- surface: 窓
+  reading: まど
+  lemma: 窓
+  romaji: mado
+  spans:
+  - text: 窓
+    romaji: mado
+    reading: まど
+  translation_zh_tw: 窗戶
+  scene_id: s01
+- surface: カーテン
+  reading: カーテン
+  lemma: カーテン
+  romaji: kāten
+  spans:
+  - text: カーテン
+    romaji: kāten
+  translation_zh_tw: 窗簾
+  scene_id: s01
+- surface: 暗い
+  reading: くらい
+  lemma: 暗い
+  romaji: kurai
+  spans:
+  - text: 暗い
+    romaji: kurai
+    reading: くらい
+  translation_zh_tw: 昏暗的
+  scene_id: s01
+- surface: 明るい
+  reading: あかるい
+  lemma: 明るい
+  romaji: akarui
+  spans:
+  - text: 明るい
+    romaji: akarui
+    reading: あかるい
+  translation_zh_tw: 明亮的
+  scene_id: s05
+- surface: 鍵
+  reading: かぎ
+  lemma: 鍵
+  romaji: kagi
+  spans:
+  - text: 鍵
+    romaji: kagi
+    reading: かぎ
+  translation_zh_tw: 鑰匙
+  scene_id: s05
+lexical_exceptions:
+- lemma: カーテン
+  reason: 窗簾開合直接改變室內亮度。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 光
+  reason: 窗戶透入的日光與桌面陰影。
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+  - s06
+  - s08
+scenes:
+- id: s01
+  image: images/1209/s01.webp
+  visual_zh_tw: 鄰居站在窗簾緊閉的室內，桌上一本書和鑰匙難以辨認。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Neighbor's room, single east-facing
+    window with two opaque ivory curtains on fixed track, low oak table with book and brass key, switchable lamp
+    stays off until closing. Bright morning sunlight through opening when curtains open. Same furniture positions.
+    The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+    dark trousers. Neighbor stands in dim room, ivory curtains fully drawn, tabletop objects visible only as subdued
+    silhouettes. Show only the stated cast. Standing figures stand with connected feet planted on the clear floor
+    or pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text. Exactly
+    two connected arms, two hands, and two legs for each human, and four anatomically correct legs and one tail
+    for Mugi. Show reading and control surfaces correctly oriented toward the reader. Ground every item on a credible
+    supporting surface or clearly identified hand. The shot alone specifies visible props, people, and moment; the
+    general continuity context describes identity and palette. Use approved character and location references where
+    applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: &id001
+    - neighbor
+    location: home
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Neighbor's room, single east-facing window with two opaque ivory curtains on fixed track, low oak table with
+      book and brass key, switchable lamp stays off until closing. Bright morning sunlight through opening when
+      curtains open. Same furniture positions.
+    carry_over:
+    - 鄰居站在窗簾緊閉的室內，桌上一本書和鑰匙難以辨認。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 外
+      romaji: Soto
+      reading: そと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 明るい
+      romaji: akarui
+      reading: あかるい
+      space_after: true
+    - text: ですが、
+      romaji: desuga,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 暗い
+      romaji: kurai
+      reading: くらい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あさです。そとはあかるいですが、このへやのなかはまだくらいです。
+    romaji: Asa desu. Soto wa akarui desuga, kono heya no naka wa mada kurai desu.
+    translation_zh_tw: 早上到了。外面很亮，可是這個房間還很暗。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カーテン
+      romaji: kāten
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 閉まって
+      romaji: shimatte
+      reading: しまって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+      space_after: true
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 鍵
+      romaji: kagi
+      reading: かぎ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: まどのカーテンがしまっています。つくえのうえにほんとちいさいかぎがあります。
+    romaji: Mado no kāten ga shimatte imasu. Tsukue no ue ni hon to chiisai kagi ga arimasu.
+    translation_zh_tw: 窗簾關著。桌上有書及一把小鑰匙。
+- id: s02
+  image: images/1209/s02.webp
+  visual_zh_tw: 鄰居站到桌旁，低頭往暗處看小鑰匙。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Neighbor's room, single east-facing
+    window with two opaque ivory curtains on fixed track, low oak table with book and brass key, switchable lamp
+    stays off until closing. Bright morning sunlight through opening when curtains open. Same furniture positions.
+    The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+    dark trousers. Neighbor bends slightly beside oak table, looks at dim brass key near closed book; curtains fully
+    closed, no extra lights. Show only the stated cast. Standing figures stand with connected feet planted on the
+    clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with physically
+    plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces
+    and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative
+    text. Exactly two connected arms, two hands, and two legs for each human, and four anatomically correct legs
+    and one tail for Mugi. Show reading and control surfaces correctly oriented toward the reader. Ground every
+    item on a credible supporting surface or clearly identified hand. The shot alone specifies visible props, people,
+    and moment; the general continuity context describes identity and palette. Use approved character and location
+    references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle
+    bands.
+  continuity:
+    characters: *id001
+    location: home
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Neighbor's room, single east-facing window with two opaque ivory curtains on fixed track, low oak table with
+      book and brass key, switchable lamp stays off until closing. Bright morning sunlight through opening when
+      curtains open. Same furniture positions.
+    carry_over:
+    - 鄰居站到桌旁，低頭往暗處看小鑰匙。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 近く
+      romaji: Chikaku
+      reading: ちかく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+      space_after: true
+    - text: 大きい
+      romaji: Ōkii
+      reading: おおきい
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: すぐ
+      romaji: sugu
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: ちかくのいえのひとはつくえのうえをみます。おおきいほんはすぐみえます。
+    romaji: Chikaku no ie no hito wa tsukue no ue o mimasu. Ōkii hon wa sugu miemasu.
+    translation_zh_tw: 鄰居看看桌面。大本的書馬上看得到。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: でも、
+      romaji: Demo,
+      space_after: true
+    - text: 鍵
+      romaji: kagi
+      reading: かぎ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: とても
+      romaji: totemo
+      space_after: true
+    - text: 小さくて、
+      romaji: chiisakute,
+      reading: ちいさくて
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 暗い
+      romaji: kurai
+      reading: くらい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 鍵
+      romaji: Kagi
+      reading: かぎ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: 分かりません。
+      romaji: wakarimasen.
+      reading: わかりません
+    spoken: でも、かぎはとてもちいさくて、へやはくらいです。かぎがどこにあるかわかりません。
+    romaji: Demo, kagi wa totemo chiisakute, heya wa kurai desu. Kagi ga doko ni aru ka wakarimasen.
+    translation_zh_tw: 不過鑰匙很小，房間也很暗，不知道鑰匙在哪裡。
+- id: s03
+  image: images/1209/s03.webp
+  visual_zh_tw: 鄰居站在窗前將左片窗簾拉開一點，細長日光照向地板。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Neighbor's room, single east-facing
+    window with two opaque ivory curtains on fixed track, low oak table with book and brass key, switchable lamp
+    stays off until closing. Bright morning sunlight through opening when curtains open. Same furniture positions.
+    The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+    dark trousers. Neighbor at left curtain pulls it a little toward left with her left hand, right arm relaxed;
+    narrow sunlight stripe on floor, table remains mostly dim. Show only the stated cast. Standing figures stand
+    with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text. Exactly two connected arms, two hands, and two legs for each human,
+    and four anatomically correct legs and one tail for Mugi. Show reading and control surfaces correctly oriented
+    toward the reader. Ground every item on a credible supporting surface or clearly identified hand. The shot alone
+    specifies visible props, people, and moment; the general continuity context describes identity and palette.
+    Use approved character and location references where applicable. No overlays, inset panels, cutaways, borders,
+    speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: home
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Neighbor's room, single east-facing window with two opaque ivory curtains on fixed track, low oak table with
+      book and brass key, switchable lamp stays off until closing. Bright morning sunlight through opening when
+      curtains open. Same furniture positions.
+    carry_over:
+    - 鄰居站在窗前將左片窗簾拉開一點，細長日光照向地板。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カーテン
+      romaji: kāten
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 開けます。
+      romaji: akemasu.
+      reading: あけます
+      space_after: true
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 光
+      romaji: hikari
+      reading: ひかり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: まどのカーテンをすこしあけます。まどからすこしひかりがはいります。
+    romaji: Mado no kāten o sukoshi akemasu. Mado kara sukoshi hikari ga hairimasu.
+    translation_zh_tw: 把窗簾打開一點。少許光線從窗戶照進來。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 明るく
+      romaji: akaruku
+      reading: あかるく
+      space_after: true
+    - text: なります
+      romaji: narimasu
+      space_after: true
+    - text: が、
+      romaji: ga,
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 暗い
+      romaji: kurai
+      reading: くらい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まどのまえのへやはすこしあかるくなりますが、つくえのうえはまだすこしくらいです。
+    romaji: Mado no mae no heya wa sukoshi akaruku narimasu ga, tsukue no ue wa mada sukoshi kurai desu.
+    translation_zh_tw: 窗前的房間亮了一些，但桌上還有一點暗。
+- id: s04
+  image: images/1209/s04.webp
+  visual_zh_tw: 鄰居站在窗前把右片窗簾也完全打開，日光照亮桌子。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Neighbor's room, single east-facing
+    window with two opaque ivory curtains on fixed track, low oak table with book and brass key, switchable lamp
+    stays off until closing. Bright morning sunlight through opening when curtains open. Same furniture positions.
+    The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+    dark trousers. Neighbor stands pulling right curtain fully to side, both panels now open, sunlight illuminating
+    table; only two hands and arms visible. Show only the stated cast. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text. Exactly two connected arms, two hands, and two legs for each human, and four anatomically
+    correct legs and one tail for Mugi. Show reading and control surfaces correctly oriented toward the reader.
+    Ground every item on a credible supporting surface or clearly identified hand. The shot alone specifies visible
+    props, people, and moment; the general continuity context describes identity and palette. Use approved character
+    and location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank
+    subtitle bands.
+  continuity:
+    characters: *id001
+    location: home
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Neighbor's room, single east-facing window with two opaque ivory curtains on fixed track, low oak table with
+      book and brass key, switchable lamp stays off until closing. Bright morning sunlight through opening when
+      curtains open. Same furniture positions.
+    carry_over:
+    - 鄰居站在窗前把右片窗簾也完全打開，日光照亮桌子。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カーテン
+      romaji: kāten
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けて、
+      romaji: akete,
+      reading: あけて
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カーテン
+      romaji: kāten
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 開けます。
+      romaji: akemasu.
+      reading: あけます
+    spoken: ひだりのカーテンをあけて、みぎのカーテンもあけます。
+    romaji: Hidari no kāten o akete, migi no kāten mo akemasu.
+    translation_zh_tw: 把窗簾拉得更開，也打開窗右側的窗簾。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 光
+      romaji: hikari
+      reading: ひかり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: たくさん
+      romaji: takusan
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+      space_after: true
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 明るく
+      romaji: akaruku
+      reading: あかるく
+      space_after: true
+    - text: なりました。
+      romaji: narimashita.
+    spoken: まどからひかりがたくさんはいります。つくえのうえもあかるくなりました。
+    romaji: Mado kara hikari ga takusan hairimasu. Tsukue no ue mo akaruku narimashita.
+    translation_zh_tw: 很多光線從窗戶照進來，桌面也亮起來了。
+- id: s05
+  image: images/1209/s05.webp
+  visual_zh_tw: 鄰居回到桌旁，明亮的桌上鑰匙在書旁清晰可見。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Neighbor's room, single east-facing
+    window with two opaque ivory curtains on fixed track, low oak table with book and brass key, switchable lamp
+    stays off until closing. Bright morning sunlight through opening when curtains open. Same furniture positions.
+    The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+    dark trousers. Neighbor standing at table, looks down at same clearly lit brass key beside closed book, fixed
+    window curtains open in background. Show only the stated cast. Standing figures stand with connected feet planted
+    on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text. Exactly two connected arms, two hands, and two legs for each human, and four anatomically
+    correct legs and one tail for Mugi. Show reading and control surfaces correctly oriented toward the reader.
+    Ground every item on a credible supporting surface or clearly identified hand. The shot alone specifies visible
+    props, people, and moment; the general continuity context describes identity and palette. Use approved character
+    and location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank
+    subtitle bands.
+  continuity:
+    characters: *id001
+    location: home
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Neighbor's room, single east-facing window with two opaque ivory curtains on fixed track, low oak table with
+      book and brass key, switchable lamp stays off until closing. Bright morning sunlight through opening when
+      curtains open. Same furniture positions.
+    carry_over:
+    - 鄰居回到桌旁，明亮的桌上鑰匙在書旁清晰可見。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 鍵
+      romaji: kagi
+      reading: かぎ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+      space_after: true
+    - text: 鍵
+      romaji: Kagi
+      reading: かぎ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: もうつくえのうえのかぎがみえます。かぎはほんのみぎにあります。
+    romaji: Mō tsukue no ue no kagi ga miemasu. Kagi wa hon no migi ni arimasu.
+    translation_zh_tw: 鄰居已經能看見桌上的鑰匙。鑰匙在書右邊。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 本
+      romaji: Hon
+      reading: ほん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 色
+      romaji: iro
+      reading: いろ
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 鍵
+      romaji: kagi
+      reading: かぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 色
+      romaji: iro
+      reading: いろ
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+      space_after: true
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 入る
+      romaji: hairu
+      reading: はいる
+      space_after: true
+    - text: 光
+      romaji: hikari
+      reading: ひかり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ほんのいろもかぎのいろもみえます。まどからはいるひかりがあるからです。
+    romaji: Hon no iro mo kagi no iro mo miemasu. Mado kara hairu hikari ga aru kara desu.
+    translation_zh_tw: 書的顏色和鑰匙的顏色都看得見，因為有從窗戶照進來的光線。
+- id: s06
+  image: images/1209/s06.webp
+  visual_zh_tw: 鄰居伸右手拿鑰匙，另一手輕扶桌緣。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Neighbor's room, single east-facing
+    window with two opaque ivory curtains on fixed track, low oak table with book and brass key, switchable lamp
+    stays off until closing. Bright morning sunlight through opening when curtains open. Same furniture positions.
+    The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+    dark trousers. Neighbor lifts brass key from tabletop with right hand, left hand rests on near edge, same book
+    stays flat. Show only the stated cast. Standing figures stand with connected feet planted on the clear floor
+    or pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text. Exactly
+    two connected arms, two hands, and two legs for each human, and four anatomically correct legs and one tail
+    for Mugi. Show reading and control surfaces correctly oriented toward the reader. Ground every item on a credible
+    supporting surface or clearly identified hand. The shot alone specifies visible props, people, and moment; the
+    general continuity context describes identity and palette. Use approved character and location references where
+    applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: home
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Neighbor's room, single east-facing window with two opaque ivory curtains on fixed track, low oak table with
+      book and brass key, switchable lamp stays off until closing. Bright morning sunlight through opening when
+      curtains open. Same furniture positions.
+    carry_over:
+    - 鄰居伸右手拿鑰匙，另一手輕扶桌緣。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 明るい
+      romaji: Akarui
+      reading: あかるい
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 鍵
+      romaji: kagi
+      reading: かぎ
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: すぐ
+      romaji: sugu
+      space_after: true
+    - text: 見つける
+      romaji: mitsukeru
+      reading: みつける
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます。
+      romaji: dekimasu.
+    spoken: あかるいところでは、ちいさいかぎもすぐみつけることができます。
+    romaji: Akarui tokoro de wa, chiisai kagi mo sugu mitsukeru koto ga dekimasu.
+    translation_zh_tw: 在明亮的地方也能很快找到小鑰匙。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 鍵
+      romaji: Kagi
+      reading: かぎ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 取って、
+      romaji: totte,
+      reading: とって
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+      space_after: true
+    - text: どちら
+      romaji: Dochira
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: かぎをてにとって、つくえのうえのほんもみます。どちらもみえます。
+    romaji: Kagi o te ni totte, tsukue no ue no hon mo mimasu. Dochira mo miemasu.
+    translation_zh_tw: 拿起鑰匙，再看看桌上的書。兩樣都看得清楚。
+- id: s07
+  image: images/1209/s07.webp
+  visual_zh_tw: 鄰居坐到桌前，鑰匙放在同一位置，面向打開的書。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Neighbor's room, single east-facing
+    window with two opaque ivory curtains on fixed track, low oak table with book and brass key, switchable lamp
+    stays off until closing. Bright morning sunlight through opening when curtains open. Same furniture positions.
+    The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+    dark trousers. Neighbor seated at chair, book open face-up oriented toward her, key is returned to the exact
+    original position to the right of book, sunlit room. Show only the stated cast. Standing figures stand with
+    connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text. Exactly two connected arms, two hands, and two legs for each human,
+    and four anatomically correct legs and one tail for Mugi. Show reading and control surfaces correctly oriented
+    toward the reader. Ground every item on a credible supporting surface or clearly identified hand. The shot alone
+    specifies visible props, people, and moment; the general continuity context describes identity and palette.
+    Use approved character and location references where applicable. No overlays, inset panels, cutaways, borders,
+    speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: home
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Neighbor's room, single east-facing window with two opaque ivory curtains on fixed track, low oak table with
+      book and brass key, switchable lamp stays off until closing. Bright morning sunlight through opening when
+      curtains open. Same furniture positions.
+    carry_over:
+    - 鄰居坐到桌前，鑰匙放在同一位置，面向打開的書。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: とても
+      romaji: totemo
+      space_after: true
+    - text: 明るい
+      romaji: akarui
+      reading: あかるい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 近く
+      romaji: Chikaku
+      reading: ちかく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って、
+      romaji: suwatte,
+      reading: すわって
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けます。
+      romaji: akemasu.
+      reading: あけます
+    spoken: まどのちかくはとてもあかるいです。ちかくのいえのひとはいすにすわって、ほんをあけます。
+    romaji: Mado no chikaku wa totemo akarui desu. Chikaku no ie no hito wa isu ni suwatte, hon o akemasu.
+    translation_zh_tw: 窗邊非常明亮。鄰居坐到椅子上打開書。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 明るい
+      romaji: akarui
+      reading: あかるい
+      space_after: true
+    - text: ので、
+      romaji: node,
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: つくえのうえがあかるいので、ほんのなかのちいさいえもみえます。
+    romaji: Tsukue no ue ga akarui node, hon no naka no chiisai e mo miemasu.
+    translation_zh_tw: 桌面很亮，所以也看得到書中的小圖。
+- id: s08
+  image: images/1209/s08.webp
+  visual_zh_tw: 鄰居坐在亮桌旁閱讀，窗簾開著，關閉的檯燈在右後方。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Neighbor's room, single east-facing
+    window with two opaque ivory curtains on fixed track, low oak table with book and brass key, switchable lamp
+    stays off until closing. Bright morning sunlight through opening when curtains open. Same furniture positions.
+    The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+    dark trousers. Neighbor reads open book naturally facing her; unlit small lamp on table's back corner, key remains
+    in its exact original position to the right of book, window fully open curtains and bright sunlight. Show only
+    the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated figures
+    are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture
+    never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20
+    percent. Full-bleed natural foreground. No captions, logos, or decorative text. Exactly two connected arms,
+    two hands, and two legs for each human, and four anatomically correct legs and one tail for Mugi. Show reading
+    and control surfaces correctly oriented toward the reader. Ground every item on a credible supporting surface
+    or clearly identified hand. The shot alone specifies visible props, people, and moment; the general continuity
+    context describes identity and palette. Use approved character and location references where applicable. No
+    overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: home
+    time: as depicted; same day unless stated
+    character_details:
+    - The neighbor, Japanese woman in her early sixties with a silver-streaked bob and oatmeal jacket, olive scarf,
+      dark trousers.
+    location_details:
+    - Neighbor's room, single east-facing window with two opaque ivory curtains on fixed track, low oak table with
+      book and brass key, switchable lamp stays off until closing. Bright morning sunlight through opening when
+      curtains open. Same furniture positions.
+    carry_over:
+    - 鄰居坐在亮桌旁閱讀，窗簾開著，關閉的檯燈在右後方。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 暗い
+      romaji: Kurai
+      reading: くらい
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 鍵
+      romaji: kagi
+      reading: かぎ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えません
+      romaji: miemasen
+      reading: みえません
+      space_after: true
+    - text: でした。
+      romaji: deshita.
+      space_after: true
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 光
+      romaji: hikari
+      reading: ひかり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: ので
+      romaji: node
+      space_after: true
+    - text: 鍵
+      romaji: kagi
+      reading: かぎ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: くらいへやではちいさいかぎがみえませんでした。いまはひかりがあるのでかぎがみえます。
+    romaji: Kurai heya de wa chiisai kagi ga miemasen deshita. Ima wa hikari ga aru node kagi ga miemasu.
+    translation_zh_tw: 昏暗的房間中看不到小鑰匙。現在有光，所以看得到鑰匙。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 明るい
+      romaji: Akarui
+      reading: あかるい
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読む
+      romaji: yomu
+      reading: よむ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 便利
+      romaji: benri
+      reading: べんり
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: あかるいところはほんをよむにもべんりですね。
+    romaji: Akarui tokoro wa hon o yomu ni mo benri desu ne.
+    translation_zh_tw: 明亮的地方在讀書時也方便呢。
