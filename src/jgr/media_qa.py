@@ -451,7 +451,8 @@ def _validate_canonical_frames(
                         font_bundle=evidence.font_bundle,
                         profile=profile,
                         show_romaji=beginner_level_requires_romaji(evidence.book.level),
-                        picture_first=evidence.book.level.casefold() == "start",
+                        picture_first=evidence.book.level.casefold()
+                        in {"start", "1a", "1b", "1c", "1d"},
                     )
                 elif cue.kind == "listening_story_line":
                     _, illustration = illustration_for(cue.scene_id)
@@ -489,6 +490,9 @@ def _validate_canonical_frames(
                         output_path=output_path,
                         font_bundle=evidence.font_bundle,
                         profile=profile,
+                        contain_illustration=evidence.book.level.casefold()
+                        in {"1a", "1b", "1c", "1d"},
+                        level=evidence.book.level,
                     )
                 elif cue.kind == "credit":
                     rendered = render_credit(

@@ -195,12 +195,10 @@ def render_scene_frame(
 ) -> RenderedImage:
     if active_line_id not in {line.id for line in scene.lines}:
         raise ValueError(f"Unknown active line for {scene.id}: {active_line_id}")
-    if picture_first or not show_romaji:
+    contain_picture = picture_first or not show_romaji
+    if contain_picture:
         panel_top = 630 if show_romaji else 2 * profile.height // 3
-        picture_width = profile.width * panel_top // profile.height
-        picture = _fit_canvas(illustration_path, (picture_width, panel_top))
         canvas = Image.new("RGBA", (profile.width, profile.height), "#FAF6EB")
-        canvas.alpha_composite(picture, ((profile.width - picture_width) // 2, 0))
     else:
         canvas = _fit_canvas(illustration_path, (profile.width, profile.height))
         overlay = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
@@ -229,7 +227,7 @@ def render_scene_frame(
     )
     start_x = profile.text_safe_margin
     max_width = profile.width - 2 * profile.text_safe_margin
-    cursor_y: float = panel_top + 28
+    cursor_y: float = 28 if contain_picture else panel_top + 28
     bounds: Bounds | None = None
     visible_text: list[str] = []
 
@@ -327,6 +325,20 @@ def render_scene_frame(
 
     if bounds is None:
         raise ValueError(f"Scene has no renderable text: {scene.id}")
+    if contain_picture:
+        # Measure the complete text before assigning its own panel below the picture.
+        panel_top = min(panel_top, profile.text_panel_bottom - math.ceil(bounds[3]))
+        if panel_top <= 0:
+            raise ValueError(f"Scene leaves no space for the illustration: {scene.id}")
+        picture_width = profile.width * panel_top // profile.height
+        picture = _fit_canvas(illustration_path, (picture_width, panel_top))
+        combined = Image.new("RGBA", (profile.width, profile.height), "#FAF6EB")
+        combined.alpha_composite(picture, ((profile.width - picture_width) // 2, 0))
+        combined.alpha_composite(
+            canvas.crop((0, 0, profile.width, profile.height - panel_top)), (0, panel_top)
+        )
+        canvas = combined
+        bounds = (bounds[0], bounds[1] + panel_top, bounds[2], bounds[3] + panel_top)
     if (
         bounds[0] < profile.text_safe_margin
         or bounds[2] > profile.width - profile.text_safe_margin
