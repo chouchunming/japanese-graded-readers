@@ -187,10 +187,14 @@ class BookSpec(FrozenModel):
 
         if self.schema_version == 1 and self.vocabulary:
             raise ValueError("schema 1 does not support vocabulary")
-        if self.schema_version in {2, 3} and not 4 <= len(self.vocabulary) <= 6:
-            raise ValueError(
-                f"schema {self.schema_version} requires four to six vocabulary items"
-            )
+        if self.schema_version in {2, 3}:
+            if re.fullmatch(r"1[A-D]", self.level, re.IGNORECASE):
+                if not 5 <= len(self.vocabulary) <= 8:
+                    raise ValueError("Level 1 requires five to eight vocabulary items")
+            elif not 4 <= len(self.vocabulary) <= 6:
+                raise ValueError(
+                    f"schema {self.schema_version} requires four to six vocabulary items"
+                )
 
         vocabulary_lemmas = [item.lemma for item in self.vocabulary]
         if len(vocabulary_lemmas) != len(set(vocabulary_lemmas)):

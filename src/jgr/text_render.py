@@ -366,6 +366,36 @@ def render_cover(
     font_bundle: FontBundle,
     profile: VideoProfile,
 ) -> RenderedImage:
+    if book.level.casefold() in {"1a", "1b", "1c", "1d"}:
+        canvas = Image.new("RGBA", (profile.width, profile.height), "#FAF6EB")
+        picture_height = round(profile.height * 0.70)
+        picture_width = profile.width * picture_height // profile.height
+        picture = _fit_canvas(illustration_path, (picture_width, picture_height))
+        canvas.alpha_composite(picture, ((profile.width - picture_width) // 2, 0))
+        draw = ImageDraw.Draw(canvas)
+        label = f"LEVEL {book.level}  •  BOOK {book.id}"
+        label_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=36)
+        title_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=90)
+        available_width = profile.width - 2 * profile.text_safe_margin
+        title_width = _text_width(title_font, book.title)
+        if title_width > available_width:
+            title_font = title_font.font_variant(
+                size=max(1, math.floor(90 * available_width / title_width))
+            )
+        label_origin = (profile.width / 2, picture_height + 40)
+        title_origin = (profile.width / 2, picture_height + 135)
+        draw.text(label_origin, label, font=label_font, fill="#5B6468", anchor="mt")
+        draw.text(title_origin, book.title, font=title_font, fill="#2D3336", anchor="mt")
+        bounds = _merged_bounds(
+            draw.textbbox(label_origin, label, font=label_font, anchor="mt"),
+            draw.textbbox(title_origin, book.title, font=title_font, anchor="mt"),
+        )
+        _save_png(canvas, output_path)
+        return RenderedImage(
+            path=output_path,
+            sha256=sha256_file(output_path),
+            text_bounds=_integer_bounds(bounds),
+        )
     canvas = _fit_canvas(illustration_path, (profile.width, profile.height))
     overlay = Image.new("RGBA", canvas.size, (0, 0, 0, 76))
     canvas = Image.alpha_composite(canvas, overlay)

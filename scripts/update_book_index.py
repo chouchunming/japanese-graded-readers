@@ -6,6 +6,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from jgr.io import load_book
+from jgr.levels import library_level_directory
 from jgr.models import BookSpec
 
 
@@ -14,7 +15,7 @@ def render_indexes(library: Path) -> dict[Path, str]:
     seen: set[str] = set()
     for source in sorted(library.rglob("book.yaml")):
         book = load_book(source)
-        directory = library / f"level-{book.level.lower()}" / book.batch / f"{book.id}-{book.slug}"
+        directory = library / library_level_directory(book.level) / book.batch / f"{book.id}-{book.slug}"
         if source.parent != directory or book.id in seen:
             raise ValueError(f"Unexpected book path or duplicate ID: {source}")
         prefix = "S" if book.level.casefold() == "start" else ""

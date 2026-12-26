@@ -24,7 +24,7 @@ from jgr.audio import (
     synthesize_vocabulary,
 )
 from jgr.io import dump_stable_json, load_book
-from jgr.levels import load_level_profile
+from jgr.levels import library_level_directory, load_level_profile
 from jgr.manifest import (
     ArtifactCollisionError,
     advance_manifest,
@@ -530,7 +530,7 @@ def _render_frame(
             font_bundle=font_bundle,
             profile=profile,
             show_romaji=beginner_level_requires_romaji(book.level),
-            picture_first=book.level.casefold() == "start",
+            picture_first=book.level.casefold() in {"start", "1a", "1b", "1c", "1d"},
         )
     elif cue.kind == "listening_transition":
         render_intermission(output_path=output_path, font_bundle=font_bundle, profile=profile)
@@ -562,6 +562,8 @@ def _render_frame(
             output_path=output_path,
             font_bundle=font_bundle,
             profile=profile,
+            contain_illustration=book.level.casefold() in {"1a", "1b", "1c", "1d"},
+            level=book.level,
         )
     elif cue.kind == "credit":
         render_credit(output_path=output_path, font_bundle=font_bundle, profile=profile)
@@ -841,11 +843,11 @@ def _validate_output_namespace(
         "final": f"video/{book.id}/{book.id}-final-{artifact_version}.mp4",
         "thumbnail": f"thumbnails/{book.id}-{artifact_version}.jpg",
         "subtitle-ja": (
-            f"books/level-{book.level.lower()}/{book.batch}/{book.id}-{book.slug}/"
+            f"books/{library_level_directory(book.level)}/{book.batch}/{book.id}-{book.slug}/"
             f"subtitles/{artifact_version}/ja.srt"
         ),
         "subtitle-zh-TW": (
-            f"books/level-{book.level.lower()}/{book.batch}/{book.id}-{book.slug}/"
+            f"books/{library_level_directory(book.level)}/{book.batch}/{book.id}-{book.slug}/"
             f"subtitles/{artifact_version}/zh-TW.srt"
         ),
         "media-qa": f"reports/{book.batch}/{book.id}-{artifact_version}-media-qa.json",
@@ -1247,7 +1249,7 @@ def build_book_media(
     expected_book_dir = (
         project_root
         / "books"
-        / f"level-{book.level.lower()}"
+        / library_level_directory(book.level)
         / book.batch
         / f"{book.id}-{book.slug}"
     )

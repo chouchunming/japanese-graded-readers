@@ -96,3 +96,11 @@ def load_level_profile(level: str, project_root: Path | None = None) -> LevelPro
     return LevelProfile.model_validate(
         {**level_data, "lexicon": entries, "grammar_ids": grammar_ids}
     )
+
+
+def library_level_directory(level: str) -> str:
+    """Return the canonical library folder for an internal difficulty level."""
+    normalized = level.lower()
+    if re.fullmatch(r"[1-4][a-d]", normalized):
+        normalized = normalized[0]
+    return f"level-{normalized}"

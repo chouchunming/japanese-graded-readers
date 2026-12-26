@@ -149,22 +149,33 @@ def render_vocabulary_card(
     output_path: Path,
     font_bundle: FontBundle,
     profile: VideoProfile,
+    contain_illustration: bool = False,
+    level: str = "0A",
 ) -> RenderedImage:
-    if total < 4 or total > 6 or index < 1 or index > total:
+    minimum, maximum = (5, 8) if level.casefold() in {"1a", "1b", "1c", "1d"} else (4, 6)
+    if not minimum <= total <= maximum or not 1 <= index <= total:
         raise ValueError("Invalid vocabulary card position")
     if state not in ("prompt", "reveal"):
         raise ValueError(f"Unknown vocabulary card state: {state}")
 
     left_width = _left_panel_width(profile)
     with Image.open(illustration_path) as source:
-        illustration = ImageOps.fit(
-            source.convert("RGB"),
-            (left_width, profile.height),
-            method=Image.Resampling.LANCZOS,
-            centering=(0.5, 0.5),
-        )
+        if contain_illustration:
+            illustration = ImageOps.contain(
+                source.convert("RGB"), (left_width, profile.height), Image.Resampling.LANCZOS
+            )
+        else:
+            illustration = ImageOps.fit(
+                source.convert("RGB"),
+                (left_width, profile.height),
+                method=Image.Resampling.LANCZOS,
+                centering=(0.5, 0.5),
+            )
     canvas = Image.new("RGB", (profile.width, profile.height), _BACKGROUND)
-    canvas.paste(illustration, (0, 0))
+    canvas.paste(
+        illustration,
+        ((left_width - illustration.width) // 2, (profile.height - illustration.height) // 2),
+    )
     draw = ImageDraw.Draw(canvas)
     panel_center_x = (left_width + profile.width) / 2
     label_font = ImageFont.truetype(str(font_bundle.sans_jp_path), size=34)
