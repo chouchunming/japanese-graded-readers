@@ -1,0 +1,1193 @@
+schema_version: 3
+id: '1241'
+batch: batch-0125
+level: 1A
+slug: mizu-o-nonde-kara
+title: 水を 飲んでから
+summary_zh_tw: 米娜到自助咖啡店先取水與茶，在櫃檯喝水，再端茶到座位，喝完把兩杯放回回收處。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: お茶
+  reading: おちゃ
+  lemma: お茶
+  romaji: ocha
+  spans:
+  - text: お茶
+    romaji: ocha
+    reading: おちゃ
+  translation_zh_tw: 茶
+  scene_id: s06
+- surface: 水
+  reading: みず
+  lemma: 水
+  romaji: mizu
+  spans:
+  - text: 水
+    romaji: mizu
+    reading: みず
+  translation_zh_tw: 水
+  scene_id: s02
+- surface: 飲みます
+  reading: のみます
+  lemma: 飲む
+  romaji: nomimasu
+  spans:
+  - text: 飲みます
+    romaji: nomimasu
+    reading: のみます
+  translation_zh_tw: 喝
+  scene_id: s03
+- surface: カップ
+  reading: カップ
+  lemma: カップ
+  romaji: kappu
+  spans:
+  - text: カップ
+    romaji: kappu
+  translation_zh_tw: 杯子
+  scene_id: s05
+- surface: 置きます
+  reading: おきます
+  lemma: 置く
+  romaji: okimasu
+  spans:
+  - text: 置きます
+    romaji: okimasu
+    reading: おきます
+  translation_zh_tw: 放置
+  scene_id: s08
+lexical_exceptions:
+- lemma: お茶
+  reason: 每幕以茶杯、茶壺、泡茶或對話支持茶的語意。
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: カップ
+  reason: 白茶杯與杯碟、裝茶用。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 後
+  reason: 喝水後才移動的動作順序。
+  supporting_scene_ids:
+  - s04
+scenes:
+- id: s01
+  image: images/1241/s01.webp
+  visual_zh_tw: 米娜走進安靜咖啡店，望見靠窗桌子。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Quiet self-service cafe with light
+    oak counter, separate clearly distinct water station and return counter, window-side square oak table with two
+    chairs. One clear short water glass and one white ceramic tea cup on saucer, both transported on one supported
+    flat pale oak serving tray as introduced. Mina in mustard cardigan. No other persons shown. Mina, Japanese woman
+    aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers. Mina just
+    inside small cafe, looks toward a clear square table by window, water station and tea counter at side. Show
+    only the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated
+    figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text. Each human has
+    exactly two arms, two hands and two legs, five digits per hand; show only those naturally visible. Any printed
+    or electronic surface faces the actual reader.  The shot alone specifies visible props, people, and moment;
+    the general continuity context describes identity and palette. Use approved character and location references
+    where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: &id001
+    - mina
+    location: cafe
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Quiet self-service cafe with light oak counter, separate clearly distinct water station and return counter,
+      window-side square oak table with two chairs. One clear short water glass and one white ceramic tea cup on
+      saucer, both transported on one supported flat pale oak serving tray as introduced. Mina in mustard cardigan.
+      No other persons shown.
+    carry_over:
+    - 米娜走進安靜咖啡店，望見靠窗桌子。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 暖かい
+      romaji: atatakai
+      reading: あたたかい
+      space_after: true
+    - text: 日
+      romaji: hi
+      reading: ひ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 歩きました。
+      romaji: arukimashita.
+      reading: あるきました
+    spoken: きょうはあたたかいひです。ミナはまちをすこしあるきました。
+    romaji: Kyō wa atatakai hi desu. Mina wa machi o sukoshi arukimashita.
+    translation_zh_tw: 今天是暖和的一天。米娜在城裡走了一會兒。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 少し
+      romaji: Sukoshi
+      reading: すこし
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 飲みたい
+      romaji: nomitai
+      reading: のみたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: すこしみずがのみたいです。まどのおおきいみせにはいります。
+    romaji: Sukoshi mizu ga nomitai desu. Mado no ōkii mise ni hairimasu.
+    translation_zh_tw: 有點想喝水。她走進一間窗戶很大的店。
+  - id: s01-l03
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って、
+      romaji: suwatte,
+      reading: すわって
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 休みたい
+      romaji: yasumitai
+      reading: やすみたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ここのいすにすわって、すこしやすみたいです。
+    romaji: Koko no isu ni suwatte, sukoshi yasumitai desu.
+    translation_zh_tw: 我想在這裡坐一下休息。
+- id: s02
+  image: images/1241/s02.webp
+  visual_zh_tw: 米娜將水倒入玻璃杯，櫃台旁另一白杯碟裝好茶。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Quiet self-service cafe with light
+    oak counter, separate clearly distinct water station and return counter, window-side square oak table with two
+    chairs. One clear short water glass and one white ceramic tea cup on saucer, both transported on one supported
+    flat pale oak serving tray as introduced. Mina in mustard cardigan. No other persons shown. Mina, Japanese woman
+    aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers. Self-service
+    water station; Mina pours cool water from a small pitcher into one clear glass supported by counter, white tea
+    cup with amber tea and saucer already beside it. Show only the stated cast. Standing figures stand with connected
+    feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the
+    action, with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end
+    at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text. Each human has exactly two arms, two hands and two legs, five digits
+    per hand; show only those naturally visible. Any printed or electronic surface faces the actual reader.  The
+    shot alone specifies visible props, people, and moment; the general continuity context describes identity and
+    palette. Use approved character and location references where applicable. No overlays, inset panels, cutaways,
+    borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: cafe
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Quiet self-service cafe with light oak counter, separate clearly distinct water station and return counter,
+      window-side square oak table with two chairs. One clear short water glass and one white ceramic tea cup on
+      saucer, both transported on one supported flat pale oak serving tray as introduced. Mina in mustard cardigan.
+      No other persons shown.
+    carry_over:
+    - 米娜將水倒入玻璃杯，櫃台旁另一白杯碟裝好茶。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: もらいます。
+      romaji: moraimasu.
+    spoken: みせのなかで、ミナはおちゃをもらいます。
+    romaji: Mise no naka de, Mina wa ocha o moraimasu.
+    translation_zh_tw: 在店裡，米娜拿到茶。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: お茶
+      romaji: Ocha
+      reading: おちゃ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: カップ
+      romaji: kappu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入って
+      romaji: haitte
+      reading: はいって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+      space_after: true
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: おちゃはしろいカップにはいっています。みずはちいさいコップにいれます。
+    romaji: Ocha wa shiroi kappu ni haitte imasu. Mizu wa chiisai koppu ni iremasu.
+    translation_zh_tw: 茶盛在白色茶杯裡。水倒入小玻璃杯。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カップ
+      romaji: kappu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みずのコップはおちゃのカップのそばにあります。
+    romaji: Mizu no koppu wa ocha no kappu no soba ni arimasu.
+    translation_zh_tw: 水杯在茶杯旁。
+- id: s03
+  image: images/1241/s03.webp
+  visual_zh_tw: 米娜站在水站喝水，茶杯留櫃台上。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Quiet self-service cafe with light
+    oak counter, separate clearly distinct water station and return counter, window-side square oak table with two
+    chairs. One clear short water glass and one white ceramic tea cup on saucer, both transported on one supported
+    flat pale oak serving tray as introduced. Mina in mustard cardigan. No other persons shown. Mina, Japanese woman
+    aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers. Mina drinking
+    from the clear glass with her right hand, left arm at ease, tea cup on saucer on counter. No liquid spills.
+    Show only the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement;
+    seated figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text. Each human has
+    exactly two arms, two hands and two legs, five digits per hand; show only those naturally visible. Any printed
+    or electronic surface faces the actual reader.  The shot alone specifies visible props, people, and moment;
+    the general continuity context describes identity and palette. Use approved character and location references
+    where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: cafe
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Quiet self-service cafe with light oak counter, separate clearly distinct water station and return counter,
+      window-side square oak table with two chairs. One clear short water glass and one white ceramic tea cup on
+      saucer, both transported on one supported flat pale oak serving tray as introduced. Mina in mustard cardigan.
+      No other persons shown.
+    carry_over:
+    - 米娜站在水站喝水，茶杯留櫃台上。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: まず
+      romaji: Mazu
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みます。
+      romaji: nomimasu.
+      reading: のみます
+      space_after: true
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩きました
+      romaji: arukimashita
+      reading: あるきました
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: おいしい
+      romaji: oishii
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: まずみずをのみます。きょうはそとをあるきましたから、みずがおいしいです。
+    romaji: Mazu mizu o nomimasu. Kyō wa soto o arukimashita kara, mizu ga oishii desu.
+    translation_zh_tw: 先喝水。今天在外面走了路，所以水喝起來很可口。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲んで、
+      romaji: nonde,
+      reading: のんで
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: ミナはコップのみずをのんで、コップをおきます。
+    romaji: Mina wa koppu no mizu o nonde, koppu o okimasu.
+    translation_zh_tw: 米娜喝完杯裡的水，將玻璃杯放下。
+- id: s04
+  image: images/1241/s04.webp
+  visual_zh_tw: 米娜把茶杯碟和空水杯放穩在托盤上，雙手端起托盤。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Quiet self-service cafe with light
+    oak counter, separate clearly distinct water station and return counter, window-side square oak table with two
+    chairs. One clear short water glass and one white ceramic tea cup on saucer, both transported on one supported
+    flat pale oak serving tray as introduced. Mina in mustard cardigan. No other persons shown. Mina, Japanese woman
+    aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers. Mina lifts
+    flat serving tray level with both hands, white tea cup seated on saucer and same empty water glass both fully
+    supported on tray. Show only the stated cast. Standing figures stand with connected feet planted on the clear
+    floor or pavement; seated figures are visibly supported. Show connected hands at the action, with physically
+    plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces
+    and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative
+    text. Each human has exactly two arms, two hands and two legs, five digits per hand; show only those naturally
+    visible. Any printed or electronic surface faces the actual reader.  The shot alone specifies visible props,
+    people, and moment; the general continuity context describes identity and palette. Use approved character and
+    location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank
+    subtitle bands.
+  continuity:
+    characters: *id001
+    location: cafe
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Quiet self-service cafe with light oak counter, separate clearly distinct water station and return counter,
+      window-side square oak table with two chairs. One clear short water glass and one white ceramic tea cup on
+      saucer, both transported on one supported flat pale oak serving tray as introduced. Mina in mustard cardigan.
+      No other persons shown.
+    carry_over:
+    - 米娜把茶杯碟和空水杯放穩在托盤上，雙手端起托盤。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲んだ
+      romaji: nonda
+      reading: のんだ
+      space_after: true
+    - text: 後
+      romaji: ato
+      reading: あと
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カップ
+      romaji: kappu
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: みずをのんだあとで、おちゃのカップとコップをもちます。
+    romaji: Mizu o nonda ato de, ocha no kappu to koppu o mochimasu.
+    translation_zh_tw: 喝水後，米娜端起茶杯和水杯。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みせのまどのそばにはちいさいつくえといすがあります。
+    romaji: Mise no mado no soba ni wa chiisai tsukue to isu ga arimasu.
+    translation_zh_tw: 店的窗旁有一張小桌和椅子。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: あの
+      romaji: ano
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座りたい
+      romaji: suwaritai
+      reading: すわりたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ミナはあのいすにすわりたいです。
+    romaji: Mina wa ano isu ni suwaritai desu.
+    translation_zh_tw: 米娜想坐那張椅子。
+- id: s05
+  image: images/1241/s05.webp
+  visual_zh_tw: 米娜站在窗邊桌旁，將托盤與兩杯放穩在桌面中央。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Quiet self-service cafe with light
+    oak counter, separate clearly distinct water station and return counter, window-side square oak table with two
+    chairs. One clear short water glass and one white ceramic tea cup on saucer, both transported on one supported
+    flat pale oak serving tray as introduced. Mina in mustard cardigan. No other persons shown. Mina, Japanese woman
+    aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers. Mina standing
+    at window table puts flat tray onto tabletop with white tea cup and saucer plus empty glass upright on it, both
+    hands on tray. Chairs grounded. Show only the stated cast. Standing figures stand with connected feet planted
+    on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text. Each human has exactly two arms, two hands and two legs, five digits per hand; show only
+    those naturally visible. Any printed or electronic surface faces the actual reader.  The shot alone specifies
+    visible props, people, and moment; the general continuity context describes identity and palette. Use approved
+    character and location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles,
+    or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: cafe
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Quiet self-service cafe with light oak counter, separate clearly distinct water station and return counter,
+      window-side square oak table with two chairs. One clear short water glass and one white ceramic tea cup on
+      saucer, both transported on one supported flat pale oak serving tray as introduced. Mina in mustard cardigan.
+      No other persons shown.
+    carry_over:
+    - 米娜站在窗邊桌旁，將托盤與兩杯放穩在桌面中央。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ふたつのコップをもって、まどのそばのつくえまであるきます。
+    romaji: Futatsu no koppu o motte, mado no soba no tsukue made arukimasu.
+    translation_zh_tw: 她端著兩個杯子走到窗邊桌旁。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 何
+      romaji: nani
+      reading: なに
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: ありません
+      romaji: arimasen
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カップ
+      romaji: kappu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: つくえのうえにはなにもありませんから、おちゃのカップをここにおきます。
+    romaji: Tsukue no ue ni wa nani mo arimasen kara, ocha no kappu o koko ni okimasu.
+    translation_zh_tw: 桌上沒有東西，所以把茶杯放在這裡。
+- id: s06
+  image: images/1241/s06.webp
+  visual_zh_tw: 米娜坐在靠窗椅子上，拿白色茶杯喝茶。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Quiet self-service cafe with light
+    oak counter, separate clearly distinct water station and return counter, window-side square oak table with two
+    chairs. One clear short water glass and one white ceramic tea cup on saucer, both transported on one supported
+    flat pale oak serving tray as introduced. Mina in mustard cardigan. No other persons shown. Mina, Japanese woman
+    aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers. Mina seated
+    at same window table, sips from white cup held in right hand, saucer and empty glass remain on flat tray at
+    center of table, left hand relaxed on lap. Show only the stated cast. Standing figures stand with connected
+    feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the
+    action, with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end
+    at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text. Each human has exactly two arms, two hands and two legs, five digits
+    per hand; show only those naturally visible. Any printed or electronic surface faces the actual reader.  The
+    shot alone specifies visible props, people, and moment; the general continuity context describes identity and
+    palette. Use approved character and location references where applicable. No overlays, inset panels, cutaways,
+    borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: cafe
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Quiet self-service cafe with light oak counter, separate clearly distinct water station and return counter,
+      window-side square oak table with two chairs. One clear short water glass and one white ceramic tea cup on
+      saucer, both transported on one supported flat pale oak serving tray as introduced. Mina in mustard cardigan.
+      No other persons shown.
+    carry_over:
+    - 米娜坐在靠窗椅子上，拿白色茶杯喝茶。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: いす
+      romaji: isu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って、
+      romaji: suwatte,
+      reading: すわって
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みます。
+      romaji: nomimasu.
+      reading: のみます
+    spoken: ミナはいすにすわって、おちゃをのみます。
+    romaji: Mina wa isu ni suwatte, ocha o nomimasu.
+    translation_zh_tw: 米娜坐下來喝茶。
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: お茶
+      romaji: Ocha
+      reading: おちゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 暖かくて、
+      romaji: atatakakute,
+      reading: あたたかくて
+      space_after: true
+    - text: おいしい
+      romaji: oishii
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おちゃがあたたかくて、おいしいです。
+    romaji: Ocha ga atatakakute, oishii desu.
+    translation_zh_tw: 茶暖暖的，好喝。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: まどのそとにはみどりのきがみえます。
+    romaji: Mado no soto ni wa midori no ki ga miemasu.
+    translation_zh_tw: 窗外可看到綠色的樹木。
+- id: s07
+  image: images/1241/s07.webp
+  visual_zh_tw: 茶已喝完，米娜從椅子站起，端起放著兩只空杯的托盤。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Quiet self-service cafe with light
+    oak counter, separate clearly distinct water station and return counter, window-side square oak table with two
+    chairs. One clear short water glass and one white ceramic tea cup on saucer, both transported on one supported
+    flat pale oak serving tray as introduced. Mina in mustard cardigan. No other persons shown. Mina, Japanese woman
+    aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers. Mina rises
+    from window chair, picks up flat tray level with exactly two empty cups, white ceramic on saucer and clear glass,
+    each supported. Show only the stated cast. Standing figures stand with connected feet planted on the clear floor
+    or pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text. Each
+    human has exactly two arms, two hands and two legs, five digits per hand; show only those naturally visible.
+    Any printed or electronic surface faces the actual reader.  The shot alone specifies visible props, people,
+    and moment; the general continuity context describes identity and palette. Use approved character and location
+    references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle
+    bands.
+  continuity:
+    characters: *id001
+    location: cafe
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Quiet self-service cafe with light oak counter, separate clearly distinct water station and return counter,
+      window-side square oak table with two chairs. One clear short water glass and one white ceramic tea cup on
+      saucer, both transported on one supported flat pale oak serving tray as introduced. Mina in mustard cardigan.
+      No other persons shown.
+    carry_over:
+    - 茶已喝完，米娜從椅子站起，端起放著兩只空杯的托盤。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: お茶
+      romaji: Ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲んで、
+      romaji: nonde,
+      reading: のんで
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カップ
+      romaji: kappu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: おちゃをのんで、ミナはつくえのうえのカップをみます。
+    romaji: Ocha o nonde, Mina wa tsukue no ue no kappu o mimasu.
+    translation_zh_tw: 喝完茶，米娜看看桌上的杯子。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+      space_after: true
+    - text: いす
+      romaji: Isu
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 立って、
+      romaji: tatte,
+      reading: たって
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: もうおちゃはありません。いすからたって、ふたつのコップをもちます。
+    romaji: Mō ocha wa arimasen. Isu kara tatte, futatsu no koppu o mochimasu.
+    translation_zh_tw: 茶已喝完。從座位站起來，端起兩個杯子。
+- id: s08
+  image: images/1241/s08.webp
+  visual_zh_tw: 米娜把放有兩個空杯的托盤放在指定回收檯。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Quiet self-service cafe with light
+    oak counter, separate clearly distinct water station and return counter, window-side square oak table with two
+    chairs. One clear short water glass and one white ceramic tea cup on saucer, both transported on one supported
+    flat pale oak serving tray as introduced. Mina in mustard cardigan. No other persons shown. Mina, Japanese woman
+    aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers. At return
+    counter beside water station, Mina sets flat tray down with both hands, white empty cup on saucer and same empty
+    glass remain on tray, no piles or clutter. Show only the stated cast. Standing figures stand with connected
+    feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the
+    action, with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end
+    at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text. Each human has exactly two arms, two hands and two legs, five digits
+    per hand; show only those naturally visible. Any printed or electronic surface faces the actual reader.  The
+    shot alone specifies visible props, people, and moment; the general continuity context describes identity and
+    palette. Use approved character and location references where applicable. No overlays, inset panels, cutaways,
+    borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: cafe
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Quiet self-service cafe with light oak counter, separate clearly distinct water station and return counter,
+      window-side square oak table with two chairs. One clear short water glass and one white ceramic tea cup on
+      saucer, both transported on one supported flat pale oak serving tray as introduced. Mina in mustard cardigan.
+      No other persons shown.
+    carry_over:
+    - 米娜把放有兩個空杯的托盤放在指定回收檯。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: カップ
+      romaji: kappu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 返す
+      romaji: kaesu
+      reading: かえす
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みせのひとにカップをかえすところがあります。
+    romaji: Mise no hito ni kappu o kaesu tokoro ga arimasu.
+    translation_zh_tw: 店內有歸還杯子的地方。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: カップ
+      romaji: kappu
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: そこ
+      romaji: soko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置いて、
+      romaji: oite,
+      reading: おいて
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: ミナはカップとコップをそこにおいて、みせのそとにでます。
+    romaji: Mina wa kappu to koppu o soko ni oite, mise no soto ni demasu.
+    translation_zh_tw: 米娜將茶杯和玻璃杯放回那裡，走出店外。
