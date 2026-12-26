@@ -78,7 +78,7 @@
 
 ここは机（つくえ）の下（した）ではなくて、何（なに）もない広い（ひろい）ところです。
 
-*Koko wa tsukue no shita deha nakute, nani mo nai hiroi tokoro desu.*
+*Koko wa tsukue no shita de wa nakute, nani mo nai hiroi tokoro desu.*
 
 ## s07
 

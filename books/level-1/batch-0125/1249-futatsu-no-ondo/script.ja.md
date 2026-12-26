@@ -42,7 +42,7 @@
 
 同じ（おなじ）机（つくえ）の上（うえ）にありますが、飲み物（のみもの）は同じ（おなじ）ではありません。
 
-*Onaji tsukue no ue ni arimasu ga, nomimono wa onaji deha arimasen.*
+*Onaji tsukue no ue ni arimasu ga, nomimono wa onaji de wa arimasen.*
 
 お茶（おちゃ）のほうは温かくて、（あたたかくて）氷（こおり）がある水（みず）のほうは冷たい（つめたい）です。
 
@@ -50,7 +50,7 @@
 
 二つ（ふたつ）は同じ（おなじ）色（いろ）ではありません。お茶（おちゃ）の色（いろ）は茶色（ちゃいろ）です。
 
-*Futatsu wa onaji iro deha arimasen. Ocha no iro wa chairo desu.*
+*Futatsu wa onaji iro de wa arimasen. Ocha no iro wa chairo desu.*
 
 ## s05
 

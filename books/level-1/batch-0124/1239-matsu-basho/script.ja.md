@@ -26,7 +26,7 @@
 
 電車（でんしゃ）が来る（くる）まで、線（せん）の外（そと）には行きません。（いきません）
 
-*Densha ga kuru made, sen no soto niha ikimasen.*
+*Densha ga kuru made, sen no soto ni wa ikimasen.*
 
 ## s03
 
@@ -88,7 +88,7 @@
 
 黄色い（きいろい）線（せん）のところでは、足（あし）の前（まえ）を見ます。（みます）
 
-*Kiiroi sen no tokoro deha, ashi no mae o mimasu.*
+*Kiiroi sen no tokoro de wa, ashi no mae o mimasu.*
 
 電車（でんしゃ）から人（ひと）が降りて（おりて）から、電車（でんしゃ）に乗ります。（のります）
 

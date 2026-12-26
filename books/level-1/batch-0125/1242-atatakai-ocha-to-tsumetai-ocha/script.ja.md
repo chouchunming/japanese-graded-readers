@@ -96,6 +96,6 @@
 
 *Onaji mise de futari wa ocha o nomimashita.*
 
-今日は（きょうは）温かい（あたたかい）お茶（おちゃ）と冷たい（つめたい）お茶（おちゃ）にしましたが、どちらもとてもおいしいです。
+今日（きょう）は温かい（あたたかい）お茶（おちゃ）と冷たい（つめたい）お茶（おちゃ）にしましたが、どちらもとてもおいしいです。
 
-*Kyōha atatakai ocha to tsumetai ocha ni shimashita ga, dochira mo totemo oishii desu.*
+*Kyō wa atatakai ocha to tsumetai ocha ni shimashita ga, dochira mo totemo oishii desu.*

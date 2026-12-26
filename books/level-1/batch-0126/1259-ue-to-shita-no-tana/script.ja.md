@@ -10,9 +10,9 @@
 
 *Heya ni wa tana ga hitotsu arimasu. Tana ni wa ue to shita no tokoro ga arimasu.*
 
-今日は（きょうは）この棚（たな）を使います。（つかいます）
+今日（きょう）はこの棚（たな）を使います。（つかいます）
 
-*Kyōha kono tana o tsukaimasu.*
+*Kyō wa kono tana o tsukaimasu.*
 
 ## s02
 

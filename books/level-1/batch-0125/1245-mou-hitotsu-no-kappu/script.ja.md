@@ -10,9 +10,9 @@
 
 *Tsukue no ue ni kyūsu to aoi kappu ga hitotsu arimasu.*
 
-今日は（きょうは）一人（ひとり）で友達（ともだち）の働く（はたらく）店（みせ）へ来ました。（きました）
+今日（きょう）は一人（ひとり）で友達（ともだち）の働く（はたらく）店（みせ）へ来ました。（きました）
 
-*Kyōha hitori de tomodachi no hataraku mise e kimashita.*
+*Kyō wa hitori de tomodachi no hataraku mise e kimashita.*
 
 ## s02
 
@@ -102,7 +102,7 @@
 
 カップがもう一つ（ひとつ）ありましたから、今日（きょう）は一人（ひとり）ではありません。
 
-*Kappu ga mō hitotsu arimashita kara, kyō wa hitori deha arimasen.*
+*Kappu ga mō hitotsu arimashita kara, kyō wa hitori de wa arimasen.*
 
 ユキは店員（てんいん）といっしょににこにこ笑います。（わらいます）
 

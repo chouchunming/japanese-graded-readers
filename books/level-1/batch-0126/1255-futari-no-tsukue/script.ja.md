@@ -36,7 +36,7 @@
 
 では、私（わたし）は右（みぎ）のところで読みます。（よみます）
 
-*Deha, watashi wa migi no tokoro de yomimasu.*
+*Dewa, watashi wa migi no tokoro de yomimasu.*
 
 二人（ふたり）で机（つくえ）を使います。（つかいます）
 

@@ -26,7 +26,7 @@
 
 急須（きゅうす）の中（なか）にはお茶（おちゃ）の葉（は）が入って（はいって）います。
 
-*Kyūsu no naka ni wa ocha no wa ga haitte imasu.*
+*Kyūsu no naka ni wa ocha no ha ga haitte imasu.*
 
 ## s03
 
@@ -46,7 +46,7 @@
 
 温かい（あたたかい）水（みず）とお茶（おちゃ）の葉（は）がいっしょになりました。
 
-*Atatakai mizu to ocha no wa ga issho ni narimashita.*
+*Atatakai mizu to ocha no ha ga issho ni narimashita.*
 
 まだカップに入れません。（いれません）少し（すこし）待ちます。（まちます）
 
