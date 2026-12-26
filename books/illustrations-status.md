@@ -1,6 +1,6 @@
 # 插圖備份狀態
 
-盤點日期：2026-12-24（台灣時間）。每本讀本的 `images/` 目錄可直接瀏覽已備份的 WebP 插圖，`illustrations.json` 記錄插圖及原尺寸素材的校驗值。
+盤點日期：2026-12-26（台灣時間）。每本讀本的 `images/` 目錄可直接瀏覽已備份的 WebP 插圖，`illustrations.json` 記錄插圖及原尺寸素材的校驗值。
 
 [原尺寸素材 ZIP（GitHub Releases）](https://github.com/chouchunming/japanese-graded-readers/releases/tag/illustration-masters-v1) 共 155 份，按級別、批次及修正版整理。2026-12-25 新增 [S0056 修正版紀錄](../reports/visual-corrections/S0056-s09.json)，保留原有素材版本。
 
@@ -10,8 +10,11 @@
 | 0B | 300 | 2,401 | 0 | 0 |
 | 0C | 300 | 2,400 | 0 | 0 |
 | 0D | 300 | 2,400 | 0 | 0 |
+| 1A | 100 | 80 | 720 | 90 |
 | START | 342 | 2,435 | 558 | 64 |
-| **合計** | **1,556** | **12,148** | **558** | **64** |
+| **合計** | **1,656** | **12,228** | **1,278** | **154** |
+
+Level 1A 本批讀本的尚缺插圖數包含尚待審查或備份的幕次。
 
 ## 尚未具備插圖的舊 Level Start 讀本
 
