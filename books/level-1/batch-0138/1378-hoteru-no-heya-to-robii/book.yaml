@@ -1,0 +1,1176 @@
+schema_version: 3
+id: '1378'
+batch: batch-0138
+level: 1A
+slug: hoteru-no-heya-to-robii
+title: ホテルの部屋とロビー
+summary_zh_tw: 健向由紀詢問旅館大廳與房間的用品和用途，了解何處休息、何處睡覺。
+speakers:
+- narrator
+- yuki
+- ken
+vocabulary:
+- surface: ロビー
+  reading: ロビー
+  lemma: ロビー
+  romaji: robī
+  spans:
+  - text: ロビー
+    romaji: robī
+  translation_zh_tw: 大廳
+  scene_id: s01
+- surface: 椅子
+  reading: いす
+  lemma: 椅子
+  romaji: isu
+  spans:
+  - text: 椅子
+    romaji: isu
+    reading: いす
+  translation_zh_tw: 椅子
+  scene_id: s02
+- surface: テーブル
+  reading: テーブル
+  lemma: テーブル
+  romaji: tēburu
+  spans:
+  - text: テーブル
+    romaji: tēburu
+  translation_zh_tw: 桌子
+  scene_id: s03
+- surface: 部屋
+  reading: へや
+  lemma: 部屋
+  romaji: heya
+  spans:
+  - text: 部屋
+    romaji: heya
+    reading: へや
+  translation_zh_tw: 房間
+  scene_id: s06
+- surface: ベッド
+  reading: ベッド
+  lemma: ベッド
+  romaji: beddo
+  spans:
+  - text: ベッド
+    romaji: beddo
+  translation_zh_tw: 床
+  scene_id: s07
+lexical_exceptions:
+- lemma: ホテル
+  reason: Hotel lobby and room.
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s08
+- lemma: ロビー
+  reason: The lobby with seating and window, referenced throughout.
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s08
+- lemma: テーブル
+  reason: Round table between lobby chairs.
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s08
+scenes:
+- id: s01
+  image: images/1378/s01.webp
+  visual_zh_tw: 健走進旅館大廳，由紀從櫃台旁迎接。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Small hotel with adjacent guest
+    lobby (two armchairs and one round table beside large window) and guest room one flight upstairs (one bed, one
+    desk and chair). Yuki receptionist, Ken guest. Fixed stairs at right side of lobby. Ken, Japanese man aged 31,
+    short black hair, moss-green overshirt, beige T-shirt, charcoal trousers. Yuki, Japanese woman aged 30, short
+    dark bob, pale-blue top, charcoal trousers, cream tote where stated. Wide lobby, exactly two armchairs and one
+    round table near window, stairway on right, Yuki meets Ken near entry. Show only the stated cast; each person
+    has exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props. Standing
+    figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported.
+    Show connected hands at the action, with physically plausible grips. Furniture and architecture never intersect
+    a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: &id001
+    - ken
+    - yuki
+    location: hotel lobby, guest room
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Small hotel with adjacent guest lobby (two armchairs and one round table beside large window) and guest room
+      one flight upstairs (one bed, one desk and chair). Yuki receptionist, Ken guest. Fixed stairs at right side
+      of lobby.
+    carry_over:
+    - 健走進旅館大廳，由紀從櫃台旁迎接。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 今日、
+      romaji: kyō,
+      reading: きょう
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ケンはきょう、このホテルにきました。
+    romaji: Ken wa kyō, kono hoteru ni kimashita.
+    translation_zh_tw: 健今天來到這間旅館。
+  - id: s01-l02
+    speaker: yuki
+    spans:
+    - text: こんにちは。
+      romaji: Konnichiwa.
+      space_after: true
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ロビー
+      romaji: robī
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: よ。
+      romaji: yo.
+    spoken: こんにちは。ここはホテルのロビーですよ。
+    romaji: Konnichiwa. Koko wa hoteru no robī desu yo.
+    translation_zh_tw: 你好。這裡是旅館的大廳喔。
+  - id: s01-l03
+    speaker: ken
+    spans:
+    - text: ロビー
+      romaji: Robī
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 何
+      romaji: nani
+      reading: なに
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ロビーには、なにがありますか。
+    romaji: Robī ni wa, nani ga arimasu ka.
+    translation_zh_tw: 大廳裡有什麼呢？
+- id: s02
+  image: images/1378/s02.webp
+  visual_zh_tw: 由紀指向大窗旁的兩張扶手椅。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Small hotel with adjacent guest
+    lobby (two armchairs and one round table beside large window) and guest room one flight upstairs (one bed, one
+    desk and chair). Yuki receptionist, Ken guest. Fixed stairs at right side of lobby. Ken, Japanese man aged 31,
+    short black hair, moss-green overshirt, beige T-shirt, charcoal trousers. Yuki, Japanese woman aged 30, short
+    dark bob, pale-blue top, charcoal trousers, cream tote where stated. Yuki gestures toward exactly two grounded
+    armchairs on either side of table, Ken standing beside, fixed window behind chairs. Show only the stated cast;
+    each person has exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props.
+    Standing figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly
+    supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture never
+    intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent.
+    Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: hotel lobby, guest room
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Small hotel with adjacent guest lobby (two armchairs and one round table beside large window) and guest room
+      one flight upstairs (one bed, one desk and chair). Yuki receptionist, Ken guest. Fixed stairs at right side
+      of lobby.
+    carry_over:
+    - 由紀指向大窗旁的兩張扶手椅。
+  lines:
+  - id: s02-l01
+    speaker: yuki
+    spans:
+    - text: 大きい
+      romaji: Ōkii
+      reading: おおきい
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: おおきいまどのちかくにいすがふたつあります。
+    romaji: Ōkii mado no chikaku ni isu ga futatsu arimasu.
+    translation_zh_tw: 大窗戶附近有兩張椅子。
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 休む
+      romaji: yasumu
+      reading: やすむ
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます
+      romaji: dekimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ここですこしやすむことができますか。
+    romaji: Koko de sukoshi yasumu koto ga dekimasu ka.
+    translation_zh_tw: 可以在這裡休息一下嗎？
+  - id: s02-l03
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: ホテル
+      romaji: Hoteru
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来た
+      romaji: kita
+      reading: きた
+      space_after: true
+    - text: 人
+      romaji: hito
+      reading: ひと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座る
+      romaji: suwaru
+      reading: すわる
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます。
+      romaji: dekimasu.
+    spoken: はい。ホテルにきたひとはここにすわることができます。
+    romaji: Hai. Hoteru ni kita hito wa koko ni suwaru koto ga dekimasu.
+    translation_zh_tw: 可以。來旅館的人可以坐在這裡。
+- id: s03
+  image: images/1378/s03.webp
+  visual_zh_tw: 健看到兩張椅子間的圓桌，詢問用途。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Small hotel with adjacent guest
+    lobby (two armchairs and one round table beside large window) and guest room one flight upstairs (one bed, one
+    desk and chair). Yuki receptionist, Ken guest. Fixed stairs at right side of lobby. Ken, Japanese man aged 31,
+    short black hair, moss-green overshirt, beige T-shirt, charcoal trousers. Yuki, Japanese woman aged 30, short
+    dark bob, pale-blue top, charcoal trousers, cream tote where stated. Ken points to round table between two armchairs,
+    Yuki faces him, both standing clear. Show only the stated cast; each person has exactly two arms, two hands,
+    and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: hotel lobby, guest room
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Small hotel with adjacent guest lobby (two armchairs and one round table beside large window) and guest room
+      one flight upstairs (one bed, one desk and chair). Yuki receptionist, Ken guest. Fixed stairs at right side
+      of lobby.
+    carry_over:
+    - 健看到兩張椅子間的圓桌，詢問用途。
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: 椅子
+      romaji: Isu
+      reading: いす
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: テーブル
+      romaji: tēburu
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: いすのそばにちいさいテーブルもありますね。
+    romaji: Isu no soba ni chiisai tēburu mo arimasu ne.
+    translation_zh_tw: 椅子旁還有張小桌子呢。
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 本
+      romaji: Hon
+      reading: ほん
+      space_after: true
+    - text: や
+      romaji: ya
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: テーブル
+      romaji: tēburu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置く
+      romaji: oku
+      reading: おく
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます。
+      romaji: dekimasu.
+    spoken: はい。ほんやコップをテーブルのうえにおくことができます。
+    romaji: Hai. Hon ya koppu o tēburu no ue ni oku koto ga dekimasu.
+    translation_zh_tw: 是的。書或杯子可以放在桌上。
+  - id: s03-l03
+    speaker: ken
+    spans:
+    - text: 友達
+      romaji: Tomodachi
+      reading: ともだち
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 会って
+      romaji: atte
+      reading: あって
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: ん
+      romaji: n
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: ともだちとここであってもいいんですね。
+    romaji: Tomodachi to koko de atte mo ii n desu ne.
+    translation_zh_tw: 也可以在這裡和朋友見面呢。
+- id: s04
+  image: images/1378/s04.webp
+  visual_zh_tw: 由紀與健暫坐在大廳兩張椅子上。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Small hotel with adjacent guest
+    lobby (two armchairs and one round table beside large window) and guest room one flight upstairs (one bed, one
+    desk and chair). Yuki receptionist, Ken guest. Fixed stairs at right side of lobby. Ken, Japanese man aged 31,
+    short black hair, moss-green overshirt, beige T-shirt, charcoal trousers. Yuki, Japanese woman aged 30, short
+    dark bob, pale-blue top, charcoal trousers, cream tote where stated. Both seated facing each other in fixed
+    separate armchairs with empty round table between, feet supported, natural smiles. Show only the stated cast;
+    each person has exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props.
+    Standing figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly
+    supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture never
+    intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent.
+    Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: hotel lobby, guest room
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Small hotel with adjacent guest lobby (two armchairs and one round table beside large window) and guest room
+      one flight upstairs (one bed, one desk and chair). Yuki receptionist, Ken guest. Fixed stairs at right side
+      of lobby.
+    carry_over:
+    - 由紀與健暫坐在大廳兩張椅子上。
+  lines:
+  - id: s04-l01
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 友達
+      romaji: tomodachi
+      reading: ともだち
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 話す
+      romaji: hanasu
+      reading: はなす
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: できます
+      romaji: dekimasu
+      space_after: true
+    - text: よ。
+      romaji: yo.
+    spoken: はい。ここでともだちとはなすこともできますよ。
+    romaji: Hai. Koko de tomodachi to hanasu koto mo dekimasu yo.
+    translation_zh_tw: 對。也可以在這裡和朋友聊天喔。
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: ロビー
+      romaji: Robī
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 二人
+      romaji: futari
+      reading: ふたり
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 話す
+      romaji: hanasu
+      reading: はなす
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: ロビーはふたりではなすところですね。
+    romaji: Robī wa futari de hanasu tokoro desu ne.
+    translation_zh_tw: 大廳是兩人可以聊天的地方呢。
+  - id: s04-l03
+    speaker: yuki
+    spans:
+    - text: 部屋
+      romaji: Heya
+      reading: へや
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 戻りましょう
+      romaji: modorimashō
+      reading: もどりましょう
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: へやもみてから、ここにもどりましょうか。
+    romaji: Heya mo mite kara, koko ni modorimashō ka.
+    translation_zh_tw: 要先看看房間，再回到這裡嗎？
+- id: s05
+  image: images/1378/s05.webp
+  visual_zh_tw: 兩人站起來走到大廳右側樓梯前。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Small hotel with adjacent guest
+    lobby (two armchairs and one round table beside large window) and guest room one flight upstairs (one bed, one
+    desk and chair). Yuki receptionist, Ken guest. Fixed stairs at right side of lobby. Ken, Japanese man aged 31,
+    short black hair, moss-green overshirt, beige T-shirt, charcoal trousers. Yuki, Japanese woman aged 30, short
+    dark bob, pale-blue top, charcoal trousers, cream tote where stated. Yuki and Ken stand at base of same lobby
+    stairs, armchairs behind, Yuki gestures upward. Show only the stated cast; each person has exactly two arms,
+    two hands, and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with
+    connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: hotel lobby, guest room
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Small hotel with adjacent guest lobby (two armchairs and one round table beside large window) and guest room
+      one flight upstairs (one bed, one desk and chair). Yuki receptionist, Ken guest. Fixed stairs at right side
+      of lobby.
+    carry_over:
+    - 兩人站起來走到大廳右側樓梯前。
+  lines:
+  - id: s05-l01
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 私
+      romaji: Watashi
+      reading: わたし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どこ
+      romaji: doko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: はい。わたしのへやはどこにありますか。
+    romaji: Hai. Watashi no heya wa doko ni arimasu ka.
+    translation_zh_tw: 好。我的房間在哪裡呢？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: ロビー
+      romaji: Robī
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 階段
+      romaji: kaidan
+      reading: かいだん
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ロビーのみぎのかいだんからうえにいきます。
+    romaji: Robī no migi no kaidan kara ue ni ikimasu.
+    translation_zh_tw: 從大廳右邊的樓梯上去。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 階段
+      romaji: kaidan
+      reading: かいだん
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行って、
+      romaji: itte,
+      reading: いって
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: ふたりはかいだんからうえにいって、へやにはいります。
+    romaji: Futari wa kaidan kara ue ni itte, heya ni hairimasu.
+    translation_zh_tw: 兩人走上樓梯，前往房間。
+- id: s06
+  image: images/1378/s06.webp
+  visual_zh_tw: 由紀帶健走入自己的旅館房間。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Small hotel with adjacent guest
+    lobby (two armchairs and one round table beside large window) and guest room one flight upstairs (one bed, one
+    desk and chair). Yuki receptionist, Ken guest. Fixed stairs at right side of lobby. Ken, Japanese man aged 31,
+    short black hair, moss-green overshirt, beige T-shirt, charcoal trousers. Yuki, Japanese woman aged 30, short
+    dark bob, pale-blue top, charcoal trousers, cream tote where stated. Inside separate guest room with one bed
+    and desk plus chair, Ken and Yuki just inside open doorway, fixed simple room. Show only the stated cast; each
+    person has exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props.
+    Standing figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly
+    supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture never
+    intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent.
+    Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: hotel lobby, guest room
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Small hotel with adjacent guest lobby (two armchairs and one round table beside large window) and guest room
+      one flight upstairs (one bed, one desk and chair). Yuki receptionist, Ken guest. Fixed stairs at right side
+      of lobby.
+    carry_over:
+    - 由紀帶健走入自己的旅館房間。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ロビー
+      romaji: Robī
+      space_after: true
+    - text: より
+      romaji: yori
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 二人
+      romaji: futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: ロビーよりちいさいへやにふたりははいります。
+    romaji: Robī yori chiisai heya ni futari wa hairimasu.
+    translation_zh_tw: 兩人走進比大廳小的房間。
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: このへやにはつくえといすがありますね。
+    romaji: Kono heya ni wa tsukue to isu ga arimasu ne.
+    translation_zh_tw: 這間房間裡有桌子和椅子呢。
+  - id: s06-l03
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読む
+      romaji: yomu
+      reading: よむ
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます。
+      romaji: dekimasu.
+    spoken: はい。つくえのまえでほんをよむことができます。
+    romaji: Hai. Tsukue no mae de hon o yomu koto ga dekimasu.
+    translation_zh_tw: 對。可以在桌前閱讀書籍。
+- id: s07
+  image: images/1378/s07.webp
+  visual_zh_tw: 健看到房內的床，由紀說明可以睡覺。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Small hotel with adjacent guest
+    lobby (two armchairs and one round table beside large window) and guest room one flight upstairs (one bed, one
+    desk and chair). Yuki receptionist, Ken guest. Fixed stairs at right side of lobby. Ken, Japanese man aged 31,
+    short black hair, moss-green overshirt, beige T-shirt, charcoal trousers. Yuki, Japanese woman aged 30, short
+    dark bob, pale-blue top, charcoal trousers, cream tote where stated. Ken stands beside single neatly made bed,
+    Yuki gesturing toward it, desk and chair unchanged. Show only the stated cast; each person has exactly two arms,
+    two hands, and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with
+    connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: hotel lobby, guest room
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Small hotel with adjacent guest lobby (two armchairs and one round table beside large window) and guest room
+      one flight upstairs (one bed, one desk and chair). Yuki receptionist, Ken guest. Fixed stairs at right side
+      of lobby.
+    carry_over:
+    - 健看到房內的床，由紀說明可以睡覺。
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ベッド
+      romaji: beddo
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: つくえのちかくにベッドもありますね。
+    romaji: Tsukue no chikaku ni beddo mo arimasu ne.
+    translation_zh_tw: 桌子附近也有床呢。
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 夜
+      romaji: Yoru
+      reading: よる
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ベッド
+      romaji: beddo
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: ゆっくり
+      romaji: yukkuri
+      space_after: true
+    - text: 寝て
+      romaji: nete
+      reading: ねて
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: はい。よるはこのベッドでゆっくりねてください。
+    romaji: Hai. Yoru wa kono beddo de yukkuri nete kudasai.
+    translation_zh_tw: 對。晚上請在這張床上好好睡覺。
+  - id: s07-l03
+    speaker: ken
+    spans:
+    - text: 部屋
+      romaji: Heya
+      reading: へや
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 静か
+      romaji: shizuka
+      reading: しずか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 休む
+      romaji: yasumu
+      reading: やすむ
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: へやはしずかにやすむところですね。
+    romaji: Heya wa shizuka ni yasumu tokoro desu ne.
+    translation_zh_tw: 房間是安靜休息的地方呢。
+- id: s08
+  image: images/1378/s08.webp
+  visual_zh_tw: 兩人回到同一個大廳，確認之後可以在這裡等朋友。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Small hotel with adjacent guest
+    lobby (two armchairs and one round table beside large window) and guest room one flight upstairs (one bed, one
+    desk and chair). Yuki receptionist, Ken guest. Fixed stairs at right side of lobby. Ken, Japanese man aged 31,
+    short black hair, moss-green overshirt, beige T-shirt, charcoal trousers. Yuki, Japanese woman aged 30, short
+    dark bob, pale-blue top, charcoal trousers, cream tote where stated. Back in same lobby at fixed seating area,
+    Ken standing beside round table, Yuki next to him, armchairs and window unchanged. Show only the stated cast;
+    each person has exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props.
+    Standing figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly
+    supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture never
+    intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent.
+    Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: hotel lobby, guest room
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Small hotel with adjacent guest lobby (two armchairs and one round table beside large window) and guest room
+      one flight upstairs (one bed, one desk and chair). Yuki receptionist, Ken guest. Fixed stairs at right side
+      of lobby.
+    carry_over:
+    - 兩人回到同一個大廳，確認之後可以在這裡等朋友。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 部屋
+      romaji: Heya
+      reading: へや
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 二人
+      romaji: futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ロビー
+      romaji: robī
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 戻ります。
+      romaji: modorimasu.
+      reading: もどります
+    spoken: へやをみてから、ふたりはホテルのロビーにもどります。
+    romaji: Heya o mite kara, futari wa hoteru no robī ni modorimasu.
+    translation_zh_tw: 看過房間後，兩人回到旅館的大廳。
+  - id: s08-l02
+    speaker: ken
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 友達
+      romaji: tomodachi
+      reading: ともだち
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 会う
+      romaji: au
+      reading: あう
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ロビー
+      romaji: robī
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 待ちます。
+      romaji: machimasu.
+      reading: まちます
+    spoken: これからともだちとあうまえに、このロビーでまちます。
+    romaji: Kore kara tomodachi to au mae ni, kono robī de machimasu.
+    translation_zh_tw: 之後和朋友見面時，我會在這個大廳等候。
+  - id: s08-l03
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って
+      romaji: suwatte
+      reading: すわって
+      space_after: true
+    - text: 待って
+      romaji: matte
+      reading: まって
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: はい。まどのちかくのいすにすわってまってください。
+    romaji: Hai. Mado no chikaku no isu ni suwatte matte kudasai.
+    translation_zh_tw: 好。請坐在靠窗的椅子上等候。
