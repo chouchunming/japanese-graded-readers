@@ -34,7 +34,7 @@
 
 では、右（みぎ）の箱（ばこ）には何（なん）の絵（え）がありますか。
 
-*Deha, migi no bako ni wa nan no e ga arimasu ka.*
+*Dewa, migi no bako ni wa nan no e ga arimasu ka.*
 
 瓶（びん）の絵（え）があります。私（わたし）の手（て）にある瓶（びん）と同じ（おなじ）です。この絵（え）がある箱（ばこ）に瓶（びん）を入れます。（いれます）
 
