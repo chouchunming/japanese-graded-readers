@@ -86,9 +86,9 @@
 
 ## s07
 
-はい。上（うえ）に行く（いく）と、部屋（へや）のドアがありますね。
+はい。この階段（かいだん）で上（うえ）に行く（いく）と、部屋（へや）のドアがありますね。
 
-*Hai. Ue ni iku to, heya no doa ga arimasu ne.*
+*Hai. Kono kaidan de ue ni iku to, heya no doa ga arimasu ne.*
 
 はい。カードの番号（ばんごう）とドアの番号（ばんごう）は同じ（おなじ）です。
 
