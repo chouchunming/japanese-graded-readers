@@ -42,9 +42,9 @@
 
 ## s05
 
-私（わたくし）のかばんの中（なか）には白い（しろい）ハンカチがあります。少し（すこし）見ます（みます）ね。
+私（わたし）のかばんの中（なか）には白い（しろい）ハンカチがあります。少し（すこし）見ます（みます）ね。
 
-*Watakushi no kaban no naka ni wa shiroi hankachi ga arimasu. Sukoshi mimasu ne.*
+*Watashi no kaban no naka ni wa shiroi hankachi ga arimasu. Sukoshi mimasu ne.*
 
 ミナはかばんの中（なか）を見ました。（みました）でも、白い（しろい）ハンカチはありません。青い（あおい）本（ほん）はあります。
 
@@ -56,9 +56,9 @@
 
 *Koko ni chiisai aoi hana ga arimasu. Mina no hankachi to onaji desu ka.*
 
-はい、同じ（おなじ）です。私（わたくし）のハンカチですよ。
+はい、同じ（おなじ）です。私（わたし）のハンカチですよ。
 
-*Hai, onaji desu. Watakushi no hankachi desu yo.*
+*Hai, onaji desu. Watashi no hankachi desu yo.*
 
 ## s07
 
