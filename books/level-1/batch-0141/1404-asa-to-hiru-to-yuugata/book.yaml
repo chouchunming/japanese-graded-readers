@@ -1,0 +1,1280 @@
+schema_version: 3
+id: '1404'
+batch: batch-0141
+level: 1A
+slug: asa-to-hiru-to-yuugata
+title: 朝と昼と夕方
+summary_zh_tw: 由紀在同一房間的窗旁，看見早晨、中午、傍晚光線不同，理解時間詞。
+speakers:
+- narrator
+vocabulary:
+- surface: 朝
+  reading: あさ
+  lemma: 朝
+  romaji: asa
+  spans:
+  - text: 朝
+    romaji: asa
+    reading: あさ
+  translation_zh_tw: 早晨
+  scene_id: s01
+- surface: 昼
+  reading: ひる
+  lemma: 昼
+  romaji: hiru
+  spans:
+  - text: 昼
+    romaji: hiru
+    reading: ひる
+  translation_zh_tw: 中午
+  scene_id: s03
+- surface: 夕方
+  reading: ゆうがた
+  lemma: 夕方
+  romaji: yūgata
+  spans:
+  - text: 夕方
+    romaji: yūgata
+    reading: ゆうがた
+  translation_zh_tw: 傍晚
+  scene_id: s05
+- surface: 窓
+  reading: まど
+  lemma: 窓
+  romaji: mado
+  spans:
+  - text: 窓
+    romaji: mado
+    reading: まど
+  translation_zh_tw: 窗戶
+  scene_id: s01
+- surface: 空
+  reading: そら
+  lemma: 空
+  romaji: sora
+  spans:
+  - text: 空
+    romaji: sora
+    reading: そら
+  translation_zh_tw: 天空
+  scene_id: s06
+lexical_exceptions:
+- lemma: 光
+  reason: 早晨、中午及傍晚透過同窗的光線，以及桌燈的光。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s06
+  - s07
+- lemma: 茶
+  reason: 桌上的茶杯。
+  supporting_scene_ids:
+  - s02
+- lemma: つける
+  reason: 中午關著的桌燈及由紀夜間打開桌燈。
+  supporting_scene_ids:
+  - s04
+  - s07
+- lemma: 夕方
+  reason: 窗外橘紅夕陽與同一房間的暗化。
+  supporting_scene_ids:
+  - s05
+  - s06
+  - s08
+- lemma: 違う
+  reason: 早晨與中午、傍晚光線顏色的變化。
+  supporting_scene_ids:
+  - s05
+  - s06
+  - s08
+- lemma: 閉じる
+  reason: 由紀闔上藍書。
+  supporting_scene_ids:
+  - s05
+- lemma: ランプ
+  reason: 由紀夜間打開桌燈。
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/1404/s01.webp
+  visual_zh_tw: 由紀早晨站在同一窗前，窗外淺藍天空，低角度柔和晨光照入。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Yuki's room with one fixed large
+    window overlooking same tree and open sky, low oak table, cream cup, one chair, curtains pale cream. No clock;
+    actual sun positions and color convey time of day. The room remains the same across all times. Yuki, Japanese
+    woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Yuki stands at fixed
+    window early in morning, cool pale sky with gentle low light, familiar tree outside. Show only the stated cast.
+    Standing figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly
+    supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture never
+    intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent.
+    Full-bleed natural foreground. No captions, logos, or decorative text. Each person has exactly two anatomically
+    connected arms, two hands, and two legs; verify limbs and natural grip. Any reading or control surface faces
+    its actual reader or operator. Each prop is held or visibly supported. The exact shot is the visible moment;
+    continuity context identifies props and settings only. No extra copies of earlier/later props. No captions,
+    speech balloons, insets or arbitrary text.
+  continuity:
+    characters: &id001
+    - yuki
+    location: Yuki's living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Yuki's room with one fixed large window overlooking same tree and open sky, low oak table, cream cup, one
+      chair, curtains pale cream. No clock; actual sun positions and color convey time of day. The room remains
+      the same across all times.
+    carry_over:
+    - 由紀早晨站在同一窗前，窗外淺藍天空，低角度柔和晨光照入。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝、
+      romaji: asa,
+      reading: あさ
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ユキのへやにはおおきいまどがひとつあります。ユキはあさ、このまどのそばへいきます。
+    romaji: Yuki no heya ni wa ōkii mado ga hitotsu arimasu. Yuki wa asa, kono mado no soba e ikimasu.
+    translation_zh_tw: 由紀的房間有一扇大窗戶。早晨由紀走到這扇窗旁。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 外
+      romaji: Soto
+      reading: そと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 暗い
+      romaji: kurai
+      reading: くらい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: でも、
+      romaji: Demo,
+      space_after: true
+    - text: 空
+      romaji: sora
+      reading: そら
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: そとはまだすこしくらいです。でも、そらはもうあおいです。
+    romaji: Soto wa mada sukoshi kurai desu. Demo, sora wa mō aoi desu.
+    translation_zh_tw: 外面還有一點暗。不過天空已經是藍色了。
+- id: s02
+  image: images/1404/s02.webp
+  visual_zh_tw: 晨光斜照桌面一角，由紀坐下喝茶，桌面陰影清楚。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Yuki's room with one fixed large
+    window overlooking same tree and open sky, low oak table, cream cup, one chair, curtains pale cream. No clock;
+    actual sun positions and color convey time of day. The room remains the same across all times. Yuki, Japanese
+    woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Yuki seated at same
+    table with one cream cup; gentle oblique morning sunlight touches corner of tabletop, tree visible. Show only
+    the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated figures
+    are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture
+    never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20
+    percent. Full-bleed natural foreground. No captions, logos, or decorative text. Each person has exactly two
+    anatomically connected arms, two hands, and two legs; verify limbs and natural grip. Any reading or control
+    surface faces its actual reader or operator. Each prop is held or visibly supported. The exact shot is the visible
+    moment; continuity context identifies props and settings only. No extra copies of earlier/later props. No captions,
+    speech balloons, insets or arbitrary text.
+  continuity:
+    characters: *id001
+    location: Yuki's living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Yuki's room with one fixed large window overlooking same tree and open sky, low oak table, cream cup, one
+      chair, curtains pale cream. No clock; actual sun positions and color convey time of day. The room remains
+      the same across all times.
+    carry_over:
+    - 晨光斜照桌面一角，由紀坐下喝茶，桌面陰影清楚。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 光
+      romaji: hikari
+      reading: ひかり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+      space_after: true
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: ずつ
+      romaji: zutsu
+      space_after: true
+    - text: 明るく
+      romaji: akaruku
+      reading: あかるく
+      space_after: true
+    - text: なります。
+      romaji: narimasu.
+    spoken: あさのひかりはまどからはいります。つくえのうえがすこしずつあかるくなります。
+    romaji: Asa no hikari wa mado kara hairimasu. Tsukue no ue ga sukoshi zutsu akaruku narimasu.
+    translation_zh_tw: 早晨的光從窗戶照進來。桌面一點點亮起來。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝ご飯
+      romaji: asagohan
+      reading: あさごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べて
+      romaji: tabete
+      reading: たべて
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って、
+      romaji: suwatte,
+      reading: すわって
+      space_after: true
+    - text: ゆっくり
+      romaji: yukkuri
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みました。
+      romaji: nomimashita.
+      reading: のみました
+    spoken: ユキはあさごはんをたべてから、ここにすわって、ゆっくりおちゃをのみました。
+    romaji: Yuki wa asagohan o tabete kara, koko ni suwatte, yukkuri ocha o nomimashita.
+    translation_zh_tw: 由紀吃完早餐後，坐在這裡慢慢喝茶。
+- id: s03
+  image: images/1404/s03.webp
+  visual_zh_tw: 中午窗外天空明亮，桌面光斑位置改變，由紀站在桌旁拿一本書。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Yuki's room with one fixed large
+    window overlooking same tree and open sky, low oak table, cream cup, one chair, curtains pale cream. No clock;
+    actual sun positions and color convey time of day. The room remains the same across all times. Yuki, Japanese
+    woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Same room at noon,
+    bright clear sky overhead light and shorter shadows, Yuki holding one blue book, cup unchanged on table. Show
+    only the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated
+    figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text. Each person has
+    exactly two anatomically connected arms, two hands, and two legs; verify limbs and natural grip. Any reading
+    or control surface faces its actual reader or operator. Each prop is held or visibly supported. The exact shot
+    is the visible moment; continuity context identifies props and settings only. No extra copies of earlier/later
+    props. No captions, speech balloons, insets or arbitrary text.
+  continuity:
+    characters: *id001
+    location: Yuki's living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Yuki's room with one fixed large window overlooking same tree and open sky, low oak table, cream cup, one
+      chair, curtains pale cream. No clock; actual sun positions and color convey time of day. The room remains
+      the same across all times.
+    carry_over:
+    - 中午窗外天空明亮，桌面光斑位置改變，由紀站在桌旁拿一本書。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 昼
+      romaji: Hiru
+      reading: ひる
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なりました。
+      romaji: narimashita.
+      space_after: true
+    - text: 昼
+      romaji: Hiru
+      reading: ひる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 空
+      romaji: sora
+      reading: そら
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 空
+      romaji: sora
+      reading: そら
+      space_after: true
+    - text: より
+      romaji: yori
+      space_after: true
+    - text: 明るい
+      romaji: akarui
+      reading: あかるい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: ひるになりました。ひるのそらはあさのそらよりあかるいです。まどのそとにみどりのきがみえます。
+    romaji: Hiru ni narimashita. Hiru no sora wa asa no sora yori akarui desu. Mado no soto ni midori no ki ga miemasu.
+    translation_zh_tw: 到了中午。中午的天空比早晨明亮。看得見窗外的綠樹。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読みたい
+      romaji: yomitai
+      reading: よみたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ユキはまどのそばでほんをよみたいです。
+    romaji: Yuki wa mado no soba de hon o yomitai desu.
+    translation_zh_tw: 由紀想在窗邊讀書。
+- id: s04
+  image: images/1404/s04.webp
+  visual_zh_tw: 由紀坐在桌旁看書，室內明亮，燈未開，窗外白雲。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Yuki's room with one fixed large
+    window overlooking same tree and open sky, low oak table, cream cup, one chair, curtains pale cream. No clock;
+    actual sun positions and color convey time of day. The room remains the same across all times. Yuki, Japanese
+    woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Yuki reads single
+    open book on stable table; overhead room lamp off, bright sky with one soft cloud, same window. Show only the
+    stated cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated figures
+    are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture
+    never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20
+    percent. Full-bleed natural foreground. No captions, logos, or decorative text. Each person has exactly two
+    anatomically connected arms, two hands, and two legs; verify limbs and natural grip. Any reading or control
+    surface faces its actual reader or operator. Each prop is held or visibly supported. The exact shot is the visible
+    moment; continuity context identifies props and settings only. No extra copies of earlier/later props. No captions,
+    speech balloons, insets or arbitrary text.
+  continuity:
+    characters: *id001
+    location: Yuki's living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Yuki's room with one fixed large window overlooking same tree and open sky, low oak table, cream cup, one
+      chair, curtains pale cream. No clock; actual sun positions and color convey time of day. The room remains
+      the same across all times.
+    carry_over:
+    - 由紀坐在桌旁看書，室內明亮，燈未開，窗外白雲。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 昼
+      romaji: Hiru
+      reading: ひる
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: とても
+      romaji: totemo
+      space_after: true
+    - text: 明るい
+      romaji: akarui
+      reading: あかるい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 電気
+      romaji: Denki
+      reading: でんき
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: つけません。
+      romaji: tsukemasen.
+      space_after: true
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読む
+      romaji: yomu
+      reading: よむ
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます。
+      romaji: dekimasu.
+    spoken: ひるはへやのなかがとてもあかるいです。でんきをつけません。このへやでほんをよむことができます。
+    romaji: Hiru wa heya no naka ga totemo akarui desu. Denki o tsukemasen. Kono heya de hon o yomu koto ga dekimasu.
+    translation_zh_tw: 中午房間裡非常明亮。不開燈。在這房間可以讀書。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 入る
+      romaji: hairu
+      reading: はいる
+      space_after: true
+    - text: 光
+      romaji: hikari
+      reading: ひかり
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ゆっくり
+      romaji: yukkuri
+      space_after: true
+    - text: 読みました。
+      romaji: yomimashita.
+      reading: よみました
+    spoken: ユキはまどからはいるひかりで、ほんをゆっくりよみました。
+    romaji: Yuki wa mado kara hairu hikari de, hon o yukkuri yomimashita.
+    translation_zh_tw: 由紀藉由窗戶照進來的光，慢慢讀了書。
+- id: s05
+  image: images/1404/s05.webp
+  visual_zh_tw: 傍晚窗外天色轉金橘，桌面較暗，由紀闔上書走到窗邊。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Yuki's room with one fixed large
+    window overlooking same tree and open sky, low oak table, cream cup, one chair, curtains pale cream. No clock;
+    actual sun positions and color convey time of day. The room remains the same across all times. Yuki, Japanese
+    woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Same room at sunset,
+    sky warm golden orange, long soft shadows, Yuki standing by window, closed blue book and cup on table. Show
+    only the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated
+    figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text. Each person has
+    exactly two anatomically connected arms, two hands, and two legs; verify limbs and natural grip. Any reading
+    or control surface faces its actual reader or operator. Each prop is held or visibly supported. The exact shot
+    is the visible moment; continuity context identifies props and settings only. No extra copies of earlier/later
+    props. No captions, speech balloons, insets or arbitrary text.
+  continuity:
+    characters: *id001
+    location: Yuki's living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Yuki's room with one fixed large window overlooking same tree and open sky, low oak table, cream cup, one
+      chair, curtains pale cream. No clock; actual sun positions and color convey time of day. The room remains
+      the same across all times.
+    carry_over:
+    - 傍晚窗外天色轉金橘，桌面較暗，由紀闔上書走到窗邊。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 夕方
+      romaji: Yūgata
+      reading: ゆうがた
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なりました。
+      romaji: narimashita.
+      space_after: true
+    - text: 空
+      romaji: Sora
+      reading: そら
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 色
+      romaji: iro
+      reading: いろ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: や
+      romaji: ya
+      space_after: true
+    - text: 昼
+      romaji: hiru
+      reading: ひる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 色
+      romaji: iro
+      reading: いろ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 違います。
+      romaji: chigaimasu.
+      reading: ちがいます
+    spoken: ゆうがたになりました。そらのいろがあさやひるのいろとちがいます。
+    romaji: Yūgata ni narimashita. Sora no iro ga asa ya hiru no iro to chigaimasu.
+    translation_zh_tw: 到了傍晚。天空的顏色和早晨、中午的顏色不同。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 閉じて、
+      romaji: tojite,
+      reading: とじて
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見に
+      romaji: mini
+      reading: みに
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ユキはほんをとじて、おなじまどのそとをみにいきます。
+    romaji: Yuki wa hon o tojite, onaji mado no soto o mini ikimasu.
+    translation_zh_tw: 由紀闔上書，走去看看同一扇窗外。
+- id: s06
+  image: images/1404/s06.webp
+  visual_zh_tw: 由紀靠近窗前看橘紅色天空，室內光量逐漸下降。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Yuki's room with one fixed large
+    window overlooking same tree and open sky, low oak table, cream cup, one chair, curtains pale cream. No clock;
+    actual sun positions and color convey time of day. The room remains the same across all times. Yuki, Japanese
+    woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Yuki looks toward
+    orange and pink sky beyond same tree, room noticeably dimmer. Show only the stated cast. Standing figures stand
+    with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text. Each person has exactly two anatomically connected arms, two hands,
+    and two legs; verify limbs and natural grip. Any reading or control surface faces its actual reader or operator.
+    Each prop is held or visibly supported. The exact shot is the visible moment; continuity context identifies
+    props and settings only. No extra copies of earlier/later props. No captions, speech balloons, insets or arbitrary
+    text.
+  continuity:
+    characters: *id001
+    location: Yuki's living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Yuki's room with one fixed large window overlooking same tree and open sky, low oak table, cream cup, one
+      chair, curtains pale cream. No clock; actual sun positions and color convey time of day. The room remains
+      the same across all times.
+    carry_over:
+    - 由紀靠近窗前看橘紅色天空，室內光量逐漸下降。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: 夕方
+      romaji: Yūgata
+      reading: ゆうがた
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 空
+      romaji: sora
+      reading: そら
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 入る
+      romaji: hairu
+      reading: はいる
+      space_after: true
+    - text: 光
+      romaji: hikari
+      reading: ひかり
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 光
+      romaji: hikari
+      reading: ひかり
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 違います。
+      romaji: chigaimasu.
+      reading: ちがいます
+    spoken: ゆうがたのそらはすこしあかいです。まどからはいるひかりもあさのひかりとちがいます。
+    romaji: Yūgata no sora wa sukoshi akai desu. Mado kara hairu hikari mo asa no hikari to chigaimasu.
+    translation_zh_tw: 傍晚的天空有點紅。窗戶照進來的光也和早晨不同。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 夕方
+      romaji: Yūgata
+      reading: ゆうがた
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なる
+      romaji: naru
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: だんだん
+      romaji: dandan
+      space_after: true
+    - text: 暗く
+      romaji: kuraku
+      reading: くらく
+      space_after: true
+    - text: なります。
+      romaji: narimasu.
+    spoken: ゆうがたになると、へやのなかはだんだんくらくなります。
+    romaji: Yūgata ni naru to, heya no naka wa dandan kuraku narimasu.
+    translation_zh_tw: 到了傍晚，房間裡漸漸變暗。
+- id: s07
+  image: images/1404/s07.webp
+  visual_zh_tw: 夜晚由紀從桌旁站起，手伸向桌邊的檯燈開關，窗外已深藍。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Yuki's room with one fixed large
+    window overlooking same tree and open sky, low oak table, cream cup, one chair, curtains pale cream. No clock;
+    actual sun positions and color convey time of day. The room remains the same across all times. Yuki, Japanese
+    woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Yuki turns on one
+    stable desk lamp by table with finger, room warmly illuminated, dark blue sky through same window. Show only
+    the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated figures
+    are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture
+    never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20
+    percent. Full-bleed natural foreground. No captions, logos, or decorative text. Each person has exactly two
+    anatomically connected arms, two hands, and two legs; verify limbs and natural grip. Any reading or control
+    surface faces its actual reader or operator. Each prop is held or visibly supported. The exact shot is the visible
+    moment; continuity context identifies props and settings only. No extra copies of earlier/later props. No captions,
+    speech balloons, insets or arbitrary text.
+  continuity:
+    characters: *id001
+    location: Yuki's living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Yuki's room with one fixed large window overlooking same tree and open sky, low oak table, cream cup, one
+      chair, curtains pale cream. No clock; actual sun positions and color convey time of day. The room remains
+      the same across all times.
+    carry_over:
+    - 夜晚由紀從桌旁站起，手伸向桌邊的檯燈開關，窗外已深藍。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: 夜
+      romaji: yoru
+      reading: よる
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 外
+      romaji: Soto
+      reading: そと
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 暗い
+      romaji: kurai
+      reading: くらい
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ランプ
+      romaji: ranpu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: つけました。
+      romaji: tsukemashita.
+    spoken: もうよるです。そとがくらいですから、ユキはつくえのうえのランプをつけました。
+    romaji: Mō yoru desu. Soto ga kurai desu kara, Yuki wa tsukue no ue no ranpu o tsukemashita.
+    translation_zh_tw: 已經是晚上了。因為外面暗了，由紀打開桌燈。
+  - id: s07-l02
+    speaker: narrator
+    spans:
+    - text: 昼
+      romaji: Hiru
+      reading: ひる
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: が、
+      romaji: ga,
+      space_after: true
+    - text: 夜
+      romaji: yoru
+      reading: よる
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 電気
+      romaji: denki
+      reading: でんき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 光
+      romaji: hikari
+      reading: ひかり
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読みます。
+      romaji: yomimasu.
+      reading: よみます
+      space_after: true
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 明るく
+      romaji: akaruku
+      reading: あかるく
+      space_after: true
+    - text: なりました。
+      romaji: narimashita.
+    spoken: ひるとおなじつくえですが、よるはでんきのひかりでほんをよみます。つくえのうえがあかるくなりました。
+    romaji: Hiru to onaji tsukue desu ga, yoru wa denki no hikari de hon o yomimasu. Tsukue no ue ga akaruku narimashita.
+    translation_zh_tw: 雖然是白天用的同一張桌，但晚上靠燈光讀書。桌面變亮了。
+- id: s08
+  image: images/1404/s08.webp
+  visual_zh_tw: 夜間桌燈照亮書與杯子，由紀坐在桌旁，窗外深藍夜空。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Yuki's room with one fixed large
+    window overlooking same tree and open sky, low oak table, cream cup, one chair, curtains pale cream. No clock;
+    actual sun positions and color convey time of day. The room remains the same across all times. Yuki, Japanese
+    woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Yuki seated reading
+    under warm desk lamp, one blue book and one cup on same table, night sky. Show only the stated cast. Standing
+    figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported.
+    Show connected hands at the action, with physically plausible grips. Furniture and architecture never intersect
+    a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text. Each person has exactly two anatomically connected
+    arms, two hands, and two legs; verify limbs and natural grip. Any reading or control surface faces its actual
+    reader or operator. Each prop is held or visibly supported. The exact shot is the visible moment; continuity
+    context identifies props and settings only. No extra copies of earlier/later props. No captions, speech balloons,
+    insets or arbitrary text.
+  continuity:
+    characters: *id001
+    location: Yuki's living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Yuki's room with one fixed large window overlooking same tree and open sky, low oak table, cream cup, one
+      chair, curtains pale cream. No clock; actual sun positions and color convey time of day. The room remains
+      the same across all times.
+    carry_over:
+    - 夜間桌燈照亮書與杯子，由紀坐在桌旁，窗外深藍夜空。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 朝、
+      romaji: Asa,
+      reading: あさ
+      space_after: true
+    - text: 昼、
+      romaji: hiru,
+      reading: ひる
+      space_after: true
+    - text: 夕方、
+      romaji: yūgata,
+      reading: ゆうがた
+      space_after: true
+    - text: 夜
+      romaji: yoru
+      reading: よる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 空
+      romaji: sora
+      reading: そら
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ました。
+      romaji: mimashita.
+      reading: みました
+      space_after: true
+    - text: 同じ
+      romaji: Onaji
+      reading: おなじ
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: が、
+      romaji: ga,
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 空
+      romaji: sora
+      reading: そら
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 夕方
+      romaji: yūgata
+      reading: ゆうがた
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 空
+      romaji: sora
+      reading: そら
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 色
+      romaji: iro
+      reading: いろ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 違います。
+      romaji: chigaimasu.
+      reading: ちがいます
+    spoken: あさ、ひる、ゆうがた、よるのそらをみました。おなじまどですが、あさのそらとゆうがたのそらのいろはちがいます。
+    romaji: Asa, hiru, yūgata, yoru no sora o mimashita. Onaji mado desu ga, asa no sora to yūgata no sora no iro
+      wa chigaimasu.
+    translation_zh_tw: 看了早晨、中午、傍晚、夜晚的天空。雖然是同一扇窗，早晨與傍晚的天空顏色不同。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 今日、
+      romaji: kyō,
+      reading: きょう
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 空
+      romaji: sora
+      reading: そら
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: 空
+      romaji: sora
+      reading: そら
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ました。
+      romaji: mimashita.
+      reading: みました
+    spoken: ユキはきょう、あおいそらとあかいそらをみました。
+    romaji: Yuki wa kyō, aoi sora to akai sora o mimashita.
+    translation_zh_tw: 由紀今天看到了藍色與紅色天空。
