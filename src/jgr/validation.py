@@ -265,6 +265,17 @@ def validate_book(book: BookSpec, profile: LevelProfile) -> ValidationReport:
             )
         )
 
+    for vocabulary_index, vocabulary in enumerate(book.vocabulary):
+        if re.fullmatch(r"s[0-9]+", vocabulary.translation_zh_tw.strip(), re.IGNORECASE):
+            errors.append(
+                _issue(
+                    f"vocabulary[{vocabulary_index}].translation_zh_tw",
+                    "vocabulary_translation_is_scene_id",
+                    "Vocabulary translation contains a scene identifier instead of a translation",
+                    "error",
+                )
+            )
+
     if profile.require_romaji:
         for vocabulary_index, vocabulary in enumerate(book.vocabulary):
             vocabulary_path = f"vocabulary[{vocabulary_index}].romaji"

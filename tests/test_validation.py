@@ -132,6 +132,18 @@ def test_scene_count_boundaries(scene_count: int, expected_codes: set[str]) -> N
     assert {issue.code for issue in report.errors} == expected_codes
 
 
+def test_vocabulary_translation_rejects_misplaced_scene_identifier() -> None:
+    book = make_schema_two_book()
+    invalid = book.vocabulary[0].model_copy(update={"translation_zh_tw": "s03"})
+    report = validate_book(
+        book.model_copy(update={"vocabulary": (invalid, *book.vocabulary[1:])}),
+        load_level_profile("0A"),
+    )
+
+    issue, = (item for item in report.errors if item.code == "vocabulary_translation_is_scene_id")
+    assert issue.path == "vocabulary[0].translation_zh_tw"
+
+
 def test_level_zero_requires_schema_two_romaji_and_kanji_readings() -> None:
     raw = make_book().model_dump(mode="json")
     raw["schema_version"] = 2
