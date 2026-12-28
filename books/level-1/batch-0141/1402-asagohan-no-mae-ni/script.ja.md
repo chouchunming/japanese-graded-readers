@@ -2,9 +2,9 @@
 
 ## s01
 
-朝（あさ）です。ケンとユキは一緒（いっしょ）に朝ご飯（あさごはん）を食べます。（たべます）今（いま）は机（つくえ）の上（うえ）に何（なん）もありません。
+朝（あさ）です。ケンとユキは一緒（いっしょ）に朝ご飯（あさごはん）を食べます。（たべます）今（いま）は机（つくえ）の上（うえ）に何（なに）もありません。
 
-*Asa desu. Ken to Yuki wa issho ni asagohan o tabemasu. Ima wa tsukue no ue ni nan mo arimasen.*
+*Asa desu. Ken to Yuki wa issho ni asagohan o tabemasu. Ima wa tsukue no ue ni nani mo arimasen.*
 
 先（さき）にお茶（おちゃ）を飲みます（のみます）か。私（わたし）も早く（はやく）パンを食べたい（たべたい）です。
 

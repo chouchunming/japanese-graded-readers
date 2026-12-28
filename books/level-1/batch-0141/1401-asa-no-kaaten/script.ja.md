@@ -56,9 +56,9 @@
 
 *Asagohan ga owarimashita. Mina wa sara to koppu o daidokoro ni motte ikimasu.*
 
-机（つくえ）の上（うえ）にはもう何（なん）もありません。これから町（まち）へ行きます。（いきます）
+机（つくえ）の上（うえ）にはもう何（なに）もありません。これから町（まち）へ行きます。（いきます）
 
-*Tsukue no ue ni wa mō nan mo arimasen. Kore kara machi e ikimasu.*
+*Tsukue no ue ni wa mō nani mo arimasen. Kore kara machi e ikimasu.*
 
 ## s07
 

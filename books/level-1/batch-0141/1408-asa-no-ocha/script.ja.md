@@ -16,9 +16,9 @@
 
 *Mazu, chawan o hitotsu torimasu. Midori no chawan wa chiisai desu.*
 
-ケンは茶碗（ちゃわん）を机（つくえ）の上（うえ）に置きます。（おきます）まだ茶碗（ちゃわん）の中（なか）には何（なん）もありません。
+ケンは茶碗（ちゃわん）を机（つくえ）の上（うえ）に置きます。（おきます）まだ茶碗（ちゃわん）の中（なか）には何（なに）もありません。
 
-*Ken wa chawan o tsukue no ue ni okimasu. Mada chawan no naka ni wa nan mo arimasen.*
+*Ken wa chawan o tsukue no ue ni okimasu. Mada chawan no naka ni wa nani mo arimasen.*
 
 ## s03
 
@@ -72,9 +72,9 @@
 
 ## s08
 
-最後（さいご）に茶碗（ちゃわん）と急須（きゅうす）を洗いました。（あらいました）今（いま）は机（つくえ）の上（うえ）に何（なん）もありません。
+最後（さいご）に茶碗（ちゃわん）と急須（きゅうす）を洗いました。（あらいました）今（いま）は机（つくえ）の上（うえ）に何（なに）もありません。
 
-*Saigo ni chawan to kyūsu o araimashita. Ima wa tsukue no ue ni nan mo arimasen.*
+*Saigo ni chawan to kyūsu o araimashita. Ima wa tsukue no ue ni nani mo arimasen.*
 
 ケンは朝（あさ）のお茶（おちゃ）の時間（じかん）が好き（すき）です。今日（きょう）もゆっくり飲みました。（のみました）明日（あした）も朝、（あさ）お茶（おちゃ）を飲みます。（のみます）
 

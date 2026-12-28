@@ -12,9 +12,9 @@
 
 ## s02
 
-ムギはミナの前（まえ）を歩いて、（あるいて）台所（だいどころ）の方（ほう）に行きます。（いきます）猫（ねこ）は何（なん）をしたいですか。
+ムギはミナの前（まえ）を歩いて、（あるいて）台所（だいどころ）の方（ほう）に行きます。（いきます）猫（ねこ）は何（なに）をしたいですか。
 
-*Mugi wa Mina no mae o aruite, daidokoro no hō ni ikimasu. Neko wa nan o shitai desu ka.*
+*Mugi wa Mina no mae o aruite, daidokoro no hō ni ikimasu. Neko wa nani o shitai desu ka.*
 
 あ、もう朝ご飯（あさごはん）の時間（じかん）ですね。少し（すこし）待って（まって）ね。
 
@@ -26,9 +26,9 @@
 
 *Daidokoro ni wa Mugi no sara ga futatsu arimasu. Hitotsu wa aokute, mō hitotsu wa shiroi desu.*
 
-青い（あおい）皿（さら）には何（なん）もありません。ムギはここで待って（まって）います。
+青い（あおい）皿（さら）には何（なに）もありません。ムギはここで待って（まって）います。
 
-*Aoi sara ni wa nan mo arimasen. Mugi wa koko de matte imasu.*
+*Aoi sara ni wa nani mo arimasen. Mugi wa koko de matte imasu.*
 
 ## s04
 

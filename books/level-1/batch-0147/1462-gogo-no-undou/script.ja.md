@@ -48,9 +48,9 @@
 
 *Hiru ni narimashita. Futari wa issho ni hirugohan o tabemashita.*
 
-午後（ごご）は何（なん）をする予定（よてい）ですか。
+午後（ごご）は何（なに）をする予定（よてい）ですか。
 
-*Gogo wa nan o suru yotei desu ka.*
+*Gogo wa nani o suru yotei desu ka.*
 
 昼ご飯（ひるごはん）を食べた（たべた）後（あと）で、公園（こうえん）を歩きたい（あるきたい）です。
 

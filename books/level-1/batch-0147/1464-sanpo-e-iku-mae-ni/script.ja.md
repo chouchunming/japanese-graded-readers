@@ -10,9 +10,9 @@
 
 *Hai. Demo dekakeru mae ni, sukoshi yōi o shimashō.*
 
-まず、何（なん）をしたらいいですか。
+まず、何（なに）をしたらいいですか。
 
-*Mazu, nan o shitara ii desu ka.*
+*Mazu, nani o shitara ii desu ka.*
 
 ## s02
 

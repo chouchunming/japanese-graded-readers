@@ -2,9 +2,9 @@
 
 ## s01
 
-今日（きょう）は土曜日（どようび）ですね。明日（あした）は何（なん）をする予定（よてい）ですか。
+今日（きょう）は土曜日（どようび）ですね。明日（あした）は何（なに）をする予定（よてい）ですか。
 
-*Kyō wa doyōbi desu ne. Ashita wa nan o suru yotei desu ka.*
+*Kyō wa doyōbi desu ne. Ashita wa nani o suru yotei desu ka.*
 
 明日（あした）の朝、（あさ）買い物（かいもの）に行きたい（いきたい）です。今日（きょう）は家（いえ）にいます。
 
@@ -16,9 +16,9 @@
 
 ## s02
 
-明日（あした）何（なん）を買います（かいます）か。私（わたし）はパンと牛乳（ぎゅうにゅう）を買います。（かいます）
+明日（あした）何（なに）を買います（かいます）か。私（わたし）はパンと牛乳（ぎゅうにゅう）を買います。（かいます）
 
-*Ashita nan o kaimasu ka. Watashi wa pan to gyūnyū o kaimasu.*
+*Ashita nani o kaimasu ka. Watashi wa pan to gyūnyū o kaimasu.*
 
 私（わたし）はりんごを買いたい（かいたい）です。一緒（いっしょ）に買い物（かいもの）に行きましょう。（いきましょう）
 
