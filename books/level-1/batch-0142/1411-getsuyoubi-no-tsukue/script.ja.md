@@ -32,9 +32,9 @@
 
 ## s04
 
-次（つぎ）に、机（つくえ）の近く（ちかく）の小さい（ちいさい）箱（はこ）を取ります。（とります）箱（はこ）の中（なか）にはまだ何（なん）もありません。
+次（つぎ）に、机（つくえ）の近く（ちかく）の小さい（ちいさい）箱（はこ）を取ります。（とります）箱（はこ）の中（なか）にはまだ何（なに）もありません。
 
-*Tsugi ni, tsukue no chikaku no chiisai hako o torimasu. Hako no naka ni wa mada nan mo arimasen.*
+*Tsugi ni, tsukue no chikaku no chiisai hako o torimasu. Hako no naka ni wa mada nani mo arimasen.*
 
 今日（きょう）はこの箱（はこ）を使います。（つかいます）金曜日（きんようび）までこの箱（はこ）の中（なか）に紙（かみ）を入れます。（いれます）
 
@@ -56,9 +56,9 @@
 
 *Ken wa midori no nōto o hirakimasu. Kyō wa kono nōto o tsukatte ji o kakitai desu.*
 
-ノートの白い（しろい）紙（かみ）の上（うえ）にはまだ何（なん）もありません。
+ノートの白い（しろい）紙（かみ）の上（うえ）にはまだ何（なに）もありません。
 
-*Nōto no shiroi kami no ue ni wa mada nan mo arimasen.*
+*Nōto no shiroi kami no ue ni wa mada nani mo arimasen.*
 
 ## s07
 
