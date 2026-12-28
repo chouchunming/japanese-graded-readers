@@ -52,9 +52,9 @@
 
 *Tokei wa jūniji desu. Ima wa hiru no jikan desu.*
 
-ミナは弁当（べんとう）の箱（ばこ）を開けます。（あけます）ご飯（ごはん）があります。
+ミナは弁当（べんとう）の箱（はこ）を開けます。（あけます）ご飯（ごはん）があります。
 
-*Mina wa bentō no bako o akemasu. Gohan ga arimasu.*
+*Mina wa bentō no hako o akemasu. Gohan ga arimasu.*
 
 ## s05
 

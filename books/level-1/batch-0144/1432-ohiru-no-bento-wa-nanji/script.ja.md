@@ -2,17 +2,17 @@
 
 ## s01
 
-朝、（あさ）ミナとケンは台所（だいどころ）にいます。机（つくえ）に箱（ばこ）が二つ（ふたつ）あります。
+朝、（あさ）ミナとケンは台所（だいどころ）にいます。机（つくえ）に箱（はこ）が二つ（ふたつ）あります。
 
-*Asa, Mina to Ken wa daidokoro ni imasu. Tsukue ni bako ga futatsu arimasu.*
+*Asa, Mina to Ken wa daidokoro ni imasu. Tsukue ni hako ga futatsu arimasu.*
 
-今日（きょう）の弁当（べんとう）は何（なん）にしますか。
+今日（きょう）の弁当（べんとう）は何（なに）にしますか。
 
-*Kyō no bentō wa nan ni shimasu ka.*
+*Kyō no bentō wa nani ni shimasu ka.*
 
-温かい（あたたかい）ご飯（ごはん）と卵（たまご）と緑（みどり）の野菜（やさい）がいいです。二人（ふたり）の箱（ばこ）に入れます（いれます）か。
+温かい（あたたかい）ご飯（ごはん）と卵（たまご）と緑（みどり）の野菜（やさい）がいいです。二人（ふたり）の箱（はこ）に入れます（いれます）か。
 
-*Atatakai gohan to tamago to midori no yasai ga ii desu. Futari no bako ni iremasu ka.*
+*Atatakai gohan to tamago to midori no yasai ga ii desu. Futari no hako ni iremasu ka.*
 
 ## s02
 
@@ -30,17 +30,17 @@
 
 ## s03
 
-ケンは温かい（あたたかい）ご飯（ごはん）を箱（ばこ）の中（なか）に入れます。（いれます）
+ケンは温かい（あたたかい）ご飯（ごはん）を箱（はこ）の中（なか）に入れます。（いれます）
 
-*Ken wa atatakai gohan o bako no naka ni iremasu.*
+*Ken wa atatakai gohan o hako no naka ni iremasu.*
 
-まずご飯（ごはん）です。青い（あおい）箱（ばこ）と白い（しろい）箱（ばこ）に入れました。（いれました）
+まずご飯（ごはん）です。青い（あおい）箱（はこ）と白い（しろい）箱（はこ）に入れました。（いれました）
 
-*Mazu gohan desu. Aoi bako to shiroi bako ni iremashita.*
+*Mazu gohan desu. Aoi hako to shiroi hako ni iremashita.*
 
-ミナは二つ（ふたつ）の箱（ばこ）の中（なか）を見ます。（みます）
+ミナは二つ（ふたつ）の箱（はこ）の中（なか）を見ます。（みます）
 
-*Mina wa futatsu no bako no naka o mimasu.*
+*Mina wa futatsu no hako no naka o mimasu.*
 
 ## s04
 
@@ -48,9 +48,9 @@
 
 *Tsugi ni tamago to yasai o iremasu ne.*
 
-ケンの箱（ばこ）にもミナの箱（ばこ）にも卵（たまご）と野菜（やさい）が入りました。（はいりました）
+ケンの箱（はこ）にもミナの箱（はこ）にも卵（たまご）と野菜（やさい）が入りました。（はいりました）
 
-*Ken no bako ni mo Mina no bako ni mo tamago to yasai ga hairimashita.*
+*Ken no hako ni mo Mina no hako ni mo tamago to yasai ga hairimashita.*
 
 黄色い（きいろい）卵（たまご）と緑（みどり）の野菜（やさい）ですね。色（いろ）がきれいです。
 
@@ -58,17 +58,17 @@
 
 ## s05
 
-お昼（おひる）の弁当（べんとう）ができました。二人（ふたり）は箱（ばこ）を閉めました。（しめました）
+お昼（おひる）の弁当（べんとう）ができました。二人（ふたり）は箱（はこ）を閉めました。（しめました）
 
-*Ohiru no bentō ga dekimashita. Futari wa bako o shimemashita.*
+*Ohiru no bentō ga dekimashita. Futari wa hako o shimemashita.*
 
-青い（あおい）箱（ばこ）はケンさんのです。
+青い（あおい）箱（はこ）はケンさんのです。
 
-*Aoi bako wa Ken san no desu.*
+*Aoi hako wa Ken san no desu.*
 
-白い（しろい）箱（ばこ）はミナさんのですね。袋（ふくろ）に入れます。（いれます）
+白い（しろい）箱（はこ）はミナさんのですね。袋（ふくろ）に入れます。（いれます）
 
-*Shiroi bako wa Mina san no desu ne. Fukuro ni iremasu.*
+*Shiroi hako wa Mina san no desu ne. Fukuro ni iremasu.*
 
 ## s06
 
@@ -100,9 +100,9 @@
 
 ## s08
 
-二人（ふたり）は弁当（べんとう）を食べました。（たべました）箱（ばこ）を閉めました。（しめました）
+二人（ふたり）は弁当（べんとう）を食べました。（たべました）箱（はこ）を閉めました。（しめました）
 
-*Futari wa bentō o tabemashita. Bako o shimemashita.*
+*Futari wa bentō o tabemashita. Hako o shimemashita.*
 
 今日（きょう）のお昼（おひる）は楽しかった（たのしかった）ですね。
 
