@@ -1,0 +1,1370 @@
+schema_version: 3
+id: '1499'
+batch: batch-0150
+level: 1A
+slug: nikki-o-kaku-yoru
+title: 日記を書く夜
+summary_zh_tw: 米娜與由紀睡前整理今日小事，將事件寫入日記並準備明日。
+speakers:
+- narrator
+- mina
+- yuki
+vocabulary:
+- surface: 日記
+  reading: にっき
+  lemma: 日記
+  romaji: nikki
+  spans:
+  - text: 日記
+    romaji: nikki
+    reading: にっき
+  translation_zh_tw: 日記
+  scene_id: s04
+- surface: 夜
+  reading: よる
+  lemma: 夜
+  romaji: yoru
+  spans:
+  - text: 夜
+    romaji: yoru
+    reading: よる
+  translation_zh_tw: 夜晚
+  scene_id: s04
+- surface: 今日
+  reading: きょう
+  lemma: 今日
+  romaji: kyō
+  spans:
+  - text: 今日
+    romaji: kyō
+    reading: きょう
+  translation_zh_tw: 今天
+  scene_id: s04
+- surface: ペン
+  reading: ペン
+  lemma: ペン
+  romaji: pen
+  spans:
+  - text: ペン
+    romaji: pen
+  translation_zh_tw: 筆
+  scene_id: s05
+- surface: 書きます
+  reading: かきます
+  lemma: 書く
+  romaji: kakimasu
+  spans:
+  - text: 書きます
+    romaji: kakimasu
+    reading: かきます
+  translation_zh_tw: 寫
+  scene_id: s06
+lexical_exceptions:
+- lemma: 後
+  reason: Morning activity followed by afternoon reading and night diary.
+  supporting_scene_ids:
+  - s02
+- lemma: 午後
+  reason: Actual afternoon reading then afternoon label and book icon recorded in diary.
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+- lemma: 日記
+  reason: Diary page with concise labels and relevant activity drawings.
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: ペン
+  reason: Pen visibly used to record morning and afternoon entries.
+  supporting_scene_ids:
+  - s05
+  - s06
+  - s08
+- lemma: かく
+  reason: Flower and book drawings completed beside correct time labels.
+  supporting_scene_ids:
+  - s05
+  - s06
+- lemma: 閉じる
+  reason: Diary cover raised to close after final tomorrow plan.
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/1499/s01.webp
+  visual_zh_tw: 早晨米娜與由紀站在庭院花盆旁，看著花朵。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Same home living room and small
+    courtyard. Morning two flowerpots, afternoon reading at desk, night warm lamp and open diary page with exactly
+    written labels 朝 and 午後 next to simple flower and book drawings; next page label 明日 and one water bottle icon.
+    Two pens, no long generated text. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair,
+    mustard cardigan, ivory top, navy trousers. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal
+    trousers, cream tote where stated. Both standing by two small courtyard flowerpots, early clear sunlight, no
+    reading or writing yet. Show only the stated cast; each person has exactly two arms, two hands, and two legs.
+    No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet planted on
+    the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text.
+  continuity:
+    characters: &id001
+    - mina
+    - yuki
+    location: home desk
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Same home living room and small courtyard. Morning two flowerpots, afternoon reading at desk, night warm lamp
+      and open diary page with exactly written labels 朝 and 午後 next to simple flower and book drawings; next page
+      label 明日 and one water bottle icon. Two pens, no long generated text.
+    carry_over:
+    - 早晨米娜與由紀站在庭院花盆旁，看著花朵。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 庭
+      romaji: niwa
+      reading: にわ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 出ました。
+      romaji: demashita.
+      reading: でました
+    spoken: きょうのあさです。ミナとユキはいえのにわにでました。
+    romaji: Kyō no asa desu. Mina to Yuki wa ie no niwa ni demashita.
+    translation_zh_tw: 今天的早晨。米娜和由紀來到家裡庭院。
+  - id: s01-l02
+    speaker: mina
+    spans:
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 花
+      romaji: hana
+      reading: はな
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: きれい
+      romaji: kirei
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: あさのはながきれいですね。
+    romaji: Asa no hana ga kirei desu ne.
+    translation_zh_tw: 早晨的花很漂亮呢。
+  - id: s01-l03
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝ご飯
+      romaji: asagohan
+      reading: あさごはん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 花
+      romaji: hana
+      reading: はな
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見る
+      romaji: miru
+      reading: みる
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できました。
+      romaji: dekimashita.
+    spoken: はい。きょうはあさごはんのまえにはなをみることができました。
+    romaji: Hai. Kyō wa asagohan no mae ni hana o miru koto ga dekimashita.
+    translation_zh_tw: 是呀。今天在早餐前就看了花。
+- id: s02
+  image: images/1499/s02.webp
+  visual_zh_tw: 午餐後兩人站在書桌旁，各擁有一本書準備讀。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Same home living room and small
+    courtyard. Morning two flowerpots, afternoon reading at desk, night warm lamp and open diary page with exactly
+    written labels 朝 and 午後 next to simple flower and book drawings; next page label 明日 and one water bottle icon.
+    Two pens, no long generated text. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair,
+    mustard cardigan, ivory top, navy trousers. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal
+    trousers, cream tote where stated. After lunch, both stand by pale home desk with two distinct books, bright
+    afternoon window, no food remaining. Show only the stated cast; each person has exactly two arms, two hands,
+    and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: home desk
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Same home living room and small courtyard. Morning two flowerpots, afternoon reading at desk, night warm lamp
+      and open diary page with exactly written labels 朝 and 午後 next to simple flower and book drawings; next page
+      label 明日 and one water bottle icon. Two pens, no long generated text.
+    carry_over:
+    - 午餐後兩人站在書桌旁，各擁有一本書準備讀。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 昼ご飯
+      romaji: Hirugohan
+      reading: ひるごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べた
+      romaji: tabeta
+      reading: たべた
+      space_after: true
+    - text: 後
+      romaji: ato
+      reading: あと
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: 二人
+      romaji: futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ひるごはんをたべたあとで、ふたりはへやのほんをみます。
+    romaji: Hirugohan o tabeta ato de, futari wa heya no hon o mimasu.
+    translation_zh_tw: 吃完午餐後，兩人看看房間裡的書。
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: 午後
+      romaji: Gogo
+      reading: ごご
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読みたい
+      romaji: yomitai
+      reading: よみたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: さん
+      romaji: san
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どの
+      romaji: dono
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読みます
+      romaji: yomimasu
+      reading: よみます
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ごごはこのほんをよみたいです。ミナさんはどのほんをよみますか。
+    romaji: Gogo wa kono hon o yomitai desu. Mina san wa dono hon o yomimasu ka.
+    translation_zh_tw: 下午想讀這本書。米娜要讀哪一本？
+  - id: s02-l03
+    speaker: mina
+    spans:
+    - text: 私
+      romaji: Watashi
+      reading: わたし
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読みます。
+      romaji: yomimasu.
+      reading: よみます
+      space_after: true
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: ゆっくり
+      romaji: yukkuri
+      space_after: true
+    - text: 読みましょう。
+      romaji: yomimashō.
+      reading: よみましょう
+    spoken: わたしはあおいほんをよみます。ふたりでゆっくりよみましょう。
+    romaji: Watashi wa aoi hon o yomimasu. Futari de yukkuri yomimashō.
+    translation_zh_tw: 我要讀藍色的書。兩人慢慢讀吧。
+- id: s03
+  image: images/1499/s03.webp
+  visual_zh_tw: 下午兩人坐書桌前各讀自己的書。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Same home living room and small
+    courtyard. Morning two flowerpots, afternoon reading at desk, night warm lamp and open diary page with exactly
+    written labels 朝 and 午後 next to simple flower and book drawings; next page label 明日 and one water bottle icon.
+    Two pens, no long generated text. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair,
+    mustard cardigan, ivory top, navy trousers. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal
+    trousers, cream tote where stated. Both seated at home desk with open books, one blue cover and one cream cover,
+    afternoon sunlight, no pens yet. Show only the stated cast; each person has exactly two arms, two hands, and
+    two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: home desk
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Same home living room and small courtyard. Morning two flowerpots, afternoon reading at desk, night warm lamp
+      and open diary page with exactly written labels 朝 and 午後 next to simple flower and book drawings; next page
+      label 明日 and one water bottle icon. Two pens, no long generated text.
+    carry_over:
+    - 下午兩人坐書桌前各讀自己的書。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 午後、
+      romaji: Gogo,
+      reading: ごご
+      space_after: true
+    - text: 二人
+      romaji: futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読みました。
+      romaji: yomimashita.
+      reading: よみました
+    spoken: ごご、ふたりはいえでほんをよみました。
+    romaji: Gogo, futari wa ie de hon o yomimashita.
+    translation_zh_tw: 下午，兩人在家讀書。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 読んだ
+      romaji: yonda
+      reading: よんだ
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 楽しかった
+      romaji: tanoshikatta
+      reading: たのしかった
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: きょうのごごによんだほんはたのしかったですね。
+    romaji: Kyō no gogo ni yonda hon wa tanoshikatta desu ne.
+    translation_zh_tw: 今天下午的書很有趣呢。
+  - id: s03-l03
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 夜
+      romaji: Yoru
+      reading: よる
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 今日
+      romaji: kyō
+      reading: きょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 日記
+      romaji: nikki
+      reading: にっき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 書きましょう
+      romaji: kakimashō
+      reading: かきましょう
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: はい。よるにきょうのことをにっきにかきましょうか。
+    romaji: Hai. Yoru ni kyō no koto o nikki ni kakimashō ka.
+    translation_zh_tw: 是呀。晚上要不要把今天的事記在日記裡？
+- id: s04
+  image: images/1499/s04.webp
+  visual_zh_tw: 夜晚兩人坐回書桌前，書本闔起，日記本打開。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Same home living room and small
+    courtyard. Morning two flowerpots, afternoon reading at desk, night warm lamp and open diary page with exactly
+    written labels 朝 and 午後 next to simple flower and book drawings; next page label 明日 and one water bottle icon.
+    Two pens, no long generated text. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair,
+    mustard cardigan, ivory top, navy trousers. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal
+    trousers, cream tote where stated. Night warm lamp at same desk, both seated with two closed books and one open
+    diary with blank page, dark window. Show only the stated cast; each person has exactly two arms, two hands,
+    and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: home desk
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Same home living room and small courtyard. Morning two flowerpots, afternoon reading at desk, night warm lamp
+      and open diary page with exactly written labels 朝 and 午後 next to simple flower and book drawings; next page
+      label 明日 and one water bottle icon. Two pens, no long generated text.
+    carry_over:
+    - 夜晚兩人坐回書桌前，書本闔起，日記本打開。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 夜
+      romaji: Yoru
+      reading: よる
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なりました。
+      romaji: narimashita.
+      space_after: true
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 日記
+      romaji: nikki
+      reading: にっき
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: よるになりました。ユキはつくえのうえににっきをおきます。
+    romaji: Yoru ni narimashita. Yuki wa tsukue no ue ni nikki o okimasu.
+    translation_zh_tw: 夜晚到了。由紀把日記放在桌上。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 何
+      romaji: nani
+      reading: なに
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: しました
+      romaji: shimashita
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: true
+    - text: まず、
+      romaji: Mazu,
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 書きましょう。
+      romaji: kakimashō.
+      reading: かきましょう
+    spoken: きょうはあさとごごになにをしましたか。まず、あさのことをかきましょう。
+    romaji: Kyō wa asa to gogo ni nani o shimashita ka. Mazu, asa no koto o kakimashō.
+    translation_zh_tw: 今天早晨和下午做了什麼呢？首先記下早晨的事。
+  - id: s04-l03
+    speaker: mina
+    spans:
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 庭
+      romaji: niwa
+      reading: にわ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 花
+      romaji: hana
+      reading: はな
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ました
+      romaji: mimashita
+      reading: みました
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: あさはにわではなをみましたね。
+    romaji: Asa wa niwa de hana o mimashita ne.
+    translation_zh_tw: 早晨在庭院看了花呢。
+- id: s05
+  image: images/1499/s05.webp
+  visual_zh_tw: 由紀拿筆在日記上寫「朝」並畫小花圖案，米娜看著。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Same home living room and small
+    courtyard. Morning two flowerpots, afternoon reading at desk, night warm lamp and open diary page with exactly
+    written labels 朝 and 午後 next to simple flower and book drawings; next page label 明日 and one water bottle icon.
+    Two pens, no long generated text. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair,
+    mustard cardigan, ivory top, navy trousers. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal
+    trousers, cream tote where stated. Close angled desk, Yuki holds pen and writes exact 朝 beside simple flower
+    drawing on one diary page, Mina looks; other line blank. Show only the stated cast; each person has exactly
+    two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand
+    with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: home desk
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Same home living room and small courtyard. Morning two flowerpots, afternoon reading at desk, night warm lamp
+      and open diary page with exactly written labels 朝 and 午後 next to simple flower and book drawings; next page
+      label 明日 and one water bottle icon. Two pens, no long generated text.
+    carry_over:
+    - 由紀拿筆在日記上寫「朝」並畫小花圖案，米娜看著。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 日記
+      romaji: nikki
+      reading: にっき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 書きます。
+      romaji: kakimasu.
+      reading: かきます
+    spoken: ユキはペンでにっきにあさのことをかきます。
+    romaji: Yuki wa pen de nikki ni asa no koto o kakimasu.
+    translation_zh_tw: 由紀用筆在日記上寫下早晨的事。
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 書きました。
+      romaji: kakimashita.
+      reading: かきました
+      space_after: true
+    - text: 花
+      romaji: Hana
+      reading: はな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: かきました。
+      romaji: kakimashita.
+    spoken: ここにあさとかきました。はなのえもかきました。
+    romaji: Koko ni asa to kakimashita. Hana no e mo kakimashita.
+    translation_zh_tw: 這裡寫了「朝」。也畫了花的圖。
+  - id: s05-l03
+    speaker: mina
+    spans:
+    - text: いい
+      romaji: Ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: true
+    - text: 次
+      romaji: Tsugi
+      reading: つぎ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 書きましょう。
+      romaji: kakimashō.
+      reading: かきましょう
+    spoken: いいですね。つぎはごごのことをかきましょう。
+    romaji: Ii desu ne. Tsugi wa gogo no koto o kakimashō.
+    translation_zh_tw: 好啊。接著記下下午的事吧。
+- id: s06
+  image: images/1499/s06.webp
+  visual_zh_tw: 米娜拿筆在原頁第二行寫「午後」並畫書本圖案，第一行花圖保留。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Same home living room and small
+    courtyard. Morning two flowerpots, afternoon reading at desk, night warm lamp and open diary page with exactly
+    written labels 朝 and 午後 next to simple flower and book drawings; next page label 明日 and one water bottle icon.
+    Two pens, no long generated text. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair,
+    mustard cardigan, ivory top, navy trousers. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal
+    trousers, cream tote where stated. Same diary page showing two exact labels 朝 next to flower icon and 午後 next
+    to book icon, Mina's pen touches second line, Yuki watches; no other text. Show only the stated cast; each person
+    has exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props. Standing
+    figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported.
+    Show connected hands at the action, with physically plausible grips. Furniture and architecture never intersect
+    a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: home desk
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Same home living room and small courtyard. Morning two flowerpots, afternoon reading at desk, night warm lamp
+      and open diary page with exactly written labels 朝 and 午後 next to simple flower and book drawings; next page
+      label 明日 and one water bottle icon. Two pens, no long generated text.
+    carry_over:
+    - 米娜拿筆在原頁第二行寫「午後」並畫書本圖案，第一行花圖保留。
+  lines:
+  - id: s06-l01
+    speaker: mina
+    spans:
+    - text: 午後
+      romaji: Gogo
+      reading: ごご
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読みました。
+      romaji: yomimashita.
+      reading: よみました
+    spoken: ごごはへやでほんをよみました。
+    romaji: Gogo wa heya de hon o yomimashita.
+    translation_zh_tw: 下午在房間讀了書。
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 書いて、
+      romaji: kaite,
+      reading: かいて
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: かきましょう。
+      romaji: kakimashō.
+    spoken: はい。ここにごごとかいて、ほんのえもかきましょう。
+    romaji: Hai. Koko ni gogo to kaite, hon no e mo kakimashō.
+    translation_zh_tw: 是呀。在這裡寫「午後」，也畫書本圖案吧。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 日記
+      romaji: nikki
+      reading: にっき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 書きます。
+      romaji: kakimasu.
+      reading: かきます
+    spoken: ミナはペンでにっきにごごのことをかきます。
+    romaji: Mina wa pen de nikki ni gogo no koto o kakimasu.
+    translation_zh_tw: 米娜用筆在日記裡寫下午的事。
+- id: s07
+  image: images/1499/s07.webp
+  visual_zh_tw: 兩人看完成的日記頁，回顧花與書圖案。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Same home living room and small
+    courtyard. Morning two flowerpots, afternoon reading at desk, night warm lamp and open diary page with exactly
+    written labels 朝 and 午後 next to simple flower and book drawings; next page label 明日 and one water bottle icon.
+    Two pens, no long generated text. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair,
+    mustard cardigan, ivory top, navy trousers. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal
+    trousers, cream tote where stated. Both seated looking at same fully visible two-label diary page, one flower
+    and one book icon, pen on table. Show only the stated cast; each person has exactly two arms, two hands, and
+    two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: home desk
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Same home living room and small courtyard. Morning two flowerpots, afternoon reading at desk, night warm lamp
+      and open diary page with exactly written labels 朝 and 午後 next to simple flower and book drawings; next page
+      label 明日 and one water bottle icon. Two pens, no long generated text.
+    carry_over:
+    - 兩人看完成的日記頁，回顧花與書圖案。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 日記
+      romaji: nikki
+      reading: にっき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 書きました。
+      romaji: kakimashita.
+      reading: かきました
+    spoken: きょうのあさとごごのことをにっきにかきました。
+    romaji: Kyō no asa to gogo no koto o nikki ni kakimashita.
+    translation_zh_tw: 把今天早晨及下午的事寫進日記了。
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 花
+      romaji: hana
+      reading: はな
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読みました
+      romaji: yomimashita
+      reading: よみました
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: あさははなをみて、ごごはほんをよみましたね。
+    romaji: Asa wa hana o mite, gogo wa hon o yomimashita ne.
+    translation_zh_tw: 早晨看花，下午讀書呢。
+  - id: s07-l03
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 明日
+      romaji: Ashita
+      reading: あした
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 歩きたい
+      romaji: arukitai
+      reading: あるきたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい。あしたはあさにこうえんもあるきたいです。
+    romaji: Hai. Ashita wa asa ni kōen mo arukitai desu.
+    translation_zh_tw: 是呀。明天早晨也想走走公園。
+- id: s08
+  image: images/1499/s08.webp
+  visual_zh_tw: 兩人在日記另一頁寫「明日」並畫水瓶圖案，筆放桌上，夜晚。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Same home living room and small
+    courtyard. Morning two flowerpots, afternoon reading at desk, night warm lamp and open diary page with exactly
+    written labels 朝 and 午後 next to simple flower and book drawings; next page label 明日 and one water bottle icon.
+    Two pens, no long generated text. Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair,
+    mustard cardigan, ivory top, navy trousers. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal
+    trousers, cream tote where stated. Diary open to new page showing only exact 明日 and one water bottle icon, original
+    page turning away with old icons not duplicated; Yuki holds front cover slightly raised to close after review,
+    Mina seated calmly, warm night lamp. Show only the stated cast; each person has exactly two arms, two hands,
+    and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: home desk
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Same home living room and small courtyard. Morning two flowerpots, afternoon reading at desk, night warm lamp
+      and open diary page with exactly written labels 朝 and 午後 next to simple flower and book drawings; next page
+      label 明日 and one water bottle icon. Two pens, no long generated text.
+    carry_over:
+    - 兩人在日記另一頁寫「明日」並畫水瓶圖案，筆放桌上，夜晚。
+  lines:
+  - id: s08-l01
+    speaker: mina
+    spans:
+    - text: 明日
+      romaji: Ashita
+      reading: あした
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝ご飯
+      romaji: asagohan
+      reading: あさごはん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きましょう。
+      romaji: ikimashō.
+      reading: いきましょう
+    spoken: あしたはあさごはんのまえにみずをもってこうえんへいきましょう。
+    romaji: Ashita wa asagohan no mae ni mizu o motte kōen e ikimashō.
+    translation_zh_tw: 明天早餐前帶水去公園吧。
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 明日
+      romaji: Ashita
+      reading: あした
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 日記
+      romaji: nikki
+      reading: にっき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 書きましょう。
+      romaji: kakimashō.
+      reading: かきましょう
+    spoken: はい。あしたのあさのこともこのにっきにかきましょう。
+    romaji: Hai. Ashita no asa no koto mo kono nikki ni kakimashō.
+    translation_zh_tw: 好。明天早晨的事也寫在這本日記裡吧。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 寝る
+      romaji: neru
+      reading: ねる
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 日記
+      romaji: nikki
+      reading: にっき
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 閉じて、
+      romaji: tojite,
+      reading: とじて
+      space_after: true
+    - text: ペン
+      romaji: pen
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: ふたりはねるまえににっきをとじて、ペンをつくえにおきます。
+    romaji: Futari wa neru mae ni nikki o tojite, pen o tsukue ni okimasu.
+    translation_zh_tw: 兩人睡覺前闔起日記，把筆放在桌上。
