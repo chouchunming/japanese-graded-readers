@@ -1,0 +1,1273 @@
+schema_version: 3
+id: '1484'
+batch: batch-0149
+level: 1A
+slug: dekakeru-mae-no-chizu
+title: 出かける前の地図
+summary_zh_tw: 健和米娜在住宿處先看簡圖、選步行路線、裝水後出發。
+speakers:
+- narrator
+- ken
+- mina
+vocabulary:
+- surface: 地図
+  reading: ちず
+  lemma: 地図
+  romaji: chizu
+  spans:
+  - text: 地図
+    romaji: chizu
+    reading: ちず
+  translation_zh_tw: 地圖
+  scene_id: s02
+- surface: 道
+  reading: みち
+  lemma: 道
+  romaji: michi
+  spans:
+  - text: 道
+    romaji: michi
+    reading: みち
+  translation_zh_tw: 道路
+  scene_id: s03
+- surface: かばん
+  reading: かばん
+  lemma: 鞄
+  romaji: kaban
+  spans:
+  - text: かばん
+    romaji: kaban
+  translation_zh_tw: 包包
+  scene_id: s05
+- surface: 水
+  reading: みず
+  lemma: 水
+  romaji: mizu
+  spans:
+  - text: 水
+    romaji: mizu
+    reading: みず
+  translation_zh_tw: 水
+  scene_id: s05
+- surface: 出かけます
+  reading: でかけます
+  lemma: 出かける
+  romaji: dekakemasu
+  spans:
+  - text: 出かけます
+    romaji: dekakemasu
+    reading: でかけます
+  translation_zh_tw: 外出
+  scene_id: s08
+lexical_exceptions:
+- lemma: ホテル
+  reason: Guesthouse room, house/guesthouse icon on simple map and building doorway.
+  supporting_scene_ids:
+  - s01
+  - s02
+- lemma: 出かける
+  reason: Map and water preparation precede actual departure.
+  supporting_scene_ids:
+  - s01
+  - s07
+  - s08
+- lemma: 広場
+  reason: Map shows plaza endpoint and route chosen for plaza.
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s07
+  - s08
+- lemma: 午後
+  reason: Short morning route contrasted with future longer afternoon route on same map.
+  supporting_scene_ids:
+  - s03
+- lemma: 着く
+  reason: Map endpoint and destination plan visible.
+  supporting_scene_ids:
+  - s04
+  - s08
+- lemma: ボトル
+  reason: Two visible capped clear water bottles placed in bag.
+  supporting_scene_ids:
+  - s05
+scenes:
+- id: s01
+  image: images/1484/s01.webp
+  visual_zh_tw: 旅遊早晨健與米娜坐住宿處桌前，簡圖攤開在桌上。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Compact guesthouse room with wooden
+    table, simple uncluttered map on one A4 sheet: guesthouse house icon lower edge, a short path to central plaza
+    icon, and a longer outer path to another street, no labels or arrows crossing. Mina brown bag, Ken camera, two
+    water bottles. Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+    trousers. Both seated in guesthouse room, simple map on table with house icon, short central path and longer
+    outer path, two bottles beside map. Show only the stated cast; each person has exactly two arms, two hands,
+    and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.'
+  continuity:
+    characters: &id001
+    - ken
+    - mina
+    location: guest room
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - 'Compact guesthouse room with wooden table, simple uncluttered map on one A4 sheet: guesthouse house icon
+      lower edge, a short path to central plaza icon, and a longer outer path to another street, no labels or arrows
+      crossing. Mina brown bag, Ken camera, two water bottles.'
+    carry_over:
+    - 旅遊早晨健與米娜坐住宿處桌前，簡圖攤開在桌上。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: あさです。ケンとミナはホテルのへやにいます。
+    romaji: Asa desu. Ken to Mina wa hoteru no heya ni imasu.
+    translation_zh_tw: 早晨到了。健與米娜在旅館房間裡。
+  - id: s01-l02
+    speaker: ken
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きたい
+      romaji: ikitai
+      reading: いきたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 出かける
+      romaji: Dekakeru
+      reading: でかける
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 何
+      romaji: nani
+      reading: なに
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: します
+      romaji: shimasu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: きょうはまちへいきたいです。でかけるまえになにをしますか。
+    romaji: Kyō wa machi e ikitai desu. Dekakeru mae ni nani o shimasu ka.
+    translation_zh_tw: 今天想逛小鎮。出門前要做什麼呢？
+  - id: s01-l03
+    speaker: mina
+    spans:
+    - text: まず、
+      romaji: Mazu,
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: 今日
+      romaji: kyō
+      reading: きょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選びましょう。
+      romaji: erabimashō.
+      reading: えらびましょう
+    spoken: まず、まちのちずをみて、きょうのみちをえらびましょう。
+    romaji: Mazu, machi no chizu o mite, kyō no michi o erabimashō.
+    translation_zh_tw: 先看看小鎮地圖，選今天的路線吧。
+- id: s02
+  image: images/1484/s02.webp
+  visual_zh_tw: 米娜指出簡圖下方的旅館小屋圖示，健看著。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Compact guesthouse room with wooden
+    table, simple uncluttered map on one A4 sheet: guesthouse house icon lower edge, a short path to central plaza
+    icon, and a longer outer path to another street, no labels or arrows crossing. Mina brown bag, Ken camera, two
+    water bottles. Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+    trousers. Close overhead oblique view of map and both adults seated; Mina points precisely to lower house icon,
+    two routes lead toward plaza. Show only the stated cast; each person has exactly two arms, two hands, and two
+    legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet planted
+    on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text.'
+  continuity:
+    characters: *id001
+    location: guest room
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - 'Compact guesthouse room with wooden table, simple uncluttered map on one A4 sheet: guesthouse house icon
+      lower edge, a short path to central plaza icon, and a longer outer path to another street, no labels or arrows
+      crossing. Mina brown bag, Ken camera, two water bottles.'
+    carry_over:
+    - 米娜指出簡圖下方的旅館小屋圖示，健看著。
+  lines:
+  - id: s02-l01
+    speaker: mina
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: 今、
+      romaji: Ima,
+      reading: いま
+      space_after: true
+    - text: 二人
+      romaji: futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: このちずのしたにホテルがあります。いま、ふたりはここにいます。
+    romaji: Kono chizu no shita ni hoteru ga arimasu. Ima, futari wa koko ni imasu.
+    translation_zh_tw: 這張地圖下方有旅館。兩人現在在這裡。
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: ホテル
+      romaji: Hoteru
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: はい。ホテルからみちがふたつありますね。
+    romaji: Hai. Hoteru kara michi ga futatsu arimasu ne.
+    translation_zh_tw: 是呀。從旅館有兩條路呢。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ホテル
+      romaji: hoteru
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ふたりはちずのホテルとみちをみます。
+    romaji: Futari wa chizu no hoteru to michi o mimasu.
+    translation_zh_tw: 兩人看看地圖上的旅館與道路。
+- id: s03
+  image: images/1484/s03.webp
+  visual_zh_tw: 健沿簡圖的短中央路線指向廣場圖示，米娜看較長路線。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Compact guesthouse room with wooden
+    table, simple uncluttered map on one A4 sheet: guesthouse house icon lower edge, a short path to central plaza
+    icon, and a longer outer path to another street, no labels or arrows crossing. Mina brown bag, Ken camera, two
+    water bottles. Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+    trousers. Same map orientation and routes; Ken index finger traces shorter central line between house and plaza,
+    Mina looks at longer outer path. Show only the stated cast; each person has exactly two arms, two hands, and
+    two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: guest room
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - 'Compact guesthouse room with wooden table, simple uncluttered map on one A4 sheet: guesthouse house icon
+      lower edge, a short path to central plaza icon, and a longer outer path to another street, no labels or arrows
+      crossing. Mina brown bag, Ken camera, two water bottles.'
+    carry_over:
+    - 健沿簡圖的短中央路線指向廣場圖示，米娜看較長路線。
+  lines:
+  - id: s03-l01
+    speaker: ken
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 短い
+      romaji: mijikai
+      reading: みじかい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: あの
+      romaji: Ano
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: このみちはみじかいです。あのみちはながいですね。
+    romaji: Kono michi wa mijikai desu. Ano michi wa nagai desu ne.
+    translation_zh_tw: 這條路短。這一條路較長呢。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 短い
+      romaji: mijikai
+      reading: みじかい
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 広場
+      romaji: hiroba
+      reading: ひろば
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 行きましょう。
+      romaji: ikimashō.
+      reading: いきましょう
+    spoken: あさはみじかいみちでひろばまでいきましょう。
+    romaji: Asa wa mijikai michi de hiroba made ikimashō.
+    translation_zh_tw: 早晨走短路到廣場吧。
+  - id: s03-l03
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 午後
+      romaji: Gogo
+      reading: ごご
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 歩きたい
+      romaji: arukitai
+      reading: あるきたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: はい。ごごはながいみちもあるきたいです。
+    romaji: Hai. Gogo wa nagai michi mo arukitai desu.
+    translation_zh_tw: 好。下午也想走較長的路。
+- id: s04
+  image: images/1484/s04.webp
+  visual_zh_tw: 米娜以手指確認短路的終點廣場，兩人準備折好地圖。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Compact guesthouse room with wooden
+    table, simple uncluttered map on one A4 sheet: guesthouse house icon lower edge, a short path to central plaza
+    icon, and a longer outer path to another street, no labels or arrows crossing. Mina brown bag, Ken camera, two
+    water bottles. Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+    trousers. Mina points to plaza endpoint on same map while Ken looks; map still flat, no new writing. Show only
+    the stated cast; each person has exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture
+    and props. Standing figures stand with connected feet planted on the clear floor or pavement; seated figures
+    are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture
+    never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20
+    percent. Full-bleed natural foreground. No captions, logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: guest room
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - 'Compact guesthouse room with wooden table, simple uncluttered map on one A4 sheet: guesthouse house icon
+      lower edge, a short path to central plaza icon, and a longer outer path to another street, no labels or arrows
+      crossing. Mina brown bag, Ken camera, two water bottles.'
+    carry_over:
+    - 米娜以手指確認短路的終點廣場，兩人準備折好地圖。
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: 朝、
+      romaji: Asa,
+      reading: あさ
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩いて、
+      romaji: aruite,
+      reading: あるいて
+      space_after: true
+    - text: 広場
+      romaji: hiroba
+      reading: ひろば
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: あさ、このみちをあるいて、ひろばまでいきます。
+    romaji: Asa, kono michi o aruite, hiroba made ikimasu.
+    translation_zh_tw: 早晨走這條路，到廣場去。
+  - id: s04-l02
+    speaker: ken
+    spans:
+    - text: 昼ご飯
+      romaji: Hirugohan
+      reading: ひるごはん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 広場
+      romaji: hiroba
+      reading: ひろば
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 着く
+      romaji: tsuku
+      reading: つく
+      space_after: true
+    - text: 予定
+      romaji: yotei
+      reading: よてい
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: ひるごはんのまえにひろばへつくよていですね。
+    romaji: Hirugohan no mae ni hiroba e tsuku yotei desu ne.
+    translation_zh_tw: 預計午餐前到廣場呢。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 今日
+      romaji: kyō
+      reading: きょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選びました。
+      romaji: erabimashita.
+      reading: えらびました
+    spoken: ふたりはきょうのあさのみちをえらびました。
+    romaji: Futari wa kyō no asa no michi o erabimashita.
+    translation_zh_tw: 兩人選好了今天早晨的路線。
+- id: s05
+  image: images/1484/s05.webp
+  visual_zh_tw: 健拿包，米娜將兩瓶水放進包側面；地圖摺好在桌上。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Compact guesthouse room with wooden
+    table, simple uncluttered map on one A4 sheet: guesthouse house icon lower edge, a short path to central plaza
+    icon, and a longer outer path to another street, no labels or arrows crossing. Mina brown bag, Ken camera, two
+    water bottles. Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+    trousers. Ken steadies open brown shoulder bag on table, Mina places two small capped clear bottles into side
+    compartments, folded map nearby. Show only the stated cast; each person has exactly two arms, two hands, and
+    two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: guest room
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - 'Compact guesthouse room with wooden table, simple uncluttered map on one A4 sheet: guesthouse house icon
+      lower edge, a short path to central plaza icon, and a longer outer path to another street, no labels or arrows
+      crossing. Mina brown bag, Ken camera, two water bottles.'
+    carry_over:
+    - 健拿包，米娜將兩瓶水放進包側面；地圖摺好在桌上。
+  lines:
+  - id: s05-l01
+    speaker: mina
+    spans:
+    - text: 次
+      romaji: Tsugi
+      reading: つぎ
+      space_after: true
+    - text: に、
+      romaji: ni,
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 行きましょう。
+      romaji: ikimashō.
+      reading: いきましょう
+      space_after: true
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みます。
+      romaji: nomimasu.
+      reading: のみます
+    spoken: つぎに、みずをもっていきましょう。ふたりでみずをのみます。
+    romaji: Tsugi ni, mizu o motte ikimashō. Futari de mizu o nomimasu.
+    translation_zh_tw: 接著帶水吧。兩人一起喝水。
+  - id: s05-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ボトル
+      romaji: botoru
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れて
+      romaji: irete
+      reading: いれて
+      space_after: true
+    - text: ください。
+      romaji: kudasai.
+    spoken: はい。みずのボトルをかばんのなかにいれてください。
+    romaji: Hai. Mizu no botoru o kaban no naka ni irete kudasai.
+    translation_zh_tw: 好。請把水瓶放進包包裡。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ボトル
+      romaji: botoru
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れました。
+      romaji: iremashita.
+      reading: いれました
+    spoken: みずのボトルをかばんにいれました。
+    romaji: Mizu no botoru o kaban ni iremashita.
+    translation_zh_tw: 水瓶放進包包裡了。
+- id: s06
+  image: images/1484/s06.webp
+  visual_zh_tw: 米娜將折好的地圖放入包的前袋，健看著。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Compact guesthouse room with wooden
+    table, simple uncluttered map on one A4 sheet: guesthouse house icon lower edge, a short path to central plaza
+    icon, and a longer outer path to another street, no labels or arrows crossing. Mina brown bag, Ken camera, two
+    water bottles. Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+    trousers. Open bag on table, two bottles safely packed; Mina inserts folded map in front pocket, Ken stands
+    nearby. Show only the stated cast; each person has exactly two arms, two hands, and two legs. No extra limbs.
+    Preserve fixed architecture and props. Standing figures stand with connected feet planted on the clear floor
+    or pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: guest room
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - 'Compact guesthouse room with wooden table, simple uncluttered map on one A4 sheet: guesthouse house icon
+      lower edge, a short path to central plaza icon, and a longer outer path to another street, no labels or arrows
+      crossing. Mina brown bag, Ken camera, two water bottles.'
+    carry_over:
+    - 米娜將折好的地圖放入包的前袋，健看著。
+  lines:
+  - id: s06-l01
+    speaker: ken
+    spans:
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 持って
+      romaji: motte
+      reading: もって
+      space_after: true
+    - text: 行きます
+      romaji: ikimasu
+      reading: いきます
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ちずももっていきますか。
+    romaji: Chizu mo motte ikimasu ka.
+    translation_zh_tw: 也帶地圖去嗎？
+  - id: s06-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 道
+      romaji: Michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見る
+      romaji: miru
+      reading: みる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+      space_after: true
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: はい。みちをみるのにつかいます。ちずはここにいれます。
+    romaji: Hai. Michi o miru no ni tsukaimasu. Chizu wa koko ni iremasu.
+    translation_zh_tw: 好。用來看路線。地圖放這裡。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みずとちずがかばんのなかにあります。
+    romaji: Mizu to chizu ga kaban no naka ni arimasu.
+    translation_zh_tw: 水和地圖在包包裡。
+- id: s07
+  image: images/1484/s07.webp
+  visual_zh_tw: 健拿相機、米娜背包，站在旅館門口做最後確認。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Compact guesthouse room with wooden
+    table, simple uncluttered map on one A4 sheet: guesthouse house icon lower edge, a short path to central plaza
+    icon, and a longer outer path to another street, no labels or arrows crossing. Mina brown bag, Ken camera, two
+    water bottles. Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+    trousers. Both wearing shoes at guesthouse room doorway, Mina carries bag, Ken compact camera, clear morning
+    daylight. Show only the stated cast; each person has exactly two arms, two hands, and two legs. No extra limbs.
+    Preserve fixed architecture and props. Standing figures stand with connected feet planted on the clear floor
+    or pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: guest room
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - 'Compact guesthouse room with wooden table, simple uncluttered map on one A4 sheet: guesthouse house icon
+      lower edge, a short path to central plaza icon, and a longer outer path to another street, no labels or arrows
+      crossing. Mina brown bag, Ken camera, two water bottles.'
+    carry_over:
+    - 健拿相機、米娜背包，站在旅館門口做最後確認。
+  lines:
+  - id: s07-l01
+    speaker: ken
+    spans:
+    - text: 水
+      romaji: Mizu
+      reading: みず
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持ちました。
+      romaji: mochimashita.
+      reading: もちました
+      space_after: true
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: 出かける
+      romaji: dekakeru
+      reading: でかける
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます
+      romaji: dekimasu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: みずとちずをもちました。もうでかけることができますね。
+    romaji: Mizu to chizu o mochimashita. Mō dekakeru koto ga dekimasu ne.
+    translation_zh_tw: 帶了水和地圖。已經可以出門了呢。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 短い
+      romaji: mijikai
+      reading: みじかい
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩いて、
+      romaji: aruite,
+      reading: あるいて
+      space_after: true
+    - text: 広場
+      romaji: hiroba
+      reading: ひろば
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: はい。あさはみじかいみちをあるいて、ひろばへいきます。
+    romaji: Hai. Asa wa mijikai michi o aruite, hiroba e ikimasu.
+    translation_zh_tw: 好。早晨走短路，到廣場去。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けて、
+      romaji: akete,
+      reading: あけて
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: ふたりはドアをあけて、そとへでます。
+    romaji: Futari wa doa o akete, soto e demasu.
+    translation_zh_tw: 兩人打開門，走到外面。
+- id: s08
+  image: images/1484/s08.webp
+  visual_zh_tw: 兩人在旅館外找到與地圖短路相符的道路，並肩出發。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Compact guesthouse room with wooden
+    table, simple uncluttered map on one A4 sheet: guesthouse house icon lower edge, a short path to central plaza
+    icon, and a longer outer path to another street, no labels or arrows crossing. Mina brown bag, Ken camera, two
+    water bottles. Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+    trousers. Outside guesthouse doorway, clear short central pedestrian lane toward plaza visible, both walk along
+    it, Mina carries bag and Ken camera. Show only the stated cast; each person has exactly two arms, two hands,
+    and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: guest room
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - 'Compact guesthouse room with wooden table, simple uncluttered map on one A4 sheet: guesthouse house icon
+      lower edge, a short path to central plaza icon, and a longer outer path to another street, no labels or arrows
+      crossing. Mina brown bag, Ken camera, two water bottles.'
+    carry_over:
+    - 兩人在旅館外找到與地圖短路相符的道路，並肩出發。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 出かけます。
+      romaji: dekakemasu.
+      reading: でかけます
+      space_after: true
+    - text: 地図
+      romaji: Chizu
+      reading: ちず
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ふたりはあさのまちへでかけます。ちずのみちをあるきます。
+    romaji: Futari wa asa no machi e dekakemasu. Chizu no michi o arukimasu.
+    translation_zh_tw: 兩人出門前往早晨的小鎮。走在地圖上的路線。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: 出かける
+      romaji: Dekakeru
+      reading: でかける
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 地図
+      romaji: chizu
+      reading: ちず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ました
+      romaji: mimashita
+      reading: みました
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩きましょう。
+      romaji: arukimashō.
+      reading: あるきましょう
+    spoken: でかけるまえにちずをみましたから、このみちをあるきましょう。
+    romaji: Dekakeru mae ni chizu o mimashita kara, kono michi o arukimashō.
+    translation_zh_tw: 因為出門前看過地圖，就走這條路吧。
+  - id: s08-l03
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 広場
+      romaji: Hiroba
+      reading: ひろば
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 着いたら、
+      romaji: tsuitara,
+      reading: ついたら
+      space_after: true
+    - text: 水
+      romaji: mizu
+      reading: みず
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲んで
+      romaji: nonde
+      reading: のんで
+      space_after: true
+    - text: 休みましょう。
+      romaji: yasumimashō.
+      reading: やすみましょう
+    spoken: はい。ひろばについたら、みずをのんでやすみましょう。
+    romaji: Hai. Hiroba ni tsuitara, mizu o nonde yasumimashō.
+    translation_zh_tw: 好。到達廣場後喝水休息吧。

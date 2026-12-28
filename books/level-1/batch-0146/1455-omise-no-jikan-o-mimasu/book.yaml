@@ -1,0 +1,1399 @@
+schema_version: 3
+id: '1455'
+batch: batch-0146
+level: 1A
+slug: omise-no-jikan-o-mimasu
+title: お店の時間を見ます
+summary_zh_tw: 由紀觀察三家店的簡易營業時間，理解早上開門、午間暫歇及傍晚結束。
+speakers:
+- narrator
+- yuki
+vocabulary:
+- surface: 店
+  reading: みせ
+  lemma: 店
+  romaji: mise
+  spans:
+  - text: 店
+    romaji: mise
+    reading: みせ
+  translation_zh_tw: 店家
+  scene_id: s02
+- surface: 時間
+  reading: じかん
+  lemma: 時間
+  romaji: jikan
+  spans:
+  - text: 時間
+    romaji: jikan
+    reading: じかん
+  translation_zh_tw: 時間
+  scene_id: s02
+- surface: 入口
+  reading: いりぐち
+  lemma: 入口
+  romaji: iriguchi
+  spans:
+  - text: 入口
+    romaji: iriguchi
+    reading: いりぐち
+  translation_zh_tw: 入口
+  scene_id: s02
+- surface: 開きます
+  reading: あきます
+  lemma: 開く
+  romaji: akimasu
+  spans:
+  - text: 開きます
+    romaji: akimasu
+    reading: あきます
+  translation_zh_tw: 開門
+  scene_id: s06
+- surface: 閉まります
+  reading: しまります
+  lemma: 閉まる
+  romaji: shimarimasu
+  spans:
+  - text: 閉まります
+    romaji: shimarimasu
+    reading: しまります
+  translation_zh_tw: 關門
+  scene_id: s07
+lexical_exceptions:
+- lemma: 九
+  reason: 營業牌九點開門。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s08
+- lemma: 五
+  reason: 營業牌傍晚五點關門。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s06
+  - s07
+  - s08
+- lemma: 十二
+  reason: 第二店牌十二點結束上午營業。
+  supporting_scene_ids:
+  - s04
+  - s05
+- lemma: 時
+  reason: 各店時間，數字營業牌。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 午後
+  reason: 各店午後時間及午休與午後開門的時間對照。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 開く
+  reason: 入口顯示開門狀態及營業起時。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s08
+- lemma: 閉まる
+  reason: 中午暫歇及五點關門門面。
+  supporting_scene_ids:
+  - s02
+  - s05
+  - s07
+  - s08
+- lemma: 一時
+  reason: 下午一點營業時間。
+  supporting_scene_ids:
+  - s04
+  - s05
+  - s06
+scenes:
+- id: s01
+  image: images/1455/s01.webp
+  visual_zh_tw: 上午由紀沿街道朝不同店家門面散步。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional neighborhood, three distinct
+    small storefronts with cream, mint, and tan façades. Signs have only explicitly specified digital time rows,
+    no brand or Japanese typography needed. Shop A cream: one row 09:00–17:00. Shop B mint: exactly two rows 09:00–12:00
+    and 13:00–17:00. Shop C tan: one row 13:00–17:00. Dashes and colons clear, no extra numbers. Bright late morning
+    S01-3, midday S04–5, afternoon S06, evening S07–8. Yuki cream tote, no additional people. Yuki, Japanese woman
+    aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Yuki walks on clear neighborhood
+    shop pavement in late morning, one cream store and mint storefront farther along, doors visible but text not
+    readable, cream tote. Show only the stated cast. Standing figures stand with connected feet planted on the clear
+    floor or pavement; seated figures are visibly supported. Show connected hands at the action, with physically
+    plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces
+    and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative
+    text. Each human has exactly two arms, two hands and two legs, five digits per hand; show only those naturally
+    visible. Any printed or electronic surface faces the actual reader.  The shot alone specifies visible props,
+    people, and moment; the general continuity context describes identity and palette. Use approved character and
+    location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank
+    subtitle bands.'
+  continuity:
+    characters: &id001
+    - yuki
+    location: neighborhood shops and service facilities
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - 'Fictional neighborhood, three distinct small storefronts with cream, mint, and tan façades. Signs have only
+      explicitly specified digital time rows, no brand or Japanese typography needed. Shop A cream: one row 09:00–17:00.
+      Shop B mint: exactly two rows 09:00–12:00 and 13:00–17:00. Shop C tan: one row 13:00–17:00. Dashes and colons
+      clear, no extra numbers. Bright late morning S01-3, midday S04–5, afternoon S06, evening S07–8. Yuki cream
+      tote, no additional people.'
+    carry_over:
+    - 上午由紀沿街道朝不同店家門面散步。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 朝、
+      romaji: Asa,
+      reading: あさ
+      space_after: true
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: あさ、ユキはいえのちかくのみちをあるきます。
+    romaji: Asa, Yuki wa ie no chikaku no michi o arukimasu.
+    translation_zh_tw: 上午，由紀沿住家附近道路散步。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: たくさん
+      romaji: takusan
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ここにみせがたくさんあります。
+    romaji: Koko ni mise ga takusan arimasu.
+    translation_zh_tw: 這裡有很多店家。
+  - id: s01-l03
+    speaker: yuki
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見たい
+      romaji: mitai
+      reading: みたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きょうはみせのじかんをみたいです。
+    romaji: Kyō wa mise no jikan o mitai desu.
+    translation_zh_tw: 今天想看看店家營業時間。
+- id: s02
+  image: images/1455/s02.webp
+  visual_zh_tw: 由紀在第一家奶油色店面外看營業牌，精確一列09:00–17:00。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional neighborhood, three distinct
+    small storefronts with cream, mint, and tan façades. Signs have only explicitly specified digital time rows,
+    no brand or Japanese typography needed. Shop A cream: one row 09:00–17:00. Shop B mint: exactly two rows 09:00–12:00
+    and 13:00–17:00. Shop C tan: one row 13:00–17:00. Dashes and colons clear, no extra numbers. Bright late morning
+    S01-3, midday S04–5, afternoon S06, evening S07–8. Yuki cream tote, no additional people. Yuki, Japanese woman
+    aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Yuki stands beside open
+    cream storefront door, small sign just beside entrance reads exactly “09:00–17:00” only, digits large and clear,
+    no other words, late morning daylight. Show only the stated cast. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text. Each human has exactly two arms, two hands and two legs, five digits per hand; show
+    only those naturally visible. Any printed or electronic surface faces the actual reader.  The shot alone specifies
+    visible props, people, and moment; the general continuity context describes identity and palette. Use approved
+    character and location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles,
+    or blank subtitle bands.'
+  continuity:
+    characters: *id001
+    location: neighborhood shops and service facilities
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - 'Fictional neighborhood, three distinct small storefronts with cream, mint, and tan façades. Signs have only
+      explicitly specified digital time rows, no brand or Japanese typography needed. Shop A cream: one row 09:00–17:00.
+      Shop B mint: exactly two rows 09:00–12:00 and 13:00–17:00. Shop C tan: one row 13:00–17:00. Dashes and colons
+      clear, no extra numbers. Bright late morning S01-3, midday S04–5, afternoon S06, evening S07–8. Yuki cream
+      tote, no additional people.'
+    carry_over:
+    - 由紀在第一家奶油色店面外看營業牌，精確一列09:00–17:00。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 入口
+      romaji: Iriguchi
+      reading: いりぐち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 書いて
+      romaji: kaite
+      reading: かいて
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: いりぐちのそばにみせのじかんがかいてあります。
+    romaji: Iriguchi no soba ni mise no jikan ga kaite arimasu.
+    translation_zh_tw: 入口旁寫著店家時間。
+  - id: s02-l02
+    speaker: yuki
+    spans:
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 九時
+      romaji: kuji
+      reading: くじ
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 五時
+      romaji: goji
+      reading: ごじ
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: あさのくじから、ごごのごじまでですね。
+    romaji: Asa no kuji kara, gogo no goji made desu ne.
+    translation_zh_tw: 從早上九點到傍晚五點呢。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 九時
+      romaji: kuji
+      reading: くじ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 開いて、
+      romaji: aite,
+      reading: あいて
+      space_after: true
+    - text: 五時
+      romaji: goji
+      reading: ごじ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 閉まります。
+      romaji: shimarimasu.
+      reading: しまります
+    spoken: このみせはあさのくじにあいて、ごじにしまります。
+    romaji: Kono mise wa asa no kuji ni aite, goji ni shimarimasu.
+    translation_zh_tw: 這家店早上九點開門，五點關門。
+- id: s03
+  image: images/1455/s03.webp
+  visual_zh_tw: 奶油色店門目前開著，由紀走過入口繼續到下一家。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional neighborhood, three distinct
+    small storefronts with cream, mint, and tan façades. Signs have only explicitly specified digital time rows,
+    no brand or Japanese typography needed. Shop A cream: one row 09:00–17:00. Shop B mint: exactly two rows 09:00–12:00
+    and 13:00–17:00. Shop C tan: one row 13:00–17:00. Dashes and colons clear, no extra numbers. Bright late morning
+    S01-3, midday S04–5, afternoon S06, evening S07–8. Yuki cream tote, no additional people. Yuki, Japanese woman
+    aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Yuki walking by fully open
+    cream shop entrance in late morning; sign not readable from this angle. Next mint store visible farther down
+    continuous pedestrian path. Show only the stated cast. Standing figures stand with connected feet planted on
+    the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text. Each human has exactly two arms, two hands and two legs, five digits per hand; show only
+    those naturally visible. Any printed or electronic surface faces the actual reader.  The shot alone specifies
+    visible props, people, and moment; the general continuity context describes identity and palette. Use approved
+    character and location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles,
+    or blank subtitle bands.'
+  continuity:
+    characters: *id001
+    location: neighborhood shops and service facilities
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - 'Fictional neighborhood, three distinct small storefronts with cream, mint, and tan façades. Signs have only
+      explicitly specified digital time rows, no brand or Japanese typography needed. Shop A cream: one row 09:00–17:00.
+      Shop B mint: exactly two rows 09:00–12:00 and 13:00–17:00. Shop C tan: one row 13:00–17:00. Dashes and colons
+      clear, no extra numbers. Bright late morning S01-3, midday S04–5, afternoon S06, evening S07–8. Yuki cream
+      tote, no additional people.'
+    carry_over:
+    - 奶油色店門目前開著，由紀走過入口繼續到下一家。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 開いて
+      romaji: aite
+      reading: あいて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: いまはあさです。みせはあいています。
+    romaji: Ima wa asa desu. Mise wa aite imasu.
+    translation_zh_tw: 現在已過上午九點。店開著。
+  - id: s03-l02
+    speaker: yuki
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 五時
+      romaji: goji
+      reading: ごじ
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 入る
+      romaji: hairu
+      reading: はいる
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます
+      romaji: dekimasu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: このみせはごごのごじまではいることができますね。
+    romaji: Kono mise wa gogo no goji made hairu koto ga dekimasu ne.
+    translation_zh_tw: 這家店傍晚五點前都可以進去呢。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 次
+      romaji: tsugi
+      reading: つぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ほう
+      romaji: hō
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 歩きます。
+      romaji: arukimasu.
+      reading: あるきます
+    spoken: ユキはつぎのみせのほうへあるきます。
+    romaji: Yuki wa tsugi no mise no hō e arukimasu.
+    translation_zh_tw: 由紀朝下一家店走去。
+- id: s04
+  image: images/1455/s04.webp
+  visual_zh_tw: 由紀在薄荷色店門旁看兩列營業牌：09:00–12:00、13:00–17:00。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional neighborhood, three distinct
+    small storefronts with cream, mint, and tan façades. Signs have only explicitly specified digital time rows,
+    no brand or Japanese typography needed. Shop A cream: one row 09:00–17:00. Shop B mint: exactly two rows 09:00–12:00
+    and 13:00–17:00. Shop C tan: one row 13:00–17:00. Dashes and colons clear, no extra numbers. Bright late morning
+    S01-3, midday S04–5, afternoon S06, evening S07–8. Yuki cream tote, no additional people. Yuki, Japanese woman
+    aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Yuki beside mint storefront,
+    clear sign exactly two rows “09:00–12:00” and “13:00–17:00”, black digits on white only. Midday light, no other
+    numbers. Show only the stated cast. Standing figures stand with connected feet planted on the clear floor or
+    pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text. Each
+    human has exactly two arms, two hands and two legs, five digits per hand; show only those naturally visible.
+    Any printed or electronic surface faces the actual reader.  The shot alone specifies visible props, people,
+    and moment; the general continuity context describes identity and palette. Use approved character and location
+    references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle
+    bands.'
+  continuity:
+    characters: *id001
+    location: neighborhood shops and service facilities
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - 'Fictional neighborhood, three distinct small storefronts with cream, mint, and tan façades. Signs have only
+      explicitly specified digital time rows, no brand or Japanese typography needed. Shop A cream: one row 09:00–17:00.
+      Shop B mint: exactly two rows 09:00–12:00 and 13:00–17:00. Shop C tan: one row 13:00–17:00. Dashes and colons
+      clear, no extra numbers. Bright late morning S01-3, midday S04–5, afternoon S06, evening S07–8. Yuki cream
+      tote, no additional people.'
+    carry_over:
+    - 由紀在薄荷色店門旁看兩列營業牌：09:00–12:00、13:00–17:00。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 次
+      romaji: Tsugi
+      reading: つぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 書いて
+      romaji: kaite
+      reading: かいて
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つぎのみせにはふたつのじかんがかいてあります。
+    romaji: Tsugi no mise ni wa futatsu no jikan ga kaite arimasu.
+    translation_zh_tw: 下一家店寫了兩列時間。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 九時
+      romaji: kuji
+      reading: くじ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 十二時
+      romaji: jūniji
+      reading: じゅうにじ
+      space_after: true
+    - text: まで、
+      romaji: made,
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 一時
+      romaji: ichiji
+      reading: いちじ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: あさはくじからじゅうにじまで、ごごはいちじからですね。
+    romaji: Asa wa kuji kara jūniji made, gogo wa ichiji kara desu ne.
+    translation_zh_tw: 上午九點到十二點，下午一點開始呢。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: あさのじかんとごごのじかんがあります。
+    romaji: Asa no jikan to gogo no jikan ga arimasu.
+    translation_zh_tw: 有上午時段及下午時段。
+- id: s05
+  image: images/1455/s05.webp
+  visual_zh_tw: 中午薄荷色店鋪玻璃門已關閉，由紀站門外，表示稍等至一點。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional neighborhood, three distinct
+    small storefronts with cream, mint, and tan façades. Signs have only explicitly specified digital time rows,
+    no brand or Japanese typography needed. Shop A cream: one row 09:00–17:00. Shop B mint: exactly two rows 09:00–12:00
+    and 13:00–17:00. Shop C tan: one row 13:00–17:00. Dashes and colons clear, no extra numbers. Bright late morning
+    S01-3, midday S04–5, afternoon S06, evening S07–8. Yuki cream tote, no additional people. Yuki, Japanese woman
+    aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Noon sun, mint storefront
+    glass doors closed, Yuki stands just outside with tote, no signs readable, no extra customers. Show only the
+    stated cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated figures
+    are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture
+    never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20
+    percent. Full-bleed natural foreground. No captions, logos, or decorative text. Each human has exactly two arms,
+    two hands and two legs, five digits per hand; show only those naturally visible. Any printed or electronic surface
+    faces the actual reader.  The shot alone specifies visible props, people, and moment; the general continuity
+    context describes identity and palette. Use approved character and location references where applicable. No
+    overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle bands.'
+  continuity:
+    characters: *id001
+    location: neighborhood shops and service facilities
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - 'Fictional neighborhood, three distinct small storefronts with cream, mint, and tan façades. Signs have only
+      explicitly specified digital time rows, no brand or Japanese typography needed. Shop A cream: one row 09:00–17:00.
+      Shop B mint: exactly two rows 09:00–12:00 and 13:00–17:00. Shop C tan: one row 13:00–17:00. Dashes and colons
+      clear, no extra numbers. Bright late morning S01-3, midday S04–5, afternoon S06, evening S07–8. Yuki cream
+      tote, no additional people.'
+    carry_over:
+    - 中午薄荷色店鋪玻璃門已關閉，由紀站門外，表示稍等至一點。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 昼
+      romaji: Hiru
+      reading: ひる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 十二時
+      romaji: jūniji
+      reading: じゅうにじ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なりました。
+      romaji: narimashita.
+      space_after: true
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 閉まって
+      romaji: shimatte
+      reading: しまって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ひるのじゅうにじになりました。このみせはしまっています。
+    romaji: Hiru no jūniji ni narimashita. Kono mise wa shimatte imasu.
+    translation_zh_tw: 到了中午十二點。這家店關著。
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: 午後
+      romaji: Gogo
+      reading: ごご
+      space_after: true
+    - text: 一時
+      romaji: ichiji
+      reading: いちじ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 開く
+      romaji: aku
+      reading: あく
+      space_after: true
+    - text: 予定
+      romaji: yotei
+      reading: よてい
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: ごごいちじにあくよていですね。
+    romaji: Gogo ichiji ni aku yotei desu ne.
+    translation_zh_tw: 預計下午一點會再開門呢。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 昼
+      romaji: Hiru
+      reading: ひる
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: だけ
+      romaji: dake
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 閉まって
+      romaji: shimatte
+      reading: しまって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ひるにはすこしだけみせがしまっています。
+    romaji: Hiru ni wa sukoshi dake mise ga shimatte imasu.
+    translation_zh_tw: 中午有一小段時間店是關著的。
+- id: s06
+  image: images/1455/s06.webp
+  visual_zh_tw: 下午由紀來到棕色第三家店門前，門開著，營業牌13:00–17:00。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional neighborhood, three distinct
+    small storefronts with cream, mint, and tan façades. Signs have only explicitly specified digital time rows,
+    no brand or Japanese typography needed. Shop A cream: one row 09:00–17:00. Shop B mint: exactly two rows 09:00–12:00
+    and 13:00–17:00. Shop C tan: one row 13:00–17:00. Dashes and colons clear, no extra numbers. Bright late morning
+    S01-3, midday S04–5, afternoon S06, evening S07–8. Yuki cream tote, no additional people. Yuki, Japanese woman
+    aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Afternoon, Yuki beside tan
+    small storefront, open doorway, single sign reading exactly “13:00–17:00” only, no other letters or numerals.
+    Show only the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement;
+    seated figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text. Each human has
+    exactly two arms, two hands and two legs, five digits per hand; show only those naturally visible. Any printed
+    or electronic surface faces the actual reader.  The shot alone specifies visible props, people, and moment;
+    the general continuity context describes identity and palette. Use approved character and location references
+    where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle bands.'
+  continuity:
+    characters: *id001
+    location: neighborhood shops and service facilities
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - 'Fictional neighborhood, three distinct small storefronts with cream, mint, and tan façades. Signs have only
+      explicitly specified digital time rows, no brand or Japanese typography needed. Shop A cream: one row 09:00–17:00.
+      Shop B mint: exactly two rows 09:00–12:00 and 13:00–17:00. Shop C tan: one row 13:00–17:00. Dashes and colons
+      clear, no extra numbers. Bright late morning S01-3, midday S04–5, afternoon S06, evening S07–8. Yuki cream
+      tote, no additional people.'
+    carry_over:
+    - 下午由紀來到棕色第三家店門前，門開著，營業牌13:00–17:00。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: 一時
+      romaji: ichiji
+      reading: いちじ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 五時
+      romaji: goji
+      reading: ごじ
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: このみせはごごいちじからごじまでです。
+    romaji: Kono mise wa gogo ichiji kara goji made desu.
+    translation_zh_tw: 第三家店從下午一點到五點。
+  - id: s06-l02
+    speaker: yuki
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: 一時
+      romaji: ichiji
+      reading: いちじ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 開きます。
+      romaji: akimasu.
+      reading: あきます
+      space_after: true
+    - text: 今
+      romaji: Ima
+      reading: いま
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 入る
+      romaji: hairu
+      reading: はいる
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます。
+      romaji: dekimasu.
+    spoken: このみせはごごいちじにあきます。いまはなかへはいることができます。
+    romaji: Kono mise wa gogo ichiji ni akimasu. Ima wa naka e hairu koto ga dekimasu.
+    translation_zh_tw: 這家店下午一點開門。現在可以進去。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 入る
+      romaji: hairu
+      reading: はいる
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できません
+      romaji: dekimasen
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: このみせはあさにははいることができませんね。
+    romaji: Kono mise wa asa ni wa hairu koto ga dekimasen ne.
+    translation_zh_tw: 這家店上午不能進去呢。
+- id: s07
+  image: images/1455/s07.webp
+  visual_zh_tw: 傍晚由紀再經過第一家奶油色店鋪，店門已關閉，天光轉暖。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional neighborhood, three distinct
+    small storefronts with cream, mint, and tan façades. Signs have only explicitly specified digital time rows,
+    no brand or Japanese typography needed. Shop A cream: one row 09:00–17:00. Shop B mint: exactly two rows 09:00–12:00
+    and 13:00–17:00. Shop C tan: one row 13:00–17:00. Dashes and colons clear, no extra numbers. Bright late morning
+    S01-3, midday S04–5, afternoon S06, evening S07–8. Yuki cream tote, no additional people. Yuki, Japanese woman
+    aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Dusk, same cream shop front
+    with fully closed glass doors, warm street light, Yuki walks past on clear pavement, no visible digits. Show
+    only the stated cast. Standing figures stand with connected feet planted on the clear floor or pavement; seated
+    figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text. Each human has
+    exactly two arms, two hands and two legs, five digits per hand; show only those naturally visible. Any printed
+    or electronic surface faces the actual reader.  The shot alone specifies visible props, people, and moment;
+    the general continuity context describes identity and palette. Use approved character and location references
+    where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle bands.'
+  continuity:
+    characters: *id001
+    location: neighborhood shops and service facilities
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - 'Fictional neighborhood, three distinct small storefronts with cream, mint, and tan façades. Signs have only
+      explicitly specified digital time rows, no brand or Japanese typography needed. Shop A cream: one row 09:00–17:00.
+      Shop B mint: exactly two rows 09:00–12:00 and 13:00–17:00. Shop C tan: one row 13:00–17:00. Dashes and colons
+      clear, no extra numbers. Bright late morning S01-3, midday S04–5, afternoon S06, evening S07–8. Yuki cream
+      tote, no additional people.'
+    carry_over:
+    - 傍晚由紀再經過第一家奶油色店鋪，店門已關閉，天光轉暖。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 午後
+      romaji: Gogo
+      reading: ごご
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 五時
+      romaji: goji
+      reading: ごじ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なって、
+      romaji: natte,
+      space_after: true
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ごごのごじになって、ユキはあさのみせのまえにきました。
+    romaji: Gogo no goji ni natte, Yuki wa asa no mise no mae ni kimashita.
+    translation_zh_tw: 到了傍晚五點，由紀來到早上的店前。
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 五時
+      romaji: goji
+      reading: ごじ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 閉まります。
+      romaji: shimarimasu.
+      reading: しまります
+      space_after: true
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: 入れません。
+      romaji: hairemasen.
+      reading: はいれません
+    spoken: このみせはごじにしまります。もうはいれません。
+    romaji: Kono mise wa goji ni shimarimasu. Mō hairemasen.
+    translation_zh_tw: 這家店五點關門。現在已經不能進入。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 終わりました。
+      romaji: owarimashita.
+      reading: おわりました
+    spoken: あさのみせのじかんとごごのみせのじかんがおわりました。
+    romaji: Asa no mise no jikan to gogo no mise no jikan ga owarimashita.
+    translation_zh_tw: 其他店的下午時段也結束了。
+- id: s08
+  image: images/1455/s08.webp
+  visual_zh_tw: 由紀走在傍晚回家的街道，三家店面在背景皆關門。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Fictional neighborhood, three distinct
+    small storefronts with cream, mint, and tan façades. Signs have only explicitly specified digital time rows,
+    no brand or Japanese typography needed. Shop A cream: one row 09:00–17:00. Shop B mint: exactly two rows 09:00–12:00
+    and 13:00–17:00. Shop C tan: one row 13:00–17:00. Dashes and colons clear, no extra numbers. Bright late morning
+    S01-3, midday S04–5, afternoon S06, evening S07–8. Yuki cream tote, no additional people. Yuki, Japanese woman
+    aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated. Yuki walking home along
+    tranquil sidewalk at dusk, cream, mint and tan storefronts with closed doors in background, no readable signs,
+    connected pavement. Show only the stated cast. Standing figures stand with connected feet planted on the clear
+    floor or pavement; seated figures are visibly supported. Show connected hands at the action, with physically
+    plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces
+    and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative
+    text. Each human has exactly two arms, two hands and two legs, five digits per hand; show only those naturally
+    visible. Any printed or electronic surface faces the actual reader.  The shot alone specifies visible props,
+    people, and moment; the general continuity context describes identity and palette. Use approved character and
+    location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank
+    subtitle bands.'
+  continuity:
+    characters: *id001
+    location: neighborhood shops and service facilities
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - 'Fictional neighborhood, three distinct small storefronts with cream, mint, and tan façades. Signs have only
+      explicitly specified digital time rows, no brand or Japanese typography needed. Shop A cream: one row 09:00–17:00.
+      Shop B mint: exactly two rows 09:00–12:00 and 13:00–17:00. Shop C tan: one row 13:00–17:00. Dashes and colons
+      clear, no extra numbers. Bright late morning S01-3, midday S04–5, afternoon S06, evening S07–8. Yuki cream
+      tote, no additional people.'
+    carry_over:
+    - 由紀走在傍晚回家的街道，三家店面在背景皆關門。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見る
+      romaji: miru
+      reading: みる
+      space_after: true
+    - text: と、
+      romaji: to,
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 開く
+      romaji: aku
+      reading: あく
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 午後
+      romaji: gogo
+      reading: ごご
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 開く
+      romaji: aku
+      reading: あく
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みせのじかんをみると、あさにあくみせとごごにあくみせがあります。
+    romaji: Mise no jikan o miru to, asa ni aku mise to gogo ni aku mise ga arimasu.
+    translation_zh_tw: 查看營業時間就知道，有早上開門，也有下午開門的店。
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: 見た
+      romaji: mita
+      reading: みた
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 五時
+      romaji: goji
+      reading: ごじ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 閉まります
+      romaji: shimarimasu
+      reading: しまります
+      space_after: true
+    - text: が、
+      romaji: ga,
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 九時
+      romaji: kuji
+      reading: くじ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: きょうみたみせはごじにしまりますが、あさのくじからのみせもありますね。
+    romaji: Kyō mita mise wa goji ni shimarimasu ga, asa no kuji kara no mise mo arimasu ne.
+    translation_zh_tw: 今天看的店都是五點關門，但也有早上九點開始的店呢。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: 次
+      romaji: Tsugi
+      reading: つぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行く
+      romaji: iku
+      reading: いく
+      space_after: true
+    - text: 日
+      romaji: hi
+      reading: ひ
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ましょう。
+      romaji: mimashō.
+      reading: みましょう
+    spoken: つぎにいくひもじかんをみましょう。
+    romaji: Tsugi ni iku hi mo jikan o mimashō.
+    translation_zh_tw: 下次去店家時也看時間吧。
