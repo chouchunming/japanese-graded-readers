@@ -1,0 +1,1120 @@
+schema_version: 3
+id: '1532'
+batch: batch-0154
+level: 1A
+slug: atsui-ocha-to-tsumetai-ocha
+title: 熱いお茶と冷たいお茶
+summary_zh_tw: 健與由紀依自己的需求選冷茶或熱茶，一同休息。
+speakers:
+- narrator
+- ken
+- yuki
+vocabulary:
+- surface: お茶
+  reading: おちゃ
+  lemma: 茶
+  romaji: ocha
+  spans:
+  - text: お茶
+    romaji: ocha
+    reading: おちゃ
+  translation_zh_tw: 茶
+  scene_id: s06
+- surface: 熱い
+  reading: あつい
+  lemma: 熱い
+  romaji: atsui
+  spans:
+  - text: 熱い
+    romaji: atsui
+    reading: あつい
+  translation_zh_tw: 熱的
+  scene_id: s03
+- surface: 冷たい
+  reading: つめたい
+  lemma: 冷たい
+  romaji: tsumetai
+  spans:
+  - text: 冷たい
+    romaji: tsumetai
+    reading: つめたい
+  translation_zh_tw: 冰涼的
+  scene_id: s04
+- surface: コップ
+  reading: コップ
+  lemma: コップ
+  romaji: koppu
+  spans:
+  - text: コップ
+    romaji: koppu
+  translation_zh_tw: 玻璃杯
+  scene_id: s04
+- surface: 飲みます
+  reading: のみます
+  lemma: 飲む
+  romaji: nomimasu
+  spans:
+  - text: 飲みます
+    romaji: nomimasu
+    reading: のみます
+  translation_zh_tw: 喝
+  scene_id: s02
+lexical_exceptions:
+- lemma: 冷たい
+  reason: 冰塊杯與冷茶。
+  supporting_scene_ids:
+  - s02
+  - s04
+  - s05
+  - s07
+- lemma: 茶
+  reason: 兩種茶杯與喝茶動作。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: カップ
+  reason: 明確的奶白色陶瓷杯。
+  supporting_scene_ids:
+  - s03
+  - s06
+  - s08
+- lemma: 氷
+  reason: 透明杯內冰塊。
+  supporting_scene_ids:
+  - s04
+- lemma: 違う
+  reason: 杯子的材質及外觀不同。
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/1532/s01.webp
+  visual_zh_tw: 健歡迎剛到家的由紀，餐桌空著。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Ken's home dining area with wood
+    table, pale green kettle, two identical tea-colored drinks, hot tea in cream ceramic mug and chilled tea in
+    clear tumbler with ice; same afternoon. Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige
+    T-shirt, charcoal trousers. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers,
+    cream tote where stated. Ken welcomes Yuki at entrance beside dining area, her cream tote on shoulder, dining
+    table empty. Show only the stated cast. Standing figures stand with connected feet planted on the clear floor
+    or pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text. Each
+    human has exactly two arms, two hands and two legs, five digits per hand; show only those naturally visible.
+    Any printed or electronic surface faces the actual reader.  The shot alone specifies visible props, people,
+    and moment; the general continuity context describes identity and palette. Use approved character and location
+    references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle
+    bands.
+  continuity:
+    characters: &id001
+    - ken
+    - yuki
+    location: food shops and home dining area
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Ken's home dining area with wood table, pale green kettle, two identical tea-colored drinks, hot tea in cream
+      ceramic mug and chilled tea in clear tumbler with ice; same afternoon.
+    carry_over:
+    - 健歡迎剛到家的由紀，餐桌空著。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+      space_after: true
+    - text: 外
+      romaji: Soto
+      reading: そと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 暑い
+      romaji: atsui
+      reading: あつい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ユキはケンのいえにきました。そとはあついです。
+    romaji: Yuki wa Ken no ie ni kimashita. Soto wa atsui desu.
+    translation_zh_tw: 由紀來到健家。外面很熱。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 歩いて
+      romaji: aruite
+      reading: あるいて
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ユキはいえからここまであるいてきました。
+    romaji: Yuki wa ie kara koko made aruite kimashita.
+    translation_zh_tw: 由紀從家裡走路來到這裡。
+  - id: s01-l03
+    speaker: ken
+    spans:
+    - text: こんにちは。
+      romaji: Konnichiwa.
+      space_after: true
+    - text: 少し
+      romaji: Sukoshi
+      reading: すこし
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 休みましょう。
+      romaji: yasumimashō.
+      reading: やすみましょう
+    spoken: こんにちは。すこしここでやすみましょう。
+    romaji: Konnichiwa. Sukoshi koko de yasumimashō.
+    translation_zh_tw: 你好。稍微在這裡休息一下吧。
+- id: s02
+  image: images/1532/s02.webp
+  visual_zh_tw: 健指向兩個空杯，詢問由紀想喝什麼。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Ken's home dining area with wood
+    table, pale green kettle, two identical tea-colored drinks, hot tea in cream ceramic mug and chilled tea in
+    clear tumbler with ice; same afternoon. Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige
+    T-shirt, charcoal trousers. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers,
+    cream tote where stated. Ken and Yuki at dining table beside empty cream ceramic mug and clear empty tumbler;
+    kettle on kitchen counter behind. Show only the stated cast. Standing figures stand with connected feet planted
+    on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text. Each human has exactly two arms, two hands and two legs, five digits per hand; show only
+    those naturally visible. Any printed or electronic surface faces the actual reader.  The shot alone specifies
+    visible props, people, and moment; the general continuity context describes identity and palette. Use approved
+    character and location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles,
+    or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: food shops and home dining area
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Ken's home dining area with wood table, pale green kettle, two identical tea-colored drinks, hot tea in cream
+      ceramic mug and chilled tea in clear tumbler with ice; same afternoon.
+    carry_over:
+    - 健指向兩個空杯，詢問由紀想喝什麼。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 出しました。
+      romaji: dashimashita.
+      reading: だしました
+    spoken: ケンはふたつのコップをつくえにだしました。
+    romaji: Ken wa futatsu no koppu o tsukue ni dashimashita.
+    translation_zh_tw: 健拿出兩個杯子放到桌上。
+  - id: s02-l02
+    speaker: ken
+    spans:
+    - text: お茶
+      romaji: Ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みます
+      romaji: nomimasu
+      reading: のみます
+      space_after: true
+    - text: か。
+      romaji: ka.
+      space_after: true
+    - text: 熱い
+      romaji: Atsui
+      reading: あつい
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 冷たい
+      romaji: tsumetai
+      reading: つめたい
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: おちゃをのみますか。あついおちゃとつめたいおちゃがあります。
+    romaji: Ocha o nomimasu ka. Atsui ocha to tsumetai ocha ga arimasu.
+    translation_zh_tw: 喝茶嗎？有熱茶和冷茶。
+  - id: s02-l03
+    speaker: yuki
+    spans:
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: とも
+      romaji: tomo
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: ふたつともいいですね。
+    romaji: Futatsu tomo ii desu ne.
+    translation_zh_tw: 兩種都很好呢。
+- id: s03
+  image: images/1532/s03.webp
+  visual_zh_tw: 健把熱茶倒入奶白色陶瓷杯，杯口微蒸氣。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Ken's home dining area with wood
+    table, pale green kettle, two identical tea-colored drinks, hot tea in cream ceramic mug and chilled tea in
+    clear tumbler with ice; same afternoon. Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige
+    T-shirt, charcoal trousers. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers,
+    cream tote where stated. Ken carefully pours hot amber tea from small pale green kettle into cream ceramic mug
+    resting on table, faint steam; Yuki watches; clear tumbler remains empty. Show only the stated cast. Standing
+    figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported.
+    Show connected hands at the action, with physically plausible grips. Furniture and architecture never intersect
+    a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text. Each human has exactly two arms, two hands and two
+    legs, five digits per hand; show only those naturally visible. Any printed or electronic surface faces the actual
+    reader.  The shot alone specifies visible props, people, and moment; the general continuity context describes
+    identity and palette. Use approved character and location references where applicable. No overlays, inset panels,
+    cutaways, borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: food shops and home dining area
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Ken's home dining area with wood table, pale green kettle, two identical tea-colored drinks, hot tea in cream
+      ceramic mug and chilled tea in clear tumbler with ice; same afternoon.
+    carry_over:
+    - 健把熱茶倒入奶白色陶瓷杯，杯口微蒸氣。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 白い
+      romaji: shiroi
+      reading: しろい
+      space_after: true
+    - text: カップ
+      romaji: kappu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 入れました。
+      romaji: iremashita.
+      reading: いれました
+    spoken: ケンはしろいカップにおちゃをいれました。
+    romaji: Ken wa shiroi kappu ni ocha o iremashita.
+    translation_zh_tw: 健把茶倒入白色杯子。
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 熱い
+      romaji: atsui
+      reading: あつい
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: ゆっくり
+      romaji: Yukkuri
+      space_after: true
+    - text: 飲みます。
+      romaji: nomimasu.
+      reading: のみます
+    spoken: これはあついおちゃです。ゆっくりのみます。
+    romaji: Kore wa atsui ocha desu. Yukkuri nomimasu.
+    translation_zh_tw: 這是熱茶。要慢慢喝。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: カップ
+      romaji: kappu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ユキはカップのうえをみています。
+    romaji: Yuki wa kappu no ue o mite imasu.
+    translation_zh_tw: 由紀看著杯口上方。
+- id: s04
+  image: images/1532/s04.webp
+  visual_zh_tw: 健將冰茶倒入透明杯，冰塊清楚可見，另一陶瓷杯放旁邊。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Ken's home dining area with wood
+    table, pale green kettle, two identical tea-colored drinks, hot tea in cream ceramic mug and chilled tea in
+    clear tumbler with ice; same afternoon. Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige
+    T-shirt, charcoal trousers. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers,
+    cream tote where stated. Ken pours chilled tea from clear pitcher into tumbler with three ice cubes; cream mug
+    with hot tea remains on table; Yuki watches. Show only the stated cast. Standing figures stand with connected
+    feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the
+    action, with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end
+    at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text. Each human has exactly two arms, two hands and two legs, five digits
+    per hand; show only those naturally visible. Any printed or electronic surface faces the actual reader.  The
+    shot alone specifies visible props, people, and moment; the general continuity context describes identity and
+    palette. Use approved character and location references where applicable. No overlays, inset panels, cutaways,
+    borders, speech bubbles, or blank subtitle bands.
+  continuity:
+    characters: *id001
+    location: food shops and home dining area
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Ken's home dining area with wood table, pale green kettle, two identical tea-colored drinks, hot tea in cream
+      ceramic mug and chilled tea in clear tumbler with ice; same afternoon.
+    carry_over:
+    - 健將冰茶倒入透明杯，冰塊清楚可見，另一陶瓷杯放旁邊。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 次
+      romaji: Tsugi
+      reading: つぎ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 冷たい
+      romaji: tsumetai
+      reading: つめたい
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入れました。
+      romaji: iremashita.
+      reading: いれました
+    spoken: つぎにケンはつめたいおちゃをコップにいれました。
+    romaji: Tsugi ni Ken wa tsumetai ocha o koppu ni iremashita.
+    translation_zh_tw: 接著健把冷茶倒進玻璃杯。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: コップ
+      romaji: Koppu
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 氷
+      romaji: kōri
+      reading: こおり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 入って
+      romaji: haitte
+      reading: はいって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: コップのなかにこおりがはいっています。
+    romaji: Koppu no naka ni kōri ga haitte imasu.
+    translation_zh_tw: 玻璃杯裡有冰塊。
+  - id: s04-l03
+    speaker: ken
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: とても
+      romaji: totemo
+      space_after: true
+    - text: 冷たい
+      romaji: tsumetai
+      reading: つめたい
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: よ。
+      romaji: yo.
+    spoken: これはとてもつめたいですよ。
+    romaji: Kore wa totemo tsumetai desu yo.
+    translation_zh_tw: 這個非常冰涼喔。
+- id: s05
+  image: images/1532/s05.webp
+  visual_zh_tw: 由紀坐下，指向透明冰茶杯，健坐對面看著她。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Ken's home dining area with wood
+    table, pale green kettle, two identical tea-colored drinks, hot tea in cream ceramic mug and chilled tea in
+    clear tumbler with ice; same afternoon. Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige
+    T-shirt, charcoal trousers. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers,
+    cream tote where stated. Yuki seated at table gestures at chilled tea in tumbler, Ken seated facing her with
+    hot mug near him. Show only the stated cast. Standing figures stand with connected feet planted on the clear
+    floor or pavement; seated figures are visibly supported. Show connected hands at the action, with physically
+    plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces
+    and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative
+    text. Each human has exactly two arms, two hands and two legs, five digits per hand; show only those naturally
+    visible. Any printed or electronic surface faces the actual reader.  The shot alone specifies visible props,
+    people, and moment; the general continuity context describes identity and palette. Use approved character and
+    location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank
+    subtitle bands.
+  continuity:
+    characters: *id001
+    location: food shops and home dining area
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Ken's home dining area with wood table, pale green kettle, two identical tea-colored drinks, hot tea in cream
+      ceramic mug and chilled tea in clear tumbler with ice; same afternoon.
+    carry_over:
+    - 由紀坐下，指向透明冰茶杯，健坐對面看著她。
+  lines:
+  - id: s05-l01
+    speaker: ken
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: さん、
+      romaji: san,
+      space_after: true
+    - text: どちら
+      romaji: dochira
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ユキさん、どちらのおちゃがいいですか。
+    romaji: Yuki san, dochira no ocha ga ii desu ka.
+    translation_zh_tw: 由紀，你想喝哪種茶？
+  - id: s05-l02
+    speaker: yuki
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: たくさん
+      romaji: takusan
+      space_after: true
+    - text: 歩きました
+      romaji: arukimashita
+      reading: あるきました
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 冷たい
+      romaji: tsumetai
+      reading: つめたい
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きょうはたくさんあるきましたから、つめたいおちゃがいいです。
+    romaji: Kyō wa takusan arukimashita kara, tsumetai ocha ga ii desu.
+    translation_zh_tw: 今天走了很多路，所以我想喝冷茶。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きました。
+      romaji: okimashita.
+      reading: おきました
+    spoken: ケンはコップをユキのまえにおきました。
+    romaji: Ken wa koppu o Yuki no mae ni okimashita.
+    translation_zh_tw: 健把玻璃杯放到由紀面前。
+- id: s06
+  image: images/1532/s06.webp
+  visual_zh_tw: 兩人各自的茶放在面前，健雙手輕握熱茶杯。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Ken's home dining area with wood
+    table, pale green kettle, two identical tea-colored drinks, hot tea in cream ceramic mug and chilled tea in
+    clear tumbler with ice; same afternoon. Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige
+    T-shirt, charcoal trousers. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers,
+    cream tote where stated. Ken holds warm ceramic mug safely with both hands; Yuki's transparent ice tea sits
+    before her, both seated. Show only the stated cast. Standing figures stand with connected feet planted on the
+    clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with physically
+    plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces
+    and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative
+    text. Each human has exactly two arms, two hands and two legs, five digits per hand; show only those naturally
+    visible. Any printed or electronic surface faces the actual reader.  The shot alone specifies visible props,
+    people, and moment; the general continuity context describes identity and palette. Use approved character and
+    location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank
+    subtitle bands.
+  continuity:
+    characters: *id001
+    location: food shops and home dining area
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Ken's home dining area with wood table, pale green kettle, two identical tea-colored drinks, hot tea in cream
+      ceramic mug and chilled tea in clear tumbler with ice; same afternoon.
+    carry_over:
+    - 兩人各自的茶放在面前，健雙手輕握熱茶杯。
+  lines:
+  - id: s06-l01
+    speaker: yuki
+    spans:
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: さん
+      romaji: san
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: どちら
+      romaji: dochira
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みます
+      romaji: nomimasu
+      reading: のみます
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ケンさんはどちらのおちゃをのみますか。
+    romaji: Ken san wa dochira no ocha o nomimasu ka.
+    translation_zh_tw: 健要喝哪種茶？
+  - id: s06-l02
+    speaker: ken
+    spans:
+    - text: 私
+      romaji: Watashi
+      reading: わたし
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いました
+      romaji: imashita
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 熱い
+      romaji: atsui
+      reading: あつい
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: わたしはいえにいましたから、あついおちゃがいいです。
+    romaji: Watashi wa ie ni imashita kara, atsui ocha ga ii desu.
+    translation_zh_tw: 我剛才在家，所以想喝熱茶。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 違う
+      romaji: chigau
+      reading: ちがう
+      space_after: true
+    - text: カップ
+      romaji: kappu
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 飲みます。
+      romaji: nomimasu.
+      reading: のみます
+    spoken: ふたりはおなじおちゃをちがうカップでのみます。
+    romaji: Futari wa onaji ocha o chigau kappu de nomimasu.
+    translation_zh_tw: 兩個人用不同杯子喝相同的茶。
+- id: s07
+  image: images/1532/s07.webp
+  visual_zh_tw: 由紀喝冰茶，健慢慢啜熱茶。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Ken's home dining area with wood
+    table, pale green kettle, two identical tea-colored drinks, hot tea in cream ceramic mug and chilled tea in
+    clear tumbler with ice; same afternoon. Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige
+    T-shirt, charcoal trousers. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers,
+    cream tote where stated. Yuki drinks from clear tumbler of amber iced tea while Ken sips hot tea from ceramic
+    mug, seated across table. Show only the stated cast. Standing figures stand with connected feet planted on the
+    clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with physically
+    plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces
+    and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative
+    text. Each human has exactly two arms, two hands and two legs, five digits per hand; show only those naturally
+    visible. Any printed or electronic surface faces the actual reader.  The shot alone specifies visible props,
+    people, and moment; the general continuity context describes identity and palette. Use approved character and
+    location references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank
+    subtitle bands.
+  continuity:
+    characters: *id001
+    location: food shops and home dining area
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Ken's home dining area with wood table, pale green kettle, two identical tea-colored drinks, hot tea in cream
+      ceramic mug and chilled tea in clear tumbler with ice; same afternoon.
+    carry_over:
+    - 由紀喝冰茶，健慢慢啜熱茶。
+  lines:
+  - id: s07-l01
+    speaker: yuki
+    spans:
+    - text: 冷たくて
+      romaji: Tsumetakute
+      reading: つめたくて
+      space_after: true
+    - text: おいしい
+      romaji: oishii
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: ありがとう
+      romaji: Arigatō
+      space_after: true
+    - text: ございます。
+      romaji: gozaimasu.
+    spoken: つめたくておいしいです。ありがとうございます。
+    romaji: Tsumetakute oishii desu. Arigatō gozaimasu.
+    translation_zh_tw: 冰冰涼涼的，很好喝。謝謝。
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: 熱い
+      romaji: Atsui
+      reading: あつい
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: おいしい
+      romaji: oishii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: よ。
+      romaji: yo.
+    spoken: あついおちゃもおいしいですよ。
+    romaji: Atsui ocha mo oishii desu yo.
+    translation_zh_tw: 熱茶也很好喝喔。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ながら、
+      romaji: minagara,
+      reading: みながら
+      space_after: true
+    - text: 二人
+      romaji: futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みました。
+      romaji: nomimashita.
+      reading: のみました
+    spoken: まどのそとをみながら、ふたりはおちゃをのみました。
+    romaji: Mado no soto o minagara, futari wa ocha o nomimashita.
+    translation_zh_tw: 兩人一邊看窗外一邊喝茶。
+- id: s08
+  image: images/1532/s08.webp
+  visual_zh_tw: 兩人喝完茶，空杯放在桌上，放鬆聊天。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Ken's home dining area with wood
+    table, pale green kettle, two identical tea-colored drinks, hot tea in cream ceramic mug and chilled tea in
+    clear tumbler with ice; same afternoon. Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige
+    T-shirt, charcoal trousers. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers,
+    cream tote where stated. Both seated, now empty cream mug and empty tumbler with no ice remain on table, relaxed
+    conversation. Show only the stated cast. Standing figures stand with connected feet planted on the clear floor
+    or pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text. Each
+    human has exactly two arms, two hands and two legs, five digits per hand; show only those naturally visible.
+    Any printed or electronic surface faces the actual reader.  The shot alone specifies visible props, people,
+    and moment; the general continuity context describes identity and palette. Use approved character and location
+    references where applicable. No overlays, inset panels, cutaways, borders, speech bubbles, or blank subtitle
+    bands.
+  continuity:
+    characters: *id001
+    location: food shops and home dining area
+    time: as depicted; same day unless stated
+    character_details:
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Ken's home dining area with wood table, pale green kettle, two identical tea-colored drinks, hot tea in cream
+      ceramic mug and chilled tea in clear tumbler with ice; same afternoon.
+    carry_over:
+    - 兩人喝完茶，空杯放在桌上，放鬆聊天。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: コップ
+      romaji: koppu
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: カップ
+      romaji: kappu
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 空
+      romaji: kara
+      reading: から
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ユキのコップもケンのカップもからです。
+    romaji: Yuki no koppu mo Ken no kappu mo kara desu.
+    translation_zh_tw: 由紀的玻璃杯和健的杯子都空了。
+  - id: s08-l02
+    speaker: yuki
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: 暑く
+      romaji: atsuku
+      reading: あつく
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+      space_after: true
+    - text: 少し
+      romaji: Sukoshi
+      reading: すこし
+      space_after: true
+    - text: 元気
+      romaji: genki
+      reading: げんき
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: なりました。
+      romaji: narimashita.
+    spoken: もうあつくありません。すこしげんきになりました。
+    romaji: Mō atsuku arimasen. Sukoshi genki ni narimashita.
+    translation_zh_tw: 我已經不熱了。恢復了一點精神。
+  - id: s08-l03
+    speaker: ken
+    spans:
+    - text: また
+      romaji: Mata
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みましょう
+      romaji: nomimashō
+      reading: のみましょう
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: またおちゃをのみましょうね。
+    romaji: Mata ocha o nomimashō ne.
+    translation_zh_tw: 下次再一起喝茶吧。
