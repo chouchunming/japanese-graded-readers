@@ -1,0 +1,1256 @@
+schema_version: 3
+id: '1582'
+batch: batch-0159
+level: 1A
+slug: seki-ga-aru-mise
+title: 席がある店
+summary_zh_tw: 米娜和健比較兩家店的座位，找到能坐下聊天的地方。
+speakers:
+- narrator
+- mina
+- ken
+vocabulary:
+- surface: 店
+  reading: みせ
+  lemma: 店
+  romaji: mise
+  spans:
+  - text: 店
+    romaji: mise
+    reading: みせ
+  translation_zh_tw: 商店
+  scene_id: s01
+- surface: 椅子
+  reading: いす
+  lemma: 椅子
+  romaji: isu
+  spans:
+  - text: 椅子
+    romaji: isu
+    reading: いす
+  translation_zh_tw: 椅子
+  scene_id: s03
+- surface: 席
+  reading: せき
+  lemma: 席
+  romaji: seki
+  spans:
+  - text: 席
+    romaji: seki
+    reading: せき
+  translation_zh_tw: 座位
+  scene_id: s03
+- surface: 静か
+  reading: しずか
+  lemma: 静か
+  romaji: shizuka
+  spans:
+  - text: 静か
+    romaji: shizuka
+    reading: しずか
+  translation_zh_tw: 安靜
+  scene_id: s05
+- surface: 座ります
+  reading: すわります
+  lemma: 座る
+  romaji: suwarimasu
+  spans:
+  - text: 座ります
+    romaji: suwarimasu
+    reading: すわります
+  translation_zh_tw: 坐下
+  scene_id: s06
+lexical_exceptions:
+- lemma: 午後
+  reason: Afternoon light on cafe street.
+  supporting_scene_ids:
+  - s01
+- lemma: 茶
+  reason: Tea goal and later two cups shown.
+  supporting_scene_ids:
+  - s01
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 席
+  reason: First shop chairs occupied by belongings, second table seats available.
+  supporting_scene_ids:
+  - s03
+  - s05
+- lemma: 話
+  reason: Two friends visibly converse over tea.
+  supporting_scene_ids:
+  - s07
+- lemma: 後
+  reason: Leaving shop after finishing tea.
+  supporting_scene_ids:
+  - s08
+scenes:
+- id: s01
+  image: images/1582/s01.webp
+  visual_zh_tw: 米娜與健在街上準備找店喝茶。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Two neighboring quiet cafes, first
+    has occupied-looking tables represented by three reserved seats with cups and personal bags, second has unoccupied
+    table and two chairs by window; no other visible persons. Mina, Japanese woman aged 29, shoulder-length side-parted
+    dark-brown hair, mustard cardigan, ivory top, navy trousers. Ken, Japanese man aged 31, short black hair, moss-green
+    overshirt, beige T-shirt, charcoal trousers. Both standing on clear pavement, two neighboring cafe entrances
+    ahead. Show only the stated cast; each person has exactly two arms, two hands, and two legs. No extra limbs.
+    Preserve fixed architecture and props. Standing figures stand with connected feet planted on the clear floor
+    or pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: &id001
+    - mina
+    - ken
+    location: cafe
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - Two neighboring quiet cafes, first has occupied-looking tables represented by three reserved seats with cups
+      and personal bags, second has unoccupied table and two chairs by window; no other visible persons.
+    carry_over:
+    - 米娜與健在街上準備找店喝茶。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 午後、
+      romaji: gogo,
+      reading: ごご
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩きました。
+      romaji: arukimashita.
+      reading: あるきました
+    spoken: ミナとケンはごご、まちのなかをあるきました。
+    romaji: Mina to Ken wa gogo, machi no naka o arukimashita.
+    translation_zh_tw: 米娜和健下午在街上走路。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 休みたい
+      romaji: yasumitai
+      reading: やすみたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: お茶
+      romaji: Ocha
+      reading: おちゃ
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 飲みたい
+      romaji: nomitai
+      reading: のみたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ふたりはすこしやすみたいです。おちゃものみたいです。
+    romaji: Futari wa sukoshi yasumitai desu. Ocha mo nomitai desu.
+    translation_zh_tw: 兩人想稍微休息，也想喝茶。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: このみちにはおちゃのみせがふたつあります。
+    romaji: Kono michi ni wa ocha no mise ga futatsu arimasu.
+    translation_zh_tw: 這條街有兩家茶店。
+- id: s02
+  image: images/1582/s02.webp
+  visual_zh_tw: 兩人在第一家店外往內看。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Two neighboring quiet cafes, first
+    has occupied-looking tables represented by three reserved seats with cups and personal bags, second has unoccupied
+    table and two chairs by window; no other visible persons. Mina, Japanese woman aged 29, shoulder-length side-parted
+    dark-brown hair, mustard cardigan, ivory top, navy trousers. Ken, Japanese man aged 31, short black hair, moss-green
+    overshirt, beige T-shirt, charcoal trousers. Both at first cafe window; clearly occupied tables represented
+    by cups and bags on chairs, no extras. Show only the stated cast; each person has exactly two arms, two hands,
+    and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: cafe
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - Two neighboring quiet cafes, first has occupied-looking tables represented by three reserved seats with cups
+      and personal bags, second has unoccupied table and two chairs by window; no other visible persons.
+    carry_over:
+    - 兩人在第一家店外往內看。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: まず
+      romaji: Mazu
+      space_after: true
+    - text: 二人
+      romaji: futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 大きい
+      romaji: ōkii
+      reading: おおきい
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: まずふたりはおおきいまどのあるみせのまえにきました。
+    romaji: Mazu futari wa ōkii mado no aru mise no mae ni kimashita.
+    translation_zh_tw: 兩人先到有大窗戶的店前。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: まどからみせのなかをみます。
+    romaji: Mado kara mise no naka o mimasu.
+    translation_zh_tw: 從窗戶看看店裡。
+  - id: s02-l03
+    speaker: mina
+    spans:
+    - text: 人
+      romaji: Hito
+      reading: ひと
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: たくさん
+      romaji: takusan
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: ひとのかばんがつくえのそばにたくさんありますね。
+    romaji: Hito no kaban ga tsukue no soba ni takusan arimasu ne.
+    translation_zh_tw: 桌旁有許多人的包包呢。
+- id: s03
+  image: images/1582/s03.webp
+  visual_zh_tw: 第一家店兩人座位都已有杯子和提袋。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Two neighboring quiet cafes, first
+    has occupied-looking tables represented by three reserved seats with cups and personal bags, second has unoccupied
+    table and two chairs by window; no other visible persons. Mina, Japanese woman aged 29, shoulder-length side-parted
+    dark-brown hair, mustard cardigan, ivory top, navy trousers. Ken, Japanese man aged 31, short black hair, moss-green
+    overshirt, beige T-shirt, charcoal trousers. Both view most seats with bags or cups, no empty adjacent chair
+    pair. Show only the stated cast; each person has exactly two arms, two hands, and two legs. No extra limbs.
+    Preserve fixed architecture and props. Standing figures stand with connected feet planted on the clear floor
+    or pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: cafe
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - Two neighboring quiet cafes, first has occupied-looking tables represented by three reserved seats with cups
+      and personal bags, second has unoccupied table and two chairs by window; no other visible persons.
+    carry_over:
+    - 第一家店兩人座位都已有杯子和提袋。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: 店
+      romaji: Mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: かばん
+      romaji: kaban
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みせのいすのうえにかばんもあります。
+    romaji: Mise no isu no ue ni kaban mo arimasu.
+    translation_zh_tw: 店內椅子上也有包包。
+  - id: s03-l02
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 二人
+      romaji: futari
+      reading: ふたり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ありません
+      romaji: arimasen
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: ここにはふたりのせきがありませんね。
+    romaji: Koko ni wa futari no seki ga arimasen ne.
+    translation_zh_tw: 這裡沒有兩人的座位呢。
+  - id: s03-l03
+    speaker: mina
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 行って
+      romaji: itte
+      reading: いって
+      space_after: true
+    - text: みましょう。
+      romaji: mimashō.
+    spoken: もうひとつのみせにいってみましょう。
+    romaji: Mō hitotsu no mise ni itte mimashō.
+    translation_zh_tw: 去另一家店看看吧。
+- id: s04
+  image: images/1582/s04.webp
+  visual_zh_tw: 第二家店有靠窗兩張空椅。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Two neighboring quiet cafes, first
+    has occupied-looking tables represented by three reserved seats with cups and personal bags, second has unoccupied
+    table and two chairs by window; no other visible persons. Mina, Japanese woman aged 29, shoulder-length side-parted
+    dark-brown hair, mustard cardigan, ivory top, navy trousers. Ken, Japanese man aged 31, short black hair, moss-green
+    overshirt, beige T-shirt, charcoal trousers. Both look into smaller cafe with one empty table and exactly two
+    empty chairs by window. Show only the stated cast; each person has exactly two arms, two hands, and two legs.
+    No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet planted on
+    the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text.
+  continuity:
+    characters: *id001
+    location: cafe
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - Two neighboring quiet cafes, first has occupied-looking tables represented by three reserved seats with cups
+      and personal bags, second has unoccupied table and two chairs by window; no other visible persons.
+    carry_over:
+    - 第二家店有靠窗兩張空椅。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: もうひとつのみせはすこしちいさいです。
+    romaji: Mō hitotsu no mise wa sukoshi chiisai desu.
+    translation_zh_tw: 另一家店比較小。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 大きい
+      romaji: Ōkii
+      reading: おおきい
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: より
+      romaji: yori
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 少ない
+      romaji: sukunai
+      reading: すくない
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: おおきいみせよりつくえといすがすくないです。
+    romaji: Ōkii mise yori tsukue to isu ga sukunai desu.
+    translation_zh_tw: 比大店的桌椅少。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: でも
+      romaji: Demo
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: でもまどのそばのつくえにはいすがふたつあります。
+    romaji: Demo mado no soba no tsukue ni wa isu ga futatsu arimasu.
+    translation_zh_tw: 但窗旁桌子有兩張椅子。
+- id: s05
+  image: images/1582/s05.webp
+  visual_zh_tw: 兩人站在安靜的小店窗邊。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Two neighboring quiet cafes, first
+    has occupied-looking tables represented by three reserved seats with cups and personal bags, second has unoccupied
+    table and two chairs by window; no other visible persons. Mina, Japanese woman aged 29, shoulder-length side-parted
+    dark-brown hair, mustard cardigan, ivory top, navy trousers. Ken, Japanese man aged 31, short black hair, moss-green
+    overshirt, beige T-shirt, charcoal trousers. Both inside small quiet cafe looking at empty two-seat table. Show
+    only the stated cast; each person has exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed
+    architecture and props. Standing figures stand with connected feet planted on the clear floor or pavement; seated
+    figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: cafe
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - Two neighboring quiet cafes, first has occupied-looking tables represented by three reserved seats with cups
+      and personal bags, second has unoccupied table and two chairs by window; no other visible persons.
+    carry_over:
+    - 兩人站在安靜的小店窗邊。
+  lines:
+  - id: s05-l01
+    speaker: ken
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 静か
+      romaji: shizuka
+      reading: しずか
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+      space_after: true
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 席
+      romaji: seki
+      reading: せき
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: ここはしずかですね。まどのそばのせきもあります。
+    romaji: Koko wa shizuka desu ne. Mado no soba no seki mo arimasu.
+    translation_zh_tw: 這裡很安靜呢。也有窗旁的座位。
+  - id: s05-l02
+    speaker: mina
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って
+      romaji: suwatte
+      reading: すわって
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みましょう。
+      romaji: nomimashō.
+      reading: のみましょう
+    spoken: ふたりでここにすわっておちゃをのみましょう。
+    romaji: Futari de koko ni suwatte ocha o nomimashō.
+    translation_zh_tw: 我們就一起坐在這裡喝茶吧。
+  - id: s05-l03
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 静か
+      romaji: shizuka
+      reading: しずか
+      space_after: true
+    - text: な
+      romaji: na
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入りました。
+      romaji: hairimashita.
+      reading: はいりました
+    spoken: ふたりはちいさいしずかなみせにはいりました。
+    romaji: Futari wa chiisai shizuka na mise ni hairimashita.
+    translation_zh_tw: 兩人進了小而安靜的店。
+- id: s06
+  image: images/1582/s06.webp
+  visual_zh_tw: 兩人坐在窗旁，兩杯茶在桌上。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Two neighboring quiet cafes, first
+    has occupied-looking tables represented by three reserved seats with cups and personal bags, second has unoccupied
+    table and two chairs by window; no other visible persons. Mina, Japanese woman aged 29, shoulder-length side-parted
+    dark-brown hair, mustard cardigan, ivory top, navy trousers. Ken, Japanese man aged 31, short black hair, moss-green
+    overshirt, beige T-shirt, charcoal trousers. Both seated on window chairs with exactly two tea cups, table stable.
+    Show only the stated cast; each person has exactly two arms, two hands, and two legs. No extra limbs. Preserve
+    fixed architecture and props. Standing figures stand with connected feet planted on the clear floor or pavement;
+    seated figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: cafe
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - Two neighboring quiet cafes, first has occupied-looking tables represented by three reserved seats with cups
+      and personal bags, second has unoccupied table and two chairs by window; no other visible persons.
+    carry_over:
+    - 兩人坐在窗旁，兩杯茶在桌上。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: ケン
+      romaji: Ken
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座ります。
+      romaji: suwarimasu.
+      reading: すわります
+    spoken: ミナとケンはまどのそばのいすにすわります。
+    romaji: Mina to Ken wa mado no soba no isu ni suwarimasu.
+    translation_zh_tw: 米娜和健坐在窗旁椅子上。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 机
+      romaji: Tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 温かい
+      romaji: atatakai
+      reading: あたたかい
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: つくえのうえにはあたたかいおちゃがふたつあります。
+    romaji: Tsukue no ue ni wa atatakai ocha ga futatsu arimasu.
+    translation_zh_tw: 桌上有兩杯溫茶。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 緑
+      romaji: midori
+      reading: みどり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 花
+      romaji: hana
+      reading: はな
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: まどのそとにはみどりのきとちいさいはながみえます。
+    romaji: Mado no soto ni wa midori no ki to chiisai hana ga miemasu.
+    translation_zh_tw: 窗外看得到綠樹和小花。
+- id: s07
+  image: images/1582/s07.webp
+  visual_zh_tw: 兩人愉快喝茶聊天。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Two neighboring quiet cafes, first
+    has occupied-looking tables represented by three reserved seats with cups and personal bags, second has unoccupied
+    table and two chairs by window; no other visible persons. Mina, Japanese woman aged 29, shoulder-length side-parted
+    dark-brown hair, mustard cardigan, ivory top, navy trousers. Ken, Japanese man aged 31, short black hair, moss-green
+    overshirt, beige T-shirt, charcoal trousers. Both smiling and chatting quietly over tea by window. Show only
+    the stated cast; each person has exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture
+    and props. Standing figures stand with connected feet planted on the clear floor or pavement; seated figures
+    are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture
+    never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20
+    percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: cafe
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - Two neighboring quiet cafes, first has occupied-looking tables represented by three reserved seats with cups
+      and personal bags, second has unoccupied table and two chairs by window; no other visible persons.
+    carry_over:
+    - 兩人愉快喝茶聊天。
+  lines:
+  - id: s07-l01
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ゆっくり
+      romaji: yukkuri
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲む
+      romaji: nomu
+      reading: のむ
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます
+      romaji: dekimasu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: ここではゆっくりおちゃをのむことができますね。
+    romaji: Koko de wa yukkuri ocha o nomu koto ga dekimasu ne.
+    translation_zh_tw: 在這裡可以慢慢喝茶呢。
+  - id: s07-l02
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: 大きい
+      romaji: Ōkii
+      reading: おおきい
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: より
+      romaji: yori
+      space_after: true
+    - text: 静か
+      romaji: shizuka
+      reading: しずか
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 話
+      romaji: hanashi
+      reading: はなし
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: できます。
+      romaji: dekimasu.
+    spoken: はい。おおきいみせよりしずかですから、はなしもできます。
+    romaji: Hai. Ōkii mise yori shizuka desu kara, hanashi mo dekimasu.
+    translation_zh_tw: 是啊。比大店安靜，也可以聊天。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 二人
+      romaji: Futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 温かい
+      romaji: atatakai
+      reading: あたたかい
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲んで、
+      romaji: nonde,
+      reading: のんで
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 話
+      romaji: hanashi
+      reading: はなし
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: しました。
+      romaji: shimashita.
+    spoken: ふたりはあたたかいおちゃをのんで、すこしはなしをしました。
+    romaji: Futari wa atatakai ocha o nonde, sukoshi hanashi o shimashita.
+    translation_zh_tw: 兩人喝溫茶，聊了一下。
+- id: s08
+  image: images/1582/s08.webp
+  visual_zh_tw: 兩人喝完茶步出小店。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Two neighboring quiet cafes, first
+    has occupied-looking tables represented by three reserved seats with cups and personal bags, second has unoccupied
+    table and two chairs by window; no other visible persons. Mina, Japanese woman aged 29, shoulder-length side-parted
+    dark-brown hair, mustard cardigan, ivory top, navy trousers. Ken, Japanese man aged 31, short black hair, moss-green
+    overshirt, beige T-shirt, charcoal trousers. Both leave cafe onto pavement, peaceful green tree by window. Show
+    only the stated cast; each person has exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed
+    architecture and props. Standing figures stand with connected feet planted on the clear floor or pavement; seated
+    figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: cafe
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Ken, Japanese man aged 31, short black hair, moss-green overshirt, beige T-shirt, charcoal trousers.
+    location_details:
+    - Two neighboring quiet cafes, first has occupied-looking tables represented by three reserved seats with cups
+      and personal bags, second has unoccupied table and two chairs by window; no other visible persons.
+    carry_over:
+    - 兩人喝完茶步出小店。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: お茶
+      romaji: Ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲んだ
+      romaji: nonda
+      reading: のんだ
+      space_after: true
+    - text: 後
+      romaji: ato
+      reading: あと
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: 二人
+      romaji: futari
+      reading: ふたり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 出ます。
+      romaji: demasu.
+      reading: でます
+    spoken: おちゃをのんだあとで、ふたりはみせからそとへでます。
+    romaji: Ocha o nonda ato de, futari wa mise kara soto e demasu.
+    translation_zh_tw: 喝完茶之後，兩人走出店外。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: また
+      romaji: Mata
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みたい
+      romaji: nomitai
+      reading: のみたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: またこのみせのまどのそばでおちゃをのみたいです。
+    romaji: Mata kono mise no mado no soba de ocha o nomitai desu.
+    translation_zh_tw: 還想在這家店窗邊喝茶。
+  - id: s08-l03
+    speaker: ken
+    spans:
+    - text: はい。
+      romaji: Hai.
+      space_after: true
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 店
+      romaji: mise
+      reading: みせ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 二人
+      romaji: futari
+      reading: ふたり
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いい
+      romaji: ii
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: はい。このちいさいみせはふたりにいいですね。
+    romaji: Hai. Kono chiisai mise wa futari ni ii desu ne.
+    translation_zh_tw: 好。這家小店很適合我們兩人呢。
