@@ -108,6 +108,6 @@
 
 *Kore de sannin no e ya shashin o miru koto ga dekimasu ne.*
 
-次（つぎ）は三人（さんにん）で新しい（あたらしい）絵（え）を作りましょう。（つくりましょう）
+次（つぎ）は（ワ）三人（さんにん）で新しい（あたらしい）絵（え）を作りましょう。（つくりましょう）
 
 *Tsugi wa sannin de atarashii e o tsukurimashō.*
