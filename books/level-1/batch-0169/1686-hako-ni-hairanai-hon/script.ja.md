@@ -48,7 +48,7 @@
 
 *Tsukue no soba ni wa ōkii tana ga arimasu.*
 
-棚（たな）の下（した）の段（だん）には本（ほん）を置く（おく）ところがあります。
+棚（たな）の下（した）の段（だん）には（ワ）本（ほん）を置く（おく）ところがあります。
 
 *Tana no shita no dan ni wa hon o oku tokoro ga arimasu.*
 

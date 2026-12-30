@@ -16,7 +16,7 @@
 
 ## s02
 
-ケンの荷物（にもつ）には本（ほん）が二冊（にさつ）入って（はいって）います。
+ケンの荷物（にもつ）には（ワ）本（ほん）が二冊（ニサツ）入って（ハイッテ）います。
 
 *Ken no nimotsu ni wa hon ga nisatsu haitte imasu.*
 
@@ -76,7 +76,7 @@
 
 *Ken wa midori no fukuro o hitotsu te ni mochimasu.*
 
-本（ほん）が二冊（にさつ）入った（はいった）袋（ふくろ）より軽い（かるい）ですね。
+本（ほん）が二冊（ニサツ）入った（ハイッタ）袋（ふくろ）より軽い（かるい）ですね。
 
 *Hon ga nisatsu haitta fukuro yori karui desu ne.*
 

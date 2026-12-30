@@ -76,7 +76,7 @@
 
 *Futari wa ie kara chikaku no michi o arukimasu.*
 
-ユキは手（て）に白い（しろい）封筒（ふうとう）を一つ（ひとつ）持って（もって）います。
+ユキは（ワ）手（て）に白い（しろい）封筒（ふうとう）を一つ（ひとつ）持って（もって）います。
 
 *Yuki wa te ni shiroi fūtō o hitotsu motte imasu.*
 

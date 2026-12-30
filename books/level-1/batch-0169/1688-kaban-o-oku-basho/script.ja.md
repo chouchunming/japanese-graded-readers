@@ -6,7 +6,7 @@
 
 *Mina wa kyō wa kaban o motte kōen e ikimasu.*
 
-かばんの中（なか）には本（ほん）と水筒（すいとう）が入って（はいって）います。
+かばんの中（なか）には（ワ）本（ほん）と水筒（すいとう）が入って（はいって）います。
 
 *Kaban no naka ni wa hon to suitō ga haitte imasu.*
 

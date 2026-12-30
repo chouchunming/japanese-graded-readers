@@ -20,7 +20,7 @@
 
 *Tsukue no ue ni sanmai no kami o narabemasu.*
 
-一枚（いちまい）は買い物（かいもの）で、一枚（いちまい）は本（ほん）のことです。
+一枚（いちまい）は（ワ）買い物（かいもの）で、一枚（いちまい）は本（ほん）のことです。
 
 *Ichimai wa kaimono de, ichimai wa hon no koto desu.*
 

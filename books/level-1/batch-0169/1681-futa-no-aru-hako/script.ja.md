@@ -90,7 +90,7 @@
 
 *Aoi hako no ue ni ōkii aoi futa o okimasu.*
 
-ケンは手（て）でふたを閉めて、（しめて）箱（はこ）を持ちます。（もちます）
+ケンは（ワ）手（て）でふたを閉めて、（しめて）箱（はこ）を持ちます。（もちます）
 
 *Ken wa te de futa o shimete, hako o mochimasu.*
 
