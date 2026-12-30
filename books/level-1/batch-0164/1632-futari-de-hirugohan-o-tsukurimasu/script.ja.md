@@ -6,9 +6,9 @@
 
 *Ohiru desu. Mina to Yuki wa Mina no ie ni imasu.*
 
-今日は（きょうは）家（いえ）で二人（ふたり）の昼ご飯（ひるごはん）を作りたい（つくりたい）です。
+今日（きょう）は家（いえ）で二人（ふたり）の昼ご飯（ひるごはん）を作りたい（つくりたい）です。
 
-*Kyōha ie de futari no hirugohan o tsukuritai desu.*
+*Kyō wa ie de futari no hirugohan o tsukuritai desu.*
 
 いいですね。何（なん）を食べましょう（たべましょう）か。
 
@@ -26,7 +26,7 @@
 
 今（いま）あるのはこの野菜（やさい）だけですね。
 
-*Ima aru noha kono yasai dake desu ne.*
+*Ima aru no wa kono yasai dake desu ne.*
 
 ## s03
 

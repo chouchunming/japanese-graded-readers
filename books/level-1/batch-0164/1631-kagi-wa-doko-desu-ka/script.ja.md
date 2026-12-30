@@ -30,7 +30,7 @@
 
 ## s03
 
-ケンは部屋（へや）の中（なか）に入って、（はいって）窓（まど）のそばの机（つくえ）を見ました。（みました）
+ケンは部屋（へや）の中（なか）に入って、（ハイッテ）窓（まど）のそばの机（つくえ）を見ました。（みました）
 
 *Ken wa heya no naka ni haitte, mado no soba no tsukue o mimashita.*
 
@@ -62,9 +62,9 @@
 
 *Kinō mo kono aoi kaban o motte mise e ikimashita.*
 
-ケンは今日は（きょうは）かばんの中（なか）を探します。（さがします）
+ケンは今日（きょう）はかばんの中（なか）を探します。（さがします）
 
-*Ken wa kyōha kaban no naka o sagashimasu.*
+*Ken wa kyō wa kaban no naka o sagashimasu.*
 
 まだこの中（なか）を見て（みて）いませんでしたね。
 
@@ -108,6 +108,6 @@
 
 *Kore de mise ni iku koto ga dekimasu.*
 
-今日は（きょうは）少し（すこし）遅く（おそく）なりましたが、ケンは元気（げんき）に歩きます。（あるきます）
+今日（きょう）は少し（すこし）遅く（おそく）なりましたが、ケンは元気（げんき）に歩きます。（あるきます）
 
-*Kyōha sukoshi osoku narimashita ga, Ken wa genki ni arukimasu.*
+*Kyō wa sukoshi osoku narimashita ga, Ken wa genki ni arukimasu.*

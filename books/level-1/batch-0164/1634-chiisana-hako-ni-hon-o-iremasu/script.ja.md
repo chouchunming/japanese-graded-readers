@@ -6,9 +6,9 @@
 
 *Asa, Yuki wa ie no naka de hon o sansatsu erabimashita.*
 
-今日は（きょうは）三冊（さんさつ）の本（ほん）を友達（ともだち）の家（いえ）に持って（もって）行きたい（いきたい）です。
+今日（きょう）は三冊（さんさつ）の本（ほん）を友達（ともだち）の家（いえ）に持って（もって）行きたい（いきたい）です。
 
-*Kyōha sansatsu no hon o tomodachi no ie ni motte ikitai desu.*
+*Kyō wa sansatsu no hon o tomodachi no ie ni motte ikitai desu.*
 
 この本（ほん）はもう読みました。（よみました）友達（ともだち）にあげます。
 
@@ -30,11 +30,11 @@
 
 ## s03
 
-まずユキは小さい（ちいさい）本（ほん）を二冊（にさつ）箱（はこ）の中（なか）に入れました。（いれました）
+まずユキは小さい（ちいさい）本（ほん）を二冊（ニサツ）箱（ハコ）の中（なか）に入れました。（いれました）
 
 *Mazu Yuki wa chiisai hon o nisatsu hako no naka ni iremashita.*
 
-今、（いま）小さい（ちいさい）箱（はこ）の中（なか）に本（ほん）が二冊（にさつ）あります。
+今、（いま）小さい（ちいさい）箱（ハコ）の中（なか）に本（ほん）が二冊（ニサツ）あります。
 
 *Ima, chiisai hako no naka ni hon ga nisatsu arimasu.*
 
@@ -44,7 +44,7 @@
 
 ## s04
 
-次（つぎ）に大きい（おおきい）本（ほん）を箱（はこ）の上（うえ）に持って（もって）来ました。（きました）
+次（つぎ）に大きい（おおきい）本（ほん）を箱（ハコ）の上（うえ）に持って（もって）来ました。（きました）
 
 *Tsugi ni ōkii hon o hako no ue ni motte kimashita.*
 
@@ -76,7 +76,7 @@
 
 *Yuki wa mazu ōkii aoi hon o ōkii hako ni iremasu.*
 
-大きい（おおきい）本（ほん）は箱（はこ）の下（した）にあります。上（うえ）に小さい（ちいさい）本（ほん）が入ります。（はいります）
+大きい（おおきい）本（ほん）は箱（ハコ）の下（した）にあります。上（うえ）に小さい（ちいさい）本（ほん）が入ります。（はいります）
 
 *Ōkii hon wa hako no shita ni arimasu. Ue ni chiisai hon ga hairimasu.*
 
@@ -86,11 +86,11 @@
 
 ## s07
 
-小さい（ちいさい）本（ほん）を二冊（にさつ）大きい（おおきい）箱（はこ）の中（なか）に入れました。（いれました）
+小さい（ちいさい）本（ほん）を二冊（ニサツ）大きい（おおきい）箱（ハコ）の中（なか）に入れました。（いれました）
 
 *Chiisai hon o nisatsu ōkii hako no naka ni iremashita.*
 
-今（いま）は三冊（さんさつ）の本（ほん）が一つ（ひとつ）の箱（はこ）の中（なか）にあります。
+今（いま）は三冊（さんさつ）の本（ほん）が一つ（ひとつ）の箱（ハコ）の中（なか）にあります。
 
 *Ima wa sansatsu no hon ga hitotsu no hako no naka ni arimasu.*
 
