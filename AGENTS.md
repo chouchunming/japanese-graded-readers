@@ -69,6 +69,11 @@ to another language.
   checklist, then recheck relevant scenes in the current batch. Give delegated reviewers the
   checklist explicitly, collect their per-scene check results, and communicate additions to all
   reviewers still working on the batch. Correct failures before approval.
+- Before encoding a compilation, compare the actual VOICEVOX Nemo query moras for every guided,
+  listening, and vocabulary clip with the reviewed reading and romaji. Check grammatical は (wa),
+  へ (e), and を (o), lexical は (ha), and counters such as 冊 (satsu). Review normalization of
+  long vowels and equivalent kana pronunciations, correct actual mismatches, and retain the revised
+  query and WAV checksums. Recheck corrected clips before rendering.
 - Keep compilation captions, chapter files, and verification records under
   `compilations/<collection-start>-<collection-end>/<episode-start>-<episode-end>/`.
 - The `ことば` / `kotoba` vocabulary introduction must last exactly two seconds per book,
