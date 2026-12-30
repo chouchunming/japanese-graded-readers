@@ -13,11 +13,12 @@
 | 1631–1635 | 22:16 | [日文](1631-1635/ja.srt) · [繁中](1631-1635/zh-TW.srt) | [章節](1631-1635/chapters.txt) | [SHA-256](1631-1635/verification.json) |
 | 1636–1640 | 21:51 | [日文](1636-1640/ja.srt) · [繁中](1636-1640/zh-TW.srt) | [章節](1636-1640/chapters.txt) | [SHA-256](1636-1640/verification.json) |
 | 1641–1645 | 21:56 | [日文](1641-1645/ja.srt) · [繁中](1641-1645/zh-TW.srt) | [章節](1641-1645/chapters.txt) | [SHA-256](1641-1645/verification.json) |
+| 1646–1650 | 21:36 | [日文](1646-1650/ja.srt) · [繁中](1646-1650/zh-TW.srt) | [章節](1646-1650/chapters.txt) | [SHA-256](1646-1650/verification.json) |
 | 1651–1655 | 21:50 | [日文](1651-1655/ja.srt) · [繁中](1651-1655/zh-TW.srt) | [章節](1651-1655/chapters.txt) | [SHA-256](1651-1655/verification.json) |
 | 1656–1660 | 21:36 | [日文](1656-1660/ja.srt) · [繁中](1656-1660/zh-TW.srt) | [章節](1656-1660/chapters.txt) | [SHA-256](1656-1660/verification.json) |
 | 1661–1665 | 21:50 | [日文](1661-1665/ja.srt) · [繁中](1661-1665/zh-TW.srt) | [章節](1661-1665/chapters.txt) | [SHA-256](1661-1665/verification.json) |
 
-共 12 部，收錄 60 冊。
+共 13 部，收錄 65 冊。
 
 [讀本目錄](../../books/index/1601-1700.md) · [合輯總目錄](../README.md)
 
