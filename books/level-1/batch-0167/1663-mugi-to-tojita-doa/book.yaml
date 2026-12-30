@@ -1,0 +1,1217 @@
+schema_version: 3
+id: '1663'
+batch: batch-0167
+level: 1A
+slug: mugi-to-tojita-doa
+title: ムギと閉じたドア
+summary_zh_tw: 小麥想進客廳，但門關上了，米娜打開門並固定門口讓牠自由通行。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 猫
+  reading: ねこ
+  lemma: 猫
+  romaji: neko
+  spans:
+  - text: 猫
+    romaji: neko
+    reading: ねこ
+  translation_zh_tw: 貓
+  scene_id: s01
+- surface: ドア
+  reading: ドア
+  lemma: ドア
+  romaji: doa
+  spans:
+  - text: ドア
+    romaji: doa
+  translation_zh_tw: 門
+  scene_id: s02
+- surface: 開けます
+  reading: あけます
+  lemma: 開ける
+  romaji: akemasu
+  spans:
+  - text: 開けます
+    romaji: akemasu
+    reading: あけます
+  translation_zh_tw: 打開
+  scene_id: s03
+- surface: 入ります
+  reading: はいります
+  lemma: 入る
+  romaji: hairimasu
+  spans:
+  - text: 入ります
+    romaji: hairimasu
+    reading: はいります
+  translation_zh_tw: 進入
+  scene_id: s07
+- surface: 部屋
+  reading: へや
+  lemma: 部屋
+  romaji: heya
+  spans:
+  - text: 部屋
+    romaji: heya
+    reading: へや
+  translation_zh_tw: 房間
+  scene_id: s08
+lexical_exceptions:
+- lemma: ドア
+  reason: Single hinged door, closed then opened and fixed.
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 離す
+  reason: Hand leaves the door handle after wedge set.
+  supporting_scene_ids:
+  - s04
+  - s06
+- lemma: 開く
+  reason: Door open with wedge in place.
+  supporting_scene_ids:
+  - s07
+  - s08
+- lemma: 閉まる
+  reason: Door shown closed again after release.
+  supporting_scene_ids:
+  - s02
+  - s04
+- lemma: 止める
+  reason: Red wedge placed under open door to keep it still.
+  supporting_scene_ids:
+  - s05
+  - s06
+- lemma: くさび
+  reason: Rubber door wedge visible and clearly functional.
+  supporting_scene_ids:
+  - s05
+  - s06
+  - s07
+- lemma: ソファ
+  reason: Cream sofa visible in room.
+  supporting_scene_ids:
+  - s01
+  - s07
+  - s08
+scenes:
+- id: s01
+  image: images/1663/s01.webp
+  visual_zh_tw: 米娜在客廳看書，小麥在門外。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Warm apartment hallway connecting
+    to cream living room, single hinged oak door opens fully against room wall. Mugi one orange-white cat. One red
+    low rubber wedge doorstop introduced in scene 5; wedge visible beneath free edge of open door only in 6–8. Mina,
+    Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers.
+    Mugi, adult orange-and-white cat, orange patch over the left ear, white front paws, green collar and round brass
+    tag. Mina sitting on sofa with open book correctly facing her, Mugi visible in hall through partly open oak
+    door. Show only the stated cast; each person has exactly two arms, two hands, and two legs. No extra limbs.
+    Preserve fixed architecture and props. Standing figures stand with connected feet planted on the clear floor
+    or pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: &id001
+    - mina
+    - mugi
+    location: living room, entrance
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Mugi, adult orange-and-white cat, orange patch over the left ear, white front paws, green collar and round
+      brass tag.
+    location_details:
+    - Warm apartment hallway connecting to cream living room, single hinged oak door opens fully against room wall.
+      Mugi one orange-white cat. One red low rubber wedge doorstop introduced in scene 5; wedge visible beneath
+      free edge of open door only in 6–8.
+    carry_over:
+    - 米娜在客廳看書，小麥在門外。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 昼
+      romaji: hiru
+      reading: ひる
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読んで
+      romaji: yonde
+      reading: よんで
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ミナはひるにへやでほんをよんでいます。
+    romaji: Mina wa hiru ni heya de hon o yonde imasu.
+    translation_zh_tw: 米娜中午在房裡看書。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: ムギ
+      romaji: Mugi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いる
+      romaji: iru
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 猫
+      romaji: neko
+      reading: ねこ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ムギはミナのいえにいるちいさいねこです。
+    romaji: Mugi wa Mina no ie ni iru chiisai neko desu.
+    translation_zh_tw: 小麥是米娜家的小貓。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: ムギ
+      romaji: Mugi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入って、
+      romaji: haitte,
+      reading: はいって
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きたい
+      romaji: ikitai
+      reading: いきたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ムギはへやにはいって、ミナのそばへいきたいです。
+    romaji: Mugi wa heya ni haitte, Mina no soba e ikitai desu.
+    translation_zh_tw: 小麥想進房間去米娜身邊。
+- id: s02
+  image: images/1663/s02.webp
+  visual_zh_tw: 門關上後，小麥坐在門外。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Warm apartment hallway connecting
+    to cream living room, single hinged oak door opens fully against room wall. Mugi one orange-white cat. One red
+    low rubber wedge doorstop introduced in scene 5; wedge visible beneath free edge of open door only in 6–8. Mina,
+    Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers.
+    Mugi, adult orange-and-white cat, orange patch over the left ear, white front paws, green collar and round brass
+    tag. Mugi sitting safely in hall in front of closed oak door, Mina fully off-screen. Show only the stated cast;
+    each person has exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props.
+    Standing figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly
+    supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture never
+    intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent.
+    Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: living room, entrance
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Mugi, adult orange-and-white cat, orange patch over the left ear, white front paws, green collar and round
+      brass tag.
+    location_details:
+    - Warm apartment hallway connecting to cream living room, single hinged oak door opens fully against room wall.
+      Mugi one orange-white cat. One red low rubber wedge doorstop introduced in scene 5; wedge visible beneath
+      free edge of open door only in 6–8.
+    carry_over:
+    - 門關上後，小麥坐在門外。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 風
+      romaji: Kaze
+      reading: かぜ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 閉まりました。
+      romaji: shimarimashita.
+      reading: しまりました
+    spoken: かぜでへやのドアがしまりました。
+    romaji: Kaze de heya no doa ga shimarimashita.
+    translation_zh_tw: 風吹得房門關上了。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: ムギ
+      romaji: Mugi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座って、
+      romaji: suwatte,
+      reading: すわって
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 待っています。
+      romaji: matteimasu.
+      reading: まっています
+    spoken: ムギはドアのまえにすわって、ミナをまっています。
+    romaji: Mugi wa doa no mae ni suwatte, Mina o matteimasu.
+    translation_zh_tw: 小麥坐在門前等米娜。
+  - id: s02-l03
+    speaker: narrator
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 猫
+      romaji: neko
+      reading: ねこ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開ける
+      romaji: akeru
+      reading: あける
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できません。
+      romaji: dekimasen.
+    spoken: このねこはこのドアをあけることができません。
+    romaji: Kono neko wa kono doa o akeru koto ga dekimasen.
+    translation_zh_tw: 這隻貓無法開這扇門。
+- id: s03
+  image: images/1663/s03.webp
+  visual_zh_tw: 米娜走到門旁將門打開。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Warm apartment hallway connecting
+    to cream living room, single hinged oak door opens fully against room wall. Mugi one orange-white cat. One red
+    low rubber wedge doorstop introduced in scene 5; wedge visible beneath free edge of open door only in 6–8. Mina,
+    Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers.
+    Mugi, adult orange-and-white cat, orange patch over the left ear, white front paws, green collar and round brass
+    tag. Mina holds handle with one hand opening hinged door inward against wall, Mugi sits clear from moving door's
+    sweep. Show only the stated cast; each person has exactly two arms, two hands, and two legs. No extra limbs.
+    Preserve fixed architecture and props. Standing figures stand with connected feet planted on the clear floor
+    or pavement; seated figures are visibly supported. Show connected hands at the action, with physically plausible
+    grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning
+    objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: living room, entrance
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Mugi, adult orange-and-white cat, orange patch over the left ear, white front paws, green collar and round
+      brass tag.
+    location_details:
+    - Warm apartment hallway connecting to cream living room, single hinged oak door opens fully against room wall.
+      Mugi one orange-white cat. One red low rubber wedge doorstop introduced in scene 5; wedge visible beneath
+      free edge of open door only in 6–8.
+    carry_over:
+    - 米娜走到門旁將門打開。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ムギ
+      romaji: Mugi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 声
+      romaji: koe
+      reading: こえ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 聞いて、
+      romaji: kiite,
+      reading: きいて
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ミナはムギのこえをきいて、ドアのまえへきました。
+    romaji: Mina wa Mugi no koe o kiite, doa no mae e kimashita.
+    translation_zh_tw: 米娜聽見小麥的叫聲，來到門前。
+  - id: s03-l02
+    speaker: mina
+    spans:
+    - text: ムギ、
+      romaji: Mugi,
+      space_after: true
+    - text: 私
+      romaji: watashi
+      reading: わたし
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入りたい
+      romaji: hairitai
+      reading: はいりたい
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: か。
+      romaji: ka.
+    spoken: ムギ、わたしのへやにはいりたいですか。
+    romaji: Mugi, watashi no heya ni hairitai desu ka.
+    translation_zh_tw: 小麥，你想進我的房間嗎？
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ゆっくり
+      romaji: yukkuri
+      space_after: true
+    - text: 開けます。
+      romaji: akemasu.
+      reading: あけます
+      space_after: true
+    - text: ムギ
+      romaji: Mugi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: ミナはドアをゆっくりあけます。ムギをみます。
+    romaji: Mina wa doa o yukkuri akemasu. Mugi o mimasu.
+    translation_zh_tw: 米娜慢慢開門，看看小麥。
+- id: s04
+  image: images/1663/s04.webp
+  visual_zh_tw: 米娜手放開門後，門因風吹又關上，小麥站在安全距離外。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Warm apartment hallway connecting
+    to cream living room, single hinged oak door opens fully against room wall. Mugi one orange-white cat. One red
+    low rubber wedge doorstop introduced in scene 5; wedge visible beneath free edge of open door only in 6–8. Mina,
+    Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers.
+    Mugi, adult orange-and-white cat, orange patch over the left ear, white front paws, green collar and round brass
+    tag. Mina watches oak door nearly closed from room side, cat sits safely well beyond door's movement, hallway
+    visible through thin gap. Show only the stated cast; each person has exactly two arms, two hands, and two legs.
+    No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet planted on
+    the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text.
+  continuity:
+    characters: *id001
+    location: living room, entrance
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Mugi, adult orange-and-white cat, orange patch over the left ear, white front paws, green collar and round
+      brass tag.
+    location_details:
+    - Warm apartment hallway connecting to cream living room, single hinged oak door opens fully against room wall.
+      Mugi one orange-white cat. One red low rubber wedge doorstop introduced in scene 5; wedge visible beneath
+      free edge of open door only in 6–8.
+    carry_over:
+    - 米娜手放開門後，門因風吹又關上，小麥站在安全距離外。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: でも、
+      romaji: Demo,
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 離す
+      romaji: hanasu
+      reading: はなす
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 閉まります。
+      romaji: shimarimasu.
+      reading: しまります
+    spoken: でも、ミナがてをはなすとドアはしまります。
+    romaji: Demo, Mina ga te o hanasu to doa wa shimarimasu.
+    translation_zh_tw: 可是米娜手一放開，門又關上了。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: ムギ
+      romaji: Mugi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: まだ
+      romaji: mada
+      space_after: true
+    - text: 待って
+      romaji: matte
+      reading: まって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ムギはドアのまえでまだまっています。
+    romaji: Mugi wa doa no mae de mada matte imasu.
+    translation_zh_tw: 小麥還在門前等著。
+  - id: s04-l03
+    speaker: mina
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 風
+      romaji: kaze
+      reading: かぜ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ある
+      romaji: aru
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 閉まります
+      romaji: shimarimasu
+      reading: しまります
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: このドアはかぜがあるとしまりますね。
+    romaji: Kono doa wa kaze ga aru to shimarimasu ne.
+    translation_zh_tw: 有風的時候，這扇門會關上呢。
+- id: s05
+  image: images/1663/s05.webp
+  visual_zh_tw: 米娜在玄關架上拿紅色橡膠門擋。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Warm apartment hallway connecting
+    to cream living room, single hinged oak door opens fully against room wall. Mugi one orange-white cat. One red
+    low rubber wedge doorstop introduced in scene 5; wedge visible beneath free edge of open door only in 6–8. Mina,
+    Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers.
+    Mugi, adult orange-and-white cat, orange patch over the left ear, white front paws, green collar and round brass
+    tag. Mina standing beside entrance shelf picks up one red triangular rubber door wedge, no cat in shot. Show
+    only the stated cast; each person has exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed
+    architecture and props. Standing figures stand with connected feet planted on the clear floor or pavement; seated
+    figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: living room, entrance
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Mugi, adult orange-and-white cat, orange patch over the left ear, white front paws, green collar and round
+      brass tag.
+    location_details:
+    - Warm apartment hallway connecting to cream living room, single hinged oak door opens fully against room wall.
+      Mugi one orange-white cat. One red low rubber wedge doorstop introduced in scene 5; wedge visible beneath
+      free edge of open door only in 6–8.
+    carry_over:
+    - 米娜在玄關架上拿紅色橡膠門擋。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 玄関
+      romaji: Genkan
+      reading: げんかん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: くさび
+      romaji: kusabi
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: げんかんのたなのうえにあかいくさびがひとつあります。
+    romaji: Genkan no tana no ue ni akai kusabi ga hitotsu arimasu.
+    translation_zh_tw: 玄關架上有一個紅色門擋。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: くさび
+      romaji: kusabi
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 止める
+      romaji: tomeru
+      reading: とめる
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます。
+      romaji: dekimasu.
+    spoken: このちいさいくさびでドアをとめることができます。
+    romaji: Kono chiisai kusabi de doa o tomeru koto ga dekimasu.
+    translation_zh_tw: 可以用這個小門擋固定門。
+  - id: s05-l03
+    speaker: mina
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: これ
+      romaji: kore
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使って
+      romaji: tsukatte
+      reading: つかって
+      space_after: true
+    - text: みましょう。
+      romaji: mimashō.
+    spoken: きょうはこれをつかってみましょう。
+    romaji: Kyō wa kore o tsukatte mimashō.
+    translation_zh_tw: 今天試著使用這個吧。
+- id: s06
+  image: images/1663/s06.webp
+  visual_zh_tw: 米娜將門完全打開，楔形門擋放在門下自由邊緣。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Warm apartment hallway connecting
+    to cream living room, single hinged oak door opens fully against room wall. Mugi one orange-white cat. One red
+    low rubber wedge doorstop introduced in scene 5; wedge visible beneath free edge of open door only in 6–8. Mina,
+    Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers.
+    Mugi, adult orange-and-white cat, orange patch over the left ear, white front paws, green collar and round brass
+    tag. Mina crouches beside fully opened door, places small red wedge securely beneath free edge of door against
+    flat floor; no cat in swept area. Show only the stated cast; each person has exactly two arms, two hands, and
+    two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: living room, entrance
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Mugi, adult orange-and-white cat, orange patch over the left ear, white front paws, green collar and round
+      brass tag.
+    location_details:
+    - Warm apartment hallway connecting to cream living room, single hinged oak door opens fully against room wall.
+      Mugi one orange-white cat. One red low rubber wedge doorstop introduced in scene 5; wedge visible beneath
+      free edge of open door only in 6–8.
+    carry_over:
+    - 米娜將門完全打開，楔形門擋放在門下自由邊緣。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開けて
+      romaji: akete
+      reading: あけて
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: くさび
+      romaji: kusabi
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 入れます。
+      romaji: iremasu.
+      reading: いれます
+    spoken: ミナはドアをあけてから、したにくさびをいれます。
+    romaji: Mina wa doa o akete kara, shita ni kusabi o iremasu.
+    translation_zh_tw: 米娜打開門後，把門擋塞在下方。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: ドア
+      romaji: Doa
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: くさび
+      romaji: kusabi
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 止まって
+      romaji: tomatte
+      reading: とまって
+      space_after: true
+    - text: います。
+      romaji: imasu.
+    spoken: ドアはあかいくさびでとまっています。
+    romaji: Doa wa akai kusabi de tomatte imasu.
+    translation_zh_tw: 門被紅色門擋固定住了。
+  - id: s06-l03
+    speaker: narrator
+    spans:
+    - text: 手
+      romaji: Te
+      reading: て
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 離して
+      romaji: hanashite
+      reading: はなして
+      space_after: true
+    - text: も、
+      romaji: mo,
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 閉まりません。
+      romaji: shimarimasen.
+      reading: しまりません
+    spoken: てをはなしても、もうドアはしまりません。
+    romaji: Te o hanashite mo, mō doa wa shimarimasen.
+    translation_zh_tw: 即使放開手，門也不會再關上。
+- id: s07
+  image: images/1663/s07.webp
+  visual_zh_tw: 小麥安全走過敞開的房門。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Warm apartment hallway connecting
+    to cream living room, single hinged oak door opens fully against room wall. Mugi one orange-white cat. One red
+    low rubber wedge doorstop introduced in scene 5; wedge visible beneath free edge of open door only in 6–8. Mina,
+    Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers.
+    Mugi, adult orange-and-white cat, orange patch over the left ear, white front paws, green collar and round brass
+    tag. Mugi walks through fully open doorway into living room over unobstructed floor, wedge secured under free
+    edge, Mina standing clear. Show only the stated cast; each person has exactly two arms, two hands, and two legs.
+    No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet planted on
+    the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text.
+  continuity:
+    characters: *id001
+    location: living room, entrance
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Mugi, adult orange-and-white cat, orange patch over the left ear, white front paws, green collar and round
+      brass tag.
+    location_details:
+    - Warm apartment hallway connecting to cream living room, single hinged oak door opens fully against room wall.
+      Mugi one orange-white cat. One red low rubber wedge doorstop introduced in scene 5; wedge visible beneath
+      free edge of open door only in 6–8.
+    carry_over:
+    - 小麥安全走過敞開的房門。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: ムギ
+      romaji: Mugi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 開いた
+      romaji: hiraita
+      reading: ひらいた
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 入ります。
+      romaji: hairimasu.
+      reading: はいります
+    spoken: ムギはひらいたドアからへやのなかにはいります。
+    romaji: Mugi wa hiraita doa kara heya no naka ni hairimasu.
+    translation_zh_tw: 小麥從敞開的房門走進去。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: ここ
+      romaji: Koko
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: ゆっくり
+      romaji: yukkuri
+      space_after: true
+    - text: 入る
+      romaji: hairu
+      reading: はいる
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます
+      romaji: dekimasu
+      space_after: true
+    - text: よ。
+      romaji: yo.
+    spoken: ここからゆっくりはいることができますよ。
+    romaji: Koko kara yukkuri hairu koto ga dekimasu yo.
+    translation_zh_tw: 可以從這裡慢慢進來喔。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: ムギ
+      romaji: Mugi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 歩いて
+      romaji: aruite
+      reading: あるいて
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: ムギはミナのそばまであるいていきます。
+    romaji: Mugi wa Mina no soba made aruite ikimasu.
+    translation_zh_tw: 小麥走到米娜身旁。
+- id: s08
+  image: images/1663/s08.webp
+  visual_zh_tw: 小麥在沙發旁睡覺，門保持開放。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Warm apartment hallway connecting
+    to cream living room, single hinged oak door opens fully against room wall. Mugi one orange-white cat. One red
+    low rubber wedge doorstop introduced in scene 5; wedge visible beneath free edge of open door only in 6–8. Mina,
+    Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers.
+    Mugi, adult orange-and-white cat, orange patch over the left ear, white front paws, green collar and round brass
+    tag. Mina seated reading on sofa with Mugi curled on nearby cushion, open doorway clearly behind them with red
+    wedge at floor. Show only the stated cast; each person has exactly two arms, two hands, and two legs. No extra
+    limbs. Preserve fixed architecture and props. Standing figures stand with connected feet planted on the clear
+    floor or pavement; seated figures are visibly supported. Show connected hands at the action, with physically
+    plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces
+    and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative
+    text.
+  continuity:
+    characters: *id001
+    location: living room, entrance
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    - Mugi, adult orange-and-white cat, orange patch over the left ear, white front paws, green collar and round
+      brass tag.
+    location_details:
+    - Warm apartment hallway connecting to cream living room, single hinged oak door opens fully against room wall.
+      Mugi one orange-white cat. One red low rubber wedge doorstop introduced in scene 5; wedge visible beneath
+      free edge of open door only in 6–8.
+    carry_over:
+    - 小麥在沙發旁睡覺，門保持開放。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 部屋
+      romaji: Heya
+      reading: へや
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ソファ
+      romaji: sofa
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: ムギ
+      romaji: Mugi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 寝ています。
+      romaji: neteimasu.
+      reading: ねています
+    spoken: へやのソファのそばでムギはねています。
+    romaji: Heya no sofa no soba de Mugi wa neteimasu.
+    translation_zh_tw: 小麥睡在房裡沙發旁。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: ドア
+      romaji: Doa
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 大きく
+      romaji: ōkiku
+      reading: おおきく
+      space_after: true
+    - text: 開いて
+      romaji: hiraite
+      reading: ひらいて
+      space_after: true
+    - text: います
+      romaji: imasu
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: ムギ
+      romaji: Mugi
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 行けます。
+      romaji: ikemasu.
+      reading: いけます
+    spoken: ドアはおおきくひらいていますから、ムギはそとへもいけます。
+    romaji: Doa wa ōkiku hiraite imasu kara, Mugi wa soto e mo ikemasu.
+    translation_zh_tw: 因為門敞開，小麥也可以出去。
+  - id: s08-l03
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ムギ
+      romaji: Mugi
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読みます。
+      romaji: yomimasu.
+      reading: よみます
+    spoken: ミナはムギのそばでほんをよみます。
+    romaji: Mina wa Mugi no soba de hon o yomimasu.
+    translation_zh_tw: 米娜又在小麥旁邊讀書。

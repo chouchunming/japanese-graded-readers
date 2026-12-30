@@ -1,0 +1,1216 @@
+schema_version: 3
+id: '1661'
+batch: batch-0167
+level: 1A
+slug: katahou-no-tebukuro
+title: 片方の手袋
+summary_zh_tw: 出門前找不到另一隻手套，米娜依照昨天的活動找回它。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 手袋
+  reading: てぶくろ
+  lemma: 手袋
+  romaji: tebukuro
+  spans:
+  - text: 手袋
+    romaji: tebukuro
+    reading: てぶくろ
+  translation_zh_tw: 手套
+  scene_id: s02
+- surface: 椅子
+  reading: いす
+  lemma: 椅子
+  romaji: isu
+  spans:
+  - text: 椅子
+    romaji: isu
+    reading: いす
+  translation_zh_tw: 椅子
+  scene_id: s05
+- surface: 昨日
+  reading: きのう
+  lemma: 昨日
+  romaji: kinō
+  spans:
+  - text: 昨日
+    romaji: kinō
+    reading: きのう
+  translation_zh_tw: 昨天
+  scene_id: s04
+- surface: 探します
+  reading: さがします
+  lemma: 探す
+  romaji: sagashimasu
+  spans:
+  - text: 探します
+    romaji: sagashimasu
+    reading: さがします
+  translation_zh_tw: 尋找
+  scene_id: s03
+- surface: 見つけます
+  reading: みつけます
+  lemma: 見つける
+  romaji: mitsukemasu
+  spans:
+  - text: 見つけます
+    romaji: mitsukemasu
+    reading: みつけます
+  translation_zh_tw: 找到
+  scene_id: s06
+lexical_exceptions:
+- lemma: 手袋
+  reason: Matching red gloves visibly support meaning.
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 玄関
+  reason: Apartment entrance and shoe shelf clearly depicted.
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s07
+  - s08
+- lemma: 片方
+  reason: Only one of matching pair is present initially.
+  supporting_scene_ids:
+  - s02
+  - s06
+  - s07
+- lemma: 思い出す
+  reason: Remembering prior activity followed by search.
+  supporting_scene_ids:
+  - s04
+  - s05
+- lemma: 寒い
+  reason: Outdoor winter clothing and snowy view.
+  supporting_scene_ids:
+  - s01
+  - s08
+- lemma: 茶
+  reason: Remembered tea and previous chair activity.
+  supporting_scene_ids:
+  - s04
+- lemma: 落ちる
+  reason: Glove under chair after falling from seat.
+  supporting_scene_ids:
+  - s06
+- lemma: 靴
+  reason: Entrance footwear.
+  supporting_scene_ids:
+  - s07
+scenes:
+- id: s01
+  image: images/1661/s01.webp
+  visual_zh_tw: 冬日早晨，米娜在玄關準備出門。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Warm apartment entrance connects
+    to living room with cream sofa and one oak chair beside low table. Exactly one matching pair of dark red knitted
+    gloves; the lost one stays under the chair until found. Mina, Japanese woman aged 29, shoulder-length side-parted
+    dark-brown hair, mustard cardigan, ivory top, navy trousers. Mina in entrance wearing cardigan, winter coat
+    draped over chair near shoe shelf; bright cold daylight beyond door; one red knitted glove barely visible on
+    shoe shelf, second absent. Show only the stated cast; each person has exactly two arms, two hands, and two legs.
+    No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet planted on
+    the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text.
+  continuity:
+    characters: &id001
+    - mina
+    location: entrance, living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Warm apartment entrance connects to living room with cream sofa and one oak chair beside low table. Exactly
+      one matching pair of dark red knitted gloves; the lost one stays under the chair until found.
+    carry_over:
+    - 冬日早晨，米娜在玄關準備出門。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 寒い
+      romaji: samui
+      reading: さむい
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きたい
+      romaji: ikitai
+      reading: いきたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きょうはさむいあさです。ミナはこうえんへいきたいです。
+    romaji: Kyō wa samui asa desu. Mina wa kōen e ikitai desu.
+    translation_zh_tw: 今天是寒冷的早晨，米娜想去公園。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 玄関
+      romaji: Genkan
+      reading: げんかん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ドア
+      romaji: doa
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 上着
+      romaji: uwagi
+      reading: うわぎ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: げんかんのドアのそばにうわぎがあります。
+    romaji: Genkan no doa no soba ni uwagi ga arimasu.
+    translation_zh_tw: 玄關門旁放著外套。
+  - id: s01-l03
+    speaker: narrator
+    spans:
+    - text: 公園
+      romaji: Kōen
+      reading: こうえん
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩きます
+      romaji: arukimasu
+      reading: あるきます
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: 手袋
+      romaji: tebukuro
+      reading: てぶくろ
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 使います。
+      romaji: tsukaimasu.
+      reading: つかいます
+    spoken: こうえんまではそとのみちをあるきますから、あかいてぶくろもつかいます。
+    romaji: Kōen made wa soto no michi o arukimasu kara, akai tebukuro mo tsukaimasu.
+    translation_zh_tw: 因為要走戶外道路到公園，她也要戴紅手套。
+- id: s02
+  image: images/1661/s02.webp
+  visual_zh_tw: 米娜在玄關鞋櫃上只看到一隻紅手套。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Warm apartment entrance connects
+    to living room with cream sofa and one oak chair beside low table. Exactly one matching pair of dark red knitted
+    gloves; the lost one stays under the chair until found. Mina, Japanese woman aged 29, shoulder-length side-parted
+    dark-brown hair, mustard cardigan, ivory top, navy trousers. One red knitted glove on clear shoe shelf, Mina
+    looking down; no second glove in shot. Show only the stated cast; each person has exactly two arms, two hands,
+    and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: entrance, living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Warm apartment entrance connects to living room with cream sofa and one oak chair beside low table. Exactly
+      one matching pair of dark red knitted gloves; the lost one stays under the chair until found.
+    carry_over:
+    - 米娜在玄關鞋櫃上只看到一隻紅手套。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 棚
+      romaji: Tana
+      reading: たな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: 手袋
+      romaji: tebukuro
+      reading: てぶくろ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: たなのうえにあかいてぶくろがひとつあります。
+    romaji: Tana no ue ni akai tebukuro ga hitotsu arimasu.
+    translation_zh_tw: 架子上有一隻紅手套。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: でも、
+      romaji: Demo,
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 手袋
+      romaji: tebukuro
+      reading: てぶくろ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: でも、もうひとつのてぶくろがありません。
+    romaji: Demo, mō hitotsu no tebukuro ga arimasen.
+    translation_zh_tw: 但另一隻手套不見了。
+  - id: s02-l03
+    speaker: mina
+    spans:
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 手袋
+      romaji: tebukuro
+      reading: てぶくろ
+      space_after: true
+    - text: だけ
+      romaji: dake
+      space_after: true
+    - text: では、
+      romaji: deha,
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 寒い
+      romaji: samui
+      reading: さむい
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: このてぶくろだけでは、てがさむいですね。
+    romaji: Kono tebukuro dake deha, te ga samui desu ne.
+    translation_zh_tw: 只有這隻手套，手會很冷呢。
+- id: s03
+  image: images/1661/s03.webp
+  visual_zh_tw: 米娜查看鞋櫃與提袋。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Warm apartment entrance connects
+    to living room with cream sofa and one oak chair beside low table. Exactly one matching pair of dark red knitted
+    gloves; the lost one stays under the chair until found. Mina, Japanese woman aged 29, shoulder-length side-parted
+    dark-brown hair, mustard cardigan, ivory top, navy trousers. Mina searches open cream tote on stable shoe shelf,
+    first glove on shelf separately. Show only the stated cast; each person has exactly two arms, two hands, and
+    two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: entrance, living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Warm apartment entrance connects to living room with cream sofa and one oak chair beside low table. Exactly
+      one matching pair of dark red knitted gloves; the lost one stays under the chair until found.
+    carry_over:
+    - 米娜查看鞋櫃與提袋。
+  lines:
+  - id: s03-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 玄関
+      romaji: genkan
+      reading: げんかん
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 手袋
+      romaji: tebukuro
+      reading: てぶくろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 探します。
+      romaji: sagashimasu.
+      reading: さがします
+    spoken: ミナはげんかんでてぶくろをさがします。
+    romaji: Mina wa genkan de tebukuro o sagashimasu.
+    translation_zh_tw: 米娜在玄關尋找手套。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: かばん
+      romaji: Kaban
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 見ました
+      romaji: mimashita
+      reading: みました
+      space_after: true
+    - text: が、
+      romaji: ga,
+      space_after: true
+    - text: 手袋
+      romaji: tebukuro
+      reading: てぶくろ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: かばんのなかもみましたが、てぶくろはありません。
+    romaji: Kaban no naka mo mimashita ga, tebukuro wa arimasen.
+    translation_zh_tw: 她也查看了提袋，但手套不在裡面。
+  - id: s03-l03
+    speaker: narrator
+    spans:
+    - text: 棚
+      romaji: Tana
+      reading: たな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 手袋
+      romaji: tebukuro
+      reading: てぶくろ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: そこ
+      romaji: soko
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+      space_after: true
+    - text: 手袋
+      romaji: Tebukuro
+      reading: てぶくろ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 探して
+      romaji: sagashite
+      reading: さがして
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 一緒
+      romaji: issho
+      reading: いっしょ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: たなのうえのてぶくろはそこにおきます。てぶくろはさがしてからいっしょにします。
+    romaji: Tana no ue no tebukuro wa soko ni okimasu. Tebukuro wa sagashite kara issho ni shimasu.
+    translation_zh_tw: 先將架上的手套放在那裡，找到後再放在一起。
+- id: s04
+  image: images/1661/s04.webp
+  visual_zh_tw: 米娜望著客廳的椅子，回想昨天坐在那裡喝茶。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Warm apartment entrance connects
+    to living room with cream sofa and one oak chair beside low table. Exactly one matching pair of dark red knitted
+    gloves; the lost one stays under the chair until found. Mina, Japanese woman aged 29, shoulder-length side-parted
+    dark-brown hair, mustard cardigan, ivory top, navy trousers. Mina stands at doorway of living room looking toward
+    oak chair and empty low table, neutral expression of remembering. Do not show duplicate figures or flashback.
+    Show only the stated cast; each person has exactly two arms, two hands, and two legs. No extra limbs. Preserve
+    fixed architecture and props. Standing figures stand with connected feet planted on the clear floor or pavement;
+    seated figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: entrance, living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Warm apartment entrance connects to living room with cream sofa and one oak chair beside low table. Exactly
+      one matching pair of dark red knitted gloves; the lost one stays under the chair until found.
+    carry_over:
+    - 米娜望著客廳的椅子，回想昨天坐在那裡喝茶。
+  lines:
+  - id: s04-l01
+    speaker: mina
+    spans:
+    - text: 昨日
+      romaji: Kinō
+      reading: きのう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 帰って、
+      romaji: kaette,
+      reading: かえって
+      space_after: true
+    - text: お茶
+      romaji: ocha
+      reading: おちゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 飲みました。
+      romaji: nomimashita.
+      reading: のみました
+    spoken: きのうはこうえんからかえって、おちゃをのみました。
+    romaji: Kinō wa kōen kara kaette, ocha o nomimashita.
+    translation_zh_tw: 昨天我從公園回來後喝了茶。
+  - id: s04-l02
+    speaker: narrator
+    spans:
+    - text: 昨日
+      romaji: Kinō
+      reading: きのう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座りました。
+      romaji: suwarimashita.
+      reading: すわりました
+    spoken: きのうはこのへやのいすにすわりました。
+    romaji: Kinō wa kono heya no isu ni suwarimashita.
+    translation_zh_tw: 昨天我坐在這個房間的椅子上。
+  - id: s04-l03
+    speaker: narrator
+    spans:
+    - text: 昨日
+      romaji: Kinō
+      reading: きのう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 思い出して、
+      romaji: omoidashite,
+      reading: おもいだして
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: きのうのことをおもいだして、へやのなかをみます。
+    romaji: Kinō no koto o omoidashite, heya no naka o mimasu.
+    translation_zh_tw: 她回想昨天的事，查看房間裡面。
+- id: s05
+  image: images/1661/s05.webp
+  visual_zh_tw: 米娜蹲在木椅旁，看向椅腳下方。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Warm apartment entrance connects
+    to living room with cream sofa and one oak chair beside low table. Exactly one matching pair of dark red knitted
+    gloves; the lost one stays under the chair until found. Mina, Japanese woman aged 29, shoulder-length side-parted
+    dark-brown hair, mustard cardigan, ivory top, navy trousers. Mina kneels beside sturdy oak chair, looking under
+    its seat. Red knitted glove visible flat on floor below chair, chair legs grounded. Show only the stated cast;
+    each person has exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props.
+    Standing figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly
+    supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture never
+    intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent.
+    Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: entrance, living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Warm apartment entrance connects to living room with cream sofa and one oak chair beside low table. Exactly
+      one matching pair of dark red knitted gloves; the lost one stays under the chair until found.
+    carry_over:
+    - 米娜蹲在木椅旁，看向椅腳下方。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 椅子
+      romaji: Isu
+      reading: いす
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 何
+      romaji: nani
+      reading: なに
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: いすのそばにはなにもありません。
+    romaji: Isu no soba ni wa nani mo arimasen.
+    translation_zh_tw: 椅子旁邊甚麼也沒有。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: ゆっくり
+      romaji: yukkuri
+      space_after: true
+    - text: 見て
+      romaji: mite
+      reading: みて
+      space_after: true
+    - text: みます。
+      romaji: mimasu.
+    spoken: ミナはいすのしたをゆっくりみてみます。
+    romaji: Mina wa isu no shita o yukkuri mite mimasu.
+    translation_zh_tw: 米娜試著仔細看椅子下方。
+  - id: s05-l03
+    speaker: mina
+    spans:
+    - text: あ、
+      romaji: A,
+      space_after: true
+    - text: 赤い
+      romaji: akai
+      reading: あかい
+      space_after: true
+    - text: 手袋
+      romaji: tebukuro
+      reading: てぶくろ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります
+      romaji: arimasu
+      space_after: true
+    - text: よ。
+      romaji: yo.
+      space_after: true
+    - text: 椅子
+      romaji: Isu
+      reading: いす
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あ、あかいてぶくろがありますよ。いすのしたです。
+    romaji: A, akai tebukuro ga arimasu yo. Isu no shita desu.
+    translation_zh_tw: 啊，有紅手套喔，就在椅子下面。
+- id: s06
+  image: images/1661/s06.webp
+  visual_zh_tw: 米娜從椅底拿起另一隻紅手套。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Warm apartment entrance connects
+    to living room with cream sofa and one oak chair beside low table. Exactly one matching pair of dark red knitted
+    gloves; the lost one stays under the chair until found. Mina, Japanese woman aged 29, shoulder-length side-parted
+    dark-brown hair, mustard cardigan, ivory top, navy trousers. Mina kneels with second red glove held in one hand
+    near chair, stable posture; no first glove in room. Show only the stated cast; each person has exactly two arms,
+    two hands, and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with
+    connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: entrance, living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Warm apartment entrance connects to living room with cream sofa and one oak chair beside low table. Exactly
+      one matching pair of dark red knitted gloves; the lost one stays under the chair until found.
+    carry_over:
+    - 米娜從椅底拿起另一隻紅手套。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 手袋
+      romaji: tebukuro
+      reading: てぶくろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見つけます。
+      romaji: mitsukemasu.
+      reading: みつけます
+    spoken: ミナはいすのしたでてぶくろをみつけます。
+    romaji: Mina wa isu no shita de tebukuro o mitsukemasu.
+    translation_zh_tw: 米娜在椅子下方找到手套。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 昨日、
+      romaji: Kinō,
+      reading: きのう
+      space_after: true
+    - text: 手袋
+      romaji: tebukuro
+      reading: てぶくろ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 落ちました。
+      romaji: ochimashita.
+      reading: おちました
+    spoken: きのう、てぶくろはいすからしたにおちました。
+    romaji: Kinō, tebukuro wa isu kara shita ni ochimashita.
+    translation_zh_tw: 昨天手套從椅子上掉下來了。
+  - id: s06-l03
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: もう
+      romaji: Mō
+      space_after: true
+    - text: 一つ
+      romaji: hitotsu
+      reading: ひとつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 手袋
+      romaji: tebukuro
+      reading: てぶくろ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: ありました。
+      romaji: arimashita.
+    spoken: これです。もうひとつのてぶくろがありました。
+    romaji: Kore desu. Mō hitotsu no tebukuro ga arimashita.
+    translation_zh_tw: 就是這個，找到另一隻手套了。
+- id: s07
+  image: images/1661/s07.webp
+  visual_zh_tw: 米娜將兩隻手套放在玄關架上。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Warm apartment entrance connects
+    to living room with cream sofa and one oak chair beside low table. Exactly one matching pair of dark red knitted
+    gloves; the lost one stays under the chair until found. Mina, Japanese woman aged 29, shoulder-length side-parted
+    dark-brown hair, mustard cardigan, ivory top, navy trousers. Exactly two red knitted gloves side by side on
+    entrance shelf, Mina pleased. Show only the stated cast; each person has exactly two arms, two hands, and two
+    legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet planted
+    on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text.
+  continuity:
+    characters: *id001
+    location: entrance, living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Warm apartment entrance connects to living room with cream sofa and one oak chair beside low table. Exactly
+      one matching pair of dark red knitted gloves; the lost one stays under the chair until found.
+    carry_over:
+    - 米娜將兩隻手套放在玄關架上。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 玄関
+      romaji: Genkan
+      reading: げんかん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 戻って、
+      romaji: modotte,
+      reading: もどって
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 手袋
+      romaji: tebukuro
+      reading: てぶくろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 一緒
+      romaji: issho
+      reading: いっしょ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きます。
+      romaji: okimasu.
+      reading: おきます
+    spoken: げんかんにもどって、ふたつのてぶくろをいっしょにおきます。
+    romaji: Genkan ni modotte, futatsu no tebukuro o issho ni okimasu.
+    translation_zh_tw: 她回到玄關，把兩隻手套放在一起。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: これ
+      romaji: Kore
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: とも
+      romaji: tomo
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 棚
+      romaji: tana
+      reading: たな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: これからはふたつともこのたなのうえです。
+    romaji: Kore kara wa futatsu tomo kono tana no ue desu.
+    translation_zh_tw: 以後兩隻都放在這個架子上。
+  - id: s07-l03
+    speaker: narrator
+    spans:
+    - text: 靴
+      romaji: Kutsu
+      reading: くつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: はいて、
+      romaji: haite,
+      space_after: true
+    - text: 手袋
+      romaji: tebukuro
+      reading: てぶくろ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: します。
+      romaji: shimasu.
+    spoken: くつをはいて、てぶくろをします。
+    romaji: Kutsu o haite, tebukuro o shimasu.
+    translation_zh_tw: 她穿上鞋子，戴好手套。
+- id: s08
+  image: images/1661/s08.webp
+  visual_zh_tw: 米娜戴雙紅手套走在冬日公園。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Warm apartment entrance connects
+    to living room with cream sofa and one oak chair beside low table. Exactly one matching pair of dark red knitted
+    gloves; the lost one stays under the chair until found. Mina, Japanese woman aged 29, shoulder-length side-parted
+    dark-brown hair, mustard cardigan, ivory top, navy trousers. Mina walking on dry winter park path wearing matching
+    red gloves and winter coat, feet on ground, warm smile. Show only the stated cast; each person has exactly two
+    arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand
+    with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: entrance, living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - Warm apartment entrance connects to living room with cream sofa and one oak chair beside low table. Exactly
+      one matching pair of dark red knitted gloves; the lost one stays under the chair until found.
+    carry_over:
+    - 米娜戴雙紅手套走在冬日公園。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: もう
+      romaji: mō
+      space_after: true
+    - text: 寒く
+      romaji: samuku
+      reading: さむく
+      space_after: true
+    - text: ありません。
+      romaji: arimasen.
+    spoken: ミナのふたつのてはもうさむくありません。
+    romaji: Mina no futatsu no te wa mō samuku arimasen.
+    translation_zh_tw: 米娜的兩隻手已經不冷了。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 公園
+      romaji: Kōen
+      reading: こうえん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩いて、
+      romaji: aruite,
+      reading: あるいて
+      space_after: true
+    - text: 冬
+      romaji: fuyu
+      reading: ふゆ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 空
+      romaji: sora
+      reading: そら
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+    spoken: こうえんのみちをあるいて、ふゆのそらをみます。
+    romaji: Kōen no michi o aruite, fuyu no sora o mimasu.
+    translation_zh_tw: 她沿著公園小路散步，看冬日天空。
+  - id: s08-l03
+    speaker: mina
+    spans:
+    - text: きょう
+      romaji: Kyō
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: ゆっくり
+      romaji: yukkuri
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩く
+      romaji: aruku
+      reading: あるく
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: できます
+      romaji: dekimasu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: きょうはゆっくりこうえんのみちをあるくことができますね。
+    romaji: Kyō wa yukkuri kōen no michi o aruku koto ga dekimasu ne.
+    translation_zh_tw: 今天可以慢慢在公園小路散步了呢。
