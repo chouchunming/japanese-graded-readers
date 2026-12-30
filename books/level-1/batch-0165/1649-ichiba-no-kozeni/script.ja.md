@@ -2,17 +2,17 @@
 
 ## s01
 
-お昼、（おひる）ケンは家（いえ）の近く（ちかく）の市場（しじょう）に来ました。（きました）
+お昼、（おひる）ケンは家（いえ）の近く（ちかく）の市場（いちば）に来ました。（きました）
 
-*Ohiru, Ken wa ie no chikaku no shijō ni kimashita.*
+*Ohiru, Ken wa ie no chikaku no ichiba ni kimashita.*
 
 今日（きょう）は家（いえ）で三つ（みっつ）のりんごを食べたい（たべたい）です。
 
 *Kyō wa ie de mittsu no ringo o tabetai desu.*
 
-市場（しじょう）で赤い（あかい）りんごを買いましょう。（かいましょう）
+市場（いちば）で赤い（あかい）りんごを買いましょう。（かいましょう）
 
-*Shijō de akai ringo o kaimashō.*
+*Ichiba de akai ringo o kaimashō.*
 
 ## s02
 
@@ -86,9 +86,9 @@
 
 ## s07
 
-ケンは二つ（ふたつ）のりんごを持って（もって）市場（しじょう）から出ました。（でました）
+ケンは二つ（ふたつ）のりんごを持って（もって）市場（いちば）から出ました。（でました）
 
-*Ken wa futatsu no ringo o motte shijō kara demashita.*
+*Ken wa futatsu no ringo o motte ichiba kara demashita.*
 
 今日（きょう）はお金（おかね）が少ない（すくない）ですから、三つ（みっつ）買う（かう）ことができませんでした。
 
@@ -108,6 +108,6 @@
 
 *Akai ringo ga futatsu arimasu. Kore kara tabemasu.*
 
-今日（きょう）は二つ（ふたつ）のりんごです。明日（あす）も市場（しじょう）に行きます。（いきます）
+今日（きょう）は二つ（ふたつ）のりんごです。明日（あす）も市場（いちば）に行きます。（いきます）
 
-*Kyō wa futatsu no ringo desu. Asu mo shijō ni ikimasu.*
+*Kyō wa futatsu no ringo desu. Asu mo ichiba ni ikimasu.*
