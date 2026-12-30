@@ -32,7 +32,7 @@
 
 白い（しろい）皿（さら）はきれいですが、青い（あおい）皿（さら）はきれいではありません。
 
-*Shiroi sara wa kirei desu ga, aoi sara wa kirei deha arimasen.*
+*Shiroi sara wa kirei desu ga, aoi sara wa kirei de wa arimasen.*
 
 青い（あおい）皿（さら）にはパンが少し（すこし）あります。
 

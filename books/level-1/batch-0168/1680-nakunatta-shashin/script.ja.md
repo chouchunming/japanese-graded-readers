@@ -38,7 +38,7 @@
 
 *Demo sannin no shashin ga haitte iru tokoro ga arimasen.*
 
-この写真（しゃしん）はここに入って（はいって）いませんね。
+この写真（しゃしん）はここに入って（ハいって）いませんね。
 
 *Kono shashin wa koko ni haitte imasen ne.*
 

@@ -54,7 +54,7 @@
 
 では、お茶（おちゃ）を飲みたい（のみたい）ですか。
 
-*Deha, ocha o nomitai desu ka.*
+*De wa, ocha o nomitai desu ka.*
 
 ## s05
 
@@ -68,7 +68,7 @@
 
 では、ユキさんはお茶（おちゃ）にしますね。
 
-*Deha, Yuki san wa ocha ni shimasu ne.*
+*De wa, Yuki san wa ocha ni shimasu ne.*
 
 ## s06
 
@@ -108,6 +108,6 @@
 
 *Tsugi mo nani o nomitai ka kiite kara, iremasu ne.*
 
-ありがとう。今日（きょう）は二人（ふたり）で話して（はなして）楽しかった（たのしかった）です。
+ありがとう。今日（きょう）は二人（ふたり）で話して（ハなして）楽しかった（たのしかった）です。
 
 *Arigatō. Kyō wa futari de hanashite tanoshikatta desu.*

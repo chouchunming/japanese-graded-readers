@@ -20,7 +20,7 @@
 
 *Ken no tsukue no soba ni wa chiisai hako ga arimasu.*
 
-その箱（はこ）の中（なか）にはまだ何（なに）も入って（はいって）いません。
+その箱（ハこ）の中（なか）にはまだ何（なに）も入って（はいって）いません。
 
 *Sono hako no naka ni wa mada nani mo haitte imasen.*
 
@@ -30,15 +30,15 @@
 
 ## s03
 
-本（ほん）を箱（はこ）の上（うえ）に置いて（おいて）みます。
+本（ほん）を箱（ハこ）の上（うえ）に置いて（おいて）みます。
 
 *Hon o hako no ue ni oite mimasu.*
 
-本（ほん）は箱（はこ）より大きい（おおきい）ですから、中（なか）に入りません。（はいりません）
+本（ほん）は箱（ハこ）より大きい（おおきい）ですから、中（なか）に入りません。（はいりません）
 
 *Hon wa hako yori ōkii desu kara, naka ni hairimasen.*
 
-大きい（おおきい）本（ほん）はこの小さい（ちいさい）箱（はこ）の中（なか）に置く（おく）ことができませんね。
+大きい（おおきい）本（ほん）はこの小さい（ちいさい）箱（ハこ）の中（なか）に置く（おく）ことができませんね。
 
 *Ōkii hon wa kono chiisai hako no naka ni oku koto ga dekimasen ne.*
 
@@ -62,7 +62,7 @@
 
 *Ken wa tana no mae made ōkii hon o motte ikimasu.*
 
-棚（たな）の下（した）の段（だん）は小さい（ちいさい）箱（はこ）より大きい（おおきい）です。
+棚（たな）の下（した）の段（だん）は小さい（ちいさい）箱（ハこ）より大きい（おおきい）です。
 
 *Tana no shita no dan wa chiisai hako yori ōkii desu.*
 
@@ -94,7 +94,7 @@
 
 *Kono hako ni wa chiisai hon nara hairimasu.*
 
-大きい（おおきい）本（ほん）は棚（たな）に、小さい（ちいさい）本（ほん）は箱（はこ）の中（なか）に置きます。（おきます）
+大きい（おおきい）本（ほん）は棚（たな）に、小さい（ちいさい）本（ほん）は箱（ハこ）の中（なか）に置きます。（おきます）
 
 *Ōkii hon wa tana ni, chiisai hon wa hako no naka ni okimasu.*
 

@@ -40,7 +40,7 @@
 
 写真（しゃしん）だけでは棚（たな）の上（うえ）に立つ（たつ）ことができません。
 
-*Shashin dake deha tana no ue ni tatsu koto ga dekimasen.*
+*Shashin dake de wa tana no ue ni tatsu koto ga dekimasen.*
 
 ## s04
 
@@ -58,7 +58,7 @@
 
 ## s05
 
-ミナは棚（たな）の箱（はこ）から小さい（ちいさい）額（がく）を出します。（だします）
+ミナは棚（たな）の箱（ハこ）から小さい（ちいさい）額（がく）を出します。（だします）
 
 *Mina wa tana no hako kara chiisai gaku o dashimasu.*
 
@@ -94,7 +94,7 @@
 
 *Tana no ue ni wa futatsu no e to hitotsu no shashin gārimasu.*
 
-三つ（みっつ）とも額（がく）に入って（はいって）います。
+三つ（みっつ）とも額（がく）に入って（ハいって）います。
 
 *Mittsu tomo gaku ni haitte imasu.*
 

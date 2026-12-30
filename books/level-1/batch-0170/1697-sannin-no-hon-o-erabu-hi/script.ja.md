@@ -52,9 +52,9 @@
 
 *Ken san, kono aoi hon no shashin wa suki desu ka.*
 
-写真（しゃしん）もいいですが、今日は（きょうは）絵（え）の本（ほん）が読みたい（よみたい）です。
+写真（しゃしん）もいいですが、今日（きょう）は絵（え）の本（ほん）が読みたい（よみたい）です。
 
-*Shashin mo ii desu ga, kyōha e no hon ga yomitai desu.*
+*Shashin mo ii desu ga, kyō wa e no hon ga yomitai desu.*
 
 ## s05
 

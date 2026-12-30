@@ -2,13 +2,13 @@
 
 ## s01
 
-今日は（きょうは）ユキはミナの家（いえ）へ来ました。（きました）
+今日（きょう）はユキはミナの家（いえ）へ来ました。（きました）
 
-*Kyōha Yuki wa Mina no ie e kimashita.*
+*Kyō wa Yuki wa Mina no ie e kimashita.*
 
 昼（ひる）から外（そと）では雨（あめ）がたくさん降って（ふって）います。
 
-*Hiru kara soto deha ame ga takusan futte imasu.*
+*Hiru kara soto de wa ame ga takusan futte imasu.*
 
 ユキはもう家（いえ）へ帰りたい（かえりたい）です。
 
@@ -102,7 +102,7 @@
 
 外（そと）では雨（あめ）がまだ降って（ふって）います。
 
-*Soto deha ame ga mada futte imasu.*
+*Soto de wa ame ga mada futte imasu.*
 
 ユキはリボンがない青い（あおい）傘（かさ）で家（いえ）へ歩いて（あるいて）帰ります。（かえります）
 

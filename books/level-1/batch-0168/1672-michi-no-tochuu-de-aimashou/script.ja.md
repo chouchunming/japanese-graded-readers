@@ -52,7 +52,7 @@
 
 *Ki no soba ni aoi benchi ga arimasu.*
 
-ユキは朝（あさ）に話した（はなした）ベンチまで来ました。（きました）
+ユキは朝（あさ）に話した（ハなした）ベンチまで来ました。（きました）
 
 *Yuki wa asa ni hanashita benchi made kimashita.*
 
@@ -76,9 +76,9 @@
 
 *Futari wa kōen no aoi benchi no soba de aimasu.*
 
-ケンさん、今日は（きょうは）家（いえ）と店（みせ）の道（みち）から来ました（きました）ね。
+ケンさん、今日（きょう）は家（いえ）と店（みせ）の道（みち）から来ました（きました）ね。
 
-*Ken san, kyōha ie to mise no michi kara kimashita ne.*
+*Ken san, kyō wa ie to mise no michi kara kimashita ne.*
 
 ここで会いました（あいました）から、これから一緒（いっしょ）に歩く（あるく）ことができます。
 

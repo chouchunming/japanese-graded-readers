@@ -20,7 +20,7 @@
 
 *Daidokoro no tana no naka ni wa hako ga futatsu arimasu.*
 
-ケンはこの箱（はこ）の中（なか）にクッキーを入れたい（いれたい）です。
+ケンはこの箱（ハこ）の中（なか）にクッキーを入れたい（いれたい）です。
 
 *Ken wa kono hako no naka ni kukkī o iretai desu.*
 
@@ -34,7 +34,7 @@
 
 *Ken wa aoi hako ni midori no futa o oite mimasu.*
 
-緑（みどり）のふたは青い（あおい）箱（はこ）より小さい（ちいさい）です。
+緑（みどり）のふたは青い（あおい）箱（ハこ）より小さい（ちいさい）です。
 
 *Midori no futa wa aoi hako yori chiisai desu.*
 
@@ -52,9 +52,9 @@
 
 *Aoi hako wa midori no hako yori ōkii desu.*
 
-今日は（きょうは）大きい（おおきい）箱（はこ）を使いたい（つかいたい）です。
+今日（きょう）は大きい（おおきい）箱（はこ）を使いたい（つかいたい）です。
 
-*Kyōha ōkii hako o tsukaitai desu.*
+*Kyō wa ōkii hako o tsukaitai desu.*
 
 ## s05
 
@@ -80,13 +80,13 @@
 
 *Ōkii hako ni wa mittsu ga kirei ni hairimashita.*
 
-この箱（はこ）とふたなら大丈夫（だいじょうぶ）ですね。
+この箱（ハこ）とふたなら大丈夫（だいじょうぶ）ですね。
 
 *Kono hako to futa nara daijōbu desu ne.*
 
 ## s07
 
-青い（あおい）箱（はこ）の上（うえ）に大きい（おおきい）青い（あおい）ふたを置きます。（おきます）
+青い（あおい）箱（ハこ）の上（うえ）に大きい（おおきい）青い（あおい）ふたを置きます。（おきます）
 
 *Aoi hako no ue ni ōkii aoi futa o okimasu.*
 
@@ -94,7 +94,7 @@
 
 *Ken wa te de futa o shimete, hako o mochimasu.*
 
-これでクッキーは箱（はこ）の中（なか）にあります。
+これでクッキーは箱（ハこ）の中（なか）にあります。
 
 *Kore de kukkī wa hako no naka ni arimasu.*
 
@@ -108,6 +108,6 @@
 
 *Ashita no ocha no jikan ni aoi hako o akemasu.*
 
-箱（はこ）と同じ（おなじ）大きさ（おおきさ）のふたを使いましょう。（つかいましょう）
+箱（ハこ）と同じ（おなじ）大きさ（おおきさ）のふたを使いましょう。（つかいましょう）
 
 *Hako to onaji ōkisa no futa o tsukaimashō.*

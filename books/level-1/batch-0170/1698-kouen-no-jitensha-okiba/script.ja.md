@@ -78,7 +78,7 @@
 
 自転車（じてんしゃ）は道（みち）の上（うえ）ではなく、この場所（ばしょ）にあります。
 
-*Jitensha wa michi no ue deha naku, kono basho ni arimasu.*
+*Jitensha wa michi no ue de wa naku, kono basho ni arimasu.*
 
 ここに置く（おく）と、自転車（じてんしゃ）も大丈夫（だいじょうぶ）ですね。
 

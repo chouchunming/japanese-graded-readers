@@ -26,7 +26,7 @@
 
 でも花（はな）はまっすぐではなく、横（よこ）に曲がりました。（まがりました）
 
-*Demo hana wa massugu deha naku, yoko ni magarimashita.*
+*Demo hana wa massugu de wa naku, yoko ni magarimashita.*
 
 ## s03
 
@@ -66,7 +66,7 @@
 
 *Futoi aoi kabin wa shita ga ōkikute, ue mo takai desu.*
 
-この青い（あおい）花瓶（かびん）は長い（ながい）花（はな）にいいですね。
+この青い（あおい）花瓶（かびん）は長い（ながい）花（ハな）にいいですね。
 
 *Kono aoi kabin wa nagai hana ni ii desu ne.*
 

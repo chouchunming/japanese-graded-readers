@@ -76,9 +76,9 @@
 
 *Ken wa fukuro no naka no marui pan o hitotsu erabimasu.*
 
-今日は（きょうは）この一つ（ひとつ）のパンだけを買います。（かいます）
+今日（きょう）はこの一つ（ひとつ）のパンだけを買います。（かいます）
 
-*Kyōha kono hitotsu no pan dake o kaimasu.*
+*Kyō wa kono hitotsu no pan dake o kaimasu.*
 
 ケンは買った（かった）パンをかばんの中（なか）に入れます。（いれます）
 

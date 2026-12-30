@@ -48,11 +48,11 @@
 
 *Nagai enpitsu ga ie ni arimasu ne.*
 
-ユキは机（つくえ）の箱（はこ）の中（なか）を見ます。（みます）
+ユキは机（つくえ）の箱（ハこ）の中（なか）を見ます。（みます）
 
 *Yuki wa tsukue no hako no naka o mimasu.*
 
-箱（はこ）の中（なか）には青い（あおい）鉛筆（えんぴつ）が一本（いっぽん）ありました。
+箱（ハこ）の中（なか）には青い（あおい）鉛筆（えんぴつ）が一本（いっぽん）ありました。
 
 *Hako no naka ni wa aoi enpitsu ga ippon arimashita.*
 
@@ -108,6 +108,6 @@
 
 *Nagai enpitsu o tsukaimashita kara, daijōbu deshita.*
 
-短い（みじかい）鉛筆（えんぴつ）と長い（ながい）鉛筆（えんぴつ）を箱（はこ）の中（なか）に戻します。（もどします）
+短い（みじかい）鉛筆（えんぴつ）と長い（ながい）鉛筆（えんぴつ）を箱（ハこ）の中（なか）に戻します。（もどします）
 
 *Mijikai enpitsu to nagai enpitsu o hako no naka ni modoshimasu.*

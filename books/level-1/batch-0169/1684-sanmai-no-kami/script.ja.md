@@ -6,9 +6,9 @@
 
 *Yuki no tsukue no ue ni wa kami ga sanmai arimasu.*
 
-今日は（きょうは）この紙（かみ）を片づけたい（かたづけたい）です。
+今日（きょう）はこの紙（かみ）を片づけたい（かたづけたい）です。
 
-*Kyōha kono kami o katazuketai desu.*
+*Kyō wa kono kami o katazuketai desu.*
 
 でも、まだ紙（かみ）を入れる（いれる）ところがありません。
 

@@ -36,7 +36,7 @@
 
 かばんの中（なか）では水（みず）がこぼれますから、コップは入れません。（いれません）
 
-*Kaban no naka deha mizu ga koboremasu kara, koppu wa iremasen.*
+*Kaban no naka de wa mizu ga koboremasu kara, koppu wa iremasen.*
 
 ミナはコップを机（つくえ）の上（うえ）に置きます。（おきます）
 

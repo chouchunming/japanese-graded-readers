@@ -6,9 +6,9 @@
 
 *Ken wa densha ni notte chiisai eki e kimashita.*
 
-今日は（きょうは）駅（えき）の近く（ちかく）の公園（こうえん）へ行って、（いって）木（き）のそばをゆっくり歩きたい（あるきたい）です。
+今日（きょう）は駅（えき）の近く（ちかく）の公園（こうえん）へ行って、（いって）木（き）のそばをゆっくり歩きたい（あるきたい）です。
 
-*Kyōha eki no chikaku no kōen e itte, ki no soba o yukkuri arukitai desu.*
+*Kyō wa eki no chikaku no kōen e itte, ki no soba o yukkuri arukitai desu.*
 
 ケンは駅（えき）の中（なか）を歩いて（あるいて）出口（でぐち）を探します。（さがします）
 
@@ -40,7 +40,7 @@
 
 ここは公園（こうえん）の出口（でぐち）ではありませんね。
 
-*Koko wa kōen no deguchi deha arimasen ne.*
+*Koko wa kōen no deguchi de wa arimasen ne.*
 
 ## s04
 
