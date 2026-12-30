@@ -24,7 +24,7 @@
 
 *Mō sukoshi yomitai desu ga, doko made yomimashita ka.*
 
-ユキは本（ほん）を見ました（みました）が、読んだ（よんだ）所（ところ）が分かりません。（わかりません）
+ユキは（ワ）本（ほん）を見ました（みました）が、読んだ（よんだ）所（ところ）が分かりません。（わかりません）
 
 *Yuki wa hon o mimashita ga, yonda tokoro ga wakarimasen.*
 
@@ -72,7 +72,7 @@
 
 ## s06
 
-ユキは本（ほん）を少し（すこし）読みました。（よみました）
+ユキは（ワ）本（ほん）を少し（すこし）読みました。（よみました）
 
 *Yuki wa hon o sukoshi yomimashita.*
 
@@ -86,7 +86,7 @@
 
 ## s07
 
-ユキは本（ほん）を閉じて（とじて）机（つくえ）の上（うえ）に置きました。（おきました）
+ユキは（ワ）本（ほん）を閉じて（とじて）机（つくえ）の上（うえ）に置きました。（おきました）
 
 *Yuki wa hon o tojite tsukue no ue ni okimashita.*
 
@@ -100,7 +100,7 @@
 
 ## s08
 
-夜（よる）になって、ユキは本（ほん）を読みます。（よみます）
+夜（よる）になって、ユキは（ワ）本（ほん）を読みます。（よみます）
 
 *Yoru ni natte, Yuki wa hon o yomimasu.*
 

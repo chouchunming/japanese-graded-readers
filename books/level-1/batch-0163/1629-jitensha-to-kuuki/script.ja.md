@@ -24,7 +24,7 @@
 
 *Mae no taiya wa daijōbu desu ga, ushiro no taiya ga sukoshi chiisaku miemasu.*
 
-ユキは手（て）で後ろ（うしろ）のタイヤを押して（おして）みます。
+ユキは（ワ）手（て）で後ろ（うしろ）のタイヤを押して（おして）みます。
 
 *Yuki wa te de ushiro no taiya o oshite mimasu.*
 
@@ -86,7 +86,7 @@
 
 ## s07
 
-ユキは庭（にわ）で緑（みどり）の自転車（じてんしゃ）を見ます。（みます）
+ユキは（ワ）庭（にわ）で緑（みどり）の自転車（じてんしゃ）を見ます。（みます）
 
 *Yuki wa niwa de midori no jitensha o mimasu.*
 

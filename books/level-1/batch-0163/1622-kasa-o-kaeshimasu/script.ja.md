@@ -104,7 +104,7 @@
 
 *Yuki wa Mina ni kashita aoi kasa o mochimashita.*
 
-ミナの手（て）にはもう傘（かさ）がありません。
+ミナの手（て）には（ワ）もう傘（かさ）がありません。
 
 *Mina no te ni wa mō kasa ga arimasen.*
 

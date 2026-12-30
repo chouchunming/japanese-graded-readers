@@ -108,6 +108,6 @@
 
 *Mittsu no yasai ga haitte ite, oishii desu.*
 
-次（つぎ）はメモを見て（みて）から店（みせ）で野菜（やさい）を買いたい（かいたい）です。
+次（つぎ）は（ワ）メモを見て（みて）から店（みせ）で野菜（やさい）を買いたい（かいたい）です。
 
 *Tsugi wa memo o mite kara mise de yasai o kaitai desu.*

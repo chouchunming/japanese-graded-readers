@@ -6,7 +6,7 @@
 
 *Ken wa kyō, Yuki no ie ni kimashita.*
 
-ユキの机（つくえ）の上（うえ）には本（ほん）が六冊（ろくさつ）あります。
+ユキの机（つくえ）の上（うえ）には（ワ）本（ほん）が六冊（ロクサツ）あります。
 
 *Yuki no tsukue no ue ni wa hon ga rokusatsu arimasu.*
 
@@ -20,7 +20,7 @@
 
 *Hai, mazu kono rokusatsu no hon o motte mimasu.*
 
-本（ほん）が六冊（ろくさつ）ありますから、とても重い（おもい）ですね。
+本（ほん）が六冊（ロクサツ）ありますから、とても重い（おもい）ですね。
 
 *Hon ga rokusatsu arimasu kara, totemo omoi desu ne.*
 
@@ -80,7 +80,7 @@
 
 *Hai, shiroi hon wa sono aoi hon no soba ni okimasu.*
 
-棚（たな）の上（うえ）には本（ほん）を置く（おく）所（ところ）がありますね。
+棚（たな）の上（うえ）には（ワ）本（ほん）を置く（おく）所（ところ）がありますね。
 
 *Tana no ue ni wa hon o oku tokoro ga arimasu ne.*
 
@@ -90,7 +90,7 @@
 
 *Yuki mo shiroi hon o sansatsu okimashita.*
 
-棚（たな）の上（うえ）に青い（あおい）本（ほん）と白い（しろい）本（ほん）が六冊（ろくさつ）あります。
+棚（たな）の上（うえ）に青い（あおい）本（ほん）と白い（しろい）本（ほん）が六冊（ロクサツ）あります。
 
 *Tana no ue ni aoi hon to shiroi hon ga rokusatsu arimasu.*
 

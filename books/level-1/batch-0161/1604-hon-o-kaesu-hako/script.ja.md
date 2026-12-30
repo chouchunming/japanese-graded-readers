@@ -62,7 +62,7 @@
 
 *Mazu hon o issatsu, hako no iriguchi ni iremasu.*
 
-この小さい（ちいさい）入口（いりぐち）には本（ほん）を入れる（いれる）ことができます。
+この小さい（ちいさい）入口（いりぐち）には（ワ）本（ほん）を入れる（いれる）ことができます。
 
 *Kono chiisai iriguchi ni wa hon o ireru koto ga dekimasu.*
 

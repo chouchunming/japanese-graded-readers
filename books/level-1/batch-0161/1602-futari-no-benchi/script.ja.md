@@ -24,7 +24,7 @@
 
 *Ame ga furimashita kara, kono benchi wa mada nurete imasu yo.*
 
-ここでは本（ほん）を読む（よむ）ことができませんね。
+ここでは（ワ）本（ほん）を読む（よむ）ことができませんね。
 
 *Koko de wa hon o yomu koto ga dekimasen ne.*
 

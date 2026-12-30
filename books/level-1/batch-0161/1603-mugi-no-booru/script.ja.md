@@ -10,7 +10,7 @@
 
 *Neko no Mugi wa heya de akai bōru de asonde imasu.*
 
-ミナは本（ほん）を読みながら、（よみながら）ムギを見て（みて）います。
+ミナは（ワ）本（ほん）を読みながら、（よみながら）ムギを見て（みて）います。
 
 *Mina wa hon o yominagara, Mugi o mite imasu.*
 
@@ -44,7 +44,7 @@
 
 ## s04
 
-ミナは本（ほん）を置いて、（おいて）ムギのそばに来ました。（きました）
+ミナは（ワ）本（ほん）を置いて、（おいて）ムギのそばに来ました。（きました）
 
 *Mina wa hon o oite, Mugi no soba ni kimashita.*
 
@@ -52,7 +52,7 @@
 
 *Mina mo te de bōru o totte mimasu.*
 
-でも、ボールは手（て）が届かない（とどかない）所（ところ）にあります。
+でも、ボールは（ワ）手（て）が届かない（とどかない）所（ところ）にあります。
 
 *Demo, bōru wa te ga todokanai tokoro ni arimasu.*
 

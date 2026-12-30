@@ -90,7 +90,7 @@
 
 *Yuki wa tsukue no ue no aoi hon o hiraite yomimasu.*
 
-明るい（あかるい）机（つくえ）では本（ほん）をゆっくり読む（よむ）ことができます。
+明るい（あかるい）机（つくえ）では（ワ）本（ほん）をゆっくり読む（よむ）ことができます。
 
 *Akarui tsukue de wa hon o yukkuri yomu koto ga dekimasu.*
 

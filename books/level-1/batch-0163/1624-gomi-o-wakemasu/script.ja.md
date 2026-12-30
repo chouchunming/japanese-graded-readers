@@ -6,7 +6,7 @@
 
 *Ken wa kyō, kōen ni kimashita.*
 
-ケンは手（て）に白い（しろい）手袋（てぶくろ）をしています。
+ケンは（ワ）手（て）に白い（しろい）手袋（てぶくろ）をしています。
 
 *Ken wa te ni shiroi tebukuro o shiteimasu.*
 
@@ -76,7 +76,7 @@
 
 *Ken wa kami o aoi hako no naka ni iremasu.*
 
-今、（いま）ケンの手（て）にはペットボトルが一つ（ひとつ）あります。
+今、（いま）ケンの手（て）には（ワ）ペットボトルが一つ（ひとつ）あります。
 
 *Ima, Ken no te ni wa pettobotoru ga hitotsu arimasu.*
 

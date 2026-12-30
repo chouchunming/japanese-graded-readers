@@ -34,7 +34,7 @@
 
 *Okashi o taberu mae ni, tsukue no ue o katazukemasu.*
 
-はい、私（わたし）はこの二冊（にさつ）の本（ほん）を棚（たな）に置きます。（おきます）
+はい、私（わたし）はこの二冊（ニサツ）の本（ほん）を棚（たな）に置きます。（おきます）
 
 *Hai, watashi wa kono nisatsu no hon o tana ni okimasu.*
 
@@ -44,11 +44,11 @@
 
 ## s04
 
-ケンは本（ほん）を二冊（にさつ）持って（もって）棚（たな）のそばに来ました。（きました）
+ケンは（ワ）本（ほん）を二冊（にさつ）持って（もって）棚（たな）のそばに来ました。（きました）
 
 *Ken wa hon o nisatsu motte tana no soba ni kimashita.*
 
-棚（たな）の上（うえ）に本（ほん）を二冊（にさつ）置きました。（おきました）
+棚（たな）の上（うえ）に本（ほん）を二冊（ニサツ）置きました。（おきました）
 
 *Tana no ue ni hon o nisatsu okimashita.*
 
