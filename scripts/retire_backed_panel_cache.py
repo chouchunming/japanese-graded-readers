@@ -75,8 +75,8 @@ def retired_books(repo: Path, assets: Path, app: Path) -> dict[str, dict[str, An
 
 def backed_books(repo: Path, head: str, assets: dict[str, dict[str, Any]],
                  retired: dict[str, dict[str, Any]]) -> dict[str, dict[str, Any]]:
-    changed = set(command(repo, 'git', 'diff', '--name-only', head, '--', 'books').splitlines())
-    tracked = set(command(repo, 'git', 'ls-tree', '-r', '--name-only', head, 'books').splitlines())
+    changed = set(command(repo, 'git', 'diff', '-z', '--name-only', head, '--', 'books').split('\0'))
+    tracked = set(command(repo, 'git', 'ls-tree', '-r', '-z', '--name-only', head, 'books').split('\0'))
     books: dict[str, dict[str, Any]] = {}
     for path in sorted((repo/'books').glob('level-*/batch-*/*/images/illustrations.json')):
         record = read_json(path)
