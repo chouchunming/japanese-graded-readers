@@ -102,8 +102,8 @@ def backed_books(repo: Path, head: str, assets: dict[str, dict[str, Any]],
 
 def panel_references(book: Path, output: Path) -> dict[Path, set[str]]:
     references: dict[Path, set[str]] = {}
-    for card in sorted(book.glob('prepared*.json')):
-        if card.is_symlink() or not card.is_file():
+    for card in sorted(book.rglob('prepared*.json')):
+        if card.is_symlink() or not card.is_file() or not card.resolve().is_relative_to(book):
             continue
         for panel in read_json(card).get('panels', {}).values():
             path = Path(panel['path'])
@@ -146,8 +146,8 @@ def main() -> None:
                     continue
                 refs = panel_references(book, output)
                 entries = []
-                for directory in sorted(book.glob('panels*')):
-                    if directory.is_symlink() or not directory.is_dir():
+                for directory in sorted(book.rglob('panels*')):
+                    if directory.is_symlink() or not directory.is_dir() or not directory.resolve().is_relative_to(book):
                         continue
                     for panel in sorted(directory.glob('*.png')):
                         if panel.is_symlink() or not panel.is_file() or not panel.resolve().is_relative_to(book):
