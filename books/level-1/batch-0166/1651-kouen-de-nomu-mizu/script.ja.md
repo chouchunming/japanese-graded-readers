@@ -76,7 +76,7 @@
 
 *Mina wa mise de mizu o katte, kōen ni kaerimashita.*
 
-今（いま）は手（て）に水（みず）のボトルが一つ（ひとつ）あります。
+今（いま）は（ワ）手（て）に水（みず）のボトルが一つ（ひとつ）あります。
 
 *Ima wa te ni mizu no botoru ga hitotsu arimasu.*
 

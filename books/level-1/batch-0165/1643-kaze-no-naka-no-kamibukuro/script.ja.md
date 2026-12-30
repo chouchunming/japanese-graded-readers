@@ -62,7 +62,7 @@
 
 *Ken wa kamibukuro o michi no soba ni okimashita.*
 
-ケンは手（て）で小さい（ちいさい）紙（かみ）を拾います。（ひろいます）
+ケンは（ワ）手（て）で小さい（ちいさい）紙（かみ）を拾います。（ひろいます）
 
 *Ken wa te de chiisai kami o hiroimasu.*
 

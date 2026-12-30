@@ -16,7 +16,7 @@
 
 ## s02
 
-一つ（ひとつ）は手（て）で持つ（もつ）ことができるかごです。
+一つ（ひとつ）は（ワ）手（て）で持つ（もつ）ことができるかごです。
 
 *Hitotsu wa te de motsu koto ga dekiru kago desu.*
 

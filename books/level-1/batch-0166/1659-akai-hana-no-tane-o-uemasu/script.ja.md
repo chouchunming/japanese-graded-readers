@@ -20,7 +20,7 @@
 
 *Mina wa chiisai fukuro kara hana no shu o hitotsu dashimashita.*
 
-種（しゅ）はとても小さい（ちいさい）です。ミナは種（しゅ）を見ます。（みます）
+種（しゅ）はとても小さい（ちいさい）です。ミナは（ワ）種（しゅ）を見ます。（みます）
 
 *Shu wa totemo chiisai desu. Mina wa shu o mimasu.*
 
