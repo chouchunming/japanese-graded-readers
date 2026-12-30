@@ -38,7 +38,7 @@
 
 *Ima wa ame desu ne. Yama no michi ni mizu ga arimasu.*
 
-ケンは山（やま）の道（みち）の入口（いりぐち）から家（いえ）の方（ほう）に来ました。（きました）
+ケンは（ワ）山（やま）の道（みち）の入口（いりぐち）から家（いえ）の方（ほう）に来ました。（きました）
 
 *Ken wa yama no michi no iriguchi kara ie no hō ni kimashita.*
 
@@ -100,7 +100,7 @@
 
 ## s08
 
-ケンは山（やま）を見て、（みて）椅子（いす）から立ちました。（たちました）
+ケンは（ワ）山（やま）を見て、（みて）椅子（いす）から立ちました。（たちました）
 
 *Ken wa yama o mite, isu kara tachimashita.*
 

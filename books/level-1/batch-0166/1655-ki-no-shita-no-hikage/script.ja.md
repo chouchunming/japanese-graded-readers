@@ -52,7 +52,7 @@
 
 *Ki no shita ni hikage ga arimasu. Soko ni isu mo arimasu.*
 
-あの木（き）の下（した）はいいですね。
+あの木（き）の下（した）は（ワ）いいですね。
 
 *Ano ki no shita wa ii desu ne.*
 
