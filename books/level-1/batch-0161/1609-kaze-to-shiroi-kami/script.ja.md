@@ -68,7 +68,7 @@
 
 これはケンがかいた木（き）の絵（え）です。
 
-*Koreha Ken ga kaita ki no e desu.*
+*Kore wa Ken ga kaita ki no e desu.*
 
 ## s06
 

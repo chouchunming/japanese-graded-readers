@@ -10,7 +10,7 @@
 
 *Sannin de tsukue no ue ni okashi o oite tabetai desu.*
 
-でも、今（いま）は机（つくえ）の上（うえ）に本（ほん）と布（ぬの）と箱（はこ）があります。
+でも、今（いま）は机（つくえ）の上（うえ）に本（ほん）と布（ぬの）と箱（ハコ）があります。
 
 *Demo, ima wa tsukue no ue ni hon to nuno to hako ga arimasu.*
 

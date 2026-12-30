@@ -10,7 +10,7 @@
 
 *Tsukue no ue ni wa kiiroi hana ga mittsu arimasu.*
 
-この三つ（みっつ）の花（はな）は机（つくえ）の上（うえ）の一つ（ひとつ）の花瓶（かびん）に入って（はいって）います。
+この三つ（みっつ）の花（はな）は机（つくえ）の上（うえ）の一つ（ひとつ）の花瓶（かびん）に入って（ハイッテ）います。
 
 *Kono mittsu no hana wa tsukue no ue no hitotsu no kabin ni haitte imasu.*
 
@@ -24,7 +24,7 @@
 
 *Kinō yori mizu ga sukoshi shiroku narimashita.*
 
-花（はな）にはきれいな水（みず）がいいですから、水（みず）を変えたい（かえたい）です。
+花（ハナ）にはきれいな水（みず）がいいですから、水（みず）を変えたい（かえたい）です。
 
 *Hana ni wa kirei na mizu ga ii desu kara, mizu o kaetai desu.*
 

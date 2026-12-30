@@ -30,7 +30,7 @@
 
 ## s03
 
-冷蔵庫（れいぞうこ）の棚（たな）にはりんごと青い（あおい）箱（はこ）があります。
+冷蔵庫（れいぞうこ）の棚（たな）にはりんごと青い（あおい）箱（ハコ）があります。
 
 *Reizōko no tana ni wa ringo to aoi hako ga arimasu.*
 
@@ -62,7 +62,7 @@
 
 *Tsugi ni Mina wa aoi hako o shita no tana ni okimasu.*
 
-りんごも青い（あおい）箱（はこ）も下（した）にあります。
+りんごも青い（あおい）箱（ハコ）も下（した）にあります。
 
 *Ringo mo aoi hako mo shita ni arimasu.*
 
@@ -90,11 +90,11 @@
 
 *Reizōko no ue no tana ni shiroi tōfu ga arimasu.*
 
-下（した）の棚（たな）にはりんごと青い（あおい）箱（はこ）があります。
+下（した）の棚（たな）にはりんごと青い（あおい）箱（ハコ）があります。
 
 *Shita no tana ni wa ringo to aoi hako ga arimasu.*
 
-豆腐（とうふ）とりんごと青い（あおい）箱（はこ）を冷蔵庫（れいぞうこ）に入れる（いれる）ことができました。
+豆腐（とうふ）とりんごと青い（あおい）箱（ハコ）を冷蔵庫（れいぞうこ）に入れる（いれる）ことができました。
 
 *Tōfu to ringo to aoi hako o reizōko ni ireru koto ga dekimashita.*
 

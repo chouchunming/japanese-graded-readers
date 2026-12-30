@@ -38,7 +38,7 @@
 
 *Shiroi kaban no naka ni wa aoi nōto ga issatsu arimasu.*
 
-でも、黄色い（きいろい）ハンカチはかばんに入って（はいって）いません。
+でも、黄色い（きいろい）ハンカチはかばんに入って（ハイッテ）いません。
 
 *Demo, kiiroi hankachi wa kaban ni haitte imasen.*
 
@@ -74,7 +74,7 @@
 
 これは朝（あさ）に置いた（おいた）黄色い（きいろい）ハンカチです。
 
-*Koreha asa ni oita kiiroi hankachi desu.*
+*Kore wa asa ni oita kiiroi hankachi desu.*
 
 ユキは服（ふく）の下（した）にハンカチを見つけました。（みつけました）
 

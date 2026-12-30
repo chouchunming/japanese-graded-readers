@@ -26,7 +26,7 @@
 
 二人（ふたり）でお茶（おちゃ）を飲む（のむ）には、カップが二つ（ふたつ）いりますね。
 
-*Futari de ocha o nomu niha, kappu ga futatsu irimasu ne.*
+*Futari de ocha o nomu ni wa, kappu ga futatsu irimasu ne.*
 
 ## s03
 

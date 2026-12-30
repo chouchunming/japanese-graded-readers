@@ -20,11 +20,11 @@
 
 *Ken wa akai hana no hachi o te de motte mimashita.*
 
-この鉢（はち）は少し（すこし）重い（おもい）ですね。
+この鉢（ハチ）は少し（すこし）重い（おもい）ですね。
 
 *Kono hachi wa sukoshi omoi desu ne.*
 
-この鉢（はち）を持って（もって）長い（ながい）道（みち）を歩く（あるく）のは大変（たいへん）ですね。
+この鉢（ハチ）を持って（もって）長い（ながい）道（みち）を歩く（あるく）のは大変（たいへん）ですね。
 
 *Kono hachi o motte nagai michi o aruku no wa taihen desu ne.*
 
@@ -34,7 +34,7 @@
 
 *Mina wa ōkii fukuro o motte kimashita.*
 
-この袋（ふくろ）に花（はな）の鉢（はち）を入れましょう（いれましょう）か。
+この袋（ふくろ）に花（ハナ）の鉢（ハチ）を入れましょう（いれましょう）か。
 
 *Kono fukuro ni hana no hachi o iremashō ka.*
 

@@ -48,7 +48,7 @@
 
 *Shiroi ranpu no puragu ga tsukue no ue ni arimasu ne.*
 
-このプラグはまだ壁（かべ）のコンセントに入って（はいって）いません。
+このプラグはまだ壁（かべ）のコンセントに入って（ハイッテ）いません。
 
 *Kono puragu wa mada kabe no konsento ni haitte imasen.*
 

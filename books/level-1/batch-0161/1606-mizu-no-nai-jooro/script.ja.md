@@ -6,7 +6,7 @@
 
 *Asa ni narimashita. Mina wa ie no niwa ni demashita.*
 
-この庭（にわ）には赤い（あかい）花（はな）と黄色い（きいろい）花（はな）と青い（あおい）花（はな）があります。
+この庭（にわ）には赤い（あかい）花（ハナ）と黄色い（きいろい）花（はな）と青い（あおい）花（はな）があります。
 
 *Kono niwa ni wa akai hana to kiiroi hana to aoi hana ga arimasu.*
 
@@ -24,13 +24,13 @@
 
 *Mina wa kono jōro o motte kimashita.*
 
-このじょうろで花（はな）に水（みず）をあげます。
+このじょうろで花（ハナ）に水（みず）をあげます。
 
 *Kono jōro de hana ni mizu o agemasu.*
 
 ## s03
 
-ミナは赤い（あかい）花（はな）に水（みず）をかけようとしました。
+ミナは赤い（あかい）花（ハナ）に水（みず）をかけようとしました。
 
 *Mina wa akai hana ni mizu o kakeyō to shimashita.*
 
@@ -66,7 +66,7 @@
 
 *Mina wa jōro ni mizu o iremasu.*
 
-水（みず）がたくさん入って、（はいって）じょうろが重く（おもく）なりました。
+水（みず）がたくさん入って、（ハイッテ）じょうろが重く（おもく）なりました。
 
 *Mizu ga takusan haitte, jōro ga omoku narimashita.*
 
@@ -86,7 +86,7 @@
 
 ## s07
 
-次（つぎ）に黄色い（きいろい）花（はな）と青い（あおい）花（はな）にも水（みず）をあげました。
+次（つぎ）に黄色い（きいろい）花（はな）と青い（あおい）花（ハナ）にも水（みず）をあげました。
 
 *Tsugi ni kiiroi hana to aoi hana ni mo mizu o agemashita.*
 
@@ -108,6 +108,6 @@
 
 *Kyō wa mittsu no hana ni mizu o ageru koto ga dekimashita.*
 
-明日（あした）もじょうろに水（みず）を入れて（いれて）花（はな）にあげましょう。
+明日（あした）もじょうろに水（みず）を入れて（いれて）花（ハナ）にあげましょう。
 
 *Ashita mo jōro ni mizu o irete hana ni agemashō.*

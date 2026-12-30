@@ -48,17 +48,17 @@
 
 *Kōen ni wa gomi o ireru hako ga futatsu arimasu.*
 
-青い（あおい）箱（はこ）と緑（みどり）の箱（はこ）があります。
+青い（あおい）箱（ハコ）と緑（みどり）の箱（はこ）があります。
 
 *Aoi hako to midori no hako ga arimasu.*
 
-二つ（ふたつ）の箱（はこ）の前（まえ）の絵（え）は同じ（おなじ）ではありません。
+二つ（ふたつ）の箱（ハコ）の前（まえ）の絵（え）は同じ（おなじ）ではありません。
 
 *Futatsu no hako no mae no e wa onaji dewa arimasen.*
 
 ## s05
 
-青い（あおい）箱（はこ）の前（まえ）に紙（かみ）の絵（え）があります。
+青い（あおい）箱（ハコ）の前（まえ）に紙（かみ）の絵（え）があります。
 
 *Aoi hako no mae ni kami no e ga arimasu.*
 
@@ -66,13 +66,13 @@
 
 *Kono hako wa kami no gomi ni tsukaimasu.*
 
-ケンは白い（しろい）紙（かみ）を青い（あおい）箱（はこ）の所（ところ）へ持って（もって）行きます。（いきます）
+ケンは白い（しろい）紙（かみ）を青い（あおい）箱（ハコ）の所（ところ）へ持って（もって）行きます。（いきます）
 
 *Ken wa shiroi kami o aoi hako no tokoro e motte ikimasu.*
 
 ## s06
 
-ケンは紙（かみ）を青い（あおい）箱（はこ）の中（なか）に入れます。（いれます）
+ケンは紙（かみ）を青い（あおい）箱（ハコ）の中（なか）に入れます。（いれます）
 
 *Ken wa kami o aoi hako no naka ni iremasu.*
 
@@ -86,7 +86,7 @@
 
 ## s07
 
-緑（みどり）の箱（はこ）の前（まえ）にペットボトルの絵（え）があります。
+緑（みどり）の箱（ハコ）の前（まえ）にペットボトルの絵（え）があります。
 
 *Midori no hako no mae ni pettobotoru no e ga arimasu.*
 
@@ -108,6 +108,6 @@
 
 *Kōen no michi ga kirei ni narimashita.*
 
-次（つぎ）も箱（はこ）の絵（え）を見て、（みて）ごみを入れたい（いれたい）です。
+次（つぎ）も箱（ハコ）の絵（え）を見て、（みて）ごみを入れたい（いれたい）です。
 
 *Tsugi mo hako no e o mite, gomi o iretai desu.*

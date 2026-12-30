@@ -34,11 +34,11 @@
 
 *Toshokan no iriguchi no soba ni midori no ōkii hako ga arimasu.*
 
-箱（はこ）の上（うえ）のほうに小さい（ちいさい）入口（いりぐち）があります。
+箱（ハコ）の上（うえ）のほうに小さい（ちいさい）入口（いりぐち）があります。
 
 *Hako no ue no hō ni chiisai iriguchi ga arimasu.*
 
-箱（はこ）の前（まえ）には本（ほん）の絵（え）があります。
+箱（ハコ）の前（まえ）には本（ほん）の絵（え）があります。
 
 *Hako no mae ni wa hon no e ga arimasu.*
 
@@ -48,17 +48,17 @@
 
 *Kono hako wa nan no hako deshō ka.*
 
-ケンは箱（はこ）の前（まえ）にある本（ほん）の絵（え）を見ました。（みました）
+ケンは箱（ハコ）の前（まえ）にある本（ほん）の絵（え）を見ました。（みました）
 
 *Ken wa hako no mae ni aru hon no e o mimashita.*
 
-これは図書館（としょかん）の本（ほん）を返す（かえす）箱（はこ）です。
+これは図書館（としょかん）の本（ほん）を返す（かえす）箱（ハコ）です。
 
-*Koreha toshokan no hon o kaesu hako desu.*
+*Kore wa toshokan no hon o kaesu hako desu.*
 
 ## s05
 
-まず本（ほん）を一冊、（いっさつ）箱（はこ）の入口（いりぐち）に入れます。（いれます）
+まず本（ほん）を一冊、（いっさつ）箱（ハコ）の入口（いりぐち）に入れます。（いれます）
 
 *Mazu hon o issatsu, hako no iriguchi ni iremasu.*
 
@@ -72,7 +72,7 @@
 
 ## s06
 
-ケンは青い（あおい）本（ほん）を箱（はこ）の中（なか）に入れました。（いれました）
+ケンは青い（あおい）本（ほん）を箱（ハコ）の中（なか）に入れました。（いれました）
 
 *Ken wa aoi hon o hako no naka ni iremashita.*
 

@@ -10,7 +10,7 @@
 
 *Heya no naka no tsukue de tegami o kakimashō.*
 
-でも、ケンの小さい（ちいさい）机（つくえ）の上（うえ）には本（ほん）や箱（はこ）がたくさんあります。
+でも、ケンの小さい（ちいさい）机（つくえ）の上（うえ）には本（ほん）や箱（ハコ）がたくさんあります。
 
 *Demo, Ken no chiisai tsukue no ue ni wa hon ya hako ga takusan arimasu.*
 
@@ -20,7 +20,7 @@
 
 *Tsukue no ue ni wa hon ga sansatsu arimasu.*
 
-本（ほん）のそばに箱（はこ）も二つ（ふたつ）あります。
+本（ほん）のそばに箱（ハコ）も二つ（ふたつ）あります。
 
 *Hon no soba ni hako mo futatsu arimasu.*
 
