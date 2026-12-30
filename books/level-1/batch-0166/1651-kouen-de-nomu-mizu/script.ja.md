@@ -10,9 +10,9 @@
 
 *Kyō wa kōen no naka o takusan arukitai desu.*
 
-今日は（きょうは）いい日（ひ）ですね。ゆっくり公園（こうえん）を歩きましょう。（あるきましょう）
+今日（きょう）はいい日（ひ）ですね。ゆっくり公園（こうえん）を歩きましょう。（あるきましょう）
 
-*Kyōha ii hi desu ne. Yukkuri kōen o arukimashō.*
+*Kyō wa ii hi desu ne. Yukkuri kōen o arukimashō.*
 
 ## s02
 
@@ -20,9 +20,9 @@
 
 *Sukoshi nagaku aruite, Mina wa isu ni suwarimashita.*
 
-今日は（きょうは）少し（すこし）暑い（あつい）ですね。水（みず）を飲みたい（のみたい）です。
+今日（きょう）は少し（すこし）暑い（あつい）ですね。水（みず）を飲みたい（のみたい）です。
 
-*Kyōha sukoshi atsui desu ne. Mizu o nomitai desu.*
+*Kyō wa sukoshi atsui desu ne. Mizu o nomitai desu.*
 
 ミナは椅子（いす）の上（うえ）にかばんを置きました。（おきました）
 

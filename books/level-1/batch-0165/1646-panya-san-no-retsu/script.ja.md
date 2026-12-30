@@ -90,9 +90,9 @@
 
 *Mina wa pan o katte mise kara demashita.*
 
-今日は（きょうは）二つ（ふたつ）目（め）の店（みせ）でパンを買いました。（かいました）
+今日（きょう）は二つ（ふたつ）目（め）の店（みせ）でパンを買いました。（かいました）
 
-*Kyōha futatsu me no mise de pan o kaimashita.*
+*Kyō wa futatsu me no mise de pan o kaimashita.*
 
 少し（すこし）歩きました（あるきました）が、パンを買う（かう）ことができました。
 

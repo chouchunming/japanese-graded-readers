@@ -6,9 +6,9 @@
 
 *Ohiru desu. Mina wa atarashii kafe no mae ni kimashita.*
 
-今日は（きょうは）友達（ともだち）のユキとここでお茶（おちゃ）を飲みたい（のみたい）です。
+今日（きょう）は友達（ともだち）のユキとここでお茶（おちゃ）を飲みたい（のみたい）です。
 
-*Kyōha tomodachi no Yuki to koko de ocha o nomitai desu.*
+*Kyō wa tomodachi no Yuki to koko de ocha o nomitai desu.*
 
 カフェの入口（いりぐち）でユキを待ちます。（まちます）
 
@@ -94,9 +94,9 @@
 
 *Koko desu ne. Tsugi wa kono michi kara kuru koto ga dekimasu.*
 
-今日は（きょうは）二人（ふたり）でお茶（おちゃ）を飲みましょう。（のみましょう）
+今日（きょう）は二人（ふたり）でお茶（おちゃ）を飲みましょう。（のみましょう）
 
-*Kyōha futari de ocha o nomimashō.*
+*Kyō wa futari de ocha o nomimashō.*
 
 ## s08
 

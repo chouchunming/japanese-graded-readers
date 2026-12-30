@@ -26,7 +26,7 @@
 
 この手袋（てぶくろ）だけでは、手（て）が寒い（さむい）ですね。
 
-*Kono tebukuro dake deha, te ga samui desu ne.*
+*Kono tebukuro dake de wa, te ga samui desu ne.*
 
 ## s03
 

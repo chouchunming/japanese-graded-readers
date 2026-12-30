@@ -20,9 +20,9 @@
 
 *Ima wa kaze ga sukoshi arimasu. Ki ga sukoshi ugokimasu.*
 
-今日は（きょうは）風（かぜ）がありますね。紙袋（かみぶくろ）を手（て）に持ちます。（もちます）
+今日（きょう）は風（かぜ）がありますね。紙袋（かみぶくろ）を手（て）に持ちます。（もちます）
 
-*Kyōha kaze ga arimasu ne. Kamibukuro o te ni mochimasu.*
+*Kyō wa kaze ga arimasu ne. Kamibukuro o te ni mochimasu.*
 
 ケンは家（いえ）の方（ほう）へゆっくり歩きました。（あるきました）
 

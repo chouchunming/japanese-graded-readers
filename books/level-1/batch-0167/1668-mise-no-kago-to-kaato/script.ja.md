@@ -52,9 +52,9 @@
 
 *Ōkii kāto wa takusan kau hi ni tsukaimasu.*
 
-今日は（きょうは）かごで大丈夫（だいじょうぶ）ですね。
+今日（きょう）はかごで大丈夫（だいじょうぶ）ですね。
 
-*Kyōha kago de daijōbu desune.*
+*Kyō wa kago de daijōbu desune.*
 
 ## s05
 

@@ -6,9 +6,9 @@
 
 *Asa, Mina to Ken wa hana ga takusan aru kōen ni kimashita.*
 
-今日は（きょうは）二人（ふたり）できれいな花（はな）を見たい（みたい）です。
+今日（きょう）は二人（ふたり）できれいな花（はな）を見たい（みたい）です。
 
-*Kyōha futari de kirei na hana o mitai desu.*
+*Kyō wa futari de kirei na hana o mitai desu.*
 
 この道（みち）を歩く（あるく）と花（はな）が見えます（みえます）よ。
 

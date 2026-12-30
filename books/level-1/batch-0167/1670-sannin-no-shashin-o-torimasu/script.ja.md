@@ -104,7 +104,7 @@
 
 *Sannin wa kamera no tokoro ni modotte shashin o mimasu.*
 
-写真（しゃしん）の中（なか）には三人（さんにん）が一緒（いっしょ）に入って（はいって）いますよ。
+写真（しゃしん）の中（なか）には三人（さんにん）が一緒（いっしょ）に入って（ハイッテ）いますよ。
 
 *Shashin no naka ni wa sannin ga issho ni haitte imasu yo.*
 

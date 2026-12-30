@@ -10,9 +10,9 @@
 
 *Genkan no tsukue ni kaban to mizu no botoru ga arimasu.*
 
-今日は（きょうは）外（そと）で歩きます（あるきます）から、水（みず）も持って（もって）行きます。（いきます）
+今日（きょう）は外（そと）で歩きます（あるきます）から、水（みず）も持って（もって）行きます。（いきます）
 
-*Kyōha soto de arukimasu kara, mizu mo motte ikimasu.*
+*Kyō wa soto de arukimasu kara, mizu mo motte ikimasu.*
 
 ## s02
 

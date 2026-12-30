@@ -24,9 +24,9 @@
 
 *Kaze de hana no ha ga ōkiku ugoite imasu.*
 
-今日は（きょうは）窓（まど）の外（そと）の風（かぜ）が強い（つよい）ですね。
+今日（きょう）は窓（まど）の外（そと）の風（かぜ）が強い（つよい）ですね。
 
-*Kyōha mado no soto no kaze ga tsuyoi desu ne.*
+*Kyō wa mado no soto no kaze ga tsuyoi desu ne.*
 
 ## s03
 
@@ -88,7 +88,7 @@
 
 壁（かべ）の前（まえ）では花（はな）の葉（ハ）は大きく（おおきく）動きません。（うごきません）
 
-*Kabe no mae deha hana no ha wa ōkiku ugokimasen.*
+*Kabe no mae de wa hana no ha wa ōkiku ugokimasen.*
 
 ベランダにはまだ風（かぜ）がありますが、壁（かべ）の前（まえ）の植木鉢（うえきばち）は倒れません。（たおれません）
 
@@ -100,7 +100,7 @@
 
 ## s08
 
-ミナは部屋（へや）の中（なか）に入って、（はいって）窓（まど）から花（はな）を見ます。（みます）
+ミナは部屋（へや）の中（なか）に入って、（ハイッテ）窓（まど）から花（はな）を見ます。（みます）
 
 *Mina wa heya no naka ni haitte, mado kara hana o mimasu.*
 

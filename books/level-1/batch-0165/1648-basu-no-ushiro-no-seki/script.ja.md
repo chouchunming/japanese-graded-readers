@@ -10,9 +10,9 @@
 
 *Yuki no ie no chikaku ni basu no kuru tokoro ga arimasu.*
 
-今日は（きょうは）バスに乗って（のって）友達（ともだち）の家（いえ）に行きます。（いきます）
+今日（きょう）はバスに乗って（のって）友達（ともだち）の家（いえ）に行きます。（いきます）
 
-*Kyōha basu ni notte tomodachi no ie ni ikimasu.*
+*Kyō wa basu ni notte tomodachi no ie ni ikimasu.*
 
 ## s02
 
@@ -108,6 +108,6 @@
 
 *Mae ni seki ga arimasen deshita ga, ushiro ni suwarimashita.*
 
-今日は（きょうは）バスで友達（ともだち）の家（いえ）の近く（ちかく）に来る（くる）ことができました。
+今日（きょう）はバスで友達（ともだち）の家（いえ）の近く（ちかく）に来る（くる）ことができました。
 
-*Kyōha basu de tomodachi no ie no chikaku ni kuru koto ga dekimashita.*
+*Kyō wa basu de tomodachi no ie no chikaku ni kuru koto ga dekimashita.*

@@ -6,7 +6,7 @@
 
 *Asa desu. Mina wa heya no naka ni hairimashita.*
 
-ミナは本（ほん）を一つ（ひとつ）持って（もって）います。椅子（いす）に座りたい（すわりたい）です。
+ミナは（ワ）本（ほん）を一つ（ひとつ）持って（もって）います。椅子（いす）に座りたい（すわりたい）です。
 
 *Mina wa hon o hitotsu motte imasu. Isu ni suwaritai desu.*
 
@@ -16,7 +16,7 @@
 
 ## s02
 
-でも、椅子（いす）の上（うえ）にムギがいます。ムギは寝て（ねて）います。
+でも、椅子（いす）の上（うえ）にムギがいます。ムギは（ワ）寝て（ねて）います。
 
 *Demo, isu no ue ni Mugi ga imasu. Mugi wa nete imasu.*
 

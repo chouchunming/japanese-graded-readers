@@ -24,7 +24,7 @@
 
 *Ken wa isu ni suwatte, mise no naka o mimasu.*
 
-まず、ここで話して（はなして）みましょう。
+まず、ここで話して（ハナシテ）みましょう。
 
 *Mazu, koko de hanashite mimashō.*
 
@@ -40,7 +40,7 @@
 
 ユキさん、ユキさん、ここでは聞こえません（きこえません）ね。
 
-*Yuki san, Yuki san, koko deha kikoemasen ne.*
+*Yuki san, Yuki san, koko de wa kikoemasen ne.*
 
 ## s04
 
@@ -90,7 +90,7 @@
 
 *Tsukue no ue ni futatsu no ocha ga kimashita.*
 
-ユキは明日（あした）の予定（よてい）をケンに話します。（はなします）
+ユキは明日（あした）の予定（よてい）をケンに話します。（ハナシマス）
 
 *Yuki wa ashita no yotei o Ken ni hanashimasu.*
 
@@ -104,7 +104,7 @@
 
 *Futari wa ocha o nominagara hanashimasu.*
 
-静か（しずか）な窓（まど）のそばで、たくさん話しました（はなしました）ね。お茶（おちゃ）もおいしかったです。
+静か（しずか）な窓（まど）のそばで、たくさん話しました（ハナシマシタ）ね。お茶（おちゃ）もおいしかったです。
 
 *Shizuka na mado no soba de, takusan hanashimashita ne. Ocha mo oishikatta desu.*
 

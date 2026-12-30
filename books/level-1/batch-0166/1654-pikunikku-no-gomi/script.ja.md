@@ -2,9 +2,9 @@
 
 ## s01
 
-お昼、（おひる）ケンは公園（こうえん）に来ました。（きました）今日は（きょうは）ピクニックです。
+お昼、（おひる）ケンは公園（こうえん）に来ました。（きました）今日（きょう）はピクニックです。
 
-*Ohiru, Ken wa kōen ni kimashita. Kyōha pikunikku desu.*
+*Ohiru, Ken wa kōen ni kimashita. Kyō wa pikunikku desu.*
 
 ケンは家（いえ）からパンとかばんを持って（もって）来ました。（きました）
 

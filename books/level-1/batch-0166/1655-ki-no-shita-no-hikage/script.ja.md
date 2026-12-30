@@ -2,13 +2,13 @@
 
 ## s01
 
-今日は（きょうは）いい日（ひ）です。ユキは公園（こうえん）に来ました。（きました）
+今日（きょう）はいい日（ひ）です。ユキは公園（こうえん）に来ました。（きました）
 
-*Kyōha ii hi desu. Yuki wa kōen ni kimashita.*
+*Kyō wa ii hi desu. Yuki wa kōen ni kimashita.*
 
-今日は（きょうは）朝（あさ）から暑い（あつい）ですが、少し（すこし）外（そと）を歩きたい（あるきたい）です。
+今日（きょう）は朝（あさ）から暑い（あつい）ですが、少し（すこし）外（そと）を歩きたい（あるきたい）です。
 
-*Kyōha asa kara atsui desu ga, sukoshi soto o arukitai desu.*
+*Kyō wa asa kara atsui desu ga, sukoshi soto o arukitai desu.*
 
 公園（こうえん）の木（き）を見ながら（みながら）ゆっくり歩きましょう。（あるきましょう）
 

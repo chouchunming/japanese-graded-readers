@@ -30,7 +30,7 @@
 
 ## s03
 
-大きい（おおきい）箱（はこ）の後ろ（うしろ）に椅子（いす）が一つ（ひとつ）ありました。
+大きい（おおきい）箱（ハコ）の後ろ（うしろ）に椅子（いす）が一つ（ひとつ）ありました。
 
 *Ōkii hako no ushiro ni isu ga hitotsu arimashita.*
 
@@ -108,6 +108,6 @@
 
 *Mō hitotsu no isu wa Mina no desu. Mina wa mō sugu kimasu.*
 
-二人（ふたり）で箱（はこ）を持って（もって）よかったですね。
+二人（ふたり）で箱（ハコ）を持って（もって）よかったですね。
 
 *Futari de hako o motte yokatta desu ne.*

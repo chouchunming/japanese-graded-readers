@@ -58,7 +58,7 @@
 
 ## s05
 
-店（みせ）に来ました。（きました）大きい（おおきい）箱（はこ）と小さい（ちいさい）箱（はこ）があります。
+店（みせ）に来ました。（きました）大きい（おおきい）箱（ハコ）と小さい（ちいさい）箱（はこ）があります。
 
 *Mise ni kimashita. Ōkii hako to chiisai hako ga arimasu.*
 
@@ -66,7 +66,7 @@
 
 *Ōkii aoi hako ni bin ga arimasu. Kiiroi hako ni futa ga arimasu.*
 
-瓶（びん）の箱（はこ）とふたの箱（はこ）がありますね。
+瓶（びん）の箱（はこ）とふたの箱（ハコ）がありますね。
 
 *Bin no hako to futa no hako ga arimasu ne.*
 
@@ -76,7 +76,7 @@
 
 *Mazu Mina wa bin o kaban no naka kara dashimashita.*
 
-瓶（びん）は青い（あおい）箱（はこ）に入れます。（いれます）ふたは入れません。（いれません）
+瓶（びん）は青い（あおい）箱（はこ）に入れます。（いれます）ふたは（ワ）入れません。（いれません）
 
 *Bin wa aoi hako ni iremasu. Futa wa iremasen.*
 
@@ -94,7 +94,7 @@
 
 *Futa wa chiisai kiiroi hako ni iremasu.*
 
-今、（いま）瓶（びん）とふたは二つ（ふたつ）の箱（はこ）の中（なか）にあります。
+今、（いま）瓶（びん）とふたは二つ（ふたつ）の箱（ハコ）の中（なか）にあります。
 
 *Ima, bin to futa wa futatsu no hako no naka ni arimasu.*
 

@@ -64,7 +64,7 @@
 
 駅（えき）までは少し（すこし）遠く（とおく）なりましたが、橋（はし）が近く（ちかく）なりました。
 
-*Eki madeha sukoshi tōku narimashita ga, hashi ga chikaku narimashita.*
+*Eki made wa sukoshi tōku narimashita ga, hashi ga chikaku narimashita.*
 
 この道（みち）から橋（はし）まで行きます（いきます）ね。
 

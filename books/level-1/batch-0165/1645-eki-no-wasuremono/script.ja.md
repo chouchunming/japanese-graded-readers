@@ -2,9 +2,9 @@
 
 ## s01
 
-朝、（あさ）ユキは駅（えき）に来ました。（きました）今日は（きょうは）電車（でんしゃ）に乗ります。（のります）
+朝、（あさ）ユキは駅（えき）に来ました。（きました）今日（きょう）は電車（でんしゃ）に乗ります。（のります）
 
-*Asa, Yuki wa eki ni kimashita. Kyōha densha ni norimasu.*
+*Asa, Yuki wa eki ni kimashita. Kyō wa densha ni norimasu.*
 
 まだ電車（でんしゃ）は来ません。（きません）ユキは駅（えき）の中（なか）を見ました。（みました）
 

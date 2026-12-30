@@ -90,7 +90,7 @@
 
 *Saigo ni, onigiri o hitotsu bentō no hako ni iremasu.*
 
-箱（はこ）のふたを閉めて、（しめて）かばんの中（なか）に入れます。（いれます）
+箱（ハコ）のふたを閉めて、（しめて）かばんの中（なか）に入れます。（いれます）
 
 *Hako no futa o shimete, kaban no naka ni iremasu.*
 
@@ -104,7 +104,7 @@
 
 *Hiru ni natte, Ken wa kōen no isu ni suwarimasu.*
 
-箱（はこ）の中（なか）のおにぎりはきれいです。
+箱（ハコ）の中（なか）のおにぎりはきれいです。
 
 *Hako no naka no onigiri wa kirei desu.*
 

@@ -68,7 +68,7 @@
 
 では、椅子（いす）の後ろ（うしろ）を見ましょう。（みましょう）
 
-*Deha, isu no ushiro o mimashō.*
+*De wa, isu no ushiro o mimashō.*
 
 ## s06
 

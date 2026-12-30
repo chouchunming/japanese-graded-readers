@@ -52,9 +52,9 @@
 
 *Naka ni isu ga arimasu. Hito ga yasumu koto ga dekimasu.*
 
-雨（あめ）ですから、今日は（きょうは）この中（なか）で休みましょう。（やすみましょう）
+雨（あめ）ですから、今日（きょう）はこの中（なか）で休みましょう。（やすみましょう）
 
-*Ame desu kara, kyōha kono naka de yasumimashō.*
+*Ame desu kara, kyō wa kono naka de yasumimashō.*
 
 ## s05
 
@@ -94,9 +94,9 @@
 
 *Mado no soto ni yama ga kirei ni miemasu.*
 
-今日は（きょうは）大きい（おおきい）窓（まど）のそばで休んで（やすんで）よかったですね。
+今日（きょう）は大きい（おおきい）窓（まど）のそばで休んで（やすんで）よかったですね。
 
-*Kyōha ōkii mado no soba de yasunde yokatta desu ne.*
+*Kyō wa ōkii mado no soba de yasunde yokatta desu ne.*
 
 ## s08
 
@@ -104,9 +104,9 @@
 
 *Ken wa yama o mite, isu kara tachimashita.*
 
-今日は（きょうは）山（やま）の道（みち）を歩きません（あるきません）でしたが、山（やま）を見る（みる）ことができました。
+今日（きょう）は山（やま）の道（みち）を歩きません（あるきません）でしたが、山（やま）を見る（みる）ことができました。
 
-*Kyōha yama no michi o arukimasen deshita ga, yama o miru koto ga dekimashita.*
+*Kyō wa yama no michi o arukimasen deshita ga, yama o miru koto ga dekimashita.*
 
 次（つぎ）のいい日（ひ）に山（やま）の道（みち）を歩きたい（あるきたい）です。
 

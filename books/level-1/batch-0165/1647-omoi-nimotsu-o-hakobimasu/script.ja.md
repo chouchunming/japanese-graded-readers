@@ -94,7 +94,7 @@
 
 *Sono hito wa waraimashita. Ken mo waraimashita.*
 
-これで家（いえ）の中（なか）に入る（はいる）ことができますね。
+これで家（いえ）の中（なか）に入る（ハイル）ことができますね。
 
 *Kore de ie no naka ni hairu koto ga dekimasu ne.*
 
@@ -108,6 +108,6 @@
 
 *Nimotsu wa omokatta desu ga, chikaku no ie deshita.*
 
-今日は（きょうは）家（いえ）の近く（ちかく）の人（ひと）を手伝う（てつだう）ことができました。
+今日（きょう）は家（いえ）の近く（ちかく）の人（ひと）を手伝う（てつだう）ことができました。
 
-*Kyōha ie no chikaku no hito o tetsudau koto ga dekimashita.*
+*Kyō wa ie no chikaku no hito o tetsudau koto ga dekimashita.*

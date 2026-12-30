@@ -44,7 +44,7 @@
 
 ## s04
 
-ミナは庭（にわ）から土（つち）が入った（はいった）袋（ふくろ）を持って（もって）来ました。（きました）
+ミナは（ワ）庭（にわ）から土（つち）が入った（はいった）袋（ふくろ）を持って（もって）来ました。（きました）
 
 *Mina wa niwa kara tsuchi ga haitta fukuro o motte kimashita.*
 
@@ -104,9 +104,9 @@
 
 *Chiisai hana no hachi o akarui niwa no tsukue no ue ni okimashita.*
 
-今日は（きょうは）種（しゅ）を土（つち）に植えました。（うえました）花（はな）はまだありません。
+今日（きょう）は（ワ）種（しゅ）を土（つち）に植えました。（うえました）花（はな）はまだありません。
 
-*Kyōha shu o tsuchi ni uemashita. Hana wa mada arimasen.*
+*Kyō wa shu o tsuchi ni uemashita. Hana wa mada arimasen.*
 
 ミナは赤い（あかい）花（はな）ができる日（ひ）まで待ちます。（まちます）
 

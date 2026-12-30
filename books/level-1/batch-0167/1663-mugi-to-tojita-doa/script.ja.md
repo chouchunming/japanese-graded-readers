@@ -10,7 +10,7 @@
 
 *Mugi wa Mina no ie ni iru chiisai neko desu.*
 
-ムギは部屋（へや）に入って、（はいって）ミナのそばへ行きたい（いきたい）です。
+ムギは部屋（へや）に入って、（ハイッテ）ミナのそばへ行きたい（いきたい）です。
 
 *Mugi wa heya ni haitte, Mina no soba e ikitai desu.*
 
@@ -100,7 +100,7 @@
 
 ## s08
 
-部屋（へや）のソファのそばでムギは寝ています。（ねています）
+部屋（へや）のソファのそばでムギは（ワ）寝ています。（ねています）
 
 *Heya no sofa no soba de Mugi wa neteimasu.*
 

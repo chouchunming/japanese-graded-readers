@@ -76,7 +76,7 @@
 
 *Ima, mado no soba ni chiisai pinku no hana ga arimasu.*
 
-窓（まど）の外（そと）には庭（にわ）があります。部屋（へや）の中（なか）も明るい（あかるい）です。
+窓（まど）の外（そと）には（ワ）庭（にわ）があります。部屋（へや）の中（なか）も明るい（あかるい）です。
 
 *Mado no soto ni wa niwa ga arimasu. Heya no naka mo akarui desu.*
 
@@ -96,7 +96,7 @@
 
 明るい（あかるい）窓（まど）のそばで花（はな）を見る（みる）のはいいですね。
 
-*Akarui mado no soba de hana o miru noha ii desu ne.*
+*Akarui mado no soba de hana o miru no wa ii desu ne.*
 
 ## s08
 

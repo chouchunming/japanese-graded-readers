@@ -6,9 +6,9 @@
 
 *Ohiru, Ken wa ie no chikaku no shijō ni kimashita.*
 
-今日は（きょうは）家（いえ）で三つ（みっつ）のりんごを食べたい（たべたい）です。
+今日（きょう）は家（いえ）で三つ（みっつ）のりんごを食べたい（たべたい）です。
 
-*Kyōha ie de mittsu no ringo o tabetai desu.*
+*Kyō wa ie de mittsu no ringo o tabetai desu.*
 
 市場（しじょう）で赤い（あかい）りんごを買いましょう。（かいましょう）
 
@@ -40,7 +40,7 @@
 
 では、三つ（みっつ）ください。
 
-*Deha, mittsu kudasai.*
+*De wa, mittsu kudasai.*
 
 ## s04
 
@@ -58,13 +58,13 @@
 
 ## s05
 
-ケンは店（みせ）の人（ひと）に話しました。（はなしました）
+ケンは店（みせ）の人（ひと）に話しました。（ハナシマシタ）
 
 *Ken wa mise no hito ni hanashimashita.*
 
-今日は（きょうは）二百円（にひゃくえん）ですから、りんごを二つ（ふたつ）ください。
+今日（きょう）は二百円（にひゃくえん）ですから、りんごを二つ（ふたつ）ください。
 
-*Kyōha nihyakuen desu kara, ringo o futatsu kudasai.*
+*Kyō wa nihyakuen desu kara, ringo o futatsu kudasai.*
 
 店（みせ）の人（ひと）は三つ（みっつ）のりんごから一つ（ひとつ）取りました。（とりました）
 
@@ -90,9 +90,9 @@
 
 *Ken wa futatsu no ringo o motte shijō kara demashita.*
 
-今日は（きょうは）お金（おかね）が少ない（すくない）ですから、三つ（みっつ）買う（かう）ことができませんでした。
+今日（きょう）はお金（おかね）が少ない（すくない）ですから、三つ（みっつ）買う（かう）ことができませんでした。
 
-*Kyōha okane ga sukunai desu kara, mittsu kau koto ga dekimasen deshita.*
+*Kyō wa okane ga sukunai desu kara, mittsu kau koto ga dekimasen deshita.*
 
 でも、二つ（ふたつ）買う（かう）ことができましたよ。
 
@@ -108,6 +108,6 @@
 
 *Akai ringo ga futatsu arimasu. Kore kara tabemasu.*
 
-今日は（きょうは）二つ（ふたつ）のりんごです。明日（あす）も市場（しじょう）に行きます。（いきます）
+今日（きょう）は二つ（ふたつ）のりんごです。明日（あす）も市場（しじょう）に行きます。（いきます）
 
-*Kyōha futatsu no ringo desu. Asu mo shijō ni ikimasu.*
+*Kyō wa futatsu no ringo desu. Asu mo shijō ni ikimasu.*

@@ -6,9 +6,9 @@
 
 *Asa, Yuki wa kōen no chiisai ike made kimashita.*
 
-今日は（きょうは）池（いけ）のそばできれいな写真（しゃしん）を撮りたい（とりたい）です。
+今日（きょう）は池（いけ）のそばできれいな写真（しゃしん）を撮りたい（とりたい）です。
 
-*Kyōha ike no soba de kirei na shashin o toritai desu.*
+*Kyō wa ike no soba de kirei na shashin o toritai desu.*
 
 ユキは小さい（ちいさい）カメラを持って（もって）います。
 
@@ -62,7 +62,7 @@
 
 *Yuki wa hana no soba no michi o sukoshi arukimashita.*
 
-今（いま）はユキの後ろ（うしろ）から花（はな）に光（ひかり）が来ます。（きます）
+今（いま）はユキの後ろ（うしろ）から花（ハナ）に光（ひかり）が来ます。（きます）
 
 *Ima wa Yuki no ushiro kara hana ni hikari ga kimasu.*
 

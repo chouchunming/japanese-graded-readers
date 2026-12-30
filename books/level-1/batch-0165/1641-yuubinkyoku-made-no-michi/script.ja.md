@@ -4,7 +4,7 @@
 
 朝、（あさ）ケンは家（いえ）で友達（ともだち）への手紙（てがみ）を書きました。（かきました）
 
-*Asa, Ken wa ie de tomodachi heno tegami o kakimashita.*
+*Asa, Ken wa ie de tomodachi e no tegami o kakimashita.*
 
 今日（きょう）はこの手紙（てがみ）を郵便局（ゆうびんきょく）に持って（もって）行きます。（いきます）
 
@@ -104,9 +104,9 @@
 
 *Ken wa tegami o dashite, ie ni kaerimasu.*
 
-今日は（きょうは）家（いえ）の近く（ちかく）の道（みち）から行く（いく）ことができませんでした。
+今日（きょう）は家（いえ）の近く（ちかく）の道（みち）から行く（いく）ことができませんでした。
 
-*Kyōha ie no chikaku no michi kara iku koto ga dekimasen deshita.*
+*Kyō wa ie no chikaku no michi kara iku koto ga dekimasen deshita.*
 
 でも、もう一つ（ひとつ）の道（みち）から郵便局（ゆうびんきょく）に行く（いく）ことができました。
 

@@ -4,7 +4,7 @@
 
 お昼（おひる）です。ユキは友達（ともだち）への手紙（てがみ）を書きたい（かきたい）です。
 
-*Ohiru desu. Yuki wa tomodachi heno tegami o kakitai desu.*
+*Ohiru desu. Yuki wa tomodachi e no tegami o kakitai desu.*
 
 ユキは小さい（ちいさい）カードを友達（ともだち）にあげたいです。
 
@@ -52,7 +52,7 @@
 
 *Kono midori no hon wa kinō no asa ni yomimashita.*
 
-本（ほん）の上（うえ）に何（なん）もありません。ユキは本（ほん）を開きます。（ひらきます）
+本（ほん）の上（うえ）に何（なん）もありません。ユキは（ワ）本（ほん）を開きます。（ひらきます）
 
 *Hon no ue ni nan mo arimasen. Yuki wa hon o hirakimasu.*
 

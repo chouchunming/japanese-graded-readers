@@ -10,9 +10,9 @@
 
 *Mina to Ken to Yuki wa sannin de bangohan o tabetai desu.*
 
-今日は（きょうは）家（いえ）で三人（さんにん）のご飯（ごはん）を作りましょう。（つくりましょう）
+今日（きょう）は家（いえ）で三人（さんにん）のご飯（ごはん）を作りましょう。（つくりましょう）
 
-*Kyōha ie de sannin no gohan o tsukurimashō.*
+*Kyō wa ie de sannin no gohan o tsukurimashō.*
 
 ## s02
 
@@ -36,7 +36,7 @@
 
 では、店（みせ）で米（こめ）を買って（かって）来て（きて）ください。
 
-*Deha, mise de kome o katte kite kudasai.*
+*De wa, mise de kome o katte kite kudasai.*
 
 ケンはかばんを持って（もって）家（いえ）の外（そと）に出ました。（でました）
 
@@ -94,9 +94,9 @@
 
 *Sannin no shiroi gohan to yasai desu.*
 
-今日は（きょうは）米（こめ）がありませんでしたが、もう大丈夫（だいじょうぶ）ですね。
+今日（きょう）は米（こめ）がありませんでしたが、もう大丈夫（だいじょうぶ）ですね。
 
-*Kyōha kome ga arimasen deshita ga, mō daijōbu desu ne.*
+*Kyō wa kome ga arimasen deshita ga, mō daijōbu desu ne.*
 
 ## s08
 
