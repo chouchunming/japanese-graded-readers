@@ -80,7 +80,7 @@
 
 *Kyō wa kono hitotsu no pan dake o kaimasu.*
 
-ケンは買った（かった）パンをかばんの中（なか）に入れます。（いれます）
+ケンは（ワ）買った（かった）パンをかばんの中（なか）に入れます。（いれます）
 
 *Ken wa katta pan o kaban no naka ni iremasu.*
 
