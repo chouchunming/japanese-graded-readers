@@ -80,7 +80,7 @@
 
 *Yuki wa tēpu de yabureta kami o naoshimasu.*
 
-これで紙（かみ）は一枚（いちまい）になりましたね。
+これで紙（かみ）は（ワ）一枚（いちまい）になりましたね。
 
 *Kore de kami wa ichimai ni narimashita ne.*
 
