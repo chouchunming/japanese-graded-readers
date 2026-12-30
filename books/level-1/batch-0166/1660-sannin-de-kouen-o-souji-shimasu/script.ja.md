@@ -16,13 +16,13 @@
 
 ## s02
 
-長い（ながい）椅子（いす）の前（まえ）に茶色い（ちゃいろい）葉（は）がたくさんあります。
+長い（ながい）椅子（いす）の前（まえ）に茶色い（ちゃいろい）葉（ハ）がたくさんあります。
 
-*Nagai isu no mae ni chairoi wa ga takusan arimasu.*
+*Nagai isu no mae ni chairoi ha ga takusan arimasu.*
 
-ここに葉（は）が多い（おおい）ですね。椅子（いす）の前（まえ）がきれいではありません。
+ここに葉（ハ）が多い（おおい）ですね。椅子（いす）の前（まえ）がきれいではありません。
 
-*Koko ni wa ga ōi desu ne. Isu no mae ga kirei de wa arimasen.*
+*Koko ni ha ga ōi desu ne. Isu no mae ga kirei de wa arimasen.*
 
 三人（さんにん）は椅子（いす）の前（まえ）を見ました。（みました）
 
@@ -30,9 +30,9 @@
 
 ## s03
 
-この葉（は）をそうじしてから、椅子（いす）に座りましょう。（すわりましょう）
+この葉（ハ）をそうじしてから、椅子（いす）に座りましょう。（すわりましょう）
 
-*Kono wa o sōji shite kara, isu ni suwarimashō.*
+*Kono ha o sōji shite kara, isu ni suwarimashō.*
 
 公園（こうえん）の近く（ちかく）に小さい（ちいさい）家（いえ）があります。
 
@@ -48,9 +48,9 @@
 
 *Ken wa kōen no hito ga iru tokoro ni kimashita.*
 
-椅子（いす）の前（まえ）に葉（は）が多い（おおい）です。ほうきを使って（つかって）いいですか。
+椅子（いす）の前（まえ）に葉（ハ）が多い（おおい）です。ほうきを使って（つかって）いいですか。
 
-*Isu no mae ni wa ga ōi desu. Hōki o tsukatte ii desu ka.*
+*Isu no mae ni ha ga ōi desu. Hōki o tsukatte ii desu ka.*
 
 公園（こうえん）の人（ひと）はケンにほうきを渡しました。（わたしました）
 
@@ -58,9 +58,9 @@
 
 ## s05
 
-ケンはほうきで椅子（いす）の前（まえ）の葉（は）をそうじします。
+ケンはほうきで椅子（いす）の前（まえ）の葉（ハ）をそうじします。
 
-*Ken wa hōki de isu no mae no wa o sōji shimasu.*
+*Ken wa hōki de isu no mae no ha o sōji shimasu.*
 
 ユキとミナもケンと一緒（いっしょ）にそうじをします。
 
@@ -72,17 +72,17 @@
 
 ## s06
 
-葉（は）は一つ（ひとつ）の袋（ふくろ）の中（なか）に入りました。（はいりました）
+葉（ハ）は一つ（ひとつ）の袋（ふくろ）の中（なか）に入りました。（はいりました）
 
-*Wa wa hitotsu no fukuro no naka ni hairimashita.*
+*Ha wa hitotsu no fukuro no naka ni hairimashita.*
 
-今日は（きょうは）葉（は）が多い（おおい）ですが、三人（さんにん）でできましたね。
+今日（きょう）は葉（ハ）が多い（おおい）ですが、三人（さんにん）でできましたね。
 
-*Kyōha wa ga ōi desu ga, sannin de dekimashita ne.*
+*Kyō wa ha ga ōi desu ga, sannin de dekimashita ne.*
 
-椅子（いす）の前（まえ）に葉（は）が少なく（すくなく）なりました。
+椅子（いす）の前（まえ）に葉（ハ）が少なく（すくなく）なりました。
 
-*Isu no mae ni wa ga sukunaku narimashita.*
+*Isu no mae ni ha ga sukunaku narimashita.*
 
 ## s07
 
