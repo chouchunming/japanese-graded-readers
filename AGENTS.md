@@ -54,6 +54,8 @@ to another language.
   romaji aligned below Japanese. Check the actual prepared and decoded frames before accepting
   any new Level Start compilation, including resumed production. Reuse only guided frames
   that satisfy this requirement.
+- Compare repeated target words in story spans with their vocabulary readings and romaji in context.
+  Keep the same reading for the same meaning and review genuine alternate readings separately.
 - After adding or updating books, export the affected batch and regenerate `books/README.md` and
   the numbered indexes with `uv run python scripts/update_book_index.py`.
 

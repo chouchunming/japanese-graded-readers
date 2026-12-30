@@ -67,7 +67,8 @@ pronunciation aids in prepared and decoded frames before accepting a new compila
 Before encoding, compare each speech engine query with the reviewed phonetic
 reading in both story passes and vocabulary. In Japanese, explicitly verify
 particle readings (は, へ, を), lexical は and counters. Correct mismatches and
-retain the corrected query and audio checksums. Adapt these checks to the
+retain the corrected query and audio checksums. Use the [narration audit script](../scripts/audit_narration_moras.py)
+with the prepared compilation-inputs directory and the inclusive book range. Adapt these checks to the
 target language when reusing the workflow.
 In the Japanese production profile, the `ことば` / `kotoba` vocabulary introduction
 lasts two seconds. Verify the cue duration when assembling a compilation.
