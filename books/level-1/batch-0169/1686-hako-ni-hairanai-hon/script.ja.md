@@ -94,7 +94,7 @@
 
 *Kono hako ni wa chiisai hon nara hairimasu.*
 
-大きい（おおきい）本（ほん）は棚（たな）に、小さい（ちいさい）本（ほん）は箱（ハこ）の中（なか）に置きます。（おきます）
+大きい（おおきい）本（ほん）は（ワ）棚（たな）に、小さい（ちいさい）本（ほん）は箱（ハこ）の中（なか）に置きます。（おきます）
 
 *Ōkii hon wa tana ni, chiisai hon wa hako no naka ni okimasu.*
 
