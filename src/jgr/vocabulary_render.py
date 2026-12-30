@@ -8,7 +8,12 @@ from typing import Literal
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
-from jgr.alignment_render import AlignmentFonts, draw_alignment_spans, layout_alignment_spans
+from jgr.alignment_render import (
+    AlignmentFonts,
+    draw_alignment_spans,
+    fit_alignment_fonts,
+    layout_alignment_spans,
+)
 from jgr.manifest import sha256_file
 from jgr.media_config import FontBundle, VideoProfile
 from jgr.models import VocabularySpec
@@ -194,18 +199,24 @@ def render_vocabulary_card(
     )
     visible_text = [label, item.surface, item.reading]
     if item.spans:
-        alignment_fonts = AlignmentFonts(
-            reading=reading_font,
-            japanese=surface_font,
-            romaji=romaji_font,
-        )
         alignment_start_x = left_width + 64
+        alignment_max_width = profile.width - profile.text_safe_margin - alignment_start_x
+        alignment_fonts = fit_alignment_fonts(
+            item.spans,
+            fonts=AlignmentFonts(
+                reading=reading_font,
+                japanese=surface_font,
+                romaji=romaji_font,
+            ),
+            max_width=alignment_max_width,
+            unit_gap=_ALIGNMENT_UNIT_GAP,
+        )
         alignment_layout = layout_alignment_spans(
             item.spans,
             fonts=alignment_fonts,
             start_x=alignment_start_x,
             start_y=_ALIGNMENT_TOP,
-            max_width=profile.width - profile.text_safe_margin - alignment_start_x,
+            max_width=alignment_max_width,
             unit_gap=_ALIGNMENT_UNIT_GAP,
             word_gap=_ALIGNMENT_WORD_GAP,
             reading_gap=_ALIGNMENT_READING_GAP,

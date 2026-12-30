@@ -94,6 +94,31 @@ def _word_groups(
     return tuple(groups)
 
 
+def fit_alignment_fonts(
+    spans: Sequence[AlignmentUnit],
+    *,
+    fonts: AlignmentFonts,
+    max_width: float,
+    unit_gap: float,
+) -> AlignmentFonts:
+    """Reduce all three font sizes together when a word cannot fit the panel."""
+    if max_width <= 0:
+        raise ValueError("max_width must be positive")
+    while True:
+        widest = max((group.width for group in _word_groups(spans, fonts, unit_gap)), default=0)
+        if widest <= max_width:
+            return fonts
+        size = fonts.japanese.size
+        if size <= 1:
+            raise ValueError("Alignment word group exceeds the available width")
+        scale = min(max_width / widest, (size - 1) / size)
+        fonts = AlignmentFonts(
+            reading=fonts.reading.font_variant(size=max(1, int(fonts.reading.size * scale))),
+            japanese=fonts.japanese.font_variant(size=max(1, int(size * scale))),
+            romaji=fonts.romaji.font_variant(size=max(1, int(fonts.romaji.size * scale))),
+        )
+
+
 def _wrap_groups(
     groups: Sequence[_WordGroup],
     *,

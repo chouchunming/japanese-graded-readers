@@ -189,6 +189,55 @@ def test_schema_three_vocabulary_prompt_centres_three_rows_per_unit(
     assert prompt.text_bounds[3] <= profile.text_panel_bottom
 
 
+def test_long_single_alignment_word_fits_vocabulary_safe_panel(tmp_path: Path) -> None:
+    renderer = _renderer_module().render_vocabulary_card
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    bundle = FontBundle.from_project_root(PROJECT_ROOT)
+    item = VocabularySpec.model_validate(
+        {
+            "surface": "持って行きます",
+            "reading": "もっていきます",
+            "romaji": "motteikimasu",
+            "spans": [
+                {"text": "持って行きます", "reading": "もっていきます", "romaji": "motteikimasu"}
+            ],
+            "lemma": "持って行く",
+            "translation_zh_tw": "帶去",
+            "scene_id": "s05",
+        }
+    )
+    source = tmp_path / "source.png"
+    Image.new("RGB", (1920, 1080), "#89A9C2").save(source)
+
+    prompt, reveal = [
+        renderer(
+            item,
+            state=state,
+            index=5,
+            total=5,
+            illustration_path=source,
+            output_path=tmp_path / f"{state}.png",
+            font_bundle=bundle,
+            profile=profile,
+            level="1A",
+        )
+        for state in ("prompt", "reveal")
+    ]
+    assert {item.surface, item.reading, item.romaji} <= set(prompt.visible_text)
+    assert item.translation_zh_tw in reveal.visible_text
+    for card in (prompt, reveal):
+        left, top, right, bottom = card.text_bounds
+        assert left >= round(profile.width * 0.58)
+        assert top >= 0
+        assert right <= profile.width - profile.text_safe_margin
+        assert bottom <= profile.text_panel_bottom
+
+    with Image.open(prompt.path) as prompt_image, Image.open(reveal.path) as reveal_image:
+        region = (0, 0, profile.width, 735)
+        difference = ImageChops.difference(prompt_image.crop(region), reveal_image.crop(region))
+        assert difference.getbbox() is None
+
+
 def test_schema_three_vocabulary_reveal_reuses_identical_alignment_block(
     tmp_path: Path,
 ) -> None:
