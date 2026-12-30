@@ -62,7 +62,7 @@
 
 *Ken wa mise no hito ni hanashimashita.*
 
-今日（きょう）は二百円（にひゃくえん）ですから、りんごを二つ（ふたつ）ください。
+今日（きょう）は（ワ）二百円（にひゃくえん）ですから、りんごを二つ（ふたつ）ください。
 
 *Kyō wa nihyakuen desu kara, ringo o futatsu kudasai.*
 
