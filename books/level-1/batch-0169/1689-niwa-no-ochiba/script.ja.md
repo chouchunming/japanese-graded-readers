@@ -16,7 +16,7 @@
 
 ## s02
 
-葉（は）がたくさん道（みち）の上（うえ）にあります。
+葉（ハ）がたくさん道（みち）の上（うえ）にあります。
 
 *Ha ga takusan michi no ue ni arimasu.*
 
@@ -24,7 +24,7 @@
 
 *Kinō wa kono michi wa mada kirei deshita.*
 
-まず道（みち）の葉（は）を片づけて（かたづけて）から行きましょう。（いきましょう）
+まず道（みち）の葉（ハ）を片づけて（かたづけて）から行きましょう。（いきましょう）
 
 *Mazu michi no ha o katazukete kara ikimashō.*
 
@@ -44,7 +44,7 @@
 
 ## s04
 
-まず道（みち）の上（うえ）の葉（は）を一つ（ひとつ）のところに掃きます。（はきます）
+まず道（みち）の上（うえ）の葉（ハ）を一つ（ひとつ）のところに掃きます。（はきます）
 
 *Mazu michi no ue no ha o hitotsu no tokoro ni hakimasu.*
 
@@ -52,7 +52,7 @@
 
 *Ken wa hōki o tsukatte yukkuri hakimasu.*
 
-道（みち）の葉（は）は小さい（ちいさい）山（やま）になりました。
+道（みち）の葉（ハ）は小さい（ちいさい）山（やま）になりました。
 
 *Michi no ha wa chiisai yama ni narimashita.*
 
@@ -62,31 +62,31 @@
 
 *Tsugi ni chiritori o michi no ue ni okimasu.*
 
-ほうきで葉（は）をちりとりの中（なか）に入れます。（いれます）
+ほうきで葉（ハ）をちりとりの中（なか）に入れます。（いれます）
 
 *Hōki de ha o chiritori no naka ni iremasu.*
 
-これで葉（は）を持って（もって）行く（いく）ことができます。
+これで葉（ハ）を持って（もって）行く（いく）ことができます。
 
 *Kore de ha o motte iku koto ga dekimasu.*
 
 ## s06
 
-ちりとりの中（なか）には茶色（ちゃいろ）の葉（は）があります。
+ちりとりの中（なか）には茶色（ちゃいろ）の葉（ハ）があります。
 
 *Chiritori no naka ni wa chairo no ha ga arimasu.*
 
-道（みち）の上（うえ）には葉（は）がもうありません。
+道（みち）の上（うえ）には葉（ハ）がもうありません。
 
 *Michi no ue ni wa ha ga mō arimasen.*
 
-ケンはちりとりを庭（にわ）の大きい（おおきい）箱（はこ）の前（まえ）に持って（もって）行きます。（いきます）
+ケンはちりとりを庭（にわ）の大きい（おおきい）箱（ハコ）の前（まえ）に持って（もって）行きます。（いきます）
 
 *Ken wa chiritori o niwa no ōkii hako no mae ni motte ikimasu.*
 
 ## s07
 
-葉（は）を庭（にわ）の箱（はこ）の中（なか）に入れます。（いれます）
+葉（ハ）を庭（にわ）の箱（ハコ）の中（なか）に入れます。（いれます）
 
 *Ha o niwa no hako no naka ni iremasu.*
 
@@ -104,7 +104,7 @@
 
 *Ken wa niwa no michi o aruite ie no soto e ikimasu.*
 
-道（みち）の上（うえ）には葉（は）がありませんから、歩く（あるく）ことができます。
+道（みち）の上（うえ）には葉（ハ）がありませんから、歩く（あるく）ことができます。
 
 *Michi no ue ni wa ha ga arimasen kara, aruku koto ga dekimasu.*
 

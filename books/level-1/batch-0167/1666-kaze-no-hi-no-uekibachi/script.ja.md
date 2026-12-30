@@ -20,7 +20,7 @@
 
 *Kyō wa soto kara tsuyoi kaze ga haitte kimasu.*
 
-風（かぜ）で花（はな）の葉（は）が大きく（おおきく）動いて（うごいて）います。
+風（かぜ）で花（はな）の葉（ハ）が大きく（おおきく）動いて（うごいて）います。
 
 *Kaze de hana no ha ga ōkiku ugoite imasu.*
 
@@ -86,7 +86,7 @@
 
 ## s07
 
-壁（かべ）の前（まえ）では花（はな）の葉（は）は大きく（おおきく）動きません。（うごきません）
+壁（かべ）の前（まえ）では花（はな）の葉（ハ）は大きく（おおきく）動きません。（うごきません）
 
 *Kabe no mae deha hana no ha wa ōkiku ugokimasen.*
 

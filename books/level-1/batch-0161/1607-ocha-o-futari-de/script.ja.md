@@ -62,9 +62,9 @@
 
 *Ken wa kyūsu o motte daidokoro e ikimashita.*
 
-急須（きゅうす）の中（なか）に新しい（あたらしい）お茶（おちゃ）の葉（は）を入れます。（いれます）
+急須（きゅうす）の中（なか）に新しい（あたらしい）お茶（おちゃ）の葉（ハ）を入れます。（いれます）
 
-*Kyūsu no naka ni atarashii ocha no wa o iremasu.*
+*Kyūsu no naka ni atarashii ocha no ha o iremasu.*
 
 これで温かい（あたたかい）お茶（おちゃ）を作りたい（つくりたい）です。
 
