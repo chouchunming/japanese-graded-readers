@@ -73,6 +73,16 @@ target language when reusing the workflow.
 In the Japanese production profile, the `ことば` / `kotoba` vocabulary introduction
 lasts two seconds. Verify the cue duration when assembling a compilation.
 
+After a compilation's YouTube video, both caption tracks and thumbnail are verified and its current
+book sources, compilation records and full-size illustration archives are confirmed on GitHub,
+Vincent's local workflow runs [retire_completed_media.py](../scripts/retire_completed_media.py)
+with `--apply`. It deletes the completed package's local video, per-book image and audio files,
+rendered panels and eligible staging ZIP copies. The default mode reports candidates without
+removing files. Retain canonical Git content, subtitles, thumbnails, chapters and checksum records.
+If a later correction needs an illustration, retrieve the exact full-size WebP master from the
+archive URL and SHA-256 in the book's `images/illustrations.json`; regenerate narration from the
+reviewed source and retained speech-query records.
+
 ## Write and review one pilot
 
 1. **Define the first level.** Record the target locale, learner age and prior

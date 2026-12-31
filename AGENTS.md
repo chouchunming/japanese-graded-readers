@@ -37,6 +37,13 @@ to another language.
   Verify the target channel and the authorized visibility by remote read-back.
 - When the YouTube daily quota stops the requested uploads, keep the remaining videos, captions,
   and thumbnails on the upload schedule and begin the next requested production batch immediately.
+- After a compilation's YouTube video, both caption tracks and thumbnail have been verified, and
+  its current books, compilation records and full-size illustration archives are confirmed on GitHub
+  `main`, automatically retire its local MP4, book-specific source and rendered images, audio files
+  and superseded media caches. Run `scripts/retire_completed_media.py --apply` after each upload run
+  and after a GitHub backup completes for an already uploaded group. Preserve tracked book previews,
+  subtitles, thumbnails, chapter files, source and query records, and retirement receipts. Defer
+  any unverified, changed, or review-held package. Do not wait for the scheduled public release.
 - Preserve unrelated user changes. Never overwrite a different-hash artifact or use destructive
   Git commands to clear work that is not yours.
 
