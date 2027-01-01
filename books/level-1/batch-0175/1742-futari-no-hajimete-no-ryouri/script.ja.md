@@ -66,7 +66,7 @@
 
 *Tsugi no asa, Yuki wa tamago o futatsu motte Mina no ie ni kimashita. Mina wa atatakai pan o futatsu tsukurimashita.*
 
-昨日（きのう）二人（ふたり）で話した（はなした）朝（あさ）ご飯（ごはん）ですね。卵（たまご）もパンもある朝（あさ）ご飯（ごはん）になりました。
+昨日（きのう）二人（ふたり）で話した（ハナシタ）朝（あさ）ご飯（ごはん）ですね。卵（たまご）もパンもある朝（あさ）ご飯（ごはん）になりました。
 
 *Kinō futari de hanashita asa gohan desu ne. Tamago mo pan mo aru asa gohan ni narimashita.*
 

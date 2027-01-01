@@ -46,7 +46,7 @@
 
 *Yasai no sūpu wa watashi mo mae ni tsukutta koto ga arimasu. Kinō wa sūpu o tsukurimasen deshita.*
 
-では、（ワ）ミナさんは（ワ）昨日（きのう）の晩（ばん）ご飯（ごはん）に何（なん）を食べました（たべました）か。今日（きょう）は（ワ）三人（さんにん）で話す（はなす）ことができますね。
+では、（ワ）ミナさんは（ワ）昨日（きのう）の晩（ばん）ご飯（ごはん）に何（なん）を食べました（たべました）か。今日（きょう）は（ワ）三人（さんにん）で話す（ハナス）ことができますね。
 
 *De wa, Mina san wa kinō no ban gohan ni nan o tabemashita ka. Kyō wa sannin de hanasu koto ga dekimasu ne.*
 

@@ -6,7 +6,7 @@
 
 *Mina to Ken wa ie no heya de shashin o mimasu. Tsukue no ue ni wa nimai no shashin ga arimasu. Hito no shashin de wa arimasen.*
 
-一枚（いちまい）は川（かわ）の写真（しゃしん）で、もう一枚（いちまい）は山（やま）の写真（しゃしん）です。二人（ふたり）は前（まえ）に見た（みた）二つ（ふたつ）の景色（けしき）の話（はなし）をします。
+一枚（いちまい）は川（かわ）の写真（しゃしん）で、もう一枚（いちまい）は（ワ）山（やま）の写真（しゃしん）です。二人（ふたり）は前（まえ）に見た（みた）二つ（ふたつ）の景色（けしき）の話（はなし）をします。
 
 *Ichimai wa kawa no shashin de, mō ichimai wa yama no shashin desu. Futari wa mae ni mita futatsu no keshiki no hanashi o shimasu.*
 

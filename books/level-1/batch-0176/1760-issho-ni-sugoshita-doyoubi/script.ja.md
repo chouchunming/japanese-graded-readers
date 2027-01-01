@@ -76,6 +76,6 @@
 
 *Ii doyōbi deshita ne. Tsugi no doyōbi mo sannin de machi e itte, issho ni hiru gohan o tabemasen ka.*
 
-はい。次（つぎ）の土曜日（どようび）のことも、また家（いえ）で三人（さんにん）で話しましょう。（はなしましょう）楽しみ（たのしみ）ですね。
+はい。次（つぎ）の土曜日（どようび）のことも、また家（いえ）で三人（さんにん）で話しましょう。（ハナシマショウ）楽しみ（たのしみ）ですね。
 
 *Hai. Tsugi no doyōbi no koto mo, mata ie de sannin de hanashimashō. Tanoshimi desu ne.*

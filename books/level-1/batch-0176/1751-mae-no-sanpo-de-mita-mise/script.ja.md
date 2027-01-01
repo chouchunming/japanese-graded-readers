@@ -42,7 +42,7 @@
 
 ## s05
 
-まず左（ひだり）の箱（はこ）を見ました。（みました）箱（はこ）の中（なか）には（ワ）赤い（あかい）りんごがたくさんありました。きれいな赤（あか）です。
+まず左（ひだり）の箱（はこ）を見ました。（みました）箱（ハコ）の中（なか）には（ワ）赤い（あかい）りんごがたくさんありました。きれいな赤（あか）です。
 
 *Mazu hidari no hako o mimashita. Hako no naka ni wa akai ringo ga takusan arimashita. Kirei na aka desu.*
 

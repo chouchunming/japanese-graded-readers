@@ -46,7 +46,7 @@
 
 *Sannin wa kōen no kawa no soba no michi o aruite, chiisai hashi o mimashita. Kawa no mizu wa aoku miemasu.*
 
-前（まえ）は道（みち）の角（かく）まででしたから川（かわ）も橋（はし）も見ません（みません）でした。今日（きょう）は二つ（ふたつ）とも見ました（みました）ね。
+前（まえ）は道（みち）の角（かく）まででしたから川（かわ）も橋（ハシ）も見ません（みません）でした。今日（きょう）は二つ（ふたつ）とも見ました（みました）ね。
 
 *Mae wa michi no kaku made deshita kara kawa mo hashi mo mimasen deshita. Kyō wa futatsu tomo mimashita ne.*
 
@@ -72,7 +72,7 @@
 
 ## s08
 
-前（まえ）の散歩（さんぽ）は道（みち）の角（かく）まででした。今日（きょう）は三人（さんにん）で公園（こうえん）まで歩いて、（あるいて）木（き）と川（かわ）と小さい（ちいさい）橋（はし）を見ました。（みました）
+前（まえ）の散歩（さんぽ）は道（みち）の角（かく）まででした。今日（きょう）は（ワ）三人（さんにん）で公園（こうえん）まで歩いて、（あるいて）木（き）と川（かわ）と小さい（ちいさい）橋（はし）を見ました。（みました）
 
 *Mae no sanpo wa michi no kaku made deshita. Kyō wa sannin de kōen made aruite, ki to kawa to chiisai hashi o mimashita.*
 

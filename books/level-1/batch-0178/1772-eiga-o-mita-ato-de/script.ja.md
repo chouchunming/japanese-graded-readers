@@ -22,7 +22,7 @@
 
 ## s03
 
-映画（えいが）の中（なか）で白い（しろい）鳥（とり）が大きい（おおきい）羽（はね）を広げて、（ひろげて）山（やま）の上（うえ）を飛びます。（とびます）二人（ふたり）は鳥（とり）の羽（はね）を見ます。（みます）
+映画（えいが）の中（なか）で白い（しろい）鳥（とり）が大きい（おおきい）羽（ハネ）を広げて、（ひろげて）山（やま）の上（うえ）を飛びます。（とびます）二人（ふたり）は鳥（とり）の羽（はね）を見ます。（みます）
 
 *Eiga no naka de shiroi tori ga ōkii hane o hirogete, yama no ue o tobimasu. Futari wa tori no hane o mimasu.*
 
@@ -52,7 +52,7 @@
 
 ## s06
 
-映画（えいが）を見て（みて）から、二人（ふたり）はお茶（おちゃ）を飲んで（のんで）話します。（はなします）ケンはユキにどの画面（がめん）が好き（すき）か聞きました。（ききました）
+映画（えいが）を見て（みて）から、二人（ふたり）はお茶（おちゃ）を飲んで（のんで）話します。（ハナシマス）ケンはユキにどの画面（がめん）が好き（すき）か聞きました。（ききました）
 
 *Eiga o mite kara, futari wa ocha o nonde hanashimasu. Ken wa Yuki ni dono gamen ga suki ka kikimashita.*
 
@@ -76,6 +76,6 @@
 
 *Kinō mita eiga o kyō mo mite, mittsu no gamen no hanashi o shimashita. Tori no shiroi iro ga kirei deshita. Futari ga suki na gamen wa chigaimashita.*
 
-また短い（みじかい）映画（えいが）を一緒（いっしょ）に見て、（みて）見た（みた）後（あと）でどの画面（がめん）が好き（すき）か話しましょう。（はなしましょう）
+また短い（みじかい）映画（えいが）を一緒（いっしょ）に見て、（みて）見た（みた）後（あと）でどの画面（がめん）が好き（すき）か話しましょう。（ハナシマショウ）
 
 *Mata mijikai eiga o issho ni mite, mita ato de dono gamen ga suki ka hanashimashō.*
