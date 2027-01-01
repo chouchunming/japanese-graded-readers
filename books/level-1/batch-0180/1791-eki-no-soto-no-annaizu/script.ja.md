@@ -26,9 +26,9 @@
 
 *Mae wa kono chizu o mite, hidari no ki no e no tokoro e ikimashita. Kyō wa migi no koppu no e no tokoro desu.*
 
-ミナは駅（えき）から道（みち）をまっすぐ行って、（いって）道（みち）の角（かく）で右（みぎ）へ行きます。（いきます）
+ミナは駅（えき）から道（みち）をまっすぐ行って、（いって）道（みち）の角（かど）で右（みぎ）へ行きます。（いきます）
 
-*Mina wa eki kara michi o massugu itte, michi no kaku de migi e ikimasu.*
+*Mina wa eki kara michi o massugu itte, michi no kado de migi e ikimasu.*
 
 ## s04
 
@@ -36,15 +36,15 @@
 
 *Mina wa chizu o mite kara, eki no mae no michi o massugu arukimashita. Mae mo kono michi o arukimashita.*
 
-少し（すこし）歩く（あるく）と道（みち）の角（かく）が見えます。（みえます）前（まえ）に来た（きた）時（とき）もこの角（かく）まで歩いて（あるいて）来ました。（きました）
+少し（すこし）歩く（あるく）と道（みち）の角（かど）が見えます。（みえます）前（まえ）に来た（きた）時（とき）もこの角（かど）まで歩いて（あるいて）来ました。（きました）
 
-*Sukoshi aruku to michi no kaku ga miemasu. Mae ni kita toki mo kono kaku made aruite kimashita.*
+*Sukoshi aruku to michi no kado ga miemasu. Mae ni kita toki mo kono kado made aruite kimashita.*
 
 ## s05
 
-道（みち）の角（かく）に来ました。（きました）左（ひだり）の方（ほう）には木（き）がたくさんあります。前（まえ）はここから左（ひだり）へ行きました。（いきました）
+道（みち）の角（かど）に来ました。（きました）左（ひだり）の方（ほう）には木（き）がたくさんあります。前（まえ）はここから左（ひだり）へ行きました。（いきました）
 
-*Michi no kaku ni kimashita. Hidari no hō ni wa ki ga takusan arimasu. Mae wa koko kara hidari e ikimashita.*
+*Michi no kado ni kimashita. Hidari no hō ni wa ki ga takusan arimasu. Mae wa koko kara hidari e ikimashita.*
 
 今日（きょう）は公園（こうえん）へ行きません。（いきません）地図（ちず）のコップの絵（え）の方（ほう）は右（みぎ）でした。右（みぎ）へ行きます。（いきます）
 
@@ -52,9 +52,9 @@
 
 ## s06
 
-ミナは道（みち）の角（かく）から右（みぎ）の道（みち）を少し（すこし）歩きました。（あるきました）店（みせ）の前（まえ）にコップの絵（え）が見えます。（みえます）
+ミナは道（みち）の角（かど）から右（みぎ）の道（みち）を少し（すこし）歩きました。（あるきました）店（みせ）の前（まえ）にコップの絵（え）が見えます。（みえます）
 
-*Mina wa michi no kaku kara migi no michi o sukoshi arukimashita. Mise no mae ni koppu no e ga miemasu.*
+*Mina wa michi no kado kara migi no michi o sukoshi arukimashita. Mise no mae ni koppu no e ga miemasu.*
 
 この絵（え）は駅（えき）の前（まえ）の地図（ちず）の絵（え）と同じ（おなじ）です。ここが今日（きょう）行きたい（いきたい）喫茶店（きっさてん）ですね。
 

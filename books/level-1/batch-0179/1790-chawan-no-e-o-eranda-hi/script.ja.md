@@ -26,7 +26,7 @@
 
 *Watashi wa kono aoi hana no e ga suki desu. Mae ni aoi iro no chawan o ie de tsukatta koto ga arimasu.*
 
-この茶碗（ちゃわん）の花（ハナ）の色（いろ）はきれいな青（あお）ですね。ユキさんはこの茶碗（ちゃわん）にしますか。
+この茶碗（ちゃわん）の花（ハナ）の色（いろ）は（ワ）きれいな青（あお）ですね。ユキさんはこの茶碗（ちゃわん）にしますか。
 
 *Kono chawan no hana no iro wa kirei na ao desu ne. Yuki san wa kono chawan ni shimasu ka.*
 
@@ -36,7 +36,7 @@
 
 *Watashi wa kono midori no ha no e ga suki desu. Ie ni wa midori no iro no sara ga arimasu.*
 
-二人（ふたり）の好き（すき）な色（いろ）は違います（ちがいます）ね。白い（しろい）茶碗（ちゃわん）ですが、絵（え）の色（いろ）が違います。（ちがいます）
+二人（ふたり）の好き（すき）な色（いろ）は（ワ）違います（ちがいます）ね。白い（しろい）茶碗（ちゃわん）ですが、絵（え）の色（いろ）が違います。（ちがいます）
 
 *Futari no suki na iro wa chigaimasu ne. Shiroi chawan desu ga, e no iro ga chigaimasu.*
 
