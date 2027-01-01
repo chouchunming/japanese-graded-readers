@@ -23,7 +23,8 @@ SCHEMA_MODELS: tuple[tuple[str, type[BaseModel]], ...] = (
 
 
 def load_book(path: Path) -> BookSpec:
-    data = yaml.safe_load(path.read_text(encoding="utf-8"))
+    loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+    data = yaml.load(path.read_text(encoding="utf-8"), Loader=loader)
     if not isinstance(data, dict):
         raise ValueError(f"Expected a YAML mapping in {path}")  # noqa: TRY004
     return BookSpec.model_validate(data)
