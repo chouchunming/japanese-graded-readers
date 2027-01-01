@@ -76,6 +76,6 @@
 
 *Ken wa kyō no taiko no koto o omoidashimasu. Migi no te de tataite, tsugi ni hidari no te de tatakimashita.*
 
-前（まえ）は音（おと）を聞く（きく）だけでした。今日（きょう）は楽しかった（たのしかった）です。またたたきたいです。
+前（まえ）は（ワ）音（おと）を聞く（きく）だけでした。今日（きょう）は楽しかった（たのしかった）です。またたたきたいです。
 
 *Mae wa oto o kiku dake deshita. Kyō wa tanoshikatta desu. Mata tatakitai desu.*

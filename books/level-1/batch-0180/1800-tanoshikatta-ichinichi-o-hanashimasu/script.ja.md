@@ -22,7 +22,7 @@
 
 ## s03
 
-昼、（ひる）三人（さんにん）は庭（にわ）から町（まち）の店（みせ）まで歩いて（あるいて）来ました。（きました）店（みせ）の中（なか）の大きい（おおきい）机（つくえ）のそばに座りました。（すわりました）
+昼、（ひる）三人（さんにん）は（ワ）庭（にわ）から町（まち）の店（みせ）まで歩いて（あるいて）来ました。（きました）店（みせ）の中（なか）の大きい（おおきい）机（つくえ）のそばに座りました。（すわりました）
 
 *Hiru, sannin wa niwa kara machi no mise made aruite kimashita. Mise no naka no ōkii tsukue no soba ni suwarimashita.*
 
@@ -36,7 +36,7 @@
 
 *Asa wa sannin de hana o mimashita. Hiru mo issho ni gohan o tabemashita ne.*
 
-昼ご飯（ひるごはん）の後（あと）で家（いえ）へ行きましょう。（いきましょう）家（いえ）には本（ほん）があります。三人（さんにん）で少し（すこし）本（ほん）を読みたい（よみたい）です。
+昼ご飯（ひるごはん）の後（あと）で家（いえ）へ行きましょう。（いきましょう）家（いえ）には（ワ）本（ほん）があります。三人（さんにん）で少し（すこし）本（ほん）を読みたい（よみたい）です。
 
 *Hirugohan no ato de ie e ikimashō. Ie ni wa hon ga arimasu. Sannin de sukoshi hon o yomitai desu.*
 
@@ -72,7 +72,7 @@
 
 ## s08
 
-私（わたし）は昼ご飯（ひるごはん）の後、（あと）三人（さんにん）で本（ほん）を読んだ（よんだ）時（とき）が楽しかった（たのしかった）です。今日（きょう）は三人（さんにん）で長い（ながい）時間（じかん）一緒（いっしょ）にいました。
+私（わたし）は昼ご飯（ひるごはん）の後、（あと）三人（さんにん）で本（ほん）を読んだ（よんだ）時（とき）が楽しかった（たのしかった）です。今日（きょう）は（ワ）三人（さんにん）で長い（ながい）時間（じかん）一緒（いっしょ）にいました。
 
 *Watashi wa hirugohan no ato, sannin de hon o yonda toki ga tanoshikatta desu. Kyō wa sannin de nagai jikan issho ni imashita.*
 
