@@ -16,7 +16,7 @@
 
 *Mae no yasumi no hi no asa, Yuki san wa ie de nani o shimashita ka. Watashi wa asa, hayaku okimashita yo.*
 
-私（わたし）は前（まえ）より少し（すこし）遅く（おそく）起きました。（おきました）休み（やすみ）の日（ひ）の朝（あさ）は長く（ながく）寝る（ねる）ことが好き（すき）です。
+私（わたし）は前（まえ）より少し（すこし）遅く（おそく）起きました。（おきました）休み（やすみ）の日（ひ）の朝（あさ）は（ワ）長く（ながく）寝る（ねる）ことが好き（すき）です。
 
 *Watashi wa mae yori sukoshi osoku okimashita. Yasumi no hi no asa wa nagaku neru koto ga suki desu.*
 

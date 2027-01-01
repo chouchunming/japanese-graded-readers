@@ -16,7 +16,7 @@
 
 *Mazu, Ken wa shiroi kami o otte, hikōki o hitotsu tsukurimasu. Yoko ga hirokute, mae ga mijikai hikōki desu.*
 
-前（まえ）に作った（つくった）飛行機（ひこうき）と同じ（おなじ）形（かたち）です。今日（きょう）は庭（にわ）でこの白い（しろい）飛行機（ひこうき）を飛ばして（とばして）みます。
+前（まえ）に作った（つくった）飛行機（ひこうき）と同じ（おなじ）形（かたち）です。今日（きょう）は（ワ）庭（にわ）でこの白い（しろい）飛行機（ひこうき）を飛ばして（とばして）みます。
 
 *Mae ni tsukutta hikōki to onaji katachi desu. Kyō wa niwa de kono shiroi hikōki o tobashite mimasu.*
 
