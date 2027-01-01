@@ -42,13 +42,13 @@
 
 ## s05
 
-ケンは（ワ）家（いえ）に帰って、（かえって）袋（ふくろ）の中（なか）の食べ物（たべもの）を机（つくえ）の上（うえ）に出しました。（だしました）人参（にんじん）と牛乳（ぎゅうにゅう）は（ワ）冷蔵庫（れいぞうこ）に入れます。（いれます）
+ケンは（ワ）家（いえ）に帰って、（かえって）袋（ふくろ）の中（なか）の食べ物（たべもの）を調理台（ちょうりだい）の上（うえ）に出しました。（だしました）人参（にんじん）と牛乳（ぎゅうにゅう）は（ワ）冷蔵庫（れいぞうこ）に入れます。（いれます）
 
-*Ken wa ie ni kaette, fukuro no naka no tabemono o tsukue no ue ni dashimashita. Ninjin to gyūnyū wa reizōko ni iremasu.*
+*Ken wa ie ni kaette, fukuro no naka no tabemono o chōridai no ue ni dashimashita. Ninjin to gyūnyū wa reizōko ni iremasu.*
 
-パンは（ワ）冷蔵庫（れいぞうこ）に入れない（いれない）で、机（つくえ）の上（うえ）に置きました。（おきました）袋（ふくろ）の中（なか）には（ワ）もう何も（なんも）ありません。
+パンは（ワ）冷蔵庫（れいぞうこ）に入れない（いれない）で、調理台（ちょうりだい）の上（うえ）に置きました。（おきました）袋（ふくろ）の中（なか）には（ワ）もう何も（なんも）ありません。
 
-*Pan wa reizōko ni irenai de, tsukue no ue ni okimashita. Fukuro no naka ni wa mō nanmo arimasen.*
+*Pan wa reizōko ni irenai de, chōridai no ue ni okimashita. Fukuro no naka ni wa mō nanmo arimasen.*
 
 ## s06
 

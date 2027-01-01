@@ -2,9 +2,9 @@
 
 ## s01
 
-今日、（きょう）ケンは（ワ）家（いえ）でお茶（おちゃ）を飲みたい（のみたい）です。机（つくえ）の上（うえ）に緑（みどり）の急須（きゅうす）と白い（しろい）カップを出しました。（だしました）
+今日、（きょう）ケンは（ワ）家（いえ）でお茶（おちゃ）を飲みたい（のみたい）です。調理台（ちょうりだい）の上（うえ）に緑（みどり）の急須（きゅうす）と白い（しろい）カップを出しました。（だしました）
 
-*Kyō, Ken wa ie de ocha o nomitai desu. Tsukue no ue ni midori no kyūsu to shiroi kappu o dashimashita.*
+*Kyō, Ken wa ie de ocha o nomitai desu. Chōridai no ue ni midori no kyūsu to shiroi kappu o dashimashita.*
 
 ケンは（ワ）昨日、（きのう）とても濃い（こい）お茶（おちゃ）を入れた（いれた）ことを思い出しました。（おもいだしました）今日（きょう）は（ワ）少し（すこし）違う（ちがう）お茶（おちゃ）を入れます。（いれます）
 

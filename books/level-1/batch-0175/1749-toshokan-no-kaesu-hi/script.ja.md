@@ -62,9 +62,9 @@
 
 ## s07
 
-ケンは（ワ）図書館（としょかん）の人（ひと）に本（ほん）を返します。（かえします）図書館（としょかん）の人（ひと）は（ワ）本（ほん）を見て、（みて）本（ほん）を机（つくえ）の上（うえ）に置きました。（おきました）
+ケンは（ワ）図書館（としょかん）の人（ひと）に本（ほん）を返します。（かえします）図書館（としょかん）の人（ひと）は（ワ）本（ほん）を見て、（みて）本（ほん）をカウンターの上（うえ）に置きました。（おきました）
 
-*Ken wa toshokan no hito ni hon o kaeshimasu. Toshokan no hito wa hon o mite, hon o tsukue no ue ni okimashita.*
+*Ken wa toshokan no hito ni hon o kaeshimasu. Toshokan no hito wa hon o mite, hon o kauntā no ue ni okimashita.*
 
 今日（きょう）は（ワ）本（ほん）を一冊（イッサツ）返しました。（かえしました）もう本（ほん）は（ワ）ケンの家（いえ）では（ワ）なく、図書館（としょかん）の中（なか）にあります。
 
