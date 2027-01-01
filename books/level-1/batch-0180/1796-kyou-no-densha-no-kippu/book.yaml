@@ -1,0 +1,1599 @@
+schema_version: 3
+id: '1796'
+batch: batch-0180
+level: 1B
+slug: kyou-no-densha-no-kippu
+title: 今日の電車の切符
+summary_zh_tw: 由紀依照上次購票經驗選擇本次搭車的車票，比較以前走的路線。
+speakers:
+- narrator
+- yuki
+vocabulary:
+- surface: 切符
+  reading: きっぷ
+  lemma: 切符
+  romaji: kippu
+  spans:
+  - text: 切符
+    romaji: kippu
+    reading: きっぷ
+  translation_zh_tw: 車票
+  scene_id: s03
+- surface: 駅
+  reading: えき
+  lemma: 駅
+  romaji: eki
+  spans:
+  - text: 駅
+    romaji: eki
+    reading: えき
+  translation_zh_tw: 車站
+  scene_id: s01
+- surface: 電車
+  reading: でんしゃ
+  lemma: 電車
+  romaji: densha
+  spans:
+  - text: 電車
+    romaji: densha
+    reading: でんしゃ
+  translation_zh_tw: 電車
+  scene_id: s06
+- surface: 買います
+  reading: かいます
+  lemma: 買う
+  romaji: kaimasu
+  spans:
+  - text: 買います
+    romaji: kaimasu
+    reading: かいます
+  translation_zh_tw: 買
+  scene_id: s04
+- surface: 行きます
+  reading: いきます
+  lemma: 行く
+  romaji: ikimasu
+  spans:
+  - text: 行きます
+    romaji: ikimasu
+    reading: いきます
+  translation_zh_tw: 前往
+  scene_id: s08
+lexical_exceptions:
+- lemma: 切符
+  reason: Single small cream train ticket issued and used.
+  supporting_scene_ids:
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 券売機
+  reason: Station ticket machine with functional dispenser.
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+- lemma: 画面
+  reason: Simple machine route icons facing user.
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+- lemma: 通る
+  reason: Passing functional ticket gate.
+  supporting_scene_ids:
+  - s05
+- lemma: 改札
+  reason: Correct ticket gate and ticket slots shown.
+  supporting_scene_ids:
+  - s05
+scenes:
+- id: s01
+  image: images/1796/s01.webp
+  visual_zh_tw: 由紀來到小車站站外準備搭電車。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Small urban train station with
+    one fixed ticket machine and functional entry gate. Machine shows simple generic touch interface with two neutral
+    route pictograms (left green tree park, right blue waves sea), a clearly separate banknote/coin payment slot
+    and lower ticket slot, no prices or text because unspecified. One pale cream paper ticket issued from clearly
+    identifiable lower ticket slot. Yuki pale blue top and charcoal trousers, cream tote. Safe stationary platform
+    and train scenes. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote
+    where stated. Yuki walks toward small urban station entrance, one cream tote, morning light, clear pavement.
+    Show only the stated cast; each person has exactly two arms, two hands, and two legs. No extra limbs. Preserve
+    fixed architecture and props. Standing figures stand with connected feet planted on the clear floor or pavement;
+    seated figures are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture
+    and architecture never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above
+    the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: &id001
+    - yuki
+    location: station, ticket machine
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Small urban train station with one fixed ticket machine and functional entry gate. Machine shows simple generic
+      touch interface with two neutral route pictograms (left green tree park, right blue waves sea), a clearly
+      separate banknote/coin payment slot and lower ticket slot, no prices or text because unspecified. One pale
+      cream paper ticket issued from clearly identifiable lower ticket slot. Yuki pale blue top and charcoal trousers,
+      cream tote. Safe stationary platform and train scenes.
+    carry_over:
+    - 由紀來到小車站站外準備搭電車。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: 今日、
+      romaji: Kyō,
+      reading: きょう
+      space_after: true
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 海
+      romaji: umi
+      reading: うみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 近く
+      romaji: chikaku
+      reading: ちかく
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きたい
+      romaji: ikitai
+      reading: いきたい
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 家
+      romaji: Ie
+      reading: いえ
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: 歩いて
+      romaji: aruite
+      reading: あるいて
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: きょう、ユキはでんしゃでうみのちかくのまちへいきたいです。いえからこのえきまであるいてきました。
+    romaji: Kyō, Yuki wa densha de umi no chikaku no machi e ikitai desu. Ie kara kono eki made aruite kimashita.
+    translation_zh_tw: 今天由紀想搭電車去海邊附近的鎮。從家裡走到這座車站。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 買った
+      romaji: katta
+      reading: かった
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: その
+      romaji: Sono
+      space_after: true
+    - text: 時
+      romaji: toki
+      reading: とき
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きました。
+      romaji: ikimashita.
+      reading: いきました
+    spoken: まえにもこのえきででんしゃのきっぷをかったことがあります。そのときはこうえんのそばのえきへいきました。
+    romaji: Mae ni mo kono eki de densha no kippu o katta koto ga arimasu. Sono toki wa kōen no soba no eki e ikimashita.
+    translation_zh_tw: 以前也曾在這個車站買電車票。那時去了公園旁的車站。
+- id: s02
+  image: images/1796/s02.webp
+  visual_zh_tw: 由紀站在車站內售票機前，螢幕正確朝向她。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Small urban train station with
+    one fixed ticket machine and functional entry gate. Machine shows simple generic touch interface with two neutral
+    route pictograms (left green tree park, right blue waves sea), a clearly separate banknote/coin payment slot
+    and lower ticket slot, no prices or text because unspecified. One pale cream paper ticket issued from clearly
+    identifiable lower ticket slot. Yuki pale blue top and charcoal trousers, cream tote. Safe stationary platform
+    and train scenes. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote
+    where stated. Yuki standing at automated ticket machine, screen faces her, side viewpoint reveals two plain
+    neutral route icons green tree left, blue waves right, lower ticket slot distinct, separate recognizable payment
+    slot, no prices/text. Show only the stated cast; each person has exactly two arms, two hands, and two legs.
+    No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet planted on
+    the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text.
+  continuity:
+    characters: *id001
+    location: station, ticket machine
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Small urban train station with one fixed ticket machine and functional entry gate. Machine shows simple generic
+      touch interface with two neutral route pictograms (left green tree park, right blue waves sea), a clearly
+      separate banknote/coin payment slot and lower ticket slot, no prices or text because unspecified. One pale
+      cream paper ticket issued from clearly identifiable lower ticket slot. Yuki pale blue top and charcoal trousers,
+      cream tote. Safe stationary platform and train scenes.
+    carry_over:
+    - 由紀站在車站內售票機前，螢幕正確朝向她。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 駅
+      romaji: Eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 中
+      romaji: naka
+      reading: なか
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 買う
+      romaji: kau
+      reading: かう
+      space_after: true
+    - text: 券売機
+      romaji: kenbaiki
+      reading: けんばいき
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 使った
+      romaji: tsukatta
+      reading: つかった
+      space_after: true
+    - text: 券売機
+      romaji: kenbaiki
+      reading: けんばいき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: えきのなかにでんしゃのきっぷをかうけんばいきがあります。ユキはまえにつかったけんばいきのまえにきました。
+    romaji: Eki no naka ni densha no kippu o kau kenbaiki ga arimasu. Yuki wa mae ni tsukatta kenbaiki no mae ni
+      kimashita.
+    translation_zh_tw: 站內有買電車票的售票機。由紀來到以前用過的售票機前。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 画面
+      romaji: Gamen
+      reading: がめん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: 左
+      romaji: Hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 木、
+      romaji: ki,
+      reading: き
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 海
+      romaji: umi
+      reading: うみ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選びました。
+      romaji: erabimashita.
+      reading: えらびました
+    spoken: がめんにはふたつのえがあります。ひだりのえはき、みぎのえはうみです。まえはひだりのえをえらびました。
+    romaji: Gamen ni wa futatsu no e ga arimasu. Hidari no e wa ki, migi no e wa umi desu. Mae wa hidari no e o
+      erabimashita.
+    translation_zh_tw: 螢幕上有兩個圖案。左邊是樹，右邊是海。以前選了左邊圖案。
+- id: s03
+  image: images/1796/s03.webp
+  visual_zh_tw: 由紀手指售票機右側藍色海浪圖示。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Small urban train station with
+    one fixed ticket machine and functional entry gate. Machine shows simple generic touch interface with two neutral
+    route pictograms (left green tree park, right blue waves sea), a clearly separate banknote/coin payment slot
+    and lower ticket slot, no prices or text because unspecified. One pale cream paper ticket issued from clearly
+    identifiable lower ticket slot. Yuki pale blue top and charcoal trousers, cream tote. Safe stationary platform
+    and train scenes. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote
+    where stated. Yuki points one attached index finger toward right blue wave icon on screen, green tree left remains,
+    screen faces her, no meaningful numbers or currency indicators. Show only the stated cast; each person has exactly
+    two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand
+    with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: station, ticket machine
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Small urban train station with one fixed ticket machine and functional entry gate. Machine shows simple generic
+      touch interface with two neutral route pictograms (left green tree park, right blue waves sea), a clearly
+      separate banknote/coin payment slot and lower ticket slot, no prices or text because unspecified. One pale
+      cream paper ticket issued from clearly identifiable lower ticket slot. Yuki pale blue top and charcoal trousers,
+      cream tote. Safe stationary platform and train scenes.
+    carry_over:
+    - 由紀手指售票機右側藍色海浪圖示。
+  lines:
+  - id: s03-l01
+    speaker: yuki
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きました。
+      romaji: ikimashita.
+      reading: いきました
+      space_after: true
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 海
+      romaji: umi
+      reading: うみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: 右
+      romaji: migi
+      reading: みぎ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 海
+      romaji: umi
+      reading: うみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 選びます。
+      romaji: erabimasu.
+      reading: えらびます
+    spoken: まえはきのえのほうへいきました。きょうはうみのそばのまちですから、みぎのうみのえをえらびます。
+    romaji: Mae wa ki no e no hō e ikimashita. Kyō wa umi no soba no machi desu kara, migi no umi no e o erabimasu.
+    translation_zh_tw: 以前去樹圖案的方向。今天要去海邊附近的鎮，因此選右邊海的圖案。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 前
+      romaji: mae
+      reading: まえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 違います。
+      romaji: chigaimasu.
+      reading: ちがいます
+      space_after: true
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 券売機
+      romaji: kenbaiki
+      reading: けんばいき
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 買います。
+      romaji: kaimasu.
+      reading: かいます
+    spoken: きょうのきっぷはまえのきっぷとちがいます。ユキはえきのけんばいきできっぷをかいます。
+    romaji: Kyō no kippu wa mae no kippu to chigaimasu. Yuki wa eki no kenbaiki de kippu o kaimasu.
+    translation_zh_tw: 今天的車票和以前的不同。由紀在車站售票機買今天的票。
+- id: s04
+  image: images/1796/s04.webp
+  visual_zh_tw: 由紀從機器下方出票槽取出一張紙票。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Small urban train station with
+    one fixed ticket machine and functional entry gate. Machine shows simple generic touch interface with two neutral
+    route pictograms (left green tree park, right blue waves sea), a clearly separate banknote/coin payment slot
+    and lower ticket slot, no prices or text because unspecified. One pale cream paper ticket issued from clearly
+    identifiable lower ticket slot. Yuki pale blue top and charcoal trousers, cream tote. Safe stationary platform
+    and train scenes. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote
+    where stated. Yuki retrieving single small pale cream paper ticket from clearly functional lower ticket slot
+    of fixed ticket machine, screen face consistent, natural hand contact. Show only the stated cast; each person
+    has exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props. Standing
+    figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported.
+    Show connected hands at the action, with physically plausible grips. Furniture and architecture never intersect
+    a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: station, ticket machine
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Small urban train station with one fixed ticket machine and functional entry gate. Machine shows simple generic
+      touch interface with two neutral route pictograms (left green tree park, right blue waves sea), a clearly
+      separate banknote/coin payment slot and lower ticket slot, no prices or text because unspecified. One pale
+      cream paper ticket issued from clearly identifiable lower ticket slot. Yuki pale blue top and charcoal trousers,
+      cream tote. Safe stationary platform and train scenes.
+    carry_over:
+    - 由紀從機器下方出票槽取出一張紙票。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: 券売機
+      romaji: Kenbaiki
+      reading: けんばいき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 一枚
+      romaji: ichimai
+      reading: いちまい
+      space_after: true
+    - text: 出て
+      romaji: dete
+      reading: でて
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+      space_after: true
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: その
+      romaji: sono
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 手
+      romaji: te
+      reading: て
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 持ちます。
+      romaji: mochimasu.
+      reading: もちます
+    spoken: けんばいきのしたのほうからでんしゃのきっぷがいちまいでてきました。ユキはそのちいさいきっぷをてにもちます。
+    romaji: Kenbaiki no shita no hō kara densha no kippu ga ichimai dete kimashita. Yuki wa sono chiisai kippu o
+      te ni mochimasu.
+    translation_zh_tw: 一張電車票從售票機下方出來。由紀把那張小票拿在手上。
+  - id: s04-l02
+    speaker: yuki
+    spans:
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 買いました。
+      romaji: kaimashita.
+      reading: かいました
+      space_after: true
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: まで、
+      romaji: made,
+      space_after: true
+    - text: 今日
+      romaji: kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 海
+      romaji: umi
+      reading: うみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: まで
+      romaji: made
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きょうのきっぷをかいました。まえはこうえんのそばのえきまで、きょうはうみのそばのえきまでです。
+    romaji: Kyō no kippu o kaimashita. Mae wa kōen no soba no eki made, kyō wa umi no soba no eki made desu.
+    translation_zh_tw: 買了今天的票。以前到公園旁的車站，今天到海邊旁的車站。
+- id: s05
+  image: images/1796/s05.webp
+  visual_zh_tw: 由紀站在入口閘門前，將票插入正確紙票槽準備通過。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Small urban train station with
+    one fixed ticket machine and functional entry gate. Machine shows simple generic touch interface with two neutral
+    route pictograms (left green tree park, right blue waves sea), a clearly separate banknote/coin payment slot
+    and lower ticket slot, no prices or text because unspecified. One pale cream paper ticket issued from clearly
+    identifiable lower ticket slot. Yuki pale blue top and charcoal trousers, cream tote. Safe stationary platform
+    and train scenes. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote
+    where stated. Yuki stands before single functional entry gate, inserting cream transit ticket into designated
+    ticket slot ahead, exit retrieval slot farther along gate, safe open lane, no duplicate tickets. Show only the
+    stated cast; each person has exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture
+    and props. Standing figures stand with connected feet planted on the clear floor or pavement; seated figures
+    are visibly supported. Show connected hands at the action, with physically plausible grips. Furniture and architecture
+    never intersect a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20
+    percent. Full-bleed natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: station, ticket machine
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Small urban train station with one fixed ticket machine and functional entry gate. Machine shows simple generic
+      touch interface with two neutral route pictograms (left green tree park, right blue waves sea), a clearly
+      separate banknote/coin payment slot and lower ticket slot, no prices or text because unspecified. One pale
+      cream paper ticket issued from clearly identifiable lower ticket slot. Yuki pale blue top and charcoal trousers,
+      cream tote. Safe stationary platform and train scenes.
+    carry_over:
+    - 由紀站在入口閘門前，將票插入正確紙票槽準備通過。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 持って、
+      romaji: motte,
+      reading: もって
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 改札
+      romaji: kaisatsu
+      reading: かいさつ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+      space_after: true
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 使いました。
+      romaji: tsukaimashita.
+      reading: つかいました
+    spoken: ユキはきっぷをもって、えきのかいさつへきました。まえにもここできっぷをつかいました。
+    romaji: Yuki wa kippu o motte, eki no kaisatsu e kimashita. Mae ni mo koko de kippu o tsukaimashita.
+    translation_zh_tw: 由紀拿著票來到車站驗票閘門。以前也在這裡用過票。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 切符
+      romaji: Kippu
+      reading: きっぷ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 入れて、
+      romaji: irete,
+      reading: いれて
+      space_after: true
+    - text: 改札
+      romaji: kaisatsu
+      reading: かいさつ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 通りました。
+      romaji: tōrimashita.
+      reading: とおりました
+      space_after: true
+    - text: 切符
+      romaji: Kippu
+      reading: きっぷ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 取って
+      romaji: totte
+      reading: とって
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗る
+      romaji: noru
+      reading: のる
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: きっぷをいれて、かいさつをとおりました。きっぷをとってからでんしゃにのるところへいきます。
+    romaji: Kippu o irete, kaisatsu o tōrimashita. Kippu o totte kara densha ni noru tokoro e ikimasu.
+    translation_zh_tw: 插入車票並通過閘門。取回車票後前往搭電車的地方。
+- id: s06
+  image: images/1796/s06.webp
+  visual_zh_tw: 由紀站在安全月台黃線後等待海邊路線列車。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Small urban train station with
+    one fixed ticket machine and functional entry gate. Machine shows simple generic touch interface with two neutral
+    route pictograms (left green tree park, right blue waves sea), a clearly separate banknote/coin payment slot
+    and lower ticket slot, no prices or text because unspecified. One pale cream paper ticket issued from clearly
+    identifiable lower ticket slot. Yuki pale blue top and charcoal trousers, cream tote. Safe stationary platform
+    and train scenes. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote
+    where stated. Yuki stands safely behind tactile line on station platform, ticket held in one hand and tote on
+    shoulder; stationary train alongside rails, doors closed. Show only the stated cast; each person has exactly
+    two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand
+    with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: station, ticket machine
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Small urban train station with one fixed ticket machine and functional entry gate. Machine shows simple generic
+      touch interface with two neutral route pictograms (left green tree park, right blue waves sea), a clearly
+      separate banknote/coin payment slot and lower ticket slot, no prices or text because unspecified. One pale
+      cream paper ticket issued from clearly identifiable lower ticket slot. Yuki pale blue top and charcoal trousers,
+      cream tote. Safe stationary platform and train scenes.
+    carry_over:
+    - 由紀站在安全月台黃線後等待海邊路線列車。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗る
+      romaji: noru
+      reading: のる
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+      space_after: true
+    - text: 海
+      romaji: Umi
+      reading: うみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行く
+      romaji: iku
+      reading: いく
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ユキはでんしゃにのるところにきました。うみのそばのまちへいくでんしゃがきました。
+    romaji: Yuki wa densha ni noru tokoro ni kimashita. Umi no soba no machi e iku densha ga kimashita.
+    translation_zh_tw: 由紀來到搭電車的地方。前往海邊城鎮的列車來了。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 行きました
+      romaji: ikimashita
+      reading: いきました
+      space_after: true
+    - text: が、
+      romaji: ga,
+      space_after: true
+    - text: 今日
+      romaji: kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 違う
+      romaji: chigau
+      reading: ちがう
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: まえはこうえんのそばのえきへでんしゃでいきましたが、きょうはちがうえきへいきます。
+    romaji: Mae wa kōen no soba no eki e densha de ikimashita ga, kyō wa chigau eki e ikimasu.
+    translation_zh_tw: 以前搭電車去公園旁的站，今天去不同車站。
+- id: s07
+  image: images/1796/s07.webp
+  visual_zh_tw: 由紀坐在列車座位上，窗外遠方可見海面。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Small urban train station with
+    one fixed ticket machine and functional entry gate. Machine shows simple generic touch interface with two neutral
+    route pictograms (left green tree park, right blue waves sea), a clearly separate banknote/coin payment slot
+    and lower ticket slot, no prices or text because unspecified. One pale cream paper ticket issued from clearly
+    identifiable lower ticket slot. Yuki pale blue top and charcoal trousers, cream tote. Safe stationary platform
+    and train scenes. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote
+    where stated. Yuki seated safely on muted blue train bench, cream tote on lap, ticket tucked safely into hand,
+    blue sea visible far beyond large window; no other passengers needed. Show only the stated cast; each person
+    has exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props. Standing
+    figures stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported.
+    Show connected hands at the action, with physically plausible grips. Furniture and architecture never intersect
+    a silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: station, ticket machine
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Small urban train station with one fixed ticket machine and functional entry gate. Machine shows simple generic
+      touch interface with two neutral route pictograms (left green tree park, right blue waves sea), a clearly
+      separate banknote/coin payment slot and lower ticket slot, no prices or text because unspecified. One pale
+      cream paper ticket issued from clearly identifiable lower ticket slot. Yuki pale blue top and charcoal trousers,
+      cream tote. Safe stationary platform and train scenes.
+    carry_over:
+    - 由紀坐在列車座位上，窗外遠方可見海面。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 電車
+      romaji: Densha
+      reading: でんしゃ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 乗って、
+      romaji: notte,
+      reading: のって
+      space_after: true
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 窓
+      romaji: mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 椅子
+      romaji: isu
+      reading: いす
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 座りました。
+      romaji: suwarimashita.
+      reading: すわりました
+      space_after: true
+    - text: 窓
+      romaji: Mado
+      reading: まど
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 海
+      romaji: umi
+      reading: うみ
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 少し
+      romaji: sukoshi
+      reading: すこし
+      space_after: true
+    - text: 見えます。
+      romaji: miemasu.
+      reading: みえます
+    spoken: でんしゃにのって、ユキはまどのそばのいすにすわりました。まどのそとにはあおいうみがすこしみえます。
+    romaji: Densha ni notte, Yuki wa mado no soba no isu ni suwarimashita. Mado no soto ni wa aoi umi ga sukoshi
+      miemasu.
+    translation_zh_tw: 搭電車後由紀坐在窗旁椅子上。從窗外稍微看得見藍色海面。
+  - id: s07-l02
+    speaker: yuki
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 公園
+      romaji: kōen
+      reading: こうえん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 木
+      romaji: ki
+      reading: き
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 見えました。
+      romaji: miemashita.
+      reading: みえました
+      space_after: true
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 海
+      romaji: umi
+      reading: うみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 方
+      romaji: hō
+      reading: ほう
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます
+      romaji: ikimasu
+      reading: いきます
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: まえはでんしゃのそとにこうえんのきがみえました。きょうはうみのほうへいきますね。
+    romaji: Mae wa densha no soto ni kōen no ki ga miemashita. Kyō wa umi no hō e ikimasu ne.
+    translation_zh_tw: 以前從電車外看得到公園樹木。今天正在往海的方向前進呢。
+- id: s08
+  image: images/1796/s08.webp
+  visual_zh_tw: 由紀在海邊城鎮車站安全月台下車，遠處可看到藍海。
+  image_prompt_en: Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Small urban train station with
+    one fixed ticket machine and functional entry gate. Machine shows simple generic touch interface with two neutral
+    route pictograms (left green tree park, right blue waves sea), a clearly separate banknote/coin payment slot
+    and lower ticket slot, no prices or text because unspecified. One pale cream paper ticket issued from clearly
+    identifiable lower ticket slot. Yuki pale blue top and charcoal trousers, cream tote. Safe stationary platform
+    and train scenes. Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote
+    where stated. Yuki stands safely on destination platform outside open stopped train door, no ticket duplicate,
+    cream tote, visible coastal sea beyond safe railing. Show only the stated cast; each person has exactly two
+    arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand
+    with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show connected
+    hands at the action, with physically plausible grips. Furniture and architecture never intersect a silhouette.
+    Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground.
+    No captions, logos, or decorative text.
+  continuity:
+    characters: *id001
+    location: station, ticket machine
+    time: as depicted; same day unless stated
+    character_details:
+    - Yuki, Japanese woman aged 30, short dark bob, pale-blue top, charcoal trousers, cream tote where stated.
+    location_details:
+    - Small urban train station with one fixed ticket machine and functional entry gate. Machine shows simple generic
+      touch interface with two neutral route pictograms (left green tree park, right blue waves sea), a clearly
+      separate banknote/coin payment slot and lower ticket slot, no prices or text because unspecified. One pale
+      cream paper ticket issued from clearly identifiable lower ticket slot. Yuki pale blue top and charcoal trousers,
+      cream tote. Safe stationary platform and train scenes.
+    carry_over:
+    - 由紀在海邊城鎮車站安全月台下車，遠處可看到藍海。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 海
+      romaji: umi
+      reading: うみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 降りました。
+      romaji: furimashita.
+      reading: ふりました
+      space_after: true
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: また
+      romaji: mata
+      space_after: true
+    - text: 駅
+      romaji: eki
+      reading: えき
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 切符
+      romaji: kippu
+      reading: きっぷ
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 買って、
+      romaji: katte,
+      reading: かって
+      space_after: true
+    - text: 電車
+      romaji: densha
+      reading: でんしゃ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: ここ
+      romaji: koko
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: ユキはうみのそばのえきででんしゃをふりました。きょうはまたえきできっぷをかって、でんしゃでここへきました。
+    romaji: Yuki wa umi no soba no eki de densha o furimashita. Kyō wa mata eki de kippu o katte, densha de koko
+      e kimashita.
+    translation_zh_tw: 由紀在海旁車站下電車。今天又在車站買票，搭電車來到這裡。
+  - id: s08-l02
+    speaker: narrator
+    spans:
+    - text: 前
+      romaji: Mae
+      reading: まえ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 公園、
+      romaji: kōen,
+      reading: こうえん
+      space_after: true
+    - text: 今日
+      romaji: kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 海
+      romaji: umi
+      reading: うみ
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: ユキ
+      romaji: Yuki
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 今
+      romaji: ima
+      reading: いま
+      space_after: true
+    - text: から
+      romaji: kara
+      space_after: true
+    - text: 海
+      romaji: umi
+      reading: うみ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 道
+      romaji: michi
+      reading: みち
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 歩いて、
+      romaji: aruite,
+      reading: あるいて
+      space_after: true
+    - text: 町
+      romaji: machi
+      reading: まち
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きます。
+      romaji: ikimasu.
+      reading: いきます
+    spoken: まえはこうえん、きょうはうみです。ユキはいまからうみのそばのみちをあるいて、まちへいきます。
+    romaji: Mae wa kōen, kyō wa umi desu. Yuki wa ima kara umi no soba no michi o aruite, machi e ikimasu.
+    translation_zh_tw: 以前是公園，今天是海。由紀現在要沿海邊道路走去鎮上。
