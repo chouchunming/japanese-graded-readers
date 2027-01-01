@@ -66,7 +66,7 @@
 
 *Nagai jikan hon o yonde kara, Yuki wa hon o tojimashita. Asa yori takusan yomimashita.*
 
-昨日（きのう）は家（いえ）の中（なか）で読みました。（よみました）今日（きょう）は朝（あさ）に家（いえ）の中（なか）で、その後（あと）は庭（にわ）の椅子（いす）で読みました。（よみました）
+昨日（きのう）は家（いえ）の中（なか）で読みました。（よみました）今日（きょう）は朝（あさ）に家（いえ）の中（なか）で、その後（あと）は（ワ）庭（にわ）の椅子（いす）で読みました。（よみました）
 
 *Kinō wa ie no naka de yomimashita. Kyō wa asa ni ie no naka de, sono ato wa niwa no isu de yomimashita.*
 
