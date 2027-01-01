@@ -6,7 +6,7 @@
 
 *Asa, Mina wa machi no michi o arukimashita. Yoku iku chiisai mise no mae ni kimashita ga, mada doa o akete imasen.*
 
-まだ店（みせ）の中（なか）には（ワ）入る（はいる）ことができません。店（みせ）の人（ひと）は（ワ）中（なか）で何（なん）をしているのでしょうか。
+まだ店（みせ）の中（なか）には（ワ）入る（ハイル）ことができません。店（みせ）の人（ひと）は（ワ）中（なか）で何（なん）をしているのでしょうか。
 
 *Mada mise no naka ni wa hairu koto ga dekimasen. Mise no hito wa naka de nan o shite iru nodeshō ka.*
 
@@ -26,13 +26,13 @@
 
 *Tsugi ni mise no hito wa ōkii hako o futatsu motte kimashita. Hitotsu no hako ni wa akai ringo ga haitte imasu.*
 
-もう一つ（ひとつ）の箱（はこ）の中（なか）には（ワ）みかんがあります。この二つ（ふたつ）の箱（はこ）は（ワ）机（つくえ）の上（うえ）に置いて（おいて）あります。
+もう一つ（ひとつ）の箱（ハコ）の中（なか）には（ワ）みかんがあります。この二つ（ふたつ）の箱（はこ）は（ワ）机（つくえ）の上（うえ）に置いて（おいて）あります。
 
 *Mō hitotsu no hako no naka ni wa mikan ga arimasu. Kono futatsu no hako wa tsukue no ue ni oite arimasu.*
 
 ## s04
 
-店（みせ）の人（ひと）は（ワ）りんごの箱（はこ）とみかんの箱（はこ）を棚（たな）の上（うえ）に置きます。（おきます）箱（はこ）の中（なか）を人（ひと）が見る（みる）ことができる所（ところ）です。
+店（みせ）の人（ひと）は（ワ）りんごの箱（はこ）とみかんの箱（はこ）を棚（たな）の上（うえ）に置きます。（おきます）箱（ハコ）の中（なか）を人（ひと）が見る（みる）ことができる所（ところ）です。
 
 *Mise no hito wa ringo no hako to mikan no hako o tana no ue ni okimasu. Hako no naka o hito ga miru koto ga dekiru tokoro desu.*
 
@@ -46,13 +46,13 @@
 
 *Mise no hito wa tana no ue ni futatsu no hako o kirei ni narabemasu. Mise no soto kara mo futatsu no hako ga yoku miemashita.*
 
-店（みせ）を開ける（あける）前（まえ）に、棚（たな）と箱（はこ）をきれいにしているのですね。
+店（みせ）を開ける（あける）前（まえ）に、棚（たな）と箱（ハコ）をきれいにしているのですね。
 
 *Mise o akeru mae ni, tana to hako o kirei ni shite iru no desu ne.*
 
 ## s06
 
-それから店（みせ）の人（ひと）は（ワ）店（みせ）のドアを開けます。（あけます）これで人（ひと）が店（みせ）の中（なか）に入る（はいる）ことができます。
+それから店（みせ）の人（ひと）は（ワ）店（みせ）のドアを開けます。（あけます）これで人（ひと）が店（みせ）の中（なか）に入る（ハイル）ことができます。
 
 *Sorekara mise no hito wa mise no doa o akemasu. Kore de hito ga mise no naka ni hairu koto ga dekimasu.*
 

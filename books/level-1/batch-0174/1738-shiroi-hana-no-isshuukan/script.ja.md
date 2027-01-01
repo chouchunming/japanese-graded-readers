@@ -22,7 +22,7 @@
 
 ## s03
 
-その白い（しろい）花（はな）は（ワ）とても小さい（ちいさい）です。花（はな）のそばに二つ（ふたつ）のつぼみがありますが、まだ咲いて（さいて）いません。
+その白い（しろい）花（ハナ）は（ワ）とても小さい（ちいさい）です。花（はな）のそばに二つ（ふたつ）のつぼみがありますが、まだ咲いて（さいて）いません。
 
 *Sono shiroi hana wa totemo chiisai desu. Hana no soba ni futatsu no tsubomi ga arimasu ga, mada saite imasen.*
 

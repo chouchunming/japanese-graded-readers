@@ -56,7 +56,7 @@
 
 *Sannin wa kawa no soba no isu ni suwarimashita. Kawa no mizu no iro mo sora no iro mo totemo kirei deshita.*
 
-ここで三人（さんにん）で長い（ながい）時間（じかん）話しました（はなしました）ね。私（わたし）は（ワ）この川（かわ）のことも覚えて（おぼえて）います。
+ここで三人（さんにん）で長い（ながい）時間（じかん）話しました（ハナシマシタ）ね。私（わたし）は（ワ）この川（かわ）のことも覚えて（おぼえて）います。
 
 *Koko de sannin de nagai jikan hanashimashita ne. Watashi wa kono kawa no koto mo oboete imasu.*
 
