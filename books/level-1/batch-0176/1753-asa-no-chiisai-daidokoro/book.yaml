@@ -19,15 +19,15 @@ vocabulary:
     reading: だいどころ
   translation_zh_tw: 廚房
   scene_id: s01
-- surface: 机
-  reading: つくえ
-  lemma: 机
-  romaji: tsukue
+- surface: 調理台
+  reading: ちょうりだい
+  lemma: 調理台
+  romaji: chōridai
   spans:
-  - text: 机
-    romaji: tsukue
-    reading: つくえ
-  translation_zh_tw: 桌子
+  - text: 調理台
+    romaji: chōridai
+    reading: ちょうりだい
+  translation_zh_tw: 料理檯
   scene_id: s02
 - surface: 皿
   reading: さら
@@ -64,6 +64,16 @@ lexical_exceptions:
   reason: 左水槽、右爐台、中間工作桌。
   supporting_scene_ids:
   - s02
+  - s08
+- lemma: 調理台
+  reason: 場景固定式料理檯，是準備早餐的工作表面；左側水槽右側爐台，反覆使用並有明確圖像支援。
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
   - s08
 scenes:
 - id: s01
@@ -375,9 +385,9 @@ scenes:
       romaji: chiisai
       reading: ちいさい
       space_after: true
-    - text: 机
-      romaji: tsukue
-      reading: つくえ
+    - text: 調理台
+      romaji: chōridai
+      reading: ちょうりだい
       space_after: true
     - text: が
       romaji: ga
@@ -408,9 +418,9 @@ scenes:
     - text: 作りましょう。
       romaji: tsukurimashō.
       reading: つくりましょう
-    spoken: まんなかにちいさいつくえがありますね。ここであさごはんをつくりましょう。
-    romaji: Mannaka ni chiisai tsukue ga arimasu ne. Koko de asa gohan o tsukurimashō.
-    translation_zh_tw: 中間有一張小桌呢。在這裡做早餐吧。
+    spoken: まんなかにちいさいちょうりだいがありますね。ここであさごはんをつくりましょう。
+    romaji: Mannaka ni chiisai chōridai ga arimasu ne. Koko de asa gohan o tsukurimashō.
+    translation_zh_tw: 中間有一個小料理檯呢。在這裡做早餐吧。
 - id: s03
   image: images/1753/s03.webp
   visual_zh_tw: 昨天健從中間上方架拿下一個白盤，放到中央工作桌上。
@@ -458,9 +468,9 @@ scenes:
       romaji: wa
       space_after: true
       reading: ワ
-    - text: 机
-      romaji: tsukue
-      reading: つくえ
+    - text: 調理台
+      romaji: chōridai
+      reading: ちょうりだい
       space_after: true
     - text: の
       romaji: 'no'
@@ -502,9 +512,9 @@ scenes:
       romaji: Chiisai
       reading: ちいさい
       space_after: true
-    - text: 机
-      romaji: tsukue
-      reading: つくえ
+    - text: 調理台
+      romaji: chōridai
+      reading: ちょうりだい
       space_after: true
     - text: の
       romaji: 'no'
@@ -526,19 +536,19 @@ scenes:
     - text: 置きました。
       romaji: okimashita.
       reading: おきました
-    spoken: まずきのうワつくえのうえのたなからしろいさらをイチマイだしました。ちいさいつくえのうえにさらをおきました。
-    romaji: Mazu kinō wa tsukue no ue no tana kara shiroi sara o ichimai dashimashita. Chiisai tsukue no ue ni sara
+    spoken: まずきのうワちょうりだいのうえのたなからしろいさらをイチマイだしました。ちいさいちょうりだいのうえにさらをおきました。
+    romaji: Mazu kinō wa chōridai no ue no tana kara shiroi sara o ichimai dashimashita. Chiisai chōridai no ue ni sara
       o okimashita.
-    translation_zh_tw: 首先昨天從桌子上方架子拿一個白盤。放到小桌上。
+    translation_zh_tw: 首先昨天從料理檯上方的架子拿一個白盤。放到小料理檯上。
   - id: s03-l02
     speaker: ken
     spans:
     - text: この
       romaji: Kono
       space_after: true
-    - text: 机
-      romaji: tsukue
-      reading: つくえ
+    - text: 調理台
+      romaji: chōridai
+      reading: ちょうりだい
       space_after: true
     - text: に
       romaji: ni
@@ -570,9 +580,9 @@ scenes:
       space_after: true
     - text: です。
       romaji: desu.
-    spoken: このつくえにワちいさいさらのほうがいいです。
-    romaji: Kono tsukue ni wa chiisai sara no hō ga ii desu.
-    translation_zh_tw: 這張桌上用小盤比較好。
+    spoken: このちょうりだいにワちいさいさらのほうがいいです。
+    romaji: Kono chōridai ni wa chiisai sara no hō ga ii desu.
+    translation_zh_tw: 在這個料理檯上用小盤比較好。
 - id: s04
   image: images/1753/s04.webp
   visual_zh_tw: 昨天健站在左側水槽前沖洗一小把綠蔬菜，白盤留中央桌。
@@ -675,9 +685,9 @@ scenes:
       romaji: wa
       space_after: true
       reading: ワ
-    - text: 机
-      romaji: tsukue
-      reading: つくえ
+    - text: 調理台
+      romaji: chōridai
+      reading: ちょうりだい
       space_after: true
     - text: の
       romaji: 'no'
@@ -691,10 +701,10 @@ scenes:
       space_after: true
     - text: あります。
       romaji: arimasu.
-    spoken: つぎにみずがあるところエいって、ちいさいみどりのやさいをみずであらいました。さらワつくえのうえにあります。
-    romaji: Tsugi ni mizu ga aru tokoro e itte, chiisai midori no yasai o mizu de araimashita. Sara wa tsukue no
+    spoken: つぎにみずがあるところエいって、ちいさいみどりのやさいをみずであらいました。さらワちょうりだいのうえにあります。
+    romaji: Tsugi ni mizu ga aru tokoro e itte, chiisai midori no yasai o mizu de araimashita. Sara wa chōridai no
       ue ni arimasu.
-    translation_zh_tw: 接著到水的地方，用水洗小綠蔬菜。盤子在桌上。
+    translation_zh_tw: 接著到水的地方，用水洗小綠蔬菜。盤子在料理檯上。
   - id: s04-l02
     speaker: narrator
     spans:
@@ -709,9 +719,9 @@ scenes:
     - text: を
       romaji: o
       space_after: true
-    - text: 机
-      romaji: tsukue
-      reading: つくえ
+    - text: 調理台
+      romaji: chōridai
+      reading: ちょうりだい
       space_after: true
     - text: の
       romaji: 'no'
@@ -742,9 +752,9 @@ scenes:
       romaji: Chiisai
       reading: ちいさい
       space_after: true
-    - text: 机
-      romaji: tsukue
-      reading: つくえ
+    - text: 調理台
+      romaji: chōridai
+      reading: ちょうりだい
       space_after: true
     - text: で
       romaji: de
@@ -763,9 +773,9 @@ scenes:
     - text: 作りました。
       romaji: tsukurimashita.
       reading: つくりました
-    spoken: あらったやさいをつくえのうえのしろいさらにおきました。ちいさいつくえであさごはんをつくりました。
-    romaji: Aratta yasai o tsukue no ue no shiroi sara ni okimashita. Chiisai tsukue de asa gohan o tsukurimashita.
-    translation_zh_tw: 將洗好的蔬菜放到桌上的白盤。在小桌做早餐。
+    spoken: あらったやさいをちょうりだいのうえのしろいさらにおきました。ちいさいちょうりだいであさごはんをつくりました。
+    romaji: Aratta yasai o chōridai no ue no shiroi sara ni okimashita. Chiisai chōridai de asa gohan o tsukurimashita.
+    translation_zh_tw: 將洗好的蔬菜放到料理檯上的白盤。在小料理檯做早餐。
 - id: s05
   image: images/1753/s05.webp
   visual_zh_tw: 昨天健坐在家餐桌，白盤上一片吐司與少量蔬菜，杯一個。
@@ -845,9 +855,9 @@ scenes:
       romaji: chiisai
       reading: ちいさい
       space_after: true
-    - text: 机
-      romaji: tsukue
-      reading: つくえ
+    - text: 調理台
+      romaji: chōridai
+      reading: ちょうりだい
       space_after: true
     - text: を
       romaji: o
@@ -886,10 +896,10 @@ scenes:
       space_after: true
     - text: できました。
       romaji: dekimashita.
-    spoken: きのうのあさごはんワパンとやさいでした。だいどころのちいさいつくえをつかって、ひとりであさごはんをつくることができました。
-    romaji: Kinō no asa gohan wa pan to yasai deshita. Daidokoro no chiisai tsukue o tsukatte, hitori de asa gohan
+    spoken: きのうのあさごはんワパンとやさいでした。だいどころのちいさいちょうりだいをつかって、ひとりであさごはんをつくることができました。
+    romaji: Kinō no asa gohan wa pan to yasai deshita. Daidokoro no chiisai chōridai o tsukatte, hitori de asa gohan
       o tsukuru koto ga dekimashita.
-    translation_zh_tw: 昨天早餐是麵包與蔬菜。用廚房小桌，自己做了早餐。
+    translation_zh_tw: 昨天早餐是麵包與蔬菜。用廚房小料理檯，自己做了早餐。
   - id: s05-l02
     speaker: ken
     spans:
@@ -1038,9 +1048,9 @@ scenes:
       romaji: chiisai
       reading: ちいさい
       space_after: true
-    - text: 机
-      romaji: tsukue
-      reading: つくえ
+    - text: 調理台
+      romaji: chōridai
+      reading: ちょうりだい
       space_after: true
     - text: の
       romaji: 'no'
@@ -1066,10 +1076,10 @@ scenes:
     - text: 置きました。
       romaji: okimashita.
       reading: おきました
-    spoken: そしてきょう、ケンワきのうとおなじだいどころであさごはんをつくります。まずちいさいつくえのうえにしろいさらをおきました。
-    romaji: Soshite kyō, Ken wa kinō to onaji daidokoro de asa gohan o tsukurimasu. Mazu chiisai tsukue no ue ni
+    spoken: そしてきょう、ケンワきのうとおなじだいどころであさごはんをつくります。まずちいさいちょうりだいのうえにしろいさらをおきました。
+    romaji: Soshite kyō, Ken wa kinō to onaji daidokoro de asa gohan o tsukurimasu. Mazu chiisai chōridai no ue ni
       shiroi sara o okimashita.
-    translation_zh_tw: 然後今天健在昨天同一廚房做早餐。先在小桌上放白盤。
+    translation_zh_tw: 然後今天健在昨天同一廚房做早餐。先在小料理檯上放白盤。
   - id: s06-l02
     speaker: ken
     spans:
@@ -1217,9 +1227,9 @@ scenes:
     - text: から、
       romaji: kara,
       space_after: true
-    - text: 机
-      romaji: tsukue
-      reading: つくえ
+    - text: 調理台
+      romaji: chōridai
+      reading: ちょうりだい
       space_after: true
     - text: の
       romaji: 'no'
@@ -1261,10 +1271,10 @@ scenes:
     - text: 置きました。
       romaji: okimashita.
       reading: おきました
-    spoken: ケンワやさいをひだりのところであらってから、つくえのうえのさらにおきました。パンもそのさらにおきました。
-    romaji: Ken wa yasai o hidari no tokoro de aratte kara, tsukue no ue no sara ni okimashita. Pan mo sono sara
+    spoken: ケンワやさいをひだりのところであらってから、ちょうりだいのうえのさらにおきました。パンもそのさらにおきました。
+    romaji: Ken wa yasai o hidari no tokoro de aratte kara, chōridai no ue no sara ni okimashita. Pan mo sono sara
       ni okimashita.
-    translation_zh_tw: 健在左邊洗蔬菜後，放到桌上的盤裡。麵包也放那個盤子上。
+    translation_zh_tw: 健在左邊洗蔬菜後，放到料理檯上的盤裡。麵包也放那個盤子上。
   - id: s07-l02
     speaker: ken
     spans:
@@ -1296,9 +1306,9 @@ scenes:
     - text: ね。
       romaji: ne.
       space_after: true
-    - text: 机
-      romaji: Tsukue
-      reading: つくえ
+    - text: 調理台
+      romaji: Chōridai
+      reading: ちょうりだい
       space_after: true
     - text: が
       romaji: ga
@@ -1329,9 +1339,9 @@ scenes:
       space_after: true
     - text: できました。
       romaji: dekimashita.
-    spoken: きのうとおなじあさごはんができましたね。つくえがちいさくても、ごはんをつくることができました。
-    romaji: Kinō to onaji asa gohan ga dekimashita ne. Tsukue ga chiisakute mo, gohan o tsukuru koto ga dekimashita.
-    translation_zh_tw: 做好與昨天相同的早餐呢。即使桌子小也能做飯。
+    spoken: きのうとおなじあさごはんができましたね。ちょうりだいがちいさくても、ごはんをつくることができました。
+    romaji: Kinō to onaji asa gohan ga dekimashita ne. Chōridai ga chiisakute mo, gohan o tsukuru koto ga dekimashita.
+    translation_zh_tw: 做好與昨天相同的早餐呢。即使料理檯小也能做飯。
 - id: s08
   image: images/1753/s08.webp
   visual_zh_tw: 健今日坐在餐桌前看同一款早餐，單一白盤與杯。
@@ -1415,9 +1425,9 @@ scenes:
     - text: の
       romaji: 'no'
       space_after: true
-    - text: 机
-      romaji: tsukue
-      reading: つくえ
+    - text: 調理台
+      romaji: chōridai
+      reading: ちょうりだい
       space_after: true
     - text: の
       romaji: 'no'
@@ -1439,10 +1449,10 @@ scenes:
     - text: 作りました。
       romaji: tsukurimashita.
       reading: つくりました
-    spoken: ケンワだいどころでつかったところをおもいだしました。ひだりであらって、まんなかのつくえのうえでごはんをつくりました。
-    romaji: Ken wa daidokoro de tsukatta tokoro o omoidashimashita. Hidari de aratte, mannaka no tsukue no ue de
+    spoken: ケンワだいどころでつかったところをおもいだしました。ひだりであらって、まんなかのちょうりだいのうえでごはんをつくりました。
+    romaji: Ken wa daidokoro de tsukatta tokoro o omoidashimashita. Hidari de aratte, mannaka no chōridai no ue de
       gohan o tsukurimashita.
-    translation_zh_tw: 健回想在廚房使用過的位置。在左邊洗，再在中間小桌做飯。
+    translation_zh_tw: 健回想在廚房使用過的位置。在左邊洗，再在中間的料理檯做飯。
   - id: s08-l02
     speaker: ken
     spans:
