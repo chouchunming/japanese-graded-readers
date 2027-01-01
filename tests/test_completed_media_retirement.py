@@ -11,6 +11,7 @@ from jgr.retired_video import checked_retirement
 from jgr.youtube_upload import DEFAULT_CHANNEL_ID, UploadBundle, UploadReceipt, write_receipt
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import retire_completed_media
 from retire_completed_media import (
     Candidate,
     completed_receipt,
@@ -104,3 +105,39 @@ def test_review_hold_and_changed_master_prevent_deletion(tmp_path: Path) -> None
     with pytest.raises(ValueError, match='master differs'):
         retire_group(repo, assets, candidate, backed, manifests, journal, apply=True)
     assert all(path.exists() for path in removable) and not journal.exists()
+
+
+def test_retirement_removes_only_exact_unshared_generated_originals(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    repo, assets, candidate, backed, manifests, removable, retained = make_fixture(tmp_path)
+    generated = tmp_path / 'generated_images'
+    monkeypatch.setattr(retire_completed_media, 'GENERATED_IMAGES_ROOT', generated)
+    staged = removable[3]
+    original = put(generated / 'run/exec-first.png', staged.read_bytes())
+    put(staged.with_suffix('.source.txt'), f'{staged.name}\t{digest(staged)}\t{original}\n'.encode())
+
+    shared_copy = put(staged.with_name('s02.png'), b'shared image')
+    shared = put(generated / 'run/exec-shared.png', shared_copy.read_bytes())
+    put(shared_copy.with_suffix('.source.txt'),
+        f'{shared_copy.name}\t{digest(shared_copy)}\t{shared}\n'.encode())
+    other = put(staged.parent.parent / '1699/s02.png', shared_copy.read_bytes())
+    put(other.with_suffix('.source.txt'), f'{other.name}\t{digest(other)}\t{shared}\n'.encode())
+
+    changed_copy = put(staged.with_name('s03.png'), b'scene before revision')
+    changed = put(generated / 'run/exec-changed.png', b'a different image now')
+    put(changed_copy.with_suffix('.source.txt'),
+        f'{changed_copy.name}\t{digest(changed_copy)}\t{changed}\n'.encode())
+
+    external_copy = put(staged.with_name('s04.png'), b'outside the generation cache')
+    external = put(tmp_path / 'other.png', external_copy.read_bytes())
+    put(external_copy.with_suffix('.source.txt'),
+        f'{external_copy.name}\t{digest(external_copy)}\t{external}\n'.encode())
+
+    journal = tmp_path / 'retirement.jsonl'
+    count, _ = retire_group(repo, assets, candidate, backed, manifests, journal, apply=False)
+    assert count == len(removable) + 4 and original.exists()
+    applied, _ = retire_group(repo, assets, candidate, backed, manifests, journal, apply=True)
+    assert applied == count and not original.exists()
+    assert shared.exists() and other.exists() and changed.exists() and external.exists()
+    assert all(path.exists() for path in retained)

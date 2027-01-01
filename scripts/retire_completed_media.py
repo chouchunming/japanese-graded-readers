@@ -30,6 +30,7 @@ from jgr.youtube_upload import (
 
 MEDIA_SUFFIXES = {'.mp4', '.mov', '.mkv', '.webm', '.png', '.jpg', '.jpeg', '.webp',
                   '.wav', '.mp3', '.m4a', '.aac', '.flac', '.ogg', '.opus', '.aiff'}
+GENERATED_IMAGES_ROOT = Path.home() / '.codex/generated_images'
 
 
 @dataclass(frozen=True)
@@ -167,6 +168,42 @@ def media_files(directory: Path, roots: tuple[Path, ...]) -> list[Path]:
             and safe_file(path, roots)]
 
 
+def generated_scene_sources(repo: Path, identifiers: set[str]) -> set[Path]:
+    """Bind generated originals to exact book-specific copy receipts before retirement."""
+    output = repo / 'output'
+    by_original: dict[Path, set[str]] = {}
+    copies: dict[Path, list[tuple[Path, str]]] = {}
+    for receipt in output.glob('*/artwork/*/*.source.txt'):
+        if not safe_file(receipt, (output,)):
+            continue
+        try:
+            fields = receipt.read_text(encoding='utf-8').strip().split('\t')
+        except (OSError, UnicodeError):
+            continue
+        if len(fields) != 3:
+            continue
+        filename, checksum, original_name = fields
+        original = Path(original_name)
+        if (Path(filename).name != filename or Path(filename).suffix != '.png'
+                or Path(filename).with_suffix('.source.txt').name != receipt.name
+                or original.suffix != '.png' or not original.is_relative_to(GENERATED_IMAGES_ROOT)):
+            continue
+        owner = receipt.parent.name
+        by_original.setdefault(original, set()).add(owner)
+        if owner in identifiers:
+            copies.setdefault(original, []).append((receipt.with_name(filename), checksum))
+
+    result = set()
+    for original, candidates in copies.items():
+        if not by_original[original] <= identifiers or not safe_file(original, (GENERATED_IMAGES_ROOT,)):
+            continue
+        original_hash = digest(original)
+        if any(checksum == original_hash and safe_file(copy, (output,)) and digest(copy) == checksum
+               for copy, checksum in candidates):
+            result.add(original)
+    return result
+
+
 def collect_book_files(repo: Path, assets: Path, manuscript: Path) -> set[Path]:
     """Only book-specific asset and staging paths, never tracked library previews."""
     record = read_json(manuscript)
@@ -213,6 +250,7 @@ def collect_group_files(repo: Path, assets: Path, candidate: Candidate,
         paths.add(video)
     for ident in candidate.metadata['book_ids']:
         paths.update(collect_book_files(repo, assets, manifests[ident]))
+    paths.update(generated_scene_sources(repo, set(candidate.metadata['book_ids'])))
     # Superseded renders from this exact compilation are also local caches.
     revisions = video.parent.parent/'_revisions'
     for folder in revisions.glob(f'{candidate.check.parent.name}-*'):
@@ -294,7 +332,7 @@ def retire_group(repo: Path, assets: Path, candidate: Candidate, backed: dict[st
                 checked_retirement(video, candidate.metadata['files'][video.name], candidate.receipt)
             for item in records:
                 path = Path(item['path'])
-                if not safe_file(path, (assets, repo/'output')):
+                if not safe_file(path, (assets, repo/'output', GENERATED_IMAGES_ROOT)):
                     raise ValueError(f'Local file changed after preflight: {path}')
                 info = path.stat()
                 if (info.st_dev, info.st_ino, info.st_size, info.st_mtime_ns) != (
