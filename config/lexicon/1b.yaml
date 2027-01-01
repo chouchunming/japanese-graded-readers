@@ -1,3 +1,27 @@
 level: 1B
 extends: 1a
-entries: []
+defaults:
+  noun: &noun {part_of_speech: noun, source_note: Level 1B experience and retrospection, category: core}
+  verb: &verb {part_of_speech: verb, source_note: Level 1B experience and retrospection, category: core}
+  adverb: &adverb {part_of_speech: adverb, source_note: Level 1B experience and retrospection, category: core}
+  functional: &functional {part_of_speech: functional, source_note: Level 1B temporal and discourse connections, category: functional_exempt}
+entries:
+  - {<<: *noun, lemma: 時, reading: とき}
+  - {<<: *noun, lemma: 先週, reading: せんしゅう}
+  - {<<: *noun, lemma: 去年, reading: きょねん}
+  - {<<: *noun, lemma: 毎日, reading: まいにち}
+  - {<<: *noun, lemma: 夕方, reading: ゆうがた}
+  - {<<: *noun, lemma: 話, reading: はなし}
+  - {<<: *noun, lemma: 一人, reading: ひとり}
+  - {<<: *verb, lemma: 思い出す, reading: おもいだす}
+  - {<<: *verb, lemma: 覚える, reading: おぼえる}
+  - {<<: *verb, lemma: 考える, reading: かんがえる}
+  - {<<: *verb, lemma: 違う, reading: ちがう}
+  - {<<: *adverb, lemma: 初めて, reading: はじめて}
+  - {<<: *adverb, lemma: よく, reading: よく}
+  - {<<: *functional, lemma: 先, reading: さき}
+  - {<<: *functional, lemma: 後, reading: あと}
+  - {<<: *functional, lemma: その後, reading: そのご}
+  - {<<: *functional, lemma: どんな, reading: どんな}
+  - {<<: *functional, lemma: また, reading: また}
+  - {<<: *functional, lemma: もっと, reading: もっと}
