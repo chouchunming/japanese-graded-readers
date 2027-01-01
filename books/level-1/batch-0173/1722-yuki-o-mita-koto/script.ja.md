@@ -62,9 +62,9 @@
 
 ## s07
 
-私は（わたくしは）朝（あさ）の公園（こうえん）で雪（ゆき）を見ました。（みました）ユキさんは（ワ）夕方（ゆうがた）の道（みち）で雪（ゆき）を見ました（みました）ね。
+私（わたし）は（ワ）朝（あさ）の公園（こうえん）で雪（ゆき）を見ました。（みました）ユキさんは（ワ）夕方（ゆうがた）の道（みち）で雪（ゆき）を見ました（みました）ね。
 
-*Watakushiha asa no kōen de yuki o mimashita. Yuki san wa yūgata no michi de yuki o mimashita ne.*
+*Watashi wa asa no kōen de yuki o mimashita. Yuki san wa yūgata no michi de yuki o mimashita ne.*
 
 はい。時間（じかん）と所（ところ）は（ワ）違います（ちがいます）が、二人（ふたり）は（ワ）温かい（あたたかい）服（ふく）を着て、（きて）手袋（てぶくろ）をしました。
 
