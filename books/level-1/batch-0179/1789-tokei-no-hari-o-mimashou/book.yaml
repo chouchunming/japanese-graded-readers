@@ -1,0 +1,1595 @@
+schema_version: 3
+id: '1789'
+batch: batch-0179
+level: 1B
+slug: tokei-no-hari-o-mimashou
+title: 時計の針を見ましょう
+summary_zh_tw: 米娜使用可轉動教學鐘面介紹上午與下午相同位置的時針，回顧兩個時刻的活動。
+speakers:
+- narrator
+- mina
+vocabulary:
+- surface: 時計
+  reading: とけい
+  lemma: 時計
+  romaji: tokei
+  spans:
+  - text: 時計
+    romaji: tokei
+    reading: とけい
+  translation_zh_tw: 時鐘
+  scene_id: s01
+- surface: 針
+  reading: はり
+  lemma: 針
+  romaji: hari
+  spans:
+  - text: 針
+    romaji: hari
+    reading: はり
+  translation_zh_tw: 鐘針
+  scene_id: s02
+- surface: 時
+  reading: じ
+  lemma: 時
+  romaji: ji
+  spans:
+  - text: 時
+    romaji: ji
+    reading: じ
+  translation_zh_tw: 點鐘
+  scene_id: s03
+- surface: 朝
+  reading: あさ
+  lemma: 朝
+  romaji: asa
+  spans:
+  - text: 朝
+    romaji: asa
+    reading: あさ
+  translation_zh_tw: 早晨
+  scene_id: s04
+- surface: 夕方
+  reading: ゆうがた
+  lemma: 夕方
+  romaji: yūgata
+  spans:
+  - text: 夕方
+    romaji: yūgata
+    reading: ゆうがた
+  translation_zh_tw: 傍晚
+  scene_id: s06
+lexical_exceptions:
+- lemma: 針
+  reason: Two clock hands visible in exact configuration.
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 七時
+  reason: Exact 7:00 minute 12 hour 7 on teaching clock.
+  supporting_scene_ids:
+  - s01
+  - s02
+  - s03
+  - s04
+  - s05
+  - s06
+  - s07
+  - s08
+- lemma: 十二
+  reason: Correct clock dial top number twelve.
+  supporting_scene_ids:
+  - s02
+  - s03
+  - s06
+- lemma: 開く
+  reason: Open blue book at evening reading scene.
+  supporting_scene_ids:
+  - s06
+scenes:
+- id: s01
+  image: images/1789/s01.webp
+  visual_zh_tw: 米娜把教學時鐘放在客廳桌上的立架，顯示七點整。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Home living room table, Mina using
+    one circular teaching clock held upright on stable wooden easel, no working wall clocks. Teaching clock has
+    exactly twelve clear numerals 1–12 correctly spaced clockwise, exactly two hands, no seconds hand. All scenes
+    where clock appears MUST show 7:00: long minute hand at top 12, shorter hour hand exactly at 7 lower-left. Early
+    morning scene warm daylight, evening scene dusk, same model only. No other numerals or text. Mina, Japanese
+    woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers. Mina
+    beside upright teaching clock on stable easel, exact circular face with numerals 1 through 12 clockwise, short
+    hour hand points 7, long minute hand points 12; no seconds hand. Show only the stated cast; each person has
+    exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures
+    stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show
+    connected hands at the action, with physically plausible grips. Furniture and architecture never intersect a
+    silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text.'
+  continuity:
+    characters: &id001
+    - mina
+    location: living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - 'Home living room table, Mina using one circular teaching clock held upright on stable wooden easel, no working
+      wall clocks. Teaching clock has exactly twelve clear numerals 1–12 correctly spaced clockwise, exactly two
+      hands, no seconds hand. All scenes where clock appears MUST show 7:00: long minute hand at top 12, shorter
+      hour hand exactly at 7 lower-left. Early morning scene warm daylight, evening scene dusk, same model only.
+      No other numerals or text.'
+    carry_over:
+    - 米娜把教學時鐘放在客廳桌上的立架，顯示七點整。
+  lines:
+  - id: s01-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 小さい
+      romaji: chiisai
+      reading: ちいさい
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ます。
+      romaji: mimasu.
+      reading: みます
+      space_after: true
+    - text: この
+      romaji: Kono
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見ましょう。
+      romaji: mimashō.
+      reading: みましょう
+    spoken: ミナはいえのへやでちいさいとけいをみます。このとけいはつくえのうえにあります。とけいのはりをみましょう。
+    romaji: Mina wa ie no heya de chiisai tokei o mimasu. Kono tokei wa tsukue no ue ni arimasu. Tokei no hari o
+      mimashō.
+    translation_zh_tw: 米娜在家中房間看小時鐘。時鐘在桌上。一起看鐘針吧。
+  - id: s01-l02
+    speaker: narrator
+    spans:
+    - text: 昨日、
+      romaji: Kinō,
+      reading: きのう
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 夜
+      romaji: yoru
+      reading: よる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: いました。
+      romaji: imashita.
+      space_after: true
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見て、
+      romaji: mite,
+      reading: みて
+      space_after: true
+    - text: 昨日
+      romaji: kinō
+      reading: きのう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 話します。
+      romaji: hanashimasu.
+      reading: はなします
+    spoken: きのう、ミナはあさのしちじとよるのしちじにこのへやにいました。きょうはとけいをみて、きのうのことをはなします。
+    romaji: Kinō, Mina wa asa no shichiji to yoru no shichiji ni kono heya ni imashita. Kyō wa tokei o mite, kinō
+      no koto o hanashimasu.
+    translation_zh_tw: 昨天米娜早上七點和晚上七點都在這個房間。今天看時鐘，談昨天的事。
+- id: s02
+  image: images/1789/s02.webp
+  visual_zh_tw: 米娜指向正確的分針與時針，時鐘維持七點整。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Home living room table, Mina using
+    one circular teaching clock held upright on stable wooden easel, no working wall clocks. Teaching clock has
+    exactly twelve clear numerals 1–12 correctly spaced clockwise, exactly two hands, no seconds hand. All scenes
+    where clock appears MUST show 7:00: long minute hand at top 12, shorter hour hand exactly at 7 lower-left. Early
+    morning scene warm daylight, evening scene dusk, same model only. No other numerals or text. Mina, Japanese
+    woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers. Close
+    side frontal view of same teaching clock stably upright, long minute hand at 12, shorter hour hand at 7, complete
+    correct dial; Mina points beside hands without obscuring numbers. Show only the stated cast; each person has
+    exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures
+    stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show
+    connected hands at the action, with physically plausible grips. Furniture and architecture never intersect a
+    silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - 'Home living room table, Mina using one circular teaching clock held upright on stable wooden easel, no working
+      wall clocks. Teaching clock has exactly twelve clear numerals 1–12 correctly spaced clockwise, exactly two
+      hands, no seconds hand. All scenes where clock appears MUST show 7:00: long minute hand at top 12, shorter
+      hour hand exactly at 7 lower-left. Early morning scene warm daylight, evening scene dusk, same model only.
+      No other numerals or text.'
+    carry_over:
+    - 米娜指向正確的分針與時針，時鐘維持七點整。
+  lines:
+  - id: s02-l01
+    speaker: narrator
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 短い
+      romaji: mijikai
+      reading: みじかい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: 長い
+      romaji: Nagai
+      reading: ながい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 十二
+      romaji: jūni
+      reading: じゅうに
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: とけいにはながいはりとみじかいはりがあります。ながいはりはうえのじゅうにのところにあります。
+    romaji: Tokei ni wa nagai hari to mijikai hari ga arimasu. Nagai hari wa ue no jūni no tokoro ni arimasu.
+    translation_zh_tw: 時鐘有長針與短針。長針在上方十二的位置。
+  - id: s02-l02
+    speaker: narrator
+    spans:
+    - text: 短い
+      romaji: Mijikai
+      reading: みじかい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 左
+      romaji: hidari
+      reading: ひだり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 下
+      romaji: shita
+      reading: した
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 七
+      romaji: nana
+      reading: なな
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+      space_after: true
+    - text: 長い
+      romaji: Nagai
+      reading: ながい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 短い
+      romaji: mijikai
+      reading: みじかい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 違う
+      romaji: chigau
+      reading: ちがう
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: あります。
+      romaji: arimasu.
+    spoken: みじかいはりはひだりのしたのななのところにあります。ながいはりとみじかいはりはちがうところにあります。
+    romaji: Mijikai hari wa hidari no shita no nana no tokoro ni arimasu. Nagai hari to mijikai hari wa chigau tokoro
+      ni arimasu.
+    translation_zh_tw: 短針在左下方七的位置。長針和短針位於不同處。
+- id: s03
+  image: images/1789/s03.webp
+  visual_zh_tw: 米娜坐在教學鐘旁確認七點整，手不遮住任何數字。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Home living room table, Mina using
+    one circular teaching clock held upright on stable wooden easel, no working wall clocks. Teaching clock has
+    exactly twelve clear numerals 1–12 correctly spaced clockwise, exactly two hands, no seconds hand. All scenes
+    where clock appears MUST show 7:00: long minute hand at top 12, shorter hour hand exactly at 7 lower-left. Early
+    morning scene warm daylight, evening scene dusk, same model only. No other numerals or text. Mina, Japanese
+    woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers. Mina
+    seated by upright exact teaching clock, short hand at 7, long at 12, no other time cues, natural gesturing and
+    correct face. Show only the stated cast; each person has exactly two arms, two hands, and two legs. No extra
+    limbs. Preserve fixed architecture and props. Standing figures stand with connected feet planted on the clear
+    floor or pavement; seated figures are visibly supported. Show connected hands at the action, with physically
+    plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge. Place faces
+    and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos, or decorative
+    text.'
+  continuity:
+    characters: *id001
+    location: living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - 'Home living room table, Mina using one circular teaching clock held upright on stable wooden easel, no working
+      wall clocks. Teaching clock has exactly twelve clear numerals 1–12 correctly spaced clockwise, exactly two
+      hands, no seconds hand. All scenes where clock appears MUST show 7:00: long minute hand at top 12, shorter
+      hour hand exactly at 7 lower-left. Early morning scene warm daylight, evening scene dusk, same model only.
+      No other numerals or text.'
+    carry_over:
+    - 米娜坐在教學鐘旁確認七點整，手不遮住任何數字。
+  lines:
+  - id: s03-l01
+    speaker: mina
+    spans:
+    - text: 長い
+      romaji: Nagai
+      reading: ながい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 十二
+      romaji: jūni
+      reading: じゅうに
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: 短い
+      romaji: mijikai
+      reading: みじかい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: が
+      romaji: ga
+      space_after: true
+    - text: 七
+      romaji: nana
+      reading: なな
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: から、
+      romaji: kara,
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: ながいはりがじゅうにで、みじかいはりがななですから、このとけいはしちじです。
+    romaji: Nagai hari ga jūni de, mijikai hari ga nana desu kara, kono tokei wa shichiji desu.
+    translation_zh_tw: 長針在十二，短針在七，所以這個時鐘是七點整。
+  - id: s03-l02
+    speaker: narrator
+    spans:
+    - text: 昨日
+      romaji: Kinō
+      reading: きのう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 朝、
+      romaji: asa,
+      reading: あさ
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 朝ご飯
+      romaji: asagohan
+      reading: あさごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べました。
+      romaji: tabemashita.
+      reading: たべました
+      space_after: true
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 明るかった
+      romaji: akarukatta
+      reading: あかるかった
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きのうのあさ、ミナはしちじにこのへやであさごはんをたべました。あさのそとはあかるかったです。
+    romaji: Kinō no asa, Mina wa shichiji ni kono heya de asagohan o tabemashita. Asa no soto wa akarukatta desu.
+    translation_zh_tw: 昨天早上米娜七點在這個房間吃早餐。早晨外面很明亮。
+- id: s04
+  image: images/1789/s04.webp
+  visual_zh_tw: 米娜站在有晨光的窗邊，桌上七點教學鐘與早餐圖卡。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Home living room table, Mina using
+    one circular teaching clock held upright on stable wooden easel, no working wall clocks. Teaching clock has
+    exactly twelve clear numerals 1–12 correctly spaced clockwise, exactly two hands, no seconds hand. All scenes
+    where clock appears MUST show 7:00: long minute hand at top 12, shorter hour hand exactly at 7 lower-left. Early
+    morning scene warm daylight, evening scene dusk, same model only. No other numerals or text. Mina, Japanese
+    woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers. Morning
+    light through window, Mina standing by teaching clock still exactly seven with short 7 long 12, beside it one
+    small simple illustration card of bowl of rice and cup, no text. Show only the stated cast; each person has
+    exactly two arms, two hands, and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures
+    stand with connected feet planted on the clear floor or pavement; seated figures are visibly supported. Show
+    connected hands at the action, with physically plausible grips. Furniture and architecture never intersect a
+    silhouette. Crops end at a frame edge. Place faces and learning objects above the lower 20 percent. Full-bleed
+    natural foreground. No captions, logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - 'Home living room table, Mina using one circular teaching clock held upright on stable wooden easel, no working
+      wall clocks. Teaching clock has exactly twelve clear numerals 1–12 correctly spaced clockwise, exactly two
+      hands, no seconds hand. All scenes where clock appears MUST show 7:00: long minute hand at top 12, shorter
+      hour hand exactly at 7 lower-left. Early morning scene warm daylight, evening scene dusk, same model only.
+      No other numerals or text.'
+    carry_over:
+    - 米娜站在有晨光的窗邊，桌上七點教學鐘與早餐圖卡。
+  lines:
+  - id: s04-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝ご飯
+      romaji: asagohan
+      reading: あさごはん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: そば
+      romaji: soba
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きました。
+      romaji: okimashita.
+      reading: おきました
+      space_after: true
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: で
+      romaji: de
+      space_after: true
+    - text: 朝ご飯
+      romaji: asagohan
+      reading: あさごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べた
+      romaji: tabeta
+      reading: たべた
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 思い出します。
+      romaji: omoidashimasu.
+      reading: おもいだします
+    spoken: ミナはあさごはんのえをとけいのそばにおきました。あさのしちじにいえであさごはんをたべたことをおもいだします。
+    romaji: Mina wa asagohan no e o tokei no soba ni okimashita. Asa no shichiji ni ie de asagohan o tabeta koto
+      o omoidashimasu.
+    translation_zh_tw: 米娜把早餐圖畫放在時鐘旁。回想早上七點在家吃早餐。
+  - id: s04-l02
+    speaker: mina
+    spans:
+    - text: 昨日
+      romaji: Kinō
+      reading: きのう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 朝ご飯
+      romaji: asagohan
+      reading: あさごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べました。
+      romaji: tabemashita.
+      reading: たべました
+      space_after: true
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時間
+      romaji: jikan
+      reading: じかん
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: きのうはこのじかんにあさごはんをたべました。あさのしちじはあさのじかんですね。
+    romaji: Kinō wa kono jikan ni asagohan o tabemashita. Asa no shichiji wa asa no jikan desu ne.
+    translation_zh_tw: 昨天這個時間吃了早餐。早上七點是早晨的時間呢。
+- id: s05
+  image: images/1789/s05.webp
+  visual_zh_tw: 米娜將早餐圖卡收起，將一本藍書放在教學鐘旁。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Home living room table, Mina using
+    one circular teaching clock held upright on stable wooden easel, no working wall clocks. Teaching clock has
+    exactly twelve clear numerals 1–12 correctly spaced clockwise, exactly two hands, no seconds hand. All scenes
+    where clock appears MUST show 7:00: long minute hand at top 12, shorter hour hand exactly at 7 lower-left. Early
+    morning scene warm daylight, evening scene dusk, same model only. No other numerals or text. Mina, Japanese
+    woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers. Same
+    teaching clock with exact 7:00 upright, breakfast card removed. Mina places one closed plain blue book on table
+    beside clock. Daylight neutral. Show only the stated cast; each person has exactly two arms, two hands, and
+    two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - 'Home living room table, Mina using one circular teaching clock held upright on stable wooden easel, no working
+      wall clocks. Teaching clock has exactly twelve clear numerals 1–12 correctly spaced clockwise, exactly two
+      hands, no seconds hand. All scenes where clock appears MUST show 7:00: long minute hand at top 12, shorter
+      hour hand exactly at 7 lower-left. Early morning scene warm daylight, evening scene dusk, same model only.
+      No other numerals or text.'
+    carry_over:
+    - 米娜將早餐圖卡收起，將一本藍書放在教學鐘旁。
+  lines:
+  - id: s05-l01
+    speaker: narrator
+    spans:
+    - text: 昨日
+      romaji: Kinō
+      reading: きのう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 朝ご飯
+      romaji: asagohan
+      reading: あさごはん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 後
+      romaji: ato
+      reading: あと
+      space_after: true
+    - text: で、
+      romaji: de,
+      space_after: true
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 外
+      romaji: soto
+      reading: そと
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 行きました。
+      romaji: ikimashita.
+      reading: いきました
+      space_after: true
+    - text: 夕方
+      romaji: Yūgata
+      reading: ゆうがた
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: へ
+      romaji: e
+      space_after: true
+    - text: 帰って、
+      romaji: kaette,
+      reading: かえって
+      space_after: true
+    - text: 家
+      romaji: ie
+      reading: いえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 部屋
+      romaji: heya
+      reading: へや
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 来ました。
+      romaji: kimashita.
+      reading: きました
+    spoken: きのうのあさごはんのあとで、ミナはそとへいきました。ゆうがたにいえへかえって、いえのへやにきました。
+    romaji: Kinō no asagohan no ato de, Mina wa soto e ikimashita. Yūgata ni ie e kaette, ie no heya ni kimashita.
+    translation_zh_tw: 昨天早餐後米娜出門了。傍晚回到家，來到房間。
+  - id: s05-l02
+    speaker: narrator
+    spans:
+    - text: 夜
+      romaji: Yoru
+      reading: よる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: この
+      romaji: kono
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読みました。
+      romaji: yomimashita.
+      reading: よみました
+      space_after: true
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: でした。
+      romaji: deshita.
+    spoken: よるのしちじにはこのあおいほんをよみました。あさのしちじとおなじとけいのはりでした。
+    romaji: Yoru no shichiji ni wa kono aoi hon o yomimashita. Asa no shichiji to onaji tokei no hari deshita.
+    translation_zh_tw: 晚上七點讀了這本藍書。鐘針與早上七點相同。
+- id: s06
+  image: images/1789/s06.webp
+  visual_zh_tw: 畫面傍晚窗外日落，米娜坐在桌旁看著七點教學鐘與藍書。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Home living room table, Mina using
+    one circular teaching clock held upright on stable wooden easel, no working wall clocks. Teaching clock has
+    exactly twelve clear numerals 1–12 correctly spaced clockwise, exactly two hands, no seconds hand. All scenes
+    where clock appears MUST show 7:00: long minute hand at top 12, shorter hour hand exactly at 7 lower-left. Early
+    morning scene warm daylight, evening scene dusk, same model only. No other numerals or text. Mina, Japanese
+    woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers. Dusk
+    seen through window, Mina seated at table, one blue book open toward her, teaching clock unchanged showing exactly
+    7:00, short 7 long 12. Show only the stated cast; each person has exactly two arms, two hands, and two legs.
+    No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet planted on
+    the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action, with
+    physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame edge.
+    Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions, logos,
+    or decorative text.'
+  continuity:
+    characters: *id001
+    location: living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - 'Home living room table, Mina using one circular teaching clock held upright on stable wooden easel, no working
+      wall clocks. Teaching clock has exactly twelve clear numerals 1–12 correctly spaced clockwise, exactly two
+      hands, no seconds hand. All scenes where clock appears MUST show 7:00: long minute hand at top 12, shorter
+      hour hand exactly at 7 lower-left. Early morning scene warm daylight, evening scene dusk, same model only.
+      No other numerals or text.'
+    carry_over:
+    - 畫面傍晚窗外日落，米娜坐在桌旁看著七點教學鐘與藍書。
+  lines:
+  - id: s06-l01
+    speaker: narrator
+    spans:
+    - text: ミナ
+      romaji: Mina
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 開いて、
+      romaji: hiraite,
+      reading: ひらいて
+      space_after: true
+    - text: 昨日
+      romaji: kinō
+      reading: きのう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 夜
+      romaji: yoru
+      reading: よる
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 読んだ
+      romaji: yonda
+      reading: よんだ
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 思い出します。
+      romaji: omoidashimasu.
+      reading: おもいだします
+      space_after: true
+    - text: 夕方
+      romaji: Yūgata
+      reading: ゆうがた
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 後
+      romaji: ato
+      reading: あと
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: でした。
+      romaji: deshita.
+    spoken: ミナはあおいほんをひらいて、きのうのよるによんだことをおもいだします。ゆうがたのあとのしちじでした。
+    romaji: Mina wa aoi hon o hiraite, kinō no yoru ni yonda koto o omoidashimasu. Yūgata no ato no shichiji deshita.
+    translation_zh_tw: 米娜打開藍書，回想昨晚讀書的事。那是傍晚過後的七點。
+  - id: s06-l02
+    speaker: narrator
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 長い
+      romaji: nagai
+      reading: ながい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 十二、
+      romaji: jūni,
+      reading: じゅうに
+      space_after: true
+    - text: 短い
+      romaji: mijikai
+      reading: みじかい
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 七
+      romaji: nana
+      reading: なな
+      space_after: true
+    - text: です。
+      romaji: desu.
+      space_after: true
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 夜
+      romaji: yoru
+      reading: よる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: とけいのながいはりはじゅうに、みじかいはりはななです。あさのしちじとよるのしちじはおなじはりのところです。
+    romaji: Tokei no nagai hari wa jūni, mijikai hari wa nana desu. Asa no shichiji to yoru no shichiji wa onaji
+      hari no tokoro desu.
+    translation_zh_tw: 時鐘的長針在十二，短針在七。早上七點與晚上七點的鐘針位置相同。
+- id: s07
+  image: images/1789/s07.webp
+  visual_zh_tw: 米娜在同一教學鐘旁放回早餐圖卡與藍書作比較。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Home living room table, Mina using
+    one circular teaching clock held upright on stable wooden easel, no working wall clocks. Teaching clock has
+    exactly twelve clear numerals 1–12 correctly spaced clockwise, exactly two hands, no seconds hand. All scenes
+    where clock appears MUST show 7:00: long minute hand at top 12, shorter hour hand exactly at 7 lower-left. Early
+    morning scene warm daylight, evening scene dusk, same model only. No other numerals or text. Mina, Japanese
+    woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers. Teaching
+    clock upright still exact 7:00 short 7 long 12, breakfast illustration card on left and plain blue book on right,
+    Mina seated and looking at both. Show only the stated cast; each person has exactly two arms, two hands, and
+    two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - 'Home living room table, Mina using one circular teaching clock held upright on stable wooden easel, no working
+      wall clocks. Teaching clock has exactly twelve clear numerals 1–12 correctly spaced clockwise, exactly two
+      hands, no seconds hand. All scenes where clock appears MUST show 7:00: long minute hand at top 12, shorter
+      hour hand exactly at 7 lower-left. Early morning scene warm daylight, evening scene dusk, same model only.
+      No other numerals or text.'
+    carry_over:
+    - 米娜在同一教學鐘旁放回早餐圖卡與藍書作比較。
+  lines:
+  - id: s07-l01
+    speaker: narrator
+    spans:
+    - text: 朝ご飯
+      romaji: Asagohan
+      reading: あさごはん
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 絵
+      romaji: e
+      reading: え
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 青い
+      romaji: aoi
+      reading: あおい
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 机
+      romaji: tsukue
+      reading: つくえ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 上
+      romaji: ue
+      reading: うえ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 一緒
+      romaji: issho
+      reading: いっしょ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 置きました。
+      romaji: okimashita.
+      reading: おきました
+      space_after: true
+    - text: 二つ
+      romaji: Futatsu
+      reading: ふたつ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 昨日
+      romaji: kinō
+      reading: きのう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: あさごはんのえとあおいほんをつくえのうえにいっしょにおきました。ふたつはきのうのしちじのことです。
+    romaji: Asagohan no e to aoi hon o tsukue no ue ni issho ni okimashita. Futatsu wa kinō no shichiji no koto
+      desu.
+    translation_zh_tw: 將早餐圖畫與藍書一起放在桌上。兩樣都代表昨天七點的事。
+  - id: s07-l02
+    speaker: mina
+    spans:
+    - text: 朝
+      romaji: Asa
+      reading: あさ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝ご飯
+      romaji: asagohan
+      reading: あさごはん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 食べました。
+      romaji: tabemashita.
+      reading: たべました
+      space_after: true
+    - text: 夜
+      romaji: Yoru
+      reading: よる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 本
+      romaji: hon
+      reading: ほん
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 読みました。
+      romaji: yomimashita.
+      reading: よみました
+      space_after: true
+    - text: した
+      romaji: Shita
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 違います。
+      romaji: chigaimasu.
+      reading: ちがいます
+    spoken: あさのしちじはあさごはんをたべました。よるのしちじはほんをよみました。したことはちがいます。
+    romaji: Asa no shichiji wa asagohan o tabemashita. Yoru no shichiji wa hon o yomimashita. Shita koto wa chigaimasu.
+    translation_zh_tw: 早上七點吃早餐，晚上七點讀書，做的事情不同。
+- id: s08
+  image: images/1789/s08.webp
+  visual_zh_tw: 米娜坐在桌旁，七點教學鐘、早餐卡及藍書仍完整呈現。
+  image_prompt_en: 'Original warm Japanese lifestyle editorial illustration, watercolor and pencil, soft natural
+    colors, paper grain, mature realistic adult proportions, single 16:9 moment. Home living room table, Mina using
+    one circular teaching clock held upright on stable wooden easel, no working wall clocks. Teaching clock has
+    exactly twelve clear numerals 1–12 correctly spaced clockwise, exactly two hands, no seconds hand. All scenes
+    where clock appears MUST show 7:00: long minute hand at top 12, shorter hour hand exactly at 7 lower-left. Early
+    morning scene warm daylight, evening scene dusk, same model only. No other numerals or text. Mina, Japanese
+    woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy trousers. Mina
+    smiles beside the identical teaching clock with exact same 7:00 hand positions, one breakfast card and one blue
+    book on table, warm indoor lighting. Show only the stated cast; each person has exactly two arms, two hands,
+    and two legs. No extra limbs. Preserve fixed architecture and props. Standing figures stand with connected feet
+    planted on the clear floor or pavement; seated figures are visibly supported. Show connected hands at the action,
+    with physically plausible grips. Furniture and architecture never intersect a silhouette. Crops end at a frame
+    edge. Place faces and learning objects above the lower 20 percent. Full-bleed natural foreground. No captions,
+    logos, or decorative text.'
+  continuity:
+    characters: *id001
+    location: living room
+    time: as depicted; same day unless stated
+    character_details:
+    - Mina, Japanese woman aged 29, shoulder-length side-parted dark-brown hair, mustard cardigan, ivory top, navy
+      trousers.
+    location_details:
+    - 'Home living room table, Mina using one circular teaching clock held upright on stable wooden easel, no working
+      wall clocks. Teaching clock has exactly twelve clear numerals 1–12 correctly spaced clockwise, exactly two
+      hands, no seconds hand. All scenes where clock appears MUST show 7:00: long minute hand at top 12, shorter
+      hour hand exactly at 7 lower-left. Early morning scene warm daylight, evening scene dusk, same model only.
+      No other numerals or text.'
+    carry_over:
+    - 米娜坐在桌旁，七點教學鐘、早餐卡及藍書仍完整呈現。
+  lines:
+  - id: s08-l01
+    speaker: narrator
+    spans:
+    - text: 昨日
+      romaji: Kinō
+      reading: きのう
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: と
+      romaji: to
+      space_after: true
+    - text: 夜
+      romaji: yoru
+      reading: よる
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: に
+      romaji: ni
+      space_after: true
+    - text: 違う
+      romaji: chigau
+      reading: ちがう
+      space_after: true
+    - text: こと
+      romaji: koto
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: しました。
+      romaji: shimashita.
+      space_after: true
+    - text: でも、
+      romaji: Demo,
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 二つ
+      romaji: futatsu
+      reading: ふたつ
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 針
+      romaji: hari
+      reading: はり
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: ところ
+      romaji: tokoro
+      space_after: true
+    - text: は
+      romaji: wa
+      space_after: true
+    - text: 同じ
+      romaji: onaji
+      reading: おなじ
+      space_after: true
+    - text: です。
+      romaji: desu.
+    spoken: きのうはあさとよるのしちじにちがうことをしました。でも、とけいのふたつのはりのところはおなじです。
+    romaji: Kinō wa asa to yoru no shichiji ni chigau koto o shimashita. Demo, tokei no futatsu no hari no tokoro
+      wa onaji desu.
+    translation_zh_tw: 昨天早晚七點做了不同的事。但時鐘兩根針的位置相同。
+  - id: s08-l02
+    speaker: mina
+    spans:
+    - text: 時計
+      romaji: Tokei
+      reading: とけい
+      space_after: true
+    - text: を
+      romaji: o
+      space_after: true
+    - text: 見る
+      romaji: miru
+      reading: みる
+      space_after: true
+    - text: 時
+      romaji: toki
+      reading: とき
+      space_after: true
+    - text: は、
+      romaji: wa,
+      space_after: true
+    - text: 朝
+      romaji: asa
+      reading: あさ
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: 夜
+      romaji: yoru
+      reading: よる
+      space_after: true
+    - text: か
+      romaji: ka
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 考えます。
+      romaji: kangaemasu.
+      reading: かんがえます
+      space_after: true
+    - text: 今日
+      romaji: Kyō
+      reading: きょう
+      space_after: true
+    - text: の
+      romaji: 'no'
+      space_after: true
+    - text: 時計
+      romaji: tokei
+      reading: とけい
+      space_after: true
+    - text: も
+      romaji: mo
+      space_after: true
+    - text: 七時
+      romaji: shichiji
+      reading: しちじ
+      space_after: true
+    - text: です
+      romaji: desu
+      space_after: true
+    - text: ね。
+      romaji: ne.
+    spoken: とけいをみるときは、あさかよるかもかんがえます。きょうのとけいもしちじですね。
+    romaji: Tokei o miru toki wa, asa ka yoru ka mo kangaemasu. Kyō no tokei mo shichiji desu ne.
+    translation_zh_tw: 看鐘時，也會想是早上還是晚上。今天這個鐘也顯示七點呢。
