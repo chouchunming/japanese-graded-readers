@@ -16,6 +16,7 @@ class InternalLevel(StrEnum):
     ZERO_C = "0C"
     ZERO_D = "0D"
     ONE_A = "1A"
+    ONE_B = "1B"
 
 
 class ContentType(StrEnum):
