@@ -16,7 +16,7 @@
 | 1737–1740 | 20:24 | [日文](1737-1740/ja.srt) · [繁中](1737-1740/zh-TW.srt) | [章節](1737-1740/chapters.txt) | [SHA-256](1737-1740/verification.json) |
 | 1741–1744 | 20:04 | [日文](1741-1744/ja.srt) · [繁中](1741-1744/zh-TW.srt) | [章節](1741-1744/chapters.txt) | [SHA-256](1741-1744/verification.json) |
 | 1745–1748 | 20:02 | [日文](1745-1748/ja.srt) · [繁中](1745-1748/zh-TW.srt) | [章節](1745-1748/chapters.txt) | [SHA-256](1745-1748/verification.json) |
-| 1749–1752 | 20:03 | [日文](1749-1752/ja.srt) · [繁中](1749-1752/zh-TW.srt) | [章節](1749-1752/chapters.txt) | [SHA-256](1749-1752/verification.json) |
+| 1749–1752 | 20:04 | [日文](1749-1752/ja.srt) · [繁中](1749-1752/zh-TW.srt) | [章節](1749-1752/chapters.txt) | [SHA-256](1749-1752/verification.json) |
 | 1753–1756 | 20:25 | [日文](1753-1756/ja.srt) · [繁中](1753-1756/zh-TW.srt) | [章節](1753-1756/chapters.txt) | [SHA-256](1753-1756/verification.json) |
 | 1757–1760 | 20:08 | [日文](1757-1760/ja.srt) · [繁中](1757-1760/zh-TW.srt) | [章節](1757-1760/chapters.txt) | [SHA-256](1757-1760/verification.json) |
 | 1761–1764 | 20:29 | [日文](1761-1764/ja.srt) · [繁中](1761-1764/zh-TW.srt) | [章節](1761-1764/chapters.txt) | [SHA-256](1761-1764/verification.json) |

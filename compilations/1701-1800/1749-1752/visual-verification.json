@@ -2,9 +2,9 @@
   "episode": "1749-1752",
   "status": "pass",
   "reviewer": "author_1661_1700",
-  "mp4_sha256": "df2e106ca31915df3488fc878f8fba1adfb727ca94a1babbfe053cd359564c10",
+  "mp4_sha256": "c75a64d7e00cb6cbedbb9835219a80a6871f30ebb41943b1c936905ef50725ea",
   "source_review_sha256": {
-    "1749": "34a24374b9f5be60d9ae04af8bf2378188080554844500885e043efde238127c",
+    "1749": "41365cc7d422b69d5f865aeaced002be5cb1642f6814d93011a2dab05c6d6f29",
     "1750": "035cb5ae231818f317d8868e1660e01b8f93a6d771b88d670e61c2b0cfe70ea7",
     "1751": "100d43961224d44e209acf635f15545d3b6feeefd218d3defb91858b86f54f40",
     "1752": "1be37b7d20bd8e8ffa37b19f9d2af172edd79a1e9a3c2ad77a146042e17be109"
@@ -12,9 +12,9 @@
   "proofs": [
     {
       "filename": "1749-1752-prepared-guided.jpg",
-      "sha256": "2306e5b9c135690224608e6e526c052b09ff0bf5beabab814e5154f4fb64c0f2",
+      "sha256": "ba5ef0d5082e94ff98446de6f02394f54b9f71e5ddb620b77eb49220952e8e70",
       "status": "pass",
-      "notes": "32 prepared guided samples reviewed with 64 underlying line layouts and densest full-resolution caption per book already individually approved by agent2. Entire art and Japanese/kana/romaji safe area intact, consistent reading order across library, dinner, fruit shop and phone stories."
+      "notes": "32 prepared guided samples reviewed with 64 underlying line layouts and densest full-resolution caption per book already individually approved by agent2. Entire art and Japanese/kana/romaji safe area intact, consistent reading order across library, dinner, fruit shop and phone stories. Corrected 1749 s07 カウンター terminology reviewed full 1080p and exact source binding; current selected narration and caption match."
     },
     {
       "filename": "1749-1752-prepared-listening.jpg",
@@ -30,27 +30,27 @@
     },
     {
       "filename": "1749-1752-contact-sheet.jpg",
-      "sha256": "f75c40b61da3ec86be1c70d8a23cc5124f7741472009d51fab2b5021dcfe9cc2",
+      "sha256": "8b2a3f93fb3ca406629affbdbee23b153bab492be0585b59f2fcb7ab777b851d",
       "status": "pass",
-      "notes": "32 decoded guided frames visually match approved line layout and full art across all four narratives; independent 172 actual selected audio queries zero discrepancies. Captions and illustration frame edges are unchanged."
+      "notes": "32 decoded guided frames visually match approved line layout and full art across all four narratives; independent 172 actual selected audio queries zero discrepancies. Captions and illustration frame edges are unchanged. Corrected カウンター appears in the actual decoded guided s07; amended exact runtime 1203.9667 seconds."
     },
     {
       "filename": "1749-1752-listening-sheet.jpg",
-      "sha256": "3504d94d1359bbfbc6c84700291726df7fa36f936959c2f3530e0efd4ab6608b",
+      "sha256": "dd20d581e9d1c6ccfee98276a1e0c5b29044cc3ad330d5d41dd0986ed297606c",
       "status": "pass",
       "notes": "32 decoded listening scenes manually reviewed for natural physical contact and body support, exact scene ordering, prop stability and temporal recollection. 1749 same physical book returned with librarian; 1750 three distinct recollected meals and present table; 1751 consistent fruit bins; 1752 exact land/sea photo matches send/receive."
     },
     {
       "filename": "1749-1752-crop-sheet.jpg",
-      "sha256": "a1425bbf5a019d7ba765fe884110efb62d93eeae19b30cb8eb669c291d532c20",
+      "sha256": "c59a0923585a6787fc3beff71ae01c150f0a6b1a3cf82d45d1ebcf63f1364133",
       "status": "pass",
-      "notes": "48 decoded cover/kotoba/prompt/reveal frames manually match prepared exact sources and labels; four separate kotoba introductions each 2 seconds. Maximum normalized average RGB delta 3.262 across all decoded samples."
+      "notes": "48 decoded cover/kotoba/prompt/reveal frames manually match prepared exact sources and labels; four separate kotoba introductions each 2 seconds. Maximum normalized average RGB delta 3.262 across all decoded samples. Current rereview confirms 20 distinct vocabulary targets, matching prompt/reveal art and label. Current corrected group only."
     }
   ],
   "book_reviews": {
     "1749": {
       "book_id": "1749",
-      "book_sha256": "abb1d7fb3b20e36c3c2aa6f23723c142ab7e45aa802ce25509329286c80f605a",
+      "book_sha256": "65cbf1f6ac20f6e180fa75a17a159039beb1805618fbe9b27e435a7cbc2ca952",
       "checklist_sha256": "e8e3e3854143e79d6648619b71148eff713da73b8eea79343125ef6c67db7a87",
       "reviewer": "author-1731-1760",
       "scenes": [
@@ -174,7 +174,20 @@
             "framing": "pass"
           }
         }
-      ]
+      ],
+      "editorial_rebind": {
+        "previous_book_sha256": "abb1d7fb3b20e36c3c2aa6f23723c142ab7e45aa802ce25509329286c80f605a",
+        "previous_review_sha256": "34a24374b9f5be60d9ae04af8bf2378188080554844500885e043efde238127c",
+        "unchanged_visuals": true,
+        "affected_lines": [
+          "s07-l01"
+        ],
+        "semantic_term_replacement": {
+          "old_term": "机",
+          "new_term": "カウンター"
+        },
+        "semantic_proof_sha256": "377b1ab0a80440f284aaf87db5106943aa9c7766aab0045a800efee7a27e2cb1"
+      }
     },
     "1750": {
       "book_id": "1750",
@@ -581,11 +594,11 @@
   },
   "guided_layouts": {
     "1749": {
-      "sha256": "b03575c7ffba2ac86f5b2bee9f5c4f05a2ba26cdbb70ba853d806391e6c29598",
+      "sha256": "bfde1894c46cd86d520696f88106f76e867a5a77be9b38d675b0e33e672d6dfa",
       "proof": {
-        "source_sha256": "abb1d7fb3b20e36c3c2aa6f23723c142ab7e45aa802ce25509329286c80f605a",
-        "prepared_sha256": "b788cc161954ceaa681edfe0a447227d447e9c82a702e1a88165349bff74007f",
-        "frame_count": 9047,
+        "source_sha256": "65cbf1f6ac20f6e180fa75a17a159039beb1805618fbe9b27e435a7cbc2ca952",
+        "prepared_sha256": "e5c765d6db15a973d1c0b697b5c4010008f88a3099ad5463b4db80bab968ccaa",
+        "frame_count": 9064,
         "parameters": {
           "s01": {
             "listening_sha256": "75ef805c9b2575cf8aa3c75ef35b643bb49dbd33c97b33351751ebeb681d4a2c",
@@ -867,13 +880,13 @@
               "guided-story:s07-l01": [
                 120,
                 601,
-                1774,
+                1724,
                 1010
               ],
               "guided-story:s07-l02": [
                 120,
                 601,
-                1774,
+                1724,
                 1010
               ]
             },
