@@ -66,7 +66,7 @@
 
 *Kyō wa asa to hiru to yūgata ni kono ki no shita o mimashita. Asa to yūgata wa kage ga nagakatta desu.*
 
-昼（ひる）は木（き）の下（した）に短い（みじかい）影（かげ）がありました。朝（あさ）と夕方（ゆうがた）で影（かげ）がある方（ほう）も違いました。（ちがいました）
+昼（ひる）は（ワ）木（き）の下（した）に短い（みじかい）影（かげ）がありました。朝（あさ）と夕方（ゆうがた）で影（かげ）がある方（ほう）も違いました。（ちがいました）
 
 *Hiru wa ki no shita ni mijikai kage ga arimashita. Asa to yūgata de kage ga aru hō mo chigaimashita.*
 
