@@ -2,25 +2,25 @@
   "episode": "1705-1708",
   "status": "pass",
   "reviewer": "author-1701-1730",
-  "mp4_sha256": "31170e4ddd57fd96d1724921f3bbf75fffafe74f95f0caa612b40154b28588e8",
+  "mp4_sha256": "10476022cfd6766f3c30f47234c787f4a6ae27f9d35ce86ab682b14fb347bc48",
   "source_review_sha256": {
     "1705": "d9f4d20d39bc42d22e766d56bb4808e6f25e913d48f93697e684075372b20c88",
-    "1706": "4cbc1442d7ac37743d43e205f7adab7611f106652bab76baece23d57357306b0",
+    "1706": "58405cb73d2fbf5091735cd15af8c72c3153f37855582ded159cbaaf8df156b6",
     "1707": "50c3055654d3448372ea27038434785287307b84d345b860e4b48f62c7027802",
     "1708": "a95a2ced278015b66f927e983bc965462c7ecca0e7d90938286e65d193fa6491"
   },
   "proofs": [
     {
       "filename": "1705-1708-prepared-guided.jpg",
-      "sha256": "c2706fc8a615f7fe07bbd24de5f4b0458bbca9f9c692b16b444b4fc872e92a52",
+      "sha256": "ee957a38553f60da9b73f08b2cff24039d0880fb36d1bea845904c28954af9b1",
       "status": "pass",
-      "notes": "All 32 guided panels preserve exact full illustrations and measured text area, no clipping or overlap. Ingredients, grocery storage, library and seashore remain visible throughout."
+      "notes": "All 32 guided panels preserve exact full illustrations and measured text area, no clipping or overlap. Ingredients, grocery storage, library and seashore remain visible throughout. Revised 1706 s05 both lines now identify the fixed kitchen countertop as 調理台, with correct reading and romaji."
     },
     {
       "filename": "1705-1708-prepared-listening.jpg",
       "sha256": "8b98116d8863e591d8fa82688d4b8c243e438ffffeb173ac59ec2b1f85a14688",
       "status": "pass",
-      "notes": "All 32 full-art listening scenes manually compared, thin-cut sandwich preparation in order, correct refrigerator storage, book covers and camera direction corrected, red hat and photograph consistent."
+      "notes": "All 32 full-art listening scenes manually compared, thin-cut sandwich preparation in order, correct refrigerator storage, book covers and camera direction corrected, red hat and photograph consistent. The grocery arrangement on the integrated sink countertop remains fully visible."
     },
     {
       "filename": "1705-1708-prepared-crops.jpg",
@@ -30,21 +30,21 @@
     },
     {
       "filename": "1705-1708-contact-sheet.jpg",
-      "sha256": "021a1955cb4c3fa416316bec623ff3cccd91b9956a530b7297d3bb1ce0c0e24e",
+      "sha256": "80092eab3335ddf80d559bbd85145575ba23edc4ea165445339d248655982be7",
       "status": "pass",
-      "notes": "32 decoded guided frames manually checked against prepared source panels and story order, no clipping or frame mismatch."
+      "notes": "32 decoded guided frames manually checked against prepared source panels and story order, no clipping or frame mismatch. Current corrected 1706 source and timeline checked at 396.80 seconds, corresponding to 調理台 vocabulary in context."
     },
     {
       "filename": "1705-1708-listening-sheet.jpg",
-      "sha256": "73f32a3fb42cc5c8be30960616e2fb4134a44b0e380c301ca723f3ad1230a093",
+      "sha256": "1161f04242f49a99100f590b7b7251b11044d15d9d3a4fe82ca3a5c4d14bd446",
       "status": "pass",
       "notes": "32 decoded listening frames match approved original scene layout, anatomy, props, chronology and framing."
     },
     {
       "filename": "1705-1708-crop-sheet.jpg",
-      "sha256": "cd43782a47b29d6107f3190b2ac17a24add0e2a1536a34c5f133f9219b954727",
+      "sha256": "355b6694ae10720e25658a248fe39ca6182bca4c35be21290d9a946b93c40366",
       "status": "pass",
-      "notes": "All 48 decoded covers, vocabulary intro, prompt/reveal frames retain correct context and clear crops/text. No misplaced or cut target object."
+      "notes": "All 48 decoded covers, vocabulary intro, prompt/reveal frames retain correct context and clear crops/text. No misplaced or cut target object. Maximum mean RGB delta 3.128; all target vocabulary remains exact."
     }
   ],
   "book_reviews": {
@@ -178,7 +178,7 @@
     },
     "1706": {
       "book_id": "1706",
-      "book_sha256": "112591233ca7a8120d20f1efb456274e1388d33b9e9d9b20c7cd5639ff3be5d4",
+      "book_sha256": "9c119c900bfc99f34e86436065a33ec3b2974424646d2d085f9c1a22fef702ce",
       "checklist_sha256": "e8e3e3854143e79d6648619b71148eff713da73b8eea79343125ef6c67db7a87",
       "reviewer": "author-1701-1730",
       "scenes": [
@@ -302,7 +302,21 @@
           },
           "notes": "Ken eating bread with glass of milk, reusable tote hung, refrigerator closed, no duplicate produce; natural seated legs and hands."
         }
-      ]
+      ],
+      "editorial_rebind": {
+        "previous_book_sha256": "112591233ca7a8120d20f1efb456274e1388d33b9e9d9b20c7cd5639ff3be5d4",
+        "previous_review_sha256": "4cbc1442d7ac37743d43e205f7adab7611f106652bab76baece23d57357306b0",
+        "unchanged_visuals": true,
+        "affected_lines": [
+          "s05-l01",
+          "s05-l02"
+        ],
+        "semantic_term_replacement": {
+          "old_term": "机",
+          "new_term": "調理台"
+        },
+        "semantic_proof_sha256": "219738be8d60d166732926df9cc04641d31cf81c62b3cc41ac44e2f48e72b9fd"
+      }
     },
     "1707": {
       "book_id": "1707",
@@ -895,11 +909,11 @@
       }
     },
     "1706": {
-      "sha256": "8d0133a5e219af9b9a619182a26651e2e5a335e2b5916391a04f711bb401ca62",
+      "sha256": "1e9b62b9dbb8befb1622ec24dc217705d6ff941a5eaa1d34d70955967646cffb",
       "proof": {
-        "source_sha256": "112591233ca7a8120d20f1efb456274e1388d33b9e9d9b20c7cd5639ff3be5d4",
-        "prepared_sha256": "85fc385e6a0b4af0e6c56a03fe2fa204cbeb92e20f8cd616817c87618d2d9e82",
-        "frame_count": 9598,
+        "source_sha256": "9c119c900bfc99f34e86436065a33ec3b2974424646d2d085f9c1a22fef702ce",
+        "prepared_sha256": "3ca499b3165fc0df8a97561c2958ffbc469b750705a584e8020d67a47c7018c2",
+        "frame_count": 9630,
         "parameters": {
           "s01": {
             "listening_sha256": "14f5fac455bcbb0c05c74a422e0a2a0e91bd4e19d1f46b9a5ceb38d9041a3c26",
@@ -948,12 +962,12 @@
           "s05": {
             "listening_sha256": "6bddea00ca5872ed48057f9802ca0de672e835c4c19196620ae7ab53710fb38f",
             "position": [
-              450,
+              452,
               0
             ],
             "size": [
-              1019,
-              573
+              1015,
+              571
             ]
           },
           "s06": {
@@ -1109,12 +1123,12 @@
           },
           "s05": {
             "image_rectangle_xyxy": [
-              450,
+              452,
               0,
-              1469,
-              573
+              1467,
+              571
             ],
-            "caption_top_y": 573,
+            "caption_top_y": 571,
             "fitted_panels": [
               "guided-story:s05-l01",
               "guided-story:s05-l02"
@@ -1122,14 +1136,14 @@
             "text_bounds_xyxy": {
               "guided-story:s05-l01": [
                 120,
-                601,
-                1780,
+                599,
+                1720,
                 1010
               ],
               "guided-story:s05-l02": [
                 120,
-                601,
-                1780,
+                599,
+                1720,
                 1010
               ]
             },
