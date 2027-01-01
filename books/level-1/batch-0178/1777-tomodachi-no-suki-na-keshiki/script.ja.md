@@ -62,7 +62,7 @@
 
 ## s07
 
-ミナは川（かわ）の写真（しゃしん）が好き（すき）で、ケンは山（やま）の写真（しゃしん）が好き（すき）です。二人（ふたり）は違う（ちがう）景色（けしき）が好き（すき）です。
+ミナは川（かわ）の写真（しゃしん）が好き（すき）で、ケンは（ワ）山（やま）の写真（しゃしん）が好き（すき）です。二人（ふたり）は違う（ちがう）景色（けしき）が好き（すき）です。
 
 *Mina wa kawa no shashin ga suki de, Ken wa yama no shashin ga suki desu. Futari wa chigau keshiki ga suki desu.*
 

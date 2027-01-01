@@ -36,7 +36,7 @@
 
 *Mazu hitotsu no kutsu no shita o burashi de yukkuri araimasu. Chairo no yogore ga mizu to issho ni sukoshi zutsu shita ni ochimasu.*
 
-この靴（くつ）の下（した）の色（いろ）は前（まえ）よりきれいになりました。次（つぎ）はもう一つ（ひとつ）の靴（くつ）を洗います。（あらいます）
+この靴（くつ）の下（した）の色（いろ）は（ワ）前（まえ）よりきれいになりました。次（つぎ）はもう一つ（ひとつ）の靴（くつ）を洗います。（あらいます）
 
 *Kono kutsu no shita no iro wa mae yori kirei ni narimashita. Tsugi wa mō hitotsu no kutsu o araimasu.*
 

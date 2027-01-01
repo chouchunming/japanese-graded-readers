@@ -26,13 +26,13 @@
 
 *Mina wa mae ni tomato no e o egakimashita. Kyō wa nōto no naka no mae no e o mimasu.*
 
-前（まえ）の絵（え）のトマトには緑（みどり）の葉（ハ）と黄色（きいろ）の花（ハナ）があります。赤い（あかい）色（いろ）はまだありません。
+前（まえ）の絵（え）のトマトには緑（みどり）の葉（ハ）と黄色（きいろ）の花（ハナ）があります。赤い（あかい）色（いろ）は（ワ）まだありません。
 
 *Mae no e no tomato ni wa midori no ha to kiiro no hana ga arimasu. Akai iro wa mada arimasen.*
 
 ## s04
 
-今、（いま）トマトの下（した）の方（ほう）に赤い（あかい）実（じつ）が三つ（みっつ）あります。三つ（みっつ）の実（じつ）の色（いろ）は赤（あか）です。黄色（きいろ）ではありません。
+今、（いま）トマトの下（した）の方（ほう）に赤い（あかい）実（じつ）が三つ（みっつ）あります。三つ（みっつ）の実（じつ）の色（いろ）は（ワ）赤（あか）です。黄色（きいろ）ではありません。
 
 *Ima, tomato no shita no hō ni akai jitsu ga mittsu arimasu. Mittsu no jitsu no iro wa aka desu. Kiiro de wa arimasen.*
 

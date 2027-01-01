@@ -42,7 +42,7 @@
 
 ## s05
 
-ケンは手（て）を止めました。（とめました）おもちゃは動きません。（うごきません）鈴（すず）の音（おと）がしなくなりました。
+ケンは（ワ）手（て）を止めました。（とめました）おもちゃは動きません。（うごきません）鈴（すず）の音（おと）がしなくなりました。
 
 *Ken wa te o tomemashita. Omocha wa ugokimasen. Suzu no oto ga shinaku narimashita.*
 

@@ -40,7 +40,7 @@
 
 *Yuki wa nōto to iro no enpitsu o motte, ie no soto no niwa e kimashita. Koko kara ōkii sora ga miemasu.*
 
-今日（きょう）の長い（ながい）雲（くも）は少し（すこし）ずつ右（みぎ）の方（ほう）へ動いて（うごいて）います。ユキは庭（にわ）の椅子（いす）のそばで上（うえ）を見ます。（みます）
+今日（きょう）の長い（ながい）雲（くも）は少し（すこし）ずつ右（みぎ）の方（ほう）へ動いて（うごいて）います。ユキは（ワ）庭（にわ）の椅子（いす）のそばで上（うえ）を見ます。（みます）
 
 *Kyō no nagai kumo wa sukoshi zutsu migi no hō e ugoite imasu. Yuki wa niwa no isu no soba de ue o mimasu.*
 

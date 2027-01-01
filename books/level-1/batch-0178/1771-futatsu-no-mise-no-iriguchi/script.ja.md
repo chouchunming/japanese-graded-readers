@@ -16,7 +16,7 @@
 
 *Mina no mae ni futatsu no mise ga arimasu. Hitotsu no mise no iriguchi wa aokute, mō hitotsu no mise no iriguchi wa midori desu.*
 
-青い（あおい）入口（いりぐち）の窓（まど）からは紙（かみ）と鉛筆（えんぴつ）が見えます。（みえます）緑（みどり）の入口（いりぐち）の窓（まど）からは野菜（やさい）が見えます。（みえます）
+青い（あおい）入口（いりぐち）の窓（まど）からは紙（かみ）と鉛筆（えんぴつ）が見えます。（みえます）緑（みどり）の入口（いりぐち）の窓（まど）からは（ワ）野菜（やさい）が見えます。（みえます）
 
 *Aoi iriguchi no mado kara wa kami to enpitsu ga miemasu. Midori no iriguchi no mado kara wa yasai ga miemasu.*
 
