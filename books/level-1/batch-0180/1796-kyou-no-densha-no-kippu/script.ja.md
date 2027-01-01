@@ -16,7 +16,7 @@
 
 *Eki no naka ni densha no kippu o kau kenbaiki ga arimasu. Yuki wa mae ni tsukatta kenbaiki no mae ni kimashita.*
 
-画面（がめん）には二つ（ふたつ）の絵（え）があります。左（ひだり）の絵（え）は木、（き）右（みぎ）の絵（え）は海（うみ）です。前（まえ）は左（ひだり）の絵（え）を選びました。（えらびました）
+画面（がめん）には二つ（ふたつ）の絵（え）があります。左（ひだり）の絵（え）は（ワ）木、（き）右（みぎ）の絵（え）は海（うみ）です。前（まえ）は左（ひだり）の絵（え）を選びました。（えらびました）
 
 *Gamen ni wa futatsu no e ga arimasu. Hidari no e wa ki, migi no e wa umi desu. Mae wa hidari no e o erabimashita.*
 
