@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pytest
 import yaml
-from PIL import Image, ImageChops, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageOps
 from pydantic import ValidationError
 
 from jgr.alignment_render import (
@@ -453,6 +453,48 @@ def test_picture_first_guided_panel_keeps_the_full_illustration(tmp_path: Path) 
     assert rendered.visible_text == tuple(line.display_text for line in scene.lines)
     with Image.open(rendered.path).convert("RGB") as image:
         assert image.getpixel((960, 690)) == (160, 64, 80)
+
+
+def test_picture_first_guided_panel_adapts_to_two_long_lines(tmp_path: Path) -> None:
+    text_render = importlib.import_module("jgr.text_render")
+    profile = load_video_profile(PROJECT_ROOT / "config/video.yaml")
+    bundle = FontBundle.from_project_root(PROJECT_ROOT)
+    spans = tuple(
+        RubySpan(text="時計", reading="とけい", romaji="tokei", space_after=i < 27)
+        for i in range(28)
+    )
+    lines = tuple(
+        LineSpec(
+            id=f"long-l{i:02}", speaker="narrator", spans=spans,
+            spoken="とけい" * 28, romaji=" ".join(["tokei"] * 28),
+            translation_zh_tw="時鐘",
+        )
+        for i in (1, 2)
+    )
+    scene = SceneSpec(id="long", image="long.png", visual_zh_tw="時鐘", lines=lines)
+    source = tmp_path / "picture.png"
+    picture = Image.new("RGB", (1920, 1080), "#89A9C2")
+    ImageDraw.Draw(picture).rectangle((0, 1050, 1919, 1079), fill="#A04050")
+    picture.save(source)
+
+    results = [
+        text_render.render_scene_frame(
+            scene, active_line_id=line.id, illustration_path=source,
+            output_path=tmp_path / f"{line.id}.png", font_bundle=bundle,
+            profile=profile, picture_first=True, preserve_picture_aspect=True,
+        )
+        for line in lines
+    ]
+    assert results[0].picture_bounds == results[1].picture_bounds
+    for result in results:
+        assert result.picture_bounds is not None
+        x, y, right, bottom = result.picture_bounds
+        assert bottom < result.text_bounds[1] <= result.text_bounds[3] <= profile.text_panel_bottom
+        assert result.visible_text == tuple(text for line in lines for text in (line.display_text, line.romaji))
+        expected = ImageOps.contain(picture, (right - x, bottom - y), Image.Resampling.LANCZOS)
+        with Image.open(result.path) as rendered:
+            actual = rendered.convert("RGB").crop(result.picture_bounds)
+        assert ImageChops.difference(actual, expected).getbbox() is None
 
 
 def test_guided_active_and_inactive_colours_apply_to_all_three_rows(

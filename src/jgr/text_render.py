@@ -47,6 +47,7 @@ class RenderedImage:
     text_bounds: tuple[int, int, int, int]
     credit_text: str | None = None
     visible_text: tuple[str, ...] = ()
+    picture_bounds: tuple[int, int, int, int] | None = None
 
 
 def _text_width(font: ImageFont.FreeTypeFont, text: str) -> float:
@@ -192,6 +193,7 @@ def render_scene_frame(
     profile: VideoProfile,
     show_romaji: bool = True,
     picture_first: bool = False,
+    preserve_picture_aspect: bool = False,
 ) -> RenderedImage:
     if active_line_id not in {line.id for line in scene.lines}:
         raise ValueError(f"Unknown active line for {scene.id}: {active_line_id}")
@@ -325,15 +327,31 @@ def render_scene_frame(
 
     if bounds is None:
         raise ValueError(f"Scene has no renderable text: {scene.id}")
+    picture_bounds = None
     if contain_picture:
         # Measure the complete text before assigning its own panel below the picture.
         panel_top = min(panel_top, profile.text_panel_bottom - math.ceil(bounds[3]))
         if panel_top <= 0:
             raise ValueError(f"Scene leaves no space for the illustration: {scene.id}")
-        picture_width = profile.width * panel_top // profile.height
-        picture = _fit_canvas(illustration_path, (picture_width, panel_top))
+        if preserve_picture_aspect:
+            with Image.open(illustration_path) as source:
+                picture = ImageOps.contain(
+                    source.convert("RGB"),
+                    (profile.width, panel_top),
+                    method=Image.Resampling.LANCZOS,
+                ).convert("RGBA")
+            picture_x = (profile.width - picture.width) // 2
+            picture_y = (panel_top - picture.height) // 2
+        else:
+            picture_width = profile.width * panel_top // profile.height
+            picture = _fit_canvas(illustration_path, (picture_width, panel_top))
+            picture_x = (profile.width - picture_width) // 2
+            picture_y = 0
+        picture_bounds = (
+            picture_x, picture_y, picture_x + picture.width, picture_y + picture.height
+        )
         combined = Image.new("RGBA", (profile.width, profile.height), "#FAF6EB")
-        combined.alpha_composite(picture, ((profile.width - picture_width) // 2, 0))
+        combined.alpha_composite(picture, (picture_x, picture_y))
         combined.alpha_composite(
             canvas.crop((0, 0, profile.width, profile.height - panel_top)), (0, panel_top)
         )
@@ -352,6 +370,7 @@ def render_scene_frame(
         sha256=sha256_file(output_path),
         text_bounds=integer_bounds,
         visible_text=tuple(visible_text),
+        picture_bounds=picture_bounds,
     )
 
 
