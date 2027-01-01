@@ -35,6 +35,9 @@ to another language.
   before pushing owner-authorized changes, and get explicit authorization before changing visibility.
 - YouTube uploads use unlisted visibility unless the owner explicitly authorizes another setting.
   Verify the target channel and the authorized visibility by remote read-back.
+- The owner authorizes immediate public release of the first 20 compilations (approximately 100 books)
+  of each newly launched difficulty. Record the exact launch groups and include the videos in the
+  difficulty's public playlist. Subsequent compilations follow the Taiwan publication calendar.
 - When the YouTube daily quota stops the requested uploads, keep the remaining videos, captions,
   and thumbnails on the upload schedule and begin the next requested production batch immediately.
 - After a compilation's YouTube video, both caption tracks and thumbnail have been verified, and
