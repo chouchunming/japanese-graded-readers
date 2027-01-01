@@ -16,7 +16,7 @@
 
 *Kinō no asa, Yuki wa machi no akai mise no mae ni kimashita. Kono mise ni wa chiisakute marui pan ga takusan arimasu.*
 
-初めて（はじめて）この店（みせ）に入って、（はいって）パンを見ました。（みました）いい色（いろ）のパンが棚（たな）の上（うえ）にありました。
+初めて（はじめて）この店（みせ）に入って、（ハイッテ）パンを見ました。（みました）いい色（いろ）のパンが棚（たな）の上（うえ）にありました。
 
 *Hajimete kono mise ni haitte, pan o mimashita. Ii iro no pan ga tana no ue ni arimashita.*
 

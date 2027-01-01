@@ -56,7 +56,7 @@
 
 *Sorekara mise no hito wa mise no doa o akemasu. Kore de hito ga mise no naka ni hairu koto ga dekimasu.*
 
-朝（あさ）の仕事（しごと）が終わりました。（おわりました）ミナは（ワ）店（みせ）の中（なか）に入って、（はいって）棚（たな）の上（うえ）の箱（はこ）を見る（みる）ことができました。
+朝（あさ）の仕事（しごと）が終わりました。（おわりました）ミナは（ワ）店（みせ）の中（なか）に入って、（ハイッテ）棚（たな）の上（うえ）の箱（はこ）を見る（みる）ことができました。
 
 *Asa no shigoto ga owarimashita. Mina wa mise no naka ni haitte, tana no ue no hako o miru koto ga dekimashita.*
 

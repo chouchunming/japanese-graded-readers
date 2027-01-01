@@ -36,7 +36,7 @@
 
 *Soshite kyō, Ken wa kinō no kudamono no mise no mae ni kimashita. Kinō to onaji futatsu no hako ga mise ni arimasu.*
 
-今日（きょう）は（ワ）昨日（きのう）よりゆっくり歩きました。（あるきました）ここで止まって、（とまって）二つ（ふたつ）の箱（はこ）の中（なか）を見ます。（みます）
+今日（きょう）は（ワ）昨日（きのう）よりゆっくり歩きました。（あるきました）ここで止まって、（とまって）二つ（ふたつ）の箱（ハコ）の中（なか）を見ます。（みます）
 
 *Kyō wa kinō yori yukkuri arukimashita. Koko de tomatte, futatsu no hako no naka o mimasu.*
 

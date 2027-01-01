@@ -22,7 +22,7 @@
 
 ## s03
 
-道（みち）のそばに小さい（ちいさい）店（みせ）がありました。店（みせ）の外（そと）から傘（かさ）が見えました（みえました）から、ミナは（ワ）中（なか）に入って（はいって）みました。
+道（みち）のそばに小さい（ちいさい）店（みせ）がありました。店（みせ）の外（そと）から傘（かさ）が見えました（みえました）から、ミナは（ワ）中（なか）に入って（ハイッテ）みました。
 
 *Michi no soba ni chiisai mise ga arimashita. Mise no soto kara kasa ga miemashita kara, Mina wa naka ni haitte mimashita.*
 
